@@ -1,0 +1,4 @@
+Issue: R-20261204-01
+Purpose: Synthetic non-sensitive Git/PR probe (do not merge into main)
+Timestamp: 2026-12-04T15:46:13+08:00
+Nonce: 3d04cd0dad5db479c483c3fc
