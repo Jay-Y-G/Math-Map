@@ -1,0 +1,1742 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "c637a98395b85f8cb25f18fbede6266b7e5c5a400997b32c8f025bc6331bdf85",
+  "routes": {
+    "CUP:cup-leibniz": {
+      "target_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "content_hash": "858ed83fb0c5735d2e5fc1d8e53d48753849586c36d94db275df9b1d5cc94dde",
+      "steps": {
+        "CUP:cup-leibniz:cancel": {
+          "text": "[cancel] 取 n=p+q+1，查看 ∂AW 的 (p,q) 分量。前块求边界来自断点 p+1，删顶点 i 的系数为 (−1)^i；后块求边界来自断点 p，删原顶点 j 的系数为 (−1)^p(−1)^(j−p)=(−1)^j。前块删 i=p+1 与后块删 j=p 产生同一对 σ[0,…,p]⊗σ[p+1,…,n]，号相反，抵消。剩下前块 i≤p 和后块 j≥p+1，逐项等于 AW∂σ 在相应删点后切分所得项，且系数相同。所有 (p,q) 给全链等式，零次边界按零计。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-cochain-algebra": {
+      "target_id": "mg:85f224cf-daf9-543a-9bb0-7668d4e7fd04",
+      "content_hash": "340c2b21d1dd7f376c576d44bde717a3e66ea2b57adc60e9f94c86acf9ae1c69",
+      "steps": {
+        "CUP:cup-cochain-algebra:blocks": {
+          "text": "[blocks] 在任一单形上，环的双分配律给双线性。结合律的两边均对同三块 [0,…,p]、[p,…,p+q]、[p+q,…,p+q+r] 依次求值和相乘。零次因子取首点或末点的 1，故两侧为单位；在每条边上 δ1=1−1=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-descent": {
+      "target_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "content_hash": "5df61a174798ab66a4f3d2d7e55df5113ba2df761c6d398835212b423c9d0a19",
+      "steps": {
+        "CUP:cup-descent:change": {
+          "text": "[change] 由 Leibniz，闭因子的积闭。若前因子加 δu，则改变为 δ(u∪ψ)，因 δψ=0；若后因子加 δv，则改变为 (−1)^pδ(φ∪v)，因 δφ=0。两者同时改变可顺次进行，新代表仍闭。次数零时无负次数上链，不需换代表。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-cone": {
+      "target_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af",
+      "content_hash": "02208061cfdb5db0bdf2b078ae83fd62b022875a2e3b469911698bf500fe2c0d",
+      "steps": {
+        "CUP:cup-cone:cone": {
+          "text": "[cone] 删除锥顶点产生原单形；删其余顶点与 h∂ 逐项反号。零次有 ∂[o,w]=[w]−[o]，恰给 id−uε。凸性保证仿射像仍在 P。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-swap": {
+      "target_id": "mg:85621327-a5c5-5e1b-9ce1-7ed7a56200b2",
+      "content_hash": "5a12cbd115128bb3b6b8a0130c087fc37184490bbe46549a62054f6182e00200",
+      "steps": {
+        "CUP:cup-swap:cycle": {
+          "text": "[cycle] 直接展开张量边界可知 τ 是链映射：∂a 项在交换后符号指数为 (|a|−1)|b|，在先交换后求边界为 |a||b|+|b|，模 2 相同；∂b 项同理为 |a|+|a|(|b|−1)=|a||b|。AW 是链映射，故 F=AW−τAW 是链映射，在零次为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-swap:fill": {
+          "text": "[fill] 在通用 Δⁿ 的仿射张量链上令 eₙ 为恒等单形，先取 T₀=0。已构造各低维模型，按各面包含推送其值定义 T∂eₙ。残差 zₙ=F(eₙ)−T∂eₙ 的边界为 F∂eₙ−∂T∂eₙ=T∂²eₙ=0。正次数增广为零，取 tₙ=H(zₙ) 得 ∂tₙ=zₙ。这里每个模型基点固定取首顶点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 141
+        }
+      }
+    },
+    "CUP:cup-graded": {
+      "target_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "content_hash": "22309d46e6fe3665c545ab2c90f3b26c121ef6fe2e153eb7d49221807ef00c1c",
+      "steps": {
+        "CUP:cup-graded:evaluate": {
+          "text": "[evaluate] 对闭 φ、ψ，以 L(a⊗b)=φ(a)ψ(b) 评价 (p,q) 分量，其余分量取零。L∂=0，因为边界两项分别含 δφ、δψ。评价同伦公式得 φ∪ψ−(−1)^(pq)ψ∪φ=δ(LT)；p+q=0 时原两项已经相等。系数交换性只用于交换两次求值的乘积，Koszul 号来自 τ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-natural": {
+      "target_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "content_hash": "7f6b5d90e787e34add0cc52509c4e47a662689128ab88b8c6b99650dfd1216c6",
+      "steps": {
+        "CUP:cup-natural:face": {
+          "text": "[face] 后复合 f 与有序面限制交换，逐单形得到上链乘法相等；拉回保常值 1。由上链下降得到类上等式和反变复合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-natural:homotopy": {
+          "text": "[homotopy] 奇异同伦的棱柱算子 P 满足 g_#−f_#=∂P+P∂。在任意 R 值闭上链 φ 上，φ∂=0，得 g*φ−f*φ=δ(φP)，故在各次类上相同；已经保持积与单位，因此环映射相同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 61
+        }
+      }
+    },
+    "CUP:cup-ring": {
+      "target_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "content_hash": "107962c4944e5923172ba98f087ebc4e6b9c1835be7a8fe6f99ea5dd39e222bf",
+      "steps": {
+        "CUP:cup-ring:structure": {
+          "text": "[structure] 把已下降的杯积对有限和双线性延拓。代表元的结合和单位传入商，分次交换由 AW 同伦给出。单位与 0 在空空间的零环中相同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-shuffle": {
+      "target_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "content_hash": "2284fdff2d8a2a8da9f055a56fefcc36083468bba3261e0e7b22c10144416a0b",
+      "steps": {
+        "CUP:cup-shuffle:triangulation": {
+          "text": "[triangulation] 在两因子的重心坐标中分别取各自的尾和，得到两串从 1 到 0 的有序坐标。把两串内部坐标交织排序，区域由相邻差非负刻画，是顶点为格点路径的单形；等号为共有面，故这些区域覆盖且内部互不交叠。路径连续边向量是两因子各自的 vᵢ−vᵢ₋₁ 与 wⱼ−wⱼ₋₁ 的交织。各因子这种基的行列式为 +1；交织相对先 X 后 Y 的方向正好给逆序号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-shuffle:natural": {
+          "text": "[natural] 后复合逐阶梯与构造交换。光滑 a、b 的乘积延拓在两个开邻域的乘积上，预复合仿射 λ_s 保持可延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 363
+        }
+      }
+    },
+    "CUP:cup-diagonal": {
+      "target_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a",
+      "content_hash": "143aaa479004f1a20e47a93b46f290ad6ba99ccfd840a460fc6dd763910cc1da",
+      "steps": {
+        "CUP:cup-diagonal:compare": {
+          "text": "[compare] 由已证 AW 与 E 的链映射性质，G=(Δ_X)_#−E AW 是自然链映射，零次为零。模型目标为 A(Δⁿ×Δⁿ)，其中几何对角仿射，E AW 也完全由仿射单形给出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-diagonal:induct": {
+          "text": "[induct] 取 P₀=0，在 Δⁿ 模型把已构造的低维链沿各面在两因子同时推送，得到 P∂eₙ。zₙ=G(eₙ)−P∂eₙ 满足 ∂zₙ=G∂eₙ−∂P∂eₙ=P∂²eₙ=0。正次数用 (v₀,v₀) 的仿射锥 h 填入 pₙ=h zₙ。对 σ 定义 Pσ=(σ×σ)_#pₙ，模型等式推送即为所求；后复合保持构造，且光滑单形的乘积与仿射预复合仍光滑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 97
+        }
+      }
+    },
+    "CUP:cup-external-integral": {
+      "target_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0",
+      "content_hash": "f5cac9d59bd20e5d0b43f9afb87f1fb00cd5136e5142c071b6104ecd955b7bc9",
+      "steps": {
+        "CUP:cup-external-integral:degree": {
+          "text": "[degree] 先拉回到 Δ^r×Δ^s，得到两因子拉回形式按第一因子在前的外积。若 r+s=p+q 但 (r,s)≠(p,q)，一侧拉回次数超过该因子维数，整项为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-external-integral:integral": {
+          "text": "[integral] 同次数时，阶梯剖分的逆序号把每个有序单形的积分纠正为乘积方向，边界低维且不影响顶形式积分。拉回的顶形式系数是只依赖各自因子坐标的两个函数的乘积。按乘积方向应用 Fubini 得两积分相乘，零维用点值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 87
+        }
+      }
+    },
+    "CUP:cup-multiplicative": {
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "content_hash": "f9d7d57cb5c0b2fdfe09dde386435c1fc3faa2fa9431f37c73f6fdbbd5a683b8",
+      "steps": {
+        "CUP:cup-multiplicative:closed": {
+          "text": "[closed] 外积的分次微分公式及闭性给 d(π₁*α∧π₂*β)=0，积分上链映射给 λ∂=0。沿几何对角拉回该形式就是 α∧β，逐单形故 λ(Δ_M)_#=I(α∧β)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-multiplicative:other": {
+          "text": "[other] λ E 对 AW 的切分按外积分引理只留下 (p,q) 块，恰好等于 Iα∪Iβ。评价对角同伦，λ∂P=0，余项 λP∂=δ(λP)，λP 次数 p+q−1；总次数零时 P∂=0，等式严格成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 91
+        },
+        "CUP:cup-multiplicative:class": {
+          "text": "[class] 闭形式代表改变时，由积分的上链性质和杯积下降，诱导映射良定义并保乘法。I(1) 在每个点取 1，故保单位。公式中若 α 或 β 不闭，λ∂ 一般不为零，不能直接删去该项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 198
+        }
+      }
+    },
+    "CUP:cup-finite-ring": {
+      "target_id": "mg:0a70382b-7927-58c0-a73a-b7caf386b98c",
+      "content_hash": "29bfe6565956ed5bd6e043a15b92f514c51b241cd210dc9644947a145f1fdcf1",
+      "steps": {
+        "CUP:cup-finite-ring:finite": {
+          "text": "[finite] DC-FINITE 给 I* 在有限良好覆盖上的加法同构。I* 的乘法等式由对角同伦另证。包含 i 的限制 i* 严格保上链杯积，因为光滑子链闭于面限制；它在类上为加法同构使用 DC-SMOOTH-COHOMOLOGY 及其外部光滑近似。保积含幺双射的逆亦保积和单位。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-finite-ring:naturality": {
+          "text": "[naturality] 积分自然性与 i 的自然性给 D 的自然性，不依赖选取自然的光滑近似逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 145
+        }
+      }
+    },
+    "CUP:cup-general-ring": {
+      "target_id": "mg:f69e24ee-9f75-5948-bac5-2ade88b8404a",
+      "content_hash": "1a8606e18e691131a8c32cc03431c2311efcdaf1428432facfb3cde9c7a80805",
+      "steps": {
+        "CUP:cup-general-ring:transfer": {
+          "text": "[transfer] 用 DC-GENERAL 的自然线性双射 D。i* 严格限制杯积，并在类上可逆；CUP-MULTIPLICATIVE 给 I* 保乘法和单位，故 D 为环同构。这里没有用有限覆盖归纳直接通过无限覆盖；一般加法比较作为外部前提。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-circle": {
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "content_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "steps": {
+        "CUP:cup-circle:degree": {
+          "text": "[degree] 圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-torus": {
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "content_hash": "ec8fe12782906a965ac3470675b583d84385e0cfabc8a43dda820e0cbf7b756f",
+      "steps": {
+        "CUP:cup-torus:basis": {
+          "text": "[basis] CW 模型给实同调维数 1,2,1；实对偶给同样上同调维数。取 x,y 为模 1 坐标，dx,dy 是全局闭一形式，沿两坐标圆的积分矩阵为单位矩阵，故其积分比较类 u,v 为一阶基。角度写法是 dθ/(2π)、dφ/(2π)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-torus:period": {
+          "text": "[period] 对两个正向坐标圈 a,b 作 E(a⊗b)；它是循环，代表基本胞腔的正向生成元，因为其方形内部覆盖一次且保持方向。具体为三角形 (00,10,11) 减 (00,01,11)，同一仿射对角面抵消，边界的相对边在方形商中抵消。以 dx∧dy 积分，两项有向值为 1/2 与 −1/2，故总值 1。乘法比较使此值亦为 u∪v 在该循环的取值，故积非零。直接 AW 交叉核查：正三角的前边 dx、后边 dy 都取 1，负三角的前边 dx 取 0，因此杯积总值也为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 123
+        },
+        "CUP:cup-torus:signs": {
+          "text": "[signs] 交换一阶因子得到负号；实数中 2 可逆使各自平方为零。超过二次的积由次数为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 365
+        }
+      }
+    },
+    "CUP:cup-sphere": {
+      "target_id": "mg:4713f8a2-f8f2-50c7-9a05-4956a3f10bb0",
+      "content_hash": "7716caf8aa50896f4679f57b511936fe95cde065853d239905c2193c1ce582c1",
+      "steps": {
+        "CUP:cup-sphere:degree": {
+          "text": "[degree] 球面的两胞腔模型与实对偶给仅 0、2 次各一维。单位由常值类给出，任取非零二次类，平方由次数相加而为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-bouquet": {
+      "target_id": "mg:37b30d45-8f9f-5af3-8a48-6ab0b042cc8b",
+      "content_hash": "d01cf364fec51a2e18c2434d5b0a989586ed966dacb3e579edc3508d514b4ab5",
+      "steps": {
+        "CUP:cup-bouquet:degree": {
+          "text": "[degree] 关联矩阵两列均为零，且无二胞腔，由图的胞腔计算和实对偶得所述加法群。一阶积都落入零的 H²，与环面的一阶积生成非零二次类不同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CUP:cup-coefficients": {
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "content_hash": "c251fb46388e686a9e424e280d0a995c16747da47956928265069361082ba01d",
+      "steps": {
+        "CUP:cup-coefficients:torsion": {
+          "text": "[torsion] RP² 由圆附着度数二的盘，整数 H₁=ℤ/2、H₂=0。用引用的整数上同调普遍系数定理（Hatcher Theorem 3.2），H²(−;ℤ)=Ext(ℤ/2,ℤ)=ℤ/2，后者由自由分解的乘二求余核；实系数时由实对偶 H²=0。同一普遍系数短正合列给模 2 各 0、1、2 次一维，更高次零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CUP:cup-coefficients:mod2": {
+          "text": "[mod2] 圆生成环路 a 的两次拼接在附着盘中可缩，故有奇异三角 σ，其边 01、12 为 a，边 02 为同基点的常值边 c。取常值二单形 κ，则 ∂(σ+κ)=0 模 2。为每个点选从基点到该点的路径，以起点路径、待测边、终点路径的逆组成闭路，取其 H₁ 中的模 2 值为 t 的上链。三角边界为零类且所选路径抵消，故 δt=0；t(a)=1、t(c)=0。由 AW，t² 在 σ+κ 上为 1+0=1，故 t² 非零。次数排除更高幂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 161
+        },
+        "CUP:cup-coefficients:boundary": {
+          "text": "[boundary] 分次交换只给 x²=−x²；整数中若目标群有二挠也不能消去 2。实系数比较不保留上述二挠或模 2 奇次平方。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 385
+        }
+      }
+    },
+    "CUP:definition:cup-aw": {
+      "target_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "content_hash": "e1900d10d223a8834dfbf0cf19529b06fb30dc76a4ee3b9e6644c624948a57ae",
+      "steps": {
+        "CUP:definition:cup-aw:sh-complex": {
+          "text": "令 C=C_*(X;ℤ)，取 R 值上链 Hom_ℤ(C_k,R)。对 σ:Δⁿ→X，记 σ[i₀,…,iₖ] 为 σ 与有序仿射面包含的复合，按所列顶点顺序取向。AWσ=Σᵢ σ[0,…,i]⊗σ[i,…,n]，张量取 ℤ。对 p、q 次 R 值上链，杯积是用 φ(a)ψ(b) 评价 AW 的 (p,q) 分量，逐单形扩展至有限链；上链可任意赋值。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:1ac95eb0-c950-5507-8f75-1872e27c4d58",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "strict_eligible": true,
+      "target_statement_hash": "61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-leibniz",
+      "step_id": "CUP:cup-leibniz:cancel",
+      "step_text_hash": "2048a6bc83a4ca90fb69a1c04aa7278edf56cc814edd8da420195fccb3bcd513",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-AW→CUP-LEIBNIZ",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 n=p+q+1，查看 ∂AW 的 (p,q) 分量。前块求边界来自断点 p+1，删顶点 i 的系数为 (−1)^i；后块求边界来自断点 p，删原顶点 j 的系数为 (−1)^p(−1)^(j−p)=(−1)^j。前块删 i=p+1 与后块删 j=p 产生同一对 σ[0,…,p]⊗σ[p+1,…,n]，号相反，抵消。剩下前块 i≤p 和后块 j≥p+1，逐项等于 AW∂σ 在相应删点后切分所得项，且系数相同。所有 (p,q) 给全链等式，零次边界按零计。"
+    },
+    {
+      "relation_id": "mg:10759e92-ab22-5b0f-8e81-afc655c86f06",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:85f224cf-daf9-543a-9bb0-7668d4e7fd04",
+      "strict_eligible": true,
+      "target_statement_hash": "4056bb5b0b280c8f5d1a4760b22638e9425aecef18d902b612449610654540a5",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-cochain-algebra",
+      "step_id": "CUP:cup-cochain-algebra:blocks",
+      "step_text_hash": "340c2b21d1dd7f376c576d44bde717a3e66ea2b57adc60e9f94c86acf9ae1c69",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-AW→CUP-COCHAIN-ALGEBRA",
+      "verification_level": "written_use_checked",
+      "actual_use": "在任一单形上，环的双分配律给双线性。结合律的两边均对同三块 [0,…,p]、[p,…,p+q]、[p+q,…,p+q+r] 依次求值和相乘。零次因子取首点或末点的 1，故两侧为单位；在每条边上 δ1=1−1=0。"
+    },
+    {
+      "relation_id": "mg:ec8ce592-4083-555d-8602-3d3a478d165a",
+      "source_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "target_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "strict_eligible": true,
+      "target_statement_hash": "1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "source_version_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e@61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-descent",
+      "step_id": "CUP:cup-descent:change",
+      "step_text_hash": "5df61a174798ab66a4f3d2d7e55df5113ba2df761c6d398835212b423c9d0a19",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-LEIBNIZ→CUP-DESCENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Leibniz，闭因子的积闭。若前因子加 δu，则改变为 δ(u∪ψ)，因 δψ=0；若后因子加 δv，则改变为 (−1)^pδ(φ∪v)，因 δφ=0。两者同时改变可顺次进行，新代表仍闭。次数零时无负次数上链，不需换代表。"
+    },
+    {
+      "relation_id": "mg:59ab861e-2dca-51f0-984d-be1ecc88c964",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af",
+      "strict_eligible": true,
+      "target_statement_hash": "c5e01c659d6122e9219661c32082a5e05d3034f62403e4fe2d7fd6aeaeea0086",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-cone",
+      "step_id": "CUP:cup-cone:cone",
+      "step_text_hash": "58ab36c8e40570e04f17b607ea00923fcc94fe7eb5f7f557668f244a59d4e544",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-SH-COMPLEX→CUP-CONE",
+      "verification_level": "written_use_checked",
+      "actual_use": "删除锥顶点产生原单形；删其余顶点与 h∂ 逐项反号。零次有 ∂[o,w]=[w]−[o]，恰给 id−uε。凸性保证仿射像仍在 P。"
+    },
+    {
+      "relation_id": "mg:7b1840df-42e0-5631-96dd-9cfa495f5d1d",
+      "source_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "target_id": "mg:85621327-a5c5-5e1b-9ce1-7ed7a56200b2",
+      "strict_eligible": true,
+      "target_statement_hash": "094c51e91dfd9f824bd66f49991eb350f67853741d7cb78c00acb804d580f363",
+      "source_version_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e@61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-swap",
+      "step_id": "CUP:cup-swap:cycle",
+      "step_text_hash": "0f6dbb724fefdf430ea286093bb48e6e47307b52da64af0beb1c905158f12d6a",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-LEIBNIZ→CUP-SWAP",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接展开张量边界可知 τ 是链映射：∂a 项在交换后符号指数为 (|a|−1)|b|，在先交换后求边界为 |a||b|+|b|，模 2 相同；∂b 项同理为 |a|+|a|(|b|−1)=|a||b|。AW 是链映射，故 F=AW−τAW 是链映射，在零次为零。"
+    },
+    {
+      "relation_id": "mg:68ab6dd7-212e-59a2-ac48-bc5c7cffc7fd",
+      "source_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af",
+      "target_id": "mg:85621327-a5c5-5e1b-9ce1-7ed7a56200b2",
+      "strict_eligible": true,
+      "target_statement_hash": "094c51e91dfd9f824bd66f49991eb350f67853741d7cb78c00acb804d580f363",
+      "source_version_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af@c5e01c659d6122e9219661c32082a5e05d3034f62403e4fe2d7fd6aeaeea0086",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-swap",
+      "step_id": "CUP:cup-swap:fill",
+      "step_text_hash": "a363b016822a9b3e9d62b82f2c73c535fda4e60045686d7cb48913019f6005c0",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-CONE→CUP-SWAP",
+      "verification_level": "written_use_checked",
+      "actual_use": "在通用 Δⁿ 的仿射张量链上令 eₙ 为恒等单形，先取 T₀=0。已构造各低维模型，按各面包含推送其值定义 T∂eₙ。残差 zₙ=F(eₙ)−T∂eₙ 的边界为 F∂eₙ−∂T∂eₙ=T∂²eₙ=0。正次数增广为零，取 tₙ=H(zₙ) 得 ∂tₙ=zₙ。这里每个模型基点固定取首顶点。"
+    },
+    {
+      "relation_id": "mg:c621ea99-056e-5b59-bdd6-73daa4728564",
+      "source_id": "mg:85621327-a5c5-5e1b-9ce1-7ed7a56200b2",
+      "target_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "strict_eligible": true,
+      "target_statement_hash": "dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "source_version_id": "mg:85621327-a5c5-5e1b-9ce1-7ed7a56200b2@094c51e91dfd9f824bd66f49991eb350f67853741d7cb78c00acb804d580f363",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-graded",
+      "step_id": "CUP:cup-graded:evaluate",
+      "step_text_hash": "c4219b643ac40a7160c7a745bd00c6e9a6b788692e3777c2272c1376664009f7",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-SWAP→CUP-GRADED",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭 φ、ψ，以 L(a⊗b)=φ(a)ψ(b) 评价 (p,q) 分量，其余分量取零。L∂=0，因为边界两项分别含 δφ、δψ。评价同伦公式得 φ∪ψ−(−1)^(pq)ψ∪φ=δ(LT)；p+q=0 时原两项已经相等。系数交换性只用于交换两次求值的乘积，Koszul 号来自 τ。"
+    },
+    {
+      "relation_id": "mg:66f314f5-d343-5414-ab96-c4874106e96b",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "strict_eligible": true,
+      "target_statement_hash": "dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-graded",
+      "step_id": "CUP:cup-graded:evaluate",
+      "step_text_hash": "c4219b643ac40a7160c7a745bd00c6e9a6b788692e3777c2272c1376664009f7",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-DESCENT→CUP-GRADED",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭 φ、ψ，以 L(a⊗b)=φ(a)ψ(b) 评价 (p,q) 分量，其余分量取零。L∂=0，因为边界两项分别含 δφ、δψ。评价同伦公式得 φ∪ψ−(−1)^(pq)ψ∪φ=δ(LT)；p+q=0 时原两项已经相等。系数交换性只用于交换两次求值的乘积，Koszul 号来自 τ。"
+    },
+    {
+      "relation_id": "mg:19062da6-fe6b-5372-8cdc-7170fa4aae90",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "strict_eligible": true,
+      "target_statement_hash": "4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-natural",
+      "step_id": "CUP:cup-natural:face",
+      "step_text_hash": "aa693ed516c57b6744a87b7557933b6564924471eaf3bfc4a6685cbfb296bbed",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-AW→CUP-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "后复合 f 与有序面限制交换，逐单形得到上链乘法相等；拉回保常值 1。由上链下降得到类上等式和反变复合。"
+    },
+    {
+      "relation_id": "mg:0aa3f029-4d9c-5880-aedc-30ca052302f7",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "strict_eligible": true,
+      "target_statement_hash": "4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-natural",
+      "step_id": "CUP:cup-natural:face",
+      "step_text_hash": "aa693ed516c57b6744a87b7557933b6564924471eaf3bfc4a6685cbfb296bbed",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-DESCENT→CUP-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "后复合 f 与有序面限制交换，逐单形得到上链乘法相等；拉回保常值 1。由上链下降得到类上等式和反变复合。"
+    },
+    {
+      "relation_id": "mg:dbc48c26-19c3-59aa-a299-b2d8e3395fe0",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "strict_eligible": true,
+      "target_statement_hash": "4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-natural",
+      "step_id": "CUP:cup-natural:face",
+      "step_text_hash": "aa693ed516c57b6744a87b7557933b6564924471eaf3bfc4a6685cbfb296bbed",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-SH-CHAINMAP→CUP-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "后复合 f 与有序面限制交换，逐单形得到上链乘法相等；拉回保常值 1。由上链下降得到类上等式和反变复合。"
+    },
+    {
+      "relation_id": "mg:35e722e1-2b67-5bd5-88f0-b89e08b86aee",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "strict_eligible": true,
+      "target_statement_hash": "4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-natural",
+      "step_id": "CUP:cup-natural:homotopy",
+      "step_text_hash": "a9d27c480b7694e37753cec52727fcfa0961eaaf8f5ff93ad5dcfcc81064a880",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-SH-INVAR→CUP-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "奇异同伦的棱柱算子 P 满足 g_#−f_#=∂P+P∂。在任意 R 值闭上链 φ 上，φ∂=0，得 g*φ−f*φ=δ(φP)，故在各次类上相同；已经保持积与单位，因此环映射相同。"
+    },
+    {
+      "relation_id": "mg:9017875d-43c8-5555-9494-c537f8c2465f",
+      "source_id": "mg:85f224cf-daf9-543a-9bb0-7668d4e7fd04",
+      "target_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "strict_eligible": true,
+      "target_statement_hash": "fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "source_version_id": "mg:85f224cf-daf9-543a-9bb0-7668d4e7fd04@4056bb5b0b280c8f5d1a4760b22638e9425aecef18d902b612449610654540a5",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-ring",
+      "step_id": "CUP:cup-ring:structure",
+      "step_text_hash": "107962c4944e5923172ba98f087ebc4e6b9c1835be7a8fe6f99ea5dd39e222bf",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-COCHAIN-ALGEBRA→CUP-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "把已下降的杯积对有限和双线性延拓。代表元的结合和单位传入商，分次交换由 AW 同伦给出。单位与 0 在空空间的零环中相同。"
+    },
+    {
+      "relation_id": "mg:bb21ac31-4c7d-5323-ab32-5e1a79a433b7",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "strict_eligible": true,
+      "target_statement_hash": "fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-ring",
+      "step_id": "CUP:cup-ring:structure",
+      "step_text_hash": "107962c4944e5923172ba98f087ebc4e6b9c1835be7a8fe6f99ea5dd39e222bf",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-DESCENT→CUP-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "把已下降的杯积对有限和双线性延拓。代表元的结合和单位传入商，分次交换由 AW 同伦给出。单位与 0 在空空间的零环中相同。"
+    },
+    {
+      "relation_id": "mg:a991b061-f74c-53b9-bfd1-57931cd5fbac",
+      "source_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "target_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "strict_eligible": true,
+      "target_statement_hash": "fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "source_version_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826@dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-ring",
+      "step_id": "CUP:cup-ring:structure",
+      "step_text_hash": "107962c4944e5923172ba98f087ebc4e6b9c1835be7a8fe6f99ea5dd39e222bf",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-CUP-GRADED→CUP-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "把已下降的杯积对有限和双线性延拓。代表元的结合和单位传入商，分次交换由 AW 同伦给出。单位与 0 在空空间的零环中相同。"
+    },
+    {
+      "relation_id": "mg:d81ad12f-25a7-56ca-b921-465275ceaaf8",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "strict_eligible": true,
+      "target_statement_hash": "bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-shuffle",
+      "step_id": "CUP:cup-shuffle:triangulation",
+      "step_text_hash": "42273c9c0e126cf3aee8c14d49034dd44c290072dcf55c276a9e19e492888d3f",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:shuffle"
+      ],
+      "review_id": "V199-CUP-SH-COMPLEX→CUP-SHUFFLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在两因子的重心坐标中分别取各自的尾和，得到两串从 1 到 0 的有序坐标。把两串内部坐标交织排序，区域由相邻差非负刻画，是顶点为格点路径的单形；等号为共有面，故这些区域覆盖且内部互不交叠。路径连续边向量是两因子各自的 vᵢ−vᵢ₋₁ 与 wⱼ−wⱼ₋₁ 的交织。各因子这种基的行列式为 +1；交织相对先 X 后 Y 的方向正好给逆序号。"
+    },
+    {
+      "relation_id": "mg:d75cc172-5d16-557b-b7a2-239d7b428d2f",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "strict_eligible": true,
+      "target_statement_hash": "bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-shuffle",
+      "step_id": "CUP:cup-shuffle:natural",
+      "step_text_hash": "5e50b70b087eea015271e1ba5f3bd5422b8df3170dd48d281bf6eafc0608fca5",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:shuffle"
+      ],
+      "review_id": "V199-CUP-DC-SMOOTH→CUP-SHUFFLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "后复合逐阶梯与构造交换。光滑 a、b 的乘积延拓在两个开邻域的乘积上，预复合仿射 λ_s 保持可延拓。"
+    },
+    {
+      "relation_id": "mg:367cefac-1d69-5fef-b827-de5a2f4160a5",
+      "source_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "target_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a",
+      "strict_eligible": true,
+      "target_statement_hash": "20942a2262027e2ce62e6d281ddb0028e575e285002675e37b7d6df28128dfb5",
+      "source_version_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b@bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-diagonal",
+      "step_id": "CUP:cup-diagonal:compare",
+      "step_text_hash": "bc9132edbf0f54b8d5af3adea24f8b0ac891b440d229b73db5db72d0a684896b",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-SHUFFLE→CUP-DIAGONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "由已证 AW 与 E 的链映射性质，G=(Δ_X)_#−E AW 是自然链映射，零次为零。模型目标为 A(Δⁿ×Δⁿ)，其中几何对角仿射，E AW 也完全由仿射单形给出。"
+    },
+    {
+      "relation_id": "mg:283db052-ded2-5f0a-83ba-5ec2c4830365",
+      "source_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "target_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a",
+      "strict_eligible": true,
+      "target_statement_hash": "20942a2262027e2ce62e6d281ddb0028e575e285002675e37b7d6df28128dfb5",
+      "source_version_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e@61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-diagonal",
+      "step_id": "CUP:cup-diagonal:compare",
+      "step_text_hash": "bc9132edbf0f54b8d5af3adea24f8b0ac891b440d229b73db5db72d0a684896b",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-LEIBNIZ→CUP-DIAGONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "由已证 AW 与 E 的链映射性质，G=(Δ_X)_#−E AW 是自然链映射，零次为零。模型目标为 A(Δⁿ×Δⁿ)，其中几何对角仿射，E AW 也完全由仿射单形给出。"
+    },
+    {
+      "relation_id": "mg:c8dbe8df-74e5-5933-ab1e-6ae77f3d5d12",
+      "source_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af",
+      "target_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a",
+      "strict_eligible": true,
+      "target_statement_hash": "20942a2262027e2ce62e6d281ddb0028e575e285002675e37b7d6df28128dfb5",
+      "source_version_id": "mg:3f233afd-628b-5b8c-ac5d-45629daf83af@c5e01c659d6122e9219661c32082a5e05d3034f62403e4fe2d7fd6aeaeea0086",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-diagonal",
+      "step_id": "CUP:cup-diagonal:induct",
+      "step_text_hash": "06d5c762026dad3eb42962b5260fb10aadd12a584b21c305f89295db8bb884c5",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-CONE→CUP-DIAGONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 P₀=0，在 Δⁿ 模型把已构造的低维链沿各面在两因子同时推送，得到 P∂eₙ。zₙ=G(eₙ)−P∂eₙ 满足 ∂zₙ=G∂eₙ−∂P∂eₙ=P∂²eₙ=0。正次数用 (v₀,v₀) 的仿射锥 h 填入 pₙ=h zₙ。对 σ 定义 Pσ=(σ×σ)_#pₙ，模型等式推送即为所求；后复合保持构造，且光滑单形的乘积与仿射预复合仍光滑。"
+    },
+    {
+      "relation_id": "mg:26d610f7-b9d8-5752-9d50-6fc88c0dd4a3",
+      "source_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "target_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0",
+      "strict_eligible": true,
+      "target_statement_hash": "fdfe10e5db9e83aa8de363f91e12ce2b68cb018da616c5aa2e6ea5cac732e0d1",
+      "source_version_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075@b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-external-integral",
+      "step_id": "CUP:cup-external-integral:degree",
+      "step_text_hash": "e86e1cfc46ba3376706f89e9cc6e8f4b72cb38a17587ad8bd470c1d2c18d5a91",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:shuffle"
+      ],
+      "review_id": "V199-CUP-DR-RING→CUP-EXTERNAL-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "先拉回到 Δ^r×Δ^s，得到两因子拉回形式按第一因子在前的外积。若 r+s=p+q 但 (r,s)≠(p,q)，一侧拉回次数超过该因子维数，整项为零。"
+    },
+    {
+      "relation_id": "mg:8be404ab-0ee8-58d7-8961-00d1c2508397",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0",
+      "strict_eligible": true,
+      "target_statement_hash": "fdfe10e5db9e83aa8de363f91e12ce2b68cb018da616c5aa2e6ea5cac732e0d1",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-external-integral",
+      "step_id": "CUP:cup-external-integral:degree",
+      "step_text_hash": "e86e1cfc46ba3376706f89e9cc6e8f4b72cb38a17587ad8bd470c1d2c18d5a91",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:shuffle"
+      ],
+      "review_id": "V199-CUP-DC-INTEGRATION→CUP-EXTERNAL-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "先拉回到 Δ^r×Δ^s，得到两因子拉回形式按第一因子在前的外积。若 r+s=p+q 但 (r,s)≠(p,q)，一侧拉回次数超过该因子维数，整项为零。"
+    },
+    {
+      "relation_id": "mg:23984684-3916-56d4-9c5d-eee3e1b3cc1a",
+      "source_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "target_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0",
+      "strict_eligible": true,
+      "target_statement_hash": "fdfe10e5db9e83aa8de363f91e12ce2b68cb018da616c5aa2e6ea5cac732e0d1",
+      "source_version_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b@bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-external-integral",
+      "step_id": "CUP:cup-external-integral:integral",
+      "step_text_hash": "6ca01565a1ef7930bfd3544e6be48c210e8420596c2f75120d628e552b0b1cc9",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:shuffle"
+      ],
+      "review_id": "V199-CUP-CUP-SHUFFLE→CUP-EXTERNAL-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "同次数时，阶梯剖分的逆序号把每个有序单形的积分纠正为乘积方向，边界低维且不影响顶形式积分。拉回的顶形式系数是只依赖各自因子坐标的两个函数的乘积。按乘积方向应用 Fubini 得两积分相乘，零维用点值。"
+    },
+    {
+      "relation_id": "mg:504e93d9-e07f-5518-9ab9-8d82f6a3a3ae",
+      "source_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075@b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:closed",
+      "step_text_hash": "9ca88f0c0ca1964185a7b03c1d30f2f78b55d6c3847252a24e09126bd657f628",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-DR-RING→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "外积的分次微分公式及闭性给 d(π₁*α∧π₂*β)=0，积分上链映射给 λ∂=0。沿几何对角拉回该形式就是 α∧β，逐单形故 λ(Δ_M)_#=I(α∧β)。"
+    },
+    {
+      "relation_id": "mg:8e9e4a72-075c-5bd1-b757-b873a538e8b3",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:closed",
+      "step_text_hash": "9ca88f0c0ca1964185a7b03c1d30f2f78b55d6c3847252a24e09126bd657f628",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-DC-INTEGRATION→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "外积的分次微分公式及闭性给 d(π₁*α∧π₂*β)=0，积分上链映射给 λ∂=0。沿几何对角拉回该形式就是 α∧β，逐单形故 λ(Δ_M)_#=I(α∧β)。"
+    },
+    {
+      "relation_id": "mg:3d622a23-41d8-5069-9f87-c2ff994ee041",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:closed",
+      "step_text_hash": "9ca88f0c0ca1964185a7b03c1d30f2f78b55d6c3847252a24e09126bd657f628",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-DC-NATURAL→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "外积的分次微分公式及闭性给 d(π₁*α∧π₂*β)=0，积分上链映射给 λ∂=0。沿几何对角拉回该形式就是 α∧β，逐单形故 λ(Δ_M)_#=I(α∧β)。"
+    },
+    {
+      "relation_id": "mg:cee7076c-1104-5266-9c5e-20f259603fde",
+      "source_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:4e4851f6-4d43-533e-9dcf-537efffa46d0@fdfe10e5db9e83aa8de363f91e12ce2b68cb018da616c5aa2e6ea5cac732e0d1",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:other",
+      "step_text_hash": "d9b20b3ab2e4015ae74c8c625c016f20842f864d4c1dd858ba4fc06a09c0ecb7",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-EXTERNAL-INTEGRAL→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ E 对 AW 的切分按外积分引理只留下 (p,q) 块，恰好等于 Iα∪Iβ。评价对角同伦，λ∂P=0，余项 λP∂=δ(λP)，λP 次数 p+q−1；总次数零时 P∂=0，等式严格成立。"
+    },
+    {
+      "relation_id": "mg:1222b843-0b4e-5846-873c-87ad04ea2fb3",
+      "source_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:257d249a-f100-5940-9c61-5fc0f0d7a42a@20942a2262027e2ce62e6d281ddb0028e575e285002675e37b7d6df28128dfb5",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:other",
+      "step_text_hash": "d9b20b3ab2e4015ae74c8c625c016f20842f864d4c1dd858ba4fc06a09c0ecb7",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-DIAGONAL→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ E 对 AW 的切分按外积分引理只留下 (p,q) 块，恰好等于 Iα∪Iβ。评价对角同伦，λ∂P=0，余项 λP∂=δ(λP)，λP 次数 p+q−1；总次数零时 P∂=0，等式严格成立。"
+    },
+    {
+      "relation_id": "mg:86cd289c-f38b-51fc-a0ae-9d26f7609ba9",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:other",
+      "step_text_hash": "d9b20b3ab2e4015ae74c8c625c016f20842f864d4c1dd858ba4fc06a09c0ecb7",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-AW→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ E 对 AW 的切分按外积分引理只留下 (p,q) 块，恰好等于 Iα∪Iβ。评价对角同伦，λ∂P=0，余项 λP∂=δ(λP)，λP 次数 p+q−1；总次数零时 P∂=0，等式严格成立。"
+    },
+    {
+      "relation_id": "mg:a6a4f83b-1505-5a23-a0cf-f67d44c1cfca",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "strict_eligible": true,
+      "target_statement_hash": "3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-multiplicative",
+      "step_id": "CUP:cup-multiplicative:class",
+      "step_text_hash": "2e4426e9adc729eed0ad586b7b0fae638736a7c06c1301cb3214e75b6b6626aa",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:models"
+      ],
+      "review_id": "V199-CUP-CUP-DESCENT→CUP-MULTIPLICATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭形式代表改变时，由积分的上链性质和杯积下降，诱导映射良定义并保乘法。I(1) 在每个点取 1，故保单位。公式中若 α 或 β 不闭，λ∂ 一般不为零，不能直接删去该项。"
+    },
+    {
+      "relation_id": "mg:713dd3fd-0f29-5fa2-978b-dbbff369cb95",
+      "source_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "target_id": "mg:0a70382b-7927-58c0-a73a-b7caf386b98c",
+      "strict_eligible": true,
+      "target_statement_hash": "d4d632193f076eadfe8276b02eb65fca61cdc4866508f704bf1dd113f3f136fa",
+      "source_version_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79@80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-finite-ring",
+      "step_id": "CUP:cup-finite-ring:finite",
+      "step_text_hash": "282d0960fa19de08dc4d90f34e9b0ddc24ccb18ac47df3e309d7831a5be7a7b9",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。",
+        "给定有限光滑良好覆盖，各非空有限交满足 DC-FINITE 的条件。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-DC-FINITE→CUP-FINITE-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "DC-FINITE 给 I* 在有限良好覆盖上的加法同构。I* 的乘法等式由对角同伦另证。包含 i 的限制 i* 严格保上链杯积，因为光滑子链闭于面限制；它在类上为加法同构使用 DC-SMOOTH-COHOMOLOGY 及其外部光滑近似。保积含幺双射的逆亦保积和单位。"
+    },
+    {
+      "relation_id": "mg:9db78271-af4a-52d9-8d2e-d7921ac80706",
+      "source_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "target_id": "mg:0a70382b-7927-58c0-a73a-b7caf386b98c",
+      "strict_eligible": true,
+      "target_statement_hash": "d4d632193f076eadfe8276b02eb65fca61cdc4866508f704bf1dd113f3f136fa",
+      "source_version_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6@3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-finite-ring",
+      "step_id": "CUP:cup-finite-ring:finite",
+      "step_text_hash": "282d0960fa19de08dc4d90f34e9b0ddc24ccb18ac47df3e309d7831a5be7a7b9",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。",
+        "给定有限光滑良好覆盖，各非空有限交满足 DC-FINITE 的条件。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-CUP-MULTIPLICATIVE→CUP-FINITE-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "DC-FINITE 给 I* 在有限良好覆盖上的加法同构。I* 的乘法等式由对角同伦另证。包含 i 的限制 i* 严格保上链杯积，因为光滑子链闭于面限制；它在类上为加法同构使用 DC-SMOOTH-COHOMOLOGY 及其外部光滑近似。保积含幺双射的逆亦保积和单位。"
+    },
+    {
+      "relation_id": "mg:7918906a-9027-5dbc-ae26-2d37bbb26357",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:0a70382b-7927-58c0-a73a-b7caf386b98c",
+      "strict_eligible": true,
+      "target_statement_hash": "d4d632193f076eadfe8276b02eb65fca61cdc4866508f704bf1dd113f3f136fa",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-finite-ring",
+      "step_id": "CUP:cup-finite-ring:finite",
+      "step_text_hash": "282d0960fa19de08dc4d90f34e9b0ddc24ccb18ac47df3e309d7831a5be7a7b9",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。",
+        "给定有限光滑良好覆盖，各非空有限交满足 DC-FINITE 的条件。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-DC-SMOOTH-COHOMOLOGY→CUP-FINITE-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "DC-FINITE 给 I* 在有限良好覆盖上的加法同构。I* 的乘法等式由对角同伦另证。包含 i 的限制 i* 严格保上链杯积，因为光滑子链闭于面限制；它在类上为加法同构使用 DC-SMOOTH-COHOMOLOGY 及其外部光滑近似。保积含幺双射的逆亦保积和单位。"
+    },
+    {
+      "relation_id": "mg:c54155f1-4b1c-5221-8e68-a0b983b025d9",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:0a70382b-7927-58c0-a73a-b7caf386b98c",
+      "strict_eligible": true,
+      "target_statement_hash": "d4d632193f076eadfe8276b02eb65fca61cdc4866508f704bf1dd113f3f136fa",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-finite-ring",
+      "step_id": "CUP:cup-finite-ring:naturality",
+      "step_text_hash": "2bed3bbfc8a24e31491bc9db6e65b3b31105f8273e28573dd3614f804ee5116e",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。",
+        "给定有限光滑良好覆盖，各非空有限交满足 DC-FINITE 的条件。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-DC-NATURAL→CUP-FINITE-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分自然性与 i 的自然性给 D 的自然性，不依赖选取自然的光滑近似逆。"
+    },
+    {
+      "relation_id": "mg:1b9f55ff-75e3-51d3-aaa1-61dd8360e8ab",
+      "source_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "target_id": "mg:f69e24ee-9f75-5948-bac5-2ade88b8404a",
+      "strict_eligible": true,
+      "target_statement_hash": "6cb6ac5d8e983d0063b52c1a9018ce641fb055097461a8c8c5adcf507b18ebad",
+      "source_version_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004@f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-general-ring",
+      "step_id": "CUP:cup-general-ring:transfer",
+      "step_text_hash": "1a8606e18e691131a8c32cc03431c2311efcdaf1428432facfb3cde9c7a80805",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-DC-GENERAL→CUP-GENERAL-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 DC-GENERAL 的自然线性双射 D。i* 严格限制杯积，并在类上可逆；CUP-MULTIPLICATIVE 给 I* 保乘法和单位，故 D 为环同构。这里没有用有限覆盖归纳直接通过无限覆盖；一般加法比较作为外部前提。"
+    },
+    {
+      "relation_id": "mg:cf6bda8c-bd26-5974-8653-47231f099001",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:f69e24ee-9f75-5948-bac5-2ade88b8404a",
+      "strict_eligible": true,
+      "target_statement_hash": "6cb6ac5d8e983d0063b52c1a9018ce641fb055097461a8c8c5adcf507b18ebad",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-general-ring",
+      "step_id": "CUP:cup-general-ring:transfer",
+      "step_text_hash": "1a8606e18e691131a8c32cc03431c2311efcdaf1428432facfb3cde9c7a80805",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-DC-SMOOTH-COHOMOLOGY→CUP-GENERAL-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 DC-GENERAL 的自然线性双射 D。i* 严格限制杯积，并在类上可逆；CUP-MULTIPLICATIVE 给 I* 保乘法和单位，故 D 为环同构。这里没有用有限覆盖归纳直接通过无限覆盖；一般加法比较作为外部前提。"
+    },
+    {
+      "relation_id": "mg:09c69600-88f7-5447-9d13-d995ad4ba755",
+      "source_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "target_id": "mg:f69e24ee-9f75-5948-bac5-2ade88b8404a",
+      "strict_eligible": true,
+      "target_statement_hash": "6cb6ac5d8e983d0063b52c1a9018ce641fb055097461a8c8c5adcf507b18ebad",
+      "source_version_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6@3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-general-ring",
+      "step_id": "CUP:cup-general-ring:transfer",
+      "step_text_hash": "1a8606e18e691131a8c32cc03431c2311efcdaf1428432facfb3cde9c7a80805",
+      "conditions": [
+        "有限维 Hausdorff、第二可数、无边界光滑流形；形式和上链取实系数；映射自然性针对光滑映射。"
+      ],
+      "evidence_refs": [
+        "cup:ring"
+      ],
+      "review_id": "V199-CUP-CUP-MULTIPLICATIVE→CUP-GENERAL-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 DC-GENERAL 的自然线性双射 D。i* 严格限制杯积，并在类上可逆；CUP-MULTIPLICATIVE 给 I* 保乘法和单位，故 D 为环同构。这里没有用有限覆盖归纳直接通过无限覆盖；一般加法比较作为外部前提。"
+    },
+    {
+      "relation_id": "mg:98dc44a7-a9fa-555c-9004-338c17d6125b",
+      "source_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400@47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-SPHERE→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:ef9ca62a-c409-5168-9f14-f659510f455d",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-FIELD-DUAL→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:5af9cb1f-d747-523a-a0e3-d063cc347310",
+      "source_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089@db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DR-CIRCLE→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:56ae9d15-18c7-5716-8f4e-5501f831b493",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-INTEGRATION→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:d53708e4-5fc1-575f-b5b9-29295cbafdd3",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-SMOOTH-COHOMOLOGY→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:4139abba-b16b-594e-8c83-438811705929",
+      "source_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "target_id": "mg:3be1e9ef-f94f-5e09-8a51-b087611b7387",
+      "strict_eligible": true,
+      "target_statement_hash": "ea627d2dd6ce7ed7bdfa9ae6e9981d3aa9a93544f5ab58f1e3e1ffd77639bc17",
+      "source_version_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19@fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-circle",
+      "step_id": "CUP:cup-circle:degree",
+      "step_text_hash": "8b01d520f6987380e024acc543d9666f4a5e2d693fdb3703d79e8077b5ae34a3",
+      "conditions": [
+        "系数 ℝ；S¹ 取标准光滑结构和正向参数。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-RING→CUP-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周 CW 有一顶点和一条环边，整数同调群在 0、1 次各为 ℤ，其余为零。实化后取实对偶得相同的上同调维数。归一化角形式积分在正向圆周为 1，经光滑限制同构给非零类。平方落入 H²=0，零次常值为单位。"
+    },
+    {
+      "relation_id": "mg:f1b2e0b0-f067-55f6-8524-28afacfec134",
+      "source_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc@113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:basis",
+      "step_text_hash": "76c83fcf7418f05cbb1adcedb5dd0b5d0ed336de49d179088fffbd4d5e72acc1",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-TORUS→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "CW 模型给实同调维数 1,2,1；实对偶给同样上同调维数。取 x,y 为模 1 坐标，dx,dy 是全局闭一形式，沿两坐标圆的积分矩阵为单位矩阵，故其积分比较类 u,v 为一阶基。角度写法是 dθ/(2π)、dφ/(2π)。"
+    },
+    {
+      "relation_id": "mg:cfaf7886-8afd-576e-8836-b59d8f35bcf5",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:basis",
+      "step_text_hash": "76c83fcf7418f05cbb1adcedb5dd0b5d0ed336de49d179088fffbd4d5e72acc1",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-FIELD-DUAL→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "CW 模型给实同调维数 1,2,1；实对偶给同样上同调维数。取 x,y 为模 1 坐标，dx,dy 是全局闭一形式，沿两坐标圆的积分矩阵为单位矩阵，故其积分比较类 u,v 为一阶基。角度写法是 dθ/(2π)、dφ/(2π)。"
+    },
+    {
+      "relation_id": "mg:9196abb3-208e-531e-9b90-7e695835f17c",
+      "source_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b@bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:basis",
+      "step_text_hash": "76c83fcf7418f05cbb1adcedb5dd0b5d0ed336de49d179088fffbd4d5e72acc1",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DR-TORUS→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "CW 模型给实同调维数 1,2,1；实对偶给同样上同调维数。取 x,y 为模 1 坐标，dx,dy 是全局闭一形式，沿两坐标圆的积分矩阵为单位矩阵，故其积分比较类 u,v 为一阶基。角度写法是 dθ/(2π)、dφ/(2π)。"
+    },
+    {
+      "relation_id": "mg:c39b85da-5785-500c-afdb-0e30673549d8",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:basis",
+      "step_text_hash": "76c83fcf7418f05cbb1adcedb5dd0b5d0ed336de49d179088fffbd4d5e72acc1",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-SMOOTH-COHOMOLOGY→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "CW 模型给实同调维数 1,2,1；实对偶给同样上同调维数。取 x,y 为模 1 坐标，dx,dy 是全局闭一形式，沿两坐标圆的积分矩阵为单位矩阵，故其积分比较类 u,v 为一阶基。角度写法是 dθ/(2π)、dφ/(2π)。"
+    },
+    {
+      "relation_id": "mg:0053fd78-fcaa-5abb-bd42-eb5524310b39",
+      "source_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b@bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:period",
+      "step_text_hash": "c6650e030c005cd5a5ae870b8998aae921e9db3c284fcf0a13eec7e957093486",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-SHUFFLE→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两个正向坐标圈 a,b 作 E(a⊗b)；它是循环，代表基本胞腔的正向生成元，因为其方形内部覆盖一次且保持方向。具体为三角形 (00,10,11) 减 (00,01,11)，同一仿射对角面抵消，边界的相对边在方形商中抵消。以 dx∧dy 积分，两项有向值为 1/2 与 −1/2，故总值 1。乘法比较使此值亦为 u∪v 在该循环的取值，故积非零。直接 AW 交叉核查：正三角的前边 dx、后边 dy 都取 1，负三角的前边 dx 取 0，因此杯积总值也为 1。"
+    },
+    {
+      "relation_id": "mg:91bc9afd-e990-5fbe-bf8c-9d3382a42ea7",
+      "source_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:e7920415-867a-564d-9c26-d94dcdd4b4b6@3509652bf8b3977fb13ff2cd02fa275d650cfe5995a7f5928c319f3d1dfc4aba",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:period",
+      "step_text_hash": "c6650e030c005cd5a5ae870b8998aae921e9db3c284fcf0a13eec7e957093486",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-MULTIPLICATIVE→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两个正向坐标圈 a,b 作 E(a⊗b)；它是循环，代表基本胞腔的正向生成元，因为其方形内部覆盖一次且保持方向。具体为三角形 (00,10,11) 减 (00,01,11)，同一仿射对角面抵消，边界的相对边在方形商中抵消。以 dx∧dy 积分，两项有向值为 1/2 与 −1/2，故总值 1。乘法比较使此值亦为 u∪v 在该循环的取值，故积非零。直接 AW 交叉核查：正三角的前边 dx、后边 dy 都取 1，负三角的前边 dx 取 0，因此杯积总值也为 1。"
+    },
+    {
+      "relation_id": "mg:18100ab1-9300-5cf2-abab-3bab3f4eaa4d",
+      "source_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "target_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "strict_eligible": true,
+      "target_statement_hash": "9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "source_version_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826@dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-torus",
+      "step_id": "CUP:cup-torus:signs",
+      "step_text_hash": "e2cd95e9576abf9889d214328a93ce172ac9fead38206ebb683bd40cb5470c85",
+      "conditions": [
+        "系数 ℝ；环面采用标准乘积方向。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-GRADED→CUP-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "交换一阶因子得到负号；实数中 2 可逆使各自平方为零。超过二次的积由次数为零。"
+    },
+    {
+      "relation_id": "mg:901adb9b-14d9-5add-9bc9-4978a25475ef",
+      "source_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "target_id": "mg:4713f8a2-f8f2-50c7-9a05-4956a3f10bb0",
+      "strict_eligible": true,
+      "target_statement_hash": "525ea29c136575a377db59222fed568fd472f61526cac053572296435b70feac",
+      "source_version_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400@47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-sphere",
+      "step_id": "CUP:cup-sphere:degree",
+      "step_text_hash": "7716caf8aa50896f4679f57b511936fe95cde065853d239905c2193c1ce582c1",
+      "conditions": [
+        "系数 ℝ；使用通常拓扑的 S²。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-SPHERE→CUP-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面的两胞腔模型与实对偶给仅 0、2 次各一维。单位由常值类给出，任取非零二次类，平方由次数相加而为零。"
+    },
+    {
+      "relation_id": "mg:aba2c3b4-0736-5d18-9c61-87679f860776",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:4713f8a2-f8f2-50c7-9a05-4956a3f10bb0",
+      "strict_eligible": true,
+      "target_statement_hash": "525ea29c136575a377db59222fed568fd472f61526cac053572296435b70feac",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-sphere",
+      "step_id": "CUP:cup-sphere:degree",
+      "step_text_hash": "7716caf8aa50896f4679f57b511936fe95cde065853d239905c2193c1ce582c1",
+      "conditions": [
+        "系数 ℝ；使用通常拓扑的 S²。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-FIELD-DUAL→CUP-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面的两胞腔模型与实对偶给仅 0、2 次各一维。单位由常值类给出，任取非零二次类，平方由次数相加而为零。"
+    },
+    {
+      "relation_id": "mg:924e77d4-04db-5870-8dc0-248ebd16a5cd",
+      "source_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "target_id": "mg:4713f8a2-f8f2-50c7-9a05-4956a3f10bb0",
+      "strict_eligible": true,
+      "target_statement_hash": "525ea29c136575a377db59222fed568fd472f61526cac053572296435b70feac",
+      "source_version_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19@fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-sphere",
+      "step_id": "CUP:cup-sphere:degree",
+      "step_text_hash": "7716caf8aa50896f4679f57b511936fe95cde065853d239905c2193c1ce582c1",
+      "conditions": [
+        "系数 ℝ；使用通常拓扑的 S²。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-RING→CUP-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面的两胞腔模型与实对偶给仅 0、2 次各一维。单位由常值类给出，任取非零二次类，平方由次数相加而为零。"
+    },
+    {
+      "relation_id": "mg:f1647c95-5ad2-5cc1-8186-25acda6a7a69",
+      "source_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "target_id": "mg:37b30d45-8f9f-5af3-8a48-6ab0b042cc8b",
+      "strict_eligible": true,
+      "target_statement_hash": "eb94acfeb47428d3b497cd5d5e425c058e0a87dd9f9945c471a640f1a0e621e8",
+      "source_version_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4@dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-bouquet",
+      "step_id": "CUP:cup-bouquet:degree",
+      "step_text_hash": "d01cf364fec51a2e18c2434d5b0a989586ed966dacb3e579edc3508d514b4ab5",
+      "conditions": [
+        "系数 ℝ；用通常的有限 CW 楔和。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-GRAPH→CUP-BOUQUET",
+      "verification_level": "written_use_checked",
+      "actual_use": "关联矩阵两列均为零，且无二胞腔，由图的胞腔计算和实对偶得所述加法群。一阶积都落入零的 H²，与环面的一阶积生成非零二次类不同。"
+    },
+    {
+      "relation_id": "mg:d7b1e266-4472-57a7-a75b-fc472a657cfe",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:37b30d45-8f9f-5af3-8a48-6ab0b042cc8b",
+      "strict_eligible": true,
+      "target_statement_hash": "eb94acfeb47428d3b497cd5d5e425c058e0a87dd9f9945c471a640f1a0e621e8",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-bouquet",
+      "step_id": "CUP:cup-bouquet:degree",
+      "step_text_hash": "d01cf364fec51a2e18c2434d5b0a989586ed966dacb3e579edc3508d514b4ab5",
+      "conditions": [
+        "系数 ℝ；用通常的有限 CW 楔和。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-FIELD-DUAL→CUP-BOUQUET",
+      "verification_level": "written_use_checked",
+      "actual_use": "关联矩阵两列均为零，且无二胞腔，由图的胞腔计算和实对偶得所述加法群。一阶积都落入零的 H²，与环面的一阶积生成非零二次类不同。"
+    },
+    {
+      "relation_id": "mg:3d8bb4b1-aab2-5dcf-b52b-34e75c53a70c",
+      "source_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19",
+      "target_id": "mg:37b30d45-8f9f-5af3-8a48-6ab0b042cc8b",
+      "strict_eligible": true,
+      "target_statement_hash": "eb94acfeb47428d3b497cd5d5e425c058e0a87dd9f9945c471a640f1a0e621e8",
+      "source_version_id": "mg:450303fd-fb79-51b9-a084-31a6f4f0fa19@fe436e8c9fc0de5333ca76fc943591d9435c5921d1e2fc862cf02ab4d761d53d",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-bouquet",
+      "step_id": "CUP:cup-bouquet:degree",
+      "step_text_hash": "d01cf364fec51a2e18c2434d5b0a989586ed966dacb3e579edc3508d514b4ab5",
+      "conditions": [
+        "系数 ℝ；用通常的有限 CW 楔和。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-RING→CUP-BOUQUET",
+      "verification_level": "written_use_checked",
+      "actual_use": "关联矩阵两列均为零，且无二胞腔，由图的胞腔计算和实对偶得所述加法群。一阶积都落入零的 H²，与环面的一阶积生成非零二次类不同。"
+    },
+    {
+      "relation_id": "mg:d1ec4976-b9ea-558f-849c-c652cc898207",
+      "source_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41@938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:torsion",
+      "step_text_hash": "005ab7893e890e04010e7cd6fb487002818888a337252321c4b94d8d4e89a1b6",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-RP2→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 由圆附着度数二的盘，整数 H₁=ℤ/2、H₂=0。用引用的整数上同调普遍系数定理（Hatcher Theorem 3.2），H²(−;ℤ)=Ext(ℤ/2,ℤ)=ℤ/2，后者由自由分解的乘二求余核；实系数时由实对偶 H²=0。同一普遍系数短正合列给模 2 各 0、1、2 次一维，更高次零。"
+    },
+    {
+      "relation_id": "mg:a647e12a-0826-588f-b09e-66dcb6e80cee",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:torsion",
+      "step_text_hash": "005ab7893e890e04010e7cd6fb487002818888a337252321c4b94d8d4e89a1b6",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-DC-FIELD-DUAL→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 由圆附着度数二的盘，整数 H₁=ℤ/2、H₂=0。用引用的整数上同调普遍系数定理（Hatcher Theorem 3.2），H²(−;ℤ)=Ext(ℤ/2,ℤ)=ℤ/2，后者由自由分解的乘二求余核；实系数时由实对偶 H²=0。同一普遍系数短正合列给模 2 各 0、1、2 次一维，更高次零。"
+    },
+    {
+      "relation_id": "mg:ba1c32f4-a40d-5772-8c24-bd5795373862",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:mod2",
+      "step_text_hash": "145a750800e000949e0c304818c0bc170d27ac6a4fee9bc4f2cf29060a83a323",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-AW→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆生成环路 a 的两次拼接在附着盘中可缩，故有奇异三角 σ，其边 01、12 为 a，边 02 为同基点的常值边 c。取常值二单形 κ，则 ∂(σ+κ)=0 模 2。为每个点选从基点到该点的路径，以起点路径、待测边、终点路径的逆组成闭路，取其 H₁ 中的模 2 值为 t 的上链。三角边界为零类且所选路径抵消，故 δt=0；t(a)=1、t(c)=0。由 AW，t² 在 σ+κ 上为 1+0=1，故 t² 非零。次数排除更高幂。"
+    },
+    {
+      "relation_id": "mg:a81616be-de46-5248-b74b-047b43c8a8e0",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:mod2",
+      "step_text_hash": "145a750800e000949e0c304818c0bc170d27ac6a4fee9bc4f2cf29060a83a323",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-DESCENT→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆生成环路 a 的两次拼接在附着盘中可缩，故有奇异三角 σ，其边 01、12 为 a，边 02 为同基点的常值边 c。取常值二单形 κ，则 ∂(σ+κ)=0 模 2。为每个点选从基点到该点的路径，以起点路径、待测边、终点路径的逆组成闭路，取其 H₁ 中的模 2 值为 t 的上链。三角边界为零类且所选路径抵消，故 δt=0；t(a)=1、t(c)=0。由 AW，t² 在 σ+κ 上为 1+0=1，故 t² 非零。次数排除更高幂。"
+    },
+    {
+      "relation_id": "mg:bc145eab-c2aa-5969-9eae-e245b8ad2e40",
+      "source_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564@aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:mod2",
+      "step_text_hash": "145a750800e000949e0c304818c0bc170d27ac6a4fee9bc4f2cf29060a83a323",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CELL-PATHCHAINS→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆生成环路 a 的两次拼接在附着盘中可缩，故有奇异三角 σ，其边 01、12 为 a，边 02 为同基点的常值边 c。取常值二单形 κ，则 ∂(σ+κ)=0 模 2。为每个点选从基点到该点的路径，以起点路径、待测边、终点路径的逆组成闭路，取其 H₁ 中的模 2 值为 t 的上链。三角边界为零类且所选路径抵消，故 δt=0；t(a)=1、t(c)=0。由 AW，t² 在 σ+κ 上为 1+0=1，故 t² 非零。次数排除更高幂。"
+    },
+    {
+      "relation_id": "mg:82f758f9-5930-5aca-b74c-72bee09fbf09",
+      "source_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826@dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "locator_kind": "proof_step",
+      "route_id": "CUP:cup-coefficients",
+      "step_id": "CUP:cup-coefficients:boundary",
+      "step_text_hash": "fcf8ba8710f2f99094f206010fc2d4d8b18b82f24af638097c04476f91571d10",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "evidence_refs": [
+        "cup:spaces"
+      ],
+      "review_id": "V199-CUP-CUP-GRADED→CUP-COEFFICIENTS",
+      "verification_level": "written_use_checked",
+      "actual_use": "分次交换只给 x²=−x²；整数中若目标群有二挠也不能消去 2。实系数比较不保留上述二挠或模 2 奇次平方。"
+    },
+    {
+      "relation_id": "mg:c1857119-9c7a-5053-9a51-a8f3da8e817e",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "strict_eligible": true,
+      "target_statement_hash": "5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "definition_clause",
+      "route_id": "CUP:definition:cup-aw",
+      "step_id": "CUP:definition:cup-aw:sh-complex",
+      "step_text_hash": "e1900d10d223a8834dfbf0cf19529b06fb30dc76a4ee3b9e6644c624948a57ae",
+      "conditions": [
+        "R 为含幺交换环，例如 ℤ、ℝ 或 𝔽₂；使用非归一化奇异链，退化单形保留。"
+      ],
+      "evidence_refs": [
+        "cup:cup"
+      ],
+      "review_id": "V199-CUP-SH-COMPLEX→CUP-AW",
+      "verification_level": "definition_checked",
+      "actual_use": "有序面限制及有限整数奇异链是 AW 公式的定义域和链基。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "decbda69760554ec64f84b32073d14f3cb82d7fbba14d51422627d5f8d95daa3",
+  "routes": {
+    "TG2210:DG-ATLAS": {
+      "target_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c",
+      "content_hash": "894934b162a4373b1924be8aff3a1d3d756a9d30c61eea427b50d3f17451ae58",
+      "steps": {
+        "TG2210:DG-ATLAS:chart-domain": {
+          "text": "[chart-domain] 原陈述中的「局部」限定坐标域 U。坐标图 (U,φ) 要求 U 在 M 中开，φ 在整个 U 上是一一对应且有连续逆的同胚，像 Ω 在坐标模型中开。无边界图用 ℝⁿ。带边界图用 Hⁿ={u∈ℝⁿ:u_n≥0} 的相对开集。两图 (U,φ)、(V,ψ) 的过渡映射 ψ∘φ⁻¹ 从 φ(U∩V) 到 ψ(U∩V)，两侧在各自模型中开，逆映射为 φ∘ψ⁻¹。相容要求这两个方向都光滑，空重叠自动相容。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TG2210:DG-ATLAS:local-smoothness": {
+          "text": "[local-smoothness] 在半空间坐标中，光滑指在各点附近可逐分量延拓为欧氏开邻域上的光滑映射。光滑性由逐点邻域检验。复合时在外映射所取点选定欧氏开延拓域，通过内映射延拓的连续性缩小其欧氏开定义域，使其像落在外映射延拓域中。两延拓的通常复合在原相对开邻域上等于所需复合，因此仍光滑。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 215
+        },
+        "TG2210:DG-ATLAS:reference-chart": {
+          "text": "[reference-chart] 设 A 为给定的光滑图册，A_max 为与 A 的每一图相容的全部图。A⊆A_max 已覆盖 M。任取 A_max 中 (U,φ)、(V,ψ) 与 p∈U∩V，用 A 覆盖 M 选 (W,θ)∈A 使 p∈W。在共同开邻域 U∩V∩W 上，ψ∘φ⁻¹=(ψ∘θ⁻¹)∘(θ∘φ⁻¹)。右侧两过渡相容，限制后可复合且光滑。交换 φ 与 ψ 同样得到逆过渡在 p 的像附近光滑。每个重叠点都可这样选 W，故正反过渡在整个重叠像上光滑，A_max 是图册。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 364
+        },
+        "TG2210:DG-ATLAS:maximal-atlas": {
+          "text": "[maximal-atlas] 任何包含 A 的光滑图册中的每一图都与 A 相容，所以该图册包含于 A_max。A_max 自身是包含 A 的光滑图册，因此它是按包含关系的最大者。任一包含 A 的极大光滑图册都等于它，故给定 A 确定唯一最大光滑图册。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 609
+        }
+      }
+    },
+    "TG2210:DG-TANGENT": {
+      "target_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "content_hash": "7fd4f3b410e40c8da25c9768faafa8e6d4d47f9648df88d9ffe2a5fb53c2f26a",
+      "steps": {
+        "TG2210:DG-TANGENT:germs": {
+          "text": "[germs] 取定义在 p 的开邻域上的光滑实值函数 f。若 f、g 在 p 的某一共同开邻域上一致，就令它们代表同一芽 [f]_p=[g]_p。传递性由两个一致邻域取交得到。加法、乘法和数乘在共同定义域上作，换代表时进一步在一致邻域取交，故这些运算和取值 [f]_p↦f(p) 都良定义，得到含幺实代数 C∞_p(M)。T_pM 是此代数上的实线性点导子空间，乘积公式用 p 处取值。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TG2210:DG-TANGENT:extension-independence": {
+          "text": "[extension-independence] 取 p 处光滑图 φ，令 u₀=φ(p)，xⁱ 为 φ 的坐标函数。内点取 u₀ 的欧氏开球，在其中令 F̂=f∘φ⁻¹。边界点用半空间 Hⁿ 的相对开坐标域，f∘φ⁻¹ 有 u₀ 的欧氏开邻域上的光滑延拓 F̂。若另取代表或延拓，在两延拓域内取 u₀ 的共同开球 B，使 B∩Hⁿ 落在它们一致的坐标邻域中。它们之差及偏导在 B∩{u_n>0} 为零，由连续性在 u₀ 的各偏导也为零。内点用同一论证的开集情形。由此 ∂ᵢF̂(u₀) 只依赖 [f]_p 和该图。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 196
+        },
+        "TG2210:DG-TANGENT:hadamard": {
+          "text": "[hadamard] 取以 u₀ 为心、落在 F̂ 定义域内的开球 B。对 u∈B，沿线段 u₀+t(u−u₀) 用微积分基本定理，得 F̂(u)=F̂(u₀)+Σᵢ(uᵢ−u₀ᵢ)hᵢ(u)，其中 hᵢ(u)=∫₀¹∂ᵢF̂(u₀+t(u−u₀))dt。积分参数在紧区间 [0,1]，被积函数的各阶 u 导数在此区间与局部紧球上连续，故可逐阶对 u 求导，hᵢ 光滑且 hᵢ(u₀)=∂ᵢF̂(u₀)。限制到坐标域并经 φ 拉回得到 [f]_p=f(p)·1+Σᵢ([xⁱ]_p−xⁱ(p)·1)[hᵢ∘φ]_p。这个分解在内点和边界都成立。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 456
+        },
+        "TG2210:DG-TANGENT:coordinate-basis": {
+          "text": "[coordinate-basis] 任取 v∈T_pM。由 v(1·1)=2v(1) 得 v(1)=0，故 v 消去常数。对 [hadamard] 的等式用 Leibniz，每个坐标差在 p 处取值 0，得到 v([f]_p)=Σᵢv([xⁱ]_p)∂ᵢF̂(u₀)。反过来令 Eᵢ([f]_p)=∂ᵢF̂(u₀)。[extension-independence] 使 Eᵢ 良定义。对和、积可取相应延拓的和、积，由欧氏求导的线性与乘积法则，Eᵢ 是点导子。Eᵢ([xʲ]_p)=δᵢʲ，因此 E₁,…,Eₙ 构成基，每个 ℝⁿ 列向量都给出唯一导子。零维时坐标域局部为一点，函数芽全为常数，切空间为零。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 730
+        },
+        "TG2210:DG-TANGENT:coordinate-change": {
+          "text": "[coordinate-change] 令 (W,ψ) 是同一光滑结构中另一张包含 p 的图，yʲ 为其坐标。对芽 [yʲ]_p 使用上式，记 a_φ=(v([xⁱ]_p))ᵢ、a_ψ=(v([yʲ]_p))ⱼ 为分量列向量，得 a_ψ=D(ψ∘φ⁻¹)(u₀)a_φ。交换两图也得到反向公式。由于任一列向量都对应一个导子，两次换图相消，故过渡 Jacobian 互逆。边界过渡的分量导数由上述延拓独立性定义。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1035
+        },
+        "TG2210:DG-TANGENT:boundary-velocity": {
+          "text": "[boundary-velocity] 若 p 位于边界，则 Eₙ 对法向坐标芽 [xⁿ]_p 取值 1。若双侧光滑曲线 γ:(−ε,ε)→M 经过 p，缩小参数区间后 s(t)=xⁿ(γ(t))≥0 且 s(0)=0。两侧可导给出 s′(0)=0，所以曲线通过 [f]_p↦(f∘γ)′(0) 给出的导子在 [xⁿ]_p 上取值 0。这个限制在半直线的既有反例 IM-BOUNDARY-VELOCITY 中出现。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1242
+        }
+      }
+    },
+    "TG2210:DG-DIFFERENTIAL": {
+      "target_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "content_hash": "0423d786ff527d0241280e7dc972e376d1af5f03ec5da435bb88b7ae424c94a1",
+      "steps": {
+        "TG2210:DG-DIFFERENTIAL:germ-pullback": {
+          "text": "[germ-pullback] 设 F:M→N 光滑，p∈M，q=F(p)。对 q 的开邻域 W 上的光滑函数 g，定义 F_p^*([g]_q)=[g∘F]_p，由 F 连续，代表定义在 p 的开邻域 F⁻¹(W) 上。若两代表在 q 的较小邻域 W₀ 上相等，则它们的复合在 F⁻¹(W₀) 上相等，故拉回良定义。边界处可在坐标中对 g 和 F 分别取局部欧氏延拓，缩小 F 的延拓域使其像落在 g 的延拓域内，两延拓复合就给出 g∘F 的光滑延拓。由逐点运算，F_p^* 保持实线性、乘积和单位，且 (g∘F)(p)=g(q)。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TG2210:DG-DIFFERENTIAL:linear-derivation": {
+          "text": "[linear-derivation] 对 v∈T_pM 令 w=dF_p(v)=v∘F_p^*。w 实线性，并且 w([g]_q[h]_q)=v(F_p^*[g]_q·F_p^*[h]_q)=g(q)w([h]_q)+h(q)w([g]_q)。因此 w 是 q 处点导子。对任意 [g]_q，(dF_p(av+bv′))([g]_q)=a(dF_pv)([g]_q)+b(dF_pv′)([g]_q)，故 dF_p:T_pM→T_qN 线性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 269
+        },
+        "TG2210:DG-DIFFERENTIAL:composition": {
+          "text": "[composition] 设 G:N→P 光滑。对 G(q) 处任意函数芽 [h]_{G(q)}，(dG_q(dF_pv))([h]_{G(q)})=v([(h∘G)∘F]_p)=v([h∘(G∘F)]_p)=(d(G∘F)_p v)([h]_{G(q)})，其中代表均可限制到复合有定义的邻域。两导子在所有芽上一致，故 d(G∘F)_p=dG_q∘dF_p。恒等映射拉回每个芽为其自身，故 d(id_M)_p=id_{T_pM}。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 493
+        },
+        "TG2210:DG-DIFFERENTIAL:jacobian": {
+          "text": "[jacobian] 取 p、q 处坐标 φ、ψ，缩小源邻域使 F 的像在目标图内，令 u₀=φ(p)、z₀=ψ(q)，坐标映射 K=ψ∘F∘φ⁻¹。设 xⁱ、yʲ 分别为源、目标的坐标函数，v 的源坐标列向量为 a=(v([xⁱ]_p))ᵢ。用 DG-TANGENT 对 [yʲ∘F]_p 展开，(dF_p v)([yʲ]_q)=v([yʲ∘F]_p)=Σᵢaᵢ∂ᵢKʲ(u₀)。故目标列向量为 Ja，J=DK(u₀) 的行对应 yʲ，列对应 xⁱ。源在边界时，J 取 K 各分量的欧氏延拓导数，良定义性由半空间延拓独立性得到。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 712
+        },
+        "TG2210:DG-DIFFERENTIAL:chart-change": {
+          "text": "[chart-change] 同时改用源图 φ̃ 与目标图 ψ̃。设 A=D(φ̃∘φ⁻¹)(u₀)，B=D(ψ̃∘ψ⁻¹)(z₀)。源向量列变为 Aa，目标向量列变为 BJa。新矩阵 J̃ 对每个 a 满足 J̃Aa=BJa。图过渡的 Jacobian 可逆，故 J̃=BJA⁻¹。内在映射由芽拉回定义，矩阵按两端坐标基变化。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 979
+        },
+        "TG2210:DG-DIFFERENTIAL:boundary-maps": {
+          "text": "[boundary-maps] 上述构造允许 M、N 各自带边界。源为内点时在欧氏开坐标邻域求导，源为边界点时用半空间延拓。若源点为内点且目标点在边界，目标法向坐标分量 Kᵐ≥0 且 Kᵐ(u₀)=0，在开域有局部极小，故 Jacobian 中该分量对应的行全为零。源点也在边界时，该分量只在半空间侧非负，例如 F:[0,∞)→[0,∞) 取 F(t)=2t 时 dF₀ 的矩阵为 (2)。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1145
+        },
+        "TG2210:DG-DIFFERENTIAL:scalar-target": {
+          "text": "[scalar-target] 对光滑 f:M→ℝ，用实直线的恒等坐标 t 把 T_{f(p)}ℝ 与 ℝ 识别，方法是 w↦w([t]_{f(p)})。切映射与此识别复合得线性泛函 df_p(v)=v([f]_p)，所以 df_p∈T_p^*M。在源坐标中，若 dxⁱ|_p 是 Eᵢ 的对偶基，则 df_p=Σᵢ∂ᵢ(f∘φ⁻¹)(u₀) dxⁱ|_p，边界按同一延拓约定求偏导。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1342
+        }
+      }
+    },
+    "TG2210:definition:DG-DIFFERENTIAL": {
+      "target_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "content_hash": "47606fc92e3988774e7ade2f47cf13fd8e9a38f4708982fe3a453c11b5ae6ba5",
+      "steps": {
+        "TG2210:definition:DG-DIFFERENTIAL:germ-pushforward": {
+          "text": "dF_p(v)(g)=v(g∘F)，是T_pM→T_F(p)N线性映射",
+          "path": [
+            "statement"
+          ],
+          "offset": 8
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:133d6d02-24fc-54aa-a053-70242faf8711",
+      "source_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "target_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "strict_eligible": true,
+      "target_statement_hash": "2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "source_version_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f@0878bfaf209de648fe79405001e5721bfc90cbc6cdcd1b39c65fd6fc2db9d1f7",
+      "locator_kind": "definition_clause",
+      "route_id": "TG2210:definition:DG-DIFFERENTIAL",
+      "step_id": "TG2210:definition:DG-DIFFERENTIAL:germ-pushforward",
+      "step_text_hash": "8dbeb82e60cad228e71030c354fa88ed210b38c5ad67bdb68439c2bad2e60a2f",
+      "conditions": [
+        "同一光滑结构；内在映射与矩阵表示不同"
+      ],
+      "evidence_refs": [
+        "tg2210:lee-ch3"
+      ],
+      "review_id": "TG2210:relation:mg:133d6d02-24fc-54aa-a053-70242faf8711",
+      "verification_level": "definition_checked",
+      "actual_use": "dF_p(v)(g)=v(g∘F)，是T_pM→T_F(p)N线性映射",
+      "target_application_scope": [
+        "M、N、P 分别固定其有限维实 C∞ 结构，允许有边界。映射光滑，复合时中间空间取同一个光滑结构。",
+        "内点源在欧氏开域求导。边界源的坐标映射逐分量作欧氏开邻域延拓。目标半空间的值域约束施加在原坐标映射上。",
+        "针对标量目标使用 ℝ 的标准坐标把目标切空间与 ℝ 识别。"
+      ],
+      "source_material": {
+        "alias": "DG-TANGENT",
+        "statement": "T_pM由光滑函数芽代数C∞_p(M)到ℝ的线性导子v组成，满足v(fg)=f(p)v(g)+g(p)v(f)。坐标中v=Σvⁱ∂/∂xⁱ|p，维数n；无需嵌入。边界点用光滑延拓函数芽同样有n维切空间。",
+        "hypotheses": [
+          "实光滑n流形；芽定义避免全局代表问题"
+        ],
+        "revision": 2,
+        "route_id": "TG2210:DG-TANGENT",
+        "step_id": "TG2210:DG-TANGENT:germs",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "7fd4f3b410e40c8da25c9768faafa8e6d4d47f9648df88d9ffe2a5fb53c2f26a"
+      }
+    }
+  ],
+  "legacy_proof_links": {}
+}

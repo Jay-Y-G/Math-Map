@@ -1,0 +1,5 @@
+# Migration-scoped engineering rules (new public candidate, not historical AGENTS)
+- V3.0.9 original authority SHA is fixed. Research and display layers are not authority. No mathematical expansion, data edit, final geography or new math version is authorized by this migration.
+- Exact candidate manifest and owner-approved commit are the only migration inputs. Preserve byte-for-byte original members; preserve historical main/tags, do not force push. No `git add .`. External approval and independent review are required before release; never treat self-test as independent approval.
+- Private source archives, private evidence, independent tools, user files and omitted historical members stay controlled. Do not commit secrets, internal logs, private manifests, or G10 seed as a whole. Do not run unapproved code with write permissions.
+- New migration code is separately identified. See RESTORE.md and the exact manifest for scoped core and exclusions. No license to redistribute all project content is implied by a public repository; third-party notices remain in every HTML bundle.

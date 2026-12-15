@@ -1,0 +1,1252 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "49a0989c44eb4ea88167fa21a09d34ddf8072bb3206e019288afc62899869b49",
+  "routes": {
+    "OL227:ODE-INTEGRAL": {
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "content_hash": "e2f5122005146b16a8b2adb2ff94486525ab3d42dcc2e00d3a34f13a3823bdf6",
+      "steps": {
+        "OL227:ODE-INTEGRAL:setup": {
+          "text": "[setup] 令 I 为实时间区间、t₀∈I，状态为 𝔽ⁿ（𝔽=ℝ 或 ℂ，n 有限），x:I→𝔽ⁿ 连续，(s,x(s)) 始终在 f 的连续定义域 D 内；D 未必需为开集。g(s)=f(s,x(s)) 连续：s→s₁ 时 (s,x(s))→(s₁,x(s₁))，由 f 在 D 的相对连续性得 g(s)→g(s₁)。对任一有限闭段 [a,b]⊂I，用 Heine–Borel 得紧，对 g 的各实分量用最值定理和 Heine–Cantor 得有界且一致连续；分割足够细时每段振幅小，Darboux 上下和差小（振幅上界乘 b−a），所以各分量 Riemann 可积。复坐标分别积分实部和虚部。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OL227:ODE-INTEGRAL:oriented": {
+          "text": "[oriented] 向量积分逐坐标定义，并依线性和区间可加实现向量等式。若 t=t₀ 取零；若 t<t₀，则 ∫ₜ₀ᵗg=−∫(t→t₀)g(s)ds。因此 ∫ₜ₀ᵗ⁺ʰg−∫ₜ₀ᵗg=∫ₜᵗ⁺ʰg 对两种增量符号和双方时序均有效。有限维的向量等式当且仅当各实坐标等式同时成立。对连续向量 g，在正向段取 Riemann 和的范数三角不等式并取极限，得 ‖∫g‖≤∫‖g‖；反向先取负，右边用无向线段的积分。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 302
+        },
+        "OL227:ODE-INTEGRAL:forward": {
+          "text": "[forward] 经典解在区间内满足 x′(s)=g(s)，且 x(t₀)=x₀；对区间含有的端点采用相对连续和朝内单侧导数。因为 g 连续，各实坐标导数有相应的连续值。在夹在 t₀ 与 t 之间的有限闭段按坐标应用 Newton–Leibniz：t≥t₀ 时 x(t)−x(t₀)=∫ₜ₀ᵗg；t<t₀ 时先得 x(t₀)−x(t)=∫(t→t₀)g(s)ds，再取负。代初值得积分方程，不需要积分无穷区间。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 509
+        },
+        "OL227:ODE-INTEGRAL:reverse": {
+          "text": "[reverse] 若连续 x 满足积分等式，由 [setup] 被积函数 g 连续。逐实坐标用变上限积分求导；基点 t₀ 不必在左端，因为换基点只差常数。对 h≠0 且 t+h∈I，差商与 g(t) 之差是 h⁻¹∫ₜᵗ⁺ʰ(g(s)−g(t))ds，其范数至多为连接 t、t+h 的闭段上 sup ‖g(s)−g(t)‖：h<0 时分母和反向积分的两个符号抵消。内点用双侧极限，纳入 I 的端点只取朝内的 h。故 x′=g，连续 g 给 C¹，且令 t=t₀ 得 x(t₀)=x₀。单点区间只规定初值，不谈不可定义的端点导数。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 717
+        }
+      }
+    },
+    "OL227:ODE-LINEAR": {
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "content_hash": "27ac58a993ec916e6e8ba3efa4d131d6d9f71e0343a5d563f2dd2ca913be05d7",
+      "steps": {
+        "OL227:ODE-LINEAR:lipschitz": {
+          "text": "[lipschitz] n=0 时只有空向量解，所述解空间维数为零；以下设 n≥1。实时间区间 I 含 t₀，A:I→𝔽ⁿˣⁿ、b:I→𝔽ⁿ 相对连续。取向量最大模范数 ‖v‖∞=maxᵢ|vᵢ| 和其从属矩阵范数（单位球上 sup ‖Av‖∞）。该矩阵范数等于最大行模和：上界由逐行三角不等式给出；对取到最大和的行 i，以 vⱼ=overline(aᵢⱼ)/|aᵢⱼ| 对准各非零项，零项取 0，达到这个上界（实数用符号）。因此 t↦‖A(t)‖、t↦‖b(t)‖ 连续。对任一含 t₀ 的有限紧闭段 J⊂I，由最值定理 M_J=max_J‖A(t)‖ 与 B_J=max_J‖b(t)‖ 都有限，且 ‖[A(t)x+b(t)]−[A(t)y+b(t)]‖≤M_J‖x−y‖。有限和积保证 f(t,x)=A(t)x+b(t) 联合连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OL227:ODE-LINEAR:operator": {
+          "text": "[operator] 令 R=max_{t∈J}|t−t₀|，C(J,𝔽ⁿ) 取一致范数 ‖u‖∞,J=max_J ‖u(t)‖∞。令 (Tu)(t)=x₀+∫ₜ₀ᵗ(A(s)u(s)+b(s))ds。连续被积函数逐分量可积，变上限连续，故 T 自映整个 C(J,𝔽ⁿ)，不必保闭状态球。令 (Ku)(t)=∫ₜ₀ᵗ A(s)u(s)ds 及 q(t)=x₀+∫ₜ₀ᵗ b(s)ds，则 T=q+K，K 线性。对连续向量 g，逐坐标 Riemann 和的三角不等式取极限得 ‖∫ₜ₀ᵗ g‖≤∫_{min(t,t₀)}^{max(t,t₀)}‖g(s)‖ds；若 t<t₀，是先由有向积分取负才使用这个非负上界。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 371
+        },
+        "OL227:ODE-LINEAR:limit": {
+          "text": "[limit] 取 u₀≡x₀，uₖ₊₁=Tuₖ。令 D=‖Tu₀−u₀‖∞,J≤R(M‖x₀‖+B_J)。因为 uₖ₊₁−uₖ=Tᵏu₁−Tᵏu₀，任意 m>n 有 ‖uₘ−uₙ‖∞,J≤D∑_{k=n}^{m−1}(MR)ᵏ/k!。MR=0 时尾部直接为零；一般地，标量级数从 k+1≥2MR 起相邻项比值≤1/2，尾项几何可和，所以上界趋零。J 非空紧 Hausdorff，有限坐标（复数按实虚部或复标量）一致范数版 C(J) 完备性给连续极限 u。由 k=1 界 ‖Tu−Tuₖ‖∞,J≤MR‖u−uₖ‖∞,J→0，故 u=Tu。这里不对迭代序列的导数取极限。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 931
+        },
+        "OL227:ODE-LINEAR:glue": {
+          "text": "[glue] 由 ODE-INTEGRAL，固定点 u 成为 J 上经典解（含端点的单侧意义），每个经典初值解也须是该算子固定点。两个固定点 u,v 对每 k 都有 ‖u−v‖∞,J≤(MR)ᵏ‖u−v‖∞,J/k!，令 k→∞ 得相等。任意两含 t₀ 的紧闭段在交段（至少含 t₀）具有相同初值，该唯一性使其相容；交退化至一点时都取 x₀。I 中每个 t 都在这样一段中，故拼出 I 上的解；每个内点可选一段包含其小邻域，纳入 I 的端点取朝内的段。任意其他 I 上的解限制到每段都相等。不存在位于 I 内部的有限爆破点：任何这类点都有包含它及初值的有限紧段及连续解。区间外的系数未给定，不能断言跨越奇异端点。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1217
+        },
+        "OL227:ODE-LINEAR:homogeneous": {
+          "text": "[homogeneous] 若 b=0，零函数满足方程；任意齐次解 u,v 与常标量 α,β∈𝔽 的组合满足 (αu+βv)′=A(t)(αu+βv)，故全区间齐次解集 S_h 是 𝔽 上的线性空间。任取 s∈I，求值 E_s(x)=x(s) 线性。每个初值都可延至 I，E_s 满射；若两解在 s 值相同，由刚证的唯一性它们在 I 相同，故 E_s 单射。它是线性同构。标准基在 E_s 下的原像生成 S_h（对任意 x 先展开 E_s x 再用单射），且线性无关（等式求值得零系数），故维数恰为 n，无需先有基本矩阵。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1751
+        }
+      }
+    },
+    "OL227:ODE-FUNDAMENTAL": {
+      "target_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "content_hash": "9d5761bcf3c27c6ce61a22ea95a185829d235187dd716491462f5b1f9a1b541f",
+      "steps": {
+        "OL227:ODE-FUNDAMENTAL:columns": {
+          "text": "[columns] 在连续齐次系统的整个实时间区间 I，给任意 s∈I 和标准基 e_j，由 ODE-LINEAR 取唯一全区间初值解 u_j(s)=e_j。令 Φ(t,s) 的第 j 列为 u_j(t)。逐列求导得 ∂ₜΦ(t,s)=A(t)Φ(t,s)，且 Φ(s,s)=I_n。复数情形求导的自变量仍为实数。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OL227:ODE-FUNDAMENTAL:invertible": {
+          "text": "[invertible] 若 Φ(t,s)v=0，列的线性组合 u(τ)=Φ(τ,s)v 是在 I 上的齐次解，且 u(t)=0。用 t 作初始时刻（纳入 I 的端点也可），由已经独立证明的全区间唯一性，u 与零解相同；代 τ=s 得 v=0。这给可逆：列线性无关，n 个独立列生成 n 维坐标空间（有限维基准则）。既不先假定可逆再证明唯一性，也不借用 Liouville。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 159
+        },
+        "OL227:ODE-FUNDAMENTAL:evolution": {
+          "text": "[evolution] 给 r,s∈I 和 v，函数 τ↦Φ(τ,s)Φ(s,r)v 与 τ↦Φ(τ,r)v 都是齐次解，在 τ=s 取同值。唯一性令二者对全部 τ=t∈I 相同，故 Φ(t,s)Φ(s,r)=Φ(t,r)（矩阵乘积实现线性映射复合）。取 r=t，以及将 t,s 互换，得到 Φ(t,s)⁻¹=Φ(s,t)。这实现了 CO-EVOLUTION 的线性全区间情形；不是所有非自治方程都允许任意三时刻，且 Φ 通常不能只写成 t−s 的函数。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 348
+        },
+        "OL227:ODE-FUNDAMENTAL:wronskian": {
+          "text": "[wronskian] 若 U 的 n 列是线性无关的齐次解，它们在任一时刻求值仍线性无关：设 U(t)v=0，零初值唯一性迫使列组合恒为零，再由解列无关得 v=0。U′=AU，W(t)=det U(t)≠0；也可直接从交替多线性验证非零：若 det U(t)=0，将标准基各向量展开成 U(t) 的列，再展开 det I，凡重复列项为零，剩余项是 det U 的带号倍数，矛盾。任一矩阵解 U(t)=Φ(t,s)U(s) 由逐列在 s 初值相同而得；初值矩阵可逆时正是基本矩阵。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 577
+        }
+      }
+    },
+    "OL227:ODE-VARIATION": {
+      "target_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "content_hash": "390865307fb0ec6ebf1b78da0b44b29e7a6f0a4de21c8ea6414653c463698cf4",
+      "steps": {
+        "OL227:ODE-VARIATION:frame": {
+          "text": "[frame] 设 U(t) 为同一连续 A 的齐次基本矩阵，由 ODE-FUNDAMENTAL 有 U′=AU 和 U(t) 处处可逆。为说明 U⁻¹ 连续：在任一 s∈I 令 H(t)=U(s)⁻¹(U(t)−U(s))。连续矩阵条目在从属最大行和范数下使 H→0。t 充分靠近 s 时 ‖H‖<1/2，从 ‖(I+H)v‖≥(1−‖H‖)‖v‖ 与 I+H 可逆得其逆的范数≤2。故 ‖U(t)⁻¹‖≤2‖U(s)⁻¹‖，并且 U(t)⁻¹−U(s)⁻¹=U(t)⁻¹(U(s)−U(t))U(s)⁻¹→0；范数乘积界由从属范数逐次作用在向量上直接得到。没有调用求逆矩阵的导数公式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OL227:ODE-VARIATION:integrate": {
+          "text": "[integrate] U⁻¹b 连续。令 c(t)=U(t₀)⁻¹x₀+∫ₜ₀ᵗ U(s)⁻¹b(s)ds，区间所含端点按朝内单侧；有向积分及变上限基本定理逐分量给 c′=U⁻¹b，t<t₀ 时积分反向。反向代入 x=Uc 得 x′=AUc+UU⁻¹b=Ax+b 且 x(t₀)=x₀。所以此构造给出真正初值解；由已经证明的 ODE-LINEAR 唯一性，它也是任意相同初值的解，不用预设任意 x 的 U⁻¹x 已可微。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 416
+        }
+      }
+    },
+    "OL227:ODE-BLOWUP": {
+      "target_id": "mg:0899dedb-9764-5cec-8f45-04de06d43582",
+      "content_hash": "7be6021348d7f622432a010f8f8a556cf2804a1db09453ed702864684d485857",
+      "steps": {
+        "OL227:ODE-BLOWUP:domain": {
+          "text": "[domain] 方程 x′=x² 的右端在实 (t,x) 平面光滑；|u²−v²|≤2M|u−v| 于 |u|,|v|≤M，故满足 PL 的局部状态 Lipschitz。x(t)=1/(1−t) 在 (−∞,1) 的导数为 1/(1−t)²，且 x(0)=1，所以是全该段的经典解。任一同初值解由 Picard–Lindelöf 在公共区间与它相同。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OL227:OL-TRIANGULAR": {
+      "target_id": "mg:17e76b95-9c7d-577a-95d5-96a84d1346fe",
+      "content_hash": "97df6a1f2f8bc445e074dc44aeb1ac86526bb9414c5e37377c51141c8b178023",
+      "steps": {
+        "OL227:OL-TRIANGULAR:variation": {
+          "text": "[variation] 从初值 (α,β)ᵀ 及 t₀=0 出发，Φ(s,0)⁻¹b(s)=(s−s²/2,1)ᵀ。用 ODE-VARIATION 先积分为 (t²/2−t³/6,t)ᵀ，再加初值乘 Φ(t,0) 得 x₂=β+t、x₁=α+(β+1)t²/2+t³/3。有向多项式积分同样适用于 t<0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 172
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:89c7a09e-286c-5148-9b21-410571216f3e",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:setup",
+      "step_text_hash": "5e9230c3f0c727858a39ae68eb4c1e5a22a8aa0b7e8819416e25e2d82987fa5b",
+      "conditions": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "OL227:relation:K-4AAE22F72C->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[setup] 令 I 为实时间区间、t₀∈I，状态为 𝔽ⁿ（𝔽=ℝ 或 ℂ，n 有限），x:I→𝔽ⁿ 连续，(s,x(s)) 始终在 f 的连续定义域 D 内；D 未必需为开集。g(s)=f(s,x(s)) 连续：s→s₁ 时 (s,x(s))→(s₁,x(s₁))，由 f 在 D 的相对连续性得 g(s)→g(s₁)。对任一有限闭段 [a,b]⊂I，用 Heine–Borel 得紧，对 g 的各实分量用最值定理和 Heine–Cantor 得有界且一致连续；分割足够细时每段振幅小，Darboux 上下和差小（振幅上界乘 b−a），所以各分量 Riemann 可积。复坐标分别积分实部和虚部。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-4AAE22F72C",
+        "statement": "ℝn中的子集K紧，当且仅当K闭且有界；ℂn按ℝ^{2n}识别有相同结论。",
+        "hypotheses": [
+          "有限维；欧氏拓扑；紧指任意开覆盖有有限子覆盖"
+        ],
+        "revision": 2,
+        "route_id": "CORE200:K-4AAE22F72C",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "5fe1bffeb1577154582b1137b388e41a86a3108eab2cb3c0a0e6a07827ca5eb0"
+      }
+    },
+    {
+      "relation_id": "mg:507ec83e-0270-5f58-ba06-2d421acd104f",
+      "source_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7@97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:setup",
+      "step_text_hash": "5e9230c3f0c727858a39ae68eb4c1e5a22a8aa0b7e8819416e25e2d82987fa5b",
+      "conditions": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "web:funlim",
+        "web:extreme"
+      ],
+      "review_id": "OL227:relation:K-869DC715EA->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[setup] 令 I 为实时间区间、t₀∈I，状态为 𝔽ⁿ（𝔽=ℝ 或 ℂ，n 有限），x:I→𝔽ⁿ 连续，(s,x(s)) 始终在 f 的连续定义域 D 内；D 未必需为开集。g(s)=f(s,x(s)) 连续：s→s₁ 时 (s,x(s))→(s₁,x(s₁))，由 f 在 D 的相对连续性得 g(s)→g(s₁)。对任一有限闭段 [a,b]⊂I，用 Heine–Borel 得紧，对 g 的各实分量用最值定理和 Heine–Cantor 得有界且一致连续；分割足够细时每段振幅小，Darboux 上下和差小（振幅上界乘 b−a），所以各分量 Riemann 可积。复坐标分别积分实部和虚部。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-869DC715EA",
+        "statement": "非空紧集上的连续实值函数有界，并取到最大值与最小值。",
+        "hypotheses": [
+          "非空紧K；f:K→ℝ连续"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-869DC715EA",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "0b7a5611407a56f95e8e33b0de0987884bc3828cc045de75439e438ce968b366"
+      }
+    },
+    {
+      "relation_id": "mg:6d349f05-d413-5f8b-91f6-340ecc7970b8",
+      "source_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425@efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:setup",
+      "step_text_hash": "5e9230c3f0c727858a39ae68eb4c1e5a22a8aa0b7e8819416e25e2d82987fa5b",
+      "conditions": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor"
+      ],
+      "review_id": "OL227:relation:K-67330057B4->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[setup] 令 I 为实时间区间、t₀∈I，状态为 𝔽ⁿ（𝔽=ℝ 或 ℂ，n 有限），x:I→𝔽ⁿ 连续，(s,x(s)) 始终在 f 的连续定义域 D 内；D 未必需为开集。g(s)=f(s,x(s)) 连续：s→s₁ 时 (s,x(s))→(s₁,x(s₁))，由 f 在 D 的相对连续性得 g(s)→g(s₁)。对任一有限闭段 [a,b]⊂I，用 Heine–Borel 得紧，对 g 的各实分量用最值定理和 Heine–Cantor 得有界且一致连续；分割足够细时每段振幅小，Darboux 上下和差小（振幅上界乘 b−a），所以各分量 Riemann 可积。复坐标分别积分实部和虚部。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-67330057B4",
+        "statement": "紧度量空间上的连续映射到度量空间必一致连续。",
+        "hypotheses": [
+          "源空间紧；连续性相对于给定度量"
+        ],
+        "revision": 3,
+        "route_id": "IC224:K-67330057B4",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "beadd3026920bb895defdd8219c492b2ec6dd6baaf6dc9674506d454b547b1c6"
+      }
+    },
+    {
+      "relation_id": "mg:32a59ce1-427a-5df5-af4b-91c3e7013127",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:setup",
+      "step_text_hash": "5e9230c3f0c727858a39ae68eb4c1e5a22a8aa0b7e8819416e25e2d82987fa5b",
+      "conditions": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "web:integral"
+      ],
+      "review_id": "OL227:relation:K-F7AEAD2245->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[setup] 令 I 为实时间区间、t₀∈I，状态为 𝔽ⁿ（𝔽=ℝ 或 ℂ，n 有限），x:I→𝔽ⁿ 连续，(s,x(s)) 始终在 f 的连续定义域 D 内；D 未必需为开集。g(s)=f(s,x(s)) 连续：s→s₁ 时 (s,x(s))→(s₁,x(s₁))，由 f 在 D 的相对连续性得 g(s)→g(s₁)。对任一有限闭段 [a,b]⊂I，用 Heine–Borel 得紧，对 g 的各实分量用最值定理和 Heine–Cantor 得有界且一致连续；分割足够细时每段振幅小，Darboux 上下和差小（振幅上界乘 b−a），所以各分量 Riemann 可积。复坐标分别积分实部和虚部。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-F7AEAD2245",
+        "statement": "有界函数Riemann可积当且仅当任意ε>0存在分割P使上下和之差小于ε。",
+        "hypotheses": [
+          "有限闭区间；有界实函数"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-F7AEAD2245",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "4a00942dbc9d9f4dbdfb0ea6b4753e19f82419cbcf93f6a1adf2cdeda1748d75"
+      }
+    },
+    {
+      "relation_id": "mg:c5358de5-5c82-5818-8b76-41a23c07bcaf",
+      "source_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93@1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:oriented",
+      "step_text_hash": "db0a18c00c56a024392034303f1d444adfc406904aa2231b3495619959354b58",
+      "conditions": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "web:integral",
+        "web:intprop"
+      ],
+      "review_id": "OL227:relation:K-0A7DE30C94->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[oriented] 向量积分逐坐标定义，并依线性和区间可加实现向量等式。若 t=t₀ 取零；若 t<t₀，则 ∫ₜ₀ᵗg=−∫(t→t₀)g(s)ds。因此 ∫ₜ₀ᵗ⁺ʰg−∫ₜ₀ᵗg=∫ₜᵗ⁺ʰg 对两种增量符号和双方时序均有效。有限维的向量等式当且仅当各实坐标等式同时成立。对连续向量 g，在正向段取 Riemann 和的范数三角不等式并取极限，得 ‖∫g‖≤∫‖g‖；反向先取负，右边用无向线段的积分。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-0A7DE30C94",
+        "statement": "Riemann积分具有线性、区间可加、保序与积分三角不等式，并可按反向积分约定扩展。",
+        "hypotheses": [
+          "所用函数在相应有限区间Riemann可积"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-0A7DE30C94",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "7835d6408f2e272102228fd27f9a618db6c4c14e46440669e7246f91c8b1ee09"
+      }
+    },
+    {
+      "relation_id": "mg:a661bfc6-cfc1-5ad4-8369-0f918a8eccf5",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:forward",
+      "step_text_hash": "133a951cbdd678e75cd4f972af916802d73b0be493c71a044ea63866013f83f4",
+      "conditions": [
+        "解图在D内；同一区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "ref:own"
+      ],
+      "review_id": "OL227:relation:K-DC647BF845->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[forward] 经典解在区间内满足 x′(s)=g(s)，且 x(t₀)=x₀；对区间含有的端点采用相对连续和朝内单侧导数。因为 g 连续，各实坐标导数有相应的连续值。在夹在 t₀ 与 t 之间的有限闭段按坐标应用 Newton–Leibniz：t≥t₀ 时 x(t)−x(t₀)=∫ₜ₀ᵗg；t<t₀ 时先得 x(t₀)−x(t)=∫(t→t₀)g(s)ds，再取负。代初值得积分方程，不需要积分无穷区间。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-DC647BF845",
+        "statement": "若F∈C¹([a,b])，则 ∫_a^b F′(x)dx=F(b)−F(a)。",
+        "hypotheses": [
+          "a<b有限；F在闭区间为C¹"
+        ],
+        "revision": 2,
+        "route_id": "ANALYSIS201:K-DC647BF845",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "a0dd228f78f716196911e0f9fd9ecd5be4315bb001ef3a24f101319794177f2f"
+      }
+    },
+    {
+      "relation_id": "mg:6b5ca10b-0e17-5586-8aee-257e48319a07",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "OL227:ODE-INTEGRAL",
+      "step_id": "OL227:ODE-INTEGRAL:reverse",
+      "step_text_hash": "84ca5122564a98108260d2954ecd4d06941824c08faf232781b4643b28f1b4d5",
+      "conditions": [
+        "解图在D内；同一区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc",
+        "ol227:teschl",
+        "ol227:lebl-ftc",
+        "web:integral",
+        "web:ftc"
+      ],
+      "review_id": "OL227:relation:K-0C54FB3B66->ODE-INTEGRAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[reverse] 若连续 x 满足积分等式，由 [setup] 被积函数 g 连续。逐实坐标用变上限积分求导；基点 t₀ 不必在左端，因为换基点只差常数。对 h≠0 且 t+h∈I，差商与 g(t) 之差是 h⁻¹∫ₜᵗ⁺ʰ(g(s)−g(t))ds，其范数至多为连接 t、t+h 的闭段上 sup ‖g(s)−g(t)‖：h<0 时分母和反向积分的两个符号抵消。内点用双侧极限，纳入 I 的端点只取朝内的 h。故 x′=g，连续 g 给 C¹，且令 t=t₀ 得 x(t₀)=x₀。单点区间只规定初值，不谈不可定义的端点导数。",
+      "target_application_scope": [
+        "实时间区间 I 与 t₀∈I；𝔽=ℝ 或 ℂ，有限维。",
+        "x:I→𝔽ⁿ 连续，解图始终在 f 的连续定义域；只在两时刻间的有限闭段积分。区间所含端点用朝内的一侧导数；不另设状态 Lipschitz。"
+      ],
+      "source_material": {
+        "alias": "K-0C54FB3B66",
+        "statement": "若f可积且在内点x连续，则F(x)=∫_a^x f满足F′(x)=f(x)。",
+        "hypotheses": [
+          "有限闭区间；内点连续"
+        ],
+        "revision": 3,
+        "route_id": "ANALYSIS201:K-0C54FB3B66",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "da5382d7c28c6dc629e6bb1cbc93b42ccfc99da23e4fbaf1eb459ec3c945c985"
+      }
+    },
+    {
+      "relation_id": "mg:4a192687-c63b-54a9-b8d5-f3c2b4034b13",
+      "source_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08@bb6ab5eb3066a1925ee1caa811c9e6f90bf54bbe0c859336c147de3ceae31049",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:lipschitz",
+      "step_text_hash": "a38fe171a60f8a4c96cccf7b209e94231106817474b54fbdefef984af9da9b12",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "ref:own"
+      ],
+      "review_id": "OL227:relation:K-8F60F0160C->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[lipschitz] n=0 时只有空向量解，所述解空间维数为零；以下设 n≥1。实时间区间 I 含 t₀，A:I→𝔽ⁿˣⁿ、b:I→𝔽ⁿ 相对连续。取向量最大模范数 ‖v‖∞=maxᵢ|vᵢ| 和其从属矩阵范数（单位球上 sup ‖Av‖∞）。该矩阵范数等于最大行模和：上界由逐行三角不等式给出；对取到最大和的行 i，以 vⱼ=overline(aᵢⱼ)/|aᵢⱼ| 对准各非零项，零项取 0，达到这个上界（实数用符号）。因此 t↦‖A(t)‖、t↦‖b(t)‖ 连续。对任一含 t₀ 的有限紧闭段 J⊂I，由最值定理 M_J=max_J‖A(t)‖ 与 B_J=max_J‖b(t)‖ 都有限，且 ‖[A(t)x+b(t)]−[A(t)y+b(t)]‖≤M_J‖x−y‖。有限和积保证 f(t,x)=A(t)x+b(t) 联合连续。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-8F60F0160C",
+        "statement": "线性 T:X→Y 有界指存在 C≥0 使 ‖Tx‖≤C‖x‖。算子范数 ‖T‖=sup_{‖x‖≤1}‖Tx‖；用闭单位球可兼容 X={0}。",
+        "hypotheses": [
+          "实／复赋范空间 X,Y"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:4708d230-4ac6-55ae-a1bf-2d60eb465d79",
+      "source_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7@97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:lipschitz",
+      "step_text_hash": "a38fe171a60f8a4c96cccf7b209e94231106817474b54fbdefef984af9da9b12",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "web:funlim",
+        "web:extreme"
+      ],
+      "review_id": "OL227:relation:K-869DC715EA->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[lipschitz] n=0 时只有空向量解，所述解空间维数为零；以下设 n≥1。实时间区间 I 含 t₀，A:I→𝔽ⁿˣⁿ、b:I→𝔽ⁿ 相对连续。取向量最大模范数 ‖v‖∞=maxᵢ|vᵢ| 和其从属矩阵范数（单位球上 sup ‖Av‖∞）。该矩阵范数等于最大行模和：上界由逐行三角不等式给出；对取到最大和的行 i，以 vⱼ=overline(aᵢⱼ)/|aᵢⱼ| 对准各非零项，零项取 0，达到这个上界（实数用符号）。因此 t↦‖A(t)‖、t↦‖b(t)‖ 连续。对任一含 t₀ 的有限紧闭段 J⊂I，由最值定理 M_J=max_J‖A(t)‖ 与 B_J=max_J‖b(t)‖ 都有限，且 ‖[A(t)x+b(t)]−[A(t)y+b(t)]‖≤M_J‖x−y‖。有限和积保证 f(t,x)=A(t)x+b(t) 联合连续。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-869DC715EA",
+        "statement": "非空紧集上的连续实值函数有界，并取到最大值与最小值。",
+        "hypotheses": [
+          "非空紧K；f:K→ℝ连续"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-869DC715EA",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "0b7a5611407a56f95e8e33b0de0987884bc3828cc045de75439e438ce968b366"
+      }
+    },
+    {
+      "relation_id": "mg:c5fbaf8d-b86d-599a-aaa1-ffdc364a5654",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:operator",
+      "step_text_hash": "08c5e73ea563612e6b26b3a3d918f40a2d9de4eb0182a71baebaac93de01da03",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "web:integral",
+        "web:ftc",
+        "analysis201:ftc"
+      ],
+      "review_id": "OL227:relation:K-0C54FB3B66->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[operator] 令 R=max_{t∈J}|t−t₀|，C(J,𝔽ⁿ) 取一致范数 ‖u‖∞,J=max_J ‖u(t)‖∞。令 (Tu)(t)=x₀+∫ₜ₀ᵗ(A(s)u(s)+b(s))ds。连续被积函数逐分量可积，变上限连续，故 T 自映整个 C(J,𝔽ⁿ)，不必保闭状态球。令 (Ku)(t)=∫ₜ₀ᵗ A(s)u(s)ds 及 q(t)=x₀+∫ₜ₀ᵗ b(s)ds，则 T=q+K，K 线性。对连续向量 g，逐坐标 Riemann 和的三角不等式取极限得 ‖∫ₜ₀ᵗ g‖≤∫_{min(t,t₀)}^{max(t,t₀)}‖g(s)‖ds；若 t<t₀，是先由有向积分取负才使用这个非负上界。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-0C54FB3B66",
+        "statement": "若f可积且在内点x连续，则F(x)=∫_a^x f满足F′(x)=f(x)。",
+        "hypotheses": [
+          "有限闭区间；内点连续"
+        ],
+        "revision": 3,
+        "route_id": "ANALYSIS201:K-0C54FB3B66",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "da5382d7c28c6dc629e6bb1cbc93b42ccfc99da23e4fbaf1eb459ec3c945c985"
+      }
+    },
+    {
+      "relation_id": "mg:2e74eea0-1581-58c3-997b-30002e8b38e4",
+      "source_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93@1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:operator",
+      "step_text_hash": "08c5e73ea563612e6b26b3a3d918f40a2d9de4eb0182a71baebaac93de01da03",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "web:integral",
+        "web:intprop"
+      ],
+      "review_id": "OL227:relation:K-0A7DE30C94->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[operator] 令 R=max_{t∈J}|t−t₀|，C(J,𝔽ⁿ) 取一致范数 ‖u‖∞,J=max_J ‖u(t)‖∞。令 (Tu)(t)=x₀+∫ₜ₀ᵗ(A(s)u(s)+b(s))ds。连续被积函数逐分量可积，变上限连续，故 T 自映整个 C(J,𝔽ⁿ)，不必保闭状态球。令 (Ku)(t)=∫ₜ₀ᵗ A(s)u(s)ds 及 q(t)=x₀+∫ₜ₀ᵗ b(s)ds，则 T=q+K，K 线性。对连续向量 g，逐坐标 Riemann 和的三角不等式取极限得 ‖∫ₜ₀ᵗ g‖≤∫_{min(t,t₀)}^{max(t,t₀)}‖g(s)‖ds；若 t<t₀，是先由有向积分取负才使用这个非负上界。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-0A7DE30C94",
+        "statement": "Riemann积分具有线性、区间可加、保序与积分三角不等式，并可按反向积分约定扩展。",
+        "hypotheses": [
+          "所用函数在相应有限区间Riemann可积"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-0A7DE30C94",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "7835d6408f2e272102228fd27f9a618db6c4c14e46440669e7246f91c8b1ee09"
+      }
+    },
+    {
+      "relation_id": "mg:50164a9b-f5cc-5a77-b081-d2c2fd7dfde4",
+      "source_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50@cd683c2fa8bab076c6857e189230b5f991e2a81f37b26d144c61980fd9a2531d",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:limit",
+      "step_text_hash": "db86ba033fb038958b7cbec3b1f31dff1250b943c48c4b5bf19857db8c039b2f",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "ref:lebl-metric"
+      ],
+      "review_id": "OL227:relation:K-CFD316AE65->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[limit] 取 u₀≡x₀，uₖ₊₁=Tuₖ。令 D=‖Tu₀−u₀‖∞,J≤R(M‖x₀‖+B_J)。因为 uₖ₊₁−uₖ=Tᵏu₁−Tᵏu₀，任意 m>n 有 ‖uₘ−uₙ‖∞,J≤D∑_{k=n}^{m−1}(MR)ᵏ/k!。MR=0 时尾部直接为零；一般地，标量级数从 k+1≥2MR 起相邻项比值≤1/2，尾项几何可和，所以上界趋零。J 非空紧 Hausdorff，有限坐标（复数按实虚部或复标量）一致范数版 C(J) 完备性给连续极限 u。由 k=1 界 ‖Tu−Tuₖ‖∞,J≤MR‖u−uₖ‖∞,J→0，故 u=Tu。这里不对迭代序列的导数取极限。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-CFD316AE65",
+        "statement": "非空紧 Hausdorff 空间 K 上，‖f‖∞=sup_K|f| 使 C(K,ℝ/ℂ) 成 Banach 空间。",
+        "hypotheses": [
+          "K 非空紧 Hausdorff；标量完备"
+        ],
+        "revision": 2,
+        "route_id": "BC223:K-CFD316AE65",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "ab32419cb5f98f2d67a180ce305555aefe1342c365cd694f0b7057c3899669c8"
+      }
+    },
+    {
+      "relation_id": "mg:d3ced59c-6486-5644-83cb-09af57e2c747",
+      "source_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694@cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:glue",
+      "step_text_hash": "56a59c0a8948482fec01ad932875cec94955fda3994eccf6af3971091bb22041",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl",
+        "analysis201:ftc",
+        "ol227:lebl-ftc"
+      ],
+      "review_id": "OL227:relation:ODE-INTEGRAL->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[glue] 由 ODE-INTEGRAL，固定点 u 成为 J 上经典解（含端点的单侧意义），每个经典初值解也须是该算子固定点。两个固定点 u,v 对每 k 都有 ‖u−v‖∞,J≤(MR)ᵏ‖u−v‖∞,J/k!，令 k→∞ 得相等。任意两含 t₀ 的紧闭段在交段（至少含 t₀）具有相同初值，该唯一性使其相容；交退化至一点时都取 x₀。I 中每个 t 都在这样一段中，故拼出 I 上的解；每个内点可选一段包含其小邻域，纳入 I 的端点取朝内的段。任意其他 I 上的解限制到每段都相等。不存在位于 I 内部的有限爆破点：任何这类点都有包含它及初值的有限紧段及连续解。区间外的系数未给定，不能断言跨越奇异端点。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "ODE-INTEGRAL",
+        "statement": "连续f下，连续x满足x(t)=x₀+∫_{t₀}^t f(s,x(s))ds，当且仅当x是对应经典初值解。",
+        "hypotheses": [
+          "解图在D内；同一区间"
+        ],
+        "revision": 3,
+        "route_id": "OL227:ODE-INTEGRAL",
+        "path": [
+          "proofs",
+          2,
+          "text"
+        ],
+        "route_text_sha256": "e2f5122005146b16a8b2adb2ff94486525ab3d42dcc2e00d3a34f13a3823bdf6"
+      }
+    },
+    {
+      "relation_id": "mg:645c2edf-12e9-5441-a10f-505dd4b9ce7e",
+      "source_id": "mg:efe2e687-0a7b-58cc-9705-85622c1c7cf7",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:efe2e687-0a7b-58cc-9705-85622c1c7cf7@6f9a00e56f6a1fd93224299637da365aa3882fe2d0fd42c69435c4f5fa9f9a28",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:homogeneous",
+      "step_text_hash": "f082eba7c35b69242668b59e9a8091914a35817c7607081b636dfeed5269df9f",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl"
+      ],
+      "review_id": "OL227:relation:K-EFE2E6870A->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[homogeneous] 若 b=0，零函数满足方程；任意齐次解 u,v 与常标量 α,β∈𝔽 的组合满足 (αu+βv)′=A(t)(αu+βv)，故全区间齐次解集 S_h 是 𝔽 上的线性空间。任取 s∈I，求值 E_s(x)=x(s) 线性。每个初值都可延至 I，E_s 满射；若两解在 s 值相同，由刚证的唯一性它们在 I 相同，故 E_s 单射。它是线性同构。标准基在 E_s 下的原像生成 S_h（对任意 x 先展开 E_s x 再用单射），且线性无关（等式求值得零系数），故维数恰为 n，无需先有基本矩阵。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-EFE2E6870A",
+        "statement": "双射线性映射称同构；逆映射也线性。有限维 V≅W 当且仅当维数相等。",
+        "hypotheses": [
+          "T:V→W 线性"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:d5604f74-40b2-525f-9499-c12ff1afe3e2",
+      "source_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be",
+      "target_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "strict_eligible": true,
+      "target_statement_hash": "837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "source_version_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be@ee9df0ee3e5bd62e468424c9997107b565ba3ec8697b6fde19afb58100e2601a",
+      "route_id": "OL227:ODE-LINEAR",
+      "step_id": "OL227:ODE-LINEAR:homogeneous",
+      "step_text_hash": "f082eba7c35b69242668b59e9a8091914a35817c7607081b636dfeed5269df9f",
+      "conditions": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:peano-baker",
+        "ol227:teschl"
+      ],
+      "review_id": "OL227:relation:K-DDBC387B80->ODE-LINEAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[homogeneous] 若 b=0，零函数满足方程；任意齐次解 u,v 与常标量 α,β∈𝔽 的组合满足 (αu+βv)′=A(t)(αu+βv)，故全区间齐次解集 S_h 是 𝔽 上的线性空间。任取 s∈I，求值 E_s(x)=x(s) 线性。每个初值都可延至 I，E_s 满射；若两解在 s 值相同，由刚证的唯一性它们在 I 相同，故 E_s 单射。它是线性同构。标准基在 E_s 下的原像生成 S_h（对任意 x 先展开 E_s x 再用单射），且线性无关（等式求值得零系数），故维数恰为 n，无需先有基本矩阵。",
+      "target_application_scope": [
+        "实时间区间 I 含初值时刻；有限维 ℝⁿ 或 ℂⁿ；A、b 在 I 上相对连续。",
+        "只对各有限紧子区间取系数界，各时间点向前或向后均可；I 所含端点以单侧解释。"
+      ],
+      "source_material": {
+        "alias": "K-DDBC387B80",
+        "statement": "基是既线性无关又生成 V 的向量族；若存在有限基则称有限维。基是按包含关系极大的无关族，也是极小生成族。",
+        "hypotheses": [
+          "V 为向量空间"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:28e5efd6-ceb9-5477-90ad-41f44d4c0095",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "strict_eligible": true,
+      "target_statement_hash": "2af7942d1d0ce87bc1abee38994610a563a9d564045f1ad6ee60377dfc852be8",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "route_id": "OL227:ODE-FUNDAMENTAL",
+      "step_id": "OL227:ODE-FUNDAMENTAL:columns",
+      "step_text_hash": "dc7e53db74229375a4276b2f8e58bf47d379fa56e102347f922966dd7b1f5fe2",
+      "conditions": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix",
+        "ol227:peano-baker"
+      ],
+      "review_id": "OL227:relation:ODE-LINEAR->ODE-FUNDAMENTAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[columns] 在连续齐次系统的整个实时间区间 I，给任意 s∈I 和标准基 e_j，由 ODE-LINEAR 取唯一全区间初值解 u_j(s)=e_j。令 Φ(t,s) 的第 j 列为 u_j(t)。逐列求导得 ∂ₜΦ(t,s)=A(t)Φ(t,s)，且 Φ(s,s)=I_n。复数情形求导的自变量仍为实数。",
+      "target_application_scope": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "source_material": {
+        "alias": "ODE-LINEAR",
+        "statement": "x′=A(t)x+b(t)，A,b在区间I连续，则任意初值在I唯一可解。齐次解为n维线性空间，非齐次全解为一个特解加齐次解。",
+        "hypotheses": [
+          "ℝⁿ或ℂⁿ；有限维；I内系数连续"
+        ],
+        "revision": 2,
+        "route_id": "OL227:ODE-LINEAR",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "27ac58a993ec916e6e8ba3efa4d131d6d9f71e0343a5d563f2dd2ca913be05d7"
+      }
+    },
+    {
+      "relation_id": "mg:052aaf5d-6de7-5d8f-8228-3f54c4255ddc",
+      "source_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be",
+      "target_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "strict_eligible": true,
+      "target_statement_hash": "2af7942d1d0ce87bc1abee38994610a563a9d564045f1ad6ee60377dfc852be8",
+      "source_version_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be@ee9df0ee3e5bd62e468424c9997107b565ba3ec8697b6fde19afb58100e2601a",
+      "route_id": "OL227:ODE-FUNDAMENTAL",
+      "step_id": "OL227:ODE-FUNDAMENTAL:invertible",
+      "step_text_hash": "2155d94ff59856ed5b49d7e25c3f8fa385639737a5d5beb1bb8827e674035f2f",
+      "conditions": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix"
+      ],
+      "review_id": "OL227:relation:K-DDBC387B80->ODE-FUNDAMENTAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[invertible] 若 Φ(t,s)v=0，列的线性组合 u(τ)=Φ(τ,s)v 是在 I 上的齐次解，且 u(t)=0。用 t 作初始时刻（纳入 I 的端点也可），由已经独立证明的全区间唯一性，u 与零解相同；代 τ=s 得 v=0。这给可逆：列线性无关，n 个独立列生成 n 维坐标空间（有限维基准则）。既不先假定可逆再证明唯一性，也不借用 Liouville。",
+      "target_application_scope": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "source_material": {
+        "alias": "K-DDBC387B80",
+        "statement": "基是既线性无关又生成 V 的向量族；若存在有限基则称有限维。基是按包含关系极大的无关族，也是极小生成族。",
+        "hypotheses": [
+          "V 为向量空间"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:55f3b055-dab1-5f23-a62e-401888882e45",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "strict_eligible": true,
+      "target_statement_hash": "2af7942d1d0ce87bc1abee38994610a563a9d564045f1ad6ee60377dfc852be8",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "OL227:ODE-FUNDAMENTAL",
+      "step_id": "OL227:ODE-FUNDAMENTAL:evolution",
+      "step_text_hash": "dfceba50f905cdbc8fa8b1160b9498d542ef819b9d8c207d2fb37de780040849",
+      "conditions": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix",
+        "core:matrix"
+      ],
+      "review_id": "OL227:relation:K-30C68A4AB5->ODE-FUNDAMENTAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[evolution] 给 r,s∈I 和 v，函数 τ↦Φ(τ,s)Φ(s,r)v 与 τ↦Φ(τ,r)v 都是齐次解，在 τ=s 取同值。唯一性令二者对全部 τ=t∈I 相同，故 Φ(t,s)Φ(s,r)=Φ(t,r)（矩阵乘积实现线性映射复合）。取 r=t，以及将 t,s 互换，得到 Φ(t,s)⁻¹=Φ(s,t)。这实现了 CO-EVOLUTION 的线性全区间情形；不是所有非自治方程都允许任意三时刻，且 Φ 通常不能只写成 t−s 的函数。",
+      "target_application_scope": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "source_material": {
+        "alias": "K-30C68A4AB5",
+        "statement": "[ST]_{D←B}=[S]_{D←C}[T]_{C←B}；(AB)_{ij}=Σ_k A_{ik}B_{kj}。",
+        "hypotheses": [
+          "T:V→W，S:W→Z，基配合一致"
+        ],
+        "revision": 2,
+        "route_id": "CORE200:K-30C68A4AB5",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "16572adc00a8bd036bad4460d166da286f9c0c69c797ee0fd6f5f1330433ce3a"
+      }
+    },
+    {
+      "relation_id": "mg:20ec4e11-4075-5356-8ef7-5705b9cc501e",
+      "source_id": "mg:1f77784e-ed12-58b2-880f-c381d8136ef3",
+      "target_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "strict_eligible": true,
+      "target_statement_hash": "2af7942d1d0ce87bc1abee38994610a563a9d564045f1ad6ee60377dfc852be8",
+      "source_version_id": "mg:1f77784e-ed12-58b2-880f-c381d8136ef3@fd84a64a075b423e99a02b5b80a46239c8a20276a8fe0acc61874917fbdcab6a",
+      "route_id": "OL227:ODE-FUNDAMENTAL",
+      "step_id": "OL227:ODE-FUNDAMENTAL:wronskian",
+      "step_text_hash": "3218a9f2160a6a65ed81b2d596675f5dea485bf777a9d8329a56b76235bbda8e",
+      "conditions": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix"
+      ],
+      "review_id": "OL227:relation:K-1F77784EED->ODE-FUNDAMENTAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "[wronskian] 若 U 的 n 列是线性无关的齐次解，它们在任一时刻求值仍线性无关：设 U(t)v=0，零初值唯一性迫使列组合恒为零，再由解列无关得 v=0。U′=AU，W(t)=det U(t)≠0；也可直接从交替多线性验证非零：若 det U(t)=0，将标准基各向量展开成 U(t) 的列，再展开 det I，凡重复列项为零，剩余项是 det U 的带号倍数，矛盾。任一矩阵解 U(t)=Φ(t,s)U(s) 由逐列在 s 初值相同而得；初值矩阵可逆时正是基本矩阵。",
+      "target_application_scope": [
+        "实时间、有限维 ℝ／ℂ，A 在 I 上连续；取任意基准时刻 s∈I。基本矩阵的列是独立齐次解；标量高阶版本须先化为连续系数首阶系统。"
+      ],
+      "source_material": {
+        "alias": "K-1F77784EED",
+        "statement": "det 是关于各列多线性且交替的函数，并满足 det I=1；交替指两列相同则为零。",
+        "hypotheses": [
+          "A∈F^{n×n}，n≥1"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:b437f836-9d3a-5214-baee-5b6301786b8b",
+      "source_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c",
+      "target_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "strict_eligible": true,
+      "target_statement_hash": "dcedf78d764cb9ee83f544c83c5fcae443e73004e98b9d1cb9676a85bdb7478c",
+      "source_version_id": "mg:d420ebbe-1239-5533-bda3-ace5736a7b0c@2af7942d1d0ce87bc1abee38994610a563a9d564045f1ad6ee60377dfc852be8",
+      "route_id": "OL227:ODE-VARIATION",
+      "step_id": "OL227:ODE-VARIATION:frame",
+      "step_text_hash": "7a8333f8f054262b4ad7ffe8baa97080b03cb61e09567c4efb3486575672aca7",
+      "conditions": [
+        "A,b连续；Φ处处可逆；I内"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix"
+      ],
+      "review_id": "OL227:relation:ODE-FUNDAMENTAL->ODE-VARIATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "[frame] 设 U(t) 为同一连续 A 的齐次基本矩阵，由 ODE-FUNDAMENTAL 有 U′=AU 和 U(t) 处处可逆。为说明 U⁻¹ 连续：在任一 s∈I 令 H(t)=U(s)⁻¹(U(t)−U(s))。连续矩阵条目在从属最大行和范数下使 H→0。t 充分靠近 s 时 ‖H‖<1/2，从 ‖(I+H)v‖≥(1−‖H‖)‖v‖ 与 I+H 可逆得其逆的范数≤2。故 ‖U(t)⁻¹‖≤2‖U(s)⁻¹‖，并且 U(t)⁻¹−U(s)⁻¹=U(t)⁻¹(U(s)−U(t))U(s)⁻¹→0；范数乘积界由从属范数逐次作用在向量上直接得到。没有调用求逆矩阵的导数公式。",
+      "target_application_scope": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "source_material": {
+        "alias": "ODE-FUNDAMENTAL",
+        "statement": "齐次系统x′=A(t)x的n个独立解作列组成Φ，Φ′=AΦ且detΦ在I非零；W(t)=detΦ(t)为Wronskian。标量n阶方程用解及其0至n−1阶导数构造对应矩阵。",
+        "hypotheses": [
+          "连续A；初值矩阵可逆；不能把任意n个解都称基本矩阵"
+        ],
+        "revision": 2,
+        "route_id": "OL227:ODE-FUNDAMENTAL",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "9d5761bcf3c27c6ce61a22ea95a185829d235187dd716491462f5b1f9a1b541f"
+      }
+    },
+    {
+      "relation_id": "mg:116430c8-562e-562f-90ee-1a15f2e3892c",
+      "source_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08",
+      "target_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "strict_eligible": true,
+      "target_statement_hash": "dcedf78d764cb9ee83f544c83c5fcae443e73004e98b9d1cb9676a85bdb7478c",
+      "source_version_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08@bb6ab5eb3066a1925ee1caa811c9e6f90bf54bbe0c859336c147de3ceae31049",
+      "route_id": "OL227:ODE-VARIATION",
+      "step_id": "OL227:ODE-VARIATION:frame",
+      "step_text_hash": "7a8333f8f054262b4ad7ffe8baa97080b03cb61e09567c4efb3486575672aca7",
+      "conditions": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix",
+        "ref:own"
+      ],
+      "review_id": "OL227:relation:K-8F60F0160C->ODE-VARIATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "[frame] 设 U(t) 为同一连续 A 的齐次基本矩阵，由 ODE-FUNDAMENTAL 有 U′=AU 和 U(t) 处处可逆。为说明 U⁻¹ 连续：在任一 s∈I 令 H(t)=U(s)⁻¹(U(t)−U(s))。连续矩阵条目在从属最大行和范数下使 H→0。t 充分靠近 s 时 ‖H‖<1/2，从 ‖(I+H)v‖≥(1−‖H‖)‖v‖ 与 I+H 可逆得其逆的范数≤2。故 ‖U(t)⁻¹‖≤2‖U(s)⁻¹‖，并且 U(t)⁻¹−U(s)⁻¹=U(t)⁻¹(U(s)−U(t))U(s)⁻¹→0；范数乘积界由从属范数逐次作用在向量上直接得到。没有调用求逆矩阵的导数公式。",
+      "target_application_scope": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "source_material": {
+        "alias": "K-8F60F0160C",
+        "statement": "线性 T:X→Y 有界指存在 C≥0 使 ‖Tx‖≤C‖x‖。算子范数 ‖T‖=sup_{‖x‖≤1}‖Tx‖；用闭单位球可兼容 X={0}。",
+        "hypotheses": [
+          "实／复赋范空间 X,Y"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:865a33af-eb42-5679-bfe7-782b86c4161a",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "strict_eligible": true,
+      "target_statement_hash": "dcedf78d764cb9ee83f544c83c5fcae443e73004e98b9d1cb9676a85bdb7478c",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "OL227:ODE-VARIATION",
+      "step_id": "OL227:ODE-VARIATION:integrate",
+      "step_text_hash": "0ebace63224638ea94705778f2c9b48e45c8fd0762eed7c6d738f005d4d0a2da",
+      "conditions": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix",
+        "web:integral",
+        "web:ftc",
+        "analysis201:ftc"
+      ],
+      "review_id": "OL227:relation:K-0C54FB3B66->ODE-VARIATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "[integrate] U⁻¹b 连续。令 c(t)=U(t₀)⁻¹x₀+∫ₜ₀ᵗ U(s)⁻¹b(s)ds，区间所含端点按朝内单侧；有向积分及变上限基本定理逐分量给 c′=U⁻¹b，t<t₀ 时积分反向。反向代入 x=Uc 得 x′=AUc+UU⁻¹b=Ax+b 且 x(t₀)=x₀。所以此构造给出真正初值解；由已经证明的 ODE-LINEAR 唯一性，它也是任意相同初值的解，不用预设任意 x 的 U⁻¹x 已可微。",
+      "target_application_scope": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "source_material": {
+        "alias": "K-0C54FB3B66",
+        "statement": "若f可积且在内点x连续，则F(x)=∫_a^x f满足F′(x)=f(x)。",
+        "hypotheses": [
+          "有限闭区间；内点连续"
+        ],
+        "revision": 3,
+        "route_id": "ANALYSIS201:K-0C54FB3B66",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "da5382d7c28c6dc629e6bb1cbc93b42ccfc99da23e4fbaf1eb459ec3c945c985"
+      }
+    },
+    {
+      "relation_id": "mg:1d806f2d-e030-531a-b7e4-6b661c360638",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "strict_eligible": true,
+      "target_statement_hash": "dcedf78d764cb9ee83f544c83c5fcae443e73004e98b9d1cb9676a85bdb7478c",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "route_id": "OL227:ODE-VARIATION",
+      "step_id": "OL227:ODE-VARIATION:integrate",
+      "step_text_hash": "0ebace63224638ea94705778f2c9b48e45c8fd0762eed7c6d738f005d4d0a2da",
+      "conditions": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl",
+        "ol227:mit-matrix",
+        "ol227:peano-baker"
+      ],
+      "review_id": "OL227:relation:ODE-LINEAR->ODE-VARIATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "[integrate] U⁻¹b 连续。令 c(t)=U(t₀)⁻¹x₀+∫ₜ₀ᵗ U(s)⁻¹b(s)ds，区间所含端点按朝内单侧；有向积分及变上限基本定理逐分量给 c′=U⁻¹b，t<t₀ 时积分反向。反向代入 x=Uc 得 x′=AUc+UU⁻¹b=Ax+b 且 x(t₀)=x₀。所以此构造给出真正初值解；由已经证明的 ODE-LINEAR 唯一性，它也是任意相同初值的解，不用预设任意 x 的 U⁻¹x 已可微。",
+      "target_application_scope": [
+        "有限维实／复线性系统、实时间；A、b 在相同区间 I 连续；U 为齐次基本矩阵，t₀∈I；积分有向。"
+      ],
+      "source_material": {
+        "alias": "ODE-LINEAR",
+        "statement": "x′=A(t)x+b(t)，A,b在区间I连续，则任意初值在I唯一可解。齐次解为n维线性空间，非齐次全解为一个特解加齐次解。",
+        "hypotheses": [
+          "ℝⁿ或ℂⁿ；有限维；I内系数连续"
+        ],
+        "revision": 2,
+        "route_id": "OL227:ODE-LINEAR",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "27ac58a993ec916e6e8ba3efa4d131d6d9f71e0343a5d563f2dd2ca913be05d7"
+      }
+    },
+    {
+      "relation_id": "mg:08d93505-d54d-56f7-95e7-d453df24ba53",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:0899dedb-9764-5cec-8f45-04de06d43582",
+      "strict_eligible": true,
+      "target_statement_hash": "5238721fff797406e553caf444feaeff8b4610881fe4f060ff7488523761fb35",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "OL227:ODE-BLOWUP",
+      "step_id": "OL227:ODE-BLOWUP:domain",
+      "step_text_hash": "b2fd326015ea7e2ec5e56fb63ad1b795925658a1f05324c6685ee5857d756442",
+      "conditions": [
+        "实标量；向量场在 ℝ×ℝ 光滑且局部 Lipschitz；最大定义区间须连通并含 0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ol227:teschl"
+      ],
+      "review_id": "OL227:relation:ODE-PL->ODE-BLOWUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "[domain] 方程 x′=x² 的右端在实 (t,x) 平面光滑；|u²−v²|≤2M|u−v| 于 |u|,|v|≤M，故满足 PL 的局部状态 Lipschitz。x(t)=1/(1−t) 在 (−∞,1) 的导数为 1/(1−t)²，且 x(0)=1，所以是全该段的经典解。任一同初值解由 Picard–Lindelöf 在公共区间与它相同。",
+      "target_application_scope": [
+        "实标量；向量场在 ℝ×ℝ 光滑且局部 Lipschitz；最大定义区间须连通并含 0。"
+      ],
+      "source_material": {
+        "alias": "ODE-PL",
+        "statement": "连续f且对状态局部一致Lipschitz时，每(t₀,x₀)∈D有局部经典初值解，任意两个经过该初值的解在共同区间一致；不推出全时间存在。",
+        "hypotheses": [
+          "有限维开D；局部时间一致Lipschitz"
+        ],
+        "revision": 2,
+        "route_id": "BC223:ODE-PL",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "30051c270a21c2e672abd9d9f7874c03bfc585c28b46351ae9541d6cfd2cf152"
+      }
+    },
+    {
+      "relation_id": "mg:b117120c-cf06-5e97-9a11-dd4303fb179e",
+      "source_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c",
+      "target_id": "mg:17e76b95-9c7d-577a-95d5-96a84d1346fe",
+      "strict_eligible": true,
+      "target_statement_hash": "5e5c2672b66c8a5e776074873c5fba1d471add55f67efec92a5f089e55df0e38",
+      "source_version_id": "mg:869cd6c0-7636-5250-9ba9-380a8f7f023c@dcedf78d764cb9ee83f544c83c5fcae443e73004e98b9d1cb9676a85bdb7478c",
+      "route_id": "OL227:OL-TRIANGULAR",
+      "step_id": "OL227:OL-TRIANGULAR:variation",
+      "step_text_hash": "456fc3dd8dbcf6d6fb0ef5a08071c78c8c8391146217ade0199ec97473b67a30",
+      "conditions": [
+        "实时间 t,s,r∈ℝ；二维实或复状态，t₀=0；A(t)=tE₁₂，b(t)=(t,1)ᵀ。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ol227:mit-matrix",
+        "v15ode:teschl",
+        "ol227:teschl"
+      ],
+      "review_id": "OL227:relation:ODE-VARIATION->OL-TRIANGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "[variation] 从初值 (α,β)ᵀ 及 t₀=0 出发，Φ(s,0)⁻¹b(s)=(s−s²/2,1)ᵀ。用 ODE-VARIATION 先积分为 (t²/2−t³/6,t)ᵀ，再加初值乘 Φ(t,0) 得 x₂=β+t、x₁=α+(β+1)t²/2+t³/3。有向多项式积分同样适用于 t<0。",
+      "target_application_scope": [
+        "实时间 t,s,r∈ℝ；二维实或复状态，t₀=0；A(t)=tE₁₂，b(t)=(t,1)ᵀ。"
+      ],
+      "source_material": {
+        "alias": "ODE-VARIATION",
+        "statement": "基本矩阵Φ下，非齐次解x(t)=Φ(t)[Φ(t₀)^−1x₀+∫_{t₀}^t Φ(s)^−1b(s)ds]。",
+        "hypotheses": [
+          "A,b连续；Φ处处可逆；I内"
+        ],
+        "revision": 2,
+        "route_id": "OL227:ODE-VARIATION",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "390865307fb0ec6ebf1b78da0b44b29e7a6f0a4de21c8ea6414653c463698cf4"
+      }
+    }
+  ],
+  "legacy_proof_links": {}
+}

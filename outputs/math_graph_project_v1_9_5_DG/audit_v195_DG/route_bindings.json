@@ -1,0 +1,2687 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "b78848b92e40263a2bcf350373fa4af2d44e5e18f5e4a3d6ebc1888ba00f8592",
+  "routes": {
+    "RG:rg-fields": {
+      "target_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "content_hash": "967681db23aff6f3422794f05c200a7016d35f5a50675eca8267584f6a31b6d9",
+      "steps": {
+        "RG:rg-fields:frame": {
+          "text": "[frame] DG-BUNDLES 给切丛截面与局部平凡化，DG-TANGENT 的坐标导子构成基。按点运算在此标架变成光滑函数的运算，因而仍是光滑截面。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-difference": {
+      "target_id": "mg:d0e78ec6-a4ab-54f2-b8b7-044ae0cd6187",
+      "content_hash": "3b99de5d63c178298e1aed683d462785f8dc5157647c5b1c46c009ca492ba2eb",
+      "steps": {
+        "RG:rg-difference:cancellation": {
+          "text": "[cancellation] 两联络第一槽均按函数线性，第二槽的 X(h)Y 相减为零。局部标架展开仅保留 X、Y 的点值与光滑系数，因此给出光滑张量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-coeff": {
+      "target_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "content_hash": "6cf86536c3a7e38449e4196aacf238f84bb3c2488767cdfa5dc671773546e5d8",
+      "steps": {
+        "RG:rg-coeff:components": {
+          "text": "[components] 写 X=Xⁱ∂ᵢ、Y=Yʲ∂ⱼ。第一槽提出 Xⁱ，第二槽的 Leibniz 法则对 Yʲ 求导，得到 Xⁱ∂ᵢYᵏ+XⁱYʲΓᵏᵢⱼ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-coeff:change": {
+          "text": "[change] 链式法则给 ∂/∂yᵃ=(∂xⁱ/∂yᵃ)∂ᵢ。代入上一式，导数作用于 (∂xᵏ/∂yᵇ)，得到 ∂²xᵏ/∂yᵃ∂yᵇ；再把输出的 ∂ₖ 写成 y 标架。该非齐次项不同于张量变换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 82
+        }
+      }
+    },
+    "RG:rg-torsion": {
+      "target_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "content_hash": "99f1bd6ee6a696962513264b167f395399304f8029eedde4dfd40ec8195819bb",
+      "steps": {
+        "RG:rg-torsion:tensor": {
+          "text": "[tensor] T 交错。展开 T(fX,Y)，用 [fX,Y]=f[X,Y]−Y(f)X 消去与 −∇_Y(fX) 相同的函数导数；由交错得另一槽线性。坐标基的括号为零，故坐标挠率分量是 Γᵏᵢⱼ−Γᵏⱼᵢ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-koszul": {
+      "target_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "content_hash": "9e99277ee0a9118b74786d08fcd582fd519967363d311d9c94b57ed4f34fdaae",
+      "steps": {
+        "RG:rg-koszul:expand": {
+          "text": "[expand] 度量相容展开前三项。得到 g(∇_X Y+∇_Y X,Z)+g(∇_X Z−∇_Z X,Y)+g(∇_Y Z−∇_Z Y,X)。用无挠条件三次，得 2g(∇_X Y,Z)−g([X,Y],Z)+g([X,Z],Y)+g([Y,Z],X)，移项并用 [Z,X]=−[X,Z]。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-koszul:unique": {
+          "text": "[unique] 若两候选都满足同一个恒等式，其差与所有 Z 内积为零；正定内积下只有零向量满足，逐点唯一。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 148
+        }
+      }
+    },
+    "RG:rg-levi": {
+      "target_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "content_hash": "880172920b0977eb0f795120727e75a90dbbc9c5f6936c0f0c1487947ade0a66",
+      "steps": {
+        "RG:rg-levi:linearity": {
+          "text": "[linearity] 代入 RG-KOSZUL 右端。第一槽乘 f 的导数项依次为 Y(f)g(Z,X)、−Z(f)g(X,Y)、Z(f)g(Y,X)、−Y(f)g(Z,X)，相消。第二槽的项为 X(f)g(Y,Z)、−Z(f)g(X,Y)、+Z(f)g(X,Y)、+X(f)g(Z,Y)，只剩 2X(f)g(Y,Z)。第三槽的项为 X(f)g(Y,Z)、Y(f)g(Z,X)、−Y(f)g(X,Z)、−X(f)g(Y,Z)，相消。各槽加法性由公式逐项相加。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-levi:construct": {
+          "text": "[construct] 第三槽的函数线性意味着在坐标标架上 K(X,Y,·)/2 的分量是光滑余切分量，定义全局一形式。正定度量的降指标是线性同构，其逆由光滑的逆矩阵给出。升指标得到光滑向量场；前一步的第一、二槽公式正好给联络规则。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 232
+        }
+      }
+    },
+    "RG:rg-lc-coeff": {
+      "target_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "content_hash": "38e07cfa103e4206f55c9b616f1544bcde05fdc7cd66326cdd50032c2cbd72db",
+      "steps": {
+        "RG:rg-lc-coeff:lower": {
+          "text": "[lower] 三个坐标基的 Lie 括号都为零。对 Levi–Civita 联络用 Koszul 恒等式，得到 2g_{kℓ}Γᵏᵢⱼ 等于括号内三个偏导；乘逆矩阵升指标。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-along": {
+      "target_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "content_hash": "f8e9dbc5dcf742ea60da1ae303eabbe2094231a759d4425aa6b314adcc37eb52",
+      "steps": {
+        "RG:rg-along:transform": {
+          "text": "[transform] 把 x 分量写作 Vˣᵏ=xᵏ_{,b}Vʸᵇ，求导得 xᵏ_{,b}dVʸᵇ/dt+xᵏ_{,ab}ẏᵃVʸᵇ，再加 Γᵏᵢⱼ xⁱ_{,a}xʲ_{,b}ẏᵃVʸᵇ。乘 ∂yᶜ/∂xᵏ，与 Christoffel 变换律合成 y 坐标公式；故结果服从向量变换。V=Y∘γ 时第一项以链式法则化为 ẋⁱ∂ᵢYᵏ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-parallel": {
+      "target_id": "mg:1043b5ff-8b2c-5d9f-a110-37f1e648daae",
+      "content_hash": "5283bf3fb1398cd42a1afdf64f601a0895d031057f36fda63fd8b67780361fb6",
+      "steps": {
+        "RG:rg-parallel:ode": {
+          "text": "[ode] 在每个坐标时间段，V′=−A(t)V，Aᵏⱼ=Γᵏᵢⱼ(γ)ẋⁱ 连续。区间线性 ODE 定理给该段唯一解。初始至任意所求参数之间的紧区间可有限分段，每段落于一个坐标域；沿曲线导数的坐标不变性和局部唯一性使拼接无歧义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-isometry": {
+      "target_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "content_hash": "ceca98d70aa7d805c9b91c6bccd3abcaf4a78ef04949b68853b9a8b27fd88bea",
+      "steps": {
+        "RG:rg-isometry:product": {
+          "text": "[product] 对 g_{jk}(γ)VʲWᵏ 逐项求导；把 ẋⁱ∂ᵢg_{jk} 换成度量相容的两项。整理得沿曲线乘积公式，平行时两项均为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-isometry:scope": {
+          "text": "[scope] Levi–Civita 已证相容；实线 Γ=1 的例子直接解 V′+V=0，说明一般联络没有此结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 76
+        }
+      }
+    },
+    "RG:rg-geodesic": {
+      "target_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "content_hash": "20a4370d86201f3eacc3ecce32aed5ec6317d740d216a2ef7a16c5494804461e",
+      "steps": {
+        "RG:rg-geodesic:equation": {
+          "text": "[equation] 在沿曲线协变导数公式取 V=γ̇，得二阶式；D_tγ̇ 是沿曲线向量，故零条件坐标无关。加变量 v=ẋ 即得一阶系统。不同图的速度按 Jacobian 变换，沿曲线导数变换律保证两系统描述同一 TM 向量场。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-geodesic:speed": {
+          "text": "[speed] γ̇ 自身平行，所以由相容时内积保持，g(γ̇,γ̇) 恒定。对非零速度 c，用新参数 s=ct（可加常数），新速率为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        }
+      }
+    },
+    "RG:rg-flow": {
+      "target_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e",
+      "content_hash": "edd235f90fa105e291a8b7ea3bf66aee11dc7141bf0d64d87a49d1f2189e105e",
+      "steps": {
+        "RG:rg-flow:box": {
+          "text": "[box] 取初值小闭球和含它的较大坐标闭球，F 与 DF 有界。Picard–Lindelöf 的小盒论证给统一存在时间；连续依赖给近初值解在同一时间窗的差为 O(‖h‖)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-flow:differentiate": {
+          "text": "[differentiate] 记 Δ=Φ(t,z+h)−Φ(t,z)，A(t)=DF(Φ(t,z))。Taylor 展开给 Δ′=AΔ+r，r=o(‖h‖) 在共同时间窗一致，因为 DF 在紧盒一致连续且 Δ=O(‖h‖)。令 J′=AJ、J(0)=I；由线性 ODE 解 J。差 Δ−Jh 初值 0，积分估计或连续依赖中的 Grönwall 估计得 sup‖Δ−Jh‖=o(‖h‖)，故初值导数为 J。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 90
+        }
+      }
+    },
+    "RG:rg-local": {
+      "target_id": "mg:5e6ecf84-d7ac-5010-bba8-81ceffa865e3",
+      "content_hash": "311e51d166be6b52707c3a478cf6bb3ae50bcb5353fdfbcb0737685819d76fab",
+      "steps": {
+        "RG:rg-local:flow": {
+          "text": "[flow] 测地线系统的右端由光滑 Γ、v 构成，因而在局部坐标对状态局部 Lipschitz。局部光滑流定理给解并保证共同时间上的光滑依赖；取 TM 解的底空间投影，得到所求曲线。局部坐标一致性与唯一性使重叠处的曲线拼接。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-exp": {
+      "target_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "content_hash": "ba150e40232fbb16d89b14701bdb18466c7e49b496a5b8805f81e8f1f6f48637",
+      "steps": {
+        "RG:rg-exp:time-one": {
+          "text": "[time-one] 在初始状态 (p,0) 附近取共同时间窗 (−δ,δ)，固定 0<τ<δ。若 v/τ 落在小初值邻域，令 t↦γₚ,ᵥ/τ(τt)，它在包含 [0,1] 的开区间有定义，由仿射换参是初速 v 的测地线。于是 expₚ(v)=γₚ,ᵥ/τ(τ) 光滑；初速零给常值曲线。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-exp:derivative": {
+          "text": "[derivative] 给定 w，仿射缩放及唯一性给小 s 时 expₚ(sw)=γₚ,ʷ(s)，对 s=0 求导得 w。流形微分的曲线解释识别 d(expₚ)₀；用无边界流形反函数定理得局部微分同胚。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 147
+        }
+      }
+    },
+    "RG:rg-normal": {
+      "target_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "content_hash": "acd3971ca5c8f88c0f94f0ed12639ed3cb3bf0ba810e3d548fdac8ce6e8409e3",
+      "steps": {
+        "RG:rg-normal:ray": {
+          "text": "[ray] 局部逆定义法坐标；指数缩放公式使径向测地线的坐标为 tw。测地线方程在零点给 Γᵏᵢⱼ(p)wⁱwʲ=0 对所有 w。无挠给 i,j 对称，由极化所有系数为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-normal:metric": {
+          "text": "[metric] d(expₚ)₀ 是恒等，故坐标基在中心为选定正交标准基；度量相容的坐标式使一阶导数为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 88
+        }
+      }
+    },
+    "RG:rg-curvature": {
+      "target_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "content_hash": "402d91bfe18d1f7a0a69e5543d9b056e884323a2829f079c163a7bb3a12131bc",
+      "steps": {
+        "RG:rg-curvature:first": {
+          "text": "[first] 交换 X,Y 各项变号。代入 fX 时由第一槽线性，唯一来自第二项的额外项为 −Y(f)∇_X Z；[fX,Y]=f[X,Y]−Y(f)X 使第三项恰给相反项。因此第一槽线性，再用交错得到第二槽线性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-curvature:third": {
+          "text": "[third] 代入 fZ；一阶交叉项 Y(f)∇_X Z 和 X(f)∇_Y Z 在两次导数之差中互消，二阶函数项 (XYf−YXf−[X,Y]f)Z 也为零。局部标架将三槽函数线性化为点值三线性、光滑的分量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 110
+        }
+      }
+    },
+    "RG:rg-r-coeff": {
+      "target_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "content_hash": "4a8685ae1582a78803e679a2d9f58d49305cfdfe617f64034e9bba0d83cd33c9",
+      "steps": {
+        "RG:rg-r-coeff:expand": {
+          "text": "[expand] 坐标基括号为零。将 ∇_{∂ⱼ}∂ₖ 写为 Γᵐⱼₖ∂ₘ，外层用 Leibniz 法则作用于系数及标架，再减去交换 i,j 的项，得所列式。曲率的定义不使用联络系数；本步骤只用于表示。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-bianchi": {
+      "target_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "content_hash": "fd5dc33dca896c3b6cd53bd5ea38f644fdcd1144e7ecac0cde777edd8efa8b0b",
+      "steps": {
+        "RG:rg-bianchi:cancel": {
+          "text": "[cancel] 由张量性只检查坐标基。对 (i,j,k) 循环求和：导数项 ∂ᵢ(Γ^ℓⱼₖ−Γ^ℓₖⱼ) 及其循环项均为零。乘积项组合为 (Γᵐⱼₖ−Γᵐₖⱼ)Γ^ℓᵢₘ 及其循环项，也因无挠为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-symmetry": {
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "content_hash": "754ceaaaa2c9230b7b004f55ffd1a023e1ba05e31b7073b8cd6ef419ec42bcc5",
+      "steps": {
+        "RG:rg-symmetry:skew": {
+          "text": "[skew] R 的前两槽交错给 Q 的前一对交错。对 g(Z,W) 展开 XY−YX−[X,Y]，用度量相容的乘积法则两次，混合内积项相消。算子对函数为零，剩下 g(R(X,Y)Z,W)+g(Z,R(X,Y)W)=0。前三槽循环用第一 Bianchi 并下降指标。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-symmetry:pairs": {
+          "text": "[pairs] 在任意点取法坐标，Γ 和 ∂g 为零。写 g_{ab,cd}=∂c∂d g_{ab}。对 Levi–Civita 系数公式求导，曲率坐标式在此点给 2Q_{ijkl}=g_{jl,ik}−g_{jk,il}−g_{il,jk}+g_{ik,jl}。由 g 对称与混合偏导可交换，(i,j) 与 (k,l) 互换不改变表达式。张量性保证这对任意基成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 135
+        }
+      }
+    },
+    "RG:rg-section": {
+      "target_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936",
+      "content_hash": "e64c06ecdcda4abd59d20e88f9c69e6f6101336bc5baaa63fd452b5dba087a82",
+      "steps": {
+        "RG:rg-section:basis": {
+          "text": "[basis] 在平面内换基 B∈GL₂，Gram 矩阵由 G 变 BᵀGB，行列式乘 (det B)²。Q 在前后两对都交错且多线性，分子 Q(u,v,v,u) 也乘 (det B)²。Gram 矩阵正定给分母正值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:rg-ricci": {
+      "target_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "content_hash": "3d99d334b3bf9b1bf4b93ee589e7fb57185228c3f3f316facee438b2e2c59d1e",
+      "steps": {
+        "RG:rg-ricci:trace": {
+          "text": "[trace] R 的张量性使 X↦R(X,Y)Z 为端同态。其迹在正交标准基为所列内积之和，在坐标基直接为 ∑ᵢRⁱₖᵢⱼ；基变换保持迹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-ricci:symmetric": {
+          "text": "[symmetric] 对第一 Bianchi 的三项 R(eᵢ,Y)Z+R(Y,Z)eᵢ+R(Z,eᵢ)Y 与 eᵢ 配对。后一对交错使中间项为零，前一对交错使第三项等于 −g(R(eᵢ,Z)Y,eᵢ)；求和得对称。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "RG:rg-euclid": {
+      "target_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "content_hash": "4ad411c16e94c2ad53c020971a2407d4665bb16a1ab5616516e384ec7a132c57",
+      "steps": {
+        "RG:rg-euclid:compute": {
+          "text": "[compute] 常系数度量的偏导都为零，代入 Levi–Civita 系数式得 Γ=0；曲率坐标式的导数及乘积都为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-euclid:line": {
+          "text": "[line] 测地线系统降为 x″=0；初始条件给 x=p+tv，代 t=1 得指数映射。此公式的全局定义来自本例显式解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 63
+        }
+      }
+    },
+    "RG:rg-polar": {
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "content_hash": "6981b8dc3e7b0ac113673aa176d933061ed1b76bff2c400e7b5910a763046f1c",
+      "steps": {
+        "RG:rg-polar:metric": {
+          "text": "[metric] 微分 x=r cosθ、y=r sinθ 后 dx²+dy²=dr²+r²dθ²。唯一非零度量偏导是 ∂r g_{θθ}=2r；代系数式给所列三个非零位置。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-polar:flat": {
+          "text": "[flat] R^r_{θrθ}=∂r(−r)−(1/r)(−r)=−1+1=0。全部分量为零也由直角坐标 R=0 和张量变换律推出。极坐标系数非零来自变换的二阶项，r=0 不在图内。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 89
+        }
+      }
+    },
+    "RG:rg-sphere": {
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "content_hash": "1511dbf3d5f751d5822140ab4bcfe8de2003a19f218f635f62c796f7f7c27a02",
+      "steps": {
+        "RG:rg-sphere:metric": {
+          "text": "[metric] 参数化 a(sinθ cosφ,sinθ sinφ,cosθ)，两偏导正交、平方范数分别 a² 与 a²sin²θ。代 Levi–Civita 公式，∂θg_{φφ}=2a²sinθ cosθ，得列出的非零系数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-sphere:positive": {
+          "text": "[positive] R^θ_{φθφ}=∂θ(−sinθ cosθ)−cotθ(−sinθ cosθ)=sin²θ。分子 g(R(∂θ,∂φ)∂φ,∂θ)=a²sin²θ，Gram 行列式 a⁴sin²θ，故 K=a⁻²。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        },
+        "RG:rg-sphere:trace": {
+          "text": "[trace] 在正交标准基 e₁,e₂，Ric(eᵢ,eᵢ) 由另一基向量提供唯一非零项 K，交错使 Ric(e₁,e₂)=0。于是 Ric=Kg，取度量迹得 Scal=2K。球面坐标计算在去极点域成立，球面张量平滑且该域稠密，等式延至极点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 231
+        }
+      }
+    },
+    "RG:rg-great-circle": {
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "content_hash": "d7d9f8203007df7b18e4de485ccb1d73282286115e8348847d5f5cc1da78786c",
+      "steps": {
+        "RG:rg-great-circle:projection": {
+          "text": "[projection] 将环境方向导数 D_XY 正交投影到切空间得到联络，乘积法则来自普通导数。沿嵌入坐标基 D_i∂ⱼ=D_j∂ᵢ（参数化混合偏导相等），故无挠。切向内积的乘积法则中法分量与切向量正交，故相容。由 Levi–Civita 唯一性这就是所求联络。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RG:rg-great-circle:circle": {
+          "text": "[circle] γ″ 是法向，切向投影为零。投影公式沿曲线仍成立：写 V=Vʲ∂ⱼ，导数的标架项投影为相应 Γ 项，故 D_tγ̇=0。若角度差在 (π,2π)，反向短弧长度 a(2π−差) 小于 a·差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 135
+        }
+      }
+    },
+    "RG:definition:rg-connection": {
+      "target_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "content_hash": "fa3ec777b34263609188304be70ab123dc154dbf31ea864c99bb3a76bd1f1064",
+      "steps": {
+        "RG:definition:rg-connection:rg-fields": {
+          "text": "仿射联络是光滑向量场的 ℝ-双线性运算 (X,Y)↦∇_X Y，第一槽 C∞-线性，第二槽满足 Leibniz 规则",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:definition:rg-compat": {
+      "target_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "content_hash": "34a485ca6177b00ae562d5c6f280f974184a8e5c0404e136cc5c1f84a4e440b4",
+      "steps": {
+        "RG:definition:rg-compat:dg-metric": {
+          "text": "度量相容指 Xg(Y,Z)=g(∇_X Y,Z)+g(Y,∇_X Z)",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "RG:definition:rg-compat:rg-connection": {
+          "text": "度量相容指 Xg(Y,Z)=g(∇_X Y,Z)+g(Y,∇_X Z)",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "RG:definition:rg-scalar": {
+      "target_id": "mg:6c282c32-e3da-5c6c-b046-987f6493e61e",
+      "content_hash": "a53f3bef967826826ebf715b85be12ad90be380f13482390b9c5fab1f2ff6e96",
+      "steps": {
+        "RG:definition:rg-scalar:rg-ricci": {
+          "text": "标量曲率是 Ric 的度量迹",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2b22da46-4af1-5f35-a98f-01616b020f9f",
+      "source_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "target_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "strict_eligible": true,
+      "target_statement_hash": "c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "source_version_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906@fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-fields",
+      "step_id": "RG:rg-fields:frame",
+      "step_text_hash": "967681db23aff6f3422794f05c200a7016d35f5a50675eca8267584f6a31b6d9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-DG-BUNDLES→RG-FIELDS",
+      "verification_level": "written_use_checked",
+      "actual_use": "DG-BUNDLES 给切丛截面与局部平凡化，DG-TANGENT 的坐标导子构成基。按点运算在此标架变成光滑函数的运算，因而仍是光滑截面。"
+    },
+    {
+      "relation_id": "mg:2853ef69-24e5-55b7-8d28-98006914750f",
+      "source_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "target_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "strict_eligible": true,
+      "target_statement_hash": "c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "source_version_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f@0878bfaf209de648fe79405001e5721bfc90cbc6cdcd1b39c65fd6fc2db9d1f7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-fields",
+      "step_id": "RG:rg-fields:frame",
+      "step_text_hash": "967681db23aff6f3422794f05c200a7016d35f5a50675eca8267584f6a31b6d9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-DG-TANGENT→RG-FIELDS",
+      "verification_level": "written_use_checked",
+      "actual_use": "DG-BUNDLES 给切丛截面与局部平凡化，DG-TANGENT 的坐标导子构成基。按点运算在此标架变成光滑函数的运算，因而仍是光滑截面。"
+    },
+    {
+      "relation_id": "mg:d980e4fe-e6ce-5a38-b3d9-3ce8e5dc5327",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:d0e78ec6-a4ab-54f2-b8b7-044ae0cd6187",
+      "strict_eligible": true,
+      "target_statement_hash": "abde703eb9894fabe4dc47bc10b2fb293e53f095901e9dc5bb0394e1434cffb4",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-difference",
+      "step_id": "RG:rg-difference:cancellation",
+      "step_text_hash": "3b99de5d63c178298e1aed683d462785f8dc5157647c5b1c46c009ca492ba2eb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-DIFFERENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "两联络第一槽均按函数线性，第二槽的 X(h)Y 相减为零。局部标架展开仅保留 X、Y 的点值与光滑系数，因此给出光滑张量。"
+    },
+    {
+      "relation_id": "mg:d849c781-955b-5ffc-80e6-37a394c1715e",
+      "source_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "target_id": "mg:d0e78ec6-a4ab-54f2-b8b7-044ae0cd6187",
+      "strict_eligible": true,
+      "target_statement_hash": "abde703eb9894fabe4dc47bc10b2fb293e53f095901e9dc5bb0394e1434cffb4",
+      "source_version_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219@c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-difference",
+      "step_id": "RG:rg-difference:cancellation",
+      "step_text_hash": "3b99de5d63c178298e1aed683d462785f8dc5157647c5b1c46c009ca492ba2eb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-RG-FIELDS→RG-DIFFERENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "两联络第一槽均按函数线性，第二槽的 X(h)Y 相减为零。局部标架展开仅保留 X、Y 的点值与光滑系数，因此给出光滑张量。"
+    },
+    {
+      "relation_id": "mg:af28907e-f4ef-5bc1-a772-6036cfb52d91",
+      "source_id": "mg:4406763a-28da-5f4c-a378-771835e99dda",
+      "target_id": "mg:d0e78ec6-a4ab-54f2-b8b7-044ae0cd6187",
+      "strict_eligible": true,
+      "target_statement_hash": "abde703eb9894fabe4dc47bc10b2fb293e53f095901e9dc5bb0394e1434cffb4",
+      "source_version_id": "mg:4406763a-28da-5f4c-a378-771835e99dda@096c336c710893c50266ba1d98ba8b6fad72a87328969e46348a8368e4b9c6f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-difference",
+      "step_id": "RG:rg-difference:cancellation",
+      "step_text_hash": "3b99de5d63c178298e1aed683d462785f8dc5157647c5b1c46c009ca492ba2eb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-DG-TENSOR→RG-DIFFERENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "两联络第一槽均按函数线性，第二槽的 X(h)Y 相减为零。局部标架展开仅保留 X、Y 的点值与光滑系数，因此给出光滑张量。"
+    },
+    {
+      "relation_id": "mg:83987021-b093-513d-8e64-8b76e6230b49",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "strict_eligible": true,
+      "target_statement_hash": "15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-coeff",
+      "step_id": "RG:rg-coeff:components",
+      "step_text_hash": "28075533d23bb65ee0d714e00b602426d2864001d67ac04d018819150b94a0a9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "x 与 y 是光滑重叠坐标，采用重复指标求和。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 X=Xⁱ∂ᵢ、Y=Yʲ∂ⱼ。第一槽提出 Xⁱ，第二槽的 Leibniz 法则对 Yʲ 求导，得到 Xⁱ∂ᵢYᵏ+XⁱYʲΓᵏᵢⱼ。"
+    },
+    {
+      "relation_id": "mg:6375f187-31ee-51bf-a464-c83deb7ad3f7",
+      "source_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "target_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "strict_eligible": true,
+      "target_statement_hash": "15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "source_version_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219@c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-coeff",
+      "step_id": "RG:rg-coeff:components",
+      "step_text_hash": "28075533d23bb65ee0d714e00b602426d2864001d67ac04d018819150b94a0a9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "x 与 y 是光滑重叠坐标，采用重复指标求和。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-RG-FIELDS→RG-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 X=Xⁱ∂ᵢ、Y=Yʲ∂ⱼ。第一槽提出 Xⁱ，第二槽的 Leibniz 法则对 Yʲ 求导，得到 Xⁱ∂ᵢYᵏ+XⁱYʲΓᵏᵢⱼ。"
+    },
+    {
+      "relation_id": "mg:4084252c-ceaf-5c97-a5ab-628eb244dfeb",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "strict_eligible": true,
+      "target_statement_hash": "15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-coeff",
+      "step_id": "RG:rg-coeff:change",
+      "step_text_hash": "8b4f71cffdf4bbcb7764532efd3f0db86d41e12bed9d86bc248816877833918f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "x 与 y 是光滑重叠坐标，采用重复指标求和。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-DG-CHAIN→RG-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "链式法则给 ∂/∂yᵃ=(∂xⁱ/∂yᵃ)∂ᵢ。代入上一式，导数作用于 (∂xᵏ/∂yᵇ)，得到 ∂²xᵏ/∂yᵃ∂yᵇ；再把输出的 ∂ₖ 写成 y 标架。该非齐次项不同于张量变换。"
+    },
+    {
+      "relation_id": "mg:21b1c537-f6a9-5332-b925-42ece6dbe5df",
+      "source_id": "mg:4406763a-28da-5f4c-a378-771835e99dda",
+      "target_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "strict_eligible": true,
+      "target_statement_hash": "15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "source_version_id": "mg:4406763a-28da-5f4c-a378-771835e99dda@096c336c710893c50266ba1d98ba8b6fad72a87328969e46348a8368e4b9c6f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-coeff",
+      "step_id": "RG:rg-coeff:change",
+      "step_text_hash": "8b4f71cffdf4bbcb7764532efd3f0db86d41e12bed9d86bc248816877833918f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "x 与 y 是光滑重叠坐标，采用重复指标求和。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-DG-TENSOR→RG-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "链式法则给 ∂/∂yᵃ=(∂xⁱ/∂yᵃ)∂ᵢ。代入上一式，导数作用于 (∂xᵏ/∂yᵇ)，得到 ∂²xᵏ/∂yᵃ∂yᵇ；再把输出的 ∂ₖ 写成 y 标架。该非齐次项不同于张量变换。"
+    },
+    {
+      "relation_id": "mg:0ae63c12-5d30-55d8-97b2-eb9e2b4f6c05",
+      "source_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a",
+      "target_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "strict_eligible": true,
+      "target_statement_hash": "936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "source_version_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a@b9e888731d5b03df00c2305cf243bd91529dfd812a19f73e9cb5da081ba380f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-torsion",
+      "step_id": "RG:rg-torsion:tensor",
+      "step_text_hash": "99f1bd6ee6a696962513264b167f395399304f8029eedde4dfd40ec8195819bb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-BRACKET→RG-TORSION",
+      "verification_level": "written_use_checked",
+      "actual_use": "T 交错。展开 T(fX,Y)，用 [fX,Y]=f[X,Y]−Y(f)X 消去与 −∇_Y(fX) 相同的函数导数；由交错得另一槽线性。坐标基的括号为零，故坐标挠率分量是 Γᵏᵢⱼ−Γᵏⱼᵢ。"
+    },
+    {
+      "relation_id": "mg:5ff44422-ba58-575a-84a1-703762d4b544",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "strict_eligible": true,
+      "target_statement_hash": "936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-torsion",
+      "step_id": "RG:rg-torsion:tensor",
+      "step_text_hash": "99f1bd6ee6a696962513264b167f395399304f8029eedde4dfd40ec8195819bb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-TORSION",
+      "verification_level": "written_use_checked",
+      "actual_use": "T 交错。展开 T(fX,Y)，用 [fX,Y]=f[X,Y]−Y(f)X 消去与 −∇_Y(fX) 相同的函数导数；由交错得另一槽线性。坐标基的括号为零，故坐标挠率分量是 Γᵏᵢⱼ−Γᵏⱼᵢ。"
+    },
+    {
+      "relation_id": "mg:724f898f-9a9c-5464-a0f1-af143651a98f",
+      "source_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "target_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "strict_eligible": true,
+      "target_statement_hash": "936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "source_version_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf@15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-torsion",
+      "step_id": "RG:rg-torsion:tensor",
+      "step_text_hash": "99f1bd6ee6a696962513264b167f395399304f8029eedde4dfd40ec8195819bb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-COEFF→RG-TORSION",
+      "verification_level": "written_use_checked",
+      "actual_use": "T 交错。展开 T(fX,Y)，用 [fX,Y]=f[X,Y]−Y(f)X 消去与 −∇_Y(fX) 相同的函数导数；由交错得另一槽线性。坐标基的括号为零，故坐标挠率分量是 Γᵏᵢⱼ−Γᵏⱼᵢ。"
+    },
+    {
+      "relation_id": "mg:29024aad-59db-5fd6-86e7-5233b35b634e",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "strict_eligible": true,
+      "target_statement_hash": "f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-koszul",
+      "step_id": "RG:rg-koszul:expand",
+      "step_text_hash": "72dbc8cff718467a52a4bae3333ebe07dd688b365ed128875918e9f49425c581",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-COMPAT→RG-KOSZUL",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容展开前三项。得到 g(∇_X Y+∇_Y X,Z)+g(∇_X Z−∇_Z X,Y)+g(∇_Y Z−∇_Z Y,X)。用无挠条件三次，得 2g(∇_X Y,Z)−g([X,Y],Z)+g([X,Z],Y)+g([Y,Z],X)，移项并用 [Z,X]=−[X,Z]。"
+    },
+    {
+      "relation_id": "mg:1f4246e5-4bb2-5a72-8383-02f2c62d2e06",
+      "source_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "target_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "strict_eligible": true,
+      "target_statement_hash": "f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "source_version_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c@936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-koszul",
+      "step_id": "RG:rg-koszul:expand",
+      "step_text_hash": "72dbc8cff718467a52a4bae3333ebe07dd688b365ed128875918e9f49425c581",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-TORSION→RG-KOSZUL",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容展开前三项。得到 g(∇_X Y+∇_Y X,Z)+g(∇_X Z−∇_Z X,Y)+g(∇_Y Z−∇_Z Y,X)。用无挠条件三次，得 2g(∇_X Y,Z)−g([X,Y],Z)+g([X,Z],Y)+g([Y,Z],X)，移项并用 [Z,X]=−[X,Z]。"
+    },
+    {
+      "relation_id": "mg:678a544b-22c1-53cf-9a5d-385c402d5269",
+      "source_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a",
+      "target_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "strict_eligible": true,
+      "target_statement_hash": "f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "source_version_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a@b9e888731d5b03df00c2305cf243bd91529dfd812a19f73e9cb5da081ba380f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-koszul",
+      "step_id": "RG:rg-koszul:expand",
+      "step_text_hash": "72dbc8cff718467a52a4bae3333ebe07dd688b365ed128875918e9f49425c581",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-BRACKET→RG-KOSZUL",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容展开前三项。得到 g(∇_X Y+∇_Y X,Z)+g(∇_X Z−∇_Z X,Y)+g(∇_Y Z−∇_Z Y,X)。用无挠条件三次，得 2g(∇_X Y,Z)−g([X,Y],Z)+g([X,Z],Y)+g([Y,Z],X)，移项并用 [Z,X]=−[X,Z]。"
+    },
+    {
+      "relation_id": "mg:332c938e-f9bd-57d1-b660-3a5dacc7de78",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "strict_eligible": true,
+      "target_statement_hash": "f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-koszul",
+      "step_id": "RG:rg-koszul:unique",
+      "step_text_hash": "ef564e0f3e58d34d4ac6cc1fd677eacd0139cae611b949f9d055a6b9aa1f3682",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-METRIC→RG-KOSZUL",
+      "verification_level": "written_use_checked",
+      "actual_use": "若两候选都满足同一个恒等式，其差与所有 Z 内积为零；正定内积下只有零向量满足，逐点唯一。"
+    },
+    {
+      "relation_id": "mg:5950ec6d-85d9-5ab5-9d59-d1c3dbaee5db",
+      "source_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "target_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "strict_eligible": true,
+      "target_statement_hash": "1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "source_version_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11@f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-levi",
+      "step_id": "RG:rg-levi:linearity",
+      "step_text_hash": "c9a5f9b44155277c039a2c34fc9ca317228650365171baf9a137269229503aa9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-KOSZUL→RG-LEVI",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 RG-KOSZUL 右端。第一槽乘 f 的导数项依次为 Y(f)g(Z,X)、−Z(f)g(X,Y)、Z(f)g(Y,X)、−Y(f)g(Z,X)，相消。第二槽的项为 X(f)g(Y,Z)、−Z(f)g(X,Y)、+Z(f)g(X,Y)、+X(f)g(Z,Y)，只剩 2X(f)g(Y,Z)。第三槽的项为 X(f)g(Y,Z)、Y(f)g(Z,X)、−Y(f)g(X,Z)、−X(f)g(Y,Z)，相消。各槽加法性由公式逐项相加。"
+    },
+    {
+      "relation_id": "mg:e8a363db-f19e-5377-b40f-e6dff7f74184",
+      "source_id": "mg:68d4e274-a07f-5a87-910d-051c7d113d73",
+      "target_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "strict_eligible": true,
+      "target_statement_hash": "1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "source_version_id": "mg:68d4e274-a07f-5a87-910d-051c7d113d73@28ddbbbfed3964582dbe08f0af1aa0d67988963d7efaae4b2c974b0bad493ff5",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-levi",
+      "step_id": "RG:rg-levi:construct",
+      "step_text_hash": "a9460dfd2016748282c1f919e1f5d96856b7b9af9dbb6b7546899ba1791a9516",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-COTANGENT→RG-LEVI",
+      "verification_level": "written_use_checked",
+      "actual_use": "第三槽的函数线性意味着在坐标标架上 K(X,Y,·)/2 的分量是光滑余切分量，定义全局一形式。正定度量的降指标是线性同构，其逆由光滑的逆矩阵给出。升指标得到光滑向量场；前一步的第一、二槽公式正好给联络规则。"
+    },
+    {
+      "relation_id": "mg:188e5783-2b27-57b6-9e2a-31cb236efd30",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "strict_eligible": true,
+      "target_statement_hash": "1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-levi",
+      "step_id": "RG:rg-levi:construct",
+      "step_text_hash": "a9460dfd2016748282c1f919e1f5d96856b7b9af9dbb6b7546899ba1791a9516",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-METRIC→RG-LEVI",
+      "verification_level": "written_use_checked",
+      "actual_use": "第三槽的函数线性意味着在坐标标架上 K(X,Y,·)/2 的分量是光滑余切分量，定义全局一形式。正定度量的降指标是线性同构，其逆由光滑的逆矩阵给出。升指标得到光滑向量场；前一步的第一、二槽公式正好给联络规则。"
+    },
+    {
+      "relation_id": "mg:8957ba0d-2d96-505f-af13-a0f19c8946b9",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "strict_eligible": true,
+      "target_statement_hash": "1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-levi",
+      "step_id": "RG:rg-levi:construct",
+      "step_text_hash": "a9460dfd2016748282c1f919e1f5d96856b7b9af9dbb6b7546899ba1791a9516",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-LEVI",
+      "verification_level": "written_use_checked",
+      "actual_use": "第三槽的函数线性意味着在坐标标架上 K(X,Y,·)/2 的分量是光滑余切分量，定义全局一形式。正定度量的降指标是线性同构，其逆由光滑的逆矩阵给出。升指标得到光滑向量场；前一步的第一、二槽公式正好给联络规则。"
+    },
+    {
+      "relation_id": "mg:b32f7df5-6135-599e-b04d-184dac892fac",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "strict_eligible": true,
+      "target_statement_hash": "947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-lc-coeff",
+      "step_id": "RG:rg-lc-coeff:lower",
+      "step_text_hash": "38e07cfa103e4206f55c9b616f1544bcde05fdc7cd66326cdd50032c2cbd72db",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-LEVI→RG-LC-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "三个坐标基的 Lie 括号都为零。对 Levi–Civita 联络用 Koszul 恒等式，得到 2g_{kℓ}Γᵏᵢⱼ 等于括号内三个偏导；乘逆矩阵升指标。"
+    },
+    {
+      "relation_id": "mg:d68eb7d0-e6fb-5709-be83-d7fb8e5b1375",
+      "source_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11",
+      "target_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "strict_eligible": true,
+      "target_statement_hash": "947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "source_version_id": "mg:62abe8ed-8ba3-56fc-9540-b00388752b11@f883193b46f30528addf7ecea6feda5a7793e85362cca92a009f185d965dda75",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-lc-coeff",
+      "step_id": "RG:rg-lc-coeff:lower",
+      "step_text_hash": "38e07cfa103e4206f55c9b616f1544bcde05fdc7cd66326cdd50032c2cbd72db",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-KOSZUL→RG-LC-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "三个坐标基的 Lie 括号都为零。对 Levi–Civita 联络用 Koszul 恒等式，得到 2g_{kℓ}Γᵏᵢⱼ 等于括号内三个偏导；乘逆矩阵升指标。"
+    },
+    {
+      "relation_id": "mg:eb7a5b8d-aa31-53dc-8eeb-a39313eaf27b",
+      "source_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "target_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "strict_eligible": true,
+      "target_statement_hash": "947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "source_version_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf@15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-lc-coeff",
+      "step_id": "RG:rg-lc-coeff:lower",
+      "step_text_hash": "38e07cfa103e4206f55c9b616f1544bcde05fdc7cd66326cdd50032c2cbd72db",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-COEFF→RG-LC-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "三个坐标基的 Lie 括号都为零。对 Levi–Civita 联络用 Koszul 恒等式，得到 2g_{kℓ}Γᵏᵢⱼ 等于括号内三个偏导；乘逆矩阵升指标。"
+    },
+    {
+      "relation_id": "mg:3d7635c6-3910-50ed-a99b-80768145631a",
+      "source_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "target_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "strict_eligible": true,
+      "target_statement_hash": "7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "source_version_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf@15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-along",
+      "step_id": "RG:rg-along:transform",
+      "step_text_hash": "f8e9dbc5dcf742ea60da1ae303eabbe2094231a759d4425aa6b314adcc37eb52",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "γ 为光滑参数曲线，给定光滑切丛联络。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-COEFF→RG-ALONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 x 分量写作 Vˣᵏ=xᵏ_{,b}Vʸᵇ，求导得 xᵏ_{,b}dVʸᵇ/dt+xᵏ_{,ab}ẏᵃVʸᵇ，再加 Γᵏᵢⱼ xⁱ_{,a}xʲ_{,b}ẏᵃVʸᵇ。乘 ∂yᶜ/∂xᵏ，与 Christoffel 变换律合成 y 坐标公式；故结果服从向量变换。V=Y∘γ 时第一项以链式法则化为 ẋⁱ∂ᵢYᵏ。"
+    },
+    {
+      "relation_id": "mg:932295f8-279c-5004-8309-4eb01ea8cc04",
+      "source_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "target_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "strict_eligible": true,
+      "target_statement_hash": "7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "source_version_id": "mg:af6247c5-c354-5112-88b2-f148cba22738@3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-along",
+      "step_id": "RG:rg-along:transform",
+      "step_text_hash": "f8e9dbc5dcf742ea60da1ae303eabbe2094231a759d4425aa6b314adcc37eb52",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "γ 为光滑参数曲线，给定光滑切丛联络。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-DG-CURVES→RG-ALONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 x 分量写作 Vˣᵏ=xᵏ_{,b}Vʸᵇ，求导得 xᵏ_{,b}dVʸᵇ/dt+xᵏ_{,ab}ẏᵃVʸᵇ，再加 Γᵏᵢⱼ xⁱ_{,a}xʲ_{,b}ẏᵃVʸᵇ。乘 ∂yᶜ/∂xᵏ，与 Christoffel 变换律合成 y 坐标公式；故结果服从向量变换。V=Y∘γ 时第一项以链式法则化为 ẋⁱ∂ᵢYᵏ。"
+    },
+    {
+      "relation_id": "mg:48cee7b5-3023-53ab-938e-8c98404a0cc5",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "strict_eligible": true,
+      "target_statement_hash": "7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-along",
+      "step_id": "RG:rg-along:transform",
+      "step_text_hash": "f8e9dbc5dcf742ea60da1ae303eabbe2094231a759d4425aa6b314adcc37eb52",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "γ 为光滑参数曲线，给定光滑切丛联络。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-DG-CHAIN→RG-ALONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 x 分量写作 Vˣᵏ=xᵏ_{,b}Vʸᵇ，求导得 xᵏ_{,b}dVʸᵇ/dt+xᵏ_{,ab}ẏᵃVʸᵇ，再加 Γᵏᵢⱼ xⁱ_{,a}xʲ_{,b}ẏᵃVʸᵇ。乘 ∂yᶜ/∂xᵏ，与 Christoffel 变换律合成 y 坐标公式；故结果服从向量变换。V=Y∘γ 时第一项以链式法则化为 ẋⁱ∂ᵢYᵏ。"
+    },
+    {
+      "relation_id": "mg:7f616bf2-2bb1-5909-8cb6-62d0426ebc6f",
+      "source_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "target_id": "mg:1043b5ff-8b2c-5d9f-a110-37f1e648daae",
+      "strict_eligible": true,
+      "target_statement_hash": "d96d707017ab4de5b19ba2b96f3e50c24353b6d625ea0e93ee4b51fcfdd7b0d0",
+      "source_version_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4@7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-parallel",
+      "step_id": "RG:rg-parallel:ode",
+      "step_text_hash": "032b055f68978eb7f5b1009d2eaff78a57bbf5747467ca1d41c0573bc8e282fd",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "γ 光滑；亦可在有限分段光滑路径上逐段拼接，端点接值。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-ALONG→RG-PARALLEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个坐标时间段，V′=−A(t)V，Aᵏⱼ=Γᵏᵢⱼ(γ)ẋⁱ 连续。区间线性 ODE 定理给该段唯一解。初始至任意所求参数之间的紧区间可有限分段，每段落于一个坐标域；沿曲线导数的坐标不变性和局部唯一性使拼接无歧义。"
+    },
+    {
+      "relation_id": "mg:fe05e0b3-cefa-5052-b952-67fdf46e3bab",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:1043b5ff-8b2c-5d9f-a110-37f1e648daae",
+      "strict_eligible": true,
+      "target_statement_hash": "d96d707017ab4de5b19ba2b96f3e50c24353b6d625ea0e93ee4b51fcfdd7b0d0",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-parallel",
+      "step_id": "RG:rg-parallel:ode",
+      "step_text_hash": "032b055f68978eb7f5b1009d2eaff78a57bbf5747467ca1d41c0573bc8e282fd",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "γ 光滑；亦可在有限分段光滑路径上逐段拼接，端点接值。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-ODE-LINEAR→RG-PARALLEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个坐标时间段，V′=−A(t)V，Aᵏⱼ=Γᵏᵢⱼ(γ)ẋⁱ 连续。区间线性 ODE 定理给该段唯一解。初始至任意所求参数之间的紧区间可有限分段，每段落于一个坐标域；沿曲线导数的坐标不变性和局部唯一性使拼接无歧义。"
+    },
+    {
+      "relation_id": "mg:f1ec93ed-a034-5bff-9b85-6f8b24cb1ee5",
+      "source_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "target_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "strict_eligible": true,
+      "target_statement_hash": "1150e384f1804cd3d418f9014b6aa91ef73a62b2b03ccb3cb9c47ee50a728d4d",
+      "source_version_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4@7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-isometry",
+      "step_id": "RG:rg-isometry:product",
+      "step_text_hash": "2f6f5bf36d98233514b51c51dff3ad5c4c6aee787e35c4f66d3d28ee321871ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "联络与 g 相容。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-ALONG→RG-ISOMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 g_{jk}(γ)VʲWᵏ 逐项求导；把 ẋⁱ∂ᵢg_{jk} 换成度量相容的两项。整理得沿曲线乘积公式，平行时两项均为零。"
+    },
+    {
+      "relation_id": "mg:c94af3ee-3168-5505-a3f8-b701b784cc0a",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "strict_eligible": true,
+      "target_statement_hash": "1150e384f1804cd3d418f9014b6aa91ef73a62b2b03ccb3cb9c47ee50a728d4d",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-isometry",
+      "step_id": "RG:rg-isometry:product",
+      "step_text_hash": "2f6f5bf36d98233514b51c51dff3ad5c4c6aee787e35c4f66d3d28ee321871ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "联络与 g 相容。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-COMPAT→RG-ISOMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 g_{jk}(γ)VʲWᵏ 逐项求导；把 ẋⁱ∂ᵢg_{jk} 换成度量相容的两项。整理得沿曲线乘积公式，平行时两项均为零。"
+    },
+    {
+      "relation_id": "mg:a84e360a-dd65-562b-a2da-e44932cef0c2",
+      "source_id": "mg:1043b5ff-8b2c-5d9f-a110-37f1e648daae",
+      "target_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "strict_eligible": true,
+      "target_statement_hash": "1150e384f1804cd3d418f9014b6aa91ef73a62b2b03ccb3cb9c47ee50a728d4d",
+      "source_version_id": "mg:1043b5ff-8b2c-5d9f-a110-37f1e648daae@d96d707017ab4de5b19ba2b96f3e50c24353b6d625ea0e93ee4b51fcfdd7b0d0",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-isometry",
+      "step_id": "RG:rg-isometry:product",
+      "step_text_hash": "2f6f5bf36d98233514b51c51dff3ad5c4c6aee787e35c4f66d3d28ee321871ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "联络与 g 相容。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-PARALLEL→RG-ISOMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 g_{jk}(γ)VʲWᵏ 逐项求导；把 ẋⁱ∂ᵢg_{jk} 换成度量相容的两项。整理得沿曲线乘积公式，平行时两项均为零。"
+    },
+    {
+      "relation_id": "mg:92dbfb9e-7b10-51d0-8153-9721b2f1f905",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "strict_eligible": true,
+      "target_statement_hash": "1150e384f1804cd3d418f9014b6aa91ef73a62b2b03ccb3cb9c47ee50a728d4d",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-isometry",
+      "step_id": "RG:rg-isometry:scope",
+      "step_text_hash": "e51c872c5e8a0de679712c3295f7c04e4b20e6bee1780be8057d66a9f7aa48ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "联络与 g 相容。"
+      ],
+      "evidence_refs": [
+        "rg:transport"
+      ],
+      "review_id": "V195-DG-RG-LEVI→RG-ISOMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "Levi–Civita 已证相容；实线 Γ=1 的例子直接解 V′+V=0，说明一般联络没有此结论。"
+    },
+    {
+      "relation_id": "mg:6282fe55-f5a3-53d9-8f0a-2d56cd95baa8",
+      "source_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "target_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "strict_eligible": true,
+      "target_statement_hash": "76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "source_version_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4@7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-geodesic",
+      "step_id": "RG:rg-geodesic:equation",
+      "step_text_hash": "d2a96a3f62b285475bde3f57a8ad37e0b937bafa3d2a9ae2a50f86f3290ebc30",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-ALONG→RG-GEODESIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "在沿曲线协变导数公式取 V=γ̇，得二阶式；D_tγ̇ 是沿曲线向量，故零条件坐标无关。加变量 v=ẋ 即得一阶系统。不同图的速度按 Jacobian 变换，沿曲线导数变换律保证两系统描述同一 TM 向量场。"
+    },
+    {
+      "relation_id": "mg:927645ba-4ec4-514f-9f28-64505e18931f",
+      "source_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "target_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "strict_eligible": true,
+      "target_statement_hash": "76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "source_version_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906@fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-geodesic",
+      "step_id": "RG:rg-geodesic:equation",
+      "step_text_hash": "d2a96a3f62b285475bde3f57a8ad37e0b937bafa3d2a9ae2a50f86f3290ebc30",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-DG-BUNDLES→RG-GEODESIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "在沿曲线协变导数公式取 V=γ̇，得二阶式；D_tγ̇ 是沿曲线向量，故零条件坐标无关。加变量 v=ẋ 即得一阶系统。不同图的速度按 Jacobian 变换，沿曲线导数变换律保证两系统描述同一 TM 向量场。"
+    },
+    {
+      "relation_id": "mg:02e8ed06-d31a-56bc-a54c-04263be00257",
+      "source_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5",
+      "target_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "strict_eligible": true,
+      "target_statement_hash": "76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "source_version_id": "mg:d4bd47d4-e469-5d81-8d2a-f196fa523ff5@1150e384f1804cd3d418f9014b6aa91ef73a62b2b03ccb3cb9c47ee50a728d4d",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-geodesic",
+      "step_id": "RG:rg-geodesic:speed",
+      "step_text_hash": "8986f6efde950335b54ed6d6a5b770d18616ce1860c968b0c19ec7540b9dc4bf",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-ISOMETRY→RG-GEODESIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "γ̇ 自身平行，所以由相容时内积保持，g(γ̇,γ̇) 恒定。对非零速度 c，用新参数 s=ct（可加常数），新速率为 1。"
+    },
+    {
+      "relation_id": "mg:c87c1449-5830-54e0-a73d-6fa83e1dc866",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e",
+      "strict_eligible": true,
+      "target_statement_hash": "82c724089d32579abd9e12579c90025bf6202b707900bc39c955c19e51b7def5",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-flow",
+      "step_id": "RG:rg-flow:box",
+      "step_text_hash": "ef0ab8571054b6ce540e4851a9501f94a254c9915ea232fadacdeab00d732383",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "F 光滑；取开状态域内一个小闭盒及共同短时间；时间正反均可。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-ODE-PL→RG-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "取初值小闭球和含它的较大坐标闭球，F 与 DF 有界。Picard–Lindelöf 的小盒论证给统一存在时间；连续依赖给近初值解在同一时间窗的差为 O(‖h‖)。"
+    },
+    {
+      "relation_id": "mg:2f4207ea-fdf6-50e0-95c1-eb88a481920e",
+      "source_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "target_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e",
+      "strict_eligible": true,
+      "target_statement_hash": "82c724089d32579abd9e12579c90025bf6202b707900bc39c955c19e51b7def5",
+      "source_version_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9@c4d001ddabe81226fb82b7894ede76ed0f52a85127949ac431305c3030018e9f",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-flow",
+      "step_id": "RG:rg-flow:box",
+      "step_text_hash": "ef0ab8571054b6ce540e4851a9501f94a254c9915ea232fadacdeab00d732383",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "F 光滑；取开状态域内一个小闭盒及共同短时间；时间正反均可。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-ODE-DEPENDENCE→RG-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "取初值小闭球和含它的较大坐标闭球，F 与 DF 有界。Picard–Lindelöf 的小盒论证给统一存在时间；连续依赖给近初值解在同一时间窗的差为 O(‖h‖)。"
+    },
+    {
+      "relation_id": "mg:e4733392-4324-55dd-9b0f-ad84dbd75083",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e",
+      "strict_eligible": true,
+      "target_statement_hash": "82c724089d32579abd9e12579c90025bf6202b707900bc39c955c19e51b7def5",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-flow",
+      "step_id": "RG:rg-flow:differentiate",
+      "step_text_hash": "6d786ff4c94c8078ffb38f32384e814df6f9283cb8bf70540303d7930e1af355",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "F 光滑；取开状态域内一个小闭盒及共同短时间；时间正反均可。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-ODE-LINEAR→RG-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Δ=Φ(t,z+h)−Φ(t,z)，A(t)=DF(Φ(t,z))。Taylor 展开给 Δ′=AΔ+r，r=o(‖h‖) 在共同时间窗一致，因为 DF 在紧盒一致连续且 Δ=O(‖h‖)。令 J′=AJ、J(0)=I；由线性 ODE 解 J。差 Δ−Jh 初值 0，积分估计或连续依赖中的 Grönwall 估计得 sup‖Δ−Jh‖=o(‖h‖)，故初值导数为 J。"
+    },
+    {
+      "relation_id": "mg:ccf62a36-f83a-5bec-a1bd-bf08508db676",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:5e6ecf84-d7ac-5010-bba8-81ceffa865e3",
+      "strict_eligible": true,
+      "target_statement_hash": "54246befa6033885845febfa54b7a9cacca75001be02f80c78173c43632dfb9b",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-local",
+      "step_id": "RG:rg-local:flow",
+      "step_text_hash": "311e51d166be6b52707c3a478cf6bb3ae50bcb5353fdfbcb0737685819d76fab",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-GEODESIC→RG-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "测地线系统的右端由光滑 Γ、v 构成，因而在局部坐标对状态局部 Lipschitz。局部光滑流定理给解并保证共同时间上的光滑依赖；取 TM 解的底空间投影，得到所求曲线。局部坐标一致性与唯一性使重叠处的曲线拼接。"
+    },
+    {
+      "relation_id": "mg:fa303fc0-5e5b-5ee7-a15c-79b7dcb4de06",
+      "source_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e",
+      "target_id": "mg:5e6ecf84-d7ac-5010-bba8-81ceffa865e3",
+      "strict_eligible": true,
+      "target_statement_hash": "54246befa6033885845febfa54b7a9cacca75001be02f80c78173c43632dfb9b",
+      "source_version_id": "mg:7ce0802d-abc1-5813-a56b-363ebe14158e@82c724089d32579abd9e12579c90025bf6202b707900bc39c955c19e51b7def5",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-local",
+      "step_id": "RG:rg-local:flow",
+      "step_text_hash": "311e51d166be6b52707c3a478cf6bb3ae50bcb5353fdfbcb0737685819d76fab",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-FLOW→RG-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "测地线系统的右端由光滑 Γ、v 构成，因而在局部坐标对状态局部 Lipschitz。局部光滑流定理给解并保证共同时间上的光滑依赖；取 TM 解的底空间投影，得到所求曲线。局部坐标一致性与唯一性使重叠处的曲线拼接。"
+    },
+    {
+      "relation_id": "mg:b9d3341f-44b1-51d6-a541-6fc820822de2",
+      "source_id": "mg:5e6ecf84-d7ac-5010-bba8-81ceffa865e3",
+      "target_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "strict_eligible": true,
+      "target_statement_hash": "212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "source_version_id": "mg:5e6ecf84-d7ac-5010-bba8-81ceffa865e3@54246befa6033885845febfa54b7a9cacca75001be02f80c78173c43632dfb9b",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-exp",
+      "step_id": "RG:rg-exp:time-one",
+      "step_text_hash": "e378f6a8982da0a2bf8df288c6a7a0598413c71f5374ff582d03c78251645534",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-LOCAL→RG-EXP",
+      "verification_level": "written_use_checked",
+      "actual_use": "在初始状态 (p,0) 附近取共同时间窗 (−δ,δ)，固定 0<τ<δ。若 v/τ 落在小初值邻域，令 t↦γₚ,ᵥ/τ(τt)，它在包含 [0,1] 的开区间有定义，由仿射换参是初速 v 的测地线。于是 expₚ(v)=γₚ,ᵥ/τ(τ) 光滑；初速零给常值曲线。"
+    },
+    {
+      "relation_id": "mg:955327c9-b575-5d48-90a4-98505c09b4eb",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "strict_eligible": true,
+      "target_statement_hash": "212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-exp",
+      "step_id": "RG:rg-exp:time-one",
+      "step_text_hash": "e378f6a8982da0a2bf8df288c6a7a0598413c71f5374ff582d03c78251645534",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-RG-GEODESIC→RG-EXP",
+      "verification_level": "written_use_checked",
+      "actual_use": "在初始状态 (p,0) 附近取共同时间窗 (−δ,δ)，固定 0<τ<δ。若 v/τ 落在小初值邻域，令 t↦γₚ,ᵥ/τ(τt)，它在包含 [0,1] 的开区间有定义，由仿射换参是初速 v 的测地线。于是 expₚ(v)=γₚ,ᵥ/τ(τ) 光滑；初速零给常值曲线。"
+    },
+    {
+      "relation_id": "mg:876f2a26-e485-5022-a180-a6af1d5ce185",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "strict_eligible": true,
+      "target_statement_hash": "212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-exp",
+      "step_id": "RG:rg-exp:derivative",
+      "step_text_hash": "48433b2890ed6afa0dd7c0b55055c3abbb27e883896188847fc3a7ba6ab24ed6",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-DG-DIFFERENTIAL→RG-EXP",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定 w，仿射缩放及唯一性给小 s 时 expₚ(sw)=γₚ,ʷ(s)，对 s=0 求导得 w。流形微分的曲线解释识别 d(expₚ)₀；用无边界流形反函数定理得局部微分同胚。"
+    },
+    {
+      "relation_id": "mg:237ea128-5f2e-5e6d-ab57-15180f6d0242",
+      "source_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "target_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "strict_eligible": true,
+      "target_statement_hash": "212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "source_version_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6@d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-exp",
+      "step_id": "RG:rg-exp:derivative",
+      "step_text_hash": "48433b2890ed6afa0dd7c0b55055c3abbb27e883896188847fc3a7ba6ab24ed6",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:geodesic"
+      ],
+      "review_id": "V195-DG-DG-LOCALINVERSE→RG-EXP",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定 w，仿射缩放及唯一性给小 s 时 expₚ(sw)=γₚ,ʷ(s)，对 s=0 求导得 w。流形微分的曲线解释识别 d(expₚ)₀；用无边界流形反函数定理得局部微分同胚。"
+    },
+    {
+      "relation_id": "mg:6dd9678a-0b84-5b19-8193-6a4788d14d2b",
+      "source_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "target_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9d1afbbf8439b6963b43d02132f3a68c39d0aa24cf0228148eba63b30d595451",
+      "source_version_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231@212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-normal",
+      "step_id": "RG:rg-normal:ray",
+      "step_text_hash": "1721ba2c374486e64a1f623202ffe89f1051336a48a37b7fa5ba89ab07b68024",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-EXP→RG-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部逆定义法坐标；指数缩放公式使径向测地线的坐标为 tw。测地线方程在零点给 Γᵏᵢⱼ(p)wⁱwʲ=0 对所有 w。无挠给 i,j 对称，由极化所有系数为零。"
+    },
+    {
+      "relation_id": "mg:396588ac-6e8e-5959-a9a7-fe1eff4317a0",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9d1afbbf8439b6963b43d02132f3a68c39d0aa24cf0228148eba63b30d595451",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-normal",
+      "step_id": "RG:rg-normal:ray",
+      "step_text_hash": "1721ba2c374486e64a1f623202ffe89f1051336a48a37b7fa5ba89ab07b68024",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-GEODESIC→RG-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部逆定义法坐标；指数缩放公式使径向测地线的坐标为 tw。测地线方程在零点给 Γᵏᵢⱼ(p)wⁱwʲ=0 对所有 w。无挠给 i,j 对称，由极化所有系数为零。"
+    },
+    {
+      "relation_id": "mg:ea35f08f-1b71-5b2d-9b5c-29647e86a12b",
+      "source_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "target_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9d1afbbf8439b6963b43d02132f3a68c39d0aa24cf0228148eba63b30d595451",
+      "source_version_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c@936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-normal",
+      "step_id": "RG:rg-normal:ray",
+      "step_text_hash": "1721ba2c374486e64a1f623202ffe89f1051336a48a37b7fa5ba89ab07b68024",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-TORSION→RG-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部逆定义法坐标；指数缩放公式使径向测地线的坐标为 tw。测地线方程在零点给 Γᵏᵢⱼ(p)wⁱwʲ=0 对所有 w。无挠给 i,j 对称，由极化所有系数为零。"
+    },
+    {
+      "relation_id": "mg:cf860c68-a257-5fc0-aaec-903e453dbaf4",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9d1afbbf8439b6963b43d02132f3a68c39d0aa24cf0228148eba63b30d595451",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-normal",
+      "step_id": "RG:rg-normal:metric",
+      "step_text_hash": "9bffe6f5485529073a8d53b56bc881c9ae4440aa803d113c9da74f365270f0c2",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-COMPAT→RG-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "d(expₚ)₀ 是恒等，故坐标基在中心为选定正交标准基；度量相容的坐标式使一阶导数为零。"
+    },
+    {
+      "relation_id": "mg:c907910e-94a2-56a0-8b83-b5985225abfa",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "strict_eligible": true,
+      "target_statement_hash": "c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-curvature",
+      "step_id": "RG:rg-curvature:first",
+      "step_text_hash": "b58f0bc2ae54a31758952a0d716d8992f7dbd69c8d5b69d5ff90661f50a87bbd",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "交换 X,Y 各项变号。代入 fX 时由第一槽线性，唯一来自第二项的额外项为 −Y(f)∇_X Z；[fX,Y]=f[X,Y]−Y(f)X 使第三项恰给相反项。因此第一槽线性，再用交错得到第二槽线性。"
+    },
+    {
+      "relation_id": "mg:776f55cd-d9b8-5152-a872-5f950585ebb9",
+      "source_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a",
+      "target_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "strict_eligible": true,
+      "target_statement_hash": "c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "source_version_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a@b9e888731d5b03df00c2305cf243bd91529dfd812a19f73e9cb5da081ba380f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-curvature",
+      "step_id": "RG:rg-curvature:first",
+      "step_text_hash": "b58f0bc2ae54a31758952a0d716d8992f7dbd69c8d5b69d5ff90661f50a87bbd",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-DG-BRACKET→RG-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "交换 X,Y 各项变号。代入 fX 时由第一槽线性，唯一来自第二项的额外项为 −Y(f)∇_X Z；[fX,Y]=f[X,Y]−Y(f)X 使第三项恰给相反项。因此第一槽线性，再用交错得到第二槽线性。"
+    },
+    {
+      "relation_id": "mg:6a1386c7-d609-5aad-8a67-61ac23b380f0",
+      "source_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "target_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "strict_eligible": true,
+      "target_statement_hash": "c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "source_version_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219@c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-curvature",
+      "step_id": "RG:rg-curvature:third",
+      "step_text_hash": "e02b44c7119d01c5bd9ac1f81f7cf06367f5ff36cf87e48f79d1ae4477aa1843",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-RG-FIELDS→RG-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 fZ；一阶交叉项 Y(f)∇_X Z 和 X(f)∇_Y Z 在两次导数之差中互消，二阶函数项 (XYf−YXf−[X,Y]f)Z 也为零。局部标架将三槽函数线性化为点值三线性、光滑的分量。"
+    },
+    {
+      "relation_id": "mg:b445747d-ab8a-5ec2-99e6-f56b9fe92f1f",
+      "source_id": "mg:4406763a-28da-5f4c-a378-771835e99dda",
+      "target_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "strict_eligible": true,
+      "target_statement_hash": "c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "source_version_id": "mg:4406763a-28da-5f4c-a378-771835e99dda@096c336c710893c50266ba1d98ba8b6fad72a87328969e46348a8368e4b9c6f4",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-curvature",
+      "step_id": "RG:rg-curvature:third",
+      "step_text_hash": "e02b44c7119d01c5bd9ac1f81f7cf06367f5ff36cf87e48f79d1ae4477aa1843",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-DG-TENSOR→RG-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 fZ；一阶交叉项 Y(f)∇_X Z 和 X(f)∇_Y Z 在两次导数之差中互消，二阶函数项 (XYf−YXf−[X,Y]f)Z 也为零。局部标架将三槽函数线性化为点值三线性、光滑的分量。"
+    },
+    {
+      "relation_id": "mg:daab5fbc-f03d-54d1-970e-4a37db048181",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "strict_eligible": true,
+      "target_statement_hash": "5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-r-coeff",
+      "step_id": "RG:rg-r-coeff:expand",
+      "step_text_hash": "4a8685ae1582a78803e679a2d9f58d49305cfdfe617f64034e9bba0d83cd33c9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-RG-CURVATURE→RG-R-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "坐标基括号为零。将 ∇_{∂ⱼ}∂ₖ 写为 Γᵐⱼₖ∂ₘ，外层用 Leibniz 法则作用于系数及标架，再减去交换 i,j 的项，得所列式。曲率的定义不使用联络系数；本步骤只用于表示。"
+    },
+    {
+      "relation_id": "mg:dc12a709-5657-521a-a5e3-e6f9367e55a7",
+      "source_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "target_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "strict_eligible": true,
+      "target_statement_hash": "5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "source_version_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf@15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-r-coeff",
+      "step_id": "RG:rg-r-coeff:expand",
+      "step_text_hash": "4a8685ae1582a78803e679a2d9f58d49305cfdfe617f64034e9bba0d83cd33c9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-RG-COEFF→RG-R-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "坐标基括号为零。将 ∇_{∂ⱼ}∂ₖ 写为 Γᵐⱼₖ∂ₘ，外层用 Leibniz 法则作用于系数及标架，再减去交换 i,j 的项，得所列式。曲率的定义不使用联络系数；本步骤只用于表示。"
+    },
+    {
+      "relation_id": "mg:eeb593a3-09d5-5996-9ae9-5b8f91c6c1e8",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "strict_eligible": true,
+      "target_statement_hash": "5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-r-coeff",
+      "step_id": "RG:rg-r-coeff:expand",
+      "step_text_hash": "4a8685ae1582a78803e679a2d9f58d49305cfdfe617f64034e9bba0d83cd33c9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:curvature"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-R-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "坐标基括号为零。将 ∇_{∂ⱼ}∂ₖ 写为 Γᵐⱼₖ∂ₘ，外层用 Leibniz 法则作用于系数及标架，再减去交换 i,j 的项，得所列式。曲率的定义不使用联络系数；本步骤只用于表示。"
+    },
+    {
+      "relation_id": "mg:12d60e9e-00b2-5f0e-a8db-b59d02847a10",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "strict_eligible": true,
+      "target_statement_hash": "058717f1651ba2e4eb993222ffbfb07ac1993de3dd49c0fa91c7dc144bda1496",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-bianchi",
+      "step_id": "RG:rg-bianchi:cancel",
+      "step_text_hash": "fd5dc33dca896c3b6cd53bd5ea38f644fdcd1144e7ecac0cde777edd8efa8b0b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络无挠。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-CURVATURE→RG-BIANCHI",
+      "verification_level": "written_use_checked",
+      "actual_use": "由张量性只检查坐标基。对 (i,j,k) 循环求和：导数项 ∂ᵢ(Γ^ℓⱼₖ−Γ^ℓₖⱼ) 及其循环项均为零。乘积项组合为 (Γᵐⱼₖ−Γᵐₖⱼ)Γ^ℓᵢₘ 及其循环项，也因无挠为零。"
+    },
+    {
+      "relation_id": "mg:0dabf241-6384-5c77-a21b-455255ff7229",
+      "source_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "target_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "strict_eligible": true,
+      "target_statement_hash": "058717f1651ba2e4eb993222ffbfb07ac1993de3dd49c0fa91c7dc144bda1496",
+      "source_version_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381@5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-bianchi",
+      "step_id": "RG:rg-bianchi:cancel",
+      "step_text_hash": "fd5dc33dca896c3b6cd53bd5ea38f644fdcd1144e7ecac0cde777edd8efa8b0b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络无挠。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-R-COEFF→RG-BIANCHI",
+      "verification_level": "written_use_checked",
+      "actual_use": "由张量性只检查坐标基。对 (i,j,k) 循环求和：导数项 ∂ᵢ(Γ^ℓⱼₖ−Γ^ℓₖⱼ) 及其循环项均为零。乘积项组合为 (Γᵐⱼₖ−Γᵐₖⱼ)Γ^ℓᵢₘ 及其循环项，也因无挠为零。"
+    },
+    {
+      "relation_id": "mg:c65d3113-5f90-503b-bf85-ac8456b24b1a",
+      "source_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "target_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "strict_eligible": true,
+      "target_statement_hash": "058717f1651ba2e4eb993222ffbfb07ac1993de3dd49c0fa91c7dc144bda1496",
+      "source_version_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c@936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-bianchi",
+      "step_id": "RG:rg-bianchi:cancel",
+      "step_text_hash": "fd5dc33dca896c3b6cd53bd5ea38f644fdcd1144e7ecac0cde777edd8efa8b0b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络无挠。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-TORSION→RG-BIANCHI",
+      "verification_level": "written_use_checked",
+      "actual_use": "由张量性只检查坐标基。对 (i,j,k) 循环求和：导数项 ∂ᵢ(Γ^ℓⱼₖ−Γ^ℓₖⱼ) 及其循环项均为零。乘积项组合为 (Γᵐⱼₖ−Γᵐₖⱼ)Γ^ℓᵢₘ 及其循环项，也因无挠为零。"
+    },
+    {
+      "relation_id": "mg:d70dfe8e-dd8b-5b28-92e1-26d0e40f7719",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:skew",
+      "step_text_hash": "00d98a5456cad833b5e0f34f19372d626b587eeb7d5c3c2446b2dcd4fb6974f7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-CURVATURE→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "R 的前两槽交错给 Q 的前一对交错。对 g(Z,W) 展开 XY−YX−[X,Y]，用度量相容的乘积法则两次，混合内积项相消。算子对函数为零，剩下 g(R(X,Y)Z,W)+g(Z,R(X,Y)W)=0。前三槽循环用第一 Bianchi 并下降指标。"
+    },
+    {
+      "relation_id": "mg:c422a7f2-2043-5ac2-a02a-054f6b8fede0",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:skew",
+      "step_text_hash": "00d98a5456cad833b5e0f34f19372d626b587eeb7d5c3c2446b2dcd4fb6974f7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-COMPAT→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "R 的前两槽交错给 Q 的前一对交错。对 g(Z,W) 展开 XY−YX−[X,Y]，用度量相容的乘积法则两次，混合内积项相消。算子对函数为零，剩下 g(R(X,Y)Z,W)+g(Z,R(X,Y)W)=0。前三槽循环用第一 Bianchi 并下降指标。"
+    },
+    {
+      "relation_id": "mg:bb44b9d2-5990-51e0-9f03-b4e6253ca487",
+      "source_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249@058717f1651ba2e4eb993222ffbfb07ac1993de3dd49c0fa91c7dc144bda1496",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:skew",
+      "step_text_hash": "00d98a5456cad833b5e0f34f19372d626b587eeb7d5c3c2446b2dcd4fb6974f7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-BIANCHI→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "R 的前两槽交错给 Q 的前一对交错。对 g(Z,W) 展开 XY−YX−[X,Y]，用度量相容的乘积法则两次，混合内积项相消。算子对函数为零，剩下 g(R(X,Y)Z,W)+g(Z,R(X,Y)W)=0。前三槽循环用第一 Bianchi 并下降指标。"
+    },
+    {
+      "relation_id": "mg:2ef8378b-fd48-509f-9b55-50a0baebf14d",
+      "source_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:73b1488c-42f0-5a38-90e1-218338b273b3@9d1afbbf8439b6963b43d02132f3a68c39d0aa24cf0228148eba63b30d595451",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:pairs",
+      "step_text_hash": "d178672487989a5d96187de1c78117a7e4ae7e1f677d62a46ed658407b85cc29",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-NORMAL→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在任意点取法坐标，Γ 和 ∂g 为零。写 g_{ab,cd}=∂c∂d g_{ab}。对 Levi–Civita 系数公式求导，曲率坐标式在此点给 2Q_{ijkl}=g_{jl,ik}−g_{jk,il}−g_{il,jk}+g_{ik,jl}。由 g 对称与混合偏导可交换，(i,j) 与 (k,l) 互换不改变表达式。张量性保证这对任意基成立。"
+    },
+    {
+      "relation_id": "mg:256b2520-7175-5844-972b-d686a42dda9f",
+      "source_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e@947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:pairs",
+      "step_text_hash": "d178672487989a5d96187de1c78117a7e4ae7e1f677d62a46ed658407b85cc29",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-LC-COEFF→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在任意点取法坐标，Γ 和 ∂g 为零。写 g_{ab,cd}=∂c∂d g_{ab}。对 Levi–Civita 系数公式求导，曲率坐标式在此点给 2Q_{ijkl}=g_{jl,ik}−g_{jk,il}−g_{il,jk}+g_{ik,jl}。由 g 对称与混合偏导可交换，(i,j) 与 (k,l) 互换不改变表达式。张量性保证这对任意基成立。"
+    },
+    {
+      "relation_id": "mg:7015d2c8-cb0d-5c43-9c6b-8503a9ab7e5a",
+      "source_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "target_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "strict_eligible": true,
+      "target_statement_hash": "3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "source_version_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381@5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-symmetry",
+      "step_id": "RG:rg-symmetry:pairs",
+      "step_text_hash": "d178672487989a5d96187de1c78117a7e4ae7e1f677d62a46ed658407b85cc29",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "联络是 Levi–Civita。"
+      ],
+      "evidence_refs": [
+        "rg:symmetry"
+      ],
+      "review_id": "V195-DG-RG-R-COEFF→RG-SYMMETRY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在任意点取法坐标，Γ 和 ∂g 为零。写 g_{ab,cd}=∂c∂d g_{ab}。对 Levi–Civita 系数公式求导，曲率坐标式在此点给 2Q_{ijkl}=g_{jl,ik}−g_{jk,il}−g_{il,jk}+g_{ik,jl}。由 g 对称与混合偏导可交换，(i,j) 与 (k,l) 互换不改变表达式。张量性保证这对任意基成立。"
+    },
+    {
+      "relation_id": "mg:87782bbb-8b19-5498-9e76-e52ce5cf04b8",
+      "source_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "target_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936",
+      "strict_eligible": true,
+      "target_statement_hash": "5c9a4450848d9c36524574ac592190b321bf16cf9d18ae19a9d6b47ea05e2c8d",
+      "source_version_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d@3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-section",
+      "step_id": "RG:rg-section:basis",
+      "step_text_hash": "e64c06ecdcda4abd59d20e88f9c69e6f6101336bc5baaa63fd452b5dba087a82",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "此定义要求 u,v 线性无关，故 n≥2。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-RG-SYMMETRY→RG-SECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在平面内换基 B∈GL₂，Gram 矩阵由 G 变 BᵀGB，行列式乘 (det B)²。Q 在前后两对都交错且多线性，分子 Q(u,v,v,u) 也乘 (det B)²。Gram 矩阵正定给分母正值。"
+    },
+    {
+      "relation_id": "mg:338b10cc-5446-50da-92b2-3cc380489df0",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936",
+      "strict_eligible": true,
+      "target_statement_hash": "5c9a4450848d9c36524574ac592190b321bf16cf9d18ae19a9d6b47ea05e2c8d",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-section",
+      "step_id": "RG:rg-section:basis",
+      "step_text_hash": "e64c06ecdcda4abd59d20e88f9c69e6f6101336bc5baaa63fd452b5dba087a82",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "此定义要求 u,v 线性无关，故 n≥2。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-DG-METRIC→RG-SECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在平面内换基 B∈GL₂，Gram 矩阵由 G 变 BᵀGB，行列式乘 (det B)²。Q 在前后两对都交错且多线性，分子 Q(u,v,v,u) 也乘 (det B)²。Gram 矩阵正定给分母正值。"
+    },
+    {
+      "relation_id": "mg:1376fd25-68c1-5d71-a077-bab9a16ba871",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "strict_eligible": true,
+      "target_statement_hash": "6509e4ed97780b5d78dfc83074840fe1e542f354e7f62fe95d59373f4db4d9bc",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-ricci",
+      "step_id": "RG:rg-ricci:trace",
+      "step_text_hash": "389ed30503d4939f89f4a218da039b1995c131169eaaa70ec2e60f096a73694b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-RG-CURVATURE→RG-RICCI",
+      "verification_level": "written_use_checked",
+      "actual_use": "R 的张量性使 X↦R(X,Y)Z 为端同态。其迹在正交标准基为所列内积之和，在坐标基直接为 ∑ᵢRⁱₖᵢⱼ；基变换保持迹。"
+    },
+    {
+      "relation_id": "mg:b9290c3b-ec93-59b8-90a0-2cb90040bf0e",
+      "source_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249",
+      "target_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "strict_eligible": true,
+      "target_statement_hash": "6509e4ed97780b5d78dfc83074840fe1e542f354e7f62fe95d59373f4db4d9bc",
+      "source_version_id": "mg:c96549e1-912a-5d0e-a20f-05793ed76249@058717f1651ba2e4eb993222ffbfb07ac1993de3dd49c0fa91c7dc144bda1496",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-ricci",
+      "step_id": "RG:rg-ricci:symmetric",
+      "step_text_hash": "b0951d869585cbbe448141690604d5c06fc0a17ecc680ac6da1fcc7bb41f8baf",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-RG-BIANCHI→RG-RICCI",
+      "verification_level": "written_use_checked",
+      "actual_use": "对第一 Bianchi 的三项 R(eᵢ,Y)Z+R(Y,Z)eᵢ+R(Z,eᵢ)Y 与 eᵢ 配对。后一对交错使中间项为零，前一对交错使第三项等于 −g(R(eᵢ,Z)Y,eᵢ)；求和得对称。"
+    },
+    {
+      "relation_id": "mg:bd0e1936-2cf6-5563-851c-b61c1974ca8c",
+      "source_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "target_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "strict_eligible": true,
+      "target_statement_hash": "6509e4ed97780b5d78dfc83074840fe1e542f354e7f62fe95d59373f4db4d9bc",
+      "source_version_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d@3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-ricci",
+      "step_id": "RG:rg-ricci:symmetric",
+      "step_text_hash": "b0951d869585cbbe448141690604d5c06fc0a17ecc680ac6da1fcc7bb41f8baf",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-RG-SYMMETRY→RG-RICCI",
+      "verification_level": "written_use_checked",
+      "actual_use": "对第一 Bianchi 的三项 R(eᵢ,Y)Z+R(Y,Z)eᵢ+R(Z,eᵢ)Y 与 eᵢ 配对。后一对交错使中间项为零，前一对交错使第三项等于 −g(R(eᵢ,Z)Y,eᵢ)；求和得对称。"
+    },
+    {
+      "relation_id": "mg:8753b7f6-f583-5eb1-8975-5b104fa095dc",
+      "source_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "target_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "strict_eligible": true,
+      "target_statement_hash": "b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "source_version_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e@947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-euclid",
+      "step_id": "RG:rg-euclid:compute",
+      "step_text_hash": "bb8adc0cbe9ce60917081926dd6e61e9c18205163b32ccb1d06c6e83a9f163ca",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-LC-COEFF→RG-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "常系数度量的偏导都为零，代入 Levi–Civita 系数式得 Γ=0；曲率坐标式的导数及乘积都为零。"
+    },
+    {
+      "relation_id": "mg:db86bfef-778c-5ed2-b502-8871c940c6db",
+      "source_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "target_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "strict_eligible": true,
+      "target_statement_hash": "b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "source_version_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381@5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-euclid",
+      "step_id": "RG:rg-euclid:compute",
+      "step_text_hash": "bb8adc0cbe9ce60917081926dd6e61e9c18205163b32ccb1d06c6e83a9f163ca",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-R-COEFF→RG-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "常系数度量的偏导都为零，代入 Levi–Civita 系数式得 Γ=0；曲率坐标式的导数及乘积都为零。"
+    },
+    {
+      "relation_id": "mg:76bc9cc0-da52-5167-8b8e-4b1d7090a51f",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "strict_eligible": true,
+      "target_statement_hash": "b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-euclid",
+      "step_id": "RG:rg-euclid:line",
+      "step_text_hash": "54f66741a25df60950ca0612e2f85f6ab05aba99cf36ca6605fb6d6e2215c177",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-GEODESIC→RG-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "测地线系统降为 x″=0；初始条件给 x=p+tv，代 t=1 得指数映射。此公式的全局定义来自本例显式解。"
+    },
+    {
+      "relation_id": "mg:6b7c38b8-7e0e-5fd1-a5ff-049b37dfb930",
+      "source_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231",
+      "target_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "strict_eligible": true,
+      "target_statement_hash": "b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "source_version_id": "mg:19c004b7-18db-5cf4-b135-caa3ebf39231@212313a1a3c0b66336f372b39c36c6972fd1baee402c0cb3c69da0a39b169e73",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-euclid",
+      "step_id": "RG:rg-euclid:line",
+      "step_text_hash": "54f66741a25df60950ca0612e2f85f6ab05aba99cf36ca6605fb6d6e2215c177",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-EXP→RG-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "测地线系统降为 x″=0；初始条件给 x=p+tv，代 t=1 得指数映射。此公式的全局定义来自本例显式解。"
+    },
+    {
+      "relation_id": "mg:a7212046-a5b9-5001-963a-e89f374cc71a",
+      "source_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "strict_eligible": true,
+      "target_statement_hash": "8d41beca40703987b28d74ed755e97104aaa1d79fb40cccf631ce88bfc5ee687",
+      "source_version_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e@947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-polar",
+      "step_id": "RG:rg-polar:metric",
+      "step_text_hash": "304f7fac6352cdede2ac7684f540ea3911f908a0c1dd88d81ccb64323965a9cb",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "r>0，角变量在单值局部区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-LC-COEFF→RG-POLAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "微分 x=r cosθ、y=r sinθ 后 dx²+dy²=dr²+r²dθ²。唯一非零度量偏导是 ∂r g_{θθ}=2r；代系数式给所列三个非零位置。"
+    },
+    {
+      "relation_id": "mg:5336257f-b830-5480-9c8d-27bb0a79bc54",
+      "source_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "strict_eligible": true,
+      "target_statement_hash": "8d41beca40703987b28d74ed755e97104aaa1d79fb40cccf631ce88bfc5ee687",
+      "source_version_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a@b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-polar",
+      "step_id": "RG:rg-polar:flat",
+      "step_text_hash": "a51ef9e71cf5fd1b95ea75f13ea1f67ad64f88fea5a49cf719ad10e8d99b6fb8",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "r>0，角变量在单值局部区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-EUCLID→RG-POLAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^r_{θrθ}=∂r(−r)−(1/r)(−r)=−1+1=0。全部分量为零也由直角坐标 R=0 和张量变换律推出。极坐标系数非零来自变换的二阶项，r=0 不在图内。"
+    },
+    {
+      "relation_id": "mg:17fc4471-d26a-5eea-be86-81b855392aa5",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "strict_eligible": true,
+      "target_statement_hash": "8d41beca40703987b28d74ed755e97104aaa1d79fb40cccf631ce88bfc5ee687",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-polar",
+      "step_id": "RG:rg-polar:flat",
+      "step_text_hash": "a51ef9e71cf5fd1b95ea75f13ea1f67ad64f88fea5a49cf719ad10e8d99b6fb8",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "r>0，角变量在单值局部区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-CURVATURE→RG-POLAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^r_{θrθ}=∂r(−r)−(1/r)(−r)=−1+1=0。全部分量为零也由直角坐标 R=0 和张量变换律推出。极坐标系数非零来自变换的二阶项，r=0 不在图内。"
+    },
+    {
+      "relation_id": "mg:1d71cd06-9bea-5b03-93fd-0c5981d9881e",
+      "source_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "strict_eligible": true,
+      "target_statement_hash": "8d41beca40703987b28d74ed755e97104aaa1d79fb40cccf631ce88bfc5ee687",
+      "source_version_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381@5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-polar",
+      "step_id": "RG:rg-polar:flat",
+      "step_text_hash": "a51ef9e71cf5fd1b95ea75f13ea1f67ad64f88fea5a49cf719ad10e8d99b6fb8",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "r>0，角变量在单值局部区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-R-COEFF→RG-POLAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^r_{θrθ}=∂r(−r)−(1/r)(−r)=−1+1=0。全部分量为零也由直角坐标 R=0 和张量变换律推出。极坐标系数非零来自变换的二阶项，r=0 不在图内。"
+    },
+    {
+      "relation_id": "mg:56b51891-c304-5fac-b23c-b0e5fa46cdfb",
+      "source_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf",
+      "target_id": "mg:ca271401-87f6-5134-96a3-f93a54b9076f",
+      "strict_eligible": true,
+      "target_statement_hash": "8d41beca40703987b28d74ed755e97104aaa1d79fb40cccf631ce88bfc5ee687",
+      "source_version_id": "mg:ed9ab840-f115-55d4-986b-1a1bb6c7d9bf@15426014d69c130ac3e0b1cc69b16ff4afcf0956ebdde32c86571f8f2f0b32e7",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-polar",
+      "step_id": "RG:rg-polar:flat",
+      "step_text_hash": "a51ef9e71cf5fd1b95ea75f13ea1f67ad64f88fea5a49cf719ad10e8d99b6fb8",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "r>0，角变量在单值局部区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-COEFF→RG-POLAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^r_{θrθ}=∂r(−r)−(1/r)(−r)=−1+1=0。全部分量为零也由直角坐标 R=0 和张量变换律推出。极坐标系数非零来自变换的二阶项，r=0 不在图内。"
+    },
+    {
+      "relation_id": "mg:d451214f-1da3-5e19-bb91-710745c52ab0",
+      "source_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e@947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:metric",
+      "step_text_hash": "a4f9c2dda18f90f5c339a388be5a4711898ed0bc5391512a35a01266897346f1",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-LC-COEFF→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "参数化 a(sinθ cosφ,sinθ sinφ,cosθ)，两偏导正交、平方范数分别 a² 与 a²sin²θ。代 Levi–Civita 公式，∂θg_{φφ}=2a²sinθ cosθ，得列出的非零系数。"
+    },
+    {
+      "relation_id": "mg:a394ba43-8814-5ec9-9bd8-60f5a3ea960a",
+      "source_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:02dc3c8b-ac55-5723-b411-799faa2ae381@5e4143dedd489a6b5ad51780371f6666932901e15e14bbfae1310348bddbf360",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:positive",
+      "step_text_hash": "cbcaf0274f781fa51b22ff22c8311916605e808053a7ddd4eec112f98062484d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-R-COEFF→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^θ_{φθφ}=∂θ(−sinθ cosθ)−cotθ(−sinθ cosθ)=sin²θ。分子 g(R(∂θ,∂φ)∂φ,∂θ)=a²sin²θ，Gram 行列式 a⁴sin²θ，故 K=a⁻²。"
+    },
+    {
+      "relation_id": "mg:2e1c4530-aab5-5b3b-9e7e-752c809c2b9c",
+      "source_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936@5c9a4450848d9c36524574ac592190b321bf16cf9d18ae19a9d6b47ea05e2c8d",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:positive",
+      "step_text_hash": "cbcaf0274f781fa51b22ff22c8311916605e808053a7ddd4eec112f98062484d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-SECTION→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "R^θ_{φθφ}=∂θ(−sinθ cosθ)−cotθ(−sinθ cosθ)=sin²θ。分子 g(R(∂θ,∂φ)∂φ,∂θ)=a²sin²θ，Gram 行列式 a⁴sin²θ，故 K=a⁻²。"
+    },
+    {
+      "relation_id": "mg:5b440146-5922-57c6-af60-e6ee0b801496",
+      "source_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326@6509e4ed97780b5d78dfc83074840fe1e542f354e7f62fe95d59373f4db4d9bc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:trace",
+      "step_text_hash": "ff795161a4a421b7e6664dc5a08a8229ccd96ea9e142aebe973626b85876c2ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-RICCI→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正交标准基 e₁,e₂，Ric(eᵢ,eᵢ) 由另一基向量提供唯一非零项 K，交错使 Ric(e₁,e₂)=0。于是 Ric=Kg，取度量迹得 Scal=2K。球面坐标计算在去极点域成立，球面张量平滑且该域稠密，等式延至极点。"
+    },
+    {
+      "relation_id": "mg:8b08bafb-bc1f-55a9-841b-310208aaec1e",
+      "source_id": "mg:6c282c32-e3da-5c6c-b046-987f6493e61e",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:6c282c32-e3da-5c6c-b046-987f6493e61e@1a25012532e722aabad70e66e762dfa0e81b8f3756f015a26427f5d8636aa402",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:trace",
+      "step_text_hash": "ff795161a4a421b7e6664dc5a08a8229ccd96ea9e142aebe973626b85876c2ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-SCALAR→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正交标准基 e₁,e₂，Ric(eᵢ,eᵢ) 由另一基向量提供唯一非零项 K，交错使 Ric(e₁,e₂)=0。于是 Ric=Kg，取度量迹得 Scal=2K。球面坐标计算在去极点域成立，球面张量平滑且该域稠密，等式延至极点。"
+    },
+    {
+      "relation_id": "mg:6a514141-279d-52ef-b68a-fee4b2bc98a4",
+      "source_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "target_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "strict_eligible": true,
+      "target_statement_hash": "30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "source_version_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d@3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-sphere",
+      "step_id": "RG:rg-sphere:trace",
+      "step_text_hash": "ff795161a4a421b7e6664dc5a08a8229ccd96ea9e142aebe973626b85876c2ad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。",
+        "a>0，0<θ<π，φ 在局部角区间。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-SYMMETRY→RG-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正交标准基 e₁,e₂，Ric(eᵢ,eᵢ) 由另一基向量提供唯一非零项 K，交错使 Ric(e₁,e₂)=0。于是 Ric=Kg，取度量迹得 Scal=2K。球面坐标计算在去极点域成立，球面张量平滑且该域稠密，等式延至极点。"
+    },
+    {
+      "relation_id": "mg:6614067a-78fe-5273-9f65-86aeda62b38c",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:projection",
+      "step_text_hash": "5b9947837de988cc7c28ca6ed0f5b3978b41a622d2a42f0e11e59690c00ace42",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-LEVI→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将环境方向导数 D_XY 正交投影到切空间得到联络，乘积法则来自普通导数。沿嵌入坐标基 D_i∂ⱼ=D_j∂ᵢ（参数化混合偏导相等），故无挠。切向内积的乘积法则中法分量与切向量正交，故相容。由 Levi–Civita 唯一性这就是所求联络。"
+    },
+    {
+      "relation_id": "mg:8487d246-d223-548a-956e-19f9e0cb1e64",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:projection",
+      "step_text_hash": "5b9947837de988cc7c28ca6ed0f5b3978b41a622d2a42f0e11e59690c00ace42",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将环境方向导数 D_XY 正交投影到切空间得到联络，乘积法则来自普通导数。沿嵌入坐标基 D_i∂ⱼ=D_j∂ᵢ（参数化混合偏导相等），故无挠。切向内积的乘积法则中法分量与切向量正交，故相容。由 Levi–Civita 唯一性这就是所求联络。"
+    },
+    {
+      "relation_id": "mg:f46c72df-e493-57ee-88df-466417a3cb1d",
+      "source_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c@936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:projection",
+      "step_text_hash": "5b9947837de988cc7c28ca6ed0f5b3978b41a622d2a42f0e11e59690c00ace42",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-TORSION→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将环境方向导数 D_XY 正交投影到切空间得到联络，乘积法则来自普通导数。沿嵌入坐标基 D_i∂ⱼ=D_j∂ᵢ（参数化混合偏导相等），故无挠。切向内积的乘积法则中法分量与切向量正交，故相容。由 Levi–Civita 唯一性这就是所求联络。"
+    },
+    {
+      "relation_id": "mg:da9253e6-0dcf-580c-8d5e-c6791c992576",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:projection",
+      "step_text_hash": "5b9947837de988cc7c28ca6ed0f5b3978b41a622d2a42f0e11e59690c00ace42",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-COMPAT→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将环境方向导数 D_XY 正交投影到切空间得到联络，乘积法则来自普通导数。沿嵌入坐标基 D_i∂ⱼ=D_j∂ᵢ（参数化混合偏导相等），故无挠。切向内积的乘积法则中法分量与切向量正交，故相容。由 Levi–Civita 唯一性这就是所求联络。"
+    },
+    {
+      "relation_id": "mg:1bfe3b52-4ed0-5066-853c-8bd96b04756d",
+      "source_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4@7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:circle",
+      "step_text_hash": "847db756ae9174c8e904a57d647ffce9b592d6cbcf9964e8064a50cb38a82bad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-ALONG→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "γ″ 是法向，切向投影为零。投影公式沿曲线仍成立：写 V=Vʲ∂ⱼ，导数的标架项投影为相应 Γ 项，故 D_tγ̇=0。若角度差在 (π,2π)，反向短弧长度 a(2π−差) 小于 a·差。"
+    },
+    {
+      "relation_id": "mg:6a8b80ec-a968-5ea7-8a8d-59952de55efc",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "strict_eligible": true,
+      "target_statement_hash": "482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "RG:rg-great-circle",
+      "step_id": "RG:rg-great-circle:circle",
+      "step_text_hash": "847db756ae9174c8e904a57d647ffce9b592d6cbcf9964e8064a50cb38a82bad",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "u,v 是环境欧氏空间中的正交单位向量，a>0。"
+      ],
+      "evidence_refs": [
+        "rg:models"
+      ],
+      "review_id": "V195-DG-RG-GEODESIC→RG-GREAT-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "γ″ 是法向，切向投影为零。投影公式沿曲线仍成立：写 V=Vʲ∂ⱼ，导数的标架项投影为相应 Γ 项，故 D_tγ̇=0。若角度差在 (π,2π)，反向短弧长度 a(2π−差) 小于 a·差。"
+    },
+    {
+      "relation_id": "mg:7cb2b68b-9c07-501c-9513-fa260501017e",
+      "source_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219",
+      "target_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "strict_eligible": true,
+      "target_statement_hash": "92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "source_version_id": "mg:f378bbe0-4f97-5393-8bdf-0b3d37058219@c7acd19d858e290674aab91fd4b2d7c95869f4e832bb3b88827ddc415311fcfb",
+      "locator_kind": "definition_clause",
+      "route_id": "RG:definition:rg-connection",
+      "step_id": "RG:definition:rg-connection:rg-fields",
+      "step_text_hash": "a598806169366af29cb3c931bf28af8f7bac0fea68e31de8b4ef356780537eac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。"
+      ],
+      "evidence_refs": [
+        "rg:connection"
+      ],
+      "review_id": "V195-DG-RG-FIELDS→RG-CONNECTION",
+      "verification_level": "definition_checked",
+      "actual_use": "切丛联络的输入和输出是向量场函数模。"
+    },
+    {
+      "relation_id": "mg:c187365b-196a-5d45-b2e3-e3ae6d0ebf13",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "strict_eligible": true,
+      "target_statement_hash": "23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "definition_clause",
+      "route_id": "RG:definition:rg-compat",
+      "step_id": "RG:definition:rg-compat:dg-metric",
+      "step_text_hash": "92bcc11b6aed3c511cec0757184195acc501dc4014bcfcaa510bb0977e272bef",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-DG-METRIC→RG-COMPAT",
+      "verification_level": "definition_checked",
+      "actual_use": "相容性以该光滑正定度量为对象。"
+    },
+    {
+      "relation_id": "mg:1f3ed39f-2f83-5e9a-a124-5131e2006eef",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "strict_eligible": true,
+      "target_statement_hash": "23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "definition_clause",
+      "route_id": "RG:definition:rg-compat",
+      "step_id": "RG:definition:rg-compat:rg-connection",
+      "step_text_hash": "92bcc11b6aed3c511cec0757184195acc501dc4014bcfcaa510bb0977e272bef",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。"
+      ],
+      "evidence_refs": [
+        "rg:levi"
+      ],
+      "review_id": "V195-DG-RG-CONNECTION→RG-COMPAT",
+      "verification_level": "definition_checked",
+      "actual_use": "相容性约束联络的两个协变导数项。"
+    },
+    {
+      "relation_id": "mg:663c9b1a-c038-578c-8c0b-8e899c2a71e1",
+      "source_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326",
+      "target_id": "mg:6c282c32-e3da-5c6c-b046-987f6493e61e",
+      "strict_eligible": true,
+      "target_statement_hash": "1a25012532e722aabad70e66e762dfa0e81b8f3756f015a26427f5d8636aa402",
+      "source_version_id": "mg:464cf7aa-7b86-549f-b0b9-9a3b2bdf5326@6509e4ed97780b5d78dfc83074840fe1e542f354e7f62fe95d59373f4db4d9bc",
+      "locator_kind": "definition_clause",
+      "route_id": "RG:definition:rg-scalar",
+      "step_id": "RG:definition:rg-scalar:rg-ricci",
+      "step_text_hash": "ddca70b6e3a52e7a6fbb2c1730979c35dc72d0c681f0f917f74211db0cb292ea",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数无边界光滑流形；向量场及联络光滑。",
+        "g 是各切空间上的光滑正定内积，g^{ij} 表示度量矩阵的逆。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；Q(X,Y,Z,W)=g(R(X,Y)Z,W)。"
+      ],
+      "evidence_refs": [
+        "rg:traces"
+      ],
+      "review_id": "V195-DG-RG-RICCI→RG-SCALAR",
+      "verification_level": "definition_checked",
+      "actual_use": "标量曲率定义为 Ricci 的度量迹。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,90 @@
+{
+  "dom:algebra": {
+    "product": 1,
+    "quotient": 1
+  },
+  "dom:analysis": {
+    "approximation": 1,
+    "completeness": 1,
+    "continuity": 2,
+    "decomposition": 1,
+    "density": 1,
+    "differentiability": 1,
+    "existence_uniqueness": 1,
+    "finite_discrete": 1,
+    "limit": 1,
+    "measure_metric": 1,
+    "optimization": 1,
+    "periodicity": 1,
+    "recursion": 1,
+    "singularity": 1,
+    "stability": 1
+  },
+  "dom:combinatorics": {
+    "gluing": 1,
+    "order": 1
+  },
+  "dom:functional": {
+    "completeness": 1,
+    "existence_uniqueness": 1,
+    "limit": 1,
+    "recursion": 1
+  },
+  "dom:geometry": {
+    "invariance": 1
+  },
+  "dom:harmonic": {
+    "decomposition": 1,
+    "limit": 1,
+    "periodicity": 1
+  },
+  "dom:linear": {
+    "approximation": 1,
+    "decomposition": 2,
+    "differentiability": 1,
+    "dimension": 1,
+    "duality": 1,
+    "equivalence": 1,
+    "optimization": 1,
+    "quotient": 1,
+    "singularity": 1,
+    "stability": 1
+  },
+  "dom:logic": {
+    "equivalence": 1,
+    "generalization": 1,
+    "order": 1,
+    "organization": 1,
+    "proof_method": 1,
+    "quotient": 1
+  },
+  "dom:measure": {
+    "density": 1,
+    "finite_discrete": 1,
+    "measure_metric": 1
+  },
+  "dom:multi": {
+    "approximation": 1,
+    "differentiability": 1,
+    "optimization": 1
+  },
+  "dom:ode": {
+    "decomposition": 1
+  },
+  "dom:real": {
+    "density": 1,
+    "finite_discrete": 1,
+    "measure_metric": 1
+  },
+  "dom:set": {
+    "equivalence": 1,
+    "order": 1,
+    "organization": 1,
+    "quotient": 1
+  },
+  "dom:topology": {
+    "existence_uniqueness": 1,
+    "recursion": 1,
+    "topological_compactness": 1
+  }
+}

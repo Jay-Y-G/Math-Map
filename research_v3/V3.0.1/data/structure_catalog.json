@@ -1,0 +1,191 @@
+[
+  {
+    "boundary": "偏序允许不可比；教学归属不是集合包含",
+    "family": "order",
+    "kind": "relation",
+    "label": "包含、偏序与分类",
+    "pattern": "包含|偏序|全序|良序|⊆|嵌入|分类"
+  },
+  {
+    "boundary": "区分测度连续、连续谱等同名结构",
+    "family": "continuity",
+    "kind": "property",
+    "label": "拓扑或度量连续",
+    "pattern": "连续|ε.{0,2}δ"
+  },
+  {
+    "boundary": "区分存在导数、连续导数、点与邻域",
+    "family": "differentiability",
+    "kind": "property",
+    "label": "可微与光滑",
+    "pattern": "可微|可导|光滑|Fréchet|全纯"
+  },
+  {
+    "boundary": "注明收敛方式及量词",
+    "family": "limit",
+    "kind": "property",
+    "label": "极限与收敛",
+    "pattern": "极限|收敛|柯西"
+  },
+  {
+    "boundary": "注明范数或拓扑、适用域",
+    "family": "approximation",
+    "kind": "process",
+    "label": "逼近",
+    "pattern": "逼近|近似|稠密|部分和"
+  },
+  {
+    "boundary": "不将奇异值一律视为退化",
+    "family": "singularity",
+    "kind": "property",
+    "label": "奇异与退化",
+    "pattern": "奇异|退化|不可逆|秩亏"
+  },
+  {
+    "boundary": "注明作用及所保持对象",
+    "family": "invariance",
+    "kind": "relation",
+    "label": "对称与不变量",
+    "pattern": "对称|不变|相似|守恒"
+  },
+  {
+    "boundary": "不合并稳定ID；注明结构",
+    "family": "equivalence",
+    "kind": "relation",
+    "label": "等价与同构",
+    "pattern": "等价|同构|双射|⇔"
+  },
+  {
+    "boundary": "区分各种对偶范畴",
+    "family": "duality",
+    "kind": "relation",
+    "label": "对偶",
+    "pattern": "对偶|双对偶|零化子"
+  },
+  {
+    "boundary": "注明是否唯一及存在条件",
+    "family": "decomposition",
+    "kind": "process",
+    "label": "分解与合成",
+    "pattern": "分解|直和|SVD|Jordan|正交投影|分离变量|乘积分离"
+  },
+  {
+    "boundary": "区分代数积、拓扑积与数值乘法",
+    "family": "product",
+    "kind": "process",
+    "label": "积",
+    "pattern": "直积|乘积|积拓扑|张量积"
+  },
+  {
+    "boundary": "区分商对象与除法",
+    "family": "quotient",
+    "kind": "process",
+    "label": "商",
+    "pattern": "商群|商环|商集|商空间|商模|等价类|/ker"
+  },
+  {
+    "boundary": "局部一致性与全局存在不能默认",
+    "family": "gluing",
+    "kind": "process",
+    "label": "局部到整体与粘合",
+    "pattern": "粘合|拼接|局部到整体|延拓|分割单位"
+  },
+  {
+    "boundary": "不同维数定义不可混比",
+    "family": "dimension",
+    "kind": "property",
+    "label": "维数",
+    "pattern": "维数|dim|秩|零化度"
+  },
+  {
+    "boundary": "不自动转为地理距离",
+    "family": "measure_metric",
+    "kind": "property",
+    "label": "测度与度量",
+    "pattern": "测度|度量|范数|距离"
+  },
+  {
+    "boundary": "注明修饰对象",
+    "family": "finite_discrete",
+    "kind": "property",
+    "label": "有限无限及离散连续",
+    "pattern": "有限|无限|离散|可数"
+  },
+  {
+    "boundary": "依赖拓扑",
+    "family": "density",
+    "kind": "property",
+    "label": "稠密",
+    "pattern": "稠密|dense"
+  },
+  {
+    "boundary": "逻辑、序列、算子紧致不自动等同",
+    "family": "topological_compactness",
+    "kind": "property",
+    "label": "开覆盖紧致",
+    "pattern": "紧致|紧集|紧空间"
+  },
+  {
+    "boundary": "语义完备、度量完备、正交系完备分开",
+    "family": "completeness",
+    "kind": "property",
+    "label": "完备",
+    "pattern": "完备|Banach|Hilbert"
+  },
+  {
+    "boundary": "注明周期参数",
+    "family": "periodicity",
+    "kind": "property",
+    "label": "周期",
+    "pattern": "周期|周期性"
+  },
+  {
+    "boundary": "区分动力、数值、扰动稳定",
+    "family": "stability",
+    "kind": "property",
+    "label": "稳定",
+    "pattern": "稳定|后向误差"
+  },
+  {
+    "boundary": "仅记录已给方向与范围",
+    "family": "generalization",
+    "kind": "relation",
+    "label": "一般化",
+    "pattern": "推广|一般化|特例"
+  },
+  {
+    "boundary": "存在与唯一是不同断言",
+    "family": "existence_uniqueness",
+    "kind": "property",
+    "label": "存在与唯一",
+    "pattern": "存在|唯一"
+  },
+  {
+    "boundary": "注明初值和更新条件",
+    "family": "recursion",
+    "kind": "process",
+    "label": "递归与迭代",
+    "pattern": "递归|迭代|递推"
+  },
+  {
+    "boundary": "区分局部全局及充分必要条件",
+    "family": "optimization",
+    "kind": "process",
+    "label": "优化",
+    "pattern": "最优|极小|极大|最近点|最小化"
+  },
+  {
+    "boundary": "不从标题断定实际证明完整",
+    "family": "proof_method",
+    "kind": "method",
+    "label": "证明方法",
+    "pattern": "反证|归纳|证明|构造"
+  },
+  {
+    "boundary": "不是数学结构或严格依赖",
+    "family": "organization",
+    "kind": "meta",
+    "label": "元层组织",
+    "pattern": "教学归属|文档树形|证明纲要"
+  }
+]

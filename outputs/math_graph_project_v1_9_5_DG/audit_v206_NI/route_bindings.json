@@ -1,0 +1,1805 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "2a2ecb7ad3753519adfb90a2e331ffae4c0d10436aa33b6472e2203a95167c4b",
+  "routes": {
+    "NI206:revision:K-CF5FD915C8": {
+      "target_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "content_hash": "a293862cb1c714f0843f825f856b020e45d7a7501bf5b3e182972a232c9e50a4",
+      "steps": {
+        "NI206:revision:K-CF5FD915C8:spectral": {
+          "text": "[spectral] 由实对称／Hermitian 谱定理，二次型为 Σλ_i|y_i|²；检查特征向量及所有坐标即得正定和半正定的等价。若 λ_i≥0，以 Q diag(√λ_i)Q* 构造半正定平方根。若 B 半正定且 B²=A，则 B 与 A 交换，故保持 A 的每个特征空间。在 λ 特征空间 B 的非负特征值平方均为 λ，故限制为 √λ 乘恒等，推出唯一性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:revision:NUM-CHOL-SOLVE": {
+      "target_id": "mg:0884ddb4-1068-5516-b365-078fc4a84710",
+      "content_hash": "f8d58e3015c97d78570c10f76f2de8f3ddeea42fd3b1e6200eb6588ef1c6428f",
+      "steps": {
+        "NI206:revision:NUM-CHOL-SOLVE:exact": {
+          "text": "[exact] 只补原条目的精确部分：正定分解每一步的 Schur 补保持正定，故精确的计算主元严格正，取唯一正根。所得 A=LLᵀ 后依次解 Ly=b、Lᵀx=y。若浮点主元变为非正，程序应停在该步，不能继续执行正根递推。浮点因子后向误差仍沿原来源级证明纲要。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-ENERGY": {
+      "target_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "content_hash": "4881f7e11c438b9bc9de449c1b157c0e862bc19daedc88261947b77c51231ddd",
+      "steps": {
+        "NI206:NI-ENERGY:minimum": {
+          "text": "[minimum] 正定性由谱判别给全部特征值正，故可逆。用 Ax*=b 展开差值得平方误差式，正定性保证仅 x=x* 时等号。对 0<t<1，(1−t)E(x)+tE(y)−E((1−t)x+ty)=½t(1−t)‖x−y‖_A²，故严格凸。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 94
+        }
+      }
+    },
+    "NI206:NI-SD": {
+      "target_id": "mg:a4d9c43e-c44c-5957-9baf-df3c9cbbbc64",
+      "content_hash": "676414a2f82074b1e04c7f7d86c4f13558acc92c2a9cee11ca05444ab7e72fa6",
+      "steps": {
+        "NI206:NI-SD:line": {
+          "text": "[line] 由梯度式，E(x_k+t r_k)=E(x_k)−t‖r_k‖₂²+½t²r_kᵀAr_k。正定性使分母正；一元极小给步长及下降量 ½‖r_k‖₂⁴/(r_kᵀAr_k)>0。沿单位方向最陡下降来自欧氏 Cauchy–Schwarz。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-SD-BOUND": {
+      "target_id": "mg:a1817242-9e2a-5fdd-ac5a-acb264698fd0",
+      "content_hash": "49e0cad31eae0fbce711b5d55c3e9caa0e63e4051e6439a4858019e352a93834",
+      "steps": {
+        "NI206:NI-SD-BOUND:reduction": {
+          "text": "[reduction] 令 e=x−x*，则 r=−Ae。线极小给 ‖e_new‖_A²=‖e‖_A²−(rᵀr)²/(rᵀAr)，且 ‖e‖_A²=rᵀA⁻¹r。将 r 按正交谱分解，用平方坐标归一化为权重 w_i。设 a=Σw_iλ_i、c=Σw_i/λ_i。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-RELATIVE-MINPOLY": {
+      "target_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "content_hash": "3c46372591d5df5e1031abd0e3dd21cd7f27bcbca6b86bf38c2c93c88bad34c6",
+      "steps": {
+        "NI206:NI-RELATIVE-MINPOLY:first": {
+          "text": "[first] 第一个线性依赖把 A^d r₀ 表成低阶向量组合，得到唯一首一多项式及 K_d 的 A 不变性。较早向量独立，较晚幂均留在 K_d，得维数式。若任意 q(A)r₀=0，用带余除法除以 m，余式也零化 r₀，次数较小故为零。算子最小多项式零化所有向量，故被此 m 整除。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-RELATIVE-MINPOLY:active": {
+          "text": "[active] 正交谱分解把 m(A)r₀ 的各特征分量写成 m(λ)乘原投影。零化等价于在每个活跃特征值为零，最小首一多项式即这些不同线性因子的积。因 λ>0，m(0)≠0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 144
+        }
+      }
+    },
+    "NI206:NI-GALERKIN": {
+      "target_id": "mg:f5daad9e-93f0-5cb8-a85a-07ea49f3ecb4",
+      "content_hash": "238009ef6a3e6e614c6a0ac49d17dd3a0ac81dec72b367c9f43d359113ac2538",
+      "steps": {
+        "NI206:NI-GALERKIN:projection": {
+          "text": "[projection] 能量差等于 A 范数平方的半数。有限维 A 内积空间是 Hilbert，仿射子空间闭且凸，Hilbert 最佳逼近给存在唯一。若 y=x+tv，沿直线取导数得 vᵀr=0。反向若此条件成立，能量差 E(x+v)−E(x)=½vᵀAv≥0，且等号只在 v=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-CG": {
+      "target_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "content_hash": "7d392068bb945f5967619bfc95ac4fd34d49d74e47bde5762f856bbf7aeab8d2",
+      "steps": {
+        "NI206:NI-CG:start": {
+          "text": "[start] 归纳保持：p₀,…,p_{k−1} 是 K_k 的 A 共轭基，r_k∈K_{k+1} 且垂直 K_k，p_k=r_k 加上 K_k 中的向量且与旧方向 A 共轭。k=0 成立。因 r_k≠0，p_k 在 K_k 外并与旧方向张成 K_{k+1}（后者最多 k+1 维）。p_kᵀr_k=‖r_k‖₂²，且 p_kᵀAp_k>0，故沿 p_k 的能量最优步长正是 α_k。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-CG:update": {
+          "text": "[update] 新残差是精确残差。对 i<k，由 r_k⊥p_i 及 p_iᵀAp_k=0 得 r_{k+1}⊥p_i；精确线极小给 r_{k+1}⊥p_k，故垂直 K_{k+1}。以前各残差 r_i∈K_{i+1}⊆K_{k+1}，故残差两两正交。新点在 x₀+K_{k+1}，Galerkin 条件给 A 最佳逼近和能量极小。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 196
+        }
+      }
+    },
+    "NI206:NI-CG-STOP": {
+      "target_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "content_hash": "688ac6cf681b6e57447ecb57a377dfe4ce6344f841936837aee2c6e5cf20e992",
+      "steps": {
+        "NI206:NI-CG-STOP:degree": {
+          "text": "[degree] K_d 不变且 A 的限制单射，故在有限维 K_d 上满射，A⁻¹r₀∈K_d。第 d 步的能量最优点必为精确解；若更早结束，残差多项式 p(0)=1 将以更低次数零化 r₀，矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-SPD-COND": {
+      "target_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "content_hash": "532bbe4bb3ef8270dfedf267d8d607299365cc2a98e71905472bd87d0117e450",
+      "steps": {
+        "NI206:NI-SPD-COND:spectrum": {
+          "text": "[spectrum] 正交谱分解保欧氏范数，A 和 A⁻¹ 在谱坐标上分别乘 λ 和 1/λ。正定性给 λ>0，故两个谱范数分别是最大 λ 和最大 1/λ，可在相应特征向量达到。固定右端问题的最坏相对条件数沿用原从属范数结果。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-CG-BOUND": {
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "content_hash": "64e5740145b574540b2fbf5982637dd13f982789a6d1045dae3a91dde8bc091a",
+      "steps": {
+        "NI206:NI-CG-BOUND:polynomial": {
+          "text": "[polynomial] 仿射 Krylov 试探点误差恰是 p(A)e₀（deg p≤k，p(0)=1）。CG 取 A 范数最小值。谱坐标中 ‖p(A)e₀‖_A²=Σλ_i|p(λ_i)|²|e₀,i|²≤(max_[m,L]|p|)²‖e₀‖_A²，其中 m,L 是谱端点，κ=L/m。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-CG-BOUND:bound": {
+          "text": "[bound] 取 Chebyshev 的 p_k，给上界 1/T_k(c)≤2ρ⁻ᵏ。将 c=(κ+1)/(κ−1) 代入，ρ=(√κ+1)/(√κ−1)，化得所述界。若谱只有一个值，A 是正标量乘 I，首步即解（或初始已解）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 148
+        }
+      }
+    },
+    "NI206:NI-PCG-TRANSFORM": {
+      "target_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "content_hash": "d5997e0d0b5ee970f259eb7b00bdeec3fe19a376aa9a4d0cc5a45be3a1d65494",
+      "steps": {
+        "NI206:NI-PCG-TRANSFORM:spd": {
+          "text": "[spd] 正定平方根给 S 对称可逆。B 对称，vᵀBv=(S⁻¹v)ᵀA(S⁻¹v)>0；代入 y=Sx 得系统。M(M⁻¹A)=A，故 M 自伴性。若 A=[[4,3],[3,9]]、M=diag(4,9)，左预条件矩阵两非对角元分别 3/4、1/3，不欧氏对称。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-PCG-TRANSFORM:energy": {
+          "text": "[energy] E(S⁻¹y)=½yᵀBy−(S⁻¹b)ᵀy，且 ‖y−y*‖_B=‖x−x*‖_A。B 的谱条件数是变换后 CG 误差界所用的量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 137
+        }
+      }
+    },
+    "NI206:NI-PCG": {
+      "target_id": "mg:511fa1e2-9861-57ff-9cbd-28a704f00ff9",
+      "content_hash": "cfcec49d72b1dc4804360214f96abcc1c192829b269b8f26bdedbb91ca53a748",
+      "steps": {
+        "NI206:NI-PCG:pullback": {
+          "text": "[pullback] 变换残差 ρ=S⁻¹r，若变换搜索方向为 d，原方向 p=S⁻¹d。于是 ‖ρ‖²=rᵀM⁻¹r=rᵀz>0（r≠0），dᵀBd=pᵀAp>0。将变换 CG 的每个式子乘相应 S 或 S⁻¹：变换梯度项 S⁻¹ρ=M⁻¹r=z，残差、步长及方向更新即上述式子。无需显式形成 B 或 S。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-PCG:optimal": {
+          "text": "[optimal] 变换 CG 的试探修正空间为 K_k(B,ρ₀)。由变换能量式，原坐标最优空间为 x₀+S⁻¹K_k(B,ρ₀)；等同于 x₀+K_k(M⁻¹A,z₀)（逐幂使用相似）。原 A 范数误差满足将 κ₂(B) 代入 CG 的 Chebyshev 界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 156
+        }
+      }
+    },
+    "NI206:NI-JACOBI": {
+      "target_id": "mg:a8d33175-4b9c-5bd2-b086-e5b8036c3d9a",
+      "content_hash": "c927d05193bd8028d69d7d70d38b3772f316c8471c87784d5b1f26beb534c203",
+      "steps": {
+        "NI206:NI-JACOBI:diagonal": {
+          "text": "[diagonal] A_ii=e_iᵀAe_i>0，故 M SPD 且对角求解合法。若 A 对角，M=A，B=I，κ 降为 1（除非原本就是 1）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-JACOBI:no-gain": {
+          "text": "[no-gain] 取 A=[[2,1,0],[1,2,0],[0,0,1]]，谱为 1,1,3。Jacobi M=diag(2,2,1)，对称变换的前两维块为 [[1,1/2],[1/2,1]]，谱为 1/2,1,3/2，故两种条件数都为 3。SPD 合法性与谱改善是两项独立检验。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 77
+        }
+      }
+    },
+    "NI206:NI-PREC-ERROR": {
+      "target_id": "mg:f977c692-c146-5efb-b184-df8586e16035",
+      "content_hash": "c128beaa01ab6cb3cae44cc23c9f3d5fe1085665b617375d285c3e548f7f0336",
+      "steps": {
+        "NI206:NI-PREC-ERROR:inner": {
+          "text": "[inner] 由 ẑ−z=−M⁻¹ρ 得范数等式。内积误差为 −rᵀM⁻¹ρ，关于 M⁻¹ 内积用 Cauchy–Schwarz。如果 ‖ρ‖_{M⁻¹}≤ε‖r‖_{M⁻¹} 且 ε<1，则精确评价的 rᵀẑ 为正（r≠0），相对偏离至多 ε。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NI206:NI-RESIDUAL": {
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "content_hash": "81784cb10bdf3f2938e4c4d1e895425d4cf05d77919e714e8c4881c8ca1c2c19",
+      "steps": {
+        "NI206:NI-RESIDUAL:identity": {
+          "text": "[identity] e=−A⁻¹r。谱分解给 ‖A⁻¹‖₂=1/m；能量平方等于 rᵀA⁻¹r。沿用 NUM-RESID 的相对版本（b≠0）。在允许非结构化联合扰动的模型下，用 NUM-ETA 得 η=‖r‖₂/(‖A‖₂‖x‖₂+‖b‖₂)（分母非零）。该表达并非保持 A 对称正定的结构化后向误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-RESIDUAL:example": {
+          "text": "[example] 沿用 A=diag(1,ε)、b=(1,ε)，精确解 (1,1)，近似 (1,0) 的 SPD 例。‖r‖₂=ε，前向误差为 1，且 ‖e‖_A=√ε。病态反例也显示选择范数会改变误差解释。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 155
+        }
+      }
+    },
+    "NI206:NI-ROUND-GAP": {
+      "target_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "content_hash": "adfbe86f59440894638a9ccc76121ed3ed1bf1a9355477c289e986e4b70b6638",
+      "steps": {
+        "NI206:NI-ROUND-GAP:bounds": {
+          "text": "[bounds] 顺序内积及行乘给 |w|≤γ_n|A||p̂|；计算 r̂ᵀr̂ 或 p̂ᵀq̂ 的内积绝对误差也用同一分量和上界。对逐分量先乘再加的 x 更新，乘与加各一个舍入因子，故 |ξ|≤γ₂(|x̂|+|α̂||p̂|)，同理 |ζ|≤γ₂(|r̂|+|α̂||q̂|)。从恒等式求和可逐步估计 gap，常数与实际迭代量有关。p̂ᵀq̂ 的真值与 p̂ᵀAp̂ 的差还含 p̂ᵀw。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 135
+        }
+      }
+    },
+    "NI206:NI-STOPPING": {
+      "target_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571",
+      "content_hash": "8600e846693186a46633fb1c5a60a931d0db3d31c4e5e7087f59b30b9dbfa476",
+      "steps": {
+        "NI206:NI-STOPPING:recompute": {
+          "text": "[recompute] 设 w=ŷ−Ax̂，|w|≤γ_n|A||x̂|。减法的额外误差绝对值≤u|b−ŷ|≤u(|b|+(1+γ_n)|A||x̂|)。加和得分量上界，取其 2 范数作 ε_rec。重算残差仍然有舍入误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-STOPPING:criterion": {
+          "text": "[criterion] 用真实残差与误差的谱界；若已知认证的正谱下界 m≤λ_min，并能上界分子，则分子≤m·tol 可保证前向绝对误差≤tol。若目标是指定非结构化后向误差，可改用同一真实残差上界和 NUM-ETA 分母的正下界。b=0 时不直接除以 ‖b‖。实际迭代可用递推残差筛查并定期重算，重启或改写递推需要另行分析。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 116
+        }
+      }
+    },
+    "NI206:NI-FLOAT-LIMITS": {
+      "target_id": "mg:8780d1a6-5462-5886-ac52-2d030f0acb0b",
+      "content_hash": "cbd702f51a17de4011c68f0f3e5c7c7097af64d656270d7f26b1ae7c8b0e12e7",
+      "steps": {
+        "NI206:NI-FLOAT-LIMITS:scope": {
+          "text": "[scope] 精确 CG 的归纳使用 r^+ 的精确更新与 β 的精确消去。浮点内积和更新误差留下非零交叉项，不能继续用这一归纳。下方计算实验提供可复现实例；一般浮点收敛率、谱聚集与最终精度的定理只列来源，未从有限实验推出。近似预条件还需另监控内层残差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 248
+        }
+      }
+    },
+    "NI206:NI-POISSON-FEM": {
+      "target_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67",
+      "content_hash": "7f6a1c58defe76e4624af6d5c2bc44905c0f4cf895f2a0f662adf2da73b3e31d",
+      "steps": {
+        "NI206:NI-POISSON-FEM:space": {
+          "text": "[space] φ_i 在 x_i 为 1，在其余节点为零，在每个区间线性。每个函数由节点值唯一确定，故 φ_i 成基。分段常导数即弱导数，因为逐段积分分部时内部端点项由连续性抵消；函数和弱导数平方可积。端点零由区间的迹与零迹核给 V_h⊂H₀¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-POISSON-FEM:assembly": {
+          "text": "[assembly] 把 u_h=Σ_j x_j φ_j 代入 Poisson 弱式并取 v=φ_i。两个相邻区间各长 h，φ_i′ 在其上依次为 ±1/h，对角积分 2/h。相邻两帽只有一个公共区间且导数异号，得到 −1/h；其余互不重叠。载荷是上述积分，f=1 时由帽面积 h。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 126
+        }
+      }
+    },
+    "NI206:NI-POISSON-ENERGY": {
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "content_hash": "84889a55c8c8210b5ec42b0397eaa17b98bf4587da4a9e02c6bdd874ac2e7207",
+      "steps": {
+        "NI206:NI-POISSON-ENERGY:restriction": {
+          "text": "[restriction] 按帽函数组装矩阵，连续能量限制到 V_h 后恰等于二次 E。故系数系统和能量极小点一致。用 SPD 性，精确 CG 可求该有限系统。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NI206:NI-POISSON-ENERGY:weak-to-discrete": {
+          "text": "[weak-to-discrete] 连续解的弱等式对 V_h 内每个试验函数成立，与离散弱等式相减给梯度正交；由梯度 Hilbert 范数的勾股等式，u_h 是最佳逼近。CG 迭代误差是系数对离散解之差，其 A 范数恰为对应分片线性函数的梯度范数；它与连续到离散的误差是两项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 82
+        },
+        "NI206:NI-POISSON-ENERGY:constant-load": {
+          "text": "[constant-load] f=1 时，旧连续解为 u(t)=t(1−t)/2。它的节点值满足 h⁻¹(2u_i−u_{i−1}−u_{i+1})=h，故分片线性插值就是离散解。有限 h>0 时它在每个区间线性，而连续解二阶导数为 −1，两者确实不同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 223
+        }
+      }
+    },
+    "NI206:NI-DIRECT-CHECK": {
+      "target_id": "mg:0ff9d814-b012-5cca-9ed2-25fc5054c5f5",
+      "content_hash": "972514c847e11bb8c28cd5779a74fe9459b20cc3e48472fa977f2b6072b55aa1",
+      "steps": {
+        "NI206:NI-DIRECT-CHECK:direct": {
+          "text": "[direct] 直接相乘核对 L。先解 Ly=b，得到 (1/2,5/2)，再解 Lᵀx=y 得 (-1,5/2)。r₀=b、Ar₀=(10,8) 不成比例，故其相对最小多项式次数为 2，CG 恰两步求解。验收脚本另以有理数执行两步。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:55ea1f06-6862-5a71-94ba-5b5649c7deb0",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "strict_eligible": true,
+      "target_statement_hash": "bcecb0f1104f2225af943b1eb7fa6b793e871ae7972eba4c37d619cbf881b9ce",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:revision:K-CF5FD915C8",
+      "step_id": "NI206:revision:K-CF5FD915C8:spectral",
+      "step_text_hash": "a293862cb1c714f0843f825f856b020e45d7a7501bf5b3e182972a232c9e50a4",
+      "conditions": [
+        "A 为实对称／复 Hermitian"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:55ea1f06-6862-5a71-94ba-5b5649c7deb0",
+      "verification_level": "written_use_checked",
+      "actual_use": "由实对称／Hermitian 谱定理，二次型为 Σλ_i|y_i|²；检查特征向量及所有坐标即得正定和半正定的等价。若 λ_i≥0，以 Q diag(√λ_i)Q* 构造半正定平方根。若 B 半正定且 B²=A，则 B 与 A 交换，故保持 A 的每个特征空间。在 λ 特征空间 B 的非负特征值平方均为 λ，故限制为 √λ 乘恒等，推出唯一性。"
+    },
+    {
+      "relation_id": "mg:c1e3686d-3586-5dfa-b692-63a86833639e",
+      "source_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a",
+      "target_id": "mg:0884ddb4-1068-5516-b365-078fc4a84710",
+      "strict_eligible": true,
+      "target_statement_hash": "fdfa6935a27d5445241e6871e33009dca8041e90de94d5458b3c6f082f9afda6",
+      "source_version_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a@12727bd8ca4677777a5aca9062777d18de6a2abe1fb0629d4321a1917efe666c",
+      "route_id": "NI206:revision:NUM-CHOL-SOLVE",
+      "step_id": "NI206:revision:NUM-CHOL-SOLVE:exact",
+      "step_text_hash": "f8d58e3015c97d78570c10f76f2de8f3ddeea42fd3b1e6200eb6588ef1c6428f",
+      "conditions": [
+        "实对称正定；正常浮点范围，经典算法，(n+1)u<1；复数对应 Hermitian 正定与共轭转置。仅成功时应用因子误差界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:chol"
+      ],
+      "review_id": "NI206:mg:c1e3686d-3586-5dfa-b692-63a86833639e",
+      "verification_level": "written_use_checked",
+      "actual_use": "只补原条目的精确部分：正定分解每一步的 Schur 补保持正定，故精确的计算主元严格正，取唯一正根。所得 A=LLᵀ 后依次解 Ly=b、Lᵀx=y。若浮点主元变为非正，程序应停在该步，不能继续执行正根递推。浮点因子后向误差仍沿原来源级证明纲要。"
+    },
+    {
+      "relation_id": "mg:77af75dc-7ce9-5da7-a5d5-12e18f3b4ad0",
+      "source_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "target_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "strict_eligible": true,
+      "target_statement_hash": "dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "source_version_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9@bcecb0f1104f2225af943b1eb7fa6b793e871ae7972eba4c37d619cbf881b9ce",
+      "route_id": "NI206:NI-ENERGY",
+      "step_id": "NI206:NI-ENERGY:minimum",
+      "step_text_hash": "6df2a9ec9838204cb149b1990a901003f2d9dad49d47cdf6724d861c6cd82180",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:77af75dc-7ce9-5da7-a5d5-12e18f3b4ad0",
+      "verification_level": "written_use_checked",
+      "actual_use": "正定性由谱判别给全部特征值正，故可逆。用 Ax*=b 展开差值得平方误差式，正定性保证仅 x=x* 时等号。对 0<t<1，(1−t)E(x)+tE(y)−E((1−t)x+ty)=½t(1−t)‖x−y‖_A²，故严格凸。"
+    },
+    {
+      "relation_id": "mg:6e5344bb-e333-5430-b940-f87918e043d8",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:a4d9c43e-c44c-5957-9baf-df3c9cbbbc64",
+      "strict_eligible": true,
+      "target_statement_hash": "6b293db7ce300b2f3481a6f293e77ac4f2fc0af4e21c39c0a8faef7e94a67342",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-SD",
+      "step_id": "NI206:NI-SD:line",
+      "step_text_hash": "f308ee3ec4657ace1b2e8cd2580dc0fb10546f1d78bd6730c4ad067629e24379",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:sd"
+      ],
+      "review_id": "NI206:mg:6e5344bb-e333-5430-b940-f87918e043d8",
+      "verification_level": "written_use_checked",
+      "actual_use": "由梯度式，E(x_k+t r_k)=E(x_k)−t‖r_k‖₂²+½t²r_kᵀAr_k。正定性使分母正；一元极小给步长及下降量 ½‖r_k‖₂⁴/(r_kᵀAr_k)>0。沿单位方向最陡下降来自欧氏 Cauchy–Schwarz。"
+    },
+    {
+      "relation_id": "mg:8f10ca09-7ffa-5b26-a933-981838f818cd",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:a4d9c43e-c44c-5957-9baf-df3c9cbbbc64",
+      "strict_eligible": true,
+      "target_statement_hash": "6b293db7ce300b2f3481a6f293e77ac4f2fc0af4e21c39c0a8faef7e94a67342",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "NI206:NI-SD",
+      "step_id": "NI206:NI-SD:line",
+      "step_text_hash": "f308ee3ec4657ace1b2e8cd2580dc0fb10546f1d78bd6730c4ad067629e24379",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:sd"
+      ],
+      "review_id": "NI206:mg:8f10ca09-7ffa-5b26-a933-981838f818cd",
+      "verification_level": "written_use_checked",
+      "actual_use": "由梯度式，E(x_k+t r_k)=E(x_k)−t‖r_k‖₂²+½t²r_kᵀAr_k。正定性使分母正；一元极小给步长及下降量 ½‖r_k‖₂⁴/(r_kᵀAr_k)>0。沿单位方向最陡下降来自欧氏 Cauchy–Schwarz。"
+    },
+    {
+      "relation_id": "mg:4f9fb791-39d9-5c38-a923-7b9554eb485b",
+      "source_id": "mg:a4d9c43e-c44c-5957-9baf-df3c9cbbbc64",
+      "target_id": "mg:a1817242-9e2a-5fdd-ac5a-acb264698fd0",
+      "strict_eligible": true,
+      "target_statement_hash": "c39046ae1af42f897eb5160ac0684e2374750715fe43f12c6b8d9129cf751359",
+      "source_version_id": "mg:a4d9c43e-c44c-5957-9baf-df3c9cbbbc64@6b293db7ce300b2f3481a6f293e77ac4f2fc0af4e21c39c0a8faef7e94a67342",
+      "route_id": "NI206:NI-SD-BOUND",
+      "step_id": "NI206:NI-SD-BOUND:reduction",
+      "step_text_hash": "8a7463b886c104d62327a8417c92ae52403f9471b82406fdf66453a710c556db",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:sd"
+      ],
+      "review_id": "NI206:mg:4f9fb791-39d9-5c38-a923-7b9554eb485b",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 e=x−x*，则 r=−Ae。线极小给 ‖e_new‖_A²=‖e‖_A²−(rᵀr)²/(rᵀAr)，且 ‖e‖_A²=rᵀA⁻¹r。将 r 按正交谱分解，用平方坐标归一化为权重 w_i。设 a=Σw_iλ_i、c=Σw_i/λ_i。"
+    },
+    {
+      "relation_id": "mg:dfb9dcff-b3ea-5cec-aa4f-8ac2a18c53a3",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:a1817242-9e2a-5fdd-ac5a-acb264698fd0",
+      "strict_eligible": true,
+      "target_statement_hash": "c39046ae1af42f897eb5160ac0684e2374750715fe43f12c6b8d9129cf751359",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:NI-SD-BOUND",
+      "step_id": "NI206:NI-SD-BOUND:reduction",
+      "step_text_hash": "8a7463b886c104d62327a8417c92ae52403f9471b82406fdf66453a710c556db",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:sd"
+      ],
+      "review_id": "NI206:mg:dfb9dcff-b3ea-5cec-aa4f-8ac2a18c53a3",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 e=x−x*，则 r=−Ae。线极小给 ‖e_new‖_A²=‖e‖_A²−(rᵀr)²/(rᵀAr)，且 ‖e‖_A²=rᵀA⁻¹r。将 r 按正交谱分解，用平方坐标归一化为权重 w_i。设 a=Σw_iλ_i、c=Σw_i/λ_i。"
+    },
+    {
+      "relation_id": "mg:4a5d7db8-7ee7-5216-a3d7-19563a5f1115",
+      "source_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b",
+      "target_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "strict_eligible": true,
+      "target_statement_hash": "ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "source_version_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b@e9232aad404fb927eeb381678c1f5f4411d6dea83617ad27edbbe8b711e65d5f",
+      "route_id": "NI206:NI-RELATIVE-MINPOLY",
+      "step_id": "NI206:NI-RELATIVE-MINPOLY:first",
+      "step_text_hash": "065dcb3f2a06dd078a9966d0e199f3f5ac9f9d354e0fc73dd335358b0c6e7f1b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:4a5d7db8-7ee7-5216-a3d7-19563a5f1115",
+      "verification_level": "written_use_checked",
+      "actual_use": "第一个线性依赖把 A^d r₀ 表成低阶向量组合，得到唯一首一多项式及 K_d 的 A 不变性。较早向量独立，较晚幂均留在 K_d，得维数式。若任意 q(A)r₀=0，用带余除法除以 m，余式也零化 r₀，次数较小故为零。算子最小多项式零化所有向量，故被此 m 整除。"
+    },
+    {
+      "relation_id": "mg:4708ca4e-7339-5f68-96e6-f952bd4dcee7",
+      "source_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58",
+      "target_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "strict_eligible": true,
+      "target_statement_hash": "ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "source_version_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58@0b27293ba7db227478e449a23d20008c5e7c0cd26161ef7a17c28c2850393ad7",
+      "route_id": "NI206:NI-RELATIVE-MINPOLY",
+      "step_id": "NI206:NI-RELATIVE-MINPOLY:first",
+      "step_text_hash": "065dcb3f2a06dd078a9966d0e199f3f5ac9f9d354e0fc73dd335358b0c6e7f1b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:4708ca4e-7339-5f68-96e6-f952bd4dcee7",
+      "verification_level": "written_use_checked",
+      "actual_use": "第一个线性依赖把 A^d r₀ 表成低阶向量组合，得到唯一首一多项式及 K_d 的 A 不变性。较早向量独立，较晚幂均留在 K_d，得维数式。若任意 q(A)r₀=0，用带余除法除以 m，余式也零化 r₀，次数较小故为零。算子最小多项式零化所有向量，故被此 m 整除。"
+    },
+    {
+      "relation_id": "mg:48551397-34e1-53af-a587-73341d239e59",
+      "source_id": "mg:8279ee13-ff59-5630-9363-7d3799add348",
+      "target_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "strict_eligible": true,
+      "target_statement_hash": "ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "source_version_id": "mg:8279ee13-ff59-5630-9363-7d3799add348@8c81214ab7c84d3122b35c81c544be72396f32b3e594c46be7cda1cbb0e8fc6f",
+      "route_id": "NI206:NI-RELATIVE-MINPOLY",
+      "step_id": "NI206:NI-RELATIVE-MINPOLY:first",
+      "step_text_hash": "065dcb3f2a06dd078a9966d0e199f3f5ac9f9d354e0fc73dd335358b0c6e7f1b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:48551397-34e1-53af-a587-73341d239e59",
+      "verification_level": "written_use_checked",
+      "actual_use": "第一个线性依赖把 A^d r₀ 表成低阶向量组合，得到唯一首一多项式及 K_d 的 A 不变性。较早向量独立，较晚幂均留在 K_d，得维数式。若任意 q(A)r₀=0，用带余除法除以 m，余式也零化 r₀，次数较小故为零。算子最小多项式零化所有向量，故被此 m 整除。"
+    },
+    {
+      "relation_id": "mg:07652040-a49c-5d06-a4a8-fa4739303006",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "strict_eligible": true,
+      "target_statement_hash": "ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:NI-RELATIVE-MINPOLY",
+      "step_id": "NI206:NI-RELATIVE-MINPOLY:active",
+      "step_text_hash": "94affe37a0296b12e51237e224a615894bc8fa86b62def70352392e9fc5316e7",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:07652040-a49c-5d06-a4a8-fa4739303006",
+      "verification_level": "written_use_checked",
+      "actual_use": "正交谱分解把 m(A)r₀ 的各特征分量写成 m(λ)乘原投影。零化等价于在每个活跃特征值为零，最小首一多项式即这些不同线性因子的积。因 λ>0，m(0)≠0。"
+    },
+    {
+      "relation_id": "mg:53eccd88-3770-5097-bcb5-2099b3436516",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:f5daad9e-93f0-5cb8-a85a-07ea49f3ecb4",
+      "strict_eligible": true,
+      "target_statement_hash": "adbe04f5777ad560652123ffbd2d81013f2ca1783d2109930232fb9941be74c5",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-GALERKIN",
+      "step_id": "NI206:NI-GALERKIN:projection",
+      "step_text_hash": "238009ef6a3e6e614c6a0ac49d17dd3a0ac81dec72b367c9f43d359113ac2538",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:53eccd88-3770-5097-bcb5-2099b3436516",
+      "verification_level": "written_use_checked",
+      "actual_use": "能量差等于 A 范数平方的半数。有限维 A 内积空间是 Hilbert，仿射子空间闭且凸，Hilbert 最佳逼近给存在唯一。若 y=x+tv，沿直线取导数得 vᵀr=0。反向若此条件成立，能量差 E(x+v)−E(x)=½vᵀAv≥0，且等号只在 v=0。"
+    },
+    {
+      "relation_id": "mg:d878d9f5-1c36-5254-96bc-7513afa53231",
+      "source_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+      "target_id": "mg:f5daad9e-93f0-5cb8-a85a-07ea49f3ecb4",
+      "strict_eligible": true,
+      "target_statement_hash": "adbe04f5777ad560652123ffbd2d81013f2ca1783d2109930232fb9941be74c5",
+      "source_version_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639@c6b135e7588f49842d4ad212e61cf460232efc5ab10863e9da6be389009c1327",
+      "route_id": "NI206:NI-GALERKIN",
+      "step_id": "NI206:NI-GALERKIN:projection",
+      "step_text_hash": "238009ef6a3e6e614c6a0ac49d17dd3a0ac81dec72b367c9f43d359113ac2538",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:d878d9f5-1c36-5254-96bc-7513afa53231",
+      "verification_level": "written_use_checked",
+      "actual_use": "能量差等于 A 范数平方的半数。有限维 A 内积空间是 Hilbert，仿射子空间闭且凸，Hilbert 最佳逼近给存在唯一。若 y=x+tv，沿直线取导数得 vᵀr=0。反向若此条件成立，能量差 E(x+v)−E(x)=½vᵀAv≥0，且等号只在 v=0。"
+    },
+    {
+      "relation_id": "mg:31aa2547-2ee5-5d35-bc12-185d30bef023",
+      "source_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b",
+      "target_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "strict_eligible": true,
+      "target_statement_hash": "6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "source_version_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b@e9232aad404fb927eeb381678c1f5f4411d6dea83617ad27edbbe8b711e65d5f",
+      "route_id": "NI206:NI-CG",
+      "step_id": "NI206:NI-CG:start",
+      "step_text_hash": "312f823e5e4865c3c40c54ad8644a3c331021f88e7e657ca4641ecb979adb0e9",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:31aa2547-2ee5-5d35-bc12-185d30bef023",
+      "verification_level": "written_use_checked",
+      "actual_use": "归纳保持：p₀,…,p_{k−1} 是 K_k 的 A 共轭基，r_k∈K_{k+1} 且垂直 K_k，p_k=r_k 加上 K_k 中的向量且与旧方向 A 共轭。k=0 成立。因 r_k≠0，p_k 在 K_k 外并与旧方向张成 K_{k+1}（后者最多 k+1 维）。p_kᵀr_k=‖r_k‖₂²，且 p_kᵀAp_k>0，故沿 p_k 的能量最优步长正是 α_k。"
+    },
+    {
+      "relation_id": "mg:c1cee3a2-d45b-5aea-af4b-924cf61daac9",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "strict_eligible": true,
+      "target_statement_hash": "6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-CG",
+      "step_id": "NI206:NI-CG:start",
+      "step_text_hash": "312f823e5e4865c3c40c54ad8644a3c331021f88e7e657ca4641ecb979adb0e9",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:c1cee3a2-d45b-5aea-af4b-924cf61daac9",
+      "verification_level": "written_use_checked",
+      "actual_use": "归纳保持：p₀,…,p_{k−1} 是 K_k 的 A 共轭基，r_k∈K_{k+1} 且垂直 K_k，p_k=r_k 加上 K_k 中的向量且与旧方向 A 共轭。k=0 成立。因 r_k≠0，p_k 在 K_k 外并与旧方向张成 K_{k+1}（后者最多 k+1 维）。p_kᵀr_k=‖r_k‖₂²，且 p_kᵀAp_k>0，故沿 p_k 的能量最优步长正是 α_k。"
+    },
+    {
+      "relation_id": "mg:27c71a6c-167a-5ecd-bd23-b92a01336d2d",
+      "source_id": "mg:f5daad9e-93f0-5cb8-a85a-07ea49f3ecb4",
+      "target_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "strict_eligible": true,
+      "target_statement_hash": "6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "source_version_id": "mg:f5daad9e-93f0-5cb8-a85a-07ea49f3ecb4@adbe04f5777ad560652123ffbd2d81013f2ca1783d2109930232fb9941be74c5",
+      "route_id": "NI206:NI-CG",
+      "step_id": "NI206:NI-CG:update",
+      "step_text_hash": "014d9e2db238996c740bd0a7cf7b38bc6bc95a72ccd5ec645e11a94358d89c74",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:27c71a6c-167a-5ecd-bd23-b92a01336d2d",
+      "verification_level": "written_use_checked",
+      "actual_use": "新残差是精确残差。对 i<k，由 r_k⊥p_i 及 p_iᵀAp_k=0 得 r_{k+1}⊥p_i；精确线极小给 r_{k+1}⊥p_k，故垂直 K_{k+1}。以前各残差 r_i∈K_{i+1}⊆K_{k+1}，故残差两两正交。新点在 x₀+K_{k+1}，Galerkin 条件给 A 最佳逼近和能量极小。"
+    },
+    {
+      "relation_id": "mg:8d1ba1d2-1336-5738-a4f1-963f62def236",
+      "source_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "target_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "strict_eligible": true,
+      "target_statement_hash": "91295b48640ac2c6595017a5ad53cb72daa814ef0c8ca3de4ff06e448e2bb511",
+      "source_version_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820@ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "route_id": "NI206:NI-CG-STOP",
+      "step_id": "NI206:NI-CG-STOP:degree",
+      "step_text_hash": "56702eee9d29bdc5e51aa54b1d9d94996bedaface9eecf0a65a246c955e4dff2",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:8d1ba1d2-1336-5738-a4f1-963f62def236",
+      "verification_level": "written_use_checked",
+      "actual_use": "K_d 不变且 A 的限制单射，故在有限维 K_d 上满射，A⁻¹r₀∈K_d。第 d 步的能量最优点必为精确解；若更早结束，残差多项式 p(0)=1 将以更低次数零化 r₀，矛盾。"
+    },
+    {
+      "relation_id": "mg:c9c4c1e3-bcac-556c-bbfd-66107cbb60df",
+      "source_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b",
+      "target_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "strict_eligible": true,
+      "target_statement_hash": "91295b48640ac2c6595017a5ad53cb72daa814ef0c8ca3de4ff06e448e2bb511",
+      "source_version_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b@e9232aad404fb927eeb381678c1f5f4411d6dea83617ad27edbbe8b711e65d5f",
+      "route_id": "NI206:NI-CG-STOP",
+      "step_id": "NI206:NI-CG-STOP:degree",
+      "step_text_hash": "56702eee9d29bdc5e51aa54b1d9d94996bedaface9eecf0a65a246c955e4dff2",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:c9c4c1e3-bcac-556c-bbfd-66107cbb60df",
+      "verification_level": "written_use_checked",
+      "actual_use": "K_d 不变且 A 的限制单射，故在有限维 K_d 上满射，A⁻¹r₀∈K_d。第 d 步的能量最优点必为精确解；若更早结束，残差多项式 p(0)=1 将以更低次数零化 r₀，矛盾。"
+    },
+    {
+      "relation_id": "mg:8bf99cf2-e11d-57b8-9b5c-c67ba44f0e1c",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "strict_eligible": true,
+      "target_statement_hash": "91295b48640ac2c6595017a5ad53cb72daa814ef0c8ca3de4ff06e448e2bb511",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "NI206:NI-CG-STOP",
+      "step_id": "NI206:NI-CG-STOP:degree",
+      "step_text_hash": "56702eee9d29bdc5e51aa54b1d9d94996bedaface9eecf0a65a246c955e4dff2",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cg"
+      ],
+      "review_id": "NI206:mg:8bf99cf2-e11d-57b8-9b5c-c67ba44f0e1c",
+      "verification_level": "written_use_checked",
+      "actual_use": "K_d 不变且 A 的限制单射，故在有限维 K_d 上满射，A⁻¹r₀∈K_d。第 d 步的能量最优点必为精确解；若更早结束，残差多项式 p(0)=1 将以更低次数零化 r₀，矛盾。"
+    },
+    {
+      "relation_id": "mg:135f31d2-4cb2-58ff-b2c5-4d6ab3b67802",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "strict_eligible": true,
+      "target_statement_hash": "e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:NI-SPD-COND",
+      "step_id": "NI206:NI-SPD-COND:spectrum",
+      "step_text_hash": "532bbe4bb3ef8270dfedf267d8d607299365cc2a98e71905472bd87d0117e450",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:135f31d2-4cb2-58ff-b2c5-4d6ab3b67802",
+      "verification_level": "written_use_checked",
+      "actual_use": "正交谱分解保欧氏范数，A 和 A⁻¹ 在谱坐标上分别乘 λ 和 1/λ。正定性给 λ>0，故两个谱范数分别是最大 λ 和最大 1/λ，可在相应特征向量达到。固定右端问题的最坏相对条件数沿用原从属范数结果。"
+    },
+    {
+      "relation_id": "mg:8ba370e4-ef60-570e-b43f-0d00f39ad990",
+      "source_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "target_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "strict_eligible": true,
+      "target_statement_hash": "e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "source_version_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9@bcecb0f1104f2225af943b1eb7fa6b793e871ae7972eba4c37d619cbf881b9ce",
+      "route_id": "NI206:NI-SPD-COND",
+      "step_id": "NI206:NI-SPD-COND:spectrum",
+      "step_text_hash": "532bbe4bb3ef8270dfedf267d8d607299365cc2a98e71905472bd87d0117e450",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:8ba370e4-ef60-570e-b43f-0d00f39ad990",
+      "verification_level": "written_use_checked",
+      "actual_use": "正交谱分解保欧氏范数，A 和 A⁻¹ 在谱坐标上分别乘 λ 和 1/λ。正定性给 λ>0，故两个谱范数分别是最大 λ 和最大 1/λ，可在相应特征向量达到。固定右端问题的最坏相对条件数沿用原从属范数结果。"
+    },
+    {
+      "relation_id": "mg:7761d0bc-f1ca-5541-9707-4b27e50f555b",
+      "source_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "target_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "strict_eligible": true,
+      "target_statement_hash": "e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "source_version_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a@d5f0ba8e313d506d32ca27cee8c4103f54566620a9282451f71a084aeec8c294",
+      "route_id": "NI206:NI-SPD-COND",
+      "step_id": "NI206:NI-SPD-COND:spectrum",
+      "step_text_hash": "532bbe4bb3ef8270dfedf267d8d607299365cc2a98e71905472bd87d0117e450",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:7761d0bc-f1ca-5541-9707-4b27e50f555b",
+      "verification_level": "written_use_checked",
+      "actual_use": "正交谱分解保欧氏范数，A 和 A⁻¹ 在谱坐标上分别乘 λ 和 1/λ。正定性给 λ>0，故两个谱范数分别是最大 λ 和最大 1/λ，可在相应特征向量达到。固定右端问题的最坏相对条件数沿用原从属范数结果。"
+    },
+    {
+      "relation_id": "mg:4481a39d-bfc9-58ed-b1eb-770144056900",
+      "source_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b",
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "strict_eligible": true,
+      "target_statement_hash": "24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "source_version_id": "mg:e8ca4432-125d-550b-b22d-6cae4963de4b@e9232aad404fb927eeb381678c1f5f4411d6dea83617ad27edbbe8b711e65d5f",
+      "route_id": "NI206:NI-CG-BOUND",
+      "step_id": "NI206:NI-CG-BOUND:polynomial",
+      "step_text_hash": "51c73c659d805c37be2bc898ee96f29fba000818887c552fbd29bc30f7d9cb8b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cheb"
+      ],
+      "review_id": "NI206:mg:4481a39d-bfc9-58ed-b1eb-770144056900",
+      "verification_level": "written_use_checked",
+      "actual_use": "仿射 Krylov 试探点误差恰是 p(A)e₀（deg p≤k，p(0)=1）。CG 取 A 范数最小值。谱坐标中 ‖p(A)e₀‖_A²=Σλ_i|p(λ_i)|²|e₀,i|²≤(max_[m,L]|p|)²‖e₀‖_A²，其中 m,L 是谱端点，κ=L/m。"
+    },
+    {
+      "relation_id": "mg:20638464-f6c1-59e9-b3c9-bafb26181dc2",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "strict_eligible": true,
+      "target_statement_hash": "24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "NI206:NI-CG-BOUND",
+      "step_id": "NI206:NI-CG-BOUND:polynomial",
+      "step_text_hash": "51c73c659d805c37be2bc898ee96f29fba000818887c552fbd29bc30f7d9cb8b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cheb"
+      ],
+      "review_id": "NI206:mg:20638464-f6c1-59e9-b3c9-bafb26181dc2",
+      "verification_level": "written_use_checked",
+      "actual_use": "仿射 Krylov 试探点误差恰是 p(A)e₀（deg p≤k，p(0)=1）。CG 取 A 范数最小值。谱坐标中 ‖p(A)e₀‖_A²=Σλ_i|p(λ_i)|²|e₀,i|²≤(max_[m,L]|p|)²‖e₀‖_A²，其中 m,L 是谱端点，κ=L/m。"
+    },
+    {
+      "relation_id": "mg:9362df95-702c-5420-963b-4cbd0be7d269",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "strict_eligible": true,
+      "target_statement_hash": "24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:NI-CG-BOUND",
+      "step_id": "NI206:NI-CG-BOUND:polynomial",
+      "step_text_hash": "51c73c659d805c37be2bc898ee96f29fba000818887c552fbd29bc30f7d9cb8b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cheb"
+      ],
+      "review_id": "NI206:mg:9362df95-702c-5420-963b-4cbd0be7d269",
+      "verification_level": "written_use_checked",
+      "actual_use": "仿射 Krylov 试探点误差恰是 p(A)e₀（deg p≤k，p(0)=1）。CG 取 A 范数最小值。谱坐标中 ‖p(A)e₀‖_A²=Σλ_i|p(λ_i)|²|e₀,i|²≤(max_[m,L]|p|)²‖e₀‖_A²，其中 m,L 是谱端点，κ=L/m。"
+    },
+    {
+      "relation_id": "mg:59ed8410-d665-5d89-a791-8ae6b8ceb7ab",
+      "source_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "strict_eligible": true,
+      "target_statement_hash": "24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "source_version_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9@e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "route_id": "NI206:NI-CG-BOUND",
+      "step_id": "NI206:NI-CG-BOUND:polynomial",
+      "step_text_hash": "51c73c659d805c37be2bc898ee96f29fba000818887c552fbd29bc30f7d9cb8b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cheb"
+      ],
+      "review_id": "NI206:mg:59ed8410-d665-5d89-a791-8ae6b8ceb7ab",
+      "verification_level": "written_use_checked",
+      "actual_use": "仿射 Krylov 试探点误差恰是 p(A)e₀（deg p≤k，p(0)=1）。CG 取 A 范数最小值。谱坐标中 ‖p(A)e₀‖_A²=Σλ_i|p(λ_i)|²|e₀,i|²≤(max_[m,L]|p|)²‖e₀‖_A²，其中 m,L 是谱端点，κ=L/m。"
+    },
+    {
+      "relation_id": "mg:e1656c6d-6d81-5a38-a553-26db2b62ea02",
+      "source_id": "mg:10a3c33f-8485-5fcc-86e1-5c84d05938c1",
+      "target_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "strict_eligible": true,
+      "target_statement_hash": "24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "source_version_id": "mg:10a3c33f-8485-5fcc-86e1-5c84d05938c1@9591fa8138c6f532c3fc8752389c820532d5f4668c90c293690bbd793fabd76a",
+      "route_id": "NI206:NI-CG-BOUND",
+      "step_id": "NI206:NI-CG-BOUND:bound",
+      "step_text_hash": "50a36305ebcfcb422cf5ce75533f3f81d3ce5908f35b2da0e5d277333c528a7c",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:cheb"
+      ],
+      "review_id": "NI206:mg:e1656c6d-6d81-5a38-a553-26db2b62ea02",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Chebyshev 的 p_k，给上界 1/T_k(c)≤2ρ⁻ᵏ。将 c=(κ+1)/(κ−1) 代入，ρ=(√κ+1)/(√κ−1)，化得所述界。若谱只有一个值，A 是正标量乘 I，首步即解（或初始已解）。"
+    },
+    {
+      "relation_id": "mg:b91da2e3-8c30-5656-a44b-0bd4209cc025",
+      "source_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "target_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "strict_eligible": true,
+      "target_statement_hash": "f53b57020576b10a41d6c9016d1f79ef7752463be4771ec32214376d244810d9",
+      "source_version_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9@bcecb0f1104f2225af943b1eb7fa6b793e871ae7972eba4c37d619cbf881b9ce",
+      "route_id": "NI206:NI-PCG-TRANSFORM",
+      "step_id": "NI206:NI-PCG-TRANSFORM:spd",
+      "step_text_hash": "d59d5f5b5a72e24428c23b34ad8f00a4a4b1bf482a3ca19a2baa5fbdbeea0b74",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "M 固定、实对称正定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:b91da2e3-8c30-5656-a44b-0bd4209cc025",
+      "verification_level": "written_use_checked",
+      "actual_use": "正定平方根给 S 对称可逆。B 对称，vᵀBv=(S⁻¹v)ᵀA(S⁻¹v)>0；代入 y=Sx 得系统。M(M⁻¹A)=A，故 M 自伴性。若 A=[[4,3],[3,9]]、M=diag(4,9)，左预条件矩阵两非对角元分别 3/4、1/3，不欧氏对称。"
+    },
+    {
+      "relation_id": "mg:9e927770-18d3-524f-a510-dd26d4a271a1",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "strict_eligible": true,
+      "target_statement_hash": "f53b57020576b10a41d6c9016d1f79ef7752463be4771ec32214376d244810d9",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-PCG-TRANSFORM",
+      "step_id": "NI206:NI-PCG-TRANSFORM:energy",
+      "step_text_hash": "e72a0c13237b7591961bf2356f52e5e82f8526d096a9ba1aa44f7af4d9849156",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "M 固定、实对称正定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:9e927770-18d3-524f-a510-dd26d4a271a1",
+      "verification_level": "written_use_checked",
+      "actual_use": "E(S⁻¹y)=½yᵀBy−(S⁻¹b)ᵀy，且 ‖y−y*‖_B=‖x−x*‖_A。B 的谱条件数是变换后 CG 误差界所用的量。"
+    },
+    {
+      "relation_id": "mg:24318f52-9673-5052-a6ae-62232735be13",
+      "source_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "target_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "strict_eligible": true,
+      "target_statement_hash": "f53b57020576b10a41d6c9016d1f79ef7752463be4771ec32214376d244810d9",
+      "source_version_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9@e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "route_id": "NI206:NI-PCG-TRANSFORM",
+      "step_id": "NI206:NI-PCG-TRANSFORM:energy",
+      "step_text_hash": "e72a0c13237b7591961bf2356f52e5e82f8526d096a9ba1aa44f7af4d9849156",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "M 固定、实对称正定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:24318f52-9673-5052-a6ae-62232735be13",
+      "verification_level": "written_use_checked",
+      "actual_use": "E(S⁻¹y)=½yᵀBy−(S⁻¹b)ᵀy，且 ‖y−y*‖_B=‖x−x*‖_A。B 的谱条件数是变换后 CG 误差界所用的量。"
+    },
+    {
+      "relation_id": "mg:5f35d071-1d7f-5e4e-a675-2e380866f560",
+      "source_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "target_id": "mg:511fa1e2-9861-57ff-9cbd-28a704f00ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "05a6c90ae18405ce33b948a79313ff11572c6ec88e9a9f3a2d616d83e0e4f35e",
+      "source_version_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea@f53b57020576b10a41d6c9016d1f79ef7752463be4771ec32214376d244810d9",
+      "route_id": "NI206:NI-PCG",
+      "step_id": "NI206:NI-PCG:pullback",
+      "step_text_hash": "59eb0e5b611aee5fa4306f2a07dc54331830759e33b0bd606074f79516f20d69",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。",
+        "M 固定 SPD；M z_k=r_k 精确求解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:5f35d071-1d7f-5e4e-a675-2e380866f560",
+      "verification_level": "written_use_checked",
+      "actual_use": "变换残差 ρ=S⁻¹r，若变换搜索方向为 d，原方向 p=S⁻¹d。于是 ‖ρ‖²=rᵀM⁻¹r=rᵀz>0（r≠0），dᵀBd=pᵀAp>0。将变换 CG 的每个式子乘相应 S 或 S⁻¹：变换梯度项 S⁻¹ρ=M⁻¹r=z，残差、步长及方向更新即上述式子。无需显式形成 B 或 S。"
+    },
+    {
+      "relation_id": "mg:c3563317-7ada-5961-bf42-a836668d64df",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:511fa1e2-9861-57ff-9cbd-28a704f00ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "05a6c90ae18405ce33b948a79313ff11572c6ec88e9a9f3a2d616d83e0e4f35e",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "NI206:NI-PCG",
+      "step_id": "NI206:NI-PCG:pullback",
+      "step_text_hash": "59eb0e5b611aee5fa4306f2a07dc54331830759e33b0bd606074f79516f20d69",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。",
+        "M 固定 SPD；M z_k=r_k 精确求解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:c3563317-7ada-5961-bf42-a836668d64df",
+      "verification_level": "written_use_checked",
+      "actual_use": "变换残差 ρ=S⁻¹r，若变换搜索方向为 d，原方向 p=S⁻¹d。于是 ‖ρ‖²=rᵀM⁻¹r=rᵀz>0（r≠0），dᵀBd=pᵀAp>0。将变换 CG 的每个式子乘相应 S 或 S⁻¹：变换梯度项 S⁻¹ρ=M⁻¹r=z，残差、步长及方向更新即上述式子。无需显式形成 B 或 S。"
+    },
+    {
+      "relation_id": "mg:1eee1c44-1797-5bef-96b6-2dfb0bc91a37",
+      "source_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b",
+      "target_id": "mg:511fa1e2-9861-57ff-9cbd-28a704f00ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "05a6c90ae18405ce33b948a79313ff11572c6ec88e9a9f3a2d616d83e0e4f35e",
+      "source_version_id": "mg:28d12ee1-a0d7-50fd-b33d-85240491597b@24790b06e9efa559eb2f908f45cb1d4438216e113e23ff12c648375cf44e746a",
+      "route_id": "NI206:NI-PCG",
+      "step_id": "NI206:NI-PCG:optimal",
+      "step_text_hash": "5538394138e4c5ef60544efa88c069821f9a047ac2047d6c0e9dff1d6d657ad0",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "精确算术，若残差为零立即停止；停止后可把迭代点恒置为精确解。",
+        "M 固定 SPD；M z_k=r_k 精确求解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:1eee1c44-1797-5bef-96b6-2dfb0bc91a37",
+      "verification_level": "written_use_checked",
+      "actual_use": "变换 CG 的试探修正空间为 K_k(B,ρ₀)。由变换能量式，原坐标最优空间为 x₀+S⁻¹K_k(B,ρ₀)；等同于 x₀+K_k(M⁻¹A,z₀)（逐幂使用相似）。原 A 范数误差满足将 κ₂(B) 代入 CG 的 Chebyshev 界。"
+    },
+    {
+      "relation_id": "mg:cbf335c9-c6bf-55d7-9369-42974090242d",
+      "source_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea",
+      "target_id": "mg:a8d33175-4b9c-5bd2-b086-e5b8036c3d9a",
+      "strict_eligible": true,
+      "target_statement_hash": "4d0bb150c08134eb8378214de471a88eee90003425c9b15308ff816d6035fcb4",
+      "source_version_id": "mg:d5080c75-7a84-5f36-961a-689bb89b80ea@f53b57020576b10a41d6c9016d1f79ef7752463be4771ec32214376d244810d9",
+      "route_id": "NI206:NI-JACOBI",
+      "step_id": "NI206:NI-JACOBI:diagonal",
+      "step_text_hash": "525777b97e500f5fd9b7bead60dcff498d745e1c2f5da4449d12bc27ba11f876",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:cbf335c9-c6bf-55d7-9369-42974090242d",
+      "verification_level": "written_use_checked",
+      "actual_use": "A_ii=e_iᵀAe_i>0，故 M SPD 且对角求解合法。若 A 对角，M=A，B=I，κ 降为 1（除非原本就是 1）。"
+    },
+    {
+      "relation_id": "mg:885fbd74-6747-53d8-91b5-f82f25322eb5",
+      "source_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "target_id": "mg:a8d33175-4b9c-5bd2-b086-e5b8036c3d9a",
+      "strict_eligible": true,
+      "target_statement_hash": "4d0bb150c08134eb8378214de471a88eee90003425c9b15308ff816d6035fcb4",
+      "source_version_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9@e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "route_id": "NI206:NI-JACOBI",
+      "step_id": "NI206:NI-JACOBI:no-gain",
+      "step_text_hash": "9039f829718658894e9a766e4b7ce773f31a797554ca570f67b588cdb9f7c1d1",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:885fbd74-6747-53d8-91b5-f82f25322eb5",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 A=[[2,1,0],[1,2,0],[0,0,1]]，谱为 1,1,3。Jacobi M=diag(2,2,1)，对称变换的前两维块为 [[1,1/2],[1/2,1]]，谱为 1/2,1,3/2，故两种条件数都为 3。SPD 合法性与谱改善是两项独立检验。"
+    },
+    {
+      "relation_id": "mg:ceb10655-b630-526a-b973-43580b12a24e",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:f977c692-c146-5efb-b184-df8586e16035",
+      "strict_eligible": true,
+      "target_statement_hash": "85ad99a0784e0f3023f7789f07fac8a4c3ab9c7c0991bbefbbab34285ed12ca8",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-PREC-ERROR",
+      "step_id": "NI206:NI-PREC-ERROR:inner",
+      "step_text_hash": "92770757e42c095e2ca7cea56d046e853698266454529d8beeca7ea14d26011a",
+      "conditions": [
+        "M 为固定 SPD。这里范数估计针对固定数据的精确算式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:ceb10655-b630-526a-b973-43580b12a24e",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 ẑ−z=−M⁻¹ρ 得范数等式。内积误差为 −rᵀM⁻¹ρ，关于 M⁻¹ 内积用 Cauchy–Schwarz。如果 ‖ρ‖_{M⁻¹}≤ε‖r‖_{M⁻¹} 且 ε<1，则精确评价的 rᵀẑ 为正（r≠0），相对偏离至多 ε。"
+    },
+    {
+      "relation_id": "mg:fc3b7721-ed1d-50a0-966b-2bc07a7d69e0",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:f977c692-c146-5efb-b184-df8586e16035",
+      "strict_eligible": true,
+      "target_statement_hash": "85ad99a0784e0f3023f7789f07fac8a4c3ab9c7c0991bbefbbab34285ed12ca8",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "NI206:NI-PREC-ERROR",
+      "step_id": "NI206:NI-PREC-ERROR:inner",
+      "step_text_hash": "92770757e42c095e2ca7cea56d046e853698266454529d8beeca7ea14d26011a",
+      "conditions": [
+        "M 为固定 SPD。这里范数估计针对固定数据的精确算式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:pcg"
+      ],
+      "review_id": "NI206:mg:fc3b7721-ed1d-50a0-966b-2bc07a7d69e0",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 ẑ−z=−M⁻¹ρ 得范数等式。内积误差为 −rᵀM⁻¹ρ，关于 M⁻¹ 内积用 Cauchy–Schwarz。如果 ‖ρ‖_{M⁻¹}≤ε‖r‖_{M⁻¹} 且 ε<1，则精确评价的 rᵀẑ 为正（r≠0），相对偏离至多 ε。"
+    },
+    {
+      "relation_id": "mg:ce024f08-0543-5212-93f7-a9bf55052bb1",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "strict_eligible": true,
+      "target_statement_hash": "0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "NI206:NI-RESIDUAL",
+      "step_id": "NI206:NI-RESIDUAL:identity",
+      "step_text_hash": "4dd42cacc04aa88a44833dbb3b735d6ff4bc39f31d4605396dcce87afdddf027",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "使用真实残差。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:ce024f08-0543-5212-93f7-a9bf55052bb1",
+      "verification_level": "written_use_checked",
+      "actual_use": "e=−A⁻¹r。谱分解给 ‖A⁻¹‖₂=1/m；能量平方等于 rᵀA⁻¹r。沿用 NUM-RESID 的相对版本（b≠0）。在允许非结构化联合扰动的模型下，用 NUM-ETA 得 η=‖r‖₂/(‖A‖₂‖x‖₂+‖b‖₂)（分母非零）。该表达并非保持 A 对称正定的结构化后向误差。"
+    },
+    {
+      "relation_id": "mg:40e24456-0d38-5bc1-a22a-1bb0da5ed0e4",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "strict_eligible": true,
+      "target_statement_hash": "0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-RESIDUAL",
+      "step_id": "NI206:NI-RESIDUAL:identity",
+      "step_text_hash": "4dd42cacc04aa88a44833dbb3b735d6ff4bc39f31d4605396dcce87afdddf027",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "使用真实残差。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:40e24456-0d38-5bc1-a22a-1bb0da5ed0e4",
+      "verification_level": "written_use_checked",
+      "actual_use": "e=−A⁻¹r。谱分解给 ‖A⁻¹‖₂=1/m；能量平方等于 rᵀA⁻¹r。沿用 NUM-RESID 的相对版本（b≠0）。在允许非结构化联合扰动的模型下，用 NUM-ETA 得 η=‖r‖₂/(‖A‖₂‖x‖₂+‖b‖₂)（分母非零）。该表达并非保持 A 对称正定的结构化后向误差。"
+    },
+    {
+      "relation_id": "mg:72c653da-9bb4-502d-b85a-dd7a65bb6b77",
+      "source_id": "mg:9ba9ed12-fa57-5584-8bb4-25352434d33a",
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "strict_eligible": true,
+      "target_statement_hash": "0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "source_version_id": "mg:9ba9ed12-fa57-5584-8bb4-25352434d33a@cafe8ba89a5271f2bfd3fd3478100c35adcf94264261bc75d38accfe831060eb",
+      "route_id": "NI206:NI-RESIDUAL",
+      "step_id": "NI206:NI-RESIDUAL:identity",
+      "step_text_hash": "4dd42cacc04aa88a44833dbb3b735d6ff4bc39f31d4605396dcce87afdddf027",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "使用真实残差。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:72c653da-9bb4-502d-b85a-dd7a65bb6b77",
+      "verification_level": "written_use_checked",
+      "actual_use": "e=−A⁻¹r。谱分解给 ‖A⁻¹‖₂=1/m；能量平方等于 rᵀA⁻¹r。沿用 NUM-RESID 的相对版本（b≠0）。在允许非结构化联合扰动的模型下，用 NUM-ETA 得 η=‖r‖₂/(‖A‖₂‖x‖₂+‖b‖₂)（分母非零）。该表达并非保持 A 对称正定的结构化后向误差。"
+    },
+    {
+      "relation_id": "mg:327f840c-e179-5f04-9baf-41771a9a380f",
+      "source_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662",
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "strict_eligible": true,
+      "target_statement_hash": "0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "source_version_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662@ce27c8aa153ac50bfef8b346244b1dbd077b8c7242eb98d916153d9e1af8582d",
+      "route_id": "NI206:NI-RESIDUAL",
+      "step_id": "NI206:NI-RESIDUAL:identity",
+      "step_text_hash": "4dd42cacc04aa88a44833dbb3b735d6ff4bc39f31d4605396dcce87afdddf027",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "使用真实残差。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:327f840c-e179-5f04-9baf-41771a9a380f",
+      "verification_level": "written_use_checked",
+      "actual_use": "e=−A⁻¹r。谱分解给 ‖A⁻¹‖₂=1/m；能量平方等于 rᵀA⁻¹r。沿用 NUM-RESID 的相对版本（b≠0）。在允许非结构化联合扰动的模型下，用 NUM-ETA 得 η=‖r‖₂/(‖A‖₂‖x‖₂+‖b‖₂)（分母非零）。该表达并非保持 A 对称正定的结构化后向误差。"
+    },
+    {
+      "relation_id": "mg:23057331-e61a-5d65-b67d-a3b65a7cad1b",
+      "source_id": "mg:ec91eb03-10d8-56a7-b353-e507b793e1b6",
+      "target_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "strict_eligible": true,
+      "target_statement_hash": "0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "source_version_id": "mg:ec91eb03-10d8-56a7-b353-e507b793e1b6@a0e7b506f618299601a0c69acf6e93d4596a5d28c5e2b423903ee20179b92692",
+      "route_id": "NI206:NI-RESIDUAL",
+      "step_id": "NI206:NI-RESIDUAL:example",
+      "step_text_hash": "aa6beb05ea6d8dde6e5fd7c4c5d926fda1495bf42f41ab68962bddd6b280f148",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "使用真实残差。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:energy"
+      ],
+      "review_id": "NI206:mg:23057331-e61a-5d65-b67d-a3b65a7cad1b",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用 A=diag(1,ε)、b=(1,ε)，精确解 (1,1)，近似 (1,0) 的 SPD 例。‖r‖₂=ε，前向误差为 1，且 ‖e‖_A=√ε。病态反例也显示选择范数会改变误差解释。"
+    },
+    {
+      "relation_id": "mg:614e8ed3-3a89-5b6e-827b-cfbb7bbdc384",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "strict_eligible": true,
+      "target_statement_hash": "6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "route_id": "NI206:NI-ROUND-GAP",
+      "step_id": "NI206:NI-ROUND-GAP:bounds",
+      "step_text_hash": "26260564d11a80f34391875b8223d8ccffe6935a940b504d1fad6e729627ba58",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "所列局部误差界要求逐标量正确就近舍入、正常范围或精确零，且 n u<1、2u<1。代数 gap 恒等式无需这些误差界。",
+        "此处只对存储 A,b 评价；输入表示误差另计。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:614e8ed3-3a89-5b6e-827b-cfbb7bbdc384",
+      "verification_level": "written_use_checked",
+      "actual_use": "顺序内积及行乘给 |w|≤γ_n|A||p̂|；计算 r̂ᵀr̂ 或 p̂ᵀq̂ 的内积绝对误差也用同一分量和上界。对逐分量先乘再加的 x 更新，乘与加各一个舍入因子，故 |ξ|≤γ₂(|x̂|+|α̂||p̂|)，同理 |ζ|≤γ₂(|r̂|+|α̂||q̂|)。从恒等式求和可逐步估计 gap，常数与实际迭代量有关。p̂ᵀq̂ 的真值与 p̂ᵀAp̂ 的差还含 p̂ᵀw。"
+    },
+    {
+      "relation_id": "mg:b1b2b8e4-6043-54a0-927c-1e2ac9650e80",
+      "source_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95",
+      "target_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "strict_eligible": true,
+      "target_statement_hash": "6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "source_version_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95@dda60edeebc7afb350091cfd8ae2142da7748096cb4cc79c4d4dd3949167331c",
+      "route_id": "NI206:NI-ROUND-GAP",
+      "step_id": "NI206:NI-ROUND-GAP:bounds",
+      "step_text_hash": "26260564d11a80f34391875b8223d8ccffe6935a940b504d1fad6e729627ba58",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "所列局部误差界要求逐标量正确就近舍入、正常范围或精确零，且 n u<1、2u<1。代数 gap 恒等式无需这些误差界。",
+        "此处只对存储 A,b 评价；输入表示误差另计。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:b1b2b8e4-6043-54a0-927c-1e2ac9650e80",
+      "verification_level": "written_use_checked",
+      "actual_use": "顺序内积及行乘给 |w|≤γ_n|A||p̂|；计算 r̂ᵀr̂ 或 p̂ᵀq̂ 的内积绝对误差也用同一分量和上界。对逐分量先乘再加的 x 更新，乘与加各一个舍入因子，故 |ξ|≤γ₂(|x̂|+|α̂||p̂|)，同理 |ζ|≤γ₂(|r̂|+|α̂||q̂|)。从恒等式求和可逐步估计 gap，常数与实际迭代量有关。p̂ᵀq̂ 的真值与 p̂ᵀAp̂ 的差还含 p̂ᵀw。"
+    },
+    {
+      "relation_id": "mg:c3f6d30f-0234-539e-ad6a-f1513fcd4fc5",
+      "source_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "target_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "strict_eligible": true,
+      "target_statement_hash": "6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "source_version_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10@fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "route_id": "NI206:NI-ROUND-GAP",
+      "step_id": "NI206:NI-ROUND-GAP:bounds",
+      "step_text_hash": "26260564d11a80f34391875b8223d8ccffe6935a940b504d1fad6e729627ba58",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "所列局部误差界要求逐标量正确就近舍入、正常范围或精确零，且 n u<1、2u<1。代数 gap 恒等式无需这些误差界。",
+        "此处只对存储 A,b 评价；输入表示误差另计。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:c3f6d30f-0234-539e-ad6a-f1513fcd4fc5",
+      "verification_level": "written_use_checked",
+      "actual_use": "顺序内积及行乘给 |w|≤γ_n|A||p̂|；计算 r̂ᵀr̂ 或 p̂ᵀq̂ 的内积绝对误差也用同一分量和上界。对逐分量先乘再加的 x 更新，乘与加各一个舍入因子，故 |ξ|≤γ₂(|x̂|+|α̂||p̂|)，同理 |ζ|≤γ₂(|r̂|+|α̂||q̂|)。从恒等式求和可逐步估计 gap，常数与实际迭代量有关。p̂ᵀq̂ 的真值与 p̂ᵀAp̂ 的差还含 p̂ᵀw。"
+    },
+    {
+      "relation_id": "mg:ffab661e-20d5-5b67-9da4-40d5639985b8",
+      "source_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "target_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571",
+      "strict_eligible": true,
+      "target_statement_hash": "7307d55afbaaf1b9d5c6d36b686fd75f30c75c37193bf343dd73e6590f075365",
+      "source_version_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10@fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "route_id": "NI206:NI-STOPPING",
+      "step_id": "NI206:NI-STOPPING:recompute",
+      "step_text_hash": "0802b63f9d4ac1d18057fe57ff51808402bbf456e15ff23cb436d7436455e56b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "上界本身需以精确算式或带安全误差控制的计算评估。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:ffab661e-20d5-5b67-9da4-40d5639985b8",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 w=ŷ−Ax̂，|w|≤γ_n|A||x̂|。减法的额外误差绝对值≤u|b−ŷ|≤u(|b|+(1+γ_n)|A||x̂|)。加和得分量上界，取其 2 范数作 ε_rec。重算残差仍然有舍入误差。"
+    },
+    {
+      "relation_id": "mg:9b821788-24e7-5dd6-9ff9-4b6990d4a7d8",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571",
+      "strict_eligible": true,
+      "target_statement_hash": "7307d55afbaaf1b9d5c6d36b686fd75f30c75c37193bf343dd73e6590f075365",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "route_id": "NI206:NI-STOPPING",
+      "step_id": "NI206:NI-STOPPING:recompute",
+      "step_text_hash": "0802b63f9d4ac1d18057fe57ff51808402bbf456e15ff23cb436d7436455e56b",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "上界本身需以精确算式或带安全误差控制的计算评估。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:9b821788-24e7-5dd6-9ff9-4b6990d4a7d8",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 w=ŷ−Ax̂，|w|≤γ_n|A||x̂|。减法的额外误差绝对值≤u|b−ŷ|≤u(|b|+(1+γ_n)|A||x̂|)。加和得分量上界，取其 2 范数作 ε_rec。重算残差仍然有舍入误差。"
+    },
+    {
+      "relation_id": "mg:94ff3ca0-668b-52cc-a059-2ba2a7ec0df1",
+      "source_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "target_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571",
+      "strict_eligible": true,
+      "target_statement_hash": "7307d55afbaaf1b9d5c6d36b686fd75f30c75c37193bf343dd73e6590f075365",
+      "source_version_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9@0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "route_id": "NI206:NI-STOPPING",
+      "step_id": "NI206:NI-STOPPING:criterion",
+      "step_text_hash": "17b80c576aa9f316f0d844e060a257aa999938b9cdf331b932cf117c7c7e2e33",
+      "conditions": [
+        "A 是实对称正定 n×n 矩阵，n≥1；b,x∈R^n。",
+        "上界本身需以精确算式或带安全误差控制的计算评估。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:round"
+      ],
+      "review_id": "NI206:mg:94ff3ca0-668b-52cc-a059-2ba2a7ec0df1",
+      "verification_level": "written_use_checked",
+      "actual_use": "用真实残差与误差的谱界；若已知认证的正谱下界 m≤λ_min，并能上界分子，则分子≤m·tol 可保证前向绝对误差≤tol。若目标是指定非结构化后向误差，可改用同一真实残差上界和 NUM-ETA 分母的正下界。b=0 时不直接除以 ‖b‖。实际迭代可用递推残差筛查并定期重算，重启或改写递推需要另行分析。"
+    },
+    {
+      "relation_id": "mg:dbdf54f8-6ad5-51f2-a1ff-ac1d1bdee3be",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:8780d1a6-5462-5886-ac52-2d030f0acb0b",
+      "strict_eligible": true,
+      "target_statement_hash": "108aeba4ebb00dfbe55b2e290b3806e4b866965f9993d60545d85040dac1be66",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "NI206:NI-FLOAT-LIMITS",
+      "step_id": "NI206:NI-FLOAT-LIMITS:scope",
+      "step_text_hash": "2d2d4773b10ccc5085f8de6e26c67814081d7e90e9a07b98a0e478b2ebaf3fc3",
+      "conditions": [
+        "所列试验采用十进制 Context precision=3、ROUND_HALF_EVEN、逐标量乘加分开、最多 2 步，真实残差按存储值精确计算。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:finite"
+      ],
+      "review_id": "NI206:mg:dbdf54f8-6ad5-51f2-a1ff-ac1d1bdee3be",
+      "verification_level": "written_use_checked",
+      "actual_use": "精确 CG 的归纳使用 r^+ 的精确更新与 β 的精确消去。浮点内积和更新误差留下非零交叉项，不能继续用这一归纳。下方计算实验提供可复现实例；一般浮点收敛率、谱聚集与最终精度的定理只列来源，未从有限实验推出。近似预条件还需另监控内层残差。"
+    },
+    {
+      "relation_id": "mg:9686cf99-2445-5650-b1ec-72b63ae4865f",
+      "source_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "target_id": "mg:8780d1a6-5462-5886-ac52-2d030f0acb0b",
+      "strict_eligible": true,
+      "target_statement_hash": "108aeba4ebb00dfbe55b2e290b3806e4b866965f9993d60545d85040dac1be66",
+      "source_version_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3@6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "route_id": "NI206:NI-FLOAT-LIMITS",
+      "step_id": "NI206:NI-FLOAT-LIMITS:scope",
+      "step_text_hash": "2d2d4773b10ccc5085f8de6e26c67814081d7e90e9a07b98a0e478b2ebaf3fc3",
+      "conditions": [
+        "所列试验采用十进制 Context precision=3、ROUND_HALF_EVEN、逐标量乘加分开、最多 2 步，真实残差按存储值精确计算。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:finite"
+      ],
+      "review_id": "NI206:mg:9686cf99-2445-5650-b1ec-72b63ae4865f",
+      "verification_level": "written_use_checked",
+      "actual_use": "精确 CG 的归纳使用 r^+ 的精确更新与 β 的精确消去。浮点内积和更新误差留下非零交叉项，不能继续用这一归纳。下方计算实验提供可复现实例；一般浮点收敛率、谱聚集与最终精度的定理只列来源，未从有限实验推出。近似预条件还需另监控内层残差。"
+    },
+    {
+      "relation_id": "mg:24d2af90-d6ff-5ef0-a3d4-b2e24f8deee8",
+      "source_id": "mg:f977c692-c146-5efb-b184-df8586e16035",
+      "target_id": "mg:8780d1a6-5462-5886-ac52-2d030f0acb0b",
+      "strict_eligible": true,
+      "target_statement_hash": "108aeba4ebb00dfbe55b2e290b3806e4b866965f9993d60545d85040dac1be66",
+      "source_version_id": "mg:f977c692-c146-5efb-b184-df8586e16035@85ad99a0784e0f3023f7789f07fac8a4c3ab9c7c0991bbefbbab34285ed12ca8",
+      "route_id": "NI206:NI-FLOAT-LIMITS",
+      "step_id": "NI206:NI-FLOAT-LIMITS:scope",
+      "step_text_hash": "2d2d4773b10ccc5085f8de6e26c67814081d7e90e9a07b98a0e478b2ebaf3fc3",
+      "conditions": [
+        "所列试验采用十进制 Context precision=3、ROUND_HALF_EVEN、逐标量乘加分开、最多 2 步，真实残差按存储值精确计算。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:finite"
+      ],
+      "review_id": "NI206:mg:24d2af90-d6ff-5ef0-a3d4-b2e24f8deee8",
+      "verification_level": "written_use_checked",
+      "actual_use": "精确 CG 的归纳使用 r^+ 的精确更新与 β 的精确消去。浮点内积和更新误差留下非零交叉项，不能继续用这一归纳。下方计算实验提供可复现实例；一般浮点收敛率、谱聚集与最终精度的定理只列来源，未从有限实验推出。近似预条件还需另监控内层残差。"
+    },
+    {
+      "relation_id": "mg:3ecf0db9-c5fe-59fe-8beb-c3d31945ed40",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67",
+      "strict_eligible": true,
+      "target_statement_hash": "4ef657584ad01365f44c6024c1dab1cc862cec2d5adb41dc4f735cd592b218d6",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "NI206:NI-POISSON-FEM",
+      "step_id": "NI206:NI-POISSON-FEM:space",
+      "step_text_hash": "13099c9d3378193508f64a1e8d02132cacb1a212056862a6a7608ccdc6fa2b95",
+      "conditions": [
+        "实 f∈L²(0,1)，n≥1，均匀网格，齐次 Dirichlet。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:3ecf0db9-c5fe-59fe-8beb-c3d31945ed40",
+      "verification_level": "written_use_checked",
+      "actual_use": "φ_i 在 x_i 为 1，在其余节点为零，在每个区间线性。每个函数由节点值唯一确定，故 φ_i 成基。分段常导数即弱导数，因为逐段积分分部时内部端点项由连续性抵消；函数和弱导数平方可积。端点零由区间的迹与零迹核给 V_h⊂H₀¹。"
+    },
+    {
+      "relation_id": "mg:59163d95-8e81-5a83-8893-cb33a3093b29",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67",
+      "strict_eligible": true,
+      "target_statement_hash": "4ef657584ad01365f44c6024c1dab1cc862cec2d5adb41dc4f735cd592b218d6",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "NI206:NI-POISSON-FEM",
+      "step_id": "NI206:NI-POISSON-FEM:space",
+      "step_text_hash": "13099c9d3378193508f64a1e8d02132cacb1a212056862a6a7608ccdc6fa2b95",
+      "conditions": [
+        "实 f∈L²(0,1)，n≥1，均匀网格，齐次 Dirichlet。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:59163d95-8e81-5a83-8893-cb33a3093b29",
+      "verification_level": "written_use_checked",
+      "actual_use": "φ_i 在 x_i 为 1，在其余节点为零，在每个区间线性。每个函数由节点值唯一确定，故 φ_i 成基。分段常导数即弱导数，因为逐段积分分部时内部端点项由连续性抵消；函数和弱导数平方可积。端点零由区间的迹与零迹核给 V_h⊂H₀¹。"
+    },
+    {
+      "relation_id": "mg:51e6e062-2821-5c6f-a2a5-42105ad01a83",
+      "source_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "target_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67",
+      "strict_eligible": true,
+      "target_statement_hash": "4ef657584ad01365f44c6024c1dab1cc862cec2d5adb41dc4f735cd592b218d6",
+      "source_version_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596@c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "route_id": "NI206:NI-POISSON-FEM",
+      "step_id": "NI206:NI-POISSON-FEM:assembly",
+      "step_text_hash": "ef128f8d01b25685abc86f6035c448e640c379af9481aae2772a360359d93182",
+      "conditions": [
+        "实 f∈L²(0,1)，n≥1，均匀网格，齐次 Dirichlet。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:51e6e062-2821-5c6f-a2a5-42105ad01a83",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 u_h=Σ_j x_j φ_j 代入 Poisson 弱式并取 v=φ_i。两个相邻区间各长 h，φ_i′ 在其上依次为 ±1/h，对角积分 2/h。相邻两帽只有一个公共区间且导数异号，得到 −1/h；其余互不重叠。载荷是上述积分，f=1 时由帽面积 h。"
+    },
+    {
+      "relation_id": "mg:b4b87b26-58c4-5254-b350-45b56365b2c8",
+      "source_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:88a7ce06-1996-5287-8e1c-676dc08dcc67@4ef657584ad01365f44c6024c1dab1cc862cec2d5adb41dc4f735cd592b218d6",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:restriction",
+      "step_text_hash": "d2685589e582caed4967a51abcb977c14aaee055f8dd023e357d3369e8c187fe",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:b4b87b26-58c4-5254-b350-45b56365b2c8",
+      "verification_level": "written_use_checked",
+      "actual_use": "按帽函数组装矩阵，连续能量限制到 V_h 后恰等于二次 E。故系数系统和能量极小点一致。用 SPD 性，精确 CG 可求该有限系统。"
+    },
+    {
+      "relation_id": "mg:9bba30d7-ef68-5f39-aac7-3378a95bfc66",
+      "source_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:181f0bf2-5e4e-593d-a0af-396414292c39@dcc745ca0a170acaea92cbc128a86c45585c3421ac2a71abb626295f77c09eb6",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:restriction",
+      "step_text_hash": "d2685589e582caed4967a51abcb977c14aaee055f8dd023e357d3369e8c187fe",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:9bba30d7-ef68-5f39-aac7-3378a95bfc66",
+      "verification_level": "written_use_checked",
+      "actual_use": "按帽函数组装矩阵，连续能量限制到 V_h 后恰等于二次 E。故系数系统和能量极小点一致。用 SPD 性，精确 CG 可求该有限系统。"
+    },
+    {
+      "relation_id": "mg:771b2fa2-af07-5e3b-b4b9-8c5b9a2d3a1f",
+      "source_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557@91295b48640ac2c6595017a5ad53cb72daa814ef0c8ca3de4ff06e448e2bb511",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:restriction",
+      "step_text_hash": "d2685589e582caed4967a51abcb977c14aaee055f8dd023e357d3369e8c187fe",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:771b2fa2-af07-5e3b-b4b9-8c5b9a2d3a1f",
+      "verification_level": "written_use_checked",
+      "actual_use": "按帽函数组装矩阵，连续能量限制到 V_h 后恰等于二次 E。故系数系统和能量极小点一致。用 SPD 性，精确 CG 可求该有限系统。"
+    },
+    {
+      "relation_id": "mg:4589b6f0-867c-5054-98ef-e393a8ab0739",
+      "source_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c@f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:weak-to-discrete",
+      "step_text_hash": "35167faf3b3a3b4bb20e6d817c0311c47873f426ab1ee60b5101fbb157713f0c",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:4589b6f0-867c-5054-98ef-e393a8ab0739",
+      "verification_level": "written_use_checked",
+      "actual_use": "连续解的弱等式对 V_h 内每个试验函数成立，与离散弱等式相减给梯度正交；由梯度 Hilbert 范数的勾股等式，u_h 是最佳逼近。CG 迭代误差是系数对离散解之差，其 A 范数恰为对应分片线性函数的梯度范数；它与连续到离散的误差是两项。"
+    },
+    {
+      "relation_id": "mg:ac658c1d-abf0-5887-a78f-2e371dcdaec1",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:weak-to-discrete",
+      "step_text_hash": "35167faf3b3a3b4bb20e6d817c0311c47873f426ab1ee60b5101fbb157713f0c",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:ac658c1d-abf0-5887-a78f-2e371dcdaec1",
+      "verification_level": "written_use_checked",
+      "actual_use": "连续解的弱等式对 V_h 内每个试验函数成立，与离散弱等式相减给梯度正交；由梯度 Hilbert 范数的勾股等式，u_h 是最佳逼近。CG 迭代误差是系数对离散解之差，其 A 范数恰为对应分片线性函数的梯度范数；它与连续到离散的误差是两项。"
+    },
+    {
+      "relation_id": "mg:10aafbbd-68b6-5914-9192-f95f2acb77d5",
+      "source_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa@66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "route_id": "NI206:NI-POISSON-ENERGY",
+      "step_id": "NI206:NI-POISSON-ENERGY:constant-load",
+      "step_text_hash": "66d333f284ff822bf3df260828f56988fb9f132f5f3007952437f2cf568d049d",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem"
+      ],
+      "review_id": "NI206:mg:10aafbbd-68b6-5914-9192-f95f2acb77d5",
+      "verification_level": "written_use_checked",
+      "actual_use": "f=1 时，旧连续解为 u(t)=t(1−t)/2。它的节点值满足 h⁻¹(2u_i−u_{i−1}−u_{i+1})=h，故分片线性插值就是离散解。有限 h>0 时它在每个区间线性，而连续解二阶导数为 −1，两者确实不同。"
+    },
+    {
+      "relation_id": "mg:3c6d629d-d459-5006-8a0e-bf39c1ceba15",
+      "source_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a",
+      "target_id": "mg:0ff9d814-b012-5cca-9ed2-25fc5054c5f5",
+      "strict_eligible": true,
+      "target_statement_hash": "dbe756c60bacf6e5b691b6b8ffda05f09bbe1fc372b724ecc8d6d0c6d7f0fe37",
+      "source_version_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a@12727bd8ca4677777a5aca9062777d18de6a2abe1fb0629d4321a1917efe666c",
+      "route_id": "NI206:NI-DIRECT-CHECK",
+      "step_id": "NI206:NI-DIRECT-CHECK:direct",
+      "step_text_hash": "972514c847e11bb8c28cd5779a74fe9459b20cc3e48472fa977f2b6072b55aa1",
+      "conditions": [
+        "实 SPD 的小型有理数例；两种求解皆按精确算术。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:chol"
+      ],
+      "review_id": "NI206:mg:3c6d629d-d459-5006-8a0e-bf39c1ceba15",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接相乘核对 L。先解 Ly=b，得到 (1/2,5/2)，再解 Lᵀx=y 得 (-1,5/2)。r₀=b、Ar₀=(10,8) 不成比例，故其相对最小多项式次数为 2，CG 恰两步求解。验收脚本另以有理数执行两步。"
+    },
+    {
+      "relation_id": "mg:29d45e63-8807-53bc-bf75-76e457adea91",
+      "source_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820",
+      "target_id": "mg:0ff9d814-b012-5cca-9ed2-25fc5054c5f5",
+      "strict_eligible": true,
+      "target_statement_hash": "dbe756c60bacf6e5b691b6b8ffda05f09bbe1fc372b724ecc8d6d0c6d7f0fe37",
+      "source_version_id": "mg:b1ffd9de-66df-5627-9118-a37e364d4820@ea44b19f5b882d2a82288f6e91f3972b063674429868c18d6c06fb799823f65b",
+      "route_id": "NI206:NI-DIRECT-CHECK",
+      "step_id": "NI206:NI-DIRECT-CHECK:direct",
+      "step_text_hash": "972514c847e11bb8c28cd5779a74fe9459b20cc3e48472fa977f2b6072b55aa1",
+      "conditions": [
+        "实 SPD 的小型有理数例；两种求解皆按精确算术。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:chol"
+      ],
+      "review_id": "NI206:mg:29d45e63-8807-53bc-bf75-76e457adea91",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接相乘核对 L。先解 Ly=b，得到 (1/2,5/2)，再解 Lᵀx=y 得 (-1,5/2)。r₀=b、Ar₀=(10,8) 不成比例，故其相对最小多项式次数为 2，CG 恰两步求解。验收脚本另以有理数执行两步。"
+    },
+    {
+      "relation_id": "mg:f9722350-3ab3-5a09-a4e9-59d92e95c6a3",
+      "source_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557",
+      "target_id": "mg:0ff9d814-b012-5cca-9ed2-25fc5054c5f5",
+      "strict_eligible": true,
+      "target_statement_hash": "dbe756c60bacf6e5b691b6b8ffda05f09bbe1fc372b724ecc8d6d0c6d7f0fe37",
+      "source_version_id": "mg:d83ac72b-95ea-55f4-9a85-ac555bfc8557@91295b48640ac2c6595017a5ad53cb72daa814ef0c8ca3de4ff06e448e2bb511",
+      "route_id": "NI206:NI-DIRECT-CHECK",
+      "step_id": "NI206:NI-DIRECT-CHECK:direct",
+      "step_text_hash": "972514c847e11bb8c28cd5779a74fe9459b20cc3e48472fa977f2b6072b55aa1",
+      "conditions": [
+        "实 SPD 的小型有理数例；两种求解皆按精确算术。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:chol"
+      ],
+      "review_id": "NI206:mg:f9722350-3ab3-5a09-a4e9-59d92e95c6a3",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接相乘核对 L。先解 Ly=b，得到 (1/2,5/2)，再解 Lᵀx=y 得 (-1,5/2)。r₀=b、Ar₀=(10,8) 不成比例，故其相对最小多项式次数为 2，CG 恰两步求解。验收脚本另以有理数执行两步。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,1098 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "3abba538eee1e59edbab2aa37c539f6bed0aac790ca92fb52c5c319335bbfd60",
+  "routes": {
+    "NS218:NS-INDEX": {
+      "target_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "content_hash": "d3097a140f7a96e1c0580e6182b7b41111b300ba13d008716301046bdbf6dfe5",
+      "steps": {
+        "NS218:NS-INDEX:lattice": {
+          "text": "[lattice] 整本原元的前 n 次幂给满秩格。取整基矩阵 C 表示幂基，整格指标为 |det C|：对 C 做整数 Smith 形，换基为幺模，商群的阶为非零对角项绝对值乘积。迹矩阵由 CᵀGC 得到，因此幂基判别式为指数平方乘 D_K；排列基不改符号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-INDEX:roots": {
+          "text": "[roots] 令 α_j 为 n 个不同嵌入值。用迹嵌入公式，幂基迹矩阵等于 Vandermonde 矩阵 V 的 VᵀV；行列式是 ∏_{i<j}(α_i−α_j)²，即首一 f 的有符号多项式判别式。没有把平方改为绝对值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        }
+      }
+    },
+    "NS218:NS-KUMMER": {
+      "target_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "content_hash": "e7a4563f13ed4902eaa51b6455a0d58fba3e9aeb87b2f19c166939678b19327b",
+      "steps": {
+        "NS218:NS-KUMMER:order": {
+          "text": "[order] 模首一 f 做整数多项式除法；余式次数<n 在 α 处若为 0 则由最小性只能是零，因此 A=ℤ[α]≅ℤ[x]/(f)。设 B=O_K，C=B/A 是有限指数群，由整基与有理幂基得满秩。p∤|C| 时乘 p 是 C 的自同构，故 B=A+pB，且若 a=pb∈A 则 b∈A，即 A∩pB=pA。于是 B/pB≅A/pA≅𝔽_p[x]/(f̄)，为自然环同构。域本原元不能保证整幂基。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-KUMMER:crt": {
+          "text": "[crt] 各 ḡ_i 互异不可约，所以因子幂两两互素；迭代中国剩余定理给 A/pA≅∏𝔽_p[x]/(ḡ_i^{e_i})，每个因子唯一极大理想由 ḡ_i 生成。回拉到 B 得全部上方素理想 P_i=(p,g_i(α))，而剩余域是 𝔽_p[x]/(ḡ_i)。提升任意，因为相差 p 的倍数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 203
+        },
+        "NS218:NS-KUMMER:valuation": {
+          "text": "[valuation] 固定 i，局部化 B/pB 到 P_i 对应的极大理想得到第 i 个 CRT 因子：其他分量的幂等元消失，本分量极大理想外全可逆。也可从 B_{P_i}/pB_{P_i} 得到该商，分式分子逐项约化，核正是 pB_{P_i}。B_{P_i} 是 DVR，若 pB_{P_i}=(π^a)，其商的极大理想幂第一次为零的正整数是 a，包括 a=1 的域情形。多项式因子商中同一幂第一次为零恰在 e_i，故 a=e_i。用既有理想分解，局部化把其他极大理想变成单位理想，因此 a 就是全局 P_i 指数；这证出理想相等，未用同范数代替相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 356
+        }
+      }
+    },
+    "NS218:NS-NORMAL": {
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "content_hash": "8b6b5b17ab415fc3d86d3187699a814b63e8d3df4db5c348f62c96a605345470",
+      "steps": {
+        "NS218:NS-NORMAL:transitive": {
+          "text": "[transitive] 对 P,Q|p，若 P 不在 Q 的 Galois 轨道，用互异极大理想的中国剩余定理取 x≡0 mod P 且在所有 σ(Q) 上 x≡1。正规性使全部嵌入为自同构，范数 N(x)=∏σ σ(x) 为整数，且含因子 x，故 N(x)∈P∩ℤ=(p)。另一方面每个因子在 Q 上均为 1，故 N(x)∉Q，矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-NORMAL:type": {
+          "text": "[type] 自同构保整数环、pO_K 及理想乘积。唯一分解使 e_i 对轨道不变，剩余域被 𝔽_p-同构故 f_i 也相等。用 AN-SPLITTING 得 gef=n。一般情形仍用 Σe_if_i=n；完全分裂是 n 个 (1,1)，惰性是一个 (1,n)，出现 e>1 为分歧；非完全分裂而有多个因子的情形可有不同剩余次数，也可伴随分歧。范数由剩余域大小为 p^{f_i}。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 171
+        }
+      }
+    },
+    "NS218:NS-NONNORMAL": {
+      "target_id": "mg:913d5758-c2ed-561d-8a14-13a50a032ab9",
+      "content_hash": "994edbe961cdcb9eebf9a67b2531ee48483af1d823358062afe27cfbfcdab63f",
+      "steps": {
+        "NS218:NS-NONNORMAL:compute": {
+          "text": "[compute] x³−2 在 2 处 Eisenstein（也可用三次无有理根），其根的另外两个共轭非实，故实数域不正规。基 1,α,α² 的迹 Gram 矩阵首对角为 3，其余非零项是 (2,3),(3,2) 两个 6，判别式 −108。平方指数公式给 5 不整除指数。模 5 因子商 x²+3x+4 的判别式为 3，非平方，故 Dedekind–Kummer 给两个互异因子，e 均 1，f 为 1、2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NS218:NS-Q5": {
+      "target_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3",
+      "content_hash": "3fe3da6a4572cd4294626fbff6103b64a4e77800562e245f160fa888e933258f",
+      "steps": {
+        "NS218:NS-Q5:factor": {
+          "text": "[factor] 现有整基给 ℤ[ω]=O_K，所以每个 p 均满足指数条件。ω²=ω+1。模 2 的 x²+x+1 两点都不为零；模 5 的 (x−3)² 展开系数与 f 一致；模 11 的 (x−4)(x−8) 展开系数与 f 一致，且两根互异。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-Q5:readout": {
+          "text": "[readout] 用 Dedekind–Kummer，2 的唯一素理想为 (2)，(e,f,N)=(1,2,4)。5 的素理想为 (5,ω−3)，(e,f,N)=(2,1,5)。11 的两个素理想为 (11,ω−4)、(11,ω−8)，各为 (1,1,11)。各例 Σef=2；范数是各剩余域的元素数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 127
+        }
+      }
+    },
+    "NS218:NS-BADINDEX": {
+      "target_id": "mg:69ddc370-f5d4-5d80-9b81-48a6a4608dfc",
+      "content_hash": "50ba07cb94a7049dc16d0c266707a9d6ab73a05cd3c151b73ccaec06fbb10e06",
+      "steps": {
+        "NS218:NS-BADINDEX:matrix": {
+          "text": "[matrix] 因 √5=2ω−1，基 (1,√5) 到 (1,ω) 的整数矩阵行列式 2，商由 ω 类生成且恰为 ℤ/2。模 2，x²−5=(x+1)²，ε=[√5+1] 是 A/2A 中非零平方零元（基系数均为 1），映到 B/2B 为 [2ω]=0。像由 1 张成，遗漏 ω 类。因此标准证明中的 A/pA≅B/pB 这一步失效，而非极大阶的重根并不提供 B 中分歧证据。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-BADINDEX:contrast": {
+          "text": "[contrast] 真正整幂基的模 2 商为 𝔽₂[x]/(x²+x+1)，是 4 元域。已算得 (2) 为素，e=1、f=2。反例说明指数坏素数可能给出错误分解；它没有断言所有坏素数的信息均失效。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 192
+        }
+      }
+    },
+    "NS218:NS-RAMDISC": {
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "content_hash": "fda943d775de05ae021ade10ebdd59ff31d1a19e7ac35a5a059824e892cfbbe0",
+      "steps": {
+        "NS218:NS-RAMDISC:reduce": {
+          "text": "[reduce] 用整基对乘 x y 的整数矩阵取迹。对矩阵模 p 化就是 B/pB 上乘 [xy] 的矩阵，因此 D_K 模 p 是该有限代数的正则迹配对行列式。用既有素分解及 CRT，B/pB≅∏B/P_i^{e_i}。不同极大理想的幂互素：若 a+b=1、a∈P、b∈Q，展开 (a+b)^{e+d−1}，每项在 P^e 或 Q^d。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-RAMDISC:nilpotent": {
+          "text": "[nilpotent] 若 e_i>1，B/P_i^{e_i} 中 P_i/P_i^{e_i} 非零且幂零：P_i⊃P_i^{e_i} 严格可由可逆理想消去或因子唯一性得到。任一非零幂零元 x 置于该分量，任意 y 的 xy 幂零，乘 xy 的线性算子幂零，迹为零。故配对退化。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 172
+        },
+        "NS218:NS-RAMDISC:fields": {
+          "text": "[fields] 若所有 e_i=1，有限代数为有限域直积，迹是各分量迹之和。对 E=𝔽_{p^f}，f>1 时任一真子域次数 d≤⌊f/2⌋，其元素均为 x^{p^d}−x 的根；这些根并集至多有 Σ_{d≤⌊f/2⌋}p^d<p^f 个，故存在本原元素（f=1 平凡）。Frobenius 给 f 个嵌入，迹为 Σ_{j=0}^{f−1}x^{p^j}：在代数闭包上可把 E 的可分最小多项式按互异根作 CRT，扩标量后的乘法矩阵为这些嵌入值的对角阵。该迹多项式非零且次数 p^{f−1}<p^f，故某 z 迹非零；对任意非零 x 取 y=z/x 得非退化。直积也非退化。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 313
+        }
+      }
+    },
+    "NS218:NS-DIFFERENT": {
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "content_hash": "094b469539b706b131d04f48ea68fcf1a3022d8c0fd15c3f1a95e1504a7c8b59",
+      "steps": {
+        "NS218:NS-DIFFERENT:dual": {
+          "text": "[dual] 以整基坐标 B=ℤⁿ、迹矩阵 G 表示，逆不同是 G⁻¹ℤⁿ，因为 x 对所有基元的迹须为整数。它是满秩有界分母的格，且对 B 乘法稳定（Tr((bx)y)=Tr(x(by))）；由代数整数迹为整数知含 B。故为非零分式理想，Dedekind 理论使它可逆。D·D⁻¹=B 且 1∈D⁻¹，故 D⊂B。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-DIFFERENT:norm": {
+          "text": "[norm] 选正整数 a 清除 G⁻¹ 的分母，aD⁻¹ 为整数理想，其指数是 |det(aG⁻¹)|=aⁿ/|D_K|，整数格指数公式由 Smith 形给出。D(aD⁻¹)=(a)，理想范数乘法性和 N((a))=aⁿ 给 N(D)=|D_K|。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 160
+        }
+      }
+    },
+    "NS218:NS-DERIVATIVE": {
+      "target_id": "mg:e44f9cad-977d-5b8e-98e2-147eaff01951",
+      "content_hash": "446aa584ccf547d274830df95663d02524f5a8f2db65054123b16957db06d7a6",
+      "steps": {
+        "NS218:NS-DERIVATIVE:interpolate": {
+          "text": "[interpolate] f 特征零可分，f′(α)≠0。对 h∈ℚ[x] 取模 f 余式 r。以各互异根 α_i 插值：r(x)=Σ_i r(α_i) f(x)/((x−α_i)f′(α_i))，两端在 n 个根处同值且次数<n。取 x^{n−1} 系数便得 Tr(h(α)/f′(α))=[x^{n−1}]r。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NS218:NS-DERIVATIVE:basis": {
+          "text": "[basis] 配对 B 幂基 α^i 与 α^j/f′(α) 时，i+j<n−1 给 0，i+j=n−1 给 1，i+j>n−1 给整数（用首一整系数 f 做除法）。反转第二组顺序得到整数三角阵，主对角全 1，因此可逆于 ℤ；迹对偶格恰由第二组生成。取分式理想逆得 D=(f′(α))。只在整数环有该整幂基时作此推论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 160
+        },
+        "NS218:NS-DERIVATIVE:quadratic": {
+          "text": "[quadratic] 对 √5 的整基，f′(ω)=2ω−1=√5，不同为 (√5)，其范数为 5。对 √−5 的整基，f′(√−5)=2√−5，范数为 20。二例与 |D_K| 相符。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 322
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:c1bce58f-e380-5ec2-9617-b751b845ea90",
+      "source_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02",
+      "target_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "strict_eligible": true,
+      "target_statement_hash": "2f2031fcc38a57b224a859887ff9984c3ea87c8e1ce13b3dcc4ef9ac5aa54d59",
+      "source_version_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02@71b356aa12c5377e73669e12b5a4be06bb9b83d7c67297567e59299a1c494d2d",
+      "route_id": "NS218:NS-INDEX",
+      "step_id": "NS218:NS-INDEX:lattice",
+      "step_text_hash": "8b79e4bd5b54d0845ddb8254c9e98594ffa017e30863954d70b961b4738792f4",
+      "conditions": [
+        "K=ℚ(α)；α 整；使用有符号判别式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-LATTICE->NS-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "整本原元的前 n 次幂给满秩格。取整基矩阵 C 表示幂基，整格指标为 |det C|：对 C 做整数 Smith 形，换基为幺模，商群的阶为非零对角项绝对值乘积。迹矩阵由 CᵀGC 得到，因此幂基判别式为指数平方乘 D_K；排列基不改符号。"
+    },
+    {
+      "relation_id": "mg:76207a46-7c4e-5961-97d1-ed5a7b27587e",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "strict_eligible": true,
+      "target_statement_hash": "2f2031fcc38a57b224a859887ff9984c3ea87c8e1ce13b3dcc4ef9ac5aa54d59",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "route_id": "NS218:NS-INDEX",
+      "step_id": "NS218:NS-INDEX:lattice",
+      "step_text_hash": "8b79e4bd5b54d0845ddb8254c9e98594ffa017e30863954d70b961b4738792f4",
+      "conditions": [
+        "K=ℚ(α)；α 整；使用有符号判别式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "pid:smith"
+      ],
+      "review_id": "NS218:relation:PID-SMITH->NS-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "整本原元的前 n 次幂给满秩格。取整基矩阵 C 表示幂基，整格指标为 |det C|：对 C 做整数 Smith 形，换基为幺模，商群的阶为非零对角项绝对值乘积。迹矩阵由 CᵀGC 得到，因此幂基判别式为指数平方乘 D_K；排列基不改符号。"
+    },
+    {
+      "relation_id": "mg:b38c477a-4384-5c7b-a636-e32993292bf9",
+      "source_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619",
+      "target_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "strict_eligible": true,
+      "target_statement_hash": "2f2031fcc38a57b224a859887ff9984c3ea87c8e1ce13b3dcc4ef9ac5aa54d59",
+      "source_version_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619@791dcfe9352dcb661972e6e1a6c99e62cda1e710b4d3d394741d8fe7f631fe1a",
+      "route_id": "NS218:NS-INDEX",
+      "step_id": "NS218:NS-INDEX:lattice",
+      "step_text_hash": "8b79e4bd5b54d0845ddb8254c9e98594ffa017e30863954d70b961b4738792f4",
+      "conditions": [
+        "K=ℚ(α)；α 整；使用有符号判别式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-DISCRIMINANT->NS-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "整本原元的前 n 次幂给满秩格。取整基矩阵 C 表示幂基，整格指标为 |det C|：对 C 做整数 Smith 形，换基为幺模，商群的阶为非零对角项绝对值乘积。迹矩阵由 CᵀGC 得到，因此幂基判别式为指数平方乘 D_K；排列基不改符号。"
+    },
+    {
+      "relation_id": "mg:8dd2b34a-1d1c-50e3-b4c4-62705d9bb769",
+      "source_id": "mg:dd112497-30c9-5946-8d50-862b67830caa",
+      "target_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "strict_eligible": true,
+      "target_statement_hash": "2f2031fcc38a57b224a859887ff9984c3ea87c8e1ce13b3dcc4ef9ac5aa54d59",
+      "source_version_id": "mg:dd112497-30c9-5946-8d50-862b67830caa@795f968395e0395c58798dcbeadbbe33c7de26ab5ef18c76c218f78fa6febaf3",
+      "route_id": "NS218:NS-INDEX",
+      "step_id": "NS218:NS-INDEX:roots",
+      "step_text_hash": "f90e3ab1b1faae97c4bdeade3153e2bc874989266014361d0e63ffdbe2e02ca7",
+      "conditions": [
+        "K=ℚ(α)；α 整；使用有符号判别式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-TRACE->NS-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 α_j 为 n 个不同嵌入值。用迹嵌入公式，幂基迹矩阵等于 Vandermonde 矩阵 V 的 VᵀV；行列式是 ∏_{i<j}(α_i−α_j)²，即首一 f 的有符号多项式判别式。没有把平方改为绝对值。"
+    },
+    {
+      "relation_id": "mg:7ec00230-910a-5321-8e66-122167b4c8f2",
+      "source_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02",
+      "target_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "source_version_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02@71b356aa12c5377e73669e12b5a4be06bb9b83d7c67297567e59299a1c494d2d",
+      "route_id": "NS218:NS-KUMMER",
+      "step_id": "NS218:NS-KUMMER:order",
+      "step_text_hash": "59b3869484644616f1c2207c9aab71f2421c7b1532dc47db5b913acf20916a7a",
+      "conditions": [
+        "K=ℚ(α)；α 整；f 为其首一最小多项式；p 有理素数；p∤[O_K:ℤ[α]]；g_i 为任意整系数提升"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-LATTICE->NS-KUMMER",
+      "verification_level": "written_use_checked",
+      "actual_use": "模首一 f 做整数多项式除法；余式次数<n 在 α 处若为 0 则由最小性只能是零，因此 A=ℤ[α]≅ℤ[x]/(f)。设 B=O_K，C=B/A 是有限指数群，由整基与有理幂基得满秩。p∤|C| 时乘 p 是 C 的自同构，故 B=A+pB，且若 a=pb∈A 则 b∈A，即 A∩pB=pA。于是 B/pB≅A/pA≅𝔽_p[x]/(f̄)，为自然环同构。域本原元不能保证整幂基。"
+    },
+    {
+      "relation_id": "mg:d914fc58-999e-578c-b119-ddcef70536a6",
+      "source_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "target_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "source_version_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5@6ad81650f7e71fd02a3f712630ee70aee54fac1551f465108b134dee4161f560",
+      "route_id": "NS218:NS-KUMMER",
+      "step_id": "NS218:NS-KUMMER:crt",
+      "step_text_hash": "b6b3d72ea65df82b2dbaa031aa3966f2ba661f1d4758c4170e329af0f481d3bc",
+      "conditions": [
+        "K=ℚ(α)；α 整；f 为其首一最小多项式；p 有理素数；p∤[O_K:ℤ[α]]；g_i 为任意整系数提升"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "v13:sharifi-algebra-rings"
+      ],
+      "review_id": "NS218:relation:K-CCCDD8E922->NS-KUMMER",
+      "verification_level": "written_use_checked",
+      "actual_use": "各 ḡ_i 互异不可约，所以因子幂两两互素；迭代中国剩余定理给 A/pA≅∏𝔽_p[x]/(ḡ_i^{e_i})，每个因子唯一极大理想由 ḡ_i 生成。回拉到 B 得全部上方素理想 P_i=(p,g_i(α))，而剩余域是 𝔽_p[x]/(ḡ_i)。提升任意，因为相差 p 的倍数。"
+    },
+    {
+      "relation_id": "mg:7316ce26-9139-531f-bb9b-d60cf6c4dd6b",
+      "source_id": "mg:210a102a-5bd7-5651-b201-f49044a0aff6",
+      "target_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "source_version_id": "mg:210a102a-5bd7-5651-b201-f49044a0aff6@22b0fe53cc95043afe005c2b0ed5cf2f528185221e3c6a712740e59e75cf1da1",
+      "route_id": "NS218:NS-KUMMER",
+      "step_id": "NS218:NS-KUMMER:valuation",
+      "step_text_hash": "5a46e1d8d49301cacf4605409cff914ddc8b7e92987ac7940cf78db17351ea92",
+      "conditions": [
+        "K=ℚ(α)；α 整；f 为其首一最小多项式；p 有理素数；p∤[O_K:ℤ[α]]；g_i 为任意整系数提升"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:3"
+      ],
+      "review_id": "NS218:relation:AN-DVR->NS-KUMMER",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 i，局部化 B/pB 到 P_i 对应的极大理想得到第 i 个 CRT 因子：其他分量的幂等元消失，本分量极大理想外全可逆。也可从 B_{P_i}/pB_{P_i} 得到该商，分式分子逐项约化，核正是 pB_{P_i}。B_{P_i} 是 DVR，若 pB_{P_i}=(π^a)，其商的极大理想幂第一次为零的正整数是 a，包括 a=1 的域情形。多项式因子商中同一幂第一次为零恰在 e_i，故 a=e_i。用既有理想分解，局部化把其他极大理想变成单位理想，因此 a 就是全局 P_i 指数；这证出理想相等，未用同范数代替相等。"
+    },
+    {
+      "relation_id": "mg:49020bd9-4b75-5579-bb8c-6e1b899af442",
+      "source_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5",
+      "target_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "source_version_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5@c9d5ad8e6e22c691dd53fe1af35f2d88af03e7ef3a6310457c0b9dd6e7f55dc7",
+      "route_id": "NS218:NS-KUMMER",
+      "step_id": "NS218:NS-KUMMER:valuation",
+      "step_text_hash": "5a46e1d8d49301cacf4605409cff914ddc8b7e92987ac7940cf78db17351ea92",
+      "conditions": [
+        "K=ℚ(α)；α 整；f 为其首一最小多项式；p 有理素数；p∤[O_K:ℤ[α]]；g_i 为任意整系数提升"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:3"
+      ],
+      "review_id": "NS218:relation:AN-FACTOR->NS-KUMMER",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 i，局部化 B/pB 到 P_i 对应的极大理想得到第 i 个 CRT 因子：其他分量的幂等元消失，本分量极大理想外全可逆。也可从 B_{P_i}/pB_{P_i} 得到该商，分式分子逐项约化，核正是 pB_{P_i}。B_{P_i} 是 DVR，若 pB_{P_i}=(π^a)，其商的极大理想幂第一次为零的正整数是 a，包括 a=1 的域情形。多项式因子商中同一幂第一次为零恰在 e_i，故 a=e_i。用既有理想分解，局部化把其他极大理想变成单位理想，因此 a 就是全局 P_i 指数；这证出理想相等，未用同范数代替相等。"
+    },
+    {
+      "relation_id": "mg:ffa6ebcd-810b-5e88-9b5a-47bf32d21a0e",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:transitive",
+      "step_text_hash": "91d5c132f69d95f5abab6e82bb01cc7b732b1268af0c1735c7ac02be75646969",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "alg:sep"
+      ],
+      "review_id": "NS218:relation:AF-NORMAL-CRITERION->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 P,Q|p，若 P 不在 Q 的 Galois 轨道，用互异极大理想的中国剩余定理取 x≡0 mod P 且在所有 σ(Q) 上 x≡1。正规性使全部嵌入为自同构，范数 N(x)=∏σ σ(x) 为整数，且含因子 x，故 N(x)∈P∩ℤ=(p)。另一方面每个因子在 Q 上均为 1，故 N(x)∉Q，矛盾。"
+    },
+    {
+      "relation_id": "mg:0ebb42f4-54ee-5808-83f7-efa98e2fbccb",
+      "source_id": "mg:dd112497-30c9-5946-8d50-862b67830caa",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:dd112497-30c9-5946-8d50-862b67830caa@795f968395e0395c58798dcbeadbbe33c7de26ab5ef18c76c218f78fa6febaf3",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:transitive",
+      "step_text_hash": "91d5c132f69d95f5abab6e82bb01cc7b732b1268af0c1735c7ac02be75646969",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-TRACE->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 P,Q|p，若 P 不在 Q 的 Galois 轨道，用互异极大理想的中国剩余定理取 x≡0 mod P 且在所有 σ(Q) 上 x≡1。正规性使全部嵌入为自同构，范数 N(x)=∏σ σ(x) 为整数，且含因子 x，故 N(x)∈P∩ℤ=(p)。另一方面每个因子在 Q 上均为 1，故 N(x)∉Q，矛盾。"
+    },
+    {
+      "relation_id": "mg:3bce072d-db47-5000-a2e7-206279316fc3",
+      "source_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5@6ad81650f7e71fd02a3f712630ee70aee54fac1551f465108b134dee4161f560",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:transitive",
+      "step_text_hash": "91d5c132f69d95f5abab6e82bb01cc7b732b1268af0c1735c7ac02be75646969",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "v13:sharifi-algebra-rings"
+      ],
+      "review_id": "NS218:relation:K-CCCDD8E922->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 P,Q|p，若 P 不在 Q 的 Galois 轨道，用互异极大理想的中国剩余定理取 x≡0 mod P 且在所有 σ(Q) 上 x≡1。正规性使全部嵌入为自同构，范数 N(x)=∏σ σ(x) 为整数，且含因子 x，故 N(x)∈P∩ℤ=(p)。另一方面每个因子在 Q 上均为 1，故 N(x)∉Q，矛盾。"
+    },
+    {
+      "relation_id": "mg:ec19321a-38ef-5c06-8a4c-f545f7203c39",
+      "source_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5@c9d5ad8e6e22c691dd53fe1af35f2d88af03e7ef3a6310457c0b9dd6e7f55dc7",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:type",
+      "step_text_hash": "4c9e01ee9a2825a639546f1f4d244b7f3ba4c4da738e3b14f9ae94ddeb2fdd40",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:3"
+      ],
+      "review_id": "NS218:relation:AN-FACTOR->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "自同构保整数环、pO_K 及理想乘积。唯一分解使 e_i 对轨道不变，剩余域被 𝔽_p-同构故 f_i 也相等。用 AN-SPLITTING 得 gef=n。一般情形仍用 Σe_if_i=n；完全分裂是 n 个 (1,1)，惰性是一个 (1,n)，出现 e>1 为分歧；非完全分裂而有多个因子的情形可有不同剩余次数，也可伴随分歧。范数由剩余域大小为 p^{f_i}。"
+    },
+    {
+      "relation_id": "mg:6a44c158-4b62-5700-936c-82067b331b39",
+      "source_id": "mg:4a788ed3-3399-586d-b3d4-516444d5d515",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:4a788ed3-3399-586d-b3d4-516444d5d515@5da12117c74696d4d2271c4279386427b95953a38d469f3169c3929780259edf",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:type",
+      "step_text_hash": "4c9e01ee9a2825a639546f1f4d244b7f3ba4c4da738e3b14f9ae94ddeb2fdd40",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-SPLITTING->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "自同构保整数环、pO_K 及理想乘积。唯一分解使 e_i 对轨道不变，剩余域被 𝔽_p-同构故 f_i 也相等。用 AN-SPLITTING 得 gef=n。一般情形仍用 Σe_if_i=n；完全分裂是 n 个 (1,1)，惰性是一个 (1,n)，出现 e>1 为分歧；非完全分裂而有多个因子的情形可有不同剩余次数，也可伴随分歧。范数由剩余域大小为 p^{f_i}。"
+    },
+    {
+      "relation_id": "mg:9dde8039-fd99-5c8e-88fc-ead9942183ec",
+      "source_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72",
+      "target_id": "mg:bae05f9c-38c5-5736-b72b-6983c1b19c29",
+      "strict_eligible": true,
+      "target_statement_hash": "5401c00a825e7632a0a6dcf27a5bbdd6e7d200d39974665b61ca9541b7103ee3",
+      "source_version_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72@c7b9a81564d0397be8357f9cab3c99cbe920735fd9d89d6042555dc797e0f0d0",
+      "route_id": "NS218:NS-NORMAL",
+      "step_id": "NS218:NS-NORMAL:type",
+      "step_text_hash": "4c9e01ee9a2825a639546f1f4d244b7f3ba4c4da738e3b14f9ae94ddeb2fdd40",
+      "conditions": [
+        "正规扩张特征零，因此可分；p 有理素数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-IDEAL-NORM->NS-NORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "自同构保整数环、pO_K 及理想乘积。唯一分解使 e_i 对轨道不变，剩余域被 𝔽_p-同构故 f_i 也相等。用 AN-SPLITTING 得 gef=n。一般情形仍用 Σe_if_i=n；完全分裂是 n 个 (1,1)，惰性是一个 (1,n)，出现 e>1 为分歧；非完全分裂而有多个因子的情形可有不同剩余次数，也可伴随分歧。范数由剩余域大小为 p^{f_i}。"
+    },
+    {
+      "relation_id": "mg:fee6e464-0921-5ac5-99c2-16c69ce8ea50",
+      "source_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "target_id": "mg:913d5758-c2ed-561d-8a14-13a50a032ab9",
+      "strict_eligible": true,
+      "target_statement_hash": "d7bad43361bb89f7c731777640ceda53c5f8695d006f0c114704edc282610a87",
+      "source_version_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354@01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "route_id": "NS218:NS-NONNORMAL",
+      "step_id": "NS218:NS-NONNORMAL:compute",
+      "step_text_hash": "994edbe961cdcb9eebf9a67b2531ee48483af1d823358062afe27cfbfcdab63f",
+      "conditions": [
+        "实根 α=∛2；p=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "alg:cubic"
+      ],
+      "review_id": "NS218:relation:AF-CUBIC-REAL->NS-NONNORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 在 2 处 Eisenstein（也可用三次无有理根），其根的另外两个共轭非实，故实数域不正规。基 1,α,α² 的迹 Gram 矩阵首对角为 3，其余非零项是 (2,3),(3,2) 两个 6，判别式 −108。平方指数公式给 5 不整除指数。模 5 因子商 x²+3x+4 的判别式为 3，非平方，故 Dedekind–Kummer 给两个互异因子，e 均 1，f 为 1、2。"
+    },
+    {
+      "relation_id": "mg:e91033ee-df80-5db6-b844-f5be2126b3d3",
+      "source_id": "mg:dd112497-30c9-5946-8d50-862b67830caa",
+      "target_id": "mg:913d5758-c2ed-561d-8a14-13a50a032ab9",
+      "strict_eligible": true,
+      "target_statement_hash": "d7bad43361bb89f7c731777640ceda53c5f8695d006f0c114704edc282610a87",
+      "source_version_id": "mg:dd112497-30c9-5946-8d50-862b67830caa@795f968395e0395c58798dcbeadbbe33c7de26ab5ef18c76c218f78fa6febaf3",
+      "route_id": "NS218:NS-NONNORMAL",
+      "step_id": "NS218:NS-NONNORMAL:compute",
+      "step_text_hash": "994edbe961cdcb9eebf9a67b2531ee48483af1d823358062afe27cfbfcdab63f",
+      "conditions": [
+        "实根 α=∛2；p=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-TRACE->NS-NONNORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 在 2 处 Eisenstein（也可用三次无有理根），其根的另外两个共轭非实，故实数域不正规。基 1,α,α² 的迹 Gram 矩阵首对角为 3，其余非零项是 (2,3),(3,2) 两个 6，判别式 −108。平方指数公式给 5 不整除指数。模 5 因子商 x²+3x+4 的判别式为 3，非平方，故 Dedekind–Kummer 给两个互异因子，e 均 1，f 为 1、2。"
+    },
+    {
+      "relation_id": "mg:53a8ca62-e51b-5a0a-87c0-b6ea8b668afb",
+      "source_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23",
+      "target_id": "mg:913d5758-c2ed-561d-8a14-13a50a032ab9",
+      "strict_eligible": true,
+      "target_statement_hash": "d7bad43361bb89f7c731777640ceda53c5f8695d006f0c114704edc282610a87",
+      "source_version_id": "mg:16d055fe-5079-5637-a5c7-2636052e2a23@2f2031fcc38a57b224a859887ff9984c3ea87c8e1ce13b3dcc4ef9ac5aa54d59",
+      "route_id": "NS218:NS-NONNORMAL",
+      "step_id": "NS218:NS-NONNORMAL:compute",
+      "step_text_hash": "994edbe961cdcb9eebf9a67b2531ee48483af1d823358062afe27cfbfcdab63f",
+      "conditions": [
+        "实根 α=∛2；p=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "ns:conrad-index"
+      ],
+      "review_id": "NS218:relation:NS-INDEX->NS-NONNORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 在 2 处 Eisenstein（也可用三次无有理根），其根的另外两个共轭非实，故实数域不正规。基 1,α,α² 的迹 Gram 矩阵首对角为 3，其余非零项是 (2,3),(3,2) 两个 6，判别式 −108。平方指数公式给 5 不整除指数。模 5 因子商 x²+3x+4 的判别式为 3，非平方，故 Dedekind–Kummer 给两个互异因子，e 均 1，f 为 1、2。"
+    },
+    {
+      "relation_id": "mg:d241ffb4-8d08-50ad-bc98-0fce49a7a9da",
+      "source_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "target_id": "mg:913d5758-c2ed-561d-8a14-13a50a032ab9",
+      "strict_eligible": true,
+      "target_statement_hash": "d7bad43361bb89f7c731777640ceda53c5f8695d006f0c114704edc282610a87",
+      "source_version_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec@8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "route_id": "NS218:NS-NONNORMAL",
+      "step_id": "NS218:NS-NONNORMAL:compute",
+      "step_text_hash": "994edbe961cdcb9eebf9a67b2531ee48483af1d823358062afe27cfbfcdab63f",
+      "conditions": [
+        "实根 α=∛2；p=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland"
+      ],
+      "review_id": "NS218:relation:NS-KUMMER->NS-NONNORMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 在 2 处 Eisenstein（也可用三次无有理根），其根的另外两个共轭非实，故实数域不正规。基 1,α,α² 的迹 Gram 矩阵首对角为 3，其余非零项是 (2,3),(3,2) 两个 6，判别式 −108。平方指数公式给 5 不整除指数。模 5 因子商 x²+3x+4 的判别式为 3，非平方，故 Dedekind–Kummer 给两个互异因子，e 均 1，f 为 1、2。"
+    },
+    {
+      "relation_id": "mg:3adde4ff-ee3f-5166-841a-853d5f287150",
+      "source_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded",
+      "target_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9c0a98f2c59a6ee0a2358c54f881594a79c6c3e46caa7ff2ed9a4621a8630b94",
+      "source_version_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded@f5d5f9424497f5163096ac66d2a5a9451352b0e3a7ad1136d81cfcb813dd54b0",
+      "route_id": "NS218:NS-Q5",
+      "step_id": "NS218:NS-Q5:factor",
+      "step_text_hash": "075be56afbb9c59dfbd26efecbc5909fa306cf8a76453578d0d9c75521475ea1",
+      "conditions": [
+        "ω=(1+√5)/2；D_K=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-QUADRATIC->NS-Q5",
+      "verification_level": "written_use_checked",
+      "actual_use": "现有整基给 ℤ[ω]=O_K，所以每个 p 均满足指数条件。ω²=ω+1。模 2 的 x²+x+1 两点都不为零；模 5 的 (x−3)² 展开系数与 f 一致；模 11 的 (x−4)(x−8) 展开系数与 f 一致，且两根互异。"
+    },
+    {
+      "relation_id": "mg:51ae765d-99d2-59c4-9dc5-e9c7a45f71a8",
+      "source_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec",
+      "target_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9c0a98f2c59a6ee0a2358c54f881594a79c6c3e46caa7ff2ed9a4621a8630b94",
+      "source_version_id": "mg:c2315944-ed49-51f8-bda9-66a0ad911dec@8e9b98be860872630da3787e458aa4ee928c0bc1c6eab7d1783754a6cea27d34",
+      "route_id": "NS218:NS-Q5",
+      "step_id": "NS218:NS-Q5:readout",
+      "step_text_hash": "d7aaa6a04578205ac9a96ed0aaa465e5b53b54f7eaa5dc7086f2e226bada2820",
+      "conditions": [
+        "ω=(1+√5)/2；D_K=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland"
+      ],
+      "review_id": "NS218:relation:NS-KUMMER->NS-Q5",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 Dedekind–Kummer，2 的唯一素理想为 (2)，(e,f,N)=(1,2,4)。5 的素理想为 (5,ω−3)，(e,f,N)=(2,1,5)。11 的两个素理想为 (11,ω−4)、(11,ω−8)，各为 (1,1,11)。各例 Σef=2；范数是各剩余域的元素数。"
+    },
+    {
+      "relation_id": "mg:3a7ea071-fa3e-5bef-8edb-94acf20a2800",
+      "source_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72",
+      "target_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9c0a98f2c59a6ee0a2358c54f881594a79c6c3e46caa7ff2ed9a4621a8630b94",
+      "source_version_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72@c7b9a81564d0397be8357f9cab3c99cbe920735fd9d89d6042555dc797e0f0d0",
+      "route_id": "NS218:NS-Q5",
+      "step_id": "NS218:NS-Q5:readout",
+      "step_text_hash": "d7aaa6a04578205ac9a96ed0aaa465e5b53b54f7eaa5dc7086f2e226bada2820",
+      "conditions": [
+        "ω=(1+√5)/2；D_K=5"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-IDEAL-NORM->NS-Q5",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 Dedekind–Kummer，2 的唯一素理想为 (2)，(e,f,N)=(1,2,4)。5 的素理想为 (5,ω−3)，(e,f,N)=(2,1,5)。11 的两个素理想为 (11,ω−4)、(11,ω−8)，各为 (1,1,11)。各例 Σef=2；范数是各剩余域的元素数。"
+    },
+    {
+      "relation_id": "mg:c0421bb1-8173-5f63-ac5b-bbba78f6ed5f",
+      "source_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded",
+      "target_id": "mg:69ddc370-f5d4-5d80-9b81-48a6a4608dfc",
+      "strict_eligible": true,
+      "target_statement_hash": "5065e2ba360128eb71c75494c5a8f6ac7acecf93b120e5d853cf773b41837db7",
+      "source_version_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded@f5d5f9424497f5163096ac66d2a5a9451352b0e3a7ad1136d81cfcb813dd54b0",
+      "route_id": "NS218:NS-BADINDEX",
+      "step_id": "NS218:NS-BADINDEX:matrix",
+      "step_text_hash": "44a04bc860553a6809880396d246c622ba63ebeaf6ddbc6522f4611782a887da",
+      "conditions": [
+        "A=ℤ[√5]，B=ℤ[ω]，p=2"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-QUADRATIC->NS-BADINDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "因 √5=2ω−1，基 (1,√5) 到 (1,ω) 的整数矩阵行列式 2，商由 ω 类生成且恰为 ℤ/2。模 2，x²−5=(x+1)²，ε=[√5+1] 是 A/2A 中非零平方零元（基系数均为 1），映到 B/2B 为 [2ω]=0。像由 1 张成，遗漏 ω 类。因此标准证明中的 A/pA≅B/pB 这一步失效，而非极大阶的重根并不提供 B 中分歧证据。"
+    },
+    {
+      "relation_id": "mg:d3784e41-c54e-59e6-919d-122538997142",
+      "source_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3",
+      "target_id": "mg:69ddc370-f5d4-5d80-9b81-48a6a4608dfc",
+      "strict_eligible": true,
+      "target_statement_hash": "5065e2ba360128eb71c75494c5a8f6ac7acecf93b120e5d853cf773b41837db7",
+      "source_version_id": "mg:a8413679-d5a6-54d8-b462-49abb4c3a5b3@9c0a98f2c59a6ee0a2358c54f881594a79c6c3e46caa7ff2ed9a4621a8630b94",
+      "route_id": "NS218:NS-BADINDEX",
+      "step_id": "NS218:NS-BADINDEX:contrast",
+      "step_text_hash": "96d28138dd653ed21598556b41902d5833ea6e1252b1d04684b3c91558a3c8a6",
+      "conditions": [
+        "A=ℤ[√5]，B=ℤ[ω]，p=2"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-index",
+        "ns:sutherland"
+      ],
+      "review_id": "NS218:relation:NS-Q5->NS-BADINDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "真正整幂基的模 2 商为 𝔽₂[x]/(x²+x+1)，是 4 元域。已算得 (2) 为素，e=1、f=2。反例说明指数坏素数可能给出错误分解；它没有断言所有坏素数的信息均失效。"
+    },
+    {
+      "relation_id": "mg:63a905e0-8ca6-54ab-98e1-87c6bf582706",
+      "source_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02@71b356aa12c5377e73669e12b5a4be06bb9b83d7c67297567e59299a1c494d2d",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:reduce",
+      "step_text_hash": "68c2ce309670bf5d6ba31a2e5215fc3426d45aa49d35490ba173208c1dc103f1",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-LATTICE->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "用整基对乘 x y 的整数矩阵取迹。对矩阵模 p 化就是 B/pB 上乘 [xy] 的矩阵，因此 D_K 模 p 是该有限代数的正则迹配对行列式。用既有素分解及 CRT，B/pB≅∏B/P_i^{e_i}。不同极大理想的幂互素：若 a+b=1、a∈P、b∈Q，展开 (a+b)^{e+d−1}，每项在 P^e 或 Q^d。"
+    },
+    {
+      "relation_id": "mg:8cc521fe-b3b7-5a76-97ce-f6615f4d9397",
+      "source_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619@791dcfe9352dcb661972e6e1a6c99e62cda1e710b4d3d394741d8fe7f631fe1a",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:reduce",
+      "step_text_hash": "68c2ce309670bf5d6ba31a2e5215fc3426d45aa49d35490ba173208c1dc103f1",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-DISCRIMINANT->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "用整基对乘 x y 的整数矩阵取迹。对矩阵模 p 化就是 B/pB 上乘 [xy] 的矩阵，因此 D_K 模 p 是该有限代数的正则迹配对行列式。用既有素分解及 CRT，B/pB≅∏B/P_i^{e_i}。不同极大理想的幂互素：若 a+b=1、a∈P、b∈Q，展开 (a+b)^{e+d−1}，每项在 P^e 或 Q^d。"
+    },
+    {
+      "relation_id": "mg:1987563e-cfa2-57e8-a55d-e6e76b2d3ece",
+      "source_id": "mg:4a788ed3-3399-586d-b3d4-516444d5d515",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:4a788ed3-3399-586d-b3d4-516444d5d515@5da12117c74696d4d2271c4279386427b95953a38d469f3169c3929780259edf",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:reduce",
+      "step_text_hash": "68c2ce309670bf5d6ba31a2e5215fc3426d45aa49d35490ba173208c1dc103f1",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-SPLITTING->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "用整基对乘 x y 的整数矩阵取迹。对矩阵模 p 化就是 B/pB 上乘 [xy] 的矩阵，因此 D_K 模 p 是该有限代数的正则迹配对行列式。用既有素分解及 CRT，B/pB≅∏B/P_i^{e_i}。不同极大理想的幂互素：若 a+b=1、a∈P、b∈Q，展开 (a+b)^{e+d−1}，每项在 P^e 或 Q^d。"
+    },
+    {
+      "relation_id": "mg:df87ed11-fefb-5459-814b-548f6f9046a9",
+      "source_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5@6ad81650f7e71fd02a3f712630ee70aee54fac1551f465108b134dee4161f560",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:reduce",
+      "step_text_hash": "68c2ce309670bf5d6ba31a2e5215fc3426d45aa49d35490ba173208c1dc103f1",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "v13:sharifi-algebra-rings"
+      ],
+      "review_id": "NS218:relation:K-CCCDD8E922->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "用整基对乘 x y 的整数矩阵取迹。对矩阵模 p 化就是 B/pB 上乘 [xy] 的矩阵，因此 D_K 模 p 是该有限代数的正则迹配对行列式。用既有素分解及 CRT，B/pB≅∏B/P_i^{e_i}。不同极大理想的幂互素：若 a+b=1、a∈P、b∈Q，展开 (a+b)^{e+d−1}，每项在 P^e 或 Q^d。"
+    },
+    {
+      "relation_id": "mg:799b2162-0b36-58a2-ade9-b15a1e4c9246",
+      "source_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5@c9d5ad8e6e22c691dd53fe1af35f2d88af03e7ef3a6310457c0b9dd6e7f55dc7",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:nilpotent",
+      "step_text_hash": "41681ad9bb34f1605c1929b78f5c5e305fac316985aa3a11e949f734b53491f0",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "an:3"
+      ],
+      "review_id": "NS218:relation:AN-FACTOR->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 e_i>1，B/P_i^{e_i} 中 P_i/P_i^{e_i} 非零且幂零：P_i⊃P_i^{e_i} 严格可由可逆理想消去或因子唯一性得到。任一非零幂零元 x 置于该分量，任意 y 的 xy 幂零，乘 xy 的线性算子幂零，迹为零。故配对退化。"
+    },
+    {
+      "relation_id": "mg:2145fdf9-eda7-5a7a-a080-a5580f60e68d",
+      "source_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "target_id": "mg:521abef5-c977-5081-94cd-80dcbe9382d4",
+      "strict_eligible": true,
+      "target_statement_hash": "58d895c3801ce05b2e4f9cbce97cd3e69e10a8bd32b34468e4ac6485312038f0",
+      "source_version_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e@91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "route_id": "NS218:NS-RAMDISC",
+      "step_id": "NS218:NS-RAMDISC:fields",
+      "step_text_hash": "195b9d4eed2441d385a738aeb2635e7e3b3ac3b25ca0ae7b6ff5d9111cb245df",
+      "conditions": [
+        "使用整数环的整基和正则乘法迹；不要求单生成，也不要求正规"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:sutherland",
+        "alg:finite"
+      ],
+      "review_id": "NS218:relation:AF-FINITE-FIELD->NS-RAMDISC",
+      "verification_level": "written_use_checked",
+      "actual_use": "若所有 e_i=1，有限代数为有限域直积，迹是各分量迹之和。对 E=𝔽_{p^f}，f>1 时任一真子域次数 d≤⌊f/2⌋，其元素均为 x^{p^d}−x 的根；这些根并集至多有 Σ_{d≤⌊f/2⌋}p^d<p^f 个，故存在本原元素（f=1 平凡）。Frobenius 给 f 个嵌入，迹为 Σ_{j=0}^{f−1}x^{p^j}：在代数闭包上可把 E 的可分最小多项式按互异根作 CRT，扩标量后的乘法矩阵为这些嵌入值的对角阵。该迹多项式非零且次数 p^{f−1}<p^f，故某 z 迹非零；对任意非零 x 取 y=z/x 得非退化。直积也非退化。"
+    },
+    {
+      "relation_id": "mg:56885d64-4497-5247-a97b-29d8f3379267",
+      "source_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:203b9f30-0e8e-509b-a7f8-68196e9dca02@71b356aa12c5377e73669e12b5a4be06bb9b83d7c67297567e59299a1c494d2d",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:dual",
+      "step_text_hash": "9f4fc17fa35bff5768bea3ef34a34216155cd57c2719a5c39099d2335380140d",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-LATTICE->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "以整基坐标 B=ℤⁿ、迹矩阵 G 表示，逆不同是 G⁻¹ℤⁿ，因为 x 对所有基元的迹须为整数。它是满秩有界分母的格，且对 B 乘法稳定（Tr((bx)y)=Tr(x(by))）；由代数整数迹为整数知含 B。故为非零分式理想，Dedekind 理论使它可逆。D·D⁻¹=B 且 1∈D⁻¹，故 D⊂B。"
+    },
+    {
+      "relation_id": "mg:5488138c-84f2-5499-8395-7e70bb4fea4f",
+      "source_id": "mg:5bc70e4f-75e1-5839-9302-c4e7b66864a8",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:5bc70e4f-75e1-5839-9302-c4e7b66864a8@09e4df55db2915958953aba58e150e941f1dd5974f9dca44bb890e75b779f6d2",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:dual",
+      "step_text_hash": "9f4fc17fa35bff5768bea3ef34a34216155cd57c2719a5c39099d2335380140d",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-INTEGERS->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "以整基坐标 B=ℤⁿ、迹矩阵 G 表示，逆不同是 G⁻¹ℤⁿ，因为 x 对所有基元的迹须为整数。它是满秩有界分母的格，且对 B 乘法稳定（Tr((bx)y)=Tr(x(by))）；由代数整数迹为整数知含 B。故为非零分式理想，Dedekind 理论使它可逆。D·D⁻¹=B 且 1∈D⁻¹，故 D⊂B。"
+    },
+    {
+      "relation_id": "mg:da04459f-a7ee-5ad4-81bd-b29f5881cc61",
+      "source_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:16ee71de-9492-5f3d-8f5c-86c9fe031619@791dcfe9352dcb661972e6e1a6c99e62cda1e710b4d3d394741d8fe7f631fe1a",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:dual",
+      "step_text_hash": "9f4fc17fa35bff5768bea3ef34a34216155cd57c2719a5c39099d2335380140d",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-DISCRIMINANT->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "以整基坐标 B=ℤⁿ、迹矩阵 G 表示，逆不同是 G⁻¹ℤⁿ，因为 x 对所有基元的迹须为整数。它是满秩有界分母的格，且对 B 乘法稳定（Tr((bx)y)=Tr(x(by))）；由代数整数迹为整数知含 B。故为非零分式理想，Dedekind 理论使它可逆。D·D⁻¹=B 且 1∈D⁻¹，故 D⊂B。"
+    },
+    {
+      "relation_id": "mg:bcc33b18-32ec-5a17-9d0b-bd3232475355",
+      "source_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:42c00c80-782f-528c-aac5-70b70b5426a5@c9d5ad8e6e22c691dd53fe1af35f2d88af03e7ef3a6310457c0b9dd6e7f55dc7",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:dual",
+      "step_text_hash": "9f4fc17fa35bff5768bea3ef34a34216155cd57c2719a5c39099d2335380140d",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:3"
+      ],
+      "review_id": "NS218:relation:AN-FACTOR->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "以整基坐标 B=ℤⁿ、迹矩阵 G 表示，逆不同是 G⁻¹ℤⁿ，因为 x 对所有基元的迹须为整数。它是满秩有界分母的格，且对 B 乘法稳定（Tr((bx)y)=Tr(x(by))）；由代数整数迹为整数知含 B。故为非零分式理想，Dedekind 理论使它可逆。D·D⁻¹=B 且 1∈D⁻¹，故 D⊂B。"
+    },
+    {
+      "relation_id": "mg:21c0c5e1-e5df-5c26-ba29-9f10edcea9c1",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:norm",
+      "step_text_hash": "319e6c54b82cdb63278e6b85df91491eec43c031ecc7a3c09db8abd9b0684986",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "pid:smith"
+      ],
+      "review_id": "NS218:relation:PID-SMITH->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "选正整数 a 清除 G⁻¹ 的分母，aD⁻¹ 为整数理想，其指数是 |det(aG⁻¹)|=aⁿ/|D_K|，整数格指数公式由 Smith 形给出。D(aD⁻¹)=(a)，理想范数乘法性和 N((a))=aⁿ 给 N(D)=|D_K|。"
+    },
+    {
+      "relation_id": "mg:974fe389-0fd0-5ce4-a062-a0a5a80466a8",
+      "source_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72",
+      "target_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "strict_eligible": true,
+      "target_statement_hash": "9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "source_version_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72@c7b9a81564d0397be8357f9cab3c99cbe920735fd9d89d6042555dc797e0f0d0",
+      "route_id": "NS218:NS-DIFFERENT",
+      "step_id": "NS218:NS-DIFFERENT:norm",
+      "step_text_hash": "319e6c54b82cdb63278e6b85df91491eec43c031ecc7a3c09db8abd9b0684986",
+      "conditions": [
+        "K/ℚ 数域；范数以绝对指数计"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-IDEAL-NORM->NS-DIFFERENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "选正整数 a 清除 G⁻¹ 的分母，aD⁻¹ 为整数理想，其指数是 |det(aG⁻¹)|=aⁿ/|D_K|，整数格指数公式由 Smith 形给出。D(aD⁻¹)=(a)，理想范数乘法性和 N((a))=aⁿ 给 N(D)=|D_K|。"
+    },
+    {
+      "relation_id": "mg:f76c7fb9-5b76-579e-b8b9-2f77d9b76329",
+      "source_id": "mg:dd112497-30c9-5946-8d50-862b67830caa",
+      "target_id": "mg:e44f9cad-977d-5b8e-98e2-147eaff01951",
+      "strict_eligible": true,
+      "target_statement_hash": "3b48776e9b2a4aeefac4a14dc0ed4b04baa925cde04bfef697b25cc58600658b",
+      "source_version_id": "mg:dd112497-30c9-5946-8d50-862b67830caa@795f968395e0395c58798dcbeadbbe33c7de26ab5ef18c76c218f78fa6febaf3",
+      "route_id": "NS218:NS-DERIVATIVE",
+      "step_id": "NS218:NS-DERIVATIVE:interpolate",
+      "step_text_hash": "684f22c3a36e288541c8fa64de25e8cc42d75863d011ee42ffc191c442c65c43",
+      "conditions": [
+        "K/ℚ 数域；整幂基；特征零使 f 可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:4"
+      ],
+      "review_id": "NS218:relation:AN-TRACE->NS-DERIVATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "f 特征零可分，f′(α)≠0。对 h∈ℚ[x] 取模 f 余式 r。以各互异根 α_i 插值：r(x)=Σ_i r(α_i) f(x)/((x−α_i)f′(α_i))，两端在 n 个根处同值且次数<n。取 x^{n−1} 系数便得 Tr(h(α)/f′(α))=[x^{n−1}]r。"
+    },
+    {
+      "relation_id": "mg:cdd577c4-a97a-58a4-bb38-7df9affd404b",
+      "source_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e",
+      "target_id": "mg:e44f9cad-977d-5b8e-98e2-147eaff01951",
+      "strict_eligible": true,
+      "target_statement_hash": "3b48776e9b2a4aeefac4a14dc0ed4b04baa925cde04bfef697b25cc58600658b",
+      "source_version_id": "mg:4bdced77-1595-5bf3-8dec-9310feed2b6e@9767a76e9adbeb430fa3dd570486c23b6cea35fa223fb4b4e056342fbf5fb2eb",
+      "route_id": "NS218:NS-DERIVATIVE",
+      "step_id": "NS218:NS-DERIVATIVE:basis",
+      "step_text_hash": "9656294070f3b2e2843e7eb5921261bf34749bf3c90a8b17d70d1a0367b91888",
+      "conditions": [
+        "K/ℚ 数域；整幂基；特征零使 f 可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different"
+      ],
+      "review_id": "NS218:relation:NS-DIFFERENT->NS-DERIVATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "配对 B 幂基 α^i 与 α^j/f′(α) 时，i+j<n−1 给 0，i+j=n−1 给 1，i+j>n−1 给整数（用首一整系数 f 做除法）。反转第二组顺序得到整数三角阵，主对角全 1，因此可逆于 ℤ；迹对偶格恰由第二组生成。取分式理想逆得 D=(f′(α))。只在整数环有该整幂基时作此推论。"
+    },
+    {
+      "relation_id": "mg:7b532fc4-616c-5cee-b6dd-d1c045124ead",
+      "source_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded",
+      "target_id": "mg:e44f9cad-977d-5b8e-98e2-147eaff01951",
+      "strict_eligible": true,
+      "target_statement_hash": "3b48776e9b2a4aeefac4a14dc0ed4b04baa925cde04bfef697b25cc58600658b",
+      "source_version_id": "mg:b83d5b94-083b-57b9-b706-7309947ddded@f5d5f9424497f5163096ac66d2a5a9451352b0e3a7ad1136d81cfcb813dd54b0",
+      "route_id": "NS218:NS-DERIVATIVE",
+      "step_id": "NS218:NS-DERIVATIVE:quadratic",
+      "step_text_hash": "12af413cf3af0e1f3178644bfbfa03644cd2a87db9dfebcc2060f3927d649ec1",
+      "conditions": [
+        "K/ℚ 数域；整幂基；特征零使 f 可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:5"
+      ],
+      "review_id": "NS218:relation:AN-QUADRATIC->NS-DERIVATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 √5 的整基，f′(ω)=2ω−1=√5，不同为 (√5)，其范数为 5。对 √−5 的整基，f′(√−5)=2√−5，范数为 20。二例与 |D_K| 相符。"
+    },
+    {
+      "relation_id": "mg:1eef12da-e27d-5484-a256-3f511654e24a",
+      "source_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72",
+      "target_id": "mg:e44f9cad-977d-5b8e-98e2-147eaff01951",
+      "strict_eligible": true,
+      "target_statement_hash": "3b48776e9b2a4aeefac4a14dc0ed4b04baa925cde04bfef697b25cc58600658b",
+      "source_version_id": "mg:28180ab9-9c03-5a31-844e-208a1dff6f72@c7b9a81564d0397be8357f9cab3c99cbe920735fd9d89d6042555dc797e0f0d0",
+      "route_id": "NS218:NS-DERIVATIVE",
+      "step_id": "NS218:NS-DERIVATIVE:quadratic",
+      "step_text_hash": "12af413cf3af0e1f3178644bfbfa03644cd2a87db9dfebcc2060f3927d649ec1",
+      "conditions": [
+        "K/ℚ 数域；整幂基；特征零使 f 可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ns:conrad-different",
+        "an:6"
+      ],
+      "review_id": "NS218:relation:AN-IDEAL-NORM->NS-DERIVATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 √5 的整基，f′(ω)=2ω−1=√5，不同为 (√5)，其范数为 5。对 √−5 的整基，f′(√−5)=2√−5，范数为 20。二例与 |D_K| 相符。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

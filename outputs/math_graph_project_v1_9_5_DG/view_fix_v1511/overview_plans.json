@@ -1,0 +1,625 @@
+{
+  "view_only": true,
+  "version": "1.8.0-MT",
+  "source_module_plan": "broad",
+  "min_gap": 48,
+  "variants": {
+    "wide": {
+      "columns": 4,
+      "rows": 3,
+      "rectangles": [
+        {
+          "id": "view:domain:dom:algebra",
+          "name": "代数学",
+          "x": 0,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:linear",
+          "name": "线性代数",
+          "x": 400,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:geometry",
+          "name": "几何学",
+          "x": 800,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:harmonic",
+          "name": "调和分析",
+          "x": 1200,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:functional",
+          "name": "泛函分析",
+          "x": 0,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:math",
+          "name": "数学",
+          "x": 400,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:analysis",
+          "name": "数学分析",
+          "x": 800,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:measure",
+          "name": "测度论与Lebesgue积分",
+          "x": 1200,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:logic",
+          "name": "数理逻辑",
+          "x": 0,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:topology",
+          "name": "拓扑学",
+          "x": 400,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:ode",
+          "name": "微分方程",
+          "x": 800,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:complex",
+          "name": "复分析",
+          "x": 1200,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:probability",
+          "name": "概率与统计",
+          "x": 1600,
+          "y": 335.71080394835195,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:number",
+          "name": "数论",
+          "x": -400,
+          "y": 194.96052669947744,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:combinatorics",
+          "name": "组合数学",
+          "x": 472.150889500928,
+          "y": -366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        }
+      ],
+      "bounds": {
+        "x": -400,
+        "y": -366,
+        "w": 2352,
+        "h": 1416,
+        "area": 3330432,
+        "aspect": 1.6610169491525424
+      },
+      "metrics": {
+        "policy": "incremental, old overview coordinates exact",
+        "old_domain_max_displacement": 0
+      },
+      "score": 0.5164047928689969
+    },
+    "tall": {
+      "columns": 3,
+      "rows": 4,
+      "rectangles": [
+        {
+          "id": "view:domain:dom:algebra",
+          "name": "代数学",
+          "x": 0,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:linear",
+          "name": "线性代数",
+          "x": 400,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:geometry",
+          "name": "几何学",
+          "x": 800,
+          "y": 0,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:functional",
+          "name": "泛函分析",
+          "x": 0,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:ode",
+          "name": "微分方程",
+          "x": 400,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:harmonic",
+          "name": "调和分析",
+          "x": 800,
+          "y": 366,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:math",
+          "name": "数学",
+          "x": 0,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:analysis",
+          "name": "数学分析",
+          "x": 400,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:measure",
+          "name": "测度论与Lebesgue积分",
+          "x": 800,
+          "y": 732,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:logic",
+          "name": "数理逻辑",
+          "x": 0,
+          "y": 1098,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:topology",
+          "name": "拓扑学",
+          "x": 400,
+          "y": 1098,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:complex",
+          "name": "复分析",
+          "x": 800,
+          "y": 1098,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:probability",
+          "name": "概率与统计",
+          "x": 1200,
+          "y": 671.421607896704,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:number",
+          "name": "数论",
+          "x": -400,
+          "y": 300.4162635260416,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        },
+        {
+          "id": "view:domain:dom:combinatorics",
+          "name": "组合数学",
+          "x": -400,
+          "y": 666.4162635260416,
+          "w": 352,
+          "h": 318,
+          "display_only": true
+        }
+      ],
+      "bounds": {
+        "x": -400,
+        "y": 0,
+        "w": 1952,
+        "h": 1416,
+        "area": 2764032,
+        "aspect": 1.3785310734463276
+      },
+      "metrics": {
+        "policy": "incremental, old overview coordinates exact",
+        "old_domain_max_displacement": 0
+      },
+      "score": 0.5391726766972867
+    }
+  },
+  "selection": "larger fit scale at actual canvas size; no change to module plan",
+  "weights": {
+    "distance": 0.48,
+    "anchor_displacement": 0.35,
+    "neighbor_change": 0.17
+  },
+  "relation_weights": [
+    {
+      "a": "dom:analysis",
+      "b": "dom:linear",
+      "weight": 0.027914839289037298
+    },
+    {
+      "a": "dom:logic",
+      "b": "dom:math",
+      "weight": 0.009406359312818592
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:logic",
+      "weight": 0.008505075421410392
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:math",
+      "weight": 0.035745629787895125
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:math",
+      "weight": 0.02792465846346311
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:logic",
+      "weight": 0.004310585094301669
+    },
+    {
+      "a": "dom:math",
+      "b": "dom:topology",
+      "weight": 0.04031725150888598
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:topology",
+      "weight": 0.0009108994471698279
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:topology",
+      "weight": 0.005355333005763094
+    },
+    {
+      "a": "dom:algebra",
+      "b": "dom:logic",
+      "weight": 0.02197492626394535
+    },
+    {
+      "a": "dom:algebra",
+      "b": "dom:linear",
+      "weight": 0.13346049915463976
+    },
+    {
+      "a": "dom:measure",
+      "b": "dom:topology",
+      "weight": 0.008371385281611448
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:measure",
+      "weight": 0.004008829146891578
+    },
+    {
+      "a": "dom:math",
+      "b": "dom:measure",
+      "weight": 0.0025715142542972577
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:measure",
+      "weight": 0.01590879783742739
+    },
+    {
+      "a": "dom:complex",
+      "b": "dom:math",
+      "weight": 0.004623464556090432
+    },
+    {
+      "a": "dom:complex",
+      "b": "dom:topology",
+      "weight": 0.030717074198936906
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:complex",
+      "weight": 0.032084111459569874
+    },
+    {
+      "a": "dom:complex",
+      "b": "dom:measure",
+      "weight": 0.00675922588044844
+    },
+    {
+      "a": "dom:algebra",
+      "b": "dom:complex",
+      "weight": 0.01671619624589329
+    },
+    {
+      "a": "dom:functional",
+      "b": "dom:math",
+      "weight": 0.05475003592296929
+    },
+    {
+      "a": "dom:functional",
+      "b": "dom:linear",
+      "weight": 0.052159473607609384
+    },
+    {
+      "a": "dom:functional",
+      "b": "dom:topology",
+      "weight": 0.03143473067309657
+    },
+    {
+      "a": "dom:functional",
+      "b": "dom:measure",
+      "weight": 0.010375716957991119
+    },
+    {
+      "a": "dom:harmonic",
+      "b": "dom:measure",
+      "weight": 0.07292320951669323
+    },
+    {
+      "a": "dom:functional",
+      "b": "dom:harmonic",
+      "weight": 0.023262105259961773
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:harmonic",
+      "weight": 0.011413484198985758
+    },
+    {
+      "a": "dom:harmonic",
+      "b": "dom:linear",
+      "weight": 0.0032355711076384203
+    },
+    {
+      "a": "dom:harmonic",
+      "b": "dom:math",
+      "weight": 0.008647908694379515
+    },
+    {
+      "a": "dom:math",
+      "b": "dom:ode",
+      "weight": 0.018183351671314588
+    },
+    {
+      "a": "dom:ode",
+      "b": "dom:topology",
+      "weight": 0.010147651372376075
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:ode",
+      "weight": 0.011905615152418331
+    },
+    {
+      "a": "dom:harmonic",
+      "b": "dom:ode",
+      "weight": 0.006007514091861107
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:ode",
+      "weight": 0.0009999305627885146
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:geometry",
+      "weight": 0.03914788362844657
+    },
+    {
+      "a": "dom:geometry",
+      "b": "dom:linear",
+      "weight": 0.044209686375173196
+    },
+    {
+      "a": "dom:geometry",
+      "b": "dom:topology",
+      "weight": 0.02995932201518846
+    },
+    {
+      "a": "dom:geometry",
+      "b": "dom:ode",
+      "weight": 0.006080335103257679
+    },
+    {
+      "a": "dom:geometry",
+      "b": "dom:measure",
+      "weight": 0.006449169275100167
+    },
+    {
+      "a": "dom:measure",
+      "b": "dom:probability",
+      "weight": 0.20498642198540998
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:probability",
+      "weight": 0.020705883399641793
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:probability",
+      "weight": 0.002961083077127164
+    },
+    {
+      "a": "dom:harmonic",
+      "b": "dom:probability",
+      "weight": 0.02915580645533665
+    },
+    {
+      "a": "dom:math",
+      "b": "dom:probability",
+      "weight": 0.001615384615384615
+    },
+    {
+      "a": "dom:logic",
+      "b": "dom:number",
+      "weight": 0.023971814435372715
+    },
+    {
+      "a": "dom:algebra",
+      "b": "dom:number",
+      "weight": 0.08861418804606042
+    },
+    {
+      "a": "dom:linear",
+      "b": "dom:number",
+      "weight": 0.02887295720109558
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:number",
+      "weight": 0.007192755652139517
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:logic",
+      "weight": 0.1072300378845921
+    },
+    {
+      "a": "dom:algebra",
+      "b": "dom:combinatorics",
+      "weight": 0.07396935897208828
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:measure",
+      "weight": 0.07125074068438123
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:linear",
+      "weight": 0.0896231751170541
+    },
+    {
+      "a": "dom:analysis",
+      "b": "dom:combinatorics",
+      "weight": 0.012397880288463075
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:number",
+      "weight": 0.041749600958284706
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:probability",
+      "weight": 0.0568363038478915
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:topology",
+      "weight": 0.018132609016821944
+    },
+    {
+      "a": "dom:combinatorics",
+      "b": "dom:math",
+      "weight": 0.0049731765866905045
+    },
+    {
+      "a": "dom:logic",
+      "b": "dom:topology",
+      "weight": 0.003149665365831376
+    },
+    {
+      "a": "dom:logic",
+      "b": "dom:measure",
+      "weight": 0.006930770657908671
+    },
+    {
+      "a": "dom:logic",
+      "b": "dom:probability",
+      "weight": 0.002418778109010495
+    }
+  ],
+  "label_rule": "one primary title per collapsed domain; visible-member count is not a new entity count"
+}

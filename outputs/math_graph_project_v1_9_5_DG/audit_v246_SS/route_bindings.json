@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "60a666bf109c838ca39e081887d00fa2ce644f1210201ef93c102e775bf06519",
+  "routes": {
+    "audit_v246_SS:K-D611608E64": {
+      "target_id": "mg:d611608e-6404-5273-b717-719ba73470c4",
+      "content_hash": "a19a6d27dd983d67375e7c7726284dbd3e5321c7a5a47ea873f93bc6f2d3f82a",
+      "steps": {
+        "audit_v246_SS:K-D611608E64:mg:97f46d5c-3e22-5d0d-88b9-1d2235f3bdc4": {
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "text": "[split] 若 A 为实矩阵，先用原矩阵条目在 C^n 上定义 A_C；复矩阵直接使用。特征多项式在 C 上完全分裂，K-45B07D5775 给复可逆 P，使 P^{-1}A_C P 为 Jordan 块直和 J。由矩阵指数逐幂相似，e^{tA_C}=P e^{tJ}P^{-1}，且实 A 的原级数保实。此处没有要求实特征多项式在 R 上分裂。",
+          "offset": 149
+        },
+        "audit_v246_SS:K-D611608E64:mg:f1bb67e3-a12a-5e65-9230-28add094f0f0": {
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "text": "[blocks] 对大小 s 的块 J_λ=λI+N 使用 K-98F472E986，得 e^{tJ_λ}=e^{tλ}∑_{k=0}^{s−1} t^kN^k/k!。取复 Euclidean 算子范数。若谱实部全负，置 β=min_λ(−Re λ)/2>0。由 e^{βt}≥(βt)^k/k! 可得 t^k e^{-βt}≤k!/β^k，因而每块有 C_λ e^{-βt} 上界。块数有限，再乘 ‖P‖‖P^{-1}‖ 得整个系统的统一衰减界，在实初值上同样成立。",
+          "offset": 327
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:97f46d5c-3e22-5d0d-88b9-1d2235f3bdc4",
+      "source_id": "mg:45b07d57-7586-593e-a384-4b5b4263e886",
+      "target_id": "mg:d611608e-6404-5273-b717-719ba73470c4",
+      "strict_eligible": true,
+      "source_version_id": "mg:45b07d57-7586-593e-a384-4b5b4263e886@4eae27a2ad43e947d0d323ac1c73ae20f14aeac13820746c1b22ddca3a5279ab",
+      "target_statement_hash": "a2db3d4c2b6ebafdd20770f4e32921d4de9191e28c654218c36ace6575863077",
+      "conditions": [
+        "A 为实或复有限阶方阵；x′=Ax；t≥0。实矩阵先在复数域考察其作用，再限制到实初值。"
+      ],
+      "route_id": "audit_v246_SS:K-D611608E64",
+      "step_id": "audit_v246_SS:K-D611608E64:mg:97f46d5c-3e22-5d0d-88b9-1d2235f3bdc4",
+      "step_text_hash": "e5f78c045b899807dac74bc90ed7542fdd11c2bb1d43bf5155b60050a36a8f31",
+      "locator_kind": "proof_step",
+      "review_id": "audit_v246_SS:relation:mg:97f46d5c-3e22-5d0d-88b9-1d2235f3bdc4",
+      "evidence_refs": [
+        "gov246:ma:stability"
+      ],
+      "verification_level": "written_use_checked",
+      "actual_use": "在复数域显式满足特征多项式分裂前提，实际调用 Jordan 标准形获得分块相似。"
+    },
+    {
+      "relation_id": "mg:f1bb67e3-a12a-5e65-9230-28add094f0f0",
+      "source_id": "mg:98f472e9-86ef-5ece-b095-aea3b91abf83",
+      "target_id": "mg:d611608e-6404-5273-b717-719ba73470c4",
+      "strict_eligible": true,
+      "source_version_id": "mg:98f472e9-86ef-5ece-b095-aea3b91abf83@8e25b48fc9c6286cfdd2bf200c73fea114ebb9275d8462a0913ba7caa126c838",
+      "target_statement_hash": "a2db3d4c2b6ebafdd20770f4e32921d4de9191e28c654218c36ace6575863077",
+      "conditions": [
+        "A 为实或复有限阶方阵；x′=Ax；t≥0。实矩阵先在复数域考察其作用，再限制到实初值。"
+      ],
+      "route_id": "audit_v246_SS:K-D611608E64",
+      "step_id": "audit_v246_SS:K-D611608E64:mg:f1bb67e3-a12a-5e65-9230-28add094f0f0",
+      "step_text_hash": "a77e9f81ebabf608dc469aab40debf870596cbd34cb1907183181ef85f930985",
+      "locator_kind": "proof_step",
+      "review_id": "audit_v246_SS:relation:mg:f1bb67e3-a12a-5e65-9230-28add094f0f0",
+      "evidence_refs": [
+        "gov245:ratliff:lecture11",
+        "gov246:ma:stability"
+      ],
+      "verification_level": "written_use_checked",
+      "actual_use": "把一阶和高阶复 Jordan 块的指数化为指数乘有限多项式，给出衰减估计及中性边界判据。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

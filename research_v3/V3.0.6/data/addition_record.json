@@ -1,0 +1,999 @@
+{
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "frozen_original_sources": {
+    "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f": {
+      "display_id": "K-652A6FA381",
+      "hypotheses": [
+        "U 为内积空间 V 的有限维子空间"
+      ],
+      "id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "name": "有限维正交分解与投影",
+      "statement": "V=U⊕U⊥；P_Ux=Σ⟨x,e_j⟩e_j 为唯一最近点，且 P_U²=P_U，ker P_U=U⊥。",
+      "statement_status": "reviewed_statement"
+    },
+    "mg:76653d2e-28e0-591f-81ca-ee47435bc631": {
+      "display_id": "PR-PROJECTION",
+      "hypotheses": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "name": "L²条件期望的正交投影刻画",
+      "statement": "X∈L²(P)时，L²(G)是在L²(F)中的闭子空间；E[X|G]是X在其上的唯一正交投影，最小化E|X−Z|²。一般L¹并不由同一个Hilbert投影定义。",
+      "statement_status": "source_supported_statement"
+    }
+  },
+  "new_nodes": [
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "使用有限维正交分解与投影公式"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "x∈V"
+      ],
+      "id": "research306:projection:normsplit",
+      "module": "LA:I",
+      "name": "正交投影范数平方分解（研究记录）",
+      "proof": "由有限维正交分解定理，Px∈U、x−Px∈U⊥，展开内积平方，交叉项2⟨Px,x−Px⟩=0。",
+      "semantic": [
+        [
+          "mc:inner-product",
+          "assumption",
+          "statement",
+          "实内积空间"
+        ],
+        [
+          "mc:orthogonal-projection",
+          "proof_tool",
+          "proof",
+          "正交分解"
+        ],
+        [
+          "mc:norm",
+          "conclusion",
+          "statement",
+          "‖x‖²"
+        ]
+      ],
+      "stage": "exhaust_capacity",
+      "statement": "实内积空间V，有限维子空间U，P=P_U，则对x∈V有‖x‖²=‖Px‖²+‖(I−P)x‖²。"
+    },
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "有限正交基投影公式保证线性"
+        ],
+        [
+          "research306:projection:normsplit",
+          "在z=x−y上应用平方分解"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:projection:contraction",
+      "module": "LA:I",
+      "name": "正交投影的差值收缩（研究记录）",
+      "proof": "原投影的有限基公式给出P_U线性；对z=x−y应用范数平方分解，残差平方非负，开平方得到结论。",
+      "semantic": [
+        [
+          "mc:orthogonal-projection",
+          "proof_tool",
+          "proof",
+          "投影"
+        ],
+        [
+          "mc:norm",
+          "conclusion",
+          "proof",
+          "范数平方分解"
+        ]
+      ],
+      "stage": "exhaust_capacity",
+      "statement": "同一实内积空间V及有限维U，对x,y∈V，‖P_Ux−P_Uy‖≤‖x−y‖。"
+    },
+    {
+      "dependencies": [
+        [
+          "research306:projection:normsplit",
+          "得到范数平方差"
+        ],
+        [
+          "K-652A6FA381",
+          "投影在U上恒等"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:projection:equality",
+      "module": "LA:I",
+      "name": "正交投影收缩的取等条件（研究记录）",
+      "proof": "差值收缩的平方差为‖(I−P_U)(x−y)‖²。等号当且仅当该残差为零，也即x−y=P_U(x−y)∈U；反向使用P_U在U上为恒等。",
+      "semantic": [
+        [
+          "mc:orthogonal-projection",
+          "proof_tool",
+          "proof",
+          "P_U"
+        ],
+        [
+          "mc:norm",
+          "conclusion",
+          "statement",
+          "‖P_Ux−P_Uy‖"
+        ]
+      ],
+      "stage": "exhaust_capacity",
+      "statement": "实内积空间V、有限维U；‖P_Ux−P_Uy‖=‖x−y‖当且仅当x−y∈U。"
+    },
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "有限正交基投影公式"
+        ],
+        [
+          "research306:projection:normsplit",
+          "非负平方分量"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:projection:residualcontraction",
+      "module": "LA:I",
+      "name": "正交残差映射的收缩（研究记录）",
+      "proof": "P_U由有限正交基公式为线性，Q也线性。对z=x−y使用范数平方分解，‖Qz‖²≤‖z‖²，开平方即可。",
+      "semantic": [
+        [
+          "mc:linear-map",
+          "proof_tool",
+          "proof",
+          "线性"
+        ],
+        [
+          "mc:norm",
+          "conclusion",
+          "statement",
+          "‖Qx−Qy‖"
+        ]
+      ],
+      "stage": "exhaust_capacity",
+      "statement": "实内积空间V、有限维U，Q=I−P_U，则对x,y∈V有‖Qx−Qy‖≤‖x−y‖。"
+    },
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "幂等性与正交直和"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维"
+      ],
+      "id": "research306:reflection:involution",
+      "module": "EXP:REFLECTION",
+      "name": "正交反射的对合与不动空间（研究记录）",
+      "proof": "P线性且P²=P，展开(2P−I)²=I。写x=u+v，u∈U,v∈U⊥，则Rx=u−v。利用实数域2≠0与分解唯一性，分别得到两个等号条件。",
+      "semantic": [
+        [
+          "mc:orthogonality",
+          "proof_tool",
+          "proof",
+          "U⊥"
+        ]
+      ],
+      "stage": "new_module",
+      "statement": "实内积空间V、有限维U，P=P_U，R=2P−I。则R²=I，且Rx=x当且仅当x∈U，Rx=−x当且仅当x∈U⊥。"
+    },
+    {
+      "dependencies": [
+        [
+          "research306:reflection:involution",
+          "反射公式及自逆"
+        ],
+        [
+          "research306:projection:normsplit",
+          "正交平方分解"
+        ],
+        [
+          "K-652A6FA381",
+          "正交分量与线性公式"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:reflection:isometry",
+      "module": "EXP:REFLECTION",
+      "name": "正交反射是等距映射（研究记录）",
+      "proof": "令z=x−y=u+v，u=P_Uz，v∈U⊥。Rz=u−v，交叉项为零，故‖Rz‖²=‖u‖²+‖v‖²=‖z‖²。R线性给出差值式，R²=I给出双射。",
+      "semantic": [
+        [
+          "mc:orthogonality",
+          "proof_tool",
+          "proof",
+          "交叉项为零"
+        ],
+        [
+          "mc:norm",
+          "conclusion",
+          "statement",
+          "‖Rx−Ry‖"
+        ]
+      ],
+      "stage": "new_module",
+      "statement": "实内积空间V、有限维U，R=2P_U−I，则‖Rx−Ry‖=‖x−y‖，且R为双射。"
+    },
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "原有限维最近点定理"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "a,x∈V"
+      ],
+      "id": "research306:affine:nearest",
+      "module": "EXP:AFFINE",
+      "name": "仿射子空间的最近点公式（研究记录）",
+      "proof": "每个候选点可唯一写为a+u，u∈U；‖x−(a+u)‖=‖(x−a)−u‖。原有限维投影最近点定理用于x−a，唯一最小点为u=P_U(x−a)，再平移回a+U。",
+      "semantic": [
+        [
+          "mc:metric-projection",
+          "conclusion",
+          "statement",
+          "最近的唯一点"
+        ],
+        [
+          "mc:orthogonal-projection",
+          "proof_tool",
+          "proof",
+          "投影最近点定理"
+        ]
+      ],
+      "stage": "new_region",
+      "statement": "实内积空间V，有限维U，a,x∈V。仿射子空间a+U上距x最近的唯一点为a+P_U(x−a)。"
+    },
+    {
+      "dependencies": [
+        [
+          "research306:affine:nearest",
+          "同一仿射集合最近点唯一"
+        ]
+      ],
+      "hypotheses": [
+        "V为实内积空间",
+        "U有限维",
+        "a′−a∈U",
+        "x∈V"
+      ],
+      "id": "research306:affine:translation",
+      "module": "EXP:AFFINE",
+      "name": "仿射最近点不依赖基点代表（研究记录）",
+      "proof": "a′−a∈U意味着a′+U=a+U。两式均由仿射最近点公式给出同一集合的唯一最近点，故相等。",
+      "semantic": [
+        [
+          "mc:metric-projection",
+          "proof_tool",
+          "proof",
+          "仿射最近点公式"
+        ]
+      ],
+      "stage": "new_region",
+      "statement": "实内积空间V、有限维U；a′−a∈U时，a′+P_U(x−a′)=a+P_U(x−a)，对任意x∈V成立。"
+    },
+    {
+      "dependencies": [
+        [
+          "K-652A6FA381",
+          "有限维加权内积上的正交投影"
+        ],
+        [
+          "PR-PROJECTION",
+          "L²条件期望正交投影刻画"
+        ]
+      ],
+      "hypotheses": [
+        "有限概率空间，每点质量正",
+        "分割各块非空",
+        "X实值",
+        "G为该分割生成的σ代数"
+      ],
+      "id": "research306:prob:cellmean",
+      "module": "PR:C",
+      "name": "有限概率分块的加权正交投影（研究记录）",
+      "proof": "用加权内积⟨X,Y⟩=Σp_iX_iY_i。各块非空且质量正，Z良定义且在分块常值子空间U。对每个分块常值Y，逐块计算Σ_{i∈B_l}p_i(X_i−Z_i)=0，故X−Z与U正交。U有限维，原有限维正交投影定理给唯一投影；原L²条件期望投影刻画辨认Z为E[X|G]。",
+      "semantic": [
+        [
+          "mc:inner-product",
+          "assumption",
+          "proof",
+          "加权内积"
+        ],
+        [
+          "mc:orthogonality",
+          "proof_tool",
+          "proof",
+          "正交"
+        ],
+        [
+          "mc:conditional-expectation",
+          "conclusion",
+          "statement",
+          "条件期望"
+        ]
+      ],
+      "stage": "affinity_change",
+      "statement": "有限非空Ω，每点概率p_i>0且Σp_i=1；分割B_1,…,B_k非空。实随机变量X在分块常值子空间的正交投影是每块的加权均值Z_i=Σ_{j∈B_l}p_jX_j/Σ_{j∈B_l}p_j (i∈B_l)，它等于相应条件期望。"
+    },
+    {
+      "dependencies": [
+        [
+          "research306:prob:cellmean",
+          "分块均值为投影"
+        ],
+        [
+          "K-652A6FA381",
+          "正交分解与正交残差"
+        ]
+      ],
+      "hypotheses": [
+        "有限概率空间，每点质量正",
+        "G为非空分块生成的σ代数",
+        "X,Y实值，Y为G可测"
+      ],
+      "id": "research306:prob:cellerror",
+      "module": "PR:C",
+      "name": "有限概率分块均方误差的精确差值（研究记录）",
+      "proof": "前一分块均值命题给Z=E[X|G]=P_UX。因为X−Z∈U⊥、Z−Y∈U，展开加权内积平方得到公式。正质量保证E(Z−Y)²=0当且仅当逐点Z=Y。",
+      "semantic": [
+        [
+          "mc:conditional-expectation",
+          "core_object",
+          "statement",
+          "E[X|G]"
+        ],
+        [
+          "mc:inner-product",
+          "proof_tool",
+          "proof",
+          "加权内积"
+        ],
+        [
+          "mc:orthogonality",
+          "proof_tool",
+          "proof",
+          "U⊥"
+        ]
+      ],
+      "stage": "affinity_change",
+      "statement": "在上述有限正质量分割概率空间，对任意分块常值Y，E(X−Y)²=E(X−E[X|G])²+E(E[X|G]−Y)²，且Y=E[X|G]时且仅时残差最小。"
+    }
+  ],
+  "new_routes": [
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x∈V"
+      ],
+      "id": "research306:edge:9a83c850a92b1c75dec0cb06",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "使用有限维正交分解与投影公式",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:normsplit",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:fc80005d1a0506ffcddbdc5b",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "有限正交基投影公式保证线性",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:contraction",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:9bdc4ed1f4cd6a62a8b2b454",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "在z=x−y上应用平方分解",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "research306:projection:normsplit",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:contraction",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:303050ca93a626fa43251602",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "得到范数平方差",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "research306:projection:normsplit",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:equality",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:abd6f1d18c759ceb95f582d5",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "投影在U上恒等",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:equality",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:d7a3c827c283621125bfb81c",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "有限正交基投影公式",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:residualcontraction",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:3472ffaf55edbf32c07558ab",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "非负平方分量",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "research306:projection:normsplit",
+      "strict": true,
+      "target_entity": "geo:module:LA:I",
+      "target_math_id": "research306:projection:residualcontraction",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维"
+      ],
+      "id": "research306:edge:04790438268d7166e706c7e9",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "幂等性与正交直和",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:EXP:REFLECTION",
+      "target_math_id": "research306:reflection:involution",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:5f1e587737fb517735d90ffd",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "反射公式及自逆",
+      "research_only": true,
+      "source_entity": "geo:module:EXP:REFLECTION",
+      "source_math_id": "research306:reflection:involution",
+      "strict": true,
+      "target_entity": "geo:module:EXP:REFLECTION",
+      "target_math_id": "research306:reflection:isometry",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:1e2ea1f1d00594a41d5585d0",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "正交平方分解",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "research306:projection:normsplit",
+      "strict": true,
+      "target_entity": "geo:module:EXP:REFLECTION",
+      "target_math_id": "research306:reflection:isometry",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "x,y∈V"
+      ],
+      "id": "research306:edge:bae14c64e47322557f6236bd",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "正交分量与线性公式",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:EXP:REFLECTION",
+      "target_math_id": "research306:reflection:isometry",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "a,x∈V"
+      ],
+      "id": "research306:edge:5f0cbee23561817a8c2881ad",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "原有限维最近点定理",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:EXP:AFFINE",
+      "target_math_id": "research306:affine:nearest",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "V为实内积空间",
+        "U有限维",
+        "a′−a∈U",
+        "x∈V"
+      ],
+      "id": "research306:edge:11d9e82b50651049a41111af",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "同一仿射集合最近点唯一",
+      "research_only": true,
+      "source_entity": "geo:module:EXP:AFFINE",
+      "source_math_id": "research306:affine:nearest",
+      "strict": true,
+      "target_entity": "geo:module:EXP:AFFINE",
+      "target_math_id": "research306:affine:translation",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "有限概率空间，每点质量正",
+        "分割各块非空",
+        "X实值",
+        "G为该分割生成的σ代数"
+      ],
+      "id": "research306:edge:39d97dfa3a5eab08a850388e",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "有限维加权内积上的正交投影",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:PR:C",
+      "target_math_id": "research306:prob:cellmean",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "有限概率空间，每点质量正",
+        "分割各块非空",
+        "X实值",
+        "G为该分割生成的σ代数"
+      ],
+      "id": "research306:edge:821052492f883c9e9212b114",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "L²条件期望正交投影刻画",
+      "research_only": true,
+      "source_entity": "geo:module:PR:C",
+      "source_math_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict": true,
+      "target_entity": "geo:module:PR:C",
+      "target_math_id": "research306:prob:cellmean",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "有限概率空间，每点质量正",
+        "G为非空分块生成的σ代数",
+        "X,Y实值，Y为G可测"
+      ],
+      "id": "research306:edge:4c58ed845daa16d82df81817",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "分块均值为投影",
+      "research_only": true,
+      "source_entity": "geo:module:PR:C",
+      "source_math_id": "research306:prob:cellmean",
+      "strict": true,
+      "target_entity": "geo:module:PR:C",
+      "target_math_id": "research306:prob:cellerror",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "有限概率空间，每点质量正",
+        "G为非空分块生成的σ代数",
+        "X,Y实值，Y为G可测"
+      ],
+      "id": "research306:edge:342fb833cf04b02dcefeb081",
+      "logical_direction": "source_to_target",
+      "movement": "both",
+      "reason": "正交分解与正交残差",
+      "research_only": true,
+      "source_entity": "geo:module:LA:I",
+      "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict": true,
+      "target_entity": "geo:module:PR:C",
+      "target_math_id": "research306:prob:cellerror",
+      "type": "logical_dependency"
+    }
+  ],
+  "new_semantic": [
+    {
+      "concept_id": "mc:inner-product",
+      "field": "statement",
+      "field_sha256": "90dadb5800f10c24eeed5f8b6ac848dc6d35959a0e5c059d722d496e9506ca1e",
+      "node_id": "research306:projection:normsplit",
+      "quote": "实内积空间",
+      "range": [
+        0,
+        5
+      ],
+      "research_only": true,
+      "role": "assumption",
+      "witness_id": "research306:w:research306:projection:normsplit:107"
+    },
+    {
+      "concept_id": "mc:orthogonal-projection",
+      "field": "proof",
+      "field_sha256": "58ba44678e27f8a25baf6db07d446dccb92b9579250c9e6388082cf2412adda8",
+      "node_id": "research306:projection:normsplit",
+      "quote": "正交分解",
+      "range": [
+        4,
+        8
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:projection:normsplit:108"
+    },
+    {
+      "concept_id": "mc:norm",
+      "field": "statement",
+      "field_sha256": "90dadb5800f10c24eeed5f8b6ac848dc6d35959a0e5c059d722d496e9506ca1e",
+      "node_id": "research306:projection:normsplit",
+      "quote": "‖x‖²",
+      "range": [
+        27,
+        31
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:projection:normsplit:109"
+    },
+    {
+      "concept_id": "mc:orthogonal-projection",
+      "field": "proof",
+      "field_sha256": "3e6d9ae934b674ba42f48a50f498af79e22c9b430eebfe18f174322805c3dc26",
+      "node_id": "research306:projection:contraction",
+      "quote": "投影",
+      "range": [
+        1,
+        3
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:projection:contraction:110"
+    },
+    {
+      "concept_id": "mc:norm",
+      "field": "proof",
+      "field_sha256": "3e6d9ae934b674ba42f48a50f498af79e22c9b430eebfe18f174322805c3dc26",
+      "node_id": "research306:projection:contraction",
+      "quote": "范数平方分解",
+      "range": [
+        25,
+        31
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:projection:contraction:111"
+    },
+    {
+      "concept_id": "mc:orthogonal-projection",
+      "field": "proof",
+      "field_sha256": "09af887c84337a25f71597bf6b952323f2f0a493d6cdc067e9f8fd2b486218bd",
+      "node_id": "research306:projection:equality",
+      "quote": "P_U",
+      "range": [
+        13,
+        16
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:projection:equality:112"
+    },
+    {
+      "concept_id": "mc:norm",
+      "field": "statement",
+      "field_sha256": "649d3042363e8a4c4d80b454dafee98f46d7d60e0f1e80306917f03143f4907a",
+      "node_id": "research306:projection:equality",
+      "quote": "‖P_Ux−P_Uy‖",
+      "range": [
+        12,
+        23
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:projection:equality:113"
+    },
+    {
+      "concept_id": "mc:linear-map",
+      "field": "proof",
+      "field_sha256": "104888803d1ad36742e7c3dcc7e8c3ae9d31a460fd44b1735cc8a960e13e5d46",
+      "node_id": "research306:projection:residualcontraction",
+      "quote": "线性",
+      "range": [
+        12,
+        14
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:projection:residualcontraction:114"
+    },
+    {
+      "concept_id": "mc:norm",
+      "field": "statement",
+      "field_sha256": "27a163aab7c861c3884458f36f606814f6676d5990ab8d8344f6aaa4558311cd",
+      "node_id": "research306:projection:residualcontraction",
+      "quote": "‖Qx−Qy‖",
+      "range": [
+        28,
+        35
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:projection:residualcontraction:115"
+    },
+    {
+      "concept_id": "mc:orthogonality",
+      "field": "proof",
+      "field_sha256": "46da8c2ec1b6cbb419d21c7fb9f3b99b1cbe487caeb6e42804538281c74df37e",
+      "node_id": "research306:reflection:involution",
+      "quote": "U⊥",
+      "range": [
+        34,
+        36
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:reflection:involution:116"
+    },
+    {
+      "concept_id": "mc:orthogonality",
+      "field": "proof",
+      "field_sha256": "e16936f0027f8dbfbd1127d01b60b60d85fbda7716b8b096171c8ba3740efff4",
+      "node_id": "research306:reflection:isometry",
+      "quote": "交叉项为零",
+      "range": [
+        30,
+        35
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:reflection:isometry:117"
+    },
+    {
+      "concept_id": "mc:norm",
+      "field": "statement",
+      "field_sha256": "d6b3cfe66f7749b2d8084f3fb8ed3a006fb8f226b8efc90058c5f66bae3ce50a",
+      "node_id": "research306:reflection:isometry",
+      "quote": "‖Rx−Ry‖",
+      "range": [
+        22,
+        29
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:reflection:isometry:118"
+    },
+    {
+      "concept_id": "mc:metric-projection",
+      "field": "statement",
+      "field_sha256": "61ed7e0f6067399195a6e66835c2857a5f26a56bafd15a440410c5fbfac16029",
+      "node_id": "research306:affine:nearest",
+      "quote": "最近的唯一点",
+      "range": [
+        29,
+        35
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:affine:nearest:119"
+    },
+    {
+      "concept_id": "mc:orthogonal-projection",
+      "field": "proof",
+      "field_sha256": "faed1f27201ebd6bb0d44db1d588e7f32b8d24b65baf35be032c6347f4a4a378",
+      "node_id": "research306:affine:nearest",
+      "quote": "投影最近点定理",
+      "range": [
+        42,
+        49
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:affine:nearest:120"
+    },
+    {
+      "concept_id": "mc:metric-projection",
+      "field": "proof",
+      "field_sha256": "c579a9017e37a4a07a2bc0cc6ce1950b10df24a6441cb3dde8579255eca13f34",
+      "node_id": "research306:affine:translation",
+      "quote": "仿射最近点公式",
+      "range": [
+        22,
+        29
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:affine:translation:121"
+    },
+    {
+      "concept_id": "mc:inner-product",
+      "field": "proof",
+      "field_sha256": "c6283534528777f948948600410ae1d1792f79d29d82dcfc064703e9647cdb02",
+      "node_id": "research306:prob:cellmean",
+      "quote": "加权内积",
+      "range": [
+        1,
+        5
+      ],
+      "research_only": true,
+      "role": "assumption",
+      "witness_id": "research306:w:research306:prob:cellmean:122"
+    },
+    {
+      "concept_id": "mc:orthogonality",
+      "field": "proof",
+      "field_sha256": "c6283534528777f948948600410ae1d1792f79d29d82dcfc064703e9647cdb02",
+      "node_id": "research306:prob:cellmean",
+      "quote": "正交",
+      "range": [
+        89,
+        91
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:prob:cellmean:123"
+    },
+    {
+      "concept_id": "mc:conditional-expectation",
+      "field": "statement",
+      "field_sha256": "8a4423a08597494f2e0586067004de81f1021341faeab1d441e2379c5143423c",
+      "node_id": "research306:prob:cellmean",
+      "quote": "条件期望",
+      "range": [
+        110,
+        114
+      ],
+      "research_only": true,
+      "role": "conclusion",
+      "witness_id": "research306:w:research306:prob:cellmean:124"
+    },
+    {
+      "concept_id": "mc:conditional-expectation",
+      "field": "statement",
+      "field_sha256": "cdc6f17c956ab9277c60c95abf9c67db97456a296e24b9a0aaad857cd0e87e78",
+      "node_id": "research306:prob:cellerror",
+      "quote": "E[X|G]",
+      "range": [
+        36,
+        42
+      ],
+      "research_only": true,
+      "role": "core_object",
+      "witness_id": "research306:w:research306:prob:cellerror:125"
+    },
+    {
+      "concept_id": "mc:inner-product",
+      "field": "proof",
+      "field_sha256": "74a044a02a75c102c8af81325a9e91b786897ae2c73d085ead3d2ccbd9c8d384",
+      "node_id": "research306:prob:cellerror",
+      "quote": "加权内积",
+      "range": [
+        40,
+        44
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:prob:cellerror:126"
+    },
+    {
+      "concept_id": "mc:orthogonality",
+      "field": "proof",
+      "field_sha256": "74a044a02a75c102c8af81325a9e91b786897ae2c73d085ead3d2ccbd9c8d384",
+      "node_id": "research306:prob:cellerror",
+      "quote": "U⊥",
+      "range": [
+        29,
+        31
+      ],
+      "research_only": true,
+      "role": "proof_tool",
+      "witness_id": "research306:w:research306:prob:cellerror:127"
+    }
+  ],
+  "scope": "hypothetical records, not claims of mathematical novelty or authority changes"
+}

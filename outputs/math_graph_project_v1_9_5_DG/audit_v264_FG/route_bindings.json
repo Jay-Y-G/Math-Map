@@ -1,0 +1,1003 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "b4336eae89bdd47def7be2e12c160b33f6c3dad8105e0a486472d84fefd20dee",
+  "routes": {
+    "V2COV:COV-H1FOURIER": {
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "content_hash": "60ea034fe2c7b7d1c0c64d859df22fe39f511a843112b55d28570157978eab4b",
+      "steps": {
+        "V2COV:COV-H1FOURIER:regular": {
+          "text": "[regular] 使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-H1FOURIER:forward": {
+          "text": "[forward] 若 \\(u\\in H^1\\)，依 PDE-H1 的范数约定和 PDE-WEAKDERIV 的测试恒等式，\\(v=Du\\in L^2\\) 且 \\(\\int v\\psi=-\\int u\\psi'\\) 对所有 \\(\\psi\\in C_c^\\infty\\) 成立。取 \\(\\phi\\in\\mathcal S\\) 及固定 \\(\\chi\\in C_c^\\infty\\)，其中 \\(\\chi=1\\) 于 \\([-1,1]\\)。令 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)。截断尾部的 \\(L^2\\) 范数趋零，且 \\(\\|\\phi_R'-\\phi'\\|_2\\le\\|(\\chi(\\cdot/R)-1)\\phi'\\|_2+R^{-1}\\|\\chi'\\|_\\infty\\|\\phi\\|_2\\to0\\)。取极限即 \\(DT_u=T_v\\) 在 \\(\\mathcal S'\\) 成立。由 [regular] 及 HA-TDOPERATOR，\\(T_{\\mathcal F_2v}=i\\xi T_{\\mathcal F_2u}\\)。右侧由局部可积函数 \\(i\\xi\\widehat u\\) 表示，限制到 \\(C_c^\\infty\\) 后用正则分布单射，得 \\(\\widehat v=i\\xi\\widehat u\\) 几乎处处，故 \\(\\xi\\widehat u\\in L^2\\)。",
+          "offset": 552,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-H1FOURIER:reverse": {
+          "text": "[reverse] 若 \\(\\xi\\widehat u\\in L^2\\)，由 Plancherel 的满射性定义 \\(v=\\mathcal F_2^{-1}(i\\xi\\widehat u)\\in L^2\\)。[regular] 和 HA-TDOPERATOR 给出 \\(T_{\\widehat v}=\\mathcal F DT_u\\)。温和分布 Fourier 可逆，因此 \\(DT_u=T_v\\)。限制测试函数到 \\(C_c^\\infty\\)，即 \\(v\\) 是 \\(u\\) 的弱导数，故 \\(u\\in H^1\\)。",
+          "offset": 1150,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-H1FOURIER:norm": {
+          "text": "[norm] PDE-H1 的平方范数为 \\(\\|u\\|_2^2+\\|Du\\|_2^2\\)。将 Plancherel 分别应用于两项，并代入 \\(\\widehat{Du}=i\\xi\\widehat u\\)，便得到 \\( (2\\pi)^{-1}\\int_{\\mathbb R}(1+\\xi^2)|\\widehat u|^2\\,d\\xi\\)。这是当前非酉约定下的精确等式。若改用酉变换 \\(U=(2\\pi)^{-1/2}\\mathcal F_2\\)，该系数随之消去。",
+          "offset": 1411,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-H1FOURIER:statement": {
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "content_hash": "ad6abf2e1435df107832141c49180f7c211f0945c9511156e2e325e590c3a733",
+      "steps": {
+        "V2COV:COV-H1FOURIER:statement:PDE-H1": {
+          "text": "u\\in H^1(\\mathbb R)",
+          "offset": 64,
+          "path": [
+            "statement"
+          ]
+        },
+        "V2COV:COV-H1FOURIER:statement:PDE-WEAKDERIV": {
+          "text": "对每个 \\(\\psi\\in C_c^\\infty(\\mathbb R)\\) 有 \\(\\int u\\psi^\\prime=-\\int Du\\,\\psi\\)",
+          "offset": 324,
+          "path": [
+            "statement"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-HEATL2": {
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "content_hash": "cdb0216d061fd17bf15fb12c9e97fe19d82855a22ac9f210b9872f6368ccd6cc",
+      "steps": {
+        "V2COV:COV-HEATL2:semigroup": {
+          "text": "[semigroup] 令 \\(m_t(\\xi)=e^{-t\\xi^2}\\)。Plancherel 的 \\(L^2\\) 等距比例与满射性给出有界算子 \\(T(t)f=\\mathcal F_2^{-1}(m_t\\widehat f)\\)，且 \\(\\|T(t)f\\|_2\\le\\|f\\|_2\\)。从 \\(m_0=1\\) 与 \\(m_{s+t}=m_sm_t\\) 得 \\(T(0)=I\\) 及半群律。对 \\(t_j\\to t\\ge0\\)，\\(|m_{t_j}-m_t|^2|\\widehat f|^2\\le4|\\widehat f|^2\\)，点态趋零，由控制收敛和 Plancherel 得强连续性，特别是 \\(u(0)=f\\) 的 \\(L^2\\) 迹。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATL2:derivatives": {
+          "text": "[derivatives] 固定 \\(t>0\\)。每个非负整数 \\(j\\) 对应的 \\((i\\xi)^j m_t\\) 有界。由 COV-H1FOURIER 的一阶频域刻画迭代，依次得到各弱导数 \\(D_x^j u(t)\\in L^2\\) 及其变换 \\((i\\xi)^j m_t\\widehat f\\)。对 \\(|h|<t/2\\)，时间差商乘子受 \\(\\xi^2e^{-(t/2)\\xi^2}\\) 控制，后者有界。差商点态趋于 \\(-\\xi^2m_t\\)，再次对平方误差使用控制收敛，得到强导数 \\(u_t(t)=\\mathcal F_2^{-1}(-\\xi^2m_t\\widehat f)=D_x^2u(t)\\)。对 \\(t_j\\to t>0\\)，同样以 \\(t/2\\) 给共同控制，故 \\(u_t\\) 连续于 \\(L^2\\)。未宣称一般 \\(f\\in L^2\\) 在 \\(t=0\\) 具有强时间导数。",
+          "offset": 326,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATL2:kernel": {
+          "text": "[kernel] HA-GAUSSIAN 给出 \\(K_t(x)=(4\\pi t)^{-1/2}e^{-x^2/(4t)}\\) 的变换 \\(m_t\\)，并由标准高斯积分得 \\(K_t\\in L^1\\) 且质量为 1。先取 \\(f_j\\in\\mathcal S\\)，用 \\(L^1\\) 卷积公式与 Plancherel 的兼容性得 \\(T(t)f_j=K_t*f_j\\) 在 \\(L^2\\) 成立。对一般 \\(f\\in L^2\\)，用 Schwartz 稠密性取 \\(f_j\\to f\\)。半群收缩与 \\(L^1\\ast L^2\\) Young 界分别给左右极限，在 \\(L^2\\) 中相等。",
+          "offset": 729,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATL2:energy": {
+          "text": "[energy] 设 \\(z\\) 是两解之差，在 \\((0,T)\\) 的每个 \\(t\\) 满足空间分布恒等式 \\(D_x^2 z(t)=z_t(t)\\)，且 \\(z(0)=0\\)。对 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)，\\(\\phi\\in\\mathcal S\\)，有 \\(\\phi_R\\to\\phi\\)、\\(\\phi_R''\\to\\phi''\\) 于 \\(L^2\\)，二阶 Leibniz 余项分别由 \\(2R^{-1}\\|\\chi'\\|_\\infty\\|\\phi'\\|_2\\) 和 \\(R^{-2}\\|\\chi''\\|_\\infty\\|\\phi\\|_2\\) 控制。故等式也在 \\(\\mathcal S'\\) 中成立。使用 COV-H1FOURIER 的 [regular] 桥梁及 HA-TDOPERATOR，经 HA-REGULAR 的正则分布单射有 \\(\\widehat{z_t}=-\\xi^2\\widehat z\\) 几乎处处。从 \\(\\xi^2\\le1+\\xi^4\\) 可知 \\(\\xi\\widehat z\\in L^2\\)，再由 COV-H1FOURIER 得 \\(D_x z\\in L^2\\)。Plancherel 的内积恒等式可由范数比例极化得到，给出 \\(\\frac d{dt}\\|z(t)\\|_2^2=2\\operatorname{Re}\\langle z_t,z\\rangle=-2(2\\pi)^{-1}\\int\\xi^2|\\widehat z|^2=-2\\|D_xz\\|_2^2\\le0\\)。从任意 \\(0<s<t<T\\) 的单调性令 \\(s\\downarrow0\\)，利用 \\(L^2\\) 连续性得 \\(z(t)=0\\)，最后由连续性包括终点 \\(T\\)。该能量证明直接适用于所陈述的类，不要求解先由 Schwartz 解逼近。",
+          "offset": 1026,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-EUCLID-AFFINE": {
+      "target_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+      "content_hash": "dddcd9288f90ee1cd224b7e8a63daef1ce6c4108c9e581113a1e2ed7a1e12de6",
+      "steps": {
+        "V2COV:COV-EUCLID-AFFINE:displacement": {
+          "text": "[displacement] 自由传递性给出唯一的 \\(v\\) 满足 \\(P+v=Q\\)，以 \\(Q-P\\) 记之。若 \\(P+v=Q\\) 且 \\(Q+w=R\\)，作用律给 \\(P+(v+w)=R\\)，故 \\(R-P=(Q-P)+(R-Q)\\)。选定原点 \\(O\\) 后，\\(P\\mapsto P-O\\) 以 \\(v\\mapsto O+v\\) 为逆。由 K-9F702172B2 的向量坐标存在唯一性，取定向量基便得到点坐标双射。原点从 \\(O\\) 换成 \\(O'\\) 时，所有点坐标同减 \\([O'-O]\\)，两点的位移坐标与原点无关。仿射结构给出点加位移和两点相减。点与点相加须先另选原点。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-AFFINE:line": {
+          "text": "[line] 若 \\(Q\\in P+\\mathbb R v\\) 且 \\(Q\\ne P\\)，则 \\(Q-P=t v\\) 且 \\(t\\ne0\\)，因而 \\(\\mathbb R(Q-P)=\\mathbb R v\\)。取 \\(v=Q-P\\) 构造过 \\(P,Q\\) 的线，任何过 \\(P,Q\\) 的线的方向都必须如此。若同方向的两线有公共点，从该点加上同一一维子空间便得到两线，故两线相同。过 \\(Q\\) 且方向为 \\(\\mathbb R v\\) 的线必为 \\(Q+\\mathbb R v\\)。当 \\(Q\\notin P+\\mathbb R v\\) 时，该线与原线不相交。",
+          "offset": 299,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-AFFINE:intersection": {
+          "text": "[intersection] 若 \\(\\mathbb R v\\ne\\mathbb R w\\)，非零向量 \\(v,w\\) 线性无关。由 K-3E1E0C126F 的有限基扩充和维数，\\((v,-w)\\) 是二维 \\(V\\) 的基。因此 \\(Q-P=t v-s w\\) 中 \\(t,s\\) 存在唯一，这恰是 \\(P+t v=Q+s w\\)，给出唯一交点。二维性用于张成整个 \\(V\\)。",
+          "offset": 583,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-AFFINE:affine": {
+          "text": "[affine] 仿射变换 \\(F\\) 满足 \\(F(P+v)=F(P)+Mv\\)，其中线性部分 \\(M\\) 可逆。在以同一点为原点的坐标中，写 \\(b=[F(O)]_O\\)，即 \\(x\\mapsto b+Mx\\)。映像 \\(F(P+\\mathbb R v)=F(P)+\\mathbb R(Mv)\\) 仍是直线。可逆性保持方向相等或不等，并让交点和原像交点一一对应。",
+          "offset": 776,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-EUCLID-SIMILARITY": {
+      "target_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+      "content_hash": "cde9c498217376b221fe0656bac923f2b2e7ff3c3e21590bcddea5db55417470",
+      "steps": {
+        "V2COV:COV-EUCLID-SIMILARITY:metric": {
+          "text": "[metric] 用 COV-EUCLID-AFFINE 的点到位移双射 \\(P\\mapsto P-O\\)，其差向量仍是 \\(Q-P\\)。在 \\(V\\) 上由 K-12D6EC47FD，内积的诱导范数之差给出度量。拉回此度量正是 \\(d\\)。可先归一化任意基的第一向量，再从第二向量减掉沿第一单位向量的分量并归一化，得到正交规范基 \\((e_1,e_2)\\)。在此基下，双线性和 \\(\\langle e_i,e_j\\rangle=\\delta_{ij}\\) 给出 \\(\\langle x,y\\rangle=x_1y_1+x_2y_2\\)。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-SIMILARITY:right_triangle": {
+          "text": "[right_triangle] 令 \\(u=Q-P,v=R-P\\)，则 \\(R-Q=v-u\\)。展开实内积得 \\(\\|v-u\\|^2=\\|u\\|^2+\\|v\\|^2-2\\langle u,v\\rangle\\)。故平方距离相加等价于 \\(\\langle u,v\\rangle=0\\)。当 \\(u\\perp v\\) 时，同一展开还给 \\(\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2\\)。取 \\(u=3e_1,v=4e_2\\)，位移差长为 5。在复内积中，平方和相等只推出实部为零，例如 \\(\\mathbb C\\) 内的 \\(1,i\\)。",
+          "offset": 271,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-SIMILARITY:polarization": {
+          "text": "[polarization] 在上述坐标写 \\(g(x)=(F(x)-F(0))/\\rho\\)，于是 \\(g(0)=0\\) 且 \\(g\\) 保持两点距离。对实对称双线性型 \\(b(x,y)=\\langle x,y\\rangle\\) 应用 K-FD9BB8DDDC 的极化，把第二输入换成 \\(-y\\) 后整理，得 \\(2\\langle x,y\\rangle=\\|x\\|^2+\\|y\\|^2-\\|x-y\\|^2\\)。此式只用长度和距离，因此 \\(\\langle g(x),g(y)\\rangle=\\langle x,y\\rangle\\)。",
+          "offset": 544,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-EUCLID-SIMILARITY:normal_form": {
+          "text": "[normal_form] 令 \\(a_i=g(e_i)\\)。\\(a_1,a_2\\) 是二维实向量空间中的标准正交基，且 \\(\\langle g(x),a_i\\rangle=\\langle x,e_i\\rangle=x_i\\)，故 \\(g(x)=x_1a_1+x_2a_2\\)。以 \\(a_i\\) 为列的矩阵 \\(U\\) 满足 \\(U^{\\mathsf T}U=I_2\\)。反向代入可得 \\(\\|F(x)-F(y)\\|=\\rho\\|x-y\\|\\)，逆映射为 \\(y\\mapsto U^{\\mathsf T}(y-b)/\\rho\\)。\\(F(0)\\) 定出 \\(b\\)，\\(F(e_i)-b\\) 定出 \\(\\rho Ue_i\\)，故对给定 \\(\\rho\\) 表示唯一。线性部分是 \\(\\rho U\\)，由仿射直线结论保持关联与方向平行。对非零位移，角的余弦是内积除以两范数之积，应用 \\(\\rho U\\) 时分子分母同乘 \\(\\rho^2\\)，角保持。",
+          "offset": 814,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-CARTESIAN-LINECIRCLE": {
+      "target_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+      "content_hash": "b2429205297bcc0e92ba513b077a046900474da8c58d25a8c6c508d16c52cb92",
+      "steps": {
+        "V2COV:COV-CARTESIAN-LINECIRCLE:line_equation": {
+          "text": "[line_equation] 由 COV-EUCLID-AFFINE，直线 \\(L\\) 的点形为 \\(P+t v\\)，其中 \\(v=(v_1,v_2)\\ne0\\)。取 \\(n=(v_2,-v_1)\\)，则 \\(n\\cdot v=0\\)。设 \\(c=-n\\cdot P\\)，整条线满足 \\(n\\cdot X+c=0\\)。反之对任意 \\(n=(a,b)\\ne0\\)，取 \\(H=-c\\,n/(a^2+b^2)\\)，则 \\(n\\cdot H+c=0\\)，而线性方程 \\(n\\cdot(X-H)=0\\) 等价于 \\(X-H\\in\\mathbb R(-b,a)\\)。当 \\(a\\ne0\\) 或 \\(a=0,b\\ne0\\) 时分别解一个未知量即可验证。零集恰为 \\(H+\\mathbb R(-b,a)\\)。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-CARTESIAN-LINECIRCLE:point_line_distance": {
+          "text": "[point_line_distance] 设 \\(P\\) 任意。令 \\(H=P-\\frac{n\\cdot P+c}{n\\cdot n}n\\)，代入得 \\(H\\in L\\)。对任意 \\(X\\in L\\)，位移 \\(P-H\\) 沿法向 \\(n\\)，而 \\(X-H\\) 垂直于 \\(n\\)。由 COV-EUCLID-SIMILARITY 的勾股关系，\\(d(P,X)^2=d(P,H)^2+d(H,X)^2\\)，最小值唯一在 \\(X=H\\) 取得。公式由 \\(\\|n\\|=\\sqrt{a^2+b^2}\\) 得到。",
+          "offset": 350,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-CARTESIAN-LINECIRCLE:circle_equation": {
+          "text": "[circle_equation] 正交规范坐标中，位移 \\(X-(h,k)=(x-h)e_1+(y-k)e_2\\) 的分量正交，平方距离是 \\((x-h)^2+(y-k)^2\\)。所以固定距离为 \\(r>0\\) 与圆方程等价。对展开后的 \\(D,E,G\\) 配方，得中心 \\((-D/2,-E/2)\\) 与右侧 \\(R=(D^2+E^2)/4-G\\)。\\(R>0\\) 时半径 \\(\\sqrt R\\)，\\(R=0\\) 时唯一点是中心，\\(R<0\\) 时平方和不可能等于 \\(R\\)。",
+          "offset": 606,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-RP2-AFFINE-PATCH": {
+      "target_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+      "content_hash": "3fe57ddff2dcd8685a122fcfe9cb893495bc1d29a3fb60596af518f68ec5b560",
+      "steps": {
+        "V2COV:COV-RP2-AFFINE-PATCH:chart": {
+          "text": "[chart] 按 K-5811D2B9CA 的射影空间定义取 \\(\\mathbb R^3\\) 的一维线性子空间。每个子空间的非零向量互为非零倍数，便给出齐次表示。当 \\(Z\\ne0\\) 时，同除以 \\(Z\\) 规范成 \\((x,y,1)\\)。若另有 \\((x',y',1)=\\lambda(x,y,1)\\)，第三坐标迫使 \\(\\lambda=1\\)，故代表唯一，逆映射为 \\((x,y)\\mapsto[x:y:1]\\)。\\(Z=0\\) 的点正是二维子空间 \\(\\mathbb R^2\\times\\{0\\}\\) 中的一维子空间，所以构成一条射影直线。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-RP2-AFFINE-PATCH:homogenize": {
+          "text": "[homogenize] 由 COV-CARTESIAN-LINECIRCLE 将任意仿射直线写为 \\(ax+by+c=0\\)，\\((a,b)\\ne(0,0)\\)。代入 \\(x=X/Z,y=Y/Z\\) 并乘 \\(Z\\)，图内方程恰为 \\(aX+bY+cZ=0\\)。零性在齐次共同缩放下保持，且其非零线性泛函的核为二维，故给出射影直线。仿射线上任意两个不同点的代表 \\((x,y,1)\\)、\\((x',y',1)\\) 不成比例并且都在核内，故张成此核，射影直线延拓唯一。对 \\(Z=0\\)，二维齐次方程 \\(aX+bY=0\\) 的非零解恰是 \\((-b,a)\\) 的非零倍数，给出唯一无穷远交点。该方向就是同一来源节点确定的仿射直线方向。",
+          "offset": 277,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-RP2-AFFINE-PATCH:parallel_at_infinity": {
+          "text": "[parallel_at_infinity] 两个延拓的无穷远交点相同，当且仅当 \\((-b,a)\\) 与另一直线的对应方向向量成非零比例，即两条不同仿射直线平行。若方向不同，两个一次方程的法向矩阵两行独立，仿射方程组有唯一解，故交点在 \\(Z\\ne0\\) 的图内。例如 \\(x=0\\) 与 \\(x=1\\) 的延拓分别为 \\(X=0\\)、\\(X-Z=0\\)，交点是 \\([0:1:0]\\)。\\(x=0\\) 与 \\(y=0\\) 则交于 \\([0:0:1]\\)。",
+          "offset": 597,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-RP2-AFFINE-PATCH:statement": {
+      "target_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+      "content_hash": "f259992b313afcaa0eee6c788d6e15140cd310f72c142586e3819da668044078",
+      "steps": {
+        "V2COV:COV-RP2-AFFINE-PATCH:statement:K-5811D2B9CA": {
+          "text": "\\(\\mathbb{RP}^{2}=\\mathbb P(\\mathbb R^{3})\\)",
+          "offset": 6,
+          "path": [
+            "statement"
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:a0239db3-f43a-5fb0-ab0b-caf94b32fc45",
+      "source_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a@fc96541e24e233f573c4cf09e8dfaf745e5c6694ec97ba488529344a328f0650",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-LPTEMPERED->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 HA-LPTEMPERED。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:7bd3741d-8410-550b-9244-cc55bcddebf4",
+      "source_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742@ab9212ab84fe53fe3eefd8d68353012114fc7853ace94b32e84a0de60fd414a5",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-SDENSITY->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 HA-SDENSITY。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:b864fb80-5d46-5e28-8b3e-77d5b673909e",
+      "source_id": "mg:68ce0282-c2ab-50e0-a989-556c24379142",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:68ce0282-c2ab-50e0-a989-556c24379142@c9ad6d196176b98965bea209fd2264e9a22da34ffe17815761037c5447c9cd4f",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-SAUTOMORPHISM->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 HA-SAUTOMORPHISM。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:c7c1c7d5-c579-52ae-bd89-39c20a02b0dd",
+      "source_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a@8debfe99e02706a19f45535e4ca0f7439e63b16ef949c3496cc7ded2746ceda0",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-PLANCHEREL->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 HA-PLANCHEREL。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:665ad450-159a-541d-8e5d-abb1a68b953d",
+      "source_id": "mg:a505d172-bd6f-5323-b6ff-47021158424d",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:a505d172-bd6f-5323-b6ff-47021158424d@761b94af8d2bcc52c69ac0fb298844a54f07ae5e36cfa7e450bd7d65066c5466",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-TDFOURIER->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 HA-TDFOURIER。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:dc880189-6c7a-505d-bfb9-9341dcd57efd",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "audit_v264_FG:relation:K-346A749EF1->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 K-346A749EF1。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:f8ec2a84-6b8f-59b5-b907-322310d2ac99",
+      "source_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4@eaa347fcf630a4e2cd00c2247838b9af67fe19ef26ed2b453058bd95ea976f2b",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:regular",
+      "step_text_hash": "08bf5bb25492c6ecc9568e70babf059f6ce73343f311e9c9733687bab300fc8f",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "audit_v264_FG:relation:K-2161418B55->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:regular 中具体调用 K-2161418B55。使用 HA-CONV 的角频率。将 \\(u\\in L^2(\\mathbb R)\\) 写成温和分布 \\(T_u\\)，配对 \\(\\langle T_u,\\phi\\rangle=\\int u\\phi\\) 不取共轭。取 \\(u_j\\in\\mathcal S\\) 使 \\(u_j\\to u\\) 于 \\(L^2\\)。对 Schwartz 函数，由核的模恒为一，二元被积函数绝对值为 |u_j(x)||φ(ξ)|，其积积分等于两个 L¹ 范数的乘积（先用 Tonelli），故有符号／复值 Fubini（K-2161418B55，两个 Lebesgue 测度均 σ 有限）给出 \\(\\int(\\mathcal F u_j)\\phi=\\int u_j\\mathcal F\\phi\\)。两侧的积分绝对可积，且 \\(\\mathcal F\\phi\\in\\mathcal S\\)。由 \\(L^2\\) Cauchy–Schwarz 及 Plancherel，左侧趋于 \\(\\int(\\mathcal F_2u)\\phi\\)，右侧趋于 \\(\\int u\\mathcal F\\phi\\)。按温和分布 Fourier 的转置定义，这说明 \\(\\mathcal F T_u=T_{\\mathcal F_2u}\\)。"
+    },
+    {
+      "relation_id": "mg:e3e8d34a-cc6a-523c-966c-05b0dec481b1",
+      "source_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6@ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "route_id": "V2COV:COV-H1FOURIER:statement",
+      "step_id": "V2COV:COV-H1FOURIER:statement:PDE-H1",
+      "step_text_hash": "e30ca4cc027a9fdf6c10d7842e3faf5d1cc19c56b3937976724c1d6359c3e218",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "statement_definition_use",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:PDE-H1->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:forward 中具体调用 PDE-H1。若 \\(u\\in H^1\\)，依 PDE-H1 的范数约定和 PDE-WEAKDERIV 的测试恒等式，\\(v=Du\\in L^2\\) 且 \\(\\int v\\psi=-\\int u\\psi'\\) 对所有 \\(\\psi\\in C_c^\\infty\\) 成立。取 \\(\\phi\\in\\mathcal S\\) 及固定 \\(\\chi\\in C_c^\\infty\\)，其中 \\(\\chi=1\\) 于 \\([-1,1]\\)。令 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)。截断尾部的 \\(L^2\\) 范数趋零，且 \\(\\|\\phi_R'-\\phi'\\|_2\\le\\|(\\chi(\\cdot/R)-1)\\phi'\\|_2+R^{-1}\\|\\chi'\\|_\\infty\\|\\phi\\|_2\\to0\\)。取极限即 \\(DT_u=T_v\\) 在 \\(\\mathcal S'\\) 成立。由 [regular] 及 HA-TDOPERATOR，\\(T_{\\mathcal F_2v}=i\\xi T_{\\mathcal F_2u}\\)。右侧由局部可积函数 \\(i\\xi\\widehat u\\) 表示，限制到 \\(C_c^\\infty\\) 后用正则分布单射，得 \\(\\widehat v=i\\xi\\widehat u\\) 几乎处处，故 \\(\\xi\\widehat u\\in L^2\\)。"
+    },
+    {
+      "relation_id": "mg:233219e5-a35b-51c3-8219-5f49cfc5814d",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "V2COV:COV-H1FOURIER:statement",
+      "step_id": "V2COV:COV-H1FOURIER:statement:PDE-WEAKDERIV",
+      "step_text_hash": "5a33e70d3996bf1843bfed1d80832f6430cf2d972efa62012869ec1c37418f9d",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "statement_definition_use",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy",
+        "pde:weak"
+      ],
+      "review_id": "audit_v264_FG:relation:PDE-WEAKDERIV->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:forward 中具体调用 PDE-WEAKDERIV。若 \\(u\\in H^1\\)，依 PDE-H1 的范数约定和 PDE-WEAKDERIV 的测试恒等式，\\(v=Du\\in L^2\\) 且 \\(\\int v\\psi=-\\int u\\psi'\\) 对所有 \\(\\psi\\in C_c^\\infty\\) 成立。取 \\(\\phi\\in\\mathcal S\\) 及固定 \\(\\chi\\in C_c^\\infty\\)，其中 \\(\\chi=1\\) 于 \\([-1,1]\\)。令 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)。截断尾部的 \\(L^2\\) 范数趋零，且 \\(\\|\\phi_R'-\\phi'\\|_2\\le\\|(\\chi(\\cdot/R)-1)\\phi'\\|_2+R^{-1}\\|\\chi'\\|_\\infty\\|\\phi\\|_2\\to0\\)。取极限即 \\(DT_u=T_v\\) 在 \\(\\mathcal S'\\) 成立。由 [regular] 及 HA-TDOPERATOR，\\(T_{\\mathcal F_2v}=i\\xi T_{\\mathcal F_2u}\\)。右侧由局部可积函数 \\(i\\xi\\widehat u\\) 表示，限制到 \\(C_c^\\infty\\) 后用正则分布单射，得 \\(\\widehat v=i\\xi\\widehat u\\) 几乎处处，故 \\(\\xi\\widehat u\\in L^2\\)。"
+    },
+    {
+      "relation_id": "mg:99903f30-4b4f-521f-98e4-52eca5bd3a91",
+      "source_id": "mg:de68a72c-115b-5051-8439-7b716e731e87",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:de68a72c-115b-5051-8439-7b716e731e87@89d695f48bce663e292aba7c2e26764f77d3dd9654b181e69e512bc314b5af9f",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:forward",
+      "step_text_hash": "2c71604221652423e468d8b55aa333f740fdf839f32c7008a5befa1bc2c284f2",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-TDOPERATOR->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:forward 中具体调用 HA-TDOPERATOR。若 \\(u\\in H^1\\)，依 PDE-H1 的范数约定和 PDE-WEAKDERIV 的测试恒等式，\\(v=Du\\in L^2\\) 且 \\(\\int v\\psi=-\\int u\\psi'\\) 对所有 \\(\\psi\\in C_c^\\infty\\) 成立。取 \\(\\phi\\in\\mathcal S\\) 及固定 \\(\\chi\\in C_c^\\infty\\)，其中 \\(\\chi=1\\) 于 \\([-1,1]\\)。令 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)。截断尾部的 \\(L^2\\) 范数趋零，且 \\(\\|\\phi_R'-\\phi'\\|_2\\le\\|(\\chi(\\cdot/R)-1)\\phi'\\|_2+R^{-1}\\|\\chi'\\|_\\infty\\|\\phi\\|_2\\to0\\)。取极限即 \\(DT_u=T_v\\) 在 \\(\\mathcal S'\\) 成立。由 [regular] 及 HA-TDOPERATOR，\\(T_{\\mathcal F_2v}=i\\xi T_{\\mathcal F_2u}\\)。右侧由局部可积函数 \\(i\\xi\\widehat u\\) 表示，限制到 \\(C_c^\\infty\\) 后用正则分布单射，得 \\(\\widehat v=i\\xi\\widehat u\\) 几乎处处，故 \\(\\xi\\widehat u\\in L^2\\)。"
+    },
+    {
+      "relation_id": "mg:a217a1be-af7b-5e37-a812-1adff1e3cb11",
+      "source_id": "mg:56fb76a0-a66b-581d-90fb-c1e98f3a3100",
+      "target_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "strict_eligible": true,
+      "target_statement_hash": "92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "source_version_id": "mg:56fb76a0-a66b-581d-90fb-c1e98f3a3100@3d3c0ce0ddf556a9bfe640c724e27f4e960b9bcd8d4fbf16da9a0eba2583bd78",
+      "route_id": "V2COV:COV-H1FOURIER",
+      "step_id": "V2COV:COV-H1FOURIER:forward",
+      "step_text_hash": "2c71604221652423e468d8b55aa333f740fdf839f32c7008a5befa1bc2c284f2",
+      "conditions": [
+        "实直线与 Lebesgue 测度；函数可取实或复值，按几乎处处相等取商。",
+        "H¹=W¹,² 取标准非齐次范数；Fourier 采用 HA-CONV 的角频率规范与 HA-PLANCHEREL 的 L² 延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "pde:spaces",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-REGULAR->COV-H1FOURIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-H1FOURIER:forward 中具体调用 HA-REGULAR。若 \\(u\\in H^1\\)，依 PDE-H1 的范数约定和 PDE-WEAKDERIV 的测试恒等式，\\(v=Du\\in L^2\\) 且 \\(\\int v\\psi=-\\int u\\psi'\\) 对所有 \\(\\psi\\in C_c^\\infty\\) 成立。取 \\(\\phi\\in\\mathcal S\\) 及固定 \\(\\chi\\in C_c^\\infty\\)，其中 \\(\\chi=1\\) 于 \\([-1,1]\\)。令 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)。截断尾部的 \\(L^2\\) 范数趋零，且 \\(\\|\\phi_R'-\\phi'\\|_2\\le\\|(\\chi(\\cdot/R)-1)\\phi'\\|_2+R^{-1}\\|\\chi'\\|_\\infty\\|\\phi\\|_2\\to0\\)。取极限即 \\(DT_u=T_v\\) 在 \\(\\mathcal S'\\) 成立。由 [regular] 及 HA-TDOPERATOR，\\(T_{\\mathcal F_2v}=i\\xi T_{\\mathcal F_2u}\\)。右侧由局部可积函数 \\(i\\xi\\widehat u\\) 表示，限制到 \\(C_c^\\infty\\) 后用正则分布单射，得 \\(\\widehat v=i\\xi\\widehat u\\) 几乎处处，故 \\(\\xi\\widehat u\\in L^2\\)。"
+    },
+    {
+      "relation_id": "mg:a808e659-8c9b-561a-a944-af8c2a5bd873",
+      "source_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a@8debfe99e02706a19f45535e4ca0f7439e63b16ef949c3496cc7ded2746ceda0",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:semigroup",
+      "step_text_hash": "84743d79f22c1d8c07ad410d6aeb8b0741b3e9b49586c92aa8a9ee41972458c0",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-PLANCHEREL->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:semigroup 中具体调用 HA-PLANCHEREL。令 \\(m_t(\\xi)=e^{-t\\xi^2}\\)。Plancherel 的 \\(L^2\\) 等距比例与满射性给出有界算子 \\(T(t)f=\\mathcal F_2^{-1}(m_t\\widehat f)\\)，且 \\(\\|T(t)f\\|_2\\le\\|f\\|_2\\)。从 \\(m_0=1\\) 与 \\(m_{s+t}=m_sm_t\\) 得 \\(T(0)=I\\) 及半群律。对 \\(t_j\\to t\\ge0\\)，\\(|m_{t_j}-m_t|^2|\\widehat f|^2\\le4|\\widehat f|^2\\)，点态趋零，由控制收敛和 Plancherel 得强连续性，特别是 \\(u(0)=f\\) 的 \\(L^2\\) 迹。"
+    },
+    {
+      "relation_id": "mg:bd8ea55a-b236-51cd-89e7-fc6707844888",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:semigroup",
+      "step_text_hash": "84743d79f22c1d8c07ad410d6aeb8b0741b3e9b49586c92aa8a9ee41972458c0",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "audit_v264_FG:relation:K-DF39A3B5FF->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:semigroup 中具体调用 K-DF39A3B5FF。令 \\(m_t(\\xi)=e^{-t\\xi^2}\\)。Plancherel 的 \\(L^2\\) 等距比例与满射性给出有界算子 \\(T(t)f=\\mathcal F_2^{-1}(m_t\\widehat f)\\)，且 \\(\\|T(t)f\\|_2\\le\\|f\\|_2\\)。从 \\(m_0=1\\) 与 \\(m_{s+t}=m_sm_t\\) 得 \\(T(0)=I\\) 及半群律。对 \\(t_j\\to t\\ge0\\)，\\(|m_{t_j}-m_t|^2|\\widehat f|^2\\le4|\\widehat f|^2\\)，点态趋零，由控制收敛和 Plancherel 得强连续性，特别是 \\(u(0)=f\\) 的 \\(L^2\\) 迹。"
+    },
+    {
+      "relation_id": "mg:1991b758-615f-5416-b84b-33b6fc212405",
+      "source_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32@92804d9796e773e3db133ffcb4ba72f72746769a77a84e153bfc3ac0b208306c",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:derivatives",
+      "step_text_hash": "fe5db589d4b630f0d7f0ba0b8861650b8567d4d5c52e3fb1d8831f8bd0610cf0",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy",
+        "pde:spaces"
+      ],
+      "review_id": "audit_v264_FG:relation:COV-H1FOURIER->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:derivatives 中具体调用 COV-H1FOURIER。固定 \\(t>0\\)。每个非负整数 \\(j\\) 对应的 \\((i\\xi)^j m_t\\) 有界。由 COV-H1FOURIER 的一阶频域刻画迭代，依次得到各弱导数 \\(D_x^j u(t)\\in L^2\\) 及其变换 \\((i\\xi)^j m_t\\widehat f\\)。对 \\(|h|<t/2\\)，时间差商乘子受 \\(\\xi^2e^{-(t/2)\\xi^2}\\) 控制，后者有界。差商点态趋于 \\(-\\xi^2m_t\\)，再次对平方误差使用控制收敛，得到强导数 \\(u_t(t)=\\mathcal F_2^{-1}(-\\xi^2m_t\\widehat f)=D_x^2u(t)\\)。对 \\(t_j\\to t>0\\)，同样以 \\(t/2\\) 给共同控制，故 \\(u_t\\) 连续于 \\(L^2\\)。未宣称一般 \\(f\\in L^2\\) 在 \\(t=0\\) 具有强时间导数。"
+    },
+    {
+      "relation_id": "mg:5da0aad3-86a0-5341-87ed-58d236e07324",
+      "source_id": "mg:4ae62b82-c416-5ae4-8a65-14c843126955",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:4ae62b82-c416-5ae4-8a65-14c843126955@aca463d94cb69f1eb8109121ed1185c313f606846a7a0f2cc0a556ab0d49f3b8",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:kernel",
+      "step_text_hash": "0db5ebbfcc4bbb14038a56cc3185b94e477df1e5cf6f975a61c6e4dae4de93ca",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-GAUSSIAN->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:kernel 中具体调用 HA-GAUSSIAN。HA-GAUSSIAN 给出 \\(K_t(x)=(4\\pi t)^{-1/2}e^{-x^2/(4t)}\\) 的变换 \\(m_t\\)，并由标准高斯积分得 \\(K_t\\in L^1\\) 且质量为 1。先取 \\(f_j\\in\\mathcal S\\)，用 \\(L^1\\) 卷积公式与 Plancherel 的兼容性得 \\(T(t)f_j=K_t*f_j\\) 在 \\(L^2\\) 成立。对一般 \\(f\\in L^2\\)，用 Schwartz 稠密性取 \\(f_j\\to f\\)。半群收缩与 \\(L^1\\ast L^2\\) Young 界分别给左右极限，在 \\(L^2\\) 中相等。"
+    },
+    {
+      "relation_id": "mg:a68bdacf-1b6f-5f96-b62a-a66c1101eb54",
+      "source_id": "mg:b0db435e-2ba4-5c82-a9e4-105b53f97ff7",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:b0db435e-2ba4-5c82-a9e4-105b53f97ff7@b04fcb1fb73c1cea62eadbf7edeedbfcda221b9fbbbb1505b9cb1311e512c22c",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:kernel",
+      "step_text_hash": "0db5ebbfcc4bbb14038a56cc3185b94e477df1e5cf6f975a61c6e4dae4de93ca",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-CONVFOURIER->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:kernel 中具体调用 HA-CONVFOURIER。HA-GAUSSIAN 给出 \\(K_t(x)=(4\\pi t)^{-1/2}e^{-x^2/(4t)}\\) 的变换 \\(m_t\\)，并由标准高斯积分得 \\(K_t\\in L^1\\) 且质量为 1。先取 \\(f_j\\in\\mathcal S\\)，用 \\(L^1\\) 卷积公式与 Plancherel 的兼容性得 \\(T(t)f_j=K_t*f_j\\) 在 \\(L^2\\) 成立。对一般 \\(f\\in L^2\\)，用 Schwartz 稠密性取 \\(f_j\\to f\\)。半群收缩与 \\(L^1\\ast L^2\\) Young 界分别给左右极限，在 \\(L^2\\) 中相等。"
+    },
+    {
+      "relation_id": "mg:0462d8aa-f57f-5911-b567-3648b21d1e51",
+      "source_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742@ab9212ab84fe53fe3eefd8d68353012114fc7853ace94b32e84a0de60fd414a5",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:kernel",
+      "step_text_hash": "0db5ebbfcc4bbb14038a56cc3185b94e477df1e5cf6f975a61c6e4dae4de93ca",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-SDENSITY->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:kernel 中具体调用 HA-SDENSITY。HA-GAUSSIAN 给出 \\(K_t(x)=(4\\pi t)^{-1/2}e^{-x^2/(4t)}\\) 的变换 \\(m_t\\)，并由标准高斯积分得 \\(K_t\\in L^1\\) 且质量为 1。先取 \\(f_j\\in\\mathcal S\\)，用 \\(L^1\\) 卷积公式与 Plancherel 的兼容性得 \\(T(t)f_j=K_t*f_j\\) 在 \\(L^2\\) 成立。对一般 \\(f\\in L^2\\)，用 Schwartz 稠密性取 \\(f_j\\to f\\)。半群收缩与 \\(L^1\\ast L^2\\) Young 界分别给左右极限，在 \\(L^2\\) 中相等。"
+    },
+    {
+      "relation_id": "mg:b407d4a9-3ecd-5a37-85b8-62c738d5fb69",
+      "source_id": "mg:4a932e30-f5b6-55af-9b7d-2e6b3639130d",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:4a932e30-f5b6-55af-9b7d-2e6b3639130d@1aee3f23316187bfd6dc14b4fd2bae5284dd6fb22ce6070c651a05c49223cce2",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:kernel",
+      "step_text_hash": "0db5ebbfcc4bbb14038a56cc3185b94e477df1e5cf6f975a61c6e4dae4de93ca",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-YOUNG->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:kernel 中具体调用 HA-YOUNG。HA-GAUSSIAN 给出 \\(K_t(x)=(4\\pi t)^{-1/2}e^{-x^2/(4t)}\\) 的变换 \\(m_t\\)，并由标准高斯积分得 \\(K_t\\in L^1\\) 且质量为 1。先取 \\(f_j\\in\\mathcal S\\)，用 \\(L^1\\) 卷积公式与 Plancherel 的兼容性得 \\(T(t)f_j=K_t*f_j\\) 在 \\(L^2\\) 成立。对一般 \\(f\\in L^2\\)，用 Schwartz 稠密性取 \\(f_j\\to f\\)。半群收缩与 \\(L^1\\ast L^2\\) Young 界分别给左右极限，在 \\(L^2\\) 中相等。"
+    },
+    {
+      "relation_id": "mg:05ee3c7a-59c8-57b5-9928-4b30db36a26e",
+      "source_id": "mg:de68a72c-115b-5051-8439-7b716e731e87",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:de68a72c-115b-5051-8439-7b716e731e87@89d695f48bce663e292aba7c2e26764f77d3dd9654b181e69e512bc314b5af9f",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:energy",
+      "step_text_hash": "6cb9ae9a62b59d7805c2c0423cf541ead7246957eee71ec42b77f135cf3f10d5",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-TDOPERATOR->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:energy 中具体调用 HA-TDOPERATOR。设 \\(z\\) 是两解之差，在 \\((0,T)\\) 的每个 \\(t\\) 满足空间分布恒等式 \\(D_x^2 z(t)=z_t(t)\\)，且 \\(z(0)=0\\)。对 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)，\\(\\phi\\in\\mathcal S\\)，有 \\(\\phi_R\\to\\phi\\)、\\(\\phi_R''\\to\\phi''\\) 于 \\(L^2\\)，二阶 Leibniz 余项分别由 \\(2R^{-1}\\|\\chi'\\|_\\infty\\|\\phi'\\|_2\\) 和 \\(R^{-2}\\|\\chi''\\|_\\infty\\|\\phi\\|_2\\) 控制。故等式也在 \\(\\mathcal S'\\) 中成立。使用 COV-H1FOURIER 的 [regular] 桥梁及 HA-TDOPERATOR，经 HA-REGULAR 的正则分布单射有 \\(\\widehat{z_t}=-\\xi^2\\widehat z\\) 几乎处处。从 \\(\\xi^2\\le1+\\xi^4\\) 可知 \\(\\xi\\widehat z\\in L^2\\)，再由 COV-H1FOURIER 得 \\(D_x z\\in L^2\\)。Plancherel 的内积恒等式可由范数比例极化得到，给出 \\(\\frac d{dt}\\|z(t)\\|_2^2=2\\operatorname{Re}\\langle z_t,z\\rangle=-2(2\\pi)^{-1}\\int\\xi^2|\\widehat z|^2=-2\\|D_xz\\|_2^2\\le0\\)。从任意 \\(0<s<t<T\\) 的单调性令 \\(s\\downarrow0\\)，利用 \\(L^2\\) 连续性得 \\(z(t)=0\\)，最后由连续性包括终点 \\(T\\)。该能量证明直接适用于所陈述的类，不要求解先由 Schwartz 解逼近。"
+    },
+    {
+      "relation_id": "mg:bd59c8bb-222e-5051-8533-3da59976d5b7",
+      "source_id": "mg:56fb76a0-a66b-581d-90fb-c1e98f3a3100",
+      "target_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+      "strict_eligible": true,
+      "target_statement_hash": "cc68caa10507a4086038d1a918b6d82b2017afa9c3a44498d23c3c090fb5372b",
+      "source_version_id": "mg:56fb76a0-a66b-581d-90fb-c1e98f3a3100@3d3c0ce0ddf556a9bfe640c724e27f4e960b9bcd8d4fbf16da9a0eba2583bd78",
+      "route_id": "V2COV:COV-HEATL2",
+      "step_id": "V2COV:COV-HEATL2:energy",
+      "step_text_hash": "6cb9ae9a62b59d7805c2c0423cf541ead7246957eee71ec42b77f135cf3f10d5",
+      "conditions": [
+        "时间非负，空间为实直线，热扩散系数为 1，初值 f∈L²。",
+        "空间导数取分布意义，时间导数取 L² 强导数，唯一性限制在陈述中的时间正则性及 L² 全空间类。",
+        "采用 HA-CONV 的角频率规范。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v26coverage:hunter-ch5",
+        "v15ha:hunter",
+        "v15ha:vasy"
+      ],
+      "review_id": "audit_v264_FG:relation:HA-REGULAR->COV-HEATL2",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATL2:energy 中具体调用 HA-REGULAR。设 \\(z\\) 是两解之差，在 \\((0,T)\\) 的每个 \\(t\\) 满足空间分布恒等式 \\(D_x^2 z(t)=z_t(t)\\)，且 \\(z(0)=0\\)。对 \\(\\phi_R=\\chi(\\cdot/R)\\phi\\)，\\(\\phi\\in\\mathcal S\\)，有 \\(\\phi_R\\to\\phi\\)、\\(\\phi_R''\\to\\phi''\\) 于 \\(L^2\\)，二阶 Leibniz 余项分别由 \\(2R^{-1}\\|\\chi'\\|_\\infty\\|\\phi'\\|_2\\) 和 \\(R^{-2}\\|\\chi''\\|_\\infty\\|\\phi\\|_2\\) 控制。故等式也在 \\(\\mathcal S'\\) 中成立。使用 COV-H1FOURIER 的 [regular] 桥梁及 HA-TDOPERATOR，经 HA-REGULAR 的正则分布单射有 \\(\\widehat{z_t}=-\\xi^2\\widehat z\\) 几乎处处。从 \\(\\xi^2\\le1+\\xi^4\\) 可知 \\(\\xi\\widehat z\\in L^2\\)，再由 COV-H1FOURIER 得 \\(D_x z\\in L^2\\)。Plancherel 的内积恒等式可由范数比例极化得到，给出 \\(\\frac d{dt}\\|z(t)\\|_2^2=2\\operatorname{Re}\\langle z_t,z\\rangle=-2(2\\pi)^{-1}\\int\\xi^2|\\widehat z|^2=-2\\|D_xz\\|_2^2\\le0\\)。从任意 \\(0<s<t<T\\) 的单调性令 \\(s\\downarrow0\\)，利用 \\(L^2\\) 连续性得 \\(z(t)=0\\)，最后由连续性包括终点 \\(T\\)。该能量证明直接适用于所陈述的类，不要求解先由 Schwartz 解逼近。"
+    },
+    {
+      "relation_id": "mg:0420d71b-3e57-524d-ae56-2fe2506ffb8b",
+      "source_id": "mg:9f702172-b2c8-51b5-a47f-3e9e5fdbf78f",
+      "target_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+      "strict_eligible": true,
+      "target_statement_hash": "931dd7e80cbc16c7afdbfbb7f2683ebf4982d903396cd6fdc06c2607e4428d5f",
+      "source_version_id": "mg:9f702172-b2c8-51b5-a47f-3e9e5fdbf78f@80b310a321c91ec9b3995612735e720cd1d72d523fded484036b0fabec863775",
+      "route_id": "V2COV:COV-EUCLID-AFFINE",
+      "step_id": "V2COV:COV-EUCLID-AFFINE:displacement",
+      "step_text_hash": "7fe3ec4ae1c113f373fd11262e010de4bc052a49fe44164a1363498cf11075e6",
+      "conditions": [
+        "底域为实数，平移向量空间是二维。",
+        "平移满足 P+0=P 与 (P+v)+w=P+(v+w)，且任意两点间恰有一个平移向量。",
+        "仿射变换的线性部分可逆。若将平行限定于不同直线，方向相同且重合的情形单列。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:schultz-euclidean"
+      ],
+      "review_id": "audit_v264_FG:relation:K-9F702172B2->COV-EUCLID-AFFINE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对选定二维实基，将平移向量写成唯一坐标，从自由传递作用得到点坐标双射。"
+    },
+    {
+      "relation_id": "mg:34cf83a6-b672-5f4f-a505-e519935eab6c",
+      "source_id": "mg:3e1e0c12-6f14-50dc-8fb8-7f5b03ff1151",
+      "target_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+      "strict_eligible": true,
+      "target_statement_hash": "931dd7e80cbc16c7afdbfbb7f2683ebf4982d903396cd6fdc06c2607e4428d5f",
+      "source_version_id": "mg:3e1e0c12-6f14-50dc-8fb8-7f5b03ff1151@5820e78963fae3cb7e2c692e139b7678284085bfe8717076c3ab38dd2c5a96bc",
+      "route_id": "V2COV:COV-EUCLID-AFFINE",
+      "step_id": "V2COV:COV-EUCLID-AFFINE:intersection",
+      "step_text_hash": "8a2c4a0a59ba1b61e2a8e0a76f79a2b09e1243be7b8a11948f71bef6d449d072",
+      "conditions": [
+        "底域为实数，平移向量空间是二维。",
+        "平移满足 P+0=P 与 (P+v)+w=P+(v+w)，且任意两点间恰有一个平移向量。",
+        "仿射变换的线性部分可逆。若将平行限定于不同直线，方向相同且重合的情形单列。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:schultz-euclidean"
+      ],
+      "review_id": "audit_v264_FG:relation:K-3E1E0C126F->COV-EUCLID-AFFINE",
+      "verification_level": "written_use_checked",
+      "actual_use": "用有限基扩充与二维性把不同方向的两向量组成一组基，以便唯一解出参数。"
+    },
+    {
+      "relation_id": "mg:0a5e7401-4a16-58df-b0d3-144310b14a4e",
+      "source_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+      "target_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+      "strict_eligible": true,
+      "target_statement_hash": "144cbce51748234690b0a8da1f3e4b5bb538a8bf1d2208d894259f46d1ff2dcf",
+      "source_version_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0@931dd7e80cbc16c7afdbfbb7f2683ebf4982d903396cd6fdc06c2607e4428d5f",
+      "route_id": "V2COV:COV-EUCLID-SIMILARITY",
+      "step_id": "V2COV:COV-EUCLID-SIMILARITY:metric",
+      "step_text_hash": "bcfba3aef8f834b99e4ca75bae5f10c549948c880da1734ea636e0efdf78c5c6",
+      "conditions": [
+        "平移向量空间为实二维，带正定对称的双线性内积。",
+        "勾股的三角形解释用非零两边，向量恒等式可含零向量。",
+        "相似对整个平面和所有点对采用同一个正比例系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:schultz-euclidean",
+        "v264:conrad-plane-isometry",
+        "v264:dobrushkin-affine"
+      ],
+      "review_id": "audit_v264_FG:relation:COV-EUCLID-AFFINE->COV-EUCLID-SIMILARITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "用仿射架的点位移双射拉回度量，并核查可逆仿射映射保持关联和平行。"
+    },
+    {
+      "relation_id": "mg:d953828e-9dfe-540a-b79a-a20f080a6de3",
+      "source_id": "mg:12d6ec47-fda4-53bc-95de-f1c10139816b",
+      "target_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+      "strict_eligible": true,
+      "target_statement_hash": "144cbce51748234690b0a8da1f3e4b5bb538a8bf1d2208d894259f46d1ff2dcf",
+      "source_version_id": "mg:12d6ec47-fda4-53bc-95de-f1c10139816b@b932d0680988f67e70596bc85c511573b1fd054fb9d3b0bf2766b6857804bd72",
+      "route_id": "V2COV:COV-EUCLID-SIMILARITY",
+      "step_id": "V2COV:COV-EUCLID-SIMILARITY:metric",
+      "step_text_hash": "bcfba3aef8f834b99e4ca75bae5f10c549948c880da1734ea636e0efdf78c5c6",
+      "conditions": [
+        "平移向量空间为实二维，带正定对称的双线性内积。",
+        "勾股的三角形解释用非零两边，向量恒等式可含零向量。",
+        "相似对整个平面和所有点对采用同一个正比例系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:schultz-euclidean",
+        "v264:conrad-plane-isometry",
+        "v13:wilkins-metric",
+        "v13:lebl-metric"
+      ],
+      "review_id": "audit_v264_FG:relation:K-12D6EC47FD->COV-EUCLID-SIMILARITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在实内积的平移空间上调用诱导度量结论，再沿点位移双射拉回。"
+    },
+    {
+      "relation_id": "mg:ce9ece49-0488-52f8-b279-c519b8997ed8",
+      "source_id": "mg:fd9bb8dd-dc70-53ca-a164-1946c3eab827",
+      "target_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+      "strict_eligible": true,
+      "target_statement_hash": "144cbce51748234690b0a8da1f3e4b5bb538a8bf1d2208d894259f46d1ff2dcf",
+      "source_version_id": "mg:fd9bb8dd-dc70-53ca-a164-1946c3eab827@cba357dd5a3fb5a4deb745402256d1847c4fe38583691c0288b5f80fa8b3993b",
+      "route_id": "V2COV:COV-EUCLID-SIMILARITY",
+      "step_id": "V2COV:COV-EUCLID-SIMILARITY:polarization",
+      "step_text_hash": "e3fd3b21da8c8f9e67730014cb369d2800fb894a1e7c9b89e85c7cfe19116068",
+      "conditions": [
+        "平移向量空间为实二维，带正定对称的双线性内积。",
+        "勾股的三角形解释用非零两边，向量恒等式可含零向量。",
+        "相似对整个平面和所有点对采用同一个正比例系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:schultz-euclidean",
+        "v264:conrad-plane-isometry"
+      ],
+      "review_id": "audit_v264_FG:relation:K-FD9BB8DDDC->COV-EUCLID-SIMILARITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "对实对称双线性型使用极化，将二向量内积换成距离和长度。"
+    },
+    {
+      "relation_id": "mg:ff85272d-6f2b-5f44-92e5-54853d9085b5",
+      "source_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+      "target_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+      "strict_eligible": true,
+      "target_statement_hash": "be284562dc21669190f2bf94e323744ef2606a1c0614b43a5a63017ed13b9b19",
+      "source_version_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0@931dd7e80cbc16c7afdbfbb7f2683ebf4982d903396cd6fdc06c2607e4428d5f",
+      "route_id": "V2COV:COV-CARTESIAN-LINECIRCLE",
+      "step_id": "V2COV:COV-CARTESIAN-LINECIRCLE:line_equation",
+      "step_text_hash": "f509ecab5f0b8619ff73e09eafae36446ab7c90aa42db0802b96df3e3d4009b6",
+      "conditions": [
+        "坐标采用一个仿射原点及平移空间中的正交规范基。",
+        "直线的法向量非零，圆特指正半径。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:schultz-euclidean"
+      ],
+      "review_id": "audit_v264_FG:relation:COV-EUCLID-AFFINE->COV-CARTESIAN-LINECIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "从实仿射直线的点向式推导法向一次方程，并识别方向子空间。"
+    },
+    {
+      "relation_id": "mg:871d1ee1-a0a2-5ec5-b171-281201a9f186",
+      "source_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+      "target_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+      "strict_eligible": true,
+      "target_statement_hash": "be284562dc21669190f2bf94e323744ef2606a1c0614b43a5a63017ed13b9b19",
+      "source_version_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c@144cbce51748234690b0a8da1f3e4b5bb538a8bf1d2208d894259f46d1ff2dcf",
+      "route_id": "V2COV:COV-CARTESIAN-LINECIRCLE",
+      "step_id": "V2COV:COV-CARTESIAN-LINECIRCLE:point_line_distance",
+      "step_text_hash": "396a39fd3c0564343f11b4b02cdf8bc49aa2a4dddb7b33900bd9308cda2f164a",
+      "conditions": [
+        "坐标采用一个仿射原点及平移空间中的正交规范基。",
+        "直线的法向量非零，圆特指正半径。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:schultz-euclidean",
+        "v264:conrad-plane-isometry"
+      ],
+      "review_id": "audit_v264_FG:relation:COV-EUCLID-SIMILARITY->COV-CARTESIAN-LINECIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "用勾股关系得到点到任意线上点的平方距离分解，证明垂足实现唯一最短距离。"
+    },
+    {
+      "relation_id": "mg:3fff557b-1d1e-5d60-941a-aea266707831",
+      "source_id": "mg:5811d2b9-ca05-5a38-94ca-8ef40aa6ff61",
+      "target_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+      "strict_eligible": true,
+      "target_statement_hash": "e1699a6d9fe90183318fe26df992ecd19f14e8bbe5b51e8a4d5168598c92faa9",
+      "source_version_id": "mg:5811d2b9-ca05-5a38-94ca-8ef40aa6ff61@42c9b53ab11a13922c755f671942846102abdb1ac2ad098d009ac33857b152bc",
+      "route_id": "V2COV:COV-RP2-AFFINE-PATCH:statement",
+      "step_id": "V2COV:COV-RP2-AFFINE-PATCH:statement:K-5811D2B9CA",
+      "step_text_hash": "1810760f8d87eacc381901f9d1331752c45c9e0c68d9470273ceae57f7027fa8",
+      "conditions": [
+        "底域为实数，齐次坐标只允许三坐标共同乘同一个非零实数。",
+        "射影直线是 R³ 中二维线性子空间的一维子空间全集，等价地由一个非零线性泛函的核给出。",
+        "无穷远的含义随所选仿射图而定。"
+      ],
+      "locator_kind": "statement_definition_use",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:ballas-projective-affine",
+        "v264:massarenti-projective"
+      ],
+      "review_id": "audit_v264_FG:relation:K-5811D2B9CA->COV-RP2-AFFINE-PATCH",
+      "verification_level": "written_use_checked",
+      "actual_use": "实例化射影点为一维线性子空间的旧定义，底域取实数且向量空间取 R³。"
+    },
+    {
+      "relation_id": "mg:5af7ed4f-3d5f-51fe-8dcc-37570aae03a3",
+      "source_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+      "target_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+      "strict_eligible": true,
+      "target_statement_hash": "e1699a6d9fe90183318fe26df992ecd19f14e8bbe5b51e8a4d5168598c92faa9",
+      "source_version_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c@be284562dc21669190f2bf94e323744ef2606a1c0614b43a5a63017ed13b9b19",
+      "route_id": "V2COV:COV-RP2-AFFINE-PATCH",
+      "step_id": "V2COV:COV-RP2-AFFINE-PATCH:homogenize",
+      "step_text_hash": "12c2418081326f6cc8e24fc93199ec903b4059b29cb651bc3b8e2a7b0ee56db9",
+      "conditions": [
+        "底域为实数，齐次坐标只允许三坐标共同乘同一个非零实数。",
+        "射影直线是 R³ 中二维线性子空间的一维子空间全集，等价地由一个非零线性泛函的核给出。",
+        "无穷远的含义随所选仿射图而定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v264:dobrushkin-affine",
+        "v264:ballas-projective-affine",
+        "v264:massarenti-projective",
+        "v264:schultz-euclidean"
+      ],
+      "review_id": "audit_v264_FG:relation:COV-CARTESIAN-LINECIRCLE->COV-RP2-AFFINE-PATCH",
+      "verification_level": "written_use_checked",
+      "actual_use": "用非零法向的仿射直线方程及方向，导出唯一齐次延拓与无穷远交点。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

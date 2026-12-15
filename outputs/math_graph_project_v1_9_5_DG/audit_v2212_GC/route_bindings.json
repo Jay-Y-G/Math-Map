@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "0f35ad468edad918887e28df02ad7725debf2b91fa00b006c9ca0faa6beedb0e",
+  "routes": {
+    "TF215:VB-THOM-GENERAL": {
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "content_hash": "7fe17bdbee110463a4eb0b9a5a60753dbe4109dd9b0938002fd434b5a35431c3",
+      "steps": {
+        "TF215:VB-THOM-GENERAL:local": {
+          "text": "[local] 取定向平凡化开覆盖，从属选择可数良好覆盖 U₁,U₂,…。每个交集仍落在一个定向平凡化里，且由小强凸球定理光滑可缩。定向纤维正生成元由 VB-FIBER 给出；局部缩并由 VB-LOCAL 识别相对上同调和正类。正向过渡映射的行列式为正，故在公共纤维上匹配。W_j=U₁∪…∪U_j 具有给定的有限平凡化良好覆盖，由 VB-THOM-FINITE 得唯一 Thom 类 u_j 及同构。旧有限证明通过相对 Mayer–Vietoris，右乘闭类与连接按 VB-MV 的约定交换；当前不在无限阶段直接套有限归纳。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:7379283a-961d-51d8-b8c9-3f534028d9bd",
+      "source_id": "mg:f80e069a-1da0-5513-a487-e05d2a4b1e52",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:f80e069a-1da0-5513-a487-e05d2a4b1e52@cceaeb546ad78b9fc19ea4f4768ca530f21bcdd81712b6876cd112c7c9f42151",
+      "route_id": "TF215:VB-THOM-GENERAL",
+      "step_id": "TF215:VB-THOM-GENERAL:local",
+      "step_text_hash": "51237870ef279dbd75d2912d1381907e10b0edcd4f6f43a1e9e2c091c1e603e4",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "gc2212:lee-geodesics",
+        "gc2212:lee-metric",
+        "vb:thom"
+      ],
+      "review_id": "GC2212:relation:mg:7379283a-961d-51d8-b8c9-3f534028d9bd",
+      "verification_level": "written_use_checked",
+      "actual_use": "TF215 的 [local] 对定向平凡化开覆盖取从属可数良好细化。非空有限交保留平凡化且光滑可缩；有限并 W_j 因此满足 VB-THOM-FINITE，随后才进入相对上链塔。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

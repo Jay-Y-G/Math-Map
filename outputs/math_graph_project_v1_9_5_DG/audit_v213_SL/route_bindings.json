@@ -1,0 +1,2069 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "48ea200f1d67f2e4332dffdb28978b632eafeb6cd3374a4da7e630ee6a8ad73c",
+  "routes": {
+    "SL213:SL-CROSS": {
+      "target_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8",
+      "content_hash": "14792d8f53085b8ed492b23cfcf677359a58aa8c856c86ed67cb1f3c4ca0e9ba",
+      "steps": {
+        "SL213:SL-CROSS:times": {
+          "text": "[times] 对 n≥0 的实值适应过程，置 σ₁=inf{n≥0:X_n≤a}，τ_i=inf{n>σ_i:X_n≥b}，σ_{i+1}=inf{n>τ_i:X_n≤a}。空集下确界为 ∞。若 ρ 是停时，记首次严格晚于 ρ 的命中为 T；{T≤N}=⋃_{k=0}^N({ρ<k}∩{X_k 命中})∈𝓕_N，因为 {ρ<k} 在 𝓕_{k−1}（k=0 时为空）。首次 σ₁ 可直接按有限并验证，归纳得到全部停时。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-CROSS:count": {
+          "text": "[count] 完成上穿只计 τ_i≤N，故 U_N=Σ_i1_{τ_i≤N} 可测、随 N 非减。相邻购入和卖出时刻严格增加，有限 N 下最多 N 次完成。若有理 a,b 满足 liminf X_n<a<b<limsup X_n，任意时刻之后都可先找一次 ≤a 再找一次 ≥b，故 U_∞=∞。若所有有理区间次数有限，则 liminf=limsup（扩展实数），但 ±∞ 仍可能，例如 X_n=n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 213
+        }
+      }
+    },
+    "SL213:SL-PLUS": {
+      "target_id": "mg:41103437-9b99-5c6e-ad39-0868559143d7",
+      "content_hash": "345cf148d9571892fc6a0a0eab46bbc985608e75c086781847011ac286093a74",
+      "steps": {
+        "SL213:SL-PLUS:conditional": {
+          "text": "[conditional] 若 Z 实可积，Y=(Z−a)^+≥Z−a 且 Y≥0，条件期望保序给 E[Y|𝓖]≥max(E[Z|𝓖]−a,0)。保序由条件期望的积分刻画验证：非负变量的条件期望若在负值事件上为负，将与该事件原积分非负矛盾。于是对下鞅 X，因正部函数单调，E[(X_k−a)^+|𝓕_{k−1}]≥(X_{k−1}−a)^+。新过程适应、逐时刻可积且非负。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SL213:SL-UP": {
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "content_hash": "ab69588beca9980a7b2bc79a24744ba1a3d7c0cf60aaa292fac58385f1e63181",
+      "steps": {
+        "SL213:SL-UP:strategy": {
+          "text": "[strategy] 取 Y_n=(X_n−a)^+，由条件正部 Jensen 得非负下鞅。令 H_k=Σ_i1_{σ_i<k≤τ_i}（k≥1）。事件 {σ_i<k} 和 {τ_i≥k} 都在 𝓕_{k−1}，且持有区间互斥，故 H 可预测并取 0 或 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-UP:gain": {
+          "text": "[gain] G_N=Σ_{k=1}^N H_k(Y_k−Y_{k−1})。按持有区间望远镜相加，每次完成贡献 Y_{τ_i}−Y_{σ_i}≥b−a（入场 Y_{σ_i}=0）。若还有 σ_i≤N<τ_i，则该段贡献 Y_N−Y_{σ_i}=Y_N≥0；恰在 N 买入贡献为零。故 G_N≥(b−a)U_N，N=0 同样成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        },
+        "SL213:SL-UP:expectation": {
+          "text": "[expectation] 补策略 1−H 也有界、非负且可预测。由下鞅变换及期望非减，EΣ_{k=1}^N(1−H_k)ΔY_k≥0。因此 E G_N≤E Y_N−E Y₀，得到较强有限时界；丢去非负 E Y₀ 得较弱界。U_N↑U_∞，用单调收敛得 (b−a)E U_∞≤sup_N E Y_N−E Y₀（允许无穷）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 298
+        }
+      }
+    },
+    "SL213:SL-AS": {
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "content_hash": "297857f25725091414c7c852298a215a567d29fbedbeba52e20d5fe3e4ebcc7f",
+      "steps": {
+        "SL213:SL-AS:oscillation": {
+          "text": "[oscillation] 若 C=sup_n E|X_n|<∞，则 E(X_N−a)^+≤C+|a|。由上穿不等式，对每个有理 a<b 有 E U_∞<∞；非负计数故 a.s. 有限。对可数个有理对取共同满测集，由路径判据得到扩展实数极限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-AS:finite": {
+          "text": "[finite] Fatou 给 E liminf |X_n|≤C，所以扩展极限不可能在正测度事件上为 ±∞，并得 E|X_∞|≤C。令未定义或非有限处取零，可取 𝓕_∞=σ(⋃𝓕_n) 可测代表。这是 a.s. 收敛；其 L¹ 收敛需要额外条件。实鞅是下鞅的特例；复鞅的实部、虚部分别满足实鞅条件。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 123
+        },
+        "SL213:SL-AS:super": {
+          "text": "[super] 若 X 为非负上鞅，0≤E X_n≤E X₀，由上鞅期望非增而来。−X 为实下鞅且 L¹ 一致有界，应用前两步再取负，得到有限非负可积极限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 275
+        }
+      }
+    },
+    "SL213:SL-LOSS": {
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "content_hash": "0c31803da1359134147d10f664fe8f4a12a44e6bd7e1c559468ea9182689c6a6",
+      "steps": {
+        "SL213:SL-LOSS:martingale": {
+          "text": "[martingale] 在独立公平硬币模型，A_n={前 n 次全为正}∈𝓕_n，P(A_n)=2^{−n}。M_n=2^n1_{A_n}，A₀=Ω。每项可积，且由下一币独立，E[M_n|𝓕_{n−1}]=2^n1_{A_{n−1}}·1/2=M_{n−1}。故 E M_n=‖M_n‖₁=1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-LOSS:loss": {
+          "text": "[loss] A_n 递减，交的概率为 0。出现首个反面后 M_n 恒零，故趋零 a.s.，但 ‖M_n−0‖₁=1。任意阈值 K，取 2^n>K，则 E[|M_n|1_{|M_n|>K}]=1，故非 UI。旧 SM-DOUBLING 记录另一模型，始于 0 且首个正面后收益稳定为 1，用来反驳缺附加条件的期望交换；此模型始于 1，首个反面后资本归零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 150
+        }
+      }
+    },
+    "SL213:SL-CEUI": {
+      "target_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "content_hash": "a414d269cec05b53dd76706e4d179e48a86e173b1f8e3b981dff032f31c99b6c",
+      "steps": {
+        "SL213:SL-CEUI:tails": {
+          "text": "[tails] 复用 SM-OST-EXT 里条件期望族的尾估计并单列通用引理。对任意子 σ 代数 𝓖 令 Z_𝓖=E[Z|𝓖]，有 |Z_𝓖|≤E[|Z||𝓖]。实值由保序或 ±Z 给出。复值可取 𝓖 可测且模≤1 的相位因子 α=overline(Z_𝓖)/|Z_𝓖|（零点取 0），由有界因子提出和实部保序得 |Z_𝓖|=E[Re(αZ)|𝓖]≤E[|Z||𝓖]。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-CEUI:uniform": {
+          "text": "[uniform] 令 A_𝓖={|Z_𝓖|>K}∈𝓖。积分刻画给 E[|Z_𝓖|1_{A_𝓖}]≤E[|Z|1_{A_𝓖}]，且 P(A_𝓖)≤‖Z‖₁/K。单个积分绝对连续性使右端随 K→∞ 一致趋零。统一尾控制在任意子 σ 代数族上成立，不需递增。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 187
+        }
+      }
+    },
+    "SL213:SL-CLOSE": {
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "content_hash": "92a86ea1631993f6a00851add0a09b0dfe461224ec9921105aabae773668ebcb",
+      "steps": {
+        "SL213:SL-CLOSE:limits": {
+          "text": "[limits] UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-CLOSE:identify": {
+          "text": "[identify] 固定 n 及任意 A∈𝓕_n。对 m≥n，迭代条件期望给 E[M_m1_A]=E[M_n1_A]。两侧取 m→∞，左侧误差≤‖M_m−M_∞‖₁。因此由条件期望唯一性（复值分量分别核对），M_n=E[M_∞|𝓕_n]。反向若 Z∈L¹ 且 M_n=E[Z|𝓕_n]，塔性质给鞅，条件期望族 UI 引理给一致可积；由此也得到 a.s. 和 L¹ 收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "SL213:SL-FINF": {
+      "target_id": "mg:1569fc5d-2c70-5280-8005-ff8a3cadc3a3",
+      "content_hash": "8666a828b0f12a1cf99ba6989675cd6df4c494b16656c7c9e65ef31ef66e18e0",
+      "steps": {
+        "SL213:SL-FINF:identify": {
+          "text": "[identify] 对 Z∈L¹，条件期望过程由塔性质为鞅，按闭合定理有 a.s./L¹ 极限 Y，取 𝓕_∞ 可测版本。对每个 A∈⋃_n𝓕_n，m 足够大时 E[M_m1_A]=E[Z1_A]，令 m→∞ 得 E[Y1_A]=E[Z1_A]。递增 σ 代数的并是代数；两有限有符号（复值分实虚部）测度相等的集合组成 λ 系统，因全集积分相等且可数不交和成立。由 π–λ 定理等式推广到 𝓕_∞，再用唯一性得 Y=E[Z|𝓕_∞]。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-FINF:example": {
+          "text": "[example] 取两点等概率空间，Z=±1，𝓕_n 全部平凡而环境 σ 代数分辨两点。M_n=0 且极限为 0，不等于 Z。如果 Z 本身 𝓕_∞ 可测（或有该可测版本），条件期望即 Z。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 220
+        }
+      }
+    },
+    "SL213:SL-DRIFT": {
+      "target_id": "mg:511a6969-cb40-57d9-9a23-f9b6eea659ff",
+      "content_hash": "d9c5088dc6564a379d0ff0d594bb085a0186667e58ba8c3c12a59abb7296ff76",
+      "steps": {
+        "SL213:SL-DRIFT:bound": {
+          "text": "[bound] 用离散 Doob 分解 X=M+A，A₀=0，M₀=X₀，故 E A_n=E X_n−E X₀。设 C=sup E|X_n|<∞，则 0≤E A_n≤C−E X₀。A_n a.s. 递增，由单调收敛得到 A_∞ 有限可积且 E|A_∞−A_n|=E A_∞−E A_n→0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-DRIFT:martingale": {
+          "text": "[martingale] E|M_n|≤E|X_n|+E A_n，故 M 是 L¹ 有界鞅，由上穿收敛定理 a.s. 收敛。于是 X 也 a.s. 收敛。A 的 L¹ 收敛不能推出 M 的 L¹ 收敛；SL-LOSS 已有 A=0 但 X=M 不 L¹ 收敛。缺少期望界时，即使 A_n 单调也可趋于 ∞，如 X_n=A_n=n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 147
+        }
+      }
+    },
+    "SL213:SL-STOPUI": {
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "content_hash": "915c94896fc78c6e5256424f3067e473af77fa4aea4d365338bab518e5eed7b0",
+      "steps": {
+        "SL213:SL-STOPUI:sigma": {
+          "text": "[sigma] 设 M 为 UI 鞅，由闭合表示 M_k=E[M_∞|𝓕_k]。令 σ=n∧τ。对每个 A∈𝓕_σ，A∩{σ=k}∈𝓕_k（由停时 σ 代数定义作差），故 E[1_A M_σ]=Σ_{k=0}^n E[1_{A∩{σ=k}}M_k]=E[1_A M_∞]。M_σ 可测且可积（有限和），由唯一性得 M_σ=E[M_∞|𝓕_σ]。条件期望族引理给停止族 UI。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-STOPUI:limit": {
+          "text": "[limit] 若 τ a.s. 有限，逐路径 n≥τ 后 M_{n∧τ}=M_τ。无界停时的 UI 路线调用有界可选停止得到每个期望等于 E M₀；概率 Vitali 把停止列的依概率收敛和 UI 变为 L¹，故 E M_τ=E M₀。对复值分实虚部。仅假设停止族 UI 也足以用该路线，即便原族未假设 UI。加倍下注说明仅 a.s. 有限，甚至 Eτ<∞，仍可能交换失败。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 189
+        }
+      }
+    },
+    "SL213:SM-AS-LIMIT": {
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "content_hash": "a4df88a029cafe8a4af36fa7af1872852272a20c269ca4354026cc84237720b9",
+      "steps": {
+        "SL213:SM-AS-LIMIT:alternative": {
+          "text": "[alternative] 由 Cauchy–Schwarz，L² 统一界给 L¹ 统一界，故本轮的 L¹ 上穿收敛定理给原列 a.s. 极限。旧均方收敛定理另给 L² 极限，也推出依概率收敛。概率空间上的 a.s. 收敛亦推出依概率；概率极限 a.s. 唯一，因为两极限之差超过 ε 的概率由两项 ε/2 的偏差概率控制。故两极限相同，适用于实与复鞅。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SL213:SL-PI": {
+      "target_id": "mg:acd10295-d00a-5d14-aefe-cdcd76a600e0",
+      "content_hash": "2339d251cadb34d29657ad3d4794dc2e6706e4328ba511588721fada411129b0",
+      "steps": {
+        "SL213:SL-PI:closure": {
+          "text": "[closure] 令 𝓓 为包含 π 系统 𝓟 的最小 λ 系统（交集构造）。λ 系统对嵌套作差。固定 A∈𝓟，{B∈𝓓:A∩B∈𝓓} 是包含 𝓟 的 λ 系统，故等于 𝓓。再固定 B∈𝓓，应用同样论证于 {A∈𝓓:A∩B∈𝓓}，其包含 𝓟 来自前一步。于是 𝓓 对交封闭；它还包含全集并对补和可数不交并封闭，用不交化得到一般可数并，故为 σ 代数。任何包含 𝓟 的 λ 系统都包含 σ(𝓟)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SL213:SL-MARKOV": {
+      "target_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "content_hash": "5dd744ead4bdefa028d2c3533ef97b27ec7a073b3a51ed42e2099db4f4bb2f26",
+      "steps": {
+        "SL213:SL-MARKOV:law": {
+          "text": "[law] S 为非空有限集。自然滤过 𝓕_n=σ(X₀,…,X_n)。齐次 Markov 性质写作 P(X_{n+1}=j|𝓕_n)=P(X_n,j) a.s.，矩阵 P 为模型指定的随机矩阵。在能以正概率到达的状态 i，条件概率保非负且对 j 求和为 1；从未可达的状态不能从样本条件概率确定其行，模型仍指定一行非负和 1 的概率。分布 μ_n(i)=P(X_n=i) 用行向量。可用独立均匀数，按 X_n 所在行的累积概率分割 [0,1] 选择下一状态，实现给定初始律与随机矩阵。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-MARKOV:states": {
+          "text": "[states] 吸收态 i 满足 P(i,i)=1。由 i 可达 j 指某 n≥0 的 (P^n)(i,j)>0，等价于存在正概率有向路径，空步对应同一点。所有状态互相可达称不可约。周期为正返回步长 {n≥1:(P^n)(i,i)>0} 的 gcd（集合为空时可记 0），吸收态为 1；有限并不推出不可约、非周期或任意集合可达。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 245
+        }
+      }
+    },
+    "SL213:SL-CK": {
+      "target_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc",
+      "content_hash": "1ce4b04f44b928b412994a28683c1c0bb243746b183756371510a2010968f39e",
+      "steps": {
+        "SL213:SL-CK:iterate": {
+          "text": "[iterate] 从 E[g(X_{n+1})|𝓕_n]=Σ_jP(X_n,j)g(j) 出发，塔性质归纳给 E[g(X_{n+k})|𝓕_n]=(P^kg)(X_n)，P⁰=I。取 g=1_{j} 即 k 步概率。对给定初态 i 按中间状态 ℓ 分解，得 p_{m+n}(i,j)=Σ_ℓ p_m(i,ℓ)p_n(ℓ,j)，即 Chapman–Kolmogorov；矩阵乘法等价于该求和。取全期望得 μ_n=μ₀P^n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SL213:SL-HIT": {
+      "target_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547",
+      "content_hash": "b0b09854e88c8b714a6c126b24498ee8998a3c3cea7569ab344e4a94771a0986",
+      "steps": {
+        "SL213:SL-HIT:event": {
+          "text": "[event] 令 τ_D=inf{n≥0:X_n∈D}。事件 {τ_D≤n}=⋃_{k=0}^n{X_k∈D}∈𝓕_n，故是停时；首个正回返时间把 k=0 排除，证明相同。离开内部 I 等于首次进入 S∖I。若集合不可达可以 τ=∞，即使有限链也不自动有有限确定上界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SL213:SL-STRONG": {
+      "target_id": "mg:7e712694-3f3f-5207-bc2e-0b6e64ad515e",
+      "content_hash": "34aff5ed8825d855cb2100afc80d7695c9e19b7e887042a4a990e14510b59d62",
+      "steps": {
+        "SL213:SL-STRONG:deterministic": {
+          "text": "[deterministic] 令 q_g(i) 为从状态 i 出发的模型对未来有限窗口 g(X₁,…,X_m) 的期望。先对窗口各坐标示性函数的积逐步用一步 Markov 性质和塔性质，得到 E[g(X_{n+1},…,X_{n+m})|𝓕_n]=q_g(X_n)。有限状态下线性组合给任意有界 g。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-STRONG:slices": {
+          "text": "[slices] 给 A∈𝓕_τ，A∩{τ=n}∈𝓕_n。把确定时刻等式在此事件上积分，按 n 可数求和（g 有界），得 E[1_A1_{τ<∞}g(X_{τ+1},…,X_{τ+m})]=E[1_A1_{τ<∞}q_g(X_τ)]。右端在 τ=∞ 约定为零，且 𝓕_τ 可测。这就是 τ<∞ 上给定停时信息、从 X_τ 重启的条件律，不需除以零概率事件。对后续路径柱集先成立；对固定 A，比对两有限测度并用 π–λ 延伸到路径 σ 代数。在非自然滤过上使用时，需原一步性质相对该滤过成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 153
+        }
+      }
+    },
+    "SL213:SL-HARMONIC": {
+      "target_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "content_hash": "cad2e4b13eac36112fd723a2dd1420a45560a40b61b0484d51f8894a051be7b2",
+      "steps": {
+        "SL213:SL-HARMONIC:stopped": {
+          "text": "[stopped] 在内部 I 假设 h=Ph，令 τ 首次离开 I，由命中时间结果是停时。有限 S 使 h 有界，Y_n=h(X_{n∧τ}) 可积且适应（按 τ=k≤n 与 τ>n 作有限分片）。在 {τ≤n} 两时刻 Y 相同，在 {τ>n} 有 Y_{n+1}=h(X_{n+1})，一步条件期望为 (Ph)(X_n)=h(X_n)。故 E[Y_{n+1}|𝓕_n]=Y_n，即鞅。Markov 性质提供条件分布；h=Ph 才使此变换成为鞅。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-HARMONIC:expectation": {
+          "text": "[expectation] 由于全族由确定常数 ‖h‖∞ 控制，停止族 UI。若 τ a.s. 有限，则 Y_n 最终稳定在 h(X_τ)。由无界可选停止的 UI 路线得 E_i h(X_τ)=h(i)。边界取示性值即可解释为退出到指定边界的概率。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 227
+        }
+      }
+    },
+    "SL213:SL-RUIN": {
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "content_hash": "1bd52246704eb1300c7ff96bbf121d54d7d5b57fba5d5d072ed59b01054c5971",
+      "steps": {
+        "SL213:SL-RUIN:time": {
+          "text": "[time] N≥1，0<p<1，q=1−p。每个未吸收状态在接下来的 N 步内至少以 p^N 的概率因连续向右而到 N（已到边界后留在原地）。矩阵路径展开给 P^N(i,N)≥p^N，利用时刻 kN 的 N 步条件转移并反复取期望，P_i(τ>kN)≤(1−p^N)^k。故 τ a.s. 有限且 E_iτ=Σ_{m≥0}P_i(τ>m)≤N/p^N；尾和式由 τ=Σ_{m≥0}1_{τ>m} 及单调收敛。对于 N≥3 且内部起点，存在任意长的在相邻内部态往返的正概率事件，所以一般没有确定上界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-RUIN:probability": {
+          "text": "[probability] 令 h(0)=0、h(N)=1。若 p=q，h(i)=i/N 满足 h(i)=ph(i+1)+qh(i−1)。若 p≠q，r=q/p，h(i)=(1−r^i)/(1−r^N)，因 p r+q/r=1 而调和。由停止调和鞅及 τ a.s. 有限，h(i)=P_i(X_τ=N)。起点在边界时公式取边界值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 252
+        },
+        "SL213:SL-RUIN:mean": {
+          "text": "[mean] 公平时 g(i)=i(N−i)，有 (Pg)(i)=g(i)−1 于内部，故 g(X_{n∧τ})+(n∧τ) 是鞅（条件增量按是否已停拆分）。取期望，边界 g=0，令 n→∞ 用有界收敛与单调收敛得 E_iτ=i(N−i)。有偏时 X_{n∧τ}−(p−q)(n∧τ) 同理为鞅，取极限得 E_iτ=(Nh(i)−i)/(p−q)。p=0 或 p=1 时若从内部开始分别确定地到 0 或 N，用时 i 或 N−i；边界起点用时零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 419
+        }
+      }
+    },
+    "SL213:SL-STATIONARY": {
+      "target_id": "mg:f2db23f4-44bb-515c-b2cb-8aae38e2d52a",
+      "content_hash": "bd6836a10e89977e9e7263ec0b4170c9509a7384324da522d56e77df2c3368cf",
+      "steps": {
+        "SL213:SL-STATIONARY:averages": {
+          "text": "[averages] 平稳律是满足 πP=π 的概率行向量，它作为初始分布时经每一步仍为 π。任取初始分布 μ，令 π_m=m⁻¹Σ_{k=0}^{m−1}μP^k。概率单纯形为有限维闭有界集，紧致且可抽收敛子列。π_mP−π_m=(μP^m−μ)/m→0，故子列极限 π 平稳。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SL213:SL-STATIONARY:positive": {
+          "text": "[positive] 若链不可约，取 π(i)>0，再对任意 j 取 (P^k)(i,j)>0，故 π(j)=(πP^k)(j)≥π(i)(P^k)(i,j)>0。若 μP^n 有极限，则矩阵乘法连续和下一项同极限迫使它平稳；平稳律存在不保证逐时刻收敛。二状态确定轮换矩阵 [[0,1],[1,0]] 的平稳律为 (1/2,1/2)，从单点出发周期 2 且分布交替。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 142
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:aa6e0bae-0bb6-594f-b52b-7f0f9e026a8d",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8",
+      "strict_eligible": true,
+      "target_statement_hash": "e7ebe828e5838d5512a30aa52cfcba0939520e1668c7488097754eb7f98f448b",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "SL213:SL-CROSS",
+      "step_id": "SL213:SL-CROSS:times",
+      "step_text_hash": "70c0368cb99562662e725309b2d734e8bc96245b528d18131b66b5d75e231437",
+      "conditions": [
+        "n≥0；a<b；进入≤a，退出≥b；空命中为∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ost"
+      ],
+      "review_id": "SL213:relation:SM-TIME->SL-CROSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 n≥0 的实值适应过程，置 σ₁=inf{n≥0:X_n≤a}，τ_i=inf{n>σ_i:X_n≥b}，σ_{i+1}=inf{n>τ_i:X_n≤a}。空集下确界为 ∞。若 ρ 是停时，记首次严格晚于 ρ 的命中为 T；{T≤N}=⋃_{k=0}^N({ρ<k}∩{X_k 命中})∈𝓕_N，因为 {ρ<k} 在 𝓕_{k−1}（k=0 时为空）。首次 σ₁ 可直接按有限并验证，归纳得到全部停时。"
+    },
+    {
+      "relation_id": "mg:33652936-8034-5a1f-9f6f-24870f0b6432",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8",
+      "strict_eligible": true,
+      "target_statement_hash": "e7ebe828e5838d5512a30aa52cfcba0939520e1668c7488097754eb7f98f448b",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "SL213:SL-CROSS",
+      "step_id": "SL213:SL-CROSS:times",
+      "step_text_hash": "70c0368cb99562662e725309b2d734e8bc96245b528d18131b66b5d75e231437",
+      "conditions": [
+        "n≥0；a<b；进入≤a，退出≥b；空命中为∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-ADAPTED->SL-CROSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 n≥0 的实值适应过程，置 σ₁=inf{n≥0:X_n≤a}，τ_i=inf{n>σ_i:X_n≥b}，σ_{i+1}=inf{n>τ_i:X_n≤a}。空集下确界为 ∞。若 ρ 是停时，记首次严格晚于 ρ 的命中为 T；{T≤N}=⋃_{k=0}^N({ρ<k}∩{X_k 命中})∈𝓕_N，因为 {ρ<k} 在 𝓕_{k−1}（k=0 时为空）。首次 σ₁ 可直接按有限并验证，归纳得到全部停时。"
+    },
+    {
+      "relation_id": "mg:513b498a-01b9-501b-b54e-73b8488db6e6",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:41103437-9b99-5c6e-ad39-0868559143d7",
+      "strict_eligible": true,
+      "target_statement_hash": "4f0536b7e5a216cf602d3d40e40914ca29283c6be692b4ed30c83b3847c2a809",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-PLUS",
+      "step_id": "SL213:SL-PLUS:conditional",
+      "step_text_hash": "345cf148d9571892fc6a0a0eab46bbc985608e75c086781847011ac286093a74",
+      "conditions": [
+        "实值下鞅；a∈ℝ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-PLUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 Z 实可积，Y=(Z−a)^+≥Z−a 且 Y≥0，条件期望保序给 E[Y|𝓖]≥max(E[Z|𝓖]−a,0)。保序由条件期望的积分刻画验证：非负变量的条件期望若在负值事件上为负，将与该事件原积分非负矛盾。于是对下鞅 X，因正部函数单调，E[(X_k−a)^+|𝓕_{k−1}]≥(X_{k−1}−a)^+。新过程适应、逐时刻可积且非负。"
+    },
+    {
+      "relation_id": "mg:4a4e6fdc-2dd8-5106-9388-179a7d114b9e",
+      "source_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "target_id": "mg:41103437-9b99-5c6e-ad39-0868559143d7",
+      "strict_eligible": true,
+      "target_statement_hash": "4f0536b7e5a216cf602d3d40e40914ca29283c6be692b4ed30c83b3847c2a809",
+      "source_version_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e@f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "route_id": "SL213:SL-PLUS",
+      "step_id": "SL213:SL-PLUS:conditional",
+      "step_text_hash": "345cf148d9571892fc6a0a0eab46bbc985608e75c086781847011ac286093a74",
+      "conditions": [
+        "实值下鞅；a∈ℝ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-MART->SL-PLUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 Z 实可积，Y=(Z−a)^+≥Z−a 且 Y≥0，条件期望保序给 E[Y|𝓖]≥max(E[Z|𝓖]−a,0)。保序由条件期望的积分刻画验证：非负变量的条件期望若在负值事件上为负，将与该事件原积分非负矛盾。于是对下鞅 X，因正部函数单调，E[(X_k−a)^+|𝓕_{k−1}]≥(X_{k−1}−a)^+。新过程适应、逐时刻可积且非负。"
+    },
+    {
+      "relation_id": "mg:d1547bfd-0617-5fde-97b3-6718dddf1785",
+      "source_id": "mg:41103437-9b99-5c6e-ad39-0868559143d7",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:41103437-9b99-5c6e-ad39-0868559143d7@4f0536b7e5a216cf602d3d40e40914ca29283c6be692b4ed30c83b3847c2a809",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:strategy",
+      "step_text_hash": "68df117e3e090fa9e1a7eb33f188299e0379d4ef32f89dbf9bf8e47de47f909b",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-PLUS->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Y_n=(X_n−a)^+，由条件正部 Jensen 得非负下鞅。令 H_k=Σ_i1_{σ_i<k≤τ_i}（k≥1）。事件 {σ_i<k} 和 {τ_i≥k} 都在 𝓕_{k−1}，且持有区间互斥，故 H 可预测并取 0 或 1。"
+    },
+    {
+      "relation_id": "mg:b7b364fa-9813-5e94-8c29-1630824fea77",
+      "source_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8@e7ebe828e5838d5512a30aa52cfcba0939520e1668c7488097754eb7f98f448b",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:strategy",
+      "step_text_hash": "68df117e3e090fa9e1a7eb33f188299e0379d4ef32f89dbf9bf8e47de47f909b",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CROSS->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Y_n=(X_n−a)^+，由条件正部 Jensen 得非负下鞅。令 H_k=Σ_i1_{σ_i<k≤τ_i}（k≥1）。事件 {σ_i<k} 和 {τ_i≥k} 都在 𝓕_{k−1}，且持有区间互斥，故 H 可预测并取 0 或 1。"
+    },
+    {
+      "relation_id": "mg:df09871b-ecc8-51ee-b8b6-7791069d317f",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:strategy",
+      "step_text_hash": "68df117e3e090fa9e1a7eb33f188299e0379d4ef32f89dbf9bf8e47de47f909b",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-ADAPTED->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Y_n=(X_n−a)^+，由条件正部 Jensen 得非负下鞅。令 H_k=Σ_i1_{σ_i<k≤τ_i}（k≥1）。事件 {σ_i<k} 和 {τ_i≥k} 都在 𝓕_{k−1}，且持有区间互斥，故 H 可预测并取 0 或 1。"
+    },
+    {
+      "relation_id": "mg:873819f0-9dfb-5c23-86df-96651a05f5cf",
+      "source_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b@be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:expectation",
+      "step_text_hash": "bb9f772c674c9fef5f30dcba315ad136c535649b3d2cfcf1660cf7ca75e0f168",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-TRANSFORM->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "补策略 1−H 也有界、非负且可预测。由下鞅变换及期望非减，EΣ_{k=1}^N(1−H_k)ΔY_k≥0。因此 E G_N≤E Y_N−E Y₀，得到较强有限时界；丢去非负 E Y₀ 得较弱界。U_N↑U_∞，用单调收敛得 (b−a)E U_∞≤sup_N E Y_N−E Y₀（允许无穷）。"
+    },
+    {
+      "relation_id": "mg:9629a36e-6f62-5202-adc5-3e30468077d2",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:expectation",
+      "step_text_hash": "bb9f772c674c9fef5f30dcba315ad136c535649b3d2cfcf1660cf7ca75e0f168",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-DIFFERENCE->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "补策略 1−H 也有界、非负且可预测。由下鞅变换及期望非减，EΣ_{k=1}^N(1−H_k)ΔY_k≥0。因此 E G_N≤E Y_N−E Y₀，得到较强有限时界；丢去非负 E Y₀ 得较弱界。U_N↑U_∞，用单调收敛得 (b−a)E U_∞≤sup_N E Y_N−E Y₀（允许无穷）。"
+    },
+    {
+      "relation_id": "mg:beedc7d1-9a53-5878-8365-273e66294fd9",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "strict_eligible": true,
+      "target_statement_hash": "9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "SL213:SL-UP",
+      "step_id": "SL213:SL-UP:expectation",
+      "step_text_hash": "bb9f772c674c9fef5f30dcba315ad136c535649b3d2cfcf1660cf7ca75e0f168",
+      "conditions": [
+        "有限 N；n 从 0 开始；采用 SL-CROSS 的完成计数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "SL213:relation:K-5E30687070->SL-UP",
+      "verification_level": "written_use_checked",
+      "actual_use": "补策略 1−H 也有界、非负且可预测。由下鞅变换及期望非减，EΣ_{k=1}^N(1−H_k)ΔY_k≥0。因此 E G_N≤E Y_N−E Y₀，得到较强有限时界；丢去非负 E Y₀ 得较弱界。U_N↑U_∞，用单调收敛得 (b−a)E U_∞≤sup_N E Y_N−E Y₀（允许无穷）。"
+    },
+    {
+      "relation_id": "mg:f0fa7751-cfc3-5b25-965a-1ce61a952363",
+      "source_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc",
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "strict_eligible": true,
+      "target_statement_hash": "cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "source_version_id": "mg:49f75522-1611-57de-ab7e-8b1f177773cc@9cdb9715243b8b418190b109fb1a1ff97f5a90ec05ff6d58d4cf27dc43712e79",
+      "route_id": "SL213:SL-AS",
+      "step_id": "SL213:SL-AS:oscillation",
+      "step_text_hash": "ee6eda73581aa978e9813d7963799098d0776077c9c963a2c584cf20cf701084",
+      "conditions": [
+        "统一 L¹ 界；复值只用于鞅；a.s. 意义"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-UP->SL-AS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 C=sup_n E|X_n|<∞，则 E(X_N−a)^+≤C+|a|。由上穿不等式，对每个有理 a<b 有 E U_∞<∞；非负计数故 a.s. 有限。对可数个有理对取共同满测集，由路径判据得到扩展实数极限。"
+    },
+    {
+      "relation_id": "mg:c367ed32-521e-577a-b492-06bbaba4945d",
+      "source_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8",
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "strict_eligible": true,
+      "target_statement_hash": "cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "source_version_id": "mg:170134c7-3aac-527a-b09c-3804b281e1e8@e7ebe828e5838d5512a30aa52cfcba0939520e1668c7488097754eb7f98f448b",
+      "route_id": "SL213:SL-AS",
+      "step_id": "SL213:SL-AS:oscillation",
+      "step_text_hash": "ee6eda73581aa978e9813d7963799098d0776077c9c963a2c584cf20cf701084",
+      "conditions": [
+        "统一 L¹ 界；复值只用于鞅；a.s. 意义"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CROSS->SL-AS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 C=sup_n E|X_n|<∞，则 E(X_N−a)^+≤C+|a|。由上穿不等式，对每个有理 a<b 有 E U_∞<∞；非负计数故 a.s. 有限。对可数个有理对取共同满测集，由路径判据得到扩展实数极限。"
+    },
+    {
+      "relation_id": "mg:5e749171-b5a2-5859-9575-309ef65dacab",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "strict_eligible": true,
+      "target_statement_hash": "cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "SL213:SL-AS",
+      "step_id": "SL213:SL-AS:finite",
+      "step_text_hash": "455e2ced9f6984ade1ffb63c297a97ca07053850e910a700b1d988c3bae39f82",
+      "conditions": [
+        "统一 L¹ 界；复值只用于鞅；a.s. 意义"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "SL213:relation:K-B8DD37D89F->SL-AS",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fatou 给 E liminf |X_n|≤C，所以扩展极限不可能在正测度事件上为 ±∞，并得 E|X_∞|≤C。令未定义或非有限处取零，可取 𝓕_∞=σ(⋃𝓕_n) 可测代表。这是 a.s. 收敛；其 L¹ 收敛需要额外条件。实鞅是下鞅的特例；复鞅的实部、虚部分别满足实鞅条件。"
+    },
+    {
+      "relation_id": "mg:ae2a5fb9-05ff-54e2-b765-d0def75bec91",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "strict_eligible": true,
+      "target_statement_hash": "cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "SL213:SL-AS",
+      "step_id": "SL213:SL-AS:finite",
+      "step_text_hash": "455e2ced9f6984ade1ffb63c297a97ca07053850e910a700b1d988c3bae39f82",
+      "conditions": [
+        "统一 L¹ 界；复值只用于鞅；a.s. 意义"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-COMPLEXCE->SL-AS",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fatou 给 E liminf |X_n|≤C，所以扩展极限不可能在正测度事件上为 ±∞，并得 E|X_∞|≤C。令未定义或非有限处取零，可取 𝓕_∞=σ(⋃𝓕_n) 可测代表。这是 a.s. 收敛；其 L¹ 收敛需要额外条件。实鞅是下鞅的特例；复鞅的实部、虚部分别满足实鞅条件。"
+    },
+    {
+      "relation_id": "mg:86bd748b-fb57-5a1b-9f69-df4c0c3cfd7f",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "strict_eligible": true,
+      "target_statement_hash": "cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "SL213:SL-AS",
+      "step_id": "SL213:SL-AS:super",
+      "step_text_hash": "d1ac257f8a213faec7424ba3d3f8bc995097040de8a69dd24b632d820b5b68f4",
+      "conditions": [
+        "统一 L¹ 界；复值只用于鞅；a.s. 意义"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-DIFFERENCE->SL-AS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 X 为非负上鞅，0≤E X_n≤E X₀，由上鞅期望非增而来。−X 为实下鞅且 L¹ 一致有界，应用前两步再取负，得到有限非负可积极限。"
+    },
+    {
+      "relation_id": "mg:98ff3b35-a8f8-56da-b923-fe2cee43684b",
+      "source_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "strict_eligible": true,
+      "target_statement_hash": "e7079bfdb5d1ebb0a2b512f20c1235bc4357f6b8400b4ff52f7a3ba4994f035e",
+      "source_version_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521@17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "route_id": "SL213:SL-LOSS",
+      "step_id": "SL213:SL-LOSS:martingale",
+      "step_text_hash": "2492dbcad64db502018f541ca0d8fbec62a462a15674dc513adfbe8959521f05",
+      "conditions": [
+        "A_n 为前 n 次皆正；A₀=Ω；自然滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-COINS->SL-LOSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "在独立公平硬币模型，A_n={前 n 次全为正}∈𝓕_n，P(A_n)=2^{−n}。M_n=2^n1_{A_n}，A₀=Ω。每项可积，且由下一币独立，E[M_n|𝓕_{n−1}]=2^n1_{A_{n−1}}·1/2=M_{n−1}。故 E M_n=‖M_n‖₁=1。"
+    },
+    {
+      "relation_id": "mg:499f5248-21b8-56a9-bc52-bb6473e77656",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "strict_eligible": true,
+      "target_statement_hash": "e7079bfdb5d1ebb0a2b512f20c1235bc4357f6b8400b4ff52f7a3ba4994f035e",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "SL213:SL-LOSS",
+      "step_id": "SL213:SL-LOSS:martingale",
+      "step_text_hash": "2492dbcad64db502018f541ca0d8fbec62a462a15674dc513adfbe8959521f05",
+      "conditions": [
+        "A_n 为前 n 次皆正；A₀=Ω；自然滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:PR-CEPROPS->SL-LOSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "在独立公平硬币模型，A_n={前 n 次全为正}∈𝓕_n，P(A_n)=2^{−n}。M_n=2^n1_{A_n}，A₀=Ω。每项可积，且由下一币独立，E[M_n|𝓕_{n−1}]=2^n1_{A_{n−1}}·1/2=M_{n−1}。故 E M_n=‖M_n‖₁=1。"
+    },
+    {
+      "relation_id": "mg:6caeb110-cce4-52a0-83c3-b66a894bc6dc",
+      "source_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "strict_eligible": true,
+      "target_statement_hash": "e7079bfdb5d1ebb0a2b512f20c1235bc4357f6b8400b4ff52f7a3ba4994f035e",
+      "source_version_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e@f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "route_id": "SL213:SL-LOSS",
+      "step_id": "SL213:SL-LOSS:martingale",
+      "step_text_hash": "2492dbcad64db502018f541ca0d8fbec62a462a15674dc513adfbe8959521f05",
+      "conditions": [
+        "A_n 为前 n 次皆正；A₀=Ω；自然滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-MART->SL-LOSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "在独立公平硬币模型，A_n={前 n 次全为正}∈𝓕_n，P(A_n)=2^{−n}。M_n=2^n1_{A_n}，A₀=Ω。每项可积，且由下一币独立，E[M_n|𝓕_{n−1}]=2^n1_{A_{n−1}}·1/2=M_{n−1}。故 E M_n=‖M_n‖₁=1。"
+    },
+    {
+      "relation_id": "mg:5fd66296-5336-512c-a6f2-61a0dd65c559",
+      "source_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "strict_eligible": true,
+      "target_statement_hash": "e7079bfdb5d1ebb0a2b512f20c1235bc4357f6b8400b4ff52f7a3ba4994f035e",
+      "source_version_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a@36e254e79cfc5c65cf7f650fe51923e03faea52215a158a93d808fae687285a8",
+      "route_id": "SL213:SL-LOSS",
+      "step_id": "SL213:SL-LOSS:loss",
+      "step_text_hash": "b27216b392f57ca4f61bdb36e2259e715cd05b6506bb6b228baf25b0d624a04f",
+      "conditions": [
+        "A_n 为前 n 次皆正；A₀=Ω；自然滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "SL213:relation:K-499F6E53CF->SL-LOSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "A_n 递减，交的概率为 0。出现首个反面后 M_n 恒零，故趋零 a.s.，但 ‖M_n−0‖₁=1。任意阈值 K，取 2^n>K，则 E[|M_n|1_{|M_n|>K}]=1，故非 UI。旧 SM-DOUBLING 记录另一模型，始于 0 且首个正面后收益稳定为 1，用来反驳缺附加条件的期望交换；此模型始于 1，首个反面后资本归零。"
+    },
+    {
+      "relation_id": "mg:80ab633f-1d96-5dd5-9af2-119043345a56",
+      "source_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "target_id": "mg:016efe46-0c9e-5935-8b2d-6c2f69bf9c29",
+      "strict_eligible": true,
+      "target_statement_hash": "e7079bfdb5d1ebb0a2b512f20c1235bc4357f6b8400b4ff52f7a3ba4994f035e",
+      "source_version_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d@c714f52f2fd1199029842975f75b5c6d483ef8c0050fa6b2d059a348c983d3aa",
+      "route_id": "SL213:SL-LOSS",
+      "step_id": "SL213:SL-LOSS:loss",
+      "step_text_hash": "b27216b392f57ca4f61bdb36e2259e715cd05b6506bb6b228baf25b0d624a04f",
+      "conditions": [
+        "A_n 为前 n 次皆正；A₀=Ω；自然滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16l:durrett",
+        "mu:driver"
+      ],
+      "review_id": "SL213:relation:PL-UI->SL-LOSS",
+      "verification_level": "written_use_checked",
+      "actual_use": "A_n 递减，交的概率为 0。出现首个反面后 M_n 恒零，故趋零 a.s.，但 ‖M_n−0‖₁=1。任意阈值 K，取 2^n>K，则 E[|M_n|1_{|M_n|>K}]=1，故非 UI。旧 SM-DOUBLING 记录另一模型，始于 0 且首个正面后收益稳定为 1，用来反驳缺附加条件的期望交换；此模型始于 1，首个反面后资本归零。"
+    },
+    {
+      "relation_id": "mg:c44919d2-b268-5412-85fa-7d85e9c489b7",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "strict_eligible": true,
+      "target_statement_hash": "62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "SL213:SL-CEUI",
+      "step_id": "SL213:SL-CEUI:tails",
+      "step_text_hash": "bf1c1306228b353702f115b9c690ce8453a3d840f870817a60c2bdc103cbb06b",
+      "conditions": [
+        "共同概率空间；实或复；不要求 σ 代数递增"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-COMPLEXCE->SL-CEUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用 SM-OST-EXT 里条件期望族的尾估计并单列通用引理。对任意子 σ 代数 𝓖 令 Z_𝓖=E[Z|𝓖]，有 |Z_𝓖|≤E[|Z||𝓖]。实值由保序或 ±Z 给出。复值可取 𝓖 可测且模≤1 的相位因子 α=overline(Z_𝓖)/|Z_𝓖|（零点取 0），由有界因子提出和实部保序得 |Z_𝓖|=E[Re(αZ)|𝓖]≤E[|Z||𝓖]。"
+    },
+    {
+      "relation_id": "mg:47bf0d8b-9e2d-5737-9243-722b5ad244a2",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "strict_eligible": true,
+      "target_statement_hash": "62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "SL213:SL-CEUI",
+      "step_id": "SL213:SL-CEUI:tails",
+      "step_text_hash": "bf1c1306228b353702f115b9c690ce8453a3d840f870817a60c2bdc103cbb06b",
+      "conditions": [
+        "共同概率空间；实或复；不要求 σ 代数递增"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:PR-CEPROPS->SL-CEUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用 SM-OST-EXT 里条件期望族的尾估计并单列通用引理。对任意子 σ 代数 𝓖 令 Z_𝓖=E[Z|𝓖]，有 |Z_𝓖|≤E[|Z||𝓖]。实值由保序或 ±Z 给出。复值可取 𝓖 可测且模≤1 的相位因子 α=overline(Z_𝓖)/|Z_𝓖|（零点取 0），由有界因子提出和实部保序得 |Z_𝓖|=E[Re(αZ)|𝓖]≤E[|Z||𝓖]。"
+    },
+    {
+      "relation_id": "mg:95503c6c-b081-5849-882f-2ffec272148c",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "strict_eligible": true,
+      "target_statement_hash": "62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-CEUI",
+      "step_id": "SL213:SL-CEUI:tails",
+      "step_text_hash": "bf1c1306228b353702f115b9c690ce8453a3d840f870817a60c2bdc103cbb06b",
+      "conditions": [
+        "共同概率空间；实或复；不要求 σ 代数递增"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-CEUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用 SM-OST-EXT 里条件期望族的尾估计并单列通用引理。对任意子 σ 代数 𝓖 令 Z_𝓖=E[Z|𝓖]，有 |Z_𝓖|≤E[|Z||𝓖]。实值由保序或 ±Z 给出。复值可取 𝓖 可测且模≤1 的相位因子 α=overline(Z_𝓖)/|Z_𝓖|（零点取 0），由有界因子提出和实部保序得 |Z_𝓖|=E[Re(αZ)|𝓖]≤E[|Z||𝓖]。"
+    },
+    {
+      "relation_id": "mg:c5fc4bf3-fe5b-50d0-b114-48657919b2e8",
+      "source_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "target_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "strict_eligible": true,
+      "target_statement_hash": "62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "source_version_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a@a80f844a2419b010865d2b9a9dd8cf95f38bd20140543183a497122a48805a63",
+      "route_id": "SL213:SL-CEUI",
+      "step_id": "SL213:SL-CEUI:uniform",
+      "step_text_hash": "f5d8200cf1bfeaef368182447082d09868737a2d707d1b9d056180315f53d4fb",
+      "conditions": [
+        "共同概率空间；实或复；不要求 σ 代数递增"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mu:driver"
+      ],
+      "review_id": "SL213:relation:MU-ABS->SL-CEUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 A_𝓖={|Z_𝓖|>K}∈𝓖。积分刻画给 E[|Z_𝓖|1_{A_𝓖}]≤E[|Z|1_{A_𝓖}]，且 P(A_𝓖)≤‖Z‖₁/K。单个积分绝对连续性使右端随 K→∞ 一致趋零。统一尾控制在任意子 σ 代数族上成立，不需递增。"
+    },
+    {
+      "relation_id": "mg:33b2e143-e830-5e80-a26d-4f8ed92e63e6",
+      "source_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093@de716d07c4b7e90b4617ee7fcec3add24141fe5e782cb334a35accdc463e466a",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:limits",
+      "step_text_hash": "c590acd6b480a772de95da74539fc81521e04d1c5b904a39e8e99c042d0d3419",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mu:driver"
+      ],
+      "review_id": "SL213:relation:MU-UI->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:534f7b1a-37b4-5ca1-9696-32907f9e9328",
+      "source_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d@cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:limits",
+      "step_text_hash": "c590acd6b480a772de95da74539fc81521e04d1c5b904a39e8e99c042d0d3419",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-AS->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:3b4ada41-40f0-568e-bf95-07192bb197b5",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:limits",
+      "step_text_hash": "c590acd6b480a772de95da74539fc81521e04d1c5b904a39e8e99c042d0d3419",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-COMPLEXCE->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:0ef31752-ae00-5b52-a21d-e1baa14221ad",
+      "source_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9@3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:limits",
+      "step_text_hash": "c590acd6b480a772de95da74539fc81521e04d1c5b904a39e8e99c042d0d3419",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16l:durrett",
+        "analysis201:measure",
+        "mu:driver"
+      ],
+      "review_id": "SL213:relation:PL-VITALI->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:21d4dc08-1cc4-5298-92bb-c7ee5b57706a",
+      "source_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f@26b1d6cabe96dd8cf6b90580dd2b27f55db04f2b87c7e8082ed775d805a26f36",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:limits",
+      "step_text_hash": "c590acd6b480a772de95da74539fc81521e04d1c5b904a39e8e99c042d0d3419",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "SL213:relation:K-D201C84C07->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "UI 给 L¹ 一致有界。对实鞅用上穿收敛定理得到 a.s. 极限；复鞅的实、虚部保持鞅且各自尾≤原模长尾，分别收敛。概率空间上 a.s. 蕴含依概率，由概率 Vitali 得两分量 L¹ 收敛，三角界给复值 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:c92b98a8-f95b-560b-865e-998ae43b4a45",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:identify",
+      "step_text_hash": "9172f4c9f317087b855fa01e2bbb34a5355e1cff872ec01c5ec5779735ddc599",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-DIFFERENCE->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n 及任意 A∈𝓕_n。对 m≥n，迭代条件期望给 E[M_m1_A]=E[M_n1_A]。两侧取 m→∞，左侧误差≤‖M_m−M_∞‖₁。因此由条件期望唯一性（复值分量分别核对），M_n=E[M_∞|𝓕_n]。反向若 Z∈L¹ 且 M_n=E[Z|𝓕_n]，塔性质给鞅，条件期望族 UI 引理给一致可积；由此也得到 a.s. 和 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:d92e986a-2f83-5ac9-ad7f-43de4a86e26e",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:identify",
+      "step_text_hash": "9172f4c9f317087b855fa01e2bbb34a5355e1cff872ec01c5ec5779735ddc599",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n 及任意 A∈𝓕_n。对 m≥n，迭代条件期望给 E[M_m1_A]=E[M_n1_A]。两侧取 m→∞，左侧误差≤‖M_m−M_∞‖₁。因此由条件期望唯一性（复值分量分别核对），M_n=E[M_∞|𝓕_n]。反向若 Z∈L¹ 且 M_n=E[Z|𝓕_n]，塔性质给鞅，条件期望族 UI 引理给一致可积；由此也得到 a.s. 和 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:6342f116-0c3f-57cc-a238-42fe65c9f2b0",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:identify",
+      "step_text_hash": "9172f4c9f317087b855fa01e2bbb34a5355e1cff872ec01c5ec5779735ddc599",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-TOWER->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n 及任意 A∈𝓕_n。对 m≥n，迭代条件期望给 E[M_m1_A]=E[M_n1_A]。两侧取 m→∞，左侧误差≤‖M_m−M_∞‖₁。因此由条件期望唯一性（复值分量分别核对），M_n=E[M_∞|𝓕_n]。反向若 Z∈L¹ 且 M_n=E[Z|𝓕_n]，塔性质给鞅，条件期望族 UI 引理给一致可积；由此也得到 a.s. 和 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:d3d51349-4d8c-56fc-a279-d286494b5112",
+      "source_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "target_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "strict_eligible": true,
+      "target_statement_hash": "c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "source_version_id": "mg:139346c0-e26f-5153-8274-19961a19d52f@62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "route_id": "SL213:SL-CLOSE",
+      "step_id": "SL213:SL-CLOSE:identify",
+      "step_text_hash": "9172f4c9f317087b855fa01e2bbb34a5355e1cff872ec01c5ec5779735ddc599",
+      "conditions": [
+        "离散时间；同一概率空间及递增滤过"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CEUI->SL-CLOSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n 及任意 A∈𝓕_n。对 m≥n，迭代条件期望给 E[M_m1_A]=E[M_n1_A]。两侧取 m→∞，左侧误差≤‖M_m−M_∞‖₁。因此由条件期望唯一性（复值分量分别核对），M_n=E[M_∞|𝓕_n]。反向若 Z∈L¹ 且 M_n=E[Z|𝓕_n]，塔性质给鞅，条件期望族 UI 引理给一致可积；由此也得到 a.s. 和 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:30758911-f5e7-5548-adef-938a156a3c7d",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:1569fc5d-2c70-5280-8005-ff8a3cadc3a3",
+      "strict_eligible": true,
+      "target_statement_hash": "f82d14b7b7668bf7c4541f2db5881966abfca80e104edde608ede62bb35eaf15",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "SL213:SL-FINF",
+      "step_id": "SL213:SL-FINF:identify",
+      "step_text_hash": "d7ad5b3748a4440407fbe991143c28dc04789e80febc0039ae077dcddcafc3c6",
+      "conditions": [
+        "终极 σ 代数可严格小于环境 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-TOWER->SL-FINF",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Z∈L¹，条件期望过程由塔性质为鞅，按闭合定理有 a.s./L¹ 极限 Y，取 𝓕_∞ 可测版本。对每个 A∈⋃_n𝓕_n，m 足够大时 E[M_m1_A]=E[Z1_A]，令 m→∞ 得 E[Y1_A]=E[Z1_A]。递增 σ 代数的并是代数；两有限有符号（复值分实虚部）测度相等的集合组成 λ 系统，因全集积分相等且可数不交和成立。由 π–λ 定理等式推广到 𝓕_∞，再用唯一性得 Y=E[Z|𝓕_∞]。"
+    },
+    {
+      "relation_id": "mg:40c61e24-ec75-512f-b8f9-4c9c3e1b1a6a",
+      "source_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "target_id": "mg:1569fc5d-2c70-5280-8005-ff8a3cadc3a3",
+      "strict_eligible": true,
+      "target_statement_hash": "f82d14b7b7668bf7c4541f2db5881966abfca80e104edde608ede62bb35eaf15",
+      "source_version_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90@c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "route_id": "SL213:SL-FINF",
+      "step_id": "SL213:SL-FINF:identify",
+      "step_text_hash": "d7ad5b3748a4440407fbe991143c28dc04789e80febc0039ae077dcddcafc3c6",
+      "conditions": [
+        "终极 σ 代数可严格小于环境 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CLOSE->SL-FINF",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Z∈L¹，条件期望过程由塔性质为鞅，按闭合定理有 a.s./L¹ 极限 Y，取 𝓕_∞ 可测版本。对每个 A∈⋃_n𝓕_n，m 足够大时 E[M_m1_A]=E[Z1_A]，令 m→∞ 得 E[Y1_A]=E[Z1_A]。递增 σ 代数的并是代数；两有限有符号（复值分实虚部）测度相等的集合组成 λ 系统，因全集积分相等且可数不交和成立。由 π–λ 定理等式推广到 𝓕_∞，再用唯一性得 Y=E[Z|𝓕_∞]。"
+    },
+    {
+      "relation_id": "mg:debdf959-261d-51f2-952e-06a5ec89dcbb",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:1569fc5d-2c70-5280-8005-ff8a3cadc3a3",
+      "strict_eligible": true,
+      "target_statement_hash": "f82d14b7b7668bf7c4541f2db5881966abfca80e104edde608ede62bb35eaf15",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-FINF",
+      "step_id": "SL213:SL-FINF:identify",
+      "step_text_hash": "d7ad5b3748a4440407fbe991143c28dc04789e80febc0039ae077dcddcafc3c6",
+      "conditions": [
+        "终极 σ 代数可严格小于环境 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-FINF",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Z∈L¹，条件期望过程由塔性质为鞅，按闭合定理有 a.s./L¹ 极限 Y，取 𝓕_∞ 可测版本。对每个 A∈⋃_n𝓕_n，m 足够大时 E[M_m1_A]=E[Z1_A]，令 m→∞ 得 E[Y1_A]=E[Z1_A]。递增 σ 代数的并是代数；两有限有符号（复值分实虚部）测度相等的集合组成 λ 系统，因全集积分相等且可数不交和成立。由 π–λ 定理等式推广到 𝓕_∞，再用唯一性得 Y=E[Z|𝓕_∞]。"
+    },
+    {
+      "relation_id": "mg:c09f68ec-22be-5271-a14a-d1755f31f994",
+      "source_id": "mg:acd10295-d00a-5d14-aefe-cdcd76a600e0",
+      "target_id": "mg:1569fc5d-2c70-5280-8005-ff8a3cadc3a3",
+      "strict_eligible": true,
+      "target_statement_hash": "f82d14b7b7668bf7c4541f2db5881966abfca80e104edde608ede62bb35eaf15",
+      "source_version_id": "mg:acd10295-d00a-5d14-aefe-cdcd76a600e0@808728293265e3b10c89fe3c3d20310fbe17d16c3c0db02b5bd67a883389efb9",
+      "route_id": "SL213:SL-FINF",
+      "step_id": "SL213:SL-FINF:identify",
+      "step_text_hash": "d7ad5b3748a4440407fbe991143c28dc04789e80febc0039ae077dcddcafc3c6",
+      "conditions": [
+        "终极 σ 代数可严格小于环境 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-PI->SL-FINF",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Z∈L¹，条件期望过程由塔性质为鞅，按闭合定理有 a.s./L¹ 极限 Y，取 𝓕_∞ 可测版本。对每个 A∈⋃_n𝓕_n，m 足够大时 E[M_m1_A]=E[Z1_A]，令 m→∞ 得 E[Y1_A]=E[Z1_A]。递增 σ 代数的并是代数；两有限有符号（复值分实虚部）测度相等的集合组成 λ 系统，因全集积分相等且可数不交和成立。由 π–λ 定理等式推广到 𝓕_∞，再用唯一性得 Y=E[Z|𝓕_∞]。"
+    },
+    {
+      "relation_id": "mg:97a95a7b-a5ca-5380-8df0-b7672d1dc6b3",
+      "source_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "target_id": "mg:511a6969-cb40-57d9-9a23-f9b6eea659ff",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dd5398bddb10a8f08e9083d5291188bf1bf8a930e0b494f787b0acc8990e1d",
+      "source_version_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826@0d8ebeeab6229f6ec020af27d9f3a5ef8b62cc06090753bee9fc7d0251e45622",
+      "route_id": "SL213:SL-DRIFT",
+      "step_id": "SL213:SL-DRIFT:bound",
+      "step_text_hash": "83614e3c6998ca2737610f1326d8db50d3d4352881fb52dd8e555ff394c71452",
+      "conditions": [
+        "A₀=0；A 递增；L¹ 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:doob"
+      ],
+      "review_id": "SL213:relation:SM-DECOMPOSE->SL-DRIFT",
+      "verification_level": "written_use_checked",
+      "actual_use": "用离散 Doob 分解 X=M+A，A₀=0，M₀=X₀，故 E A_n=E X_n−E X₀。设 C=sup E|X_n|<∞，则 0≤E A_n≤C−E X₀。A_n a.s. 递增，由单调收敛得到 A_∞ 有限可积且 E|A_∞−A_n|=E A_∞−E A_n→0。"
+    },
+    {
+      "relation_id": "mg:423e06b3-0a68-5ec0-8dc8-adc4a39eb1c5",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:511a6969-cb40-57d9-9a23-f9b6eea659ff",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dd5398bddb10a8f08e9083d5291188bf1bf8a930e0b494f787b0acc8990e1d",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "SL213:SL-DRIFT",
+      "step_id": "SL213:SL-DRIFT:bound",
+      "step_text_hash": "83614e3c6998ca2737610f1326d8db50d3d4352881fb52dd8e555ff394c71452",
+      "conditions": [
+        "A₀=0；A 递增；L¹ 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-DIFFERENCE->SL-DRIFT",
+      "verification_level": "written_use_checked",
+      "actual_use": "用离散 Doob 分解 X=M+A，A₀=0，M₀=X₀，故 E A_n=E X_n−E X₀。设 C=sup E|X_n|<∞，则 0≤E A_n≤C−E X₀。A_n a.s. 递增，由单调收敛得到 A_∞ 有限可积且 E|A_∞−A_n|=E A_∞−E A_n→0。"
+    },
+    {
+      "relation_id": "mg:aad1459f-e178-577f-a765-a7bd219dcd49",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:511a6969-cb40-57d9-9a23-f9b6eea659ff",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dd5398bddb10a8f08e9083d5291188bf1bf8a930e0b494f787b0acc8990e1d",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "SL213:SL-DRIFT",
+      "step_id": "SL213:SL-DRIFT:bound",
+      "step_text_hash": "83614e3c6998ca2737610f1326d8db50d3d4352881fb52dd8e555ff394c71452",
+      "conditions": [
+        "A₀=0；A 递增；L¹ 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "SL213:relation:K-5E30687070->SL-DRIFT",
+      "verification_level": "written_use_checked",
+      "actual_use": "用离散 Doob 分解 X=M+A，A₀=0，M₀=X₀，故 E A_n=E X_n−E X₀。设 C=sup E|X_n|<∞，则 0≤E A_n≤C−E X₀。A_n a.s. 递增，由单调收敛得到 A_∞ 有限可积且 E|A_∞−A_n|=E A_∞−E A_n→0。"
+    },
+    {
+      "relation_id": "mg:067dd4fe-7c69-56a7-83d0-81480bff21c5",
+      "source_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "target_id": "mg:511a6969-cb40-57d9-9a23-f9b6eea659ff",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dd5398bddb10a8f08e9083d5291188bf1bf8a930e0b494f787b0acc8990e1d",
+      "source_version_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d@cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "route_id": "SL213:SL-DRIFT",
+      "step_id": "SL213:SL-DRIFT:martingale",
+      "step_text_hash": "96e5b34ce49735a483757899f413b73e91a1b5f64b758f5f78a5695f1e4c776a",
+      "conditions": [
+        "A₀=0；A 递增；L¹ 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-AS->SL-DRIFT",
+      "verification_level": "written_use_checked",
+      "actual_use": "E|M_n|≤E|X_n|+E A_n，故 M 是 L¹ 有界鞅，由上穿收敛定理 a.s. 收敛。于是 X 也 a.s. 收敛。A 的 L¹ 收敛不能推出 M 的 L¹ 收敛；SL-LOSS 已有 A=0 但 X=M 不 L¹ 收敛。缺少期望界时，即使 A_n 单调也可趋于 ∞，如 X_n=A_n=n。"
+    },
+    {
+      "relation_id": "mg:cf403e2b-4506-5063-be2b-b615e5cc552b",
+      "source_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:69ce89d8-6ed3-5fe0-bb99-e0692c54ca90@c5881d0f210d0bce1a60bfe69dd3893f54b42cccb8fd3616bb42ffe323d0236e",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:sigma",
+      "step_text_hash": "46f51903bba9079fe86d27cfd5757fbe60e2b5398e04a45d4ba83d4e77b9c906",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CLOSE->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 M 为 UI 鞅，由闭合表示 M_k=E[M_∞|𝓕_k]。令 σ=n∧τ。对每个 A∈𝓕_σ，A∩{σ=k}∈𝓕_k（由停时 σ 代数定义作差），故 E[1_A M_σ]=Σ_{k=0}^n E[1_{A∩{σ=k}}M_k]=E[1_A M_∞]。M_σ 可测且可积（有限和），由唯一性得 M_σ=E[M_∞|𝓕_σ]。条件期望族引理给停止族 UI。"
+    },
+    {
+      "relation_id": "mg:96ce3b09-a08d-5d91-b393-b719678ccafd",
+      "source_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156@b9e8fd948d7a81e919d014a986dd7de60e4a9063f8fe8be50dc8ef27648904da",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:sigma",
+      "step_text_hash": "46f51903bba9079fe86d27cfd5757fbe60e2b5398e04a45d4ba83d4e77b9c906",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ost"
+      ],
+      "review_id": "SL213:relation:SM-STOPFIELD->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 M 为 UI 鞅，由闭合表示 M_k=E[M_∞|𝓕_k]。令 σ=n∧τ。对每个 A∈𝓕_σ，A∩{σ=k}∈𝓕_k（由停时 σ 代数定义作差），故 E[1_A M_σ]=Σ_{k=0}^n E[1_{A∩{σ=k}}M_k]=E[1_A M_∞]。M_σ 可测且可积（有限和），由唯一性得 M_σ=E[M_∞|𝓕_σ]。条件期望族引理给停止族 UI。"
+    },
+    {
+      "relation_id": "mg:dd28a56d-d4bc-50b2-8390-798a77f3fede",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:sigma",
+      "step_text_hash": "46f51903bba9079fe86d27cfd5757fbe60e2b5398e04a45d4ba83d4e77b9c906",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 M 为 UI 鞅，由闭合表示 M_k=E[M_∞|𝓕_k]。令 σ=n∧τ。对每个 A∈𝓕_σ，A∩{σ=k}∈𝓕_k（由停时 σ 代数定义作差），故 E[1_A M_σ]=Σ_{k=0}^n E[1_{A∩{σ=k}}M_k]=E[1_A M_∞]。M_σ 可测且可积（有限和），由唯一性得 M_σ=E[M_∞|𝓕_σ]。条件期望族引理给停止族 UI。"
+    },
+    {
+      "relation_id": "mg:d0d4cec0-6925-5fc4-9780-cf6a77e01331",
+      "source_id": "mg:139346c0-e26f-5153-8274-19961a19d52f",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:139346c0-e26f-5153-8274-19961a19d52f@62742b56ae217d95d7d579a148c75584106be6ffb8fe62eca1f5a5d8e3b8dee7",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:sigma",
+      "step_text_hash": "46f51903bba9079fe86d27cfd5757fbe60e2b5398e04a45d4ba83d4e77b9c906",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-CEUI->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 M 为 UI 鞅，由闭合表示 M_k=E[M_∞|𝓕_k]。令 σ=n∧τ。对每个 A∈𝓕_σ，A∩{σ=k}∈𝓕_k（由停时 σ 代数定义作差），故 E[1_A M_σ]=Σ_{k=0}^n E[1_{A∩{σ=k}}M_k]=E[1_A M_∞]。M_σ 可测且可积（有限和），由唯一性得 M_σ=E[M_∞|𝓕_σ]。条件期望族引理给停止族 UI。"
+    },
+    {
+      "relation_id": "mg:49357cc6-0697-59c5-a560-b75db3c64f6c",
+      "source_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7@90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:limit",
+      "step_text_hash": "2ed1035c53628da3877cceb478ce1f952dc5b2703d11ea71c640006f83958702",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ui"
+      ],
+      "review_id": "SL213:relation:SM-OST-EXT->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 τ a.s. 有限，逐路径 n≥τ 后 M_{n∧τ}=M_τ。无界停时的 UI 路线调用有界可选停止得到每个期望等于 E M₀；概率 Vitali 把停止列的依概率收敛和 UI 变为 L¹，故 E M_τ=E M₀。对复值分实虚部。仅假设停止族 UI 也足以用该路线，即便原族未假设 UI。加倍下注说明仅 a.s. 有限，甚至 Eτ<∞，仍可能交换失败。"
+    },
+    {
+      "relation_id": "mg:e78a2755-62bf-54ba-bf71-edbd637b3009",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:6f50a4df-266c-5beb-8d9d-ff711169968b",
+      "strict_eligible": true,
+      "target_statement_hash": "d7e1112550abbff563242af81e09efe8b209176068ff18c0fccd3735af830608",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "SL213:SL-STOPUI",
+      "step_id": "SL213:SL-STOPUI:limit",
+      "step_text_hash": "2ed1035c53628da3877cceb478ce1f952dc5b2703d11ea71c640006f83958702",
+      "conditions": [
+        "实或复鞅；τ 为停时；截断界 n 可变"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:durrett",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-COMPLEXCE->SL-STOPUI",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 τ a.s. 有限，逐路径 n≥τ 后 M_{n∧τ}=M_τ。无界停时的 UI 路线调用有界可选停止得到每个期望等于 E M₀；概率 Vitali 把停止列的依概率收敛和 UI 变为 L¹，故 E M_τ=E M₀。对复值分实虚部。仅假设停止族 UI 也足以用该路线，即便原族未假设 UI。加倍下注说明仅 a.s. 有限，甚至 Eτ<∞，仍可能交换失败。"
+    },
+    {
+      "relation_id": "mg:5e39357a-4849-5f8f-9b9e-8a3c368b1275",
+      "source_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:fd6a8426-20ec-5465-a659-b8421fcfff2d@cde27b8ffa2e5861c9f4b16d7c2b701c166716afd9d1fa8656780a8b6657c2e7",
+      "route_id": "SL213:SM-AS-LIMIT",
+      "step_id": "SL213:SM-AS-LIMIT:alternative",
+      "step_text_hash": "a4df88a029cafe8a4af36fa7af1872852272a20c269ca4354026cc84237720b9",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2",
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-AS->SM-AS-LIMIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Cauchy–Schwarz，L² 统一界给 L¹ 统一界，故本轮的 L¹ 上穿收敛定理给原列 a.s. 极限。旧均方收敛定理另给 L² 极限，也推出依概率收敛。概率空间上的 a.s. 收敛亦推出依概率；概率极限 a.s. 唯一，因为两极限之差超过 ε 的概率由两项 ε/2 的偏差概率控制。故两极限相同，适用于实与复鞅。"
+    },
+    {
+      "relation_id": "mg:4fb9d4ea-821c-5962-a80d-8ea314c06415",
+      "source_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02@2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "route_id": "SL213:SM-AS-LIMIT",
+      "step_id": "SL213:SM-AS-LIMIT:alternative",
+      "step_text_hash": "a4df88a029cafe8a4af36fa7af1872852272a20c269ca4354026cc84237720b9",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2",
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SM-L2-LIMIT->SM-AS-LIMIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Cauchy–Schwarz，L² 统一界给 L¹ 统一界，故本轮的 L¹ 上穿收敛定理给原列 a.s. 极限。旧均方收敛定理另给 L² 极限，也推出依概率收敛。概率空间上的 a.s. 收敛亦推出依概率；概率极限 a.s. 唯一，因为两极限之差超过 ε 的概率由两项 ε/2 的偏差概率控制。故两极限相同，适用于实与复鞅。"
+    },
+    {
+      "relation_id": "mg:3879618b-46d7-5038-81af-149887e5f656",
+      "source_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f@3291b6bb2a82caeaf1682a39c0e17e5e50d8212bb5e9e04bfe8161c718e210e9",
+      "route_id": "SL213:SM-AS-LIMIT",
+      "step_id": "SL213:SM-AS-LIMIT:alternative",
+      "step_text_hash": "a4df88a029cafe8a4af36fa7af1872852272a20c269ca4354026cc84237720b9",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2",
+        "sl:durrett",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "SL213:relation:K-3DAB76B37F->SM-AS-LIMIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Cauchy–Schwarz，L² 统一界给 L¹ 统一界，故本轮的 L¹ 上穿收敛定理给原列 a.s. 极限。旧均方收敛定理另给 L² 极限，也推出依概率收敛。概率空间上的 a.s. 收敛亦推出依概率；概率极限 a.s. 唯一，因为两极限之差超过 ε 的概率由两项 ε/2 的偏差概率控制。故两极限相同，适用于实与复鞅。"
+    },
+    {
+      "relation_id": "mg:444233af-7831-5aa0-ad4a-74e0c99d7ee3",
+      "source_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f@26b1d6cabe96dd8cf6b90580dd2b27f55db04f2b87c7e8082ed775d805a26f36",
+      "route_id": "SL213:SM-AS-LIMIT",
+      "step_id": "SL213:SM-AS-LIMIT:alternative",
+      "step_text_hash": "a4df88a029cafe8a4af36fa7af1872852272a20c269ca4354026cc84237720b9",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2",
+        "sl:durrett",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "SL213:relation:K-D201C84C07->SM-AS-LIMIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Cauchy–Schwarz，L² 统一界给 L¹ 统一界，故本轮的 L¹ 上穿收敛定理给原列 a.s. 极限。旧均方收敛定理另给 L² 极限，也推出依概率收敛。概率空间上的 a.s. 收敛亦推出依概率；概率极限 a.s. 唯一，因为两极限之差超过 ε 的概率由两项 ε/2 的偏差概率控制。故两极限相同，适用于实与复鞅。"
+    },
+    {
+      "relation_id": "mg:3900c7e0-eb46-57dc-83ad-4e8d24c164ed",
+      "source_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "target_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "strict_eligible": true,
+      "target_statement_hash": "04fbe3ef9419b016c07055c10cf82885f36326374346c0ff904e8181189e25e7",
+      "source_version_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112@1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "route_id": "SL213:SL-MARKOV",
+      "step_id": "SL213:SL-MARKOV:law",
+      "step_text_hash": "ba2b7745854b2ee2dbf4dc342b52f9d7356033d7387ce269d7ad3d3dbb802bca",
+      "conditions": [
+        "非空有限 S；相对于自然滤过；P 的每行是概率"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-PROCESS->SL-MARKOV",
+      "verification_level": "written_use_checked",
+      "actual_use": "S 为非空有限集。自然滤过 𝓕_n=σ(X₀,…,X_n)。齐次 Markov 性质写作 P(X_{n+1}=j|𝓕_n)=P(X_n,j) a.s.，矩阵 P 为模型指定的随机矩阵。在能以正概率到达的状态 i，条件概率保非负且对 j 求和为 1；从未可达的状态不能从样本条件概率确定其行，模型仍指定一行非负和 1 的概率。分布 μ_n(i)=P(X_n=i) 用行向量。可用独立均匀数，按 X_n 所在行的累积概率分割 [0,1] 选择下一状态，实现给定初始律与随机矩阵。"
+    },
+    {
+      "relation_id": "mg:001da7f6-77e9-59be-bf26-e61bf384c6fd",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "strict_eligible": true,
+      "target_statement_hash": "04fbe3ef9419b016c07055c10cf82885f36326374346c0ff904e8181189e25e7",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "SL213:SL-MARKOV",
+      "step_id": "SL213:SL-MARKOV:law",
+      "step_text_hash": "ba2b7745854b2ee2dbf4dc342b52f9d7356033d7387ce269d7ad3d3dbb802bca",
+      "conditions": [
+        "非空有限 S；相对于自然滤过；P 的每行是概率"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "SL213:relation:PR-CEEXISTS->SL-MARKOV",
+      "verification_level": "written_use_checked",
+      "actual_use": "S 为非空有限集。自然滤过 𝓕_n=σ(X₀,…,X_n)。齐次 Markov 性质写作 P(X_{n+1}=j|𝓕_n)=P(X_n,j) a.s.，矩阵 P 为模型指定的随机矩阵。在能以正概率到达的状态 i，条件概率保非负且对 j 求和为 1；从未可达的状态不能从样本条件概率确定其行，模型仍指定一行非负和 1 的概率。分布 μ_n(i)=P(X_n=i) 用行向量。可用独立均匀数，按 X_n 所在行的累积概率分割 [0,1] 选择下一状态，实现给定初始律与随机矩阵。"
+    },
+    {
+      "relation_id": "mg:b5ca411e-6369-510f-a156-51c1deeccdd4",
+      "source_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "target_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc",
+      "strict_eligible": true,
+      "target_statement_hash": "c6eac9bd1bb7968aabf0aa21bbf60c7d750e977f04d05b727567fddcf780c5b9",
+      "source_version_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca@04fbe3ef9419b016c07055c10cf82885f36326374346c0ff904e8181189e25e7",
+      "route_id": "SL213:SL-CK",
+      "step_id": "SL213:SL-CK:iterate",
+      "step_text_hash": "1ce4b04f44b928b412994a28683c1c0bb243746b183756371510a2010968f39e",
+      "conditions": [
+        "有限状态；齐次；P⁰=I"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-MARKOV->SL-CK",
+      "verification_level": "written_use_checked",
+      "actual_use": "从 E[g(X_{n+1})|𝓕_n]=Σ_jP(X_n,j)g(j) 出发，塔性质归纳给 E[g(X_{n+k})|𝓕_n]=(P^kg)(X_n)，P⁰=I。取 g=1_{j} 即 k 步概率。对给定初态 i 按中间状态 ℓ 分解，得 p_{m+n}(i,j)=Σ_ℓ p_m(i,ℓ)p_n(ℓ,j)，即 Chapman–Kolmogorov；矩阵乘法等价于该求和。取全期望得 μ_n=μ₀P^n。"
+    },
+    {
+      "relation_id": "mg:bfdc9578-aaf8-5b90-a6a1-ea4838053c36",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc",
+      "strict_eligible": true,
+      "target_statement_hash": "c6eac9bd1bb7968aabf0aa21bbf60c7d750e977f04d05b727567fddcf780c5b9",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "SL213:SL-CK",
+      "step_id": "SL213:SL-CK:iterate",
+      "step_text_hash": "1ce4b04f44b928b412994a28683c1c0bb243746b183756371510a2010968f39e",
+      "conditions": [
+        "有限状态；齐次；P⁰=I"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-TOWER->SL-CK",
+      "verification_level": "written_use_checked",
+      "actual_use": "从 E[g(X_{n+1})|𝓕_n]=Σ_jP(X_n,j)g(j) 出发，塔性质归纳给 E[g(X_{n+k})|𝓕_n]=(P^kg)(X_n)，P⁰=I。取 g=1_{j} 即 k 步概率。对给定初态 i 按中间状态 ℓ 分解，得 p_{m+n}(i,j)=Σ_ℓ p_m(i,ℓ)p_n(ℓ,j)，即 Chapman–Kolmogorov；矩阵乘法等价于该求和。取全期望得 μ_n=μ₀P^n。"
+    },
+    {
+      "relation_id": "mg:ca8e99f0-6a39-50b4-ad5e-57e026b34d18",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547",
+      "strict_eligible": true,
+      "target_statement_hash": "7577e0f067f793508c63d318a474ec90c8627c6ac29c29e477fd53b3ce6f72a3",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "SL213:SL-HIT",
+      "step_id": "SL213:SL-HIT:event",
+      "step_text_hash": "b0b09854e88c8b714a6c126b24498ee8998a3c3cea7569ab344e4a94771a0986",
+      "conditions": [
+        "自然滤过；首次进入允许时刻 0；可取 ∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:ost"
+      ],
+      "review_id": "SL213:relation:SM-TIME->SL-HIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 τ_D=inf{n≥0:X_n∈D}。事件 {τ_D≤n}=⋃_{k=0}^n{X_k∈D}∈𝓕_n，故是停时；首个正回返时间把 k=0 排除，证明相同。离开内部 I 等于首次进入 S∖I。若集合不可达可以 τ=∞，即使有限链也不自动有有限确定上界。"
+    },
+    {
+      "relation_id": "mg:02bc321b-4a10-546a-8884-0b07b49be742",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547",
+      "strict_eligible": true,
+      "target_statement_hash": "7577e0f067f793508c63d318a474ec90c8627c6ac29c29e477fd53b3ce6f72a3",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "SL213:SL-HIT",
+      "step_id": "SL213:SL-HIT:event",
+      "step_text_hash": "b0b09854e88c8b714a6c126b24498ee8998a3c3cea7569ab344e4a94771a0986",
+      "conditions": [
+        "自然滤过；首次进入允许时刻 0；可取 ∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-ADAPTED->SL-HIT",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 τ_D=inf{n≥0:X_n∈D}。事件 {τ_D≤n}=⋃_{k=0}^n{X_k∈D}∈𝓕_n，故是停时；首个正回返时间把 k=0 排除，证明相同。离开内部 I 等于首次进入 S∖I。若集合不可达可以 τ=∞，即使有限链也不自动有有限确定上界。"
+    },
+    {
+      "relation_id": "mg:263752d6-db74-5477-b8c0-83477752dad4",
+      "source_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "target_id": "mg:7e712694-3f3f-5207-bc2e-0b6e64ad515e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9acfc63afdcaeda4bfc1a76d8e4625f354d102f9dcea2cdfd0aa3d34bdc01be",
+      "source_version_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca@04fbe3ef9419b016c07055c10cf82885f36326374346c0ff904e8181189e25e7",
+      "route_id": "SL213:SL-STRONG",
+      "step_id": "SL213:SL-STRONG:deterministic",
+      "step_text_hash": "749c1ac12426fd93a5e3b07f530a0d8b7321f1526610b8f2cb08b409c5f1e750",
+      "conditions": [
+        "τ 为自然滤过停时；有限状态；用柱集延伸至路径 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-MARKOV->SL-STRONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q_g(i) 为从状态 i 出发的模型对未来有限窗口 g(X₁,…,X_m) 的期望。先对窗口各坐标示性函数的积逐步用一步 Markov 性质和塔性质，得到 E[g(X_{n+1},…,X_{n+m})|𝓕_n]=q_g(X_n)。有限状态下线性组合给任意有界 g。"
+    },
+    {
+      "relation_id": "mg:353ef27b-508f-53e0-9d28-6628a1324066",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:7e712694-3f3f-5207-bc2e-0b6e64ad515e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9acfc63afdcaeda4bfc1a76d8e4625f354d102f9dcea2cdfd0aa3d34bdc01be",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "SL213:SL-STRONG",
+      "step_id": "SL213:SL-STRONG:deterministic",
+      "step_text_hash": "749c1ac12426fd93a5e3b07f530a0d8b7321f1526610b8f2cb08b409c5f1e750",
+      "conditions": [
+        "τ 为自然滤过停时；有限状态；用柱集延伸至路径 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:ce"
+      ],
+      "review_id": "SL213:relation:SM-TOWER->SL-STRONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q_g(i) 为从状态 i 出发的模型对未来有限窗口 g(X₁,…,X_m) 的期望。先对窗口各坐标示性函数的积逐步用一步 Markov 性质和塔性质，得到 E[g(X_{n+1},…,X_{n+m})|𝓕_n]=q_g(X_n)。有限状态下线性组合给任意有界 g。"
+    },
+    {
+      "relation_id": "mg:9c2fc8c3-05fb-524f-b18a-685cbef7b92a",
+      "source_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "target_id": "mg:7e712694-3f3f-5207-bc2e-0b6e64ad515e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9acfc63afdcaeda4bfc1a76d8e4625f354d102f9dcea2cdfd0aa3d34bdc01be",
+      "source_version_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156@b9e8fd948d7a81e919d014a986dd7de60e4a9063f8fe8be50dc8ef27648904da",
+      "route_id": "SL213:SL-STRONG",
+      "step_id": "SL213:SL-STRONG:slices",
+      "step_text_hash": "b501509be3054f6d0ab78be9f46f275c1335edad38b060c820cb5dc205bb5f22",
+      "conditions": [
+        "τ 为自然滤过停时；有限状态；用柱集延伸至路径 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:ost"
+      ],
+      "review_id": "SL213:relation:SM-STOPFIELD->SL-STRONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 A∈𝓕_τ，A∩{τ=n}∈𝓕_n。把确定时刻等式在此事件上积分，按 n 可数求和（g 有界），得 E[1_A1_{τ<∞}g(X_{τ+1},…,X_{τ+m})]=E[1_A1_{τ<∞}q_g(X_τ)]。右端在 τ=∞ 约定为零，且 𝓕_τ 可测。这就是 τ<∞ 上给定停时信息、从 X_τ 重启的条件律，不需除以零概率事件。对后续路径柱集先成立；对固定 A，比对两有限测度并用 π–λ 延伸到路径 σ 代数。在非自然滤过上使用时，需原一步性质相对该滤过成立。"
+    },
+    {
+      "relation_id": "mg:f7342bd1-8c55-5f49-9703-ac2d701f8aac",
+      "source_id": "mg:acd10295-d00a-5d14-aefe-cdcd76a600e0",
+      "target_id": "mg:7e712694-3f3f-5207-bc2e-0b6e64ad515e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9acfc63afdcaeda4bfc1a76d8e4625f354d102f9dcea2cdfd0aa3d34bdc01be",
+      "source_version_id": "mg:acd10295-d00a-5d14-aefe-cdcd76a600e0@808728293265e3b10c89fe3c3d20310fbe17d16c3c0db02b5bd67a883389efb9",
+      "route_id": "SL213:SL-STRONG",
+      "step_id": "SL213:SL-STRONG:slices",
+      "step_text_hash": "b501509be3054f6d0ab78be9f46f275c1335edad38b060c820cb5dc205bb5f22",
+      "conditions": [
+        "τ 为自然滤过停时；有限状态；用柱集延伸至路径 σ 代数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "sl:durrett"
+      ],
+      "review_id": "SL213:relation:SL-PI->SL-STRONG",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 A∈𝓕_τ，A∩{τ=n}∈𝓕_n。把确定时刻等式在此事件上积分，按 n 可数求和（g 有界），得 E[1_A1_{τ<∞}g(X_{τ+1},…,X_{τ+m})]=E[1_A1_{τ<∞}q_g(X_τ)]。右端在 τ=∞ 约定为零，且 𝓕_τ 可测。这就是 τ<∞ 上给定停时信息、从 X_τ 重启的条件律，不需除以零概率事件。对后续路径柱集先成立；对固定 A，比对两有限测度并用 π–λ 延伸到路径 σ 代数。在非自然滤过上使用时，需原一步性质相对该滤过成立。"
+    },
+    {
+      "relation_id": "mg:4ed9b505-3c8a-57a2-9d05-491073b62d8a",
+      "source_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca",
+      "target_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0a682f6b4b53a648d441b6e3fffa5cdcaa2e3f233c9695bf78d6576296442d",
+      "source_version_id": "mg:70c968c4-6e36-5bc3-b118-52b6142740ca@04fbe3ef9419b016c07055c10cf82885f36326374346c0ff904e8181189e25e7",
+      "route_id": "SL213:SL-HARMONIC",
+      "step_id": "SL213:SL-HARMONIC:stopped",
+      "step_text_hash": "3700999d85dab7797089b17e2f95d71053821488e5b578ecfb292dc03449282a",
+      "conditions": [
+        "有限状态；τ 为首次离开内部；外部边界值任意给定"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-MARKOV->SL-HARMONIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "在内部 I 假设 h=Ph，令 τ 首次离开 I，由命中时间结果是停时。有限 S 使 h 有界，Y_n=h(X_{n∧τ}) 可积且适应（按 τ=k≤n 与 τ>n 作有限分片）。在 {τ≤n} 两时刻 Y 相同，在 {τ>n} 有 Y_{n+1}=h(X_{n+1})，一步条件期望为 (Ph)(X_n)=h(X_n)。故 E[Y_{n+1}|𝓕_n]=Y_n，即鞅。Markov 性质提供条件分布；h=Ph 才使此变换成为鞅。"
+    },
+    {
+      "relation_id": "mg:4adc7beb-d9b2-5349-bcc8-4c7db1500b54",
+      "source_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547",
+      "target_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0a682f6b4b53a648d441b6e3fffa5cdcaa2e3f233c9695bf78d6576296442d",
+      "source_version_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547@7577e0f067f793508c63d318a474ec90c8627c6ac29c29e477fd53b3ce6f72a3",
+      "route_id": "SL213:SL-HARMONIC",
+      "step_id": "SL213:SL-HARMONIC:stopped",
+      "step_text_hash": "3700999d85dab7797089b17e2f95d71053821488e5b578ecfb292dc03449282a",
+      "conditions": [
+        "有限状态；τ 为首次离开内部；外部边界值任意给定"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-HIT->SL-HARMONIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "在内部 I 假设 h=Ph，令 τ 首次离开 I，由命中时间结果是停时。有限 S 使 h 有界，Y_n=h(X_{n∧τ}) 可积且适应（按 τ=k≤n 与 τ>n 作有限分片）。在 {τ≤n} 两时刻 Y 相同，在 {τ>n} 有 Y_{n+1}=h(X_{n+1})，一步条件期望为 (Ph)(X_n)=h(X_n)。故 E[Y_{n+1}|𝓕_n]=Y_n，即鞅。Markov 性质提供条件分布；h=Ph 才使此变换成为鞅。"
+    },
+    {
+      "relation_id": "mg:443901e2-e1e4-5ea5-b553-7081fcc4e902",
+      "source_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "target_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0a682f6b4b53a648d441b6e3fffa5cdcaa2e3f233c9695bf78d6576296442d",
+      "source_version_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e@f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "route_id": "SL213:SL-HARMONIC",
+      "step_id": "SL213:SL-HARMONIC:stopped",
+      "step_text_hash": "3700999d85dab7797089b17e2f95d71053821488e5b578ecfb292dc03449282a",
+      "conditions": [
+        "有限状态；τ 为首次离开内部；外部边界值任意给定"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-MART->SL-HARMONIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "在内部 I 假设 h=Ph，令 τ 首次离开 I，由命中时间结果是停时。有限 S 使 h 有界，Y_n=h(X_{n∧τ}) 可积且适应（按 τ=k≤n 与 τ>n 作有限分片）。在 {τ≤n} 两时刻 Y 相同，在 {τ>n} 有 Y_{n+1}=h(X_{n+1})，一步条件期望为 (Ph)(X_n)=h(X_n)。故 E[Y_{n+1}|𝓕_n]=Y_n，即鞅。Markov 性质提供条件分布；h=Ph 才使此变换成为鞅。"
+    },
+    {
+      "relation_id": "mg:3543c8c5-0d3c-59bd-9317-f693deedad4d",
+      "source_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "target_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0a682f6b4b53a648d441b6e3fffa5cdcaa2e3f233c9695bf78d6576296442d",
+      "source_version_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7@90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "route_id": "SL213:SL-HARMONIC",
+      "step_id": "SL213:SL-HARMONIC:expectation",
+      "step_text_hash": "621e7f1b186feb7ebe9dcb4fd090091399dc3b28b57b0878e658f078a291ee4f",
+      "conditions": [
+        "有限状态；τ 为首次离开内部；外部边界值任意给定"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:ui"
+      ],
+      "review_id": "SL213:relation:SM-OST-EXT->SL-HARMONIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "由于全族由确定常数 ‖h‖∞ 控制，停止族 UI。若 τ a.s. 有限，则 Y_n 最终稳定在 h(X_τ)。由无界可选停止的 UI 路线得 E_i h(X_τ)=h(i)。边界取示性值即可解释为退出到指定边界的概率。"
+    },
+    {
+      "relation_id": "mg:e37493e9-3807-5071-82fd-143594fb23a6",
+      "source_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc@c6eac9bd1bb7968aabf0aa21bbf60c7d750e977f04d05b727567fddcf780c5b9",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:time",
+      "step_text_hash": "606ee83934b70f3312b256c6acdc48dc98fcf51b31c7bd8de37b22e8ee77a6d4",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-CK->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "N≥1，0<p<1，q=1−p。每个未吸收状态在接下来的 N 步内至少以 p^N 的概率因连续向右而到 N（已到边界后留在原地）。矩阵路径展开给 P^N(i,N)≥p^N，利用时刻 kN 的 N 步条件转移并反复取期望，P_i(τ>kN)≤(1−p^N)^k。故 τ a.s. 有限且 E_iτ=Σ_{m≥0}P_i(τ>m)≤N/p^N；尾和式由 τ=Σ_{m≥0}1_{τ>m} 及单调收敛。对于 N≥3 且内部起点，存在任意长的在相邻内部态往返的正概率事件，所以一般没有确定上界。"
+    },
+    {
+      "relation_id": "mg:855cd1d1-bf08-5754-ba83-2999742e7511",
+      "source_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:abcc7f65-7233-57be-b9e6-b05550a23547@7577e0f067f793508c63d318a474ec90c8627c6ac29c29e477fd53b3ce6f72a3",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:time",
+      "step_text_hash": "606ee83934b70f3312b256c6acdc48dc98fcf51b31c7bd8de37b22e8ee77a6d4",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-HIT->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "N≥1，0<p<1，q=1−p。每个未吸收状态在接下来的 N 步内至少以 p^N 的概率因连续向右而到 N（已到边界后留在原地）。矩阵路径展开给 P^N(i,N)≥p^N，利用时刻 kN 的 N 步条件转移并反复取期望，P_i(τ>kN)≤(1−p^N)^k。故 τ a.s. 有限且 E_iτ=Σ_{m≥0}P_i(τ>m)≤N/p^N；尾和式由 τ=Σ_{m≥0}1_{τ>m} 及单调收敛。对于 N≥3 且内部起点，存在任意长的在相邻内部态往返的正概率事件，所以一般没有确定上界。"
+    },
+    {
+      "relation_id": "mg:a94a3f09-1f02-5501-9239-a09608a89e17",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:time",
+      "step_text_hash": "606ee83934b70f3312b256c6acdc48dc98fcf51b31c7bd8de37b22e8ee77a6d4",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "SL213:relation:K-5E30687070->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "N≥1，0<p<1，q=1−p。每个未吸收状态在接下来的 N 步内至少以 p^N 的概率因连续向右而到 N（已到边界后留在原地）。矩阵路径展开给 P^N(i,N)≥p^N，利用时刻 kN 的 N 步条件转移并反复取期望，P_i(τ>kN)≤(1−p^N)^k。故 τ a.s. 有限且 E_iτ=Σ_{m≥0}P_i(τ>m)≤N/p^N；尾和式由 τ=Σ_{m≥0}1_{τ>m} 及单调收敛。对于 N≥3 且内部起点，存在任意长的在相邻内部态往返的正概率事件，所以一般没有确定上界。"
+    },
+    {
+      "relation_id": "mg:a1435807-4827-5df6-acda-e51647dbfccb",
+      "source_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:9e5722bd-0ae4-56af-b4d9-d8535b77f59f@cd0a682f6b4b53a648d441b6e3fffa5cdcaa2e3f233c9695bf78d6576296442d",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:probability",
+      "step_text_hash": "6dca5eb743037a47e05ef17181b08ae961451db157bcba804005a26ef2dd2e30",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-HARMONIC->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 h(0)=0、h(N)=1。若 p=q，h(i)=i/N 满足 h(i)=ph(i+1)+qh(i−1)。若 p≠q，r=q/p，h(i)=(1−r^i)/(1−r^N)，因 p r+q/r=1 而调和。由停止调和鞅及 τ a.s. 有限，h(i)=P_i(X_τ=N)。起点在边界时公式取边界值。"
+    },
+    {
+      "relation_id": "mg:836f1799-adc7-57c5-8711-b9aa986215d6",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:mean",
+      "step_text_hash": "9cf5948ae170ab6e09920021c50dd6c61e8976bf90a8886923172309fda11515",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "SL213:relation:K-DF39A3B5FF->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "公平时 g(i)=i(N−i)，有 (Pg)(i)=g(i)−1 于内部，故 g(X_{n∧τ})+(n∧τ) 是鞅（条件增量按是否已停拆分）。取期望，边界 g=0，令 n→∞ 用有界收敛与单调收敛得 E_iτ=i(N−i)。有偏时 X_{n∧τ}−(p−q)(n∧τ) 同理为鞅，取极限得 E_iτ=(Nh(i)−i)/(p−q)。p=0 或 p=1 时若从内部开始分别确定地到 0 或 N，用时 i 或 N−i；边界起点用时零。"
+    },
+    {
+      "relation_id": "mg:c62816e1-1d41-5209-bcee-2e2e8266ae18",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:f49bf992-ac75-549c-90d5-75d417131a73",
+      "strict_eligible": true,
+      "target_statement_hash": "613af0da346ba61acfe4cfb9df1b217c1300f80fc04aba03ec1635b0323fc6e0",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "SL213:SL-RUIN",
+      "step_id": "SL213:SL-RUIN:mean",
+      "step_text_hash": "9cf5948ae170ab6e09920021c50dd6c61e8976bf90a8886923172309fda11515",
+      "conditions": [
+        "p 向右，q=1−p；N≥1；边界起点立即停止"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "mart:mart"
+      ],
+      "review_id": "SL213:relation:SM-DIFFERENCE->SL-RUIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "公平时 g(i)=i(N−i)，有 (Pg)(i)=g(i)−1 于内部，故 g(X_{n∧τ})+(n∧τ) 是鞅（条件增量按是否已停拆分）。取期望，边界 g=0，令 n→∞ 用有界收敛与单调收敛得 E_iτ=i(N−i)。有偏时 X_{n∧τ}−(p−q)(n∧τ) 同理为鞅，取极限得 E_iτ=(Nh(i)−i)/(p−q)。p=0 或 p=1 时若从内部开始分别确定地到 0 或 N，用时 i 或 N−i；边界起点用时零。"
+    },
+    {
+      "relation_id": "mg:2247bcb5-e58c-51c8-91d1-22ce788fe4a8",
+      "source_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc",
+      "target_id": "mg:f2db23f4-44bb-515c-b2cb-8aae38e2d52a",
+      "strict_eligible": true,
+      "target_statement_hash": "2af2ebfb9ad77cd1636a27589fb7618b45f1daa3250e6952faebd2a7ef599ea6",
+      "source_version_id": "mg:39e70b07-898a-5c89-a2da-7d89b02fdbdc@c6eac9bd1bb7968aabf0aa21bbf60c7d750e977f04d05b727567fddcf780c5b9",
+      "route_id": "SL213:SL-STATIONARY",
+      "step_id": "SL213:SL-STATIONARY:averages",
+      "step_text_hash": "bb6687b11e598fba127142002c6ba2de4b825d5be2aff99e72b432da8474643f",
+      "conditions": [
+        "非空有限 S；P 为随机矩阵"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains"
+      ],
+      "review_id": "SL213:relation:SL-CK->SL-STATIONARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "平稳律是满足 πP=π 的概率行向量，它作为初始分布时经每一步仍为 π。任取初始分布 μ，令 π_m=m⁻¹Σ_{k=0}^{m−1}μP^k。概率单纯形为有限维闭有界集，紧致且可抽收敛子列。π_mP−π_m=(μP^m−μ)/m→0，故子列极限 π 平稳。"
+    },
+    {
+      "relation_id": "mg:e6b71f01-39f6-50c5-a619-1c86e0e9b5c0",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:f2db23f4-44bb-515c-b2cb-8aae38e2d52a",
+      "strict_eligible": true,
+      "target_statement_hash": "2af2ebfb9ad77cd1636a27589fb7618b45f1daa3250e6952faebd2a7ef599ea6",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "SL213:SL-STATIONARY",
+      "step_id": "SL213:SL-STATIONARY:averages",
+      "step_text_hash": "bb6687b11e598fba127142002c6ba2de4b825d5be2aff99e72b432da8474643f",
+      "conditions": [
+        "非空有限 S；P 为随机矩阵"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "sl:chains",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "SL213:relation:K-4AAE22F72C->SL-STATIONARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "平稳律是满足 πP=π 的概率行向量，它作为初始分布时经每一步仍为 π。任取初始分布 μ，令 π_m=m⁻¹Σ_{k=0}^{m−1}μP^k。概率单纯形为有限维闭有界集，紧致且可抽收敛子列。π_mP−π_m=(μP^m−μ)/m→0，故子列极限 π 平稳。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

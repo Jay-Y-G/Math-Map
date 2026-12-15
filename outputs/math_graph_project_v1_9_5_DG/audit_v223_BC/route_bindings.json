@@ -1,0 +1,460 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "47db6cf4151d747ef39881db2308097a635c9bfa06072b949701f9b481fd8f4f",
+  "routes": {
+    "BC223:K-813703B06F": {
+      "target_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+      "content_hash": "66e779db92c62ed25b5122ebda5db38a274c288fbbde67b014e4a75bb8b022ed",
+      "steps": {
+        "BC223:K-813703B06F:successive": {
+          "text": "[successive] 任取 x₀∈X，自映射保证所有 xₙ₊₁=T(xₙ)∈X。令 D=d(x₁,x₀)。当 0<q<1，归纳给 d(xₖ₊₁,xₖ)≤q^kD：初项为等式，每推进一步由压缩式再乘 q。若 q=0，T 在非空 X 上是常值 c∈X，x₁=c 且后续恒等于 c。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:K-813703B06F:cauchy": {
+          "text": "[cauchy] 若 0<q<1、m>n，三角不等式给 d(xₘ,xₙ)≤DΣ_{k=n}^{m−1}q^k。把有限和乘以 1−q 后逐项相消，得到 D q^n(1−q^{m−n})/(1−q)。因此对所有 m>n 统一受 D q^n/(1−q) 控制，后者趋零。故是 Cauchy 列。q=0 的列从第一步稳定。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 142
+        },
+        "BC223:K-813703B06F:fixed": {
+          "text": "[fixed] 完备性给 x*∈X 且 xₙ→x*。d(Tx*,x*)≤q d(x*,xₙ)+d(xₙ₊₁,x*)→0，故 Tx*=x*。若另有不动点 y*，则 (1−q)d(x*,y*)≤0，所以相同。这包括 q=0。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 301
+        },
+        "BC223:K-813703B06F:bounds": {
+          "text": "[bounds] 让 m→∞ 得先验界 d(xₙ,x*)≤q^nD/(1−q)。把相邻距离的归纳起点改为 d(xₙ₊₁,xₙ)，得到 d(xₙ,x*)≤d(xₙ₊₁,xₙ)/(1−q)。n≥1 时再用 d(xₙ₊₁,xₙ)≤q d(xₙ,xₙ₋₁)，得后验界 q d(xₙ,xₙ₋₁)/(1−q)。约定 q^0=1，q=0 时 n≥1 的误差为零，n=0 前一界仍成立。停止证书要求已证明统一 q，且距离取指定度量的精确值或可靠上界。有限精度迭代需要另计舍入。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 413
+        }
+      }
+    },
+    "BC223:K-CFD316AE65": {
+      "target_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "content_hash": "ab32419cb5f98f2d67a180ce305555aefe1342c365cd694f0b7057c3899669c8",
+      "steps": {
+        "BC223:K-CFD316AE65:bounded": {
+          "text": "[bounded] 对 f∈C(K) 的每个 x，由连续性取邻域使 |f(y)|<|f(x)|+1；有限子覆盖给统一上界。非空性、绝对值及上确界给非负、齐次、三角性，范数为零当且仅当每一点都为零。这里取逐点上确界。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:K-CFD316AE65:uniform": {
+          "text": "[uniform] 若 fₙ 在一致范数 Cauchy，则每个 x 的 fₙ(x) 是 Cauchy；实数 Cauchy 准则给极限，复数按两实坐标处理。记点值为 f(x)。取 N 使 n,m≥N 时每点 |fₙ(x)−fₘ(x)|≤ε/2，同一个 N 可用在所有 x。固定 x 令 m→∞ 再取上确界，得 ‖fₙ−f‖∞≤ε/2。固定一个 n≥N 也得到 f 有界。有限维向量版本逐坐标成立，有限坐标最大范数与欧氏范数由常数 √m 比较。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 109
+        },
+        "BC223:K-CFD316AE65:continuity": {
+          "text": "[continuity] 固定 x 与 ε>0，先选 n 使一致误差<ε/3，再取 x 的邻域使 |fₙ(y)−fₙ(x)|<ε/3。加上两端各自的逼近误差得 |f(y)−f(x)|<ε。故 f 连续，且一致范数收敛发生在 C(K) 中。这完成 Banach 空间证明。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 331
+        }
+      }
+    },
+    "BC223:K-8806B7C45E": {
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "content_hash": "c022f8d80e99e60d78db103339b5fd1602d779e42200a22b7f4d2de7ca7cec88",
+      "steps": {
+        "BC223:K-8806B7C45E:closed": {
+          "text": "[closed] 设 X 完备且 A 闭。A 中的 Cauchy 列在 X 中收敛，闭集的序列判据把极限留在 A，因而 A 在限制度量下完备。空集没有 Cauchy 列，按通常约定真值为空真；Banach 定理另要求非空。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:K-8806B7C45E:complete": {
+          "text": "[complete] 若 A 完备，任取 x∈闭包(A)。当 A 非空时选 aₙ∈A∩B(x,1/n)，则 aₙ→x，因而 Cauchy；在 A 中也有极限 a。度量极限唯一性给 a=x，所以 A 闭。这个方向无须 X 完备。空集合显然闭。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 113
+        }
+      }
+    },
+    "BC223:ODE-PICARD": {
+      "target_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "content_hash": "0b7ef49fd99c2e77c0fff59977dcca65cf740b0582e604c474da821aa3015f7d",
+      "steps": {
+        "BC223:ODE-PICARD:ball": {
+          "text": "[ball] I=[t₀−h,t₀+h]，有限维 C(I,ℝᵐ) 由一致范数定理的有限坐标版本完备。闭球中心是常函数 x₀，故非空。函数 u↦‖u−x₀‖∞ 是 1-Lipschitz，球是其闭下水平集；由闭子空间判据完备。闭球内每个解图都在给定盒内。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:ODE-PICARD:invariance": {
+          "text": "[invariance] u 连续且取值在状态球内，故 s↦f(s,u(s)) 连续，积分连续且 t₀ 取值 x₀。双向用积分范数界，得到 ‖Ku−x₀‖∞≤hM≤b，所以 K:B→B。两个函数之差用整个盒的同一个 L 得 ‖Ku−Kv‖∞≤hL‖u−v‖∞。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 128
+        },
+        "BC223:ODE-PICARD:iteration": {
+          "text": "[iteration] hL<1，现有非空完备空间、自映射及统一压缩，调用 Banach 定理。任意球内起始函数的迭代一致收敛到唯一不动点，误差界使用 q=hL。取得常数时可选 h=min(a,b/(M+1),1/(2(L+1)))>0，M=0、L=0 亦有效。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 260
+        }
+      }
+    },
+    "BC223:ODE-PL": {
+      "target_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "content_hash": "30051c270a21c2e672abd9d9f7874c03bfc585c28b46351ae9541d6cfd2cf152",
+      "steps": {
+        "BC223:ODE-PL:box": {
+          "text": "[box] D 为有限维时空开集。在初值点附近取闭时间区间与闭状态球，缩到局部一致 Lipschitz 的邻域，保证统一 L。连续 f 在此紧盒上有界 M。取正 h=min(a,b/(M+1),1/(2(L+1)))，调用 ODE-PICARD 得积分方程的不动点。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:ODE-PL:equivalence": {
+          "text": "[equivalence] 不动点给连续解图且满足积分方程。ODE-INTEGRAL 的反向使用变上限基本定理逐坐标给经典 C¹ 解，且在 t₀ 取 x₀；正向是 Newton–Leibniz，任一经典解在安全小区间内也满足同一积分方程。闭区间端点按单侧理解。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 135
+        },
+        "BC223:ODE-PL:overlap": {
+          "text": "[overlap] 两份经过同一初值的解在 t₀ 邻域可同时缩进同一闭盒，均为对应 Picard 不动点，所以局部相同。在含 t₀ 的共同区间 J，令 E={t∈J:u(t)=v(t)}。E 非空且因连续性相对闭。对任一 t∈E 以共同状态为新初值，并缩短时间使两图留在同一盒；同一局部唯一性令 E 相对开，在端点只取相对单侧。J 连通故 E=J。该结论只比较已存在的共同区间，不提供全轴存在。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 267
+        }
+      }
+    },
+    "BC223:PR-CS": {
+      "target_id": "mg:28b9510d-e6f7-5b0b-be18-bb32911fb56e",
+      "content_hash": "fb95e63db9c049464bda78e5a62f47e07e311fd33b92785c6af4521932384558",
+      "steps": {
+        "BC223:PR-CS:equality": {
+          "text": "[equality] 原始 Cauchy–Schwarz 等号依据旧 MI222 证明，是 X、Y 在 L² 中线性相关，含零向量。相关系数必须先中心化；两方差正时，中心化后的两个向量非零，取等当且仅当 Y−EY=a(X−EX) a.s. 且 a≠0，等价于 Y=aX+(EY−aEX)。反向代回即 ρ=sign(a)。等概率 X=0,1、Y=X+1 有 ρ=1，但 E(XY)=1，EX²=1/2、EY²=5/2，所以原不等式严格（1<√5/2）。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "BC223:BC-FAILURES": {
+      "target_id": "mg:b4251ee1-d297-5897-84bb-c1417ac904b2",
+      "content_hash": "3e0a84a48f5ab472b23e1f2c7198bfaf6d6619339224fe9417238d58aeee76e2",
+      "steps": {
+        "BC223:BC-FAILURES:incomplete": {
+          "text": "[incomplete] X=(0,1)，T(x)=(x+1)/2 把 X 映入 (1/2,1) 且距离精确缩半。由 1−xₙ=2^{-n}(1−x₀) 得迭代在 ℝ 中趋向 1，因极限在空间外，X 不完备且无不动点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:BC-FAILURES:nonexpansive": {
+          "text": "[nonexpansive] ℝ 完备，T(x)=x+1 是自映射并保距离，因此最佳 Lipschitz 常数为 1。等式 x=x+1 无解，说明非扩张不足以保证存在。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 111
+        },
+        "BC223:BC-FAILURES:selfmap": {
+          "text": "[selfmap] [0,1] 完备，T(x)=1+x/2 具有 Lipschitz 常数 1/2，但 T(1)=3/2 越界。解 x=1+x/2 得唯一实根 2，不在 [0,1] 内。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 197
+        }
+      }
+    },
+    "CO216:CO-HOLO": {
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "content_hash": "5abceebc3eae50c5617420a47f91f8c86563ccdb1b53c04746318d046cd384d6",
+      "steps": {
+        "CO216:CO-HOLO:space": {
+          "text": "[space] 在 Q=D̄_r×K₀×Kλ 的连续函数中，取在内部联合全纯且 ‖u−ξ‖∞≤R/2 的闭球。它含 u₀=ξ。一致柯西列在 C(Q) 收敛，内部由多圆盘极限定理保留全纯，因此此球完备。所有 u 的值与状态外球边界至少相隔 R/4。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 188
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:477ee65a-f38d-53e1-a69b-1e6df6bd017e",
+      "source_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "target_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "strict_eligible": true,
+      "target_statement_hash": "cd683c2fa8bab076c6857e189230b5f991e2a81f37b26d144c61980fd9a2531d",
+      "source_version_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939@987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "route_id": "BC223:K-CFD316AE65",
+      "step_id": "BC223:K-CFD316AE65:uniform",
+      "step_text_hash": "0f825e60e17e0e2591df3ddbfc5d2298cd22d519ff90dc14af45ecea76084423",
+      "conditions": [
+        "K 非空紧 Hausdorff；标量完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:lebl-metric",
+        "ref:own"
+      ],
+      "review_id": "BC223:relation:K-A9C3B93C07->K-CFD316AE65",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 fₙ 在一致范数 Cauchy，则每个 x 的 fₙ(x) 是 Cauchy；实数 Cauchy 准则给极限，复数按两实坐标处理。记点值为 f(x)。取 N 使 n,m≥N 时每点 |fₙ(x)−fₘ(x)|≤ε/2，同一个 N 可用在所有 x。固定 x 令 m→∞ 再取上确界，得 ‖fₙ−f‖∞≤ε/2。固定一个 n≥N 也得到 f 有界。有限维向量版本逐坐标成立，有限坐标最大范数与欧氏范数由常数 √m 比较。"
+    },
+    {
+      "relation_id": "mg:5180224d-ec89-5599-858a-d02b89856527",
+      "source_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "strict_eligible": true,
+      "target_statement_hash": "de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "source_version_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6@27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "route_id": "BC223:K-8806B7C45E",
+      "step_id": "BC223:K-8806B7C45E:closed",
+      "step_text_hash": "48d43d18111e919e1b65560d0059169e2eee57ef0850a88fbffccd11d991b7af",
+      "conditions": [
+        "指定具体度量；完备性不只是拓扑性质。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-complete",
+        "v13:lebl-metric",
+        "v13:wilkins-metric"
+      ],
+      "review_id": "BC223:relation:K-E9618C4566->K-8806B7C45E",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 X 完备且 A 闭。A 中的 Cauchy 列在 X 中收敛，闭集的序列判据把极限留在 A，因而 A 在限制度量下完备。空集没有 Cauchy 列，按通常约定真值为空真；Banach 定理另要求非空。"
+    },
+    {
+      "relation_id": "mg:ea186534-3105-5324-a21c-be9ec6add056",
+      "source_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8",
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "strict_eligible": true,
+      "target_statement_hash": "de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "source_version_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8@18070f2bdff4bff4d0c26ee9dbc4e8e1c7a4a40caad365ed9bc78df73fb3cc46",
+      "route_id": "BC223:K-8806B7C45E",
+      "step_id": "BC223:K-8806B7C45E:complete",
+      "step_text_hash": "9bc5c194accb8427aede684bcd4c231ba6fac442a86c5baba4abf79e05715fe1",
+      "conditions": [
+        "指定具体度量；完备性不只是拓扑性质。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-complete",
+        "v13:lebl-metric",
+        "v13:wilkins-metric"
+      ],
+      "review_id": "BC223:relation:K-F1C4950C28->K-8806B7C45E",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 A 完备，任取 x∈闭包(A)。当 A 非空时选 aₙ∈A∩B(x,1/n)，则 aₙ→x，因而 Cauchy；在 A 中也有极限 a。度量极限唯一性给 a=x，所以 A 闭。这个方向无须 X 完备。空集合显然闭。"
+    },
+    {
+      "relation_id": "mg:18e840ff-c071-58de-9b62-46daa66d2fd7",
+      "source_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "target_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "strict_eligible": true,
+      "target_statement_hash": "80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "source_version_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50@cd683c2fa8bab076c6857e189230b5f991e2a81f37b26d144c61980fd9a2531d",
+      "route_id": "BC223:ODE-PICARD",
+      "step_id": "BC223:ODE-PICARD:ball",
+      "step_text_hash": "7f867caea0e8b147b7d2f69541b49fe7415e7894facd278d8f3c859fa7060e1e",
+      "conditions": [
+        "初始迭代在该闭球；sup范数；闭球非空完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ref:lebl-metric"
+      ],
+      "review_id": "BC223:relation:K-CFD316AE65->ODE-PICARD",
+      "verification_level": "written_use_checked",
+      "actual_use": "I=[t₀−h,t₀+h]，有限维 C(I,ℝᵐ) 由一致范数定理的有限坐标版本完备。闭球中心是常函数 x₀，故非空。函数 u↦‖u−x₀‖∞ 是 1-Lipschitz，球是其闭下水平集；由闭子空间判据完备。闭球内每个解图都在给定盒内。"
+    },
+    {
+      "relation_id": "mg:e3c4d747-aaba-5ffc-8bdc-205850ad9217",
+      "source_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "target_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "strict_eligible": true,
+      "target_statement_hash": "80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "source_version_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9@de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "route_id": "BC223:ODE-PICARD",
+      "step_id": "BC223:ODE-PICARD:ball",
+      "step_text_hash": "7f867caea0e8b147b7d2f69541b49fe7415e7894facd278d8f3c859fa7060e1e",
+      "conditions": [
+        "初始迭代在该闭球；sup范数；闭球非空完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "v13:wilkins-complete",
+        "v13:lebl-metric"
+      ],
+      "review_id": "BC223:relation:K-8806B7C45E->ODE-PICARD",
+      "verification_level": "written_use_checked",
+      "actual_use": "I=[t₀−h,t₀+h]，有限维 C(I,ℝᵐ) 由一致范数定理的有限坐标版本完备。闭球中心是常函数 x₀，故非空。函数 u↦‖u−x₀‖∞ 是 1-Lipschitz，球是其闭下水平集；由闭子空间判据完备。闭球内每个解图都在给定盒内。"
+    },
+    {
+      "relation_id": "mg:7ef7e02f-983c-5db5-a3a2-a62a18a3219e",
+      "source_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+      "target_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "strict_eligible": true,
+      "target_statement_hash": "80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "source_version_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd@aada9964b7bb6e29d97ff03530cb337308d3dd257d181e2ee38f85d9b1675c6f",
+      "route_id": "BC223:ODE-PICARD",
+      "step_id": "BC223:ODE-PICARD:iteration",
+      "step_text_hash": "91cab25eb7b652e958c6b46f0db7e5bc1759990a631cdc1ec30c895ea7b60d61",
+      "conditions": [
+        "初始迭代在该闭球；sup范数；闭球非空完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "ref:lebl-contraction"
+      ],
+      "review_id": "BC223:relation:K-813703B06F->ODE-PICARD",
+      "verification_level": "written_use_checked",
+      "actual_use": "hL<1，现有非空完备空间、自映射及统一压缩，调用 Banach 定理。任意球内起始函数的迭代一致收敛到唯一不动点，误差界使用 q=hL。取得常数时可选 h=min(a,b/(M+1),1/(2(L+1)))>0，M=0、L=0 亦有效。"
+    },
+    {
+      "relation_id": "mg:67ae2b95-ec28-598d-943d-f90dac203805",
+      "source_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "target_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "strict_eligible": true,
+      "target_statement_hash": "4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "source_version_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029@80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "route_id": "BC223:ODE-PL",
+      "step_id": "BC223:ODE-PL:box",
+      "step_text_hash": "cd51e688aaefee966b1a586ea90672a9c30bb72f84875e40ee208c350fc6aac5",
+      "conditions": [
+        "有限维开D；局部时间一致Lipschitz"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl"
+      ],
+      "review_id": "BC223:relation:ODE-PICARD->ODE-PL",
+      "verification_level": "written_use_checked",
+      "actual_use": "D 为有限维时空开集。在初值点附近取闭时间区间与闭状态球，缩到局部一致 Lipschitz 的邻域，保证统一 L。连续 f 在此紧盒上有界 M。取正 h=min(a,b/(M+1),1/(2(L+1)))，调用 ODE-PICARD 得积分方程的不动点。"
+    },
+    {
+      "relation_id": "mg:34ac61c0-c235-5cbd-9e03-50a599ab6759",
+      "source_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "target_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "strict_eligible": true,
+      "target_statement_hash": "4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "source_version_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694@cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "route_id": "BC223:ODE-PL",
+      "step_id": "BC223:ODE-PL:equivalence",
+      "step_text_hash": "756c17dede762ecf5b76a25c8b1f239fc1daa251379312579e7979bf016306c4",
+      "conditions": [
+        "有限维开D；局部时间一致Lipschitz"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "analysis201:ftc"
+      ],
+      "review_id": "BC223:relation:ODE-INTEGRAL->ODE-PL",
+      "verification_level": "written_use_checked",
+      "actual_use": "不动点给连续解图且满足积分方程。ODE-INTEGRAL 的反向使用变上限基本定理逐坐标给经典 C¹ 解，且在 t₀ 取 x₀；正向是 Newton–Leibniz，任一经典解在安全小区间内也满足同一积分方程。闭区间端点按单侧理解。"
+    },
+    {
+      "relation_id": "mg:7ed889ea-1388-5170-bdac-de1ddbb010bb",
+      "source_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50@cd683c2fa8bab076c6857e189230b5f991e2a81f37b26d144c61980fd9a2531d",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:space",
+      "step_text_hash": "43f065ec80b77fb0f313279e2e53d3e2643a6788055da7900f2540b1c4de29b2",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:lebl-metric",
+        "co:teschl-complex"
+      ],
+      "review_id": "BC223:relation:K-CFD316AE65->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "[space] 在 Q=D̄_r×K₀×Kλ 的连续函数中，取在内部联合全纯且 ‖u−ξ‖∞≤R/2 的闭球。它含 u₀=ξ。一致柯西列在 C(Q) 收敛，内部由多圆盘极限定理保留全纯，因此此球完备。所有 u 的值与状态外球边界至少相隔 R/4。"
+    },
+    {
+      "relation_id": "mg:c24d13f3-d8fb-51f1-ba62-0663d934878c",
+      "source_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9@de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:space",
+      "step_text_hash": "43f065ec80b77fb0f313279e2e53d3e2643a6788055da7900f2540b1c4de29b2",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-complete",
+        "v13:lebl-metric",
+        "co:teschl-complex"
+      ],
+      "review_id": "BC223:relation:K-8806B7C45E->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "[space] 在 Q=D̄_r×K₀×Kλ 的连续函数中，取在内部联合全纯且 ‖u−ξ‖∞≤R/2 的闭球。它含 u₀=ξ。一致柯西列在 C(Q) 收敛，内部由多圆盘极限定理保留全纯，因此此球完备。所有 u 的值与状态外球边界至少相隔 R/4。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学空间实验 · V2.7.4</title>
+<style>
+:root{color-scheme:dark;--ink:#e7edf2;--muted:#9aafc0;--line:#2c3f4d;--panel:#152733;--sea:#0c1d2a;--gold:#edc88d}
+*{box-sizing:border-box}body{margin:0;background:#10212e;color:var(--ink);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+header{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 30px 18px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(23px,3vw,34px);letter-spacing:.03em;margin:0;font-weight:720}h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:0 0 5px}
+header p,.note{color:var(--muted);margin:4px 0 0}.pill{color:var(--gold);font-size:13px;white-space:nowrap}
+select,input,button{background:#203747;color:var(--ink);border:1px solid #426174;border-radius:5px;padding:7px 10px;min-height:35px;font:inherit}
+button{cursor:pointer}button:hover,select:hover{border-color:#7d9cae}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.controls{display:flex;gap:10px 17px;align-items:flex-end;flex-wrap:wrap;padding:14px 30px;background:#142633;border-bottom:1px solid var(--line)}
+.controls label{display:grid;gap:4px;color:var(--muted);font-size:12px}.controls select,.controls button{font-size:14px}.toggle{display:flex!important;gap:7px;align-items:center;height:35px}.toggle input{min-height:0;accent-color:#ecbc7c}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:calc(100vh - 156px)}.viewport{position:relative;min-width:0;overflow:hidden;background:var(--sea);border-right:1px solid var(--line);min-height:610px}
+canvas{display:block;width:100%;height:100%;position:absolute;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.map-note{position:absolute;top:18px;left:20px;border-left:2px solid var(--gold);padding-left:10px;font-size:12px;color:#cfdae2;pointer-events:none}
+.legend{position:absolute;bottom:15px;left:20px;right:20px;display:flex;flex-wrap:wrap;gap:6px 16px;pointer-events:none;color:#aebfcc;font-size:12px}
+.legend b{color:var(--gold);font-weight:650}.side{background:var(--panel);padding:15px 17px;overflow:auto;max-height:calc(100vh - 156px);min-height:610px}
+section{padding:12px 0;border-bottom:1px solid var(--line)}section:first-child{padding-top:0}section:last-child{border-bottom:0}
+label.full{display:grid;gap:4px;font-size:12px;color:var(--muted)}.row{display:flex;gap:7px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.side input,.side select{width:100%;min-width:0;font-size:13px}.key{color:var(--gold);font-size:12px;overflow-wrap:anywhere}
+#results{max-height:160px;overflow:auto;display:grid;gap:3px;margin-top:6px}#results button{text-align:left;min-height:29px;font-size:12px;padding:4px 7px}#results small{color:var(--muted);margin-left:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}.card{background:#102431;padding:6px 8px;border:1px solid #28414e;border-radius:4px;font-size:12px;min-width:0}.card b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+#trace{max-height:340px;overflow:auto;display:grid;gap:5px;margin-top:8px}.edge{border-left:2px solid #c8a875;padding:4px 6px;background:#102431;font-size:12px}
+#trace details{padding:0}.edge summary{cursor:pointer}.edge p{margin:4px 0;overflow-wrap:anywhere}a{color:#a9cbdc;text-underline-offset:3px}
+.footerlinks{display:flex;flex-wrap:wrap;gap:12px;font-size:12px}
+@media(max-width:980px){header,.controls{padding-left:17px;padding-right:17px}main{grid-template-columns:minmax(0,1fr) 290px}.side{padding:12px}.viewport,.side{min-height:525px}}
+@media(max-width:710px){header{align-items:flex-start;display:block}.pill{display:none}main{display:block}.viewport{min-height:460px;border-right:0}.side{max-height:none;min-height:0}.controls{gap:8px}}
+</style>
+</head>
+<body>
+<header><div><h1>数学空间实验</h1><p>比较大陆位置、海岸轮廓及其数学依据</p></div><div class="pill">V2.7.4 · 显示纠偏候选</div></header>
+<div class="controls">
+<label>大陆位置<select id="model"><option value="fixed">分类 · 固定锚点</option><option value="affinity">分类约束 · 亲和生成</option><option value="balanced" selected>分类约束 · 多目标限位</option></select></label>
+<label>轮廓算法<select id="coast"><option value="radial">径向海岸</option><option value="frontier">网格前沿</option></select></label>
+<label>观察层级<select id="level"><option value="continent">大陆</option><option value="domain">领域</option><option value="module">模块</option></select></label>
+<label>比较指标（不重新求解布局）<select id="content"><option value="lexical">原词表</option><option value="mixed">治理混合</option><option value="gated" selected>覆盖门控</option><option value="affinity">内容与关系等权亲和</option><option value="relation">关系偏重亲和</option></select></label>
+<label class="toggle"><input type="checkbox" id="reserve">扩张预留</label><label class="toggle"><input type="checkbox" id="ports" checked>跨陆接口</label><button id="reset" type="button">适配全图</button>
+</div>
+<main>
+<div class="viewport"><canvas id="world" role="img" aria-label="可拖动与缩放的实验数学地图"></canvas><div class="map-note" id="mapState"></div><div class="legend"><b>实线 · 已登记接口的海域可见段（非道路）</b><span>浅色虚线 · 预留外缘</span><span>拖动平移 · 滚轮缩放</span><span>领域分区按海岸裁剪 · 遮断不改变关系 · 空间邻近不表示证明依赖</span></div></div>
+<aside class="side">
+<section><label class="full" for="search">定位领域、模块或数学节点<input id="search" type="search" placeholder="名称、原编号或稳定 ID" autocomplete="off"></label><div id="results"></div></section>
+<section><h2 id="regionTitle">概览</h2><div class="note" id="regionText"></div><div class="cards" id="facts"></div></section>
+<section><h2>核对一对区域</h2><div class="row"><select aria-label="起始区域" id="from"></select><select aria-label="目标区域" id="to"></select></div><div id="comparison" class="cards"></div><p class="note" id="comparisonNote"></p><div id="trace"></div></section>
+<section><h2>扩张与约束</h2><div id="growth" class="note"></div><h3 style="margin-top:10px">布局求解口径</h3><div id="solver" class="note"></div><div class="row footerlinks"><a href="math_graph_latest.html">打开权威图谱</a><a href="TEST_REPORT.md">实验报告</a></div></section>
+</aside>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.querySelector('#payload').textContent);
+const $=id=>document.getElementById(id);
+const state={focus:null, scale:1, x:0, y:0, points:[], transform:null};
+const canvas=$('world'), ctx=canvas.getContext('2d');
+const nodeById=new Map(data.nodes.map(n=>[n.id,n]));
+const captions={fixed:'固定锚点',affinity:'亲和生成',balanced:'多目标限位',radial:'径向海岸',frontier:'网格前沿'};
+const metrics={lexical:'词表 S',mixed:'混合 S',gated:'门控 S',affinity:'等权亲和',relation:'关系偏重亲和'};
+function text(tag,body,cls){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=body;return el}
+function selected(){return data.worlds[$('model').value][$('coast').value]}
+function fixed(){return data.positions[$('model').value]}
+function label(id){return data.regions[id]?.label ?? nodeById.get(id)?.label ?? id}
+function value(num){return num==null?'未测量':typeof num==='number'?Number(num.toFixed(4)).toString():String(num)}
+function card(parent,title,v){const el=text('div',title,'card');el.append(text('b',value(v)));parent.append(el)}
+function level(kind=$('level').value){return data.levels[kind]}
+function line(points,T){ctx.beginPath();for(let i=0;i<points.length;i++){const [x,y]=T(points[i]);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)}}
+function draw(){
+  const box=canvas.getBoundingClientRect(), dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(box.width*dpr);canvas.height=Math.round(box.height*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  const size=Math.max(1,Math.min(box.width-50,box.height-70)), cx=box.width/2+state.x,cy=box.height/2+state.y;
+  const scale=size*state.scale,T=p=>[cx+(p[0]-.5)*scale,cy+(p[1]-.5)*scale];state.transform={T,size,box};
+  ctx.strokeStyle='#163044';ctx.lineWidth=1;ctx.setLineDash([2,5]);
+  for(let pos=.1;pos<1;pos+=.1){line([[pos,0],[pos,1]],T);ctx.stroke();line([[0,pos],[1,pos]],T);ctx.stroke()}
+  ctx.setLineDash([]);
+  const world=selected(), layout=fixed();
+  if($('reserve').checked){ctx.strokeStyle='#9daebd';ctx.globalAlpha=.42;ctx.setLineDash([4,5]);for(const area of Object.values(world.mainlands)){if(!area.reserve_outline?.length)continue;line(area.reserve_outline,T);ctx.closePath();ctx.stroke()}ctx.setLineDash([]);ctx.globalAlpha=1}
+  for(const [id,area] of Object.entries(world.mainlands)){
+    line(area.outline,T);ctx.closePath();
+    ctx.fillStyle=layout.mainlands[id].color || '#a8c7b4';ctx.globalAlpha=state.focus===id?.9:.66;ctx.fill();ctx.globalAlpha=1;
+    ctx.lineWidth=state.focus===id?2.2:1.15;ctx.strokeStyle=state.focus===id?'#ffe3aa':'#d2e0cd';ctx.stroke();
+  }
+  if($('level').value==='domain'||$('level').value==='module'){
+    for(const area of Object.values(world.mainlands)){
+      const partition=area.interior_partition;
+      if(!partition?.domains)continue;
+      ctx.save();line(area.outline,T);ctx.closePath();ctx.clip();
+      const cell=1/partition.resolution,swatches=['#10232a','#dbe7d0','#456a62','#10283f'];
+      Object.entries(partition.domains).forEach(([id,block],index)=>{
+        ctx.beginPath();
+        for(const pair of block.cells){
+          const [x,y]=T([pair[0]*cell,pair[1]*cell]);
+          ctx.rect(x,y,cell*scale,cell*scale);
+        }
+        ctx.globalAlpha=state.focus===id?.42:.23;
+        ctx.fillStyle=swatches[index%swatches.length];ctx.fill();ctx.globalAlpha=1;
+      });ctx.restore();
+    }
+  }
+  if($('ports').checked){
+    // The land mask also clips the finite-width stroke at coastline edges.
+    ctx.save();ctx.beginPath();ctx.rect(0,0,box.width,box.height);
+    for(const area of Object.values(world.mainlands)){
+      area.outline.forEach((q,i)=>{const [x,y]=T(q);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.closePath();
+    }
+    ctx.clip('evenodd');
+    for(const [key,p] of Object.entries(world.display_interfaces)){
+      const [a,b]=key.split('|');
+      const highlight=[a,b].includes(state.focus)||[$('from').value,$('to').value].sort().join('|')===key;
+      ctx.globalAlpha=highlight?.95:.43;ctx.strokeStyle=highlight?'#ffe1a5':'#b0cad1';ctx.lineWidth=highlight?1.8:1.05;
+      for(const segment of p.water_segments){line(segment,T);ctx.stroke()}
+      ctx.globalAlpha=1;
+    }
+    ctx.restore();
+    for(const [key,p] of Object.entries(world.display_interfaces)){
+      const highlight=key.split('|').includes(state.focus)||[$('from').value,$('to').value].sort().join('|')===key;
+      for(const end of p.endpoints){const [x,y]=T(end);ctx.beginPath();ctx.arc(x,y,highlight?3.3:2,0,Math.PI*2);ctx.fillStyle='#f6c885';ctx.fill()}
+    }
+  }
+  const lvl=$('level').value;
+  state.points=[];
+  const dense=lvl==='module';
+  for(const id of level(lvl)){
+    const region=data.regions[id], coord=world.display_points[id];
+    if(!coord)continue;
+    const [x,y]=T(coord),active=id===state.focus;
+    state.points.push({id,x,y});
+    if(lvl!=='continent'){ctx.beginPath();ctx.arc(x,y,active?5:dense?2:3,0,Math.PI*2);ctx.fillStyle=active?'#fff3bf':'#173340';ctx.fill()}
+    if(dense&&!active&&state.scale<2.6)continue;
+    ctx.font=lvl==='continent'?'600 14px system-ui':active?'600 13px system-ui':'11px system-ui';
+    ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=3.1;ctx.strokeStyle='#142733';
+    ctx.strokeText(region.label,x,y-(lvl==='continent'?0:9));ctx.fillStyle='#f7f1df';ctx.fillText(region.label,x,y-(lvl==='continent'?0:9));
+  }
+  $('mapState').textContent=captions[$('model').value]+' / '+captions[$('coast').value]+' · '+data.stats.continents+' 块候选大陆';
+  const model=$('model').value, audit=data.audit274.objective.models[model];
+  const loss=audit.objectives[model==='balanced'?'balanced':'affinity'];
+  $('solver').textContent=(audit.solved?'实际求解目标':'固定锚点未求解；以下仅为亲和评估')+'：'+
+    value(loss.total)+'（亲和项 '+value(loss.parts.affinity)+'；广布项 '+value(loss.parts.breadth)+'；锚点项 '+value(loss.parts.anchor)+'）。'+
+    '大陆亲和输入：全大陆对最大值归一化后，关系强度 0.65 / 门控 S 0.35；缺项按可用权重重归一化。'+
+    '比较指标切换只改变读数，不改变位置。Gabriel 邻接为事后代理，并非直接最小化的损失。'+
+    (model==='balanced'?' 位移上限 0.09；亲和项系数 0.35、广布项 1.65、锚点项 0.42。':'');
+  const g=layout.diagnostics.all_broad;
+  const shift=data.summary.endToEnd?.model_results?.[$('model').value];
+  const coast=shift?.methods?.[$('coast').value];
+  const suffix=shift?' 组合扩张试验中，最大中心漂移 '+value(shift.max_center_shift)+'，最大抽样海岸漂移 '+value(coast?.max_sampled_coast_distance)+'。':'';
+  $('growth').textContent='广布邻接代理实现 '+g.realized+'/'+g.requested+'，至少 '+layout.diagnostics.graph_euler_lower_bound_unmet+
+    ' 对无法同时实现。保护水道下界 '+value(world.diagnostics.certified_min_water_gap)+'。'+suffix+' 第三大陆遮断接口 '+data.audit274.geometry[model][$('coast').value].third_mainland_crossings+' 对。';
+}
+function selectLevel(preserve=false){
+  const ids=level(),first=$('from').value,second=$('to').value;
+  for(const name of ['from','to'])$(name).replaceChildren(...ids.map(id=>{const o=text('option',label(id));o.value=id;return o}));
+  $('from').value=preserve&&ids.includes(first)?first:ids[0];
+  $('to').value=preserve&&ids.includes(second)?second:ids[1];
+  inspectPair();draw();
+}
+function region(id,selectedNode=null){
+  state.focus=id;
+  const r=data.regions[id];
+  $('regionTitle').textContent=selectedNode?.label ?? r?.label ?? '概览';
+  $('regionText').textContent=selectedNode?selectedNode.alias+' · '+selectedNode.id:r?.id ?? '选择地图上的区域，或搜索具体数学节点。';
+  $('facts').replaceChildren();
+  if(r){card($('facts'),'主归属节点',r.population);card($('facts'),'显示模块',r.modules)}
+  else{card($('facts'),'数学节点',data.stats.nodes);card($('facts'),'登记关系',data.stats.relations)}
+  if(level().includes(id))$('from').value=id;
+  inspectPair();draw();
+}
+function inspectPair(){
+  const a=$('from').value,b=$('to').value, kind=$('level').value;
+  $('comparison').replaceChildren();$('trace').replaceChildren();
+  if(!a||!b||a===b){$('comparisonNote').textContent='请选择两个不同的区域。';return}
+  const entry=data.pairs[kind][[a,b].sort().join('|')], content=$('content').value;
+  if(kind==='continent'){
+    const v=entry?.solver_input;
+    const field={lexical:'s_lexical',mixed:'s_governed',gated:'s_gated'}[content];
+    card($('comparison'),field?metrics[content]+'（领域对均值）':metrics[content]+'（领域亲和均值，非求解输入）',field?v?.[field]:entry?.scores?.[content]);
+    card($('comparison'),'实际大陆亲和输入',v?.affinity);
+    card($('comparison'),'大陆关系强度',v?.relation_strength);
+    card($('comparison'),'大陆广布分数',v?.broad_score);
+    card($('comparison'),'大陆接口分数',v?.port_score);
+    card($('comparison'),'大陆集中度（两端 HHI 几何均值）',v?.r_concentration?Math.sqrt(v.r_concentration[0]*v.r_concentration[1]):null);
+    card($('comparison'),'共同前提（领域对均值）',v?.r_common);
+    card($('comparison'),'门控 S 有观测领域对',v?`${v.observed_domains.s_gated}/${v.domain_pair_count}`:null);
+  }else{
+    card($('comparison'),metrics[content],entry?.scores?.[content]);
+    card($('comparison'),'关系广度',entry?.breadth);
+    card($('comparison'),'关系集中',entry?.concentration);
+    card($('comparison'),'关系强度',entry?.strength);
+    card($('comparison'),'共同前提',entry?.common);
+  }
+  card($('comparison'),'关系数',entry?.links?.length ?? 0);
+  const direct=entry?.links||[];
+  $('comparisonNote').textContent=direct.length?'显示真实直接关系，类型与方向来自权威图谱。最多展示前 40 条。':'本对区域无已登记直接关系。内容分数缺测与实测为零分别显示。';
+  if(kind==='continent'){
+    const p=selected().display_interfaces[[a,b].sort().join('|')];
+    if(p?.third_mainlands.length)$('comparisonNote').textContent+=' 直线经过 '+p.third_mainlands.map(label).join('、')+'；陆地段隐藏，不表示经由第三大陆，也不是规划航线。';
+    $('comparisonNote').textContent+=' 比较指标不参与实时重新求解。';
+  }
+  for(const id of direct.slice(0,40)){
+    const e=data.edges[id];if(!e)continue;
+    const details=text('details','','edge');
+    details.append(text('summary',label(e.source)+(e.directed?' → ':' ↔ ')+label(e.target)));
+    details.append(text('p',e.type+(e.strict?' · 严格':' · 非严格')));
+    details.append(text('p',id,'key'));
+    if(e.reason)details.append(text('p',e.reason,'note'));
+    $('trace').append(details);
+  }
+}
+function search(){
+  const query=$('search').value.trim().toLocaleLowerCase();$('results').replaceChildren();if(!query)return;
+  const all=[...Object.values(data.regions),...data.nodes];const matches=all.filter(r=>[r.id,r.label,r.alias].some(s=>String(s??'').toLocaleLowerCase().includes(query))).slice(0,12);
+  for(const r of matches){const b=text('button',r.label);b.type='button';b.append(text('small',r.alias??r.id));b.onclick=()=>{if(r.module){$('level').value='module';selectLevel();region(r.module,r)}else{$('level').value=r.kind;selectLevel();region(r.id)}$('results').replaceChildren()};$('results').append(b)}
+  if(!matches.length)$('results').append(text('span','无匹配','note'));
+}
+for(const id of ['from','to','content'])$(id).addEventListener('change',()=>{inspectPair();draw()});
+for(const id of ['model','coast','reserve','ports'])$(id).addEventListener('change',()=>{inspectPair();draw()});
+$('level').addEventListener('change',()=>{state.focus=null;selectLevel();region(null)});
+$('search').addEventListener('input',search);
+$('reset').onclick=()=>{Object.assign(state,{scale:1,x:0,y:0});draw()};
+let drag=null;
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,vx:state.x,vy:state.y}});
+canvas.addEventListener('pointermove',e=>{if(!drag)return;state.x=drag.vx+e.clientX-drag.x;state.y=drag.vy+e.clientY-drag.y;draw()});
+canvas.addEventListener('pointerup',e=>{if(!drag)return;const moved=Math.hypot(e.clientX-drag.x,e.clientY-drag.y);drag=null;if(moved>5)return;const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;const match=state.points.map(p=>[Math.hypot(p.x-x,p.y-y),p.id]).sort((a,b)=>a[0]-b[0])[0];if(match&&match[0]<42)region(match[1])});
+canvas.addEventListener('pointercancel',()=>drag=null);
+canvas.addEventListener('wheel',e=>{e.preventDefault();state.scale=Math.max(.65,Math.min(5,state.scale*Math.exp(-e.deltaY/600)));draw()},{passive:false});
+new ResizeObserver(draw).observe(canvas.parentElement);
+selectLevel();region(null);
+</script>
+</body></html>

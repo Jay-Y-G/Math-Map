@@ -1,0 +1,1017 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "415a6a2584fc516eb1bead313ce882f8e799521fd97059680971f5985f515324",
+  "routes": {
+    "NUM:num-round": {
+      "target_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "content_hash": "ba4c59dff73654d09ed349a5655c8ae8503789fd8e9da9f0bed76c3c39ee96db",
+      "steps": {
+        "NUM:num-round:half": {
+          "text": "[half] 在同一指数档，相邻浮点数间距为 β^(e−p+1)，就近舍入绝对误差不超过半间距。以该档下界 β^e 除得 u；对负数用绝对值，同理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-local": {
+      "target_id": "mg:9b67e342-3e22-5b5f-8587-38d7fdd2a53f",
+      "content_hash": "f7f580fd9e0fd704d43e3067e6c26412316b1fe59dc5fd51aafab2481afd1962",
+      "steps": {
+        "NUM:num-local:derivative": {
+          "text": "[derivative] Fréchet 展开余项为 o(‖h‖)，给上界；沿单位向量取 h=t v 得方向下界，再取上确界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-induced": {
+      "target_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "content_hash": "aab5ddd41dc60fdb57f55a58fcfe9ceffa23bdcb459ac49f362fee3ed0668b47",
+      "steps": {
+        "NUM:num-induced:linear": {
+          "text": "[linear] 在局部公式中 Df=A⁻¹。令 b=Ax，剩下的上确界为 sup ‖Ax‖/‖x‖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-inverse": {
+      "target_id": "mg:8cf25ae4-4b3d-55a8-82cc-465b94d41746",
+      "content_hash": "f8913b9da0abda2c3a03e705661f1a7fac38a2a669b18d83ae581f2be18fe688",
+      "steps": {
+        "NUM:num-inverse:series": {
+          "text": "[series] 写 A+E=A(I+B)，B=A⁻¹E。由从属范数的次乘性，Σ(−B)^k 绝对收敛。部分和乘 I+B 留 I−(−B)^{k+1}，取极限得逆，去常数项并求几何级数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-eta": {
+      "target_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662",
+      "content_hash": "c56c2ab35a8c63eacced4aae5b03ae30684768c3e65ed358717b4bdd45f5a200",
+      "steps": {
+        "NUM:num-eta:lower": {
+          "text": "[lower] 将 r=ΔA x̂−Δb 取范数，以两个扰动预算界定分母，得到下界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-resid": {
+      "target_id": "mg:9ba9ed12-fa57-5584-8bb4-25352434d33a",
+      "content_hash": "0c9e2918ccca14d16f9ca24f48e0d1a113b96aca20d8edcf7bbe346b1f24934e",
+      "steps": {
+        "NUM:num-resid:identity": {
+          "text": "[identity] 由残差定义减去精确等式得 x−x̂=A⁻¹r。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-resid:norm": {
+          "text": "[norm] 以从属范数分别界 ‖A⁻¹r‖ 与 ‖Ax‖，再代入 κ(A) 的定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 36
+        }
+      }
+    },
+    "NUM:num-transfer": {
+      "target_id": "mg:6507b737-7efe-5c15-abe2-257c92dd3ffb",
+      "content_hash": "7e0e03728672b2b8fb436087151f23ca54101b49863b56a896cdf54d7e8f82e8",
+      "steps": {
+        "NUM:num-transfer:subtract": {
+          "text": "[subtract] 由 (A+ΔA)(x̂−x)=Δb−ΔA x。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-transfer:bound": {
+          "text": "[bound] 逆扰动路线的几何级数给 ‖(A+ΔA)⁻¹‖≤‖A⁻¹‖/(1−κ(A)α)，再用 ‖b‖≤‖A‖‖x‖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 36
+        }
+      }
+    },
+    "NUM:num-growth": {
+      "target_id": "mg:0ec1bef5-93de-5bf4-a098-598c4a39531f",
+      "content_hash": "60d7665ae91a2a5439a2795287404d9c44312dda242a847a314dc8c38659beb3",
+      "steps": {
+        "NUM:num-growth:double": {
+          "text": "[double] 逐步应用消元更新；最大模列主元保证乘子模≤1，三角不等式给倍增上限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-lu-err": {
+      "target_id": "mg:71fb1b42-7ac4-58ac-94f9-2fd6b8261dca",
+      "content_hash": "e521d941c2e6f985fb3745e865fa52a2c7bfa058d5a04ce647a478c80a4eb768",
+      "steps": {
+        "NUM:num-lu-err:growth": {
+          "text": "[growth] 对部分主元，逐项用 |ℓ_ik|≤1 界定 |L̂||Û|，再对求和取上界，得到维数与实际增长依赖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 78
+        }
+      }
+    },
+    "NUM:num-lu-solve": {
+      "target_id": "mg:91b787e6-46bf-5692-bd2b-ca80af56a984",
+      "content_hash": "d250992772f5cc1859cc3e53e803cfdef1d772e56fb312a012ecc72432bdff00",
+      "steps": {
+        "NUM:num-lu-solve:factor": {
+          "text": "[factor] 取浮点因子后向等式和两次三角替代后向等式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-refine": {
+      "target_id": "mg:439056cf-c795-5b56-993b-a59b8963f8b3",
+      "content_hash": "64c38d5d8d900e128bca1a65ba4566e560983a38142da4075716fe88a582db31",
+      "steps": {
+        "NUM:num-refine:correction": {
+          "text": "[correction] r=Ae，修正是 Br，故 e_new=e−Br。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-hh-stable": {
+      "target_id": "mg:50554420-2262-5e2a-ab4f-817ac8d13619",
+      "content_hash": "1bfd14207dad234c8284aa90e14657129aedcb9ef16a0d6c206669929893608c",
+      "steps": {
+        "NUM:num-hh-stable:accumulate": {
+          "text": "[accumulate] 把各局部扰动移回输入坐标；正交变换保持 Frobenius 范数（逐列的欧氏范数），三角不等式累加，再用固定维数和小 u 吸收乘积高阶项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 68
+        }
+      }
+    },
+    "NUM:num-gram-cond": {
+      "target_id": "mg:759aec1b-d777-589c-8eb0-281992a7bdfa",
+      "content_hash": "3ef635c19e541f9bc8a9f46ab62329c4d0f50f54c87146a98692e2d63211c4c3",
+      "steps": {
+        "NUM:num-gram-cond:svd": {
+          "text": "[svd] 代 A=UΣV*，得 A*A=V diag(σ_i²)V*。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-gram-cond:ratio": {
+          "text": "[ratio] 对非奇异 Gram 矩阵应用谱条件数公式并取比值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 38
+        }
+      }
+    },
+    "NUM:num-qr-ls": {
+      "target_id": "mg:b26fee1e-02c2-55f4-a359-9761aa8773fc",
+      "content_hash": "7cadc68d5a5f70595695105c1af1046912b93a18d652207fffe5a60aa3d08605",
+      "steps": {
+        "NUM:num-qr-ls:thin": {
+          "text": "[thin] 取已有薄 QR 分解，并把 b 正交分解为 QQ*b 和余项，使用勾股关系。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-chol-solve": {
+      "target_id": "mg:0884ddb4-1068-5516-b365-078fc4a84710",
+      "content_hash": "2663ea472b6cfe15b61334bfd226ff447a41e32171391dfb7e3015772c5e7205",
+      "steps": {
+        "NUM:num-chol-solve:exact": {
+          "text": "[exact] 按已有 Cholesky 分解，正定性提供正对角，随后作两次三角求解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-svd-ls": {
+      "target_id": "mg:eebe4dce-08ac-539c-8532-063956ba35cf",
+      "content_hash": "e64fb5c9e305f388b705bbbf15646d0cfecafefd692e80d1c81c59c5382a0ad4",
+      "steps": {
+        "NUM:num-svd-ls:pseudoinverse": {
+          "text": "[pseudoinverse] 在正交奇异向量坐标中将已知伪逆仅应用到保留的正奇异值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-dot": {
+      "target_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "content_hash": "ae4d47f9470e7efa3fc1f431395b0a403f64b33df15a4de7d5eaccf1f87c7dd0",
+      "steps": {
+        "NUM:num-dot:expand": {
+          "text": "[expand] 逐次应用舍入模型并展开求和；每个 a_i x_i 恰带一次乘法误差及之后影响该项的加法误差，总数至多 n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-dot:sum": {
+          "text": "[sum] 每项因子积用 γ_n 界；逐项求绝对值后对矩阵各行应用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 64
+        }
+      }
+    },
+    "NUM:num-tri": {
+      "target_id": "mg:a118a328-5fad-5639-9947-ea5dbd8c5bb7",
+      "content_hash": "d10658c4390a09c5f6490cc88c23dbbe9ea84cf458edf7e257d98fa3412abc67",
+      "steps": {
+        "NUM:num-tri:unroll": {
+          "text": "[unroll] 对一行有 k 个已知项，令 s₀=b_i，s_j=fl(s_{j−1}−fl(t_ij x̂_j))，x̂_i=fl(s_k/t_ii)。用标准模型从 s_k 反解 s₀。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-tri:products": {
+          "text": "[products] 反解中对角系数乘除法和全部 k 次相减的逆因子；第 j 个非对角系数乘一次乘法因子和前 j−1 个相减的逆因子。最多 k+1≤n 个因子，分别应用 γ_n，且不引入任何原三角零项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 97
+        }
+      }
+    },
+    "NUM:num-cost": {
+      "target_id": "mg:09d81afa-ec06-57ed-b481-e673f3089fb3",
+      "content_hash": "d78ad72f1384c4e26f61c85af8d648df8f711e0c762836ba053c44a492e74700",
+      "steps": {
+        "NUM:num-cost:count": {
+          "text": "[count] 每步对剩余活动块的每个元素做常数次算术，累加活动块面积；三角替代累加活动行长度。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-svd-compute": {
+      "target_id": "mg:8cef8362-9bfe-5669-be26-544443dc52fa",
+      "content_hash": "0d97c83a01c8298cea63733817e6292f1e72c86d0375432f31ce8c353a236bf3",
+      "steps": {
+        "NUM:num-svd-compute:accumulation": {
+          "text": "[accumulation] 对双对角 B 使用 SVD，左右乘回酉矩阵，其乘积仍酉，给同一奇异值的 A 分解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "NUM:num-ls-sens": {
+      "target_id": "mg:f817c8ae-1a9b-5277-bd67-e8c861fe4040",
+      "content_hash": "070dc19aa61dd62cd0793f9d1eb0f3fff0184c0c398a5bae889d66ed742cea0c",
+      "steps": {
+        "NUM:num-ls-sens:differentiate": {
+          "text": "[differentiate] 原正规方程是 A*(Ax−b)=0；列满秩是开条件，解由可微的矩阵逆与乘积给出。沿 (A+tE,b+td) 逐项微分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NUM:num-ls-sens:solve": {
+          "text": "[solve] 得到 (A*A) Dx=A*(d−Ex)+E*r。左乘逆，使用满列秩 A⁺=(A*A)⁻¹ A*。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 77
+        },
+        "NUM:num-ls-sens:norm": {
+          "text": "[norm] 以 SVD 计算 A⁺ 及 Gram 逆的谱范数，分别为 1/σ_min 和 1/σ_min²。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 136
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2ac95441-a38f-5431-8c20-0014b0d7a578",
+      "source_id": "mg:bba43986-b6f3-55da-bf44-e65dddfb18d2",
+      "target_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "strict_eligible": true,
+      "target_statement_hash": "28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "source_version_id": "mg:bba43986-b6f3-55da-bf44-e65dddfb18d2@afb2bd5003685c04b324f041db49d808bcb39538bcf42044c78f4419729856f1",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-round",
+      "step_id": "NUM:num-round:half",
+      "step_text_hash": "ba4c59dff73654d09ed349a5655c8ae8503789fd8e9da9f0bed76c3c39ee96db",
+      "conditions": [
+        "除数非零；排除无效运算及上溢，不把正常范围相对界套在次正规区；输入编码误差另计。"
+      ],
+      "evidence_refs": [
+        "num:model"
+      ],
+      "review_id": "V190-NUM-NUM-FORMAT→NUM-ROUND",
+      "verification_level": "written_use_checked",
+      "actual_use": "在同一指数档，相邻浮点数间距为 β^(e−p+1)，就近舍入绝对误差不超过半间距。以该档下界 β^e 除得 u；对负数用绝对值，同理。"
+    },
+    {
+      "relation_id": "mg:684c616a-5b7b-5b9e-8ce0-6e3b965759f3",
+      "source_id": "mg:43b3554d-7f19-5aac-8544-ce758bc83d45",
+      "target_id": "mg:9b67e342-3e22-5b5f-8587-38d7fdd2a53f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d8a75c1dbf3fe09c313ade774aff3eb7bf70bb97a9dc7f0b86ccf8b4ba105f0",
+      "source_version_id": "mg:43b3554d-7f19-5aac-8544-ce758bc83d45@877ea45ce8605d092503ceef5383218fa411a26031d0043ea84ce0573e907b4a",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-local",
+      "step_id": "NUM:num-local:derivative",
+      "step_text_hash": "f7f580fd9e0fd704d43e3067e6c26412316b1fe59dc5fd51aafab2481afd1962",
+      "conditions": [
+        "固定输入、输出范数和数据；相对版本分母非零。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-K-43B3554D7F→NUM-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fréchet 展开余项为 o(‖h‖)，给上界；沿单位向量取 h=t v 得方向下界，再取上确界。"
+    },
+    {
+      "relation_id": "mg:c24e042b-237d-5df9-bc03-f5e65a7f49c7",
+      "source_id": "mg:9b67e342-3e22-5b5f-8587-38d7fdd2a53f",
+      "target_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "strict_eligible": true,
+      "target_statement_hash": "d5f0ba8e313d506d32ca27cee8c4103f54566620a9282451f71a084aeec8c294",
+      "source_version_id": "mg:9b67e342-3e22-5b5f-8587-38d7fdd2a53f@2d8a75c1dbf3fe09c313ade774aff3eb7bf70bb97a9dc7f0b86ccf8b4ba105f0",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-induced",
+      "step_id": "NUM:num-induced:linear",
+      "step_text_hash": "aab5ddd41dc60fdb57f55a58fcfe9ceffa23bdcb459ac49f362fee3ed0668b47",
+      "conditions": [
+        "A 为方阵非奇异；同一空间范数；只扰动 b 时的局部公式，κ(A) 是右端最坏情形。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-LOCAL→NUM-INDUCED",
+      "verification_level": "written_use_checked",
+      "actual_use": "在局部公式中 Df=A⁻¹。令 b=Ax，剩下的上确界为 sup ‖Ax‖/‖x‖。"
+    },
+    {
+      "relation_id": "mg:bf9d0f78-6974-56ab-b966-83749cf69806",
+      "source_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "target_id": "mg:8cf25ae4-4b3d-55a8-82cc-465b94d41746",
+      "strict_eligible": true,
+      "target_statement_hash": "6dbdcd7d4ce8149913c2af5776976ce2fca5d652307cc3930674ab3e21c2c29b",
+      "source_version_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a@d5f0ba8e313d506d32ca27cee8c4103f54566620a9282451f71a084aeec8c294",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-inverse",
+      "step_id": "NUM:num-inverse:series",
+      "step_text_hash": "f8913b9da0abda2c3a03e705661f1a7fac38a2a669b18d83ae581f2be18fe688",
+      "conditions": [
+        "同一从属范数，A 非奇异，E 与 A 同阶。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-INDUCED→NUM-INVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 A+E=A(I+B)，B=A⁻¹E。由从属范数的次乘性，Σ(−B)^k 绝对收敛。部分和乘 I+B 留 I−(−B)^{k+1}，取极限得逆，去常数项并求几何级数。"
+    },
+    {
+      "relation_id": "mg:557ca290-bba3-5577-b9a2-5db7fbbf535d",
+      "source_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3",
+      "target_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662",
+      "strict_eligible": true,
+      "target_statement_hash": "ce27c8aa153ac50bfef8b346244b1dbd077b8c7242eb98d916153d9e1af8582d",
+      "source_version_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3@5b5ec9d4fc229091b395993366b8ed0a5762ae03ec81014014ac7432e1920660",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-eta",
+      "step_id": "NUM:num-eta:lower",
+      "step_text_hash": "8eedd5c870186ebf90d54902add96093e5140d32e7f2bb3b67fbec1c3e0a346a",
+      "conditions": [
+        "分母正；实或复数据；不要求 ΔA 保持对称性或稀疏性。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-ERROR→NUM-ETA",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 r=ΔA x̂−Δb 取范数，以两个扰动预算界定分母，得到下界。"
+    },
+    {
+      "relation_id": "mg:17fb3b87-4681-5b5a-92d4-1a1459014a98",
+      "source_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3",
+      "target_id": "mg:9ba9ed12-fa57-5584-8bb4-25352434d33a",
+      "strict_eligible": true,
+      "target_statement_hash": "cafe8ba89a5271f2bfd3fd3478100c35adcf94264261bc75d38accfe831060eb",
+      "source_version_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3@5b5ec9d4fc229091b395993366b8ed0a5762ae03ec81014014ac7432e1920660",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-resid",
+      "step_id": "NUM:num-resid:identity",
+      "step_text_hash": "de9595fe5f284a7e8554bd128b42361520e3a71f8340016badf7f1a79fc9e682",
+      "conditions": [
+        "同一向量范数及其从属矩阵范数；r 是输入数据的精确残差。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-ERROR→NUM-RESID",
+      "verification_level": "written_use_checked",
+      "actual_use": "由残差定义减去精确等式得 x−x̂=A⁻¹r。"
+    },
+    {
+      "relation_id": "mg:686a57f9-afe6-5ae3-9639-7488d9481e35",
+      "source_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "target_id": "mg:9ba9ed12-fa57-5584-8bb4-25352434d33a",
+      "strict_eligible": true,
+      "target_statement_hash": "cafe8ba89a5271f2bfd3fd3478100c35adcf94264261bc75d38accfe831060eb",
+      "source_version_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a@d5f0ba8e313d506d32ca27cee8c4103f54566620a9282451f71a084aeec8c294",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-resid",
+      "step_id": "NUM:num-resid:norm",
+      "step_text_hash": "eefb82903665f37316296225557fb1743347e81723687ec65e5e00fbd8a44798",
+      "conditions": [
+        "同一向量范数及其从属矩阵范数；r 是输入数据的精确残差。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-INDUCED→NUM-RESID",
+      "verification_level": "written_use_checked",
+      "actual_use": "以从属范数分别界 ‖A⁻¹r‖ 与 ‖Ax‖，再代入 κ(A) 的定义。"
+    },
+    {
+      "relation_id": "mg:23d5a787-9361-5b8a-ae11-044b84354a52",
+      "source_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3",
+      "target_id": "mg:6507b737-7efe-5c15-abe2-257c92dd3ffb",
+      "strict_eligible": true,
+      "target_statement_hash": "9b00bb56454ec2878a171b04e919b99c1bc1ba05ebbe9ed4fb15badbaf70e9cb",
+      "source_version_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3@5b5ec9d4fc229091b395993366b8ed0a5762ae03ec81014014ac7432e1920660",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-transfer",
+      "step_id": "NUM:num-transfer:subtract",
+      "step_text_hash": "79951c48dde5e4d5662c533bfad61d92e367b091879ab5da819921592c29db13",
+      "conditions": [
+        "A 非奇异、b 非零，取同一从属范数，扰动满足所列条件。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-ERROR→NUM-TRANSFER",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 (A+ΔA)(x̂−x)=Δb−ΔA x。"
+    },
+    {
+      "relation_id": "mg:45d4c44a-682e-541b-8998-c65e51fe73bb",
+      "source_id": "mg:8cf25ae4-4b3d-55a8-82cc-465b94d41746",
+      "target_id": "mg:6507b737-7efe-5c15-abe2-257c92dd3ffb",
+      "strict_eligible": true,
+      "target_statement_hash": "9b00bb56454ec2878a171b04e919b99c1bc1ba05ebbe9ed4fb15badbaf70e9cb",
+      "source_version_id": "mg:8cf25ae4-4b3d-55a8-82cc-465b94d41746@6dbdcd7d4ce8149913c2af5776976ce2fca5d652307cc3930674ab3e21c2c29b",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-transfer",
+      "step_id": "NUM:num-transfer:bound",
+      "step_text_hash": "24e831dba6464b435de95c4ee038baa703ca4764646a60e1651f5f15cfdd5d38",
+      "conditions": [
+        "A 非奇异、b 非零，取同一从属范数，扰动满足所列条件。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-INVERSE→NUM-TRANSFER",
+      "verification_level": "written_use_checked",
+      "actual_use": "逆扰动路线的几何级数给 ‖(A+ΔA)⁻¹‖≤‖A⁻¹‖/(1−κ(A)α)，再用 ‖b‖≤‖A‖‖x‖。"
+    },
+    {
+      "relation_id": "mg:e8e3dacf-f22d-5c43-87fa-1a666f064a10",
+      "source_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a",
+      "target_id": "mg:6507b737-7efe-5c15-abe2-257c92dd3ffb",
+      "strict_eligible": true,
+      "target_statement_hash": "9b00bb56454ec2878a171b04e919b99c1bc1ba05ebbe9ed4fb15badbaf70e9cb",
+      "source_version_id": "mg:0c90af57-b18b-51d1-b448-31aaa130d77a@d5f0ba8e313d506d32ca27cee8c4103f54566620a9282451f71a084aeec8c294",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-transfer",
+      "step_id": "NUM:num-transfer:bound",
+      "step_text_hash": "24e831dba6464b435de95c4ee038baa703ca4764646a60e1651f5f15cfdd5d38",
+      "conditions": [
+        "A 非奇异、b 非零，取同一从属范数，扰动满足所列条件。"
+      ],
+      "evidence_refs": [
+        "num:conditioning"
+      ],
+      "review_id": "V190-NUM-NUM-INDUCED→NUM-TRANSFER",
+      "verification_level": "written_use_checked",
+      "actual_use": "逆扰动路线的几何级数给 ‖(A+ΔA)⁻¹‖≤‖A⁻¹‖/(1−κ(A)α)，再用 ‖b‖≤‖A‖‖x‖。"
+    },
+    {
+      "relation_id": "mg:ba12caca-c8b7-5581-8af9-8a28e6ec495f",
+      "source_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a",
+      "target_id": "mg:0ec1bef5-93de-5bf4-a098-598c4a39531f",
+      "strict_eligible": true,
+      "target_statement_hash": "4232a5527b20c82d9a52fb4a67be66a2684ec683a20b0b241059074b5c484d6e",
+      "source_version_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a@b629fceee470140d88a8bb111a58d67bd8449ccbef4c045aab87f9fec0ec8ff0",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-growth",
+      "step_id": "NUM:num-growth:double",
+      "step_text_hash": "c53bce056c6afa49761b5641ccba740bbbf6ed5ed5f5f8ffa86747b444b53b92",
+      "conditions": [
+        "讨论精确消元的增长；浮点误差估计应看实际因子/增长；主元非零。"
+      ],
+      "evidence_refs": [
+        "num:lu"
+      ],
+      "review_id": "V190-NUM-NUM-PIVOT→NUM-GROWTH",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐步应用消元更新；最大模列主元保证乘子模≤1，三角不等式给倍增上限。"
+    },
+    {
+      "relation_id": "mg:8e2d750e-85ff-5d71-ab08-a1bc88b63c12",
+      "source_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a",
+      "target_id": "mg:71fb1b42-7ac4-58ac-94f9-2fd6b8261dca",
+      "strict_eligible": true,
+      "target_statement_hash": "9bc9a79f1a1dcb6ccc26b3f35c9543433e65c3facb8f856d645089248a48c6a2",
+      "source_version_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a@b629fceee470140d88a8bb111a58d67bd8449ccbef4c045aab87f9fec0ec8ff0",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-lu-err",
+      "step_id": "NUM:num-lu-err:growth",
+      "step_text_hash": "c35a784eb24e7d03f462f4adb1a5d3a9e82e04b9a18223cbd2b9130d3bbd9832",
+      "conditions": [
+        "实数就近舍入、标准模型、无异常、n u<1；使用经典标量消元的定理，不对其他分块或混合精度实现共用常数。"
+      ],
+      "evidence_refs": [
+        "num:lu"
+      ],
+      "review_id": "V190-NUM-NUM-PIVOT→NUM-LU-ERR",
+      "verification_level": "written_use_checked",
+      "actual_use": "对部分主元，逐项用 |ℓ_ik|≤1 界定 |L̂||Û|，再对求和取上界，得到维数与实际增长依赖。"
+    },
+    {
+      "relation_id": "mg:a0652748-70c8-5358-be72-309f722f2169",
+      "source_id": "mg:71fb1b42-7ac4-58ac-94f9-2fd6b8261dca",
+      "target_id": "mg:91b787e6-46bf-5692-bd2b-ca80af56a984",
+      "strict_eligible": true,
+      "target_statement_hash": "ab2d165e1b68f12ba5a3f2a9bd84c5f59aab2e308bb2a6f51a0fc8133797d172",
+      "source_version_id": "mg:71fb1b42-7ac4-58ac-94f9-2fd6b8261dca@9bc9a79f1a1dcb6ccc26b3f35c9543433e65c3facb8f856d645089248a48c6a2",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-lu-solve",
+      "step_id": "NUM:num-lu-solve:factor",
+      "step_text_hash": "f14f6130605d83aba837d492410d3b290e5ec5c3a8a56a329e6c69dfd7eab245",
+      "conditions": [
+        "实方阵；计算因子非奇异；扰动来自指定三角替代模型，前向精度还取决于条件。"
+      ],
+      "evidence_refs": [
+        "num:lu"
+      ],
+      "review_id": "V190-NUM-NUM-LU-ERR→NUM-LU-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取浮点因子后向等式和两次三角替代后向等式。"
+    },
+    {
+      "relation_id": "mg:49b33007-3668-591a-9c35-adb96641078d",
+      "source_id": "mg:a118a328-5fad-5639-9947-ea5dbd8c5bb7",
+      "target_id": "mg:91b787e6-46bf-5692-bd2b-ca80af56a984",
+      "strict_eligible": true,
+      "target_statement_hash": "ab2d165e1b68f12ba5a3f2a9bd84c5f59aab2e308bb2a6f51a0fc8133797d172",
+      "source_version_id": "mg:a118a328-5fad-5639-9947-ea5dbd8c5bb7@d08896b3c7adfe180f212d018b1615b8bf9640390c35d19eb1b828f7f2d2a949",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-lu-solve",
+      "step_id": "NUM:num-lu-solve:factor",
+      "step_text_hash": "f14f6130605d83aba837d492410d3b290e5ec5c3a8a56a329e6c69dfd7eab245",
+      "conditions": [
+        "实方阵；计算因子非奇异；扰动来自指定三角替代模型，前向精度还取决于条件。"
+      ],
+      "evidence_refs": [
+        "num:lu"
+      ],
+      "review_id": "V190-NUM-NUM-TRI→NUM-LU-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取浮点因子后向等式和两次三角替代后向等式。"
+    },
+    {
+      "relation_id": "mg:68543f07-e167-579d-a424-6b51f55baf82",
+      "source_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3",
+      "target_id": "mg:439056cf-c795-5b56-993b-a59b8963f8b3",
+      "strict_eligible": true,
+      "target_statement_hash": "9d93c1215a25f96ec4c0c7cf655b416990ff0d0dfba6f8d5f912c8c8615e79c3",
+      "source_version_id": "mg:6c0e1c0f-dd55-5c51-9cac-5dac264a3ef3@5b5ec9d4fc229091b395993366b8ed0a5762ae03ec81014014ac7432e1920660",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-refine",
+      "step_id": "NUM:num-refine:correction",
+      "step_text_hash": "64c38d5d8d900e128bca1a65ba4566e560983a38142da4075716fe88a582db31",
+      "conditions": [
+        "固定线性 B 的收缩充分条件 ‖I−BA‖<1；该条件本身未覆盖浮点停滞和终止准则。"
+      ],
+      "evidence_refs": [
+        "num:refine"
+      ],
+      "review_id": "V190-NUM-NUM-ERROR→NUM-REFINE",
+      "verification_level": "written_use_checked",
+      "actual_use": "r=Ae，修正是 Br，故 e_new=e−Br。"
+    },
+    {
+      "relation_id": "mg:6e2d83c7-d788-5ef9-bf6e-1dadca1ec684",
+      "source_id": "mg:c1f5973e-4f5b-5562-93ea-492e1ff593bb",
+      "target_id": "mg:50554420-2262-5e2a-ab4f-817ac8d13619",
+      "strict_eligible": true,
+      "target_statement_hash": "9592008f45cf9bfd0dccdce247c0253f8998ceaf93b2b53bc171492826f25c18",
+      "source_version_id": "mg:c1f5973e-4f5b-5562-93ea-492e1ff593bb@bf1e84f8f916d8e8fb31fe2dbf37f1642555b466a8aafe05542b56ccd49e32ab",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-hh-stable",
+      "step_id": "NUM:num-hh-stable:accumulate",
+      "step_text_hash": "6d174d647546f1fdfc163039a809153e1282d4e55d6bd65dca989b5470f04816",
+      "conditions": [
+        "实 m×n、m≥n；标准舍入模型及反射构造、矩阵更新无异常；C 依维数及该实现，未提供统一固定常数。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-NUM-ORTHO→NUM-HH-STABLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "把各局部扰动移回输入坐标；正交变换保持 Frobenius 范数（逐列的欧氏范数），三角不等式累加，再用固定维数和小 u 吸收乘积高阶项。"
+    },
+    {
+      "relation_id": "mg:00284e41-50e4-55a3-8c1f-c46e3725d2eb",
+      "source_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+      "target_id": "mg:759aec1b-d777-589c-8eb0-281992a7bdfa",
+      "strict_eligible": true,
+      "target_statement_hash": "c8c30b412b219bf5cf28c940df707c7680a5a4406b50402b1b351898a369a0bb",
+      "source_version_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef@df275e1caee814d4b28c2968454dc7557f84612bc6c0cccd0bd4235a19a422c1",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-gram-cond",
+      "step_id": "NUM:num-gram-cond:svd",
+      "step_text_hash": "7d557d875c29679a1ccfd3a2b44cef74a1e40de44b702fbaeb1280ab2b3822d1",
+      "conditions": [
+        "实或复 m×n，m≥n≥1，列满秩；实数时 A*=Aᵀ。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-4089F9F337→NUM-GRAM-COND",
+      "verification_level": "written_use_checked",
+      "actual_use": "代 A=UΣV*，得 A*A=V diag(σ_i²)V*。"
+    },
+    {
+      "relation_id": "mg:7cef5c2c-8a19-5d65-9f0c-256bea63c356",
+      "source_id": "mg:3ad1cb54-b3d4-5d72-8d5c-5d3726dceadf",
+      "target_id": "mg:759aec1b-d777-589c-8eb0-281992a7bdfa",
+      "strict_eligible": true,
+      "target_statement_hash": "c8c30b412b219bf5cf28c940df707c7680a5a4406b50402b1b351898a369a0bb",
+      "source_version_id": "mg:3ad1cb54-b3d4-5d72-8d5c-5d3726dceadf@751c81de92add54f4d7dc837fc256551c6aee0f412e8a08c1bd28698284c9f76",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-gram-cond",
+      "step_id": "NUM:num-gram-cond:ratio",
+      "step_text_hash": "f9714c3b83c1b3ac0fa722a4a6642abe81ef7668250ef921336fe2d6f80e858f",
+      "conditions": [
+        "实或复 m×n，m≥n≥1，列满秩；实数时 A*=Aᵀ。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-3AD1CB54B3→NUM-GRAM-COND",
+      "verification_level": "written_use_checked",
+      "actual_use": "对非奇异 Gram 矩阵应用谱条件数公式并取比值。"
+    },
+    {
+      "relation_id": "mg:fe0548e1-976a-53e2-903e-c39fed0cfc91",
+      "source_id": "mg:49c90863-79c9-5ab2-9a88-7a3aaa53f3bc",
+      "target_id": "mg:b26fee1e-02c2-55f4-a359-9761aa8773fc",
+      "strict_eligible": true,
+      "target_statement_hash": "a137d85f612f00c357d1ec0dabb296480ba005771479702b5e6de5163b29825d",
+      "source_version_id": "mg:49c90863-79c9-5ab2-9a88-7a3aaa53f3bc@f3157a8e282d527e8155a73210ca9996360908084e091bdf0c4953dda3140fde",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-qr-ls",
+      "step_id": "NUM:num-qr-ls:thin",
+      "step_text_hash": "460fecc6a010a84f20dc1c13338063b83af4ea66408a33208a22a9f14647aa60",
+      "conditions": [
+        "m≥n、列满秩、欧氏最小二乘；任意秩考虑伪逆或阈值；最小二乘对 A 的敏感性还依赖残差。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-49C9086379→NUM-QR-LS",
+      "verification_level": "written_use_checked",
+      "actual_use": "取已有薄 QR 分解，并把 b 正交分解为 QQ*b 和余项，使用勾股关系。"
+    },
+    {
+      "relation_id": "mg:c1e3686d-3586-5dfa-b692-63a86833639e",
+      "source_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a",
+      "target_id": "mg:0884ddb4-1068-5516-b365-078fc4a84710",
+      "strict_eligible": true,
+      "target_statement_hash": "fdfa6935a27d5445241e6871e33009dca8041e90de94d5458b3c6f082f9afda6",
+      "source_version_id": "mg:c17a4596-56f8-59a1-bb4f-c25db4599b5a@12727bd8ca4677777a5aca9062777d18de6a2abe1fb0629d4321a1917efe666c",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-chol-solve",
+      "step_id": "NUM:num-chol-solve:exact",
+      "step_text_hash": "4866899084b9a2f8c20928ad5f06b30dba9393e91456324b0ab782da8dedeb73",
+      "conditions": [
+        "实对称正定；正常浮点范围，经典算法，(n+1)u<1；复数对应 Hermitian 正定与共轭转置。仅成功时应用因子误差界。"
+      ],
+      "evidence_refs": [
+        "num:chol"
+      ],
+      "review_id": "V190-NUM-K-C17A459656→NUM-CHOL-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "按已有 Cholesky 分解，正定性提供正对角，随后作两次三角求解。"
+    },
+    {
+      "relation_id": "mg:4f8471d9-f4dd-5777-9578-241866200c6f",
+      "source_id": "mg:0171a062-0623-54d1-b995-e1b29684680d",
+      "target_id": "mg:eebe4dce-08ac-539c-8532-063956ba35cf",
+      "strict_eligible": true,
+      "target_statement_hash": "9739068f9ed7624cdf8f3c4101e4927f786bb4049c64ebd3be2a61b618dbc23d",
+      "source_version_id": "mg:0171a062-0623-54d1-b995-e1b29684680d@5ac11546b312169224c6d2468760c02faa9504c6568c35435afa89420669091e",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-svd-ls",
+      "step_id": "NUM:num-svd-ls:pseudoinverse",
+      "step_text_hash": "3f7da042e06ba5572db879c21ab18683ac3724a3569b1293c24523dce0ebe2e8",
+      "conditions": [
+        "固定 SVD 顺序与阈值，τ≥0；阈值附近的分类随扰动变化；τ>0 时一般得到截断问题的解。"
+      ],
+      "evidence_refs": [
+        "num:svd"
+      ],
+      "review_id": "V190-NUM-K-0171A06206→NUM-SVD-LS",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正交奇异向量坐标中将已知伪逆仅应用到保留的正奇异值。"
+    },
+    {
+      "relation_id": "mg:4abff8eb-91a1-5c89-86dd-a630d6b1fd9b",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "strict_eligible": true,
+      "target_statement_hash": "fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-dot",
+      "step_id": "NUM:num-dot:expand",
+      "step_text_hash": "10f5750a86045815d66e951be7b7e1f6c3807c578650e85b6dbf235dbfb565cd",
+      "conditions": [
+        "实数普通标量乘加，首项初始化为第一个乘积；无上溢和破坏标准相对模型的下溢；nu<1。"
+      ],
+      "evidence_refs": [
+        "num:round"
+      ],
+      "review_id": "V190-NUM-NUM-ROUND→NUM-DOT",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐次应用舍入模型并展开求和；每个 a_i x_i 恰带一次乘法误差及之后影响该项的加法误差，总数至多 n。"
+    },
+    {
+      "relation_id": "mg:f0a80f1a-b281-5566-bf11-a1dfebeaa14d",
+      "source_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95",
+      "target_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "strict_eligible": true,
+      "target_statement_hash": "fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "source_version_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95@dda60edeebc7afb350091cfd8ae2142da7748096cb4cc79c4d4dd3949167331c",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-dot",
+      "step_id": "NUM:num-dot:sum",
+      "step_text_hash": "7672e13cbcca3d99fb6b7eb525df954fbfd5ebf1062b230113c9319ef02eabe5",
+      "conditions": [
+        "实数普通标量乘加，首项初始化为第一个乘积；无上溢和破坏标准相对模型的下溢；nu<1。"
+      ],
+      "evidence_refs": [
+        "num:round"
+      ],
+      "review_id": "V190-NUM-NUM-GAMMA→NUM-DOT",
+      "verification_level": "written_use_checked",
+      "actual_use": "每项因子积用 γ_n 界；逐项求绝对值后对矩阵各行应用。"
+    },
+    {
+      "relation_id": "mg:c8f045d7-5f58-5b84-b20d-4f37658e2de8",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:a118a328-5fad-5639-9947-ea5dbd8c5bb7",
+      "strict_eligible": true,
+      "target_statement_hash": "d08896b3c7adfe180f212d018b1615b8bf9640390c35d19eb1b828f7f2d2a949",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-tri",
+      "step_id": "NUM:num-tri:unroll",
+      "step_text_hash": "dec74b4304b121e46cc0dd20ef887aecf821fba3b333745dc52f443046854765",
+      "conditions": [
+        "精确输入、标准相对模型、全部中间运算正常，nu<1；这里采用逐项相减的标量算法。"
+      ],
+      "evidence_refs": [
+        "num:tri"
+      ],
+      "review_id": "V190-NUM-NUM-ROUND→NUM-TRI",
+      "verification_level": "written_use_checked",
+      "actual_use": "对一行有 k 个已知项，令 s₀=b_i，s_j=fl(s_{j−1}−fl(t_ij x̂_j))，x̂_i=fl(s_k/t_ii)。用标准模型从 s_k 反解 s₀。"
+    },
+    {
+      "relation_id": "mg:9b642ac6-83f5-58e0-93a2-a2b40ebbd0af",
+      "source_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95",
+      "target_id": "mg:a118a328-5fad-5639-9947-ea5dbd8c5bb7",
+      "strict_eligible": true,
+      "target_statement_hash": "d08896b3c7adfe180f212d018b1615b8bf9640390c35d19eb1b828f7f2d2a949",
+      "source_version_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95@dda60edeebc7afb350091cfd8ae2142da7748096cb4cc79c4d4dd3949167331c",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-tri",
+      "step_id": "NUM:num-tri:products",
+      "step_text_hash": "7c759237bed1673a0bb8e3d3f86a78fcb78b5b1d17d6a02ecb0080a1ec152e36",
+      "conditions": [
+        "精确输入、标准相对模型、全部中间运算正常，nu<1；这里采用逐项相减的标量算法。"
+      ],
+      "evidence_refs": [
+        "num:tri"
+      ],
+      "review_id": "V190-NUM-NUM-GAMMA→NUM-TRI",
+      "verification_level": "written_use_checked",
+      "actual_use": "反解中对角系数乘除法和全部 k 次相减的逆因子；第 j 个非对角系数乘一次乘法因子和前 j−1 个相减的逆因子。最多 k+1≤n 个因子，分别应用 γ_n，且不引入任何原三角零项。"
+    },
+    {
+      "relation_id": "mg:ddd1cde7-7a6b-5027-bd75-3124abee7ff5",
+      "source_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a",
+      "target_id": "mg:09d81afa-ec06-57ed-b481-e673f3089fb3",
+      "strict_eligible": true,
+      "target_statement_hash": "da6123f43a488959278576032ce9a201e6cee5586d5294755fd5bd6af733ca58",
+      "source_version_id": "mg:687e3779-4f3a-55eb-bf00-448dead9cd3a@b629fceee470140d88a8bb111a58d67bd8449ccbef4c045aab87f9fec0ec8ff0",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-cost",
+      "step_id": "NUM:num-cost:count",
+      "step_text_hash": "d78ad72f1384c4e26f61c85af8d648df8f711e0c762836ba053c44a492e74700",
+      "conditions": [
+        "朴素密集实现，计数单位为标量算术；不是运行时间或误差保证。"
+      ],
+      "evidence_refs": [
+        "num:lu"
+      ],
+      "review_id": "V190-NUM-NUM-PIVOT→NUM-COST",
+      "verification_level": "written_use_checked",
+      "actual_use": "每步对剩余活动块的每个元素做常数次算术，累加活动块面积；三角替代累加活动行长度。"
+    },
+    {
+      "relation_id": "mg:5269864e-995c-5f2b-aca9-a212d6ed3108",
+      "source_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+      "target_id": "mg:8cef8362-9bfe-5669-be26-544443dc52fa",
+      "strict_eligible": true,
+      "target_statement_hash": "56f82db210a13dab1a639f18444a8cbfd8b48ae2334181452d5b9f45ba80fc26",
+      "source_version_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef@df275e1caee814d4b28c2968454dc7557f84612bc6c0cccd0bd4235a19a422c1",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-svd-compute",
+      "step_id": "NUM:num-svd-compute:accumulation",
+      "step_text_hash": "646124decb3ec842e47087356730055abfe9e3d7cf15bf0965c46f7f106fbb73",
+      "conditions": [
+        "实或复密集矩阵；对应实现成功完成；输入范围、缩放及具体误差保证见 LAPACK 说明。"
+      ],
+      "evidence_refs": [
+        "num:svd_impl"
+      ],
+      "review_id": "V190-NUM-K-4089F9F337→NUM-SVD-COMPUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对双对角 B 使用 SVD，左右乘回酉矩阵，其乘积仍酉，给同一奇异值的 A 分解。"
+    },
+    {
+      "relation_id": "mg:5484a65a-e1a1-5c3b-a74b-ef5edc0509bd",
+      "source_id": "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+      "target_id": "mg:f817c8ae-1a9b-5277-bd67-e8c861fe4040",
+      "strict_eligible": true,
+      "target_statement_hash": "6d73f84f7542b69448ff34cc2f73e7c3b2b7aaf6cc11e4635f5bc0a8b3742f65",
+      "source_version_id": "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5@8c08671cb94a08fc84101c220646d9ceb681fe6c2e186b37452bafea9b2e5c8f",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-ls-sens",
+      "step_id": "NUM:num-ls-sens:differentiate",
+      "step_text_hash": "a66ab0a9d0533593a3725b528cb7f31a317c9b480836344bfe09fdf909668834",
+      "conditions": [
+        "实或复 m×n、列满秩；复情形对实参数求导；只给局部一阶结论。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-CA15FFB6B8→NUM-LS-SENS",
+      "verification_level": "written_use_checked",
+      "actual_use": "原正规方程是 A*(Ax−b)=0；列满秩是开条件，解由可微的矩阵逆与乘积给出。沿 (A+tE,b+td) 逐项微分。"
+    },
+    {
+      "relation_id": "mg:0ad9f59f-dd57-56b0-a177-dc8c275eb433",
+      "source_id": "mg:0171a062-0623-54d1-b995-e1b29684680d",
+      "target_id": "mg:f817c8ae-1a9b-5277-bd67-e8c861fe4040",
+      "strict_eligible": true,
+      "target_statement_hash": "6d73f84f7542b69448ff34cc2f73e7c3b2b7aaf6cc11e4635f5bc0a8b3742f65",
+      "source_version_id": "mg:0171a062-0623-54d1-b995-e1b29684680d@5ac11546b312169224c6d2468760c02faa9504c6568c35435afa89420669091e",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-ls-sens",
+      "step_id": "NUM:num-ls-sens:solve",
+      "step_text_hash": "951f3642f159ee03cb676e67c2ef2975ba91fd69496514f304b42cc5731ac0d9",
+      "conditions": [
+        "实或复 m×n、列满秩；复情形对实参数求导；只给局部一阶结论。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-0171A06206→NUM-LS-SENS",
+      "verification_level": "written_use_checked",
+      "actual_use": "得到 (A*A) Dx=A*(d−Ex)+E*r。左乘逆，使用满列秩 A⁺=(A*A)⁻¹ A*。"
+    },
+    {
+      "relation_id": "mg:facdadfd-c5a0-5430-9f40-6221f33632aa",
+      "source_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+      "target_id": "mg:f817c8ae-1a9b-5277-bd67-e8c861fe4040",
+      "strict_eligible": true,
+      "target_statement_hash": "6d73f84f7542b69448ff34cc2f73e7c3b2b7aaf6cc11e4635f5bc0a8b3742f65",
+      "source_version_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef@df275e1caee814d4b28c2968454dc7557f84612bc6c0cccd0bd4235a19a422c1",
+      "locator_kind": "proof_step",
+      "route_id": "NUM:num-ls-sens",
+      "step_id": "NUM:num-ls-sens:norm",
+      "step_text_hash": "81365087926e7c0ef8530ccc0ada55203e81a2926940f28b3270e9b68278acbe",
+      "conditions": [
+        "实或复 m×n、列满秩；复情形对实参数求导；只给局部一阶结论。"
+      ],
+      "evidence_refs": [
+        "num:ls"
+      ],
+      "review_id": "V190-NUM-K-4089F9F337→NUM-LS-SENS",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 SVD 计算 A⁺ 及 Gram 逆的谱范数，分别为 1/σ_min 和 1/σ_min²。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,101 @@
+{
+  "smoothness": {
+    "label": "连续与光滑性",
+    "nodes": [
+      "K-AF03A7A94F",
+      "K-D9D3FD7543",
+      "K-239CC55EB3",
+      "K-47DD445C05",
+      "K-21E2AC0BAE",
+      "K-FC75BCE6E0",
+      "K-509037D808",
+      "K-F009F9C1EA",
+      "K-58ED4B80A3",
+      "K-618872481C",
+      "K-2F854FB8D6",
+      "K-D68875B502",
+      "K-73766F0E22"
+    ],
+    "templates": [
+      "continuity_atlas",
+      "continuity_profile"
+    ],
+    "boundary": "一元内点可导、Fréchet可微、偏导连续是不同条件。C^k图为实轴上教学示例，不是新增权威结论。"
+  },
+  "linear": {
+    "label": "线性代数",
+    "nodes": [
+      "K-BD1BBAC5DE",
+      "K-4A53BB639C",
+      "K-652A6FA381",
+      "K-6551C43973",
+      "K-4089F9F337",
+      "K-41AC48DE39",
+      "K-45B07D5775",
+      "K-D52423C882",
+      "K-89E99928C7",
+      "K-B5F33BDC5F",
+      "K-A4D58FB749",
+      "K-F02BC8223C",
+      "K-6DE51950E0",
+      "K-CA15FFB6B8",
+      "K-C31A34EDB4"
+    ],
+    "templates": [
+      "decomposition_rooms",
+      "decomposition_vectors",
+      "equivalence_paired"
+    ],
+    "boundary": "正交投影示例在R²；Jordan分解未断言正交。维数不是建筑面积；商与像保持不同数学身份。"
+  },
+  "fourier_pde": {
+    "label": "Fourier 与 PDE",
+    "nodes": [
+      "K-A90FED3F27",
+      "K-607404FFF1",
+      "K-BDD3E95EF6",
+      "K-C79206B77C",
+      "K-89E99928C7",
+      "K-F79E20DF77",
+      "K-550442B78B",
+      "K-A2B07F4675",
+      "COV-HEATMODES",
+      "COV-HEATDIRICHLET",
+      "COV-HEATL2",
+      "COV-WAVE1D",
+      "K-DE9E966241",
+      "ODE-LINEAR",
+      "K-00326B9272",
+      "K-F6169E2D17",
+      "K-85A9AD935C"
+    ],
+    "templates": [
+      "decomposition_rooms",
+      "fourier_modal_profile"
+    ],
+    "boundary": "有限区间正弦模态与实直线Fourier半群不同。正交性、完备性及收敛类型须保留原条件；道路不自动构成充分证明。"
+  },
+  "logic_set": {
+    "label": "集合论与逻辑",
+    "nodes": [
+      "K-5E472E9E75",
+      "V14-SET-equiv",
+      "V14-SET-order",
+      "V14-SET-rec",
+      "ST-TRANSIND",
+      "ST-ZORN",
+      "CB-LOCALPOSET",
+      "FL-COMPACTNESS",
+      "MT-GENERAL-COMPACT",
+      "MT-THEORY",
+      "MT-FINITE-SAT",
+      "MT-NONSTANDARD"
+    ],
+    "templates": [
+      "neutral_text",
+      "order_dag",
+      "equivalence_paired"
+    ],
+    "boundary": "有限幂集偏序图只是独立教学示意，逻辑紧致不是拓扑紧致；不可视化的语义、外部前提和未知状态以文本显示。"
+  }
+}

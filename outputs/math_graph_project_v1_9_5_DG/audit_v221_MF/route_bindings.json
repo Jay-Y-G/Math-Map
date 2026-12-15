@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "93f5db4ba0f4769e21b49a9d1c196983dfd186110fc8c4d800655daa0d892f08",
+  "routes": {
+    "MF221:K-E387EBEE2B": {
+      "target_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33",
+      "content_hash": "01737c2bc48c9e199033add16a0398f3cebc74ee8e9a51c8136b48298e59f133",
+      "steps": {
+        "MF221:K-E387EBEE2B:refine": {
+          "text": "[refine] 给简单函数的两个不交表示，按所有原集合交集和补集细分为同一有限分割。在每个格上函数值相等，测度有限可加性给各系数贡献相同，含无限格仍只作非负相加，0·∞=0。故表示无关、正齐次和有限非负可加。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MF221:K-E387EBEE2B:monotone": {
+          "text": "[monotone] 若 s≤t，在同一细分上比较系数给积分保序。非负可测积分取下方有限简单函数积分的上确界。本节点先只证有限简单函数的基本性质，一般函数的加法用已有单调收敛另证。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 107
+        }
+      }
+    },
+    "MF221:MF-PRODUCT": {
+      "target_id": "mg:1f357928-457f-5ecc-8f47-a085f1161130",
+      "content_hash": "406404b0cc834493255f2b90b483752917786e7485f64d6dd91ec414bf3b0125",
+      "steps": {
+        "MF221:MF-PRODUCT:sections": {
+          "text": "[sections] 积 σ 代数定义为矩形生成的 σ 代数。矩形 A×B 的 x 截面为 B 或空集，y 截面为 A 或空集。对固定 x，(Eᶜ)_x=(E_x)ᶜ，(∪E_j)_x=∪(E_j)_x；另一方向相同。两方向每个截面可测的集合类是包含所有矩形的 σ 代数，故含整个积 σ 代数。对积可测 f，以 {f>t} 的截面证明函数截面可测。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MF221:MF-PRODUCT:dynkin": {
+          "text": "[dynkin] 先在有限测度 X,Y 上。为完整给出 π-λ 引理，令 D 是包含矩形 π 系统（含全集）的最小 λ 系统。固定矩形 P，{E:E∩P∈D} 在 E∈D 的约束下用嵌套差与不交并证明为 λ 系统，因而含 D。随后固定 E∈D，再对 F∩E 作同一论证，得 D 对有限交封闭。λ 系统加有限交即 σ 代数：补集封闭，任意可数并先分解成不交差。因此 D 是矩形生成的整个 σ 代数。两个有限测度总量相同且在矩形一致时，相等类为 λ 系统，故处处相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 176
+        },
+        "MF221:MF-PRODUCT:finite": {
+          "text": "[finite] 有限因子下取 C 为这样的 E：x↦ν(E_x)、y↦μ(E^y) 可测且其积分相等。矩形属于 C，含全集。补集用 ν(Y)−ν(E_x) 及有限积分相减，两个方向都有限；不交并逐截面可数可加，再对递增部分和用因子空间的 MCT。故 C 是 λ 系统，由上步覆盖积 σ 代数。m(E)=∫ν(E_x)dμ 因相同 MCT 论证为可数可加的测度，矩形值为 μ(A)ν(B)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 410
+        },
+        "MF221:MF-PRODUCT:exhaust": {
+          "text": "[exhaust] σ 有限时选 X_j↑X、Y_j↑Y，有限测度，令 B_j=X_j×Y_j。对 E∩B_j 用有限结论（因子取迹 σ 代数）。函数 1_{X_j}(x)ν(E_x∩Y_j) 递增趋 ν(E_x)，两次因子 MCT 给两个方向的积分相同，允许 ∞。由逐截面可加和因子 MCT 得全局 m 可数可加，矩形公式含零与无穷时按非负积分约定。各 B_j 上有限测度的一致性用上一步唯一性，限制矩形生成 B_j 的迹 σ 代数。任意满足矩形公式的测度在 B_j 限制上相同，连续从下取并给全局唯一。所有减法局限于有限块，没有 ∞−∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 607
+        }
+      }
+    },
+    "MF221:K-4AF9C6BA33": {
+      "target_id": "mg:4af9c6ba-3387-5d19-b6a2-145e8f6b8793",
+      "content_hash": "ee8644893b222ffa4046440e3f23e95452ceb6d69c1ee13ed0b707cd766c5836",
+      "steps": {
+        "MF221:K-4AF9C6BA33:stairs": {
+          "text": "[stairs] 取 s_n=2^{-n} floor(2^n min(f,n))。各值水平集可测，值域有限，s_n≥0。二进制格加细且截断高度增加使 s_{n+1}≥s_n；有限 f 点上截断最终不起作用，误差小于 2^{-n}，无穷值点上 s_n=n。故逐点递增趋 f。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MF221:K-346A749EF1": {
+      "target_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "content_hash": "dd502354901520e7063ce09ce1aec8fae5ca3ab1ea62ec88b271746f9109aee0",
+      "steps": {
+        "MF221:K-346A749EF1:indicator": {
+          "text": "[indicator] MF-PRODUCT 的构造与矩形唯一性识别了所用 μ⊗ν。其公式给任意可测 E 的指示函数等式，且每个截面可测、截面测度函数可测。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MF221:K-346A749EF1:simple": {
+          "text": "[simple] 令 s=∑a_j1_Ej，先按水平集不交化；非负简单积分的表示无关性说明选择任何表示一样。有限非负和可交换积分，故两方向截面积分都是可测函数且与积积分相等。系数可为零，零乘无穷取零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 80
+        },
+        "MF221:K-346A749EF1:limit": {
+          "text": "[limit] 用简单逼近 s_n↑f。对每个 x，s_n(x,·)↑f(x,·)，因子 Y 的 MCT 给 I_n(x)↑I(x)=∫f(x,y)dν。每个 I_n 可测，故 I 可测；因子 X 的 MCT 给 ∫I_n↑∫I。积测度上的 MCT 同时给 ∫s_n↑∫f，逐 n 的相等于是延伸到两个极限。交换 X,Y 再做相同三次极限，所得等式允许双方同时 ∞。这里未引入完备化。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 182
+        }
+      }
+    },
+    "MF221:K-2161418B55": {
+      "target_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "content_hash": "ae053314ddba97597c9f45e292423a990733cd3317ecca17e52fa3eb48e807e7",
+      "steps": {
+        "MF221:K-2161418B55:absolute": {
+          "text": "[absolute] Tonelli 用于 |f| 得 I(x)=∫|f(x,y)|dν 可测、∫I<∞。非负函数积分有限蕴含 {I=∞} 零测：对每个整数 k，有 k μ({I=∞})≤∫I。由截面可测性，每个 x 截面可测，只有上述零集外才保证绝对可积。另一方向异常零集 N_Y 独立定义。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MF221:K-2161418B55:real": {
+          "text": "[real] 实值情形 f⁺=max(f,0)、f⁻=max(−f,0) 可测且≤|f|。对两者用 Tonelli，它们全局积分有限。N_X 外定义 J=∫f⁺−∫f⁻，在 N_X 上定义 J=0，分段可测，|J|≤I（零集外），故外层绝对可积。按有限非负积分相减的有符号定义，∫J=∫f⁺−∫f⁻=∫f。零集上置零不改积分，可由任意非负简单函数在零集的贡献零直接看出。另一方向重复构造。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 149
+        },
+        "MF221:K-2161418B55:complex": {
+          "text": "[complex] 若 f 为复值，则 Re f、Im f 均实可测且绝对值≤|f|。分别用实值结论，把两个异常零集取并。两个坐标积分都有限，按复积分定义相加得公式；复值的积分三角界由投影到任意单位复方向的实积分界得到。没有把复函数按大小排序。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 345
+        }
+      }
+    },
+    "MF221:MF-BOUNDARIES": {
+      "target_id": "mg:8b58af84-71ea-5f05-99a2-59a21267c69a",
+      "content_hash": "2dcc427eb55b8470426524c555888d771c29f6ec8d72fbc355effc7bea655e02",
+      "steps": {
+        "MF221:MF-BOUNDARIES:count": {
+          "text": "[count] 固定 m，整行只有 f(m,m)=1、f(m,m+1)=−1，内和零，外和零。固定 n=1，列和 1；n≥2 时正项在 m=n、负项在 m=n−1，列和零，故反向外和 1。前 N 行每行的绝对值和为 2，故全积绝对和≥2N→∞。有符号积积分的正负部都无穷，未定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MF221:MF-BOUNDARIES:nonsigma": {
+          "text": "[nonsigma] 令 μ 为 [0,1] Borel 计数测度、ν 为 Borel Lebesgue 测度。Δ 是闭集，可用可数有理开矩形描述开补集，所以属于积 Borel σ 代数。每个 Δ_x 是 Lebesgue 零单点，先 ν 后 μ 的积分为 0；每个 Δ^y 是计数 1 的单点，反向为 1。计数有限的集合必有限，可数个有限集不足以覆盖区间，所以 μ 非 σ 有限。这个例子证累次积分不相等。矩形上的扩张唯一性则是另一个问题，本例未主张有两个不同扩张，不能从该差值直接推出非唯一。去掉 σ 有限后，本轮唯一性证明的有限矩形穷竭不可用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 142
+        },
+        "MF221:MF-BOUNDARIES:infinite": {
+          "text": "[infinite] ℕ×ℕ 两侧计数测度上取 f=1。每个内层和及两个外层均为 ∞；前 N×N 块积分 N² 无界。非负积分允许该值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 419
+        },
+        "MF221:MF-BOUNDARIES:exception": {
+          "text": "[exception] Lebesgue 区间平方上取 f(x,y)=1_{x=0}/y（y>0，y=0 置零）。每个截面可测，x=0 的 y 积分为 ∞，其余为零；绝对积积分为零。反向每个 x 积分零。这给几乎处处可积不能改为处处的具体例证。完成化后可取零直线的任意子集，某个截面甚至可以非可测，本轮保持未完备化版本。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 489
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:e77e1b65-bc18-54ee-89b1-a41b0b6ff384",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:1f357928-457f-5ecc-8f47-a085f1161130",
+      "strict_eligible": true,
+      "target_statement_hash": "9b6e295c4b6723a2794d096c26be651e57e13ff69e7320335c78ae5f31689688",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MF221:MF-PRODUCT",
+      "step_id": "MF221:MF-PRODUCT:finite",
+      "step_text_hash": "1dfe254d1c2cb9b12f985f895ed310a5f624f289efc09ce3c10979e747e6e775",
+      "conditions": [
+        "两个非负 σ 有限测度空间；0·∞=∞·0=0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mf:mit",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MF221:relation:K-5E30687070->MF-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限因子下取 C 为这样的 E：x↦ν(E_x)、y↦μ(E^y) 可测且其积分相等。矩形属于 C，含全集。补集用 ν(Y)−ν(E_x) 及有限积分相减，两个方向都有限；不交并逐截面可数可加，再对递增部分和用因子空间的 MCT。故 C 是 λ 系统，由上步覆盖积 σ 代数。m(E)=∫ν(E_x)dμ 因相同 MCT 论证为可数可加的测度，矩形值为 μ(A)ν(B)。"
+    },
+    {
+      "relation_id": "mg:e80078bb-ec82-58ec-9914-cd3950f7a98c",
+      "source_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33",
+      "target_id": "mg:1f357928-457f-5ecc-8f47-a085f1161130",
+      "strict_eligible": true,
+      "target_statement_hash": "9b6e295c4b6723a2794d096c26be651e57e13ff69e7320335c78ae5f31689688",
+      "source_version_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33@a60b3ae402e30e4bb4aca17ad34865f0bd9f6f4a080c8e067dc94766045e1f7f",
+      "route_id": "MF221:MF-PRODUCT",
+      "step_id": "MF221:MF-PRODUCT:finite",
+      "step_text_hash": "1dfe254d1c2cb9b12f985f895ed310a5f624f289efc09ce3c10979e747e6e775",
+      "conditions": [
+        "两个非负 σ 有限测度空间；0·∞=∞·0=0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mf:mit",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MF221:relation:K-E387EBEE2B->MF-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限因子下取 C 为这样的 E：x↦ν(E_x)、y↦μ(E^y) 可测且其积分相等。矩形属于 C，含全集。补集用 ν(Y)−ν(E_x) 及有限积分相减，两个方向都有限；不交并逐截面可数可加，再对递增部分和用因子空间的 MCT。故 C 是 λ 系统，由上步覆盖积 σ 代数。m(E)=∫ν(E_x)dμ 因相同 MCT 论证为可数可加的测度，矩形值为 μ(A)ν(B)。"
+    },
+    {
+      "relation_id": "mg:66ab510e-61e5-5dc9-905f-c6866db1071a",
+      "source_id": "mg:1f357928-457f-5ecc-8f47-a085f1161130",
+      "target_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "strict_eligible": true,
+      "target_statement_hash": "642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "source_version_id": "mg:1f357928-457f-5ecc-8f47-a085f1161130@9b6e295c4b6723a2794d096c26be651e57e13ff69e7320335c78ae5f31689688",
+      "route_id": "MF221:K-346A749EF1",
+      "step_id": "MF221:K-346A749EF1:indicator",
+      "step_text_hash": "3eab3b49e295d6abeef30d0fcc8c17836f14532ba81dbe7b61644c9bbb7a8b1d",
+      "conditions": [
+        "两因子σ有限，f非负且对未完备化积σ-代数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5",
+        "mf:mit"
+      ],
+      "review_id": "MF221:relation:MF-PRODUCT->K-346A749EF1",
+      "verification_level": "written_use_checked",
+      "actual_use": "MF-PRODUCT 的构造与矩形唯一性识别了所用 μ⊗ν。其公式给任意可测 E 的指示函数等式，且每个截面可测、截面测度函数可测。"
+    },
+    {
+      "relation_id": "mg:11b2187d-512a-5c0b-b5b6-7f318dc33308",
+      "source_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33",
+      "target_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "strict_eligible": true,
+      "target_statement_hash": "642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "source_version_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33@a60b3ae402e30e4bb4aca17ad34865f0bd9f6f4a080c8e067dc94766045e1f7f",
+      "route_id": "MF221:K-346A749EF1",
+      "step_id": "MF221:K-346A749EF1:simple",
+      "step_text_hash": "bf6f69e205af67e7172d5f800387b04120eb3e129b54338cd10ab4a331ed31e3",
+      "conditions": [
+        "两因子σ有限，f非负且对未完备化积σ-代数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MF221:relation:K-E387EBEE2B->K-346A749EF1",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 s=∑a_j1_Ej，先按水平集不交化；非负简单积分的表示无关性说明选择任何表示一样。有限非负和可交换积分，故两方向截面积分都是可测函数且与积积分相等。系数可为零，零乘无穷取零。"
+    },
+    {
+      "relation_id": "mg:799bcd28-96f8-5c97-aa5c-d7de59cccca1",
+      "source_id": "mg:4af9c6ba-3387-5d19-b6a2-145e8f6b8793",
+      "target_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "strict_eligible": true,
+      "target_statement_hash": "642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "source_version_id": "mg:4af9c6ba-3387-5d19-b6a2-145e8f6b8793@a9a73904ff5f7c29ee34956ea65518d34ec9e35c2cd7deec57608e0fa4a5bd04",
+      "route_id": "MF221:K-346A749EF1",
+      "step_id": "MF221:K-346A749EF1:limit",
+      "step_text_hash": "4bcdb7b84cffd7285b490d24d43added2de6eab6b8f920ab8e3a610663758e28",
+      "conditions": [
+        "两因子σ有限，f非负且对未完备化积σ-代数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5",
+        "v13:hunter-measure-3"
+      ],
+      "review_id": "MF221:relation:K-4AF9C6BA33->K-346A749EF1",
+      "verification_level": "written_use_checked",
+      "actual_use": "用简单逼近 s_n↑f。对每个 x，s_n(x,·)↑f(x,·)，因子 Y 的 MCT 给 I_n(x)↑I(x)=∫f(x,y)dν。每个 I_n 可测，故 I 可测；因子 X 的 MCT 给 ∫I_n↑∫I。积测度上的 MCT 同时给 ∫s_n↑∫f，逐 n 的相等于是延伸到两个极限。交换 X,Y 再做相同三次极限，所得等式允许双方同时 ∞。这里未引入完备化。"
+    },
+    {
+      "relation_id": "mg:4ac01b66-41ff-558a-8bd6-5e42f2fd6c73",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "strict_eligible": true,
+      "target_statement_hash": "642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MF221:K-346A749EF1",
+      "step_id": "MF221:K-346A749EF1:limit",
+      "step_text_hash": "4bcdb7b84cffd7285b490d24d43added2de6eab6b8f920ab8e3a610663758e28",
+      "conditions": [
+        "两因子σ有限，f非负且对未完备化积σ-代数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MF221:relation:K-5E30687070->K-346A749EF1",
+      "verification_level": "written_use_checked",
+      "actual_use": "用简单逼近 s_n↑f。对每个 x，s_n(x,·)↑f(x,·)，因子 Y 的 MCT 给 I_n(x)↑I(x)=∫f(x,y)dν。每个 I_n 可测，故 I 可测；因子 X 的 MCT 给 ∫I_n↑∫I。积测度上的 MCT 同时给 ∫s_n↑∫f，逐 n 的相等于是延伸到两个极限。交换 X,Y 再做相同三次极限，所得等式允许双方同时 ∞。这里未引入完备化。"
+    },
+    {
+      "relation_id": "mg:26aa4435-717f-5f45-a76b-6e5aa2e85951",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "strict_eligible": true,
+      "target_statement_hash": "eaa347fcf630a4e2cd00c2247838b9af67fe19ef26ed2b453058bd95ea976f2b",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "MF221:K-2161418B55",
+      "step_id": "MF221:K-2161418B55:absolute",
+      "step_text_hash": "063d1c636f60a94c3933fd656c9324f48778d192892cceda096b954efded6df0",
+      "conditions": [
+        "两因子σ有限；积可测；绝对可积，不能仅凭两个有符号累次积分各自存在。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "MF221:relation:K-346A749EF1->K-2161418B55",
+      "verification_level": "written_use_checked",
+      "actual_use": "Tonelli 用于 |f| 得 I(x)=∫|f(x,y)|dν 可测、∫I<∞。非负函数积分有限蕴含 {I=∞} 零测：对每个整数 k，有 k μ({I=∞})≤∫I。由截面可测性，每个 x 截面可测，只有上述零集外才保证绝对可积。另一方向异常零集 N_Y 独立定义。"
+    },
+    {
+      "relation_id": "mg:a242cbdf-8008-5bee-8b11-f0bc5c6243a7",
+      "source_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33",
+      "target_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "strict_eligible": true,
+      "target_statement_hash": "eaa347fcf630a4e2cd00c2247838b9af67fe19ef26ed2b453058bd95ea976f2b",
+      "source_version_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33@a60b3ae402e30e4bb4aca17ad34865f0bd9f6f4a080c8e067dc94766045e1f7f",
+      "route_id": "MF221:K-2161418B55",
+      "step_id": "MF221:K-2161418B55:real",
+      "step_text_hash": "5f296a64812f7a3d03f7e8d01f542e8ca0635b5774a4256b4fa97a41e26e1813",
+      "conditions": [
+        "两因子σ有限；积可测；绝对可积，不能仅凭两个有符号累次积分各自存在。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-5",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MF221:relation:K-E387EBEE2B->K-2161418B55",
+      "verification_level": "written_use_checked",
+      "actual_use": "实值情形 f⁺=max(f,0)、f⁻=max(−f,0) 可测且≤|f|。对两者用 Tonelli，它们全局积分有限。N_X 外定义 J=∫f⁺−∫f⁻，在 N_X 上定义 J=0，分段可测，|J|≤I（零集外），故外层绝对可积。按有限非负积分相减的有符号定义，∫J=∫f⁺−∫f⁻=∫f。零集上置零不改积分，可由任意非负简单函数在零集的贡献零直接看出。另一方向重复构造。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

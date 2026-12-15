@@ -1,0 +1,3167 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "d9ad1366382e8b156a5a5ebe9a65071ff522d2333460cd76408e66912906653c",
+  "routes": {
+    "ALG204:revision:K-88DA3DD6E7": {
+      "target_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "content_hash": "f394e7aee59dd7dc0a6c62945591d9136811a548b19959ef7e4e3c47079c45b3",
+      "steps": {
+        "ALG204:revision:K-88DA3DD6E7:cosets": {
+          "text": "[cosets] 左陪集分割 G，左乘 h↦gh 是从 H 到 gH 的双射，故各块都有 |H| 元。计数给 |G|=[G:H]|H|。取 H=⟨g⟩ 得元素阶整除群阶。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:revision:K-2A40560A8B": {
+      "target_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "content_hash": "b2acc110d9e8efac91b8d3077d7d926f0a0c90986f0f16115a210f59c10749eb",
+      "steps": {
+        "ALG204:revision:K-2A40560A8B:bijection": {
+          "text": "[bijection] gG_x=hG_x 等价于 h⁻¹g∈G_x，又等价于 gx=hx。故 gG_x↦gx 良定义且单射，满射由轨道定义。有限 G 时数左陪集即得 |Gx|=[G:G_x]。这里 G_x 不需要正规，G/G_x 只表示集合。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:revision:K-0117669CD9": {
+      "target_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "content_hash": "dfe9b4ed8963218e9772f2640ba572988d0c173179db2d0d69fdd49e270689ae",
+      "steps": {
+        "ALG204:revision:K-0117669CD9:evaluation": {
+          "text": "[evaluation] 代入 α 给 F[t]→E 的含幺同态；其核非零（α 代数）且不含 1。F[t] 按次数可作 Euclidean 除法，故是 PID。取核的首一生成元 m；唯一性来自两个生成元只差非零常数。若 m=ab 是两个正次数因子，则 0=a(α)b(α)，域无零因子使某较低次因子落在核，矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:revision:K-860A44370F": {
+      "target_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "content_hash": "0ab0c4ffc8eb0a948b5950894f6e0ddee8df30a5328a09b3decf25287ecf57a4",
+      "steps": {
+        "ALG204:revision:K-860A44370F:basis": {
+          "text": "[basis] 代入同态的核为 (m_α)，像为 F[α]，故由环第一同构定理 F[α]≅F[t]/(m_α)。因 m_α 不可约，商环是域，故 F[α]=F(α)。带余除法给每个类唯一的次数小于 deg m_α 的代表；各标准单项式给基，得到次数公式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:revision:K-EEC9364706": {
+      "target_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a",
+      "content_hash": "ee07bfdbfe32d8b248878937fbe888d08d2b094fcbbb453e6543388a717a4adc",
+      "steps": {
+        "ALG204:revision:K-EEC9364706:finite": {
+          "text": "[finite] 若 [E:F]=d<∞，则任意 α∈E 的 1,α,…,α^d 线性相关，得非零零化多项式。若 E 由有限多个 F-代数元 α_i 生成，则 α_i 对前一级生成域仍代数（原 F 多项式仍可用），逐级用单扩张次数公式及塔式公式得到总次数有限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:revision:K-EEC9364706:infinite": {
+          "text": "[infinite] 例如取 ℚ(2^{1/2^j})（j≥1）的递增并，前一级根是后一级根的平方，故并是域。每个元素落在某个有限扩张中，因而代数。Eisenstein（素数 2）给 x^{2^j}−2 不可约，各级次数无界，所以并域不可能有限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        }
+      }
+    },
+    "ALG204:revision:K-4AA7DC5F73": {
+      "target_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "content_hash": "dee16e7493d8ceea1d60803ce7de2778ebd096c852f4c4f75cb0b5cefb2cafd9",
+      "steps": {
+        "ALG204:revision:K-4AA7DC5F73:exist": {
+          "text": "[exist] 以下构造对非零多项式；非零常数的分裂域为 F。正次数 f 取不可约因子 q（按次数降解）。在 F[t]/(q) 添入一根，按因式定理去掉一线性因子，再对余因子重复；剩余次数逐次下降，故有限步分裂。取所造域中由全部根生成的子域，即分裂域；有限生成的根均代数，故次数有限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:revision:K-4AA7DC5F73:unique": {
+          "text": "[unique] 若 E,E′ 都是 f 的分裂域，依次列 E 的各不同根。在每一步，下一根对当前子域的最小多项式整除 f（带余除法），其经当前嵌入变换后仍整除 f，而 f 在 E′ 分裂，故可选 E′ 中根延拓。最终嵌入把 E 中不同根单射地送入 E′ 的根集。f 经嵌入后在线性因子上的分解仍完整（含重数），所以这些像已包含 E′ 中全部根；由 E′ 的生成性得满射。唯一的是 F-同构类型，不是指定的同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 144
+        }
+      }
+    },
+    "ALG204:revision:NT-FIELDCYCLIC": {
+      "target_id": "mg:4fec9c64-000d-568c-859c-1868cf447c31",
+      "content_hash": "c00b121a7c82c2fe324e058a61beb828a677f5a01628235e75cd0c7d680e3ea5",
+      "steps": {
+        "ALG204:revision:NT-FIELDCYCLIC:exponent": {
+          "text": "[exponent] 令 N=|F×|，m 为各元素阶的最小公倍数。Lagrange 给 m|N。对 m 的每个素幂 ℓ^e，选择阶中含该最高 ℓ 次数的元素，再取幂去掉其余互素因子，得到阶 ℓ^e 的元素。乘法群交换，这些互素阶元素的乘积有阶 m：若某幂乘积为 1，则将等式再取除某一因子阶以外的各阶之积次幂，迫使该因子阶整除原幂数。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:revision:NT-FIELDCYCLIC:roots": {
+          "text": "[roots] F× 全部是非零多项式 x^m−1 的根，故 N≤m。与 m|N 合得 N=m，上一段所造元素生成全群。若 m=1，空乘积即单位元。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 170
+        }
+      }
+    },
+    "ALG204:AF-CONJ": {
+      "target_id": "mg:775ed6f4-7e7d-5d47-99f4-ac766379479a",
+      "content_hash": "460e0e9e950534f133d4bf8ee13f0fd8482b625cc3982f16c4d1eb3596b38f42",
+      "steps": {
+        "ALG204:AF-CONJ:action": {
+          "text": "[action] 单位元共轭恒等，(gh)x(gh)⁻¹=g(hxh⁻¹)g⁻¹，所以满足左作用公理。固定 x 的方程等价于 gx=xg；对每个 g 都满足时恰是中心。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-CLASS": {
+      "target_id": "mg:084a515a-6df5-53ed-af9d-28c650519e76",
+      "content_hash": "1666041b2cd049f363efe543e91b87c1d3f6d097b7ab7483f4b85bd3b97354bf",
+      "steps": {
+        "ALG204:AF-CLASS:count": {
+          "text": "[count] 共轭作用将 G 分成轨道。单元素轨道逐一对应中心元；每个其余轨道按轨道—稳定子双射有 [G:C_G(x_i)] 元。按分割计数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-P-ORBITS": {
+      "target_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "content_hash": "fefc0ea7f28746cc2b794c527d33062fa2a2879980d9b1dc28000a48c66352c0",
+      "steps": {
+        "ALG204:AF-P-ORBITS:orbits": {
+          "text": "[orbits] 由轨道—稳定子及 Lagrange，轨道长度是 p 的非负整数次幂。非单元素轨道的长度被 p 整除，单元素轨道恰是固定点。逐轨道求和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-P-CENTER": {
+      "target_id": "mg:ca031257-ff2d-5f2a-b28d-de059671965e",
+      "content_hash": "e81b68727bdf07711004087cff50fb8caaad4e033fc06bbd13a45d4442d67de8",
+      "steps": {
+        "ALG204:AF-P-CENTER:class": {
+          "text": "[class] 按类方程，非单元素共轭类的大小是 p 的正整数次幂，因为它等于中心化子指数（Lagrange）。于是 |Z(P)|≡|P|=0 (mod p)。中心含 e，故大小至少 p。也可对共轭作用直接使用 p 群轨道同余。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-SYLOW-I": {
+      "target_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "content_hash": "2c1c5e376a7780689b167a2b87be736386eb73aad53b9d9783f62bdf5f3e5d9d",
+      "steps": {
+        "ALG204:AF-SYLOW-I:orbit": {
+          "text": "[orbit] G 左乘平移子集，满足左作用律。因 |X| 不被 p 整除，轨道分解中某轨道长度 [G:H] 不被 p 整除，其中 H={g:gA=A} 是所选子集 A 的稳定子。由 Lagrange，p^a 整除 |H|。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 208
+        },
+        "ALG204:AF-SYLOW-I:free": {
+          "text": "[free] H 在 A 上左乘；对 x∈A，hx=x 蕴含 h=e。每个 H 轨道因而有 |H| 元，故 |H| 整除 |A|=p^a。结合得到 |H|=p^a，符合 Sylow 定义。未使用 Cauchy。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 322
+        }
+      }
+    },
+    "ALG204:AF-SYLOW-II": {
+      "target_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "content_hash": "092ee541bebb5c0f1324ead1f288cfe5d6254042942fec3b37eb901e5695b684",
+      "steps": {
+        "ALG204:AF-SYLOW-II:fixed-coset": {
+          "text": "[fixed-coset] 先取由 Sylow I 保证的 P。Q 左乘 G/P 这一左陪集集合，大小 m 不被 p 整除。p 群轨道计数给 Q 的固定陪集 gP。对每个 q∈Q，qgP=gP 即 g⁻¹qg∈P，于是 Q⊆gPg⁻¹；同为 Sylow 时等阶包含给等号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-SYLOW-III": {
+      "target_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "content_hash": "6bf2dc7346d90c3ac91fa8a28b9b2cd76cca61f5b09fef6e2a150a6965bea747",
+      "steps": {
+        "ALG204:AF-SYLOW-III:divides": {
+          "text": "[divides] 由共轭性，G 对 Sylow 集合的共轭作用传递，P 的稳定子为正规化子 N_G(P)={g:gPg⁻¹=P}。轨道—稳定子给 n_p=[G:N_G(P)]；P≤N_G(P) 使 [G:P]=[G:N_G(P)][N_G(P):P]（逐级 Lagrange），故 n_p|m。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-SYLOW-III:fixed": {
+          "text": "[fixed] 让 P 共轭作用于 Sylow 集合。P 本身固定。若另一 Sylow 子群 Q 固定，则 P≤N_G(Q)，而 Q 正规于 N_G(Q)。故 PQ 是子群，|PQ|=|P||Q|/|P∩Q|（按 P∩Q 在 P 的陪集数出不同的 pQ），为 p 幂。它包含 Q 且其阶整除 |G|，只能等于 Q；于是 P=Q。唯一固定点和 p 群轨道计数给模 p 同余。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 150
+        }
+      }
+    },
+    "ALG204:AF-CAUCHY": {
+      "target_id": "mg:96d3555f-f5f4-5589-963c-30fe7414a0c8",
+      "content_hash": "6c18872a1441dd9a93c140d84955b5c21eef6657833d671cd71977a5c3f1a024",
+      "steps": {
+        "ALG204:AF-CAUCHY:count": {
+          "text": "[count] 由 p 群轨道同余，固定点数被 p 整除。单位元已贡献一个固定点，故另有 g≠e 满足 g^p=e。由元素阶整除 p 得阶为 p。该证明不依赖 Sylow。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "ALG204:AF-SYLOW-APPS": {
+      "target_id": "mg:8ff0df56-cdc4-5719-9edd-d8444d58afdb",
+      "content_hash": "2d9a38fa8009bc589946468a1d9a9350ee888742703a2e56ef53b6384855be7a",
+      "steps": {
+        "ALG204:AF-SYLOW-APPS:normal": {
+          "text": "[normal] 唯一性使任意共轭仍是自身；反向由所有 Sylow 共轭。对 pq，n_q|p 且 n_q≡1 mod q，故 n_q=1；n_p|q 且 n_p≡1 mod p，附加条件下 n_p=1。阶 21 因而必有正规 C₇，而 n₃ 可为 1 或 7。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-SYLOW-APPS:cyclic": {
+          "text": "[cyclic] 若 P、Q 都正规，阶互素使交集平凡。对 x∈P,y∈Q，交换子 xyx⁻¹y⁻¹ 同时属于 P、Q，故两子群逐元交换。其非单位元生成各自素数阶群；两生成元相乘的阶为 pq（某次幂为单位元需各分量同时为单位元）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 133
+        }
+      }
+    },
+    "ALG204:AF-ROOTMAP": {
+      "target_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "content_hash": "9c410cc81b2a59c3aa8912e0fae6916be60e00e18acd7416012d4a07b5793898",
+      "steps": {
+        "ALG204:AF-ROOTMAP:sufficiency": {
+          "text": "[sufficiency] 对根 β 用 ι 变换系数再代入。映射从 K[t] 出发，核含 (m)，因此降到 K[t]/(m)。该商为域且映射保 1，故单射。由单扩张商模型得所需嵌入，像为 ι(K)(β)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 63
+        }
+      }
+    },
+    "ALG204:AF-SEP-CRITERION": {
+      "target_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "content_hash": "41fdf7e4de5096986a2a3c149c70a5d67ca794343bb62b163acfc64b3c48c68e",
+      "steps": {
+        "ALG204:AF-SEP-CRITERION:gcd": {
+          "text": "[gcd] 在分裂域，对根 a 写 f=(t−a)^r g，g(a)≠0，则 r=1 时 f′(a)=g(a)≠0，r≥2 时 f′(a)=0。因此有重根等价有公共根。若在 K[t] 互素，Bézout 恒等式排除任意扩张中的公共根；若不互素，非恒定公因子在 f 的分裂域有根。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-SEP-CRITERION:characteristic": {
+          "text": "[characteristic] 若 f 不可约且 f′≠0，由次数下降可知 gcd=1。若 f′=0，则 gcd 为 f（首一归一后），不可分。特征零时非恒定最高次项的导数系数非零，故每个最小多项式可分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 141
+        }
+      }
+    },
+    "ALG204:AF-INSEPARABLE": {
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "content_hash": "0b92e3734d642fe353c6d2ae711310c98e87792adcbd2da654178c103dcbaca1",
+      "steps": {
+        "ALG204:AF-INSEPARABLE:irreducible": {
+          "text": "[irreducible] 在 F_p(t) 中，t 在零点的阶为 1，而 p 次幂有 p 的倍数阶（分子、分母中 t 的指数之差乘 p），故 α∉K。在分裂域，x^p−t=(x−α)^p；若有次数 1≤d<p 的首一因子，只能为 (x−α)^d，其 x^{d−1} 系数 −dα 将迫使 α∈K，矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-INSEPARABLE:failure": {
+          "text": "[failure] 最小多项式次数给 p。L 是该多项式的分裂域，所以正规。重根使扩张不可分。α 的可能像只有它本身，根—嵌入双射说明只有恒等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 154
+        }
+      }
+    },
+    "ALG204:AF-EMBED-COUNT": {
+      "target_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "content_hash": "566b1f2734bf6073d73b1cbe46b97da95372c9f33f278ab47fcd8d2820dfa23c",
+      "steps": {
+        "ALG204:AF-EMBED-COUNT:tower": {
+          "text": "[tower] 取 L 的有限 F 基（这些元素也生成域），逐个添入得到有限简单扩张塔。每个当前嵌入沿下一层的最小多项式之变换延拓，每个不同根恰给一延拓；代数闭性保证至少一个根。各层至多有局部次数那么多延拓，塔公式相乘给上界。从 K 开始计数并取第一层为 K(α) 时，所有 K-共轭根都可由整个扩张的 K-嵌入达到。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-EMBED-COUNT:separable": {
+          "text": "[separable] 可分时每一生成元在 F 上的最小多项式无重根，它在当前较大子域上的最小多项式是前者因子，也无重根。系数嵌入保持无重根（将 Bézout 恒等式一同映出），故每个分支的根数恰为本层次数。乘积即 [L:F]。此路线不调用原始元素定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 161
+        }
+      }
+    },
+    "ALG204:AF-NORMAL-CRITERION": {
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "content_hash": "ae400fc235abfe014dad7e55ce8bc45071a5a63b287b8d16c04b05e4a33cf8c6",
+      "steps": {
+        "ALG204:AF-NORMAL-CRITERION:target": {
+          "text": "[target] 对任意有限 L 选一个包含 L 的代数闭 Ω，此处引用代数闭包存在性。若正规，每个 α∈L 的最小多项式在 L 分裂，嵌入的 α 像就在 L。嵌入成为有限维 K 空间的单射端映射，因而满到 L。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-NORMAL-CRITERION:converse": {
+          "text": "[converse] 若所有嵌入保持 L，对任意 α∈L 及其最小多项式在 Ω 中的根 β，根对应给 K(α)→Ω，再用逐层延拓到 L。像落 L，故 β∈L，证明正规。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 108
+        },
+        "ALG204:AF-NORMAL-CRITERION:split": {
+          "text": "[split] 正规时取有限生成元，所有最小多项式都在 L 分裂，其乘积的全部根生成 L（含这些生成元，且都在 L）。反之若 L 是 f 分裂域，则任何 K-嵌入把 f 的根送到 f 的根，从而像落在 L，有限性使其等于 L。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 194
+        }
+      }
+    },
+    "ALG204:AF-GAL-ORDER": {
+      "target_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "content_hash": "612785a2b1ae0cc26783a548fcd65c521165acb381d90ec9e858620f2e44d59d",
+      "steps": {
+        "ALG204:AF-GAL-ORDER:count": {
+          "text": "[count] 取上述正规性判据所用代数闭目标。可分性保证嵌入数等于次数；正规性保证所有嵌入像都是 L，即恰好为 K-自同构。自同构当然也是这组嵌入。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:AF-ARTIN": {
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "content_hash": "631c90918d60b0fc1067c806ad606fe01fb400ef080b1e0b1eaf31ae8a65fb5f",
+      "steps": {
+        "ALG204:AF-ARTIN:upper": {
+          "text": "[upper] 令 n=|H|，给任意 n+1 个 x_j∈L。矩阵 (σ(x_j))_{σ∈H,j} 有 n 行 n+1 列，秩至多 n，由秩—零化度知齐次系统在 L 上有非零解 c。取支撑最小的解，并令某个非零坐标等于 1。对任意 τ∈H，把每条方程施以 τ，行按 σ↦τσ 重排，故 τ(c) 仍是解。差 τ(c)−c 的支撑严格缩小（该坐标为零），故差为零。于是 c∈F^{n+1}。恒等行给 Σc_jx_j=0，故 [L:F]≤n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-ARTIN:lower": {
+          "text": "[lower] 既已有限，取 F 基 e_1,…,e_d。F 线性映射 L→L 由 d 个基像决定，在以值域 L 为系数域时组成 d 维向量空间。固定 F 的 H 中不同映射由 Dedekind 引理在 L 系数下线性独立，故 n≤d。相同论证表明所有固定 F 的自同构至多 d 个，故恰是 H。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 223
+        },
+        "ALG204:AF-ARTIN:galois": {
+          "text": "[galois] 对 α∈L，以 H 轨道中的不同元素为根取乘积 ∏_{β∈Hα}(t−β)。系数被 H 固定，所以属于 F；其根各一次且都在 L。α 的最小多项式整除它，故在 L 无重根地分裂。这对任意 α 成立，给正规与可分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 373
+        }
+      }
+    },
+    "ALG204:AF-CORRESPONDENCE": {
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "content_hash": "49acacd0e58370ef95dcd462232e6df580318ea179655f64dd15c913dd1ca7b4",
+      "steps": {
+        "ALG204:AF-CORRESPONDENCE:intermediate": {
+          "text": "[intermediate] 任意 K⊆F⊆L，L/F 有限且可分，因为在 F 上的最小多项式整除在 K 上的最小多项式。每个 F-嵌入是 K-嵌入，故正规性判据保证保持 L，L/F 正规。于是 H=Gal(L/F) 的阶为 [L:F]。Artin 给 [L:L^H]=|H|，且 F⊆L^H；塔公式迫使 F=L^H。反向从任意 H 出发，Artin 已给 Gal(L/L^H)=H。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-CORRESPONDENCE:reverse": {
+          "text": "[reverse] 由固定域条款，增加固定的域或群都反转包含关系。对已对应的 F,H，塔公式和 Galois 群阶数给 [F:K]=|G|/|H|=[G:H]。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 194
+        },
+        "ALG204:AF-CORRESPONDENCE:normal": {
+          "text": "[normal] 直接逐元素检验 Gal(L/gF)=gHg⁻¹（变换固定方程）。由对应的单射性，H 正规当且仅当每个 g∈G 保持 F。若 F/K 正规，每个 g|F 必保持 F。反之，每个 K-嵌入 F→Ω 都能延拓至 L，再由 L/K 正规，该延拓是 G 中元素，因此保持 F；正规性判据给 F/K 正规。F/K 的可分性继承自 L/K。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 276
+        },
+        "ALG204:AF-CORRESPONDENCE:quotient": {
+          "text": "[quotient] 在正规情形，g↦g|F 是群同态，核正是 H。每个 F 的 K-自同构能延拓至 L 并由正规性属于 G，故限制满射。群第一同构定理得 G/H≅Gal(F/K)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 450
+        }
+      }
+    },
+    "ALG204:AF-SQRT2": {
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "content_hash": "356c9a0e67ce541811f868d3e30a717625483a3be0de2f17dfb9dd924ec2a754",
+      "steps": {
+        "ALG204:AF-SQRT2:field": {
+          "text": "[field] 若有有理根 r，则 r²=2，与 2 在 r² 中的指数必为偶数矛盾。因此 x²−2 不可约。单扩张次数给 2。两根都在 L 且不同，故正规且由特征零可分。根—嵌入判据给两个自同构，非平凡者平方为恒等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-SQRT2:intermediate": {
+          "text": "[intermediate] 塔公式说明任意中间次数整除 2，只能为 1 或 2。因此没有真中间域；改变 √2 符号固定的元素 a+b√2 恰是 b=0 的元素。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 111
+        }
+      }
+    },
+    "ALG204:AF-CUBIC-REAL": {
+      "target_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "content_hash": "3c4476604e2f33d8ffc51993ec295d0f2a473ed9c94953a9a0678188f78d7b2c",
+      "steps": {
+        "ALG204:AF-CUBIC-REAL:roots": {
+          "text": "[roots] 三次 x³−2 若可约便有有理根，若 r³=2 则有理数的 2 指数乘 3 后应为 1，矛盾。其根 α、ωα、ω²α（ω≠1，ω³=1）中仅 α 为实根，另两个不在实子域 K₁，故不正规；特征零保证可分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-CUBIC-REAL:auto": {
+          "text": "[auto] 自同构固定 Q，只能把生成元 α 送到 K₁ 内的根，故固定 α，只有恒等。可见不能把自同构数量直接等同于次数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 112
+        }
+      }
+    },
+    "ALG204:AF-CUBIC-S3": {
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "content_hash": "b68c9ba5484abbad160639a172fbf2ae7dc516aea2870c94f18eb9250e2a171d",
+      "steps": {
+        "ALG204:AF-CUBIC-S3:degree": {
+          "text": "[degree] x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-CUBIC-S3:permutations": {
+          "text": "[permutations] 群作用于三根。固定全部根即固定生成的 L，故作用忠实；有限 Galois 群阶为 6，所以根置换给到 S₃ 的满同构。按 i mod 3 编号根 ω^iα。取 σ:i↦i+1，则 σ(α)=ωα 且 σ(ω)=ω（由根之比）；复共轭 τ:i↦−i 固定 α，送 ω↦ω²。按编号复合得到 σ³=τ²=1、τστ=σ⁻¹，并生成全部六个元素。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 119
+        },
+        "ALG204:AF-CUBIC-S3:subfields": {
+          "text": "[subfields] A₃ 固定 ω，而 x²+x+1 在 Q 上无根，故由塔式公式 [L:Q(ω)]=3，故其固定域正是 Q(ω)。反射 σ^{2j}τ 的作用为 i↦2j−i，恰固定第 j 根；Q(ω^jα) 次数为 3，其在 L 中指数 2，因此是该反射子群的固定域。端点互换。S₃ 的真非平凡子群只有这个三阶群和三个二阶群（Lagrange 与元素阶），故这四个域就是全部真中间域，且彼此不可比较。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 306
+        }
+      }
+    },
+    "ALG204:AF-FINITE-FIELD": {
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "content_hash": "d83a618e740c6158c3a6a8507967b99c506ec346f68ea7f1aea1d98054acb70a",
+      "steps": {
+        "ALG204:AF-FINITE-FIELD:construct": {
+          "text": "[construct] 令 q=p^n。取 x^q−x 在 F_p 上的分裂域。形式导数是 −1，故恰有 q 个不同根。特征 p 二项式中间项系数消失，迭代得 x↦x^q 保持加法和乘法。因此根集对差、积和非零逆元封闭并含 0、1，是子域；由分裂域生成性它等于整个 E。E 是 F_p 向量空间且恰有 p^n 元，故次数为 n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ALG204:AF-FINITE-FIELD:unique": {
+          "text": "[unique] 任意有限域的特征为素数，故以其素域为底有 p^d 元。给定大小 p^n 时素数和次数唯一。对每个非零元用乘法群的 Lagrange 定理得 a^{q−1}=1，故每个元都是 x^q−x 的根。该域也是分裂域，由分裂域唯一性得所述同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 166
+        },
+        "ALG204:AF-FINITE-FIELD:frobenius": {
+          "text": "[frobenius] Fr 是保单位元的同态，且在有限域上单射所以满射，固定 F_p。Fr^n=id；若 1≤k<n 且 Fr^k=id，则所有 q 元都是次数 p^k 的非零多项式 x^{p^k}−x 的根，违反根数界。因此 Fr 阶恰为 n（n=1 时为恒等）。该扩张正规因为是分裂域；对每个元素，其最小多项式整除 x^q−x，故可分。由群阶定理，Fr 的循环子群已占满 Galois 群。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 294
+        }
+      }
+    },
+    "ALG204:definition:AF-SYLOW": {
+      "target_id": "mg:6ad04db7-d709-5dbb-8a3d-c81a8166c420",
+      "content_hash": "a681ed1f7c62da83223628653e6289ed2ca7d63924a7d6fe5e8719e8beec2139",
+      "steps": {
+        "ALG204:definition:AF-SYLOW:K-75826CA606": {
+          "text": "在有限群 G 中，阶为 p 的幂的子群称 p 子群。若 |G|=p^a m、p∤m，阶 p^a 的子群称 Sylow p 子群。允许 a=0，此时只有平凡 Sylow p 子群。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:definition:AF-SEPARABLE": {
+      "target_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "content_hash": "516100b1042cee3a421357913cf12578a5f407ee0c297e3cb2ea342d1fa34c74",
+      "steps": {
+        "ALG204:definition:AF-SEPARABLE:K-0117669CD9": {
+          "text": "此处称非零多项式 f 无重根（可分）指在分裂域中的根互异；有的教材对可约多项式另按其不同不可约因子表述。本批只在不可约最小多项式及明确无重根的构造中使用。代数元可分指最小多项式无重根；可分扩张指每个元素均代数且可分。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:definition:AF-NORMAL": {
+      "target_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8",
+      "content_hash": "49cabdc3b74dbed59ce20562c3ee7de0c32ee93e79dcc75a5ca879991a8576ae",
+      "steps": {
+        "ALG204:definition:AF-NORMAL:K-9DBECD8452": {
+          "text": "有限扩张 L/K 称正规，若每个 K 上不可约多项式只要在 L 有一个根，就在 L 中完全分裂，允许重根。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ALG204:definition:AF-GALOIS": {
+      "target_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8",
+      "content_hash": "6ee860e0c95a1bd9c0a23bfd7cc9ca6af71d983acf2a1201fbee4be1920e0ae1",
+      "steps": {
+        "ALG204:definition:AF-GALOIS:AF-SEPARABLE": {
+          "text": "有限扩张 L/K 同时正规、可分时称有限 Galois 扩张。Aut_K(L) 是逐元固定 K 的域自同构群（复合为乘法），在 Galois 情形记 Gal(L/K)。即使不 Galois 也可讨论 Aut_K(L)。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "ALG204:definition:AF-GALOIS:AF-NORMAL": {
+          "text": "有限扩张 L/K 同时正规、可分时称有限 Galois 扩张。Aut_K(L) 是逐元固定 K 的域自同构群（复合为乘法），在 Galois 情形记 Gal(L/K)。即使不 Galois 也可讨论 Aut_K(L)。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:54b56060-333d-52cc-9aa0-2cf6e1e8da75",
+      "source_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012",
+      "target_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "strict_eligible": true,
+      "target_statement_hash": "431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "source_version_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012@b8c4a8a42d71316bed4535d35fdae61ee1a634e7c99ed36b0ce7c823eb4bf7f0",
+      "route_id": "ALG204:revision:K-88DA3DD6E7",
+      "step_id": "ALG204:revision:K-88DA3DD6E7:cosets",
+      "step_text_hash": "f394e7aee59dd7dc0a6c62945591d9136811a548b19959ef7e4e3c47079c45b3",
+      "conditions": [
+        "G有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:54b56060-333d-52cc-9aa0-2cf6e1e8da75",
+      "verification_level": "written_use_checked",
+      "actual_use": "左陪集分割 G，左乘 h↦gh 是从 H 到 gH 的双射，故各块都有 |H| 元。计数给 |G|=[G:H]|H|。取 H=⟨g⟩ 得元素阶整除群阶。"
+    },
+    {
+      "relation_id": "mg:009c118d-53bf-5ca9-a8bd-a1c8dd33626c",
+      "source_id": "mg:996b8416-3ee4-53c8-868e-e1ed65b39c11",
+      "target_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "strict_eligible": true,
+      "target_statement_hash": "2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "source_version_id": "mg:996b8416-3ee4-53c8-868e-e1ed65b39c11@0c48107731524e7d673b1f9d5069432b80f270dc799295805453162d5ca34a60",
+      "route_id": "ALG204:revision:K-2A40560A8B",
+      "step_id": "ALG204:revision:K-2A40560A8B:bijection",
+      "step_text_hash": "b2acc110d9e8efac91b8d3077d7d926f0a0c90986f0f16115a210f59c10749eb",
+      "conditions": [
+        "映射保持指定运算；商群要求正规子群。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:009c118d-53bf-5ca9-a8bd-a1c8dd33626c",
+      "verification_level": "written_use_checked",
+      "actual_use": "gG_x=hG_x 等价于 h⁻¹g∈G_x，又等价于 gx=hx。故 gG_x↦gx 良定义且单射，满射由轨道定义。有限 G 时数左陪集即得 |Gx|=[G:G_x]。这里 G_x 不需要正规，G/G_x 只表示集合。"
+    },
+    {
+      "relation_id": "mg:d85b8411-2a03-5aa9-9ec0-e91e21185ec5",
+      "source_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012",
+      "target_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "strict_eligible": true,
+      "target_statement_hash": "2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "source_version_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012@b8c4a8a42d71316bed4535d35fdae61ee1a634e7c99ed36b0ce7c823eb4bf7f0",
+      "route_id": "ALG204:revision:K-2A40560A8B",
+      "step_id": "ALG204:revision:K-2A40560A8B:bijection",
+      "step_text_hash": "b2acc110d9e8efac91b8d3077d7d926f0a0c90986f0f16115a210f59c10749eb",
+      "conditions": [
+        "映射保持指定运算；商群要求正规子群。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:d85b8411-2a03-5aa9-9ec0-e91e21185ec5",
+      "verification_level": "written_use_checked",
+      "actual_use": "gG_x=hG_x 等价于 h⁻¹g∈G_x，又等价于 gx=hx。故 gG_x↦gx 良定义且单射，满射由轨道定义。有限 G 时数左陪集即得 |Gx|=[G:G_x]。这里 G_x 不需要正规，G/G_x 只表示集合。"
+    },
+    {
+      "relation_id": "mg:f569788b-acc3-56be-858e-9177caf40308",
+      "source_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58",
+      "target_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "strict_eligible": true,
+      "target_statement_hash": "0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "source_version_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58@0b27293ba7db227478e449a23d20008c5e7c0cd26161ef7a17c28c2850393ad7",
+      "route_id": "ALG204:revision:K-0117669CD9",
+      "step_id": "ALG204:revision:K-0117669CD9:evaluation",
+      "step_text_hash": "dfe9b4ed8963218e9772f2640ba572988d0c173179db2d0d69fdd49e270689ae",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:f569788b-acc3-56be-858e-9177caf40308",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 α 给 F[t]→E 的含幺同态；其核非零（α 代数）且不含 1。F[t] 按次数可作 Euclidean 除法，故是 PID。取核的首一生成元 m；唯一性来自两个生成元只差非零常数。若 m=ab 是两个正次数因子，则 0=a(α)b(α)，域无零因子使某较低次因子落在核，矛盾。"
+    },
+    {
+      "relation_id": "mg:bb99f086-e4db-5720-bde2-708758b504e0",
+      "source_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "target_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "strict_eligible": true,
+      "target_statement_hash": "0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "source_version_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042@87e74e99870a920816891b69a980fde362c01f3878c8f0d706b94802d2051417",
+      "route_id": "ALG204:revision:K-0117669CD9",
+      "step_id": "ALG204:revision:K-0117669CD9:evaluation",
+      "step_text_hash": "dfe9b4ed8963218e9772f2640ba572988d0c173179db2d0d69fdd49e270689ae",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:bb99f086-e4db-5720-bde2-708758b504e0",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 α 给 F[t]→E 的含幺同态；其核非零（α 代数）且不含 1。F[t] 按次数可作 Euclidean 除法，故是 PID。取核的首一生成元 m；唯一性来自两个生成元只差非零常数。若 m=ab 是两个正次数因子，则 0=a(α)b(α)，域无零因子使某较低次因子落在核，矛盾。"
+    },
+    {
+      "relation_id": "mg:02696050-3eba-5d2b-9402-edc7235238a0",
+      "source_id": "mg:66d41379-81c7-5fe9-b8d1-d9f2cb109a26",
+      "target_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "strict_eligible": true,
+      "target_statement_hash": "0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "source_version_id": "mg:66d41379-81c7-5fe9-b8d1-d9f2cb109a26@cdf2d5a993c075802d7f4b39bfdd897587f682b26218d9f24b48f4f8adb3ae0e",
+      "route_id": "ALG204:revision:K-0117669CD9",
+      "step_id": "ALG204:revision:K-0117669CD9:evaluation",
+      "step_text_hash": "dfe9b4ed8963218e9772f2640ba572988d0c173179db2d0d69fdd49e270689ae",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:02696050-3eba-5d2b-9402-edc7235238a0",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入 α 给 F[t]→E 的含幺同态；其核非零（α 代数）且不含 1。F[t] 按次数可作 Euclidean 除法，故是 PID。取核的首一生成元 m；唯一性来自两个生成元只差非零常数。若 m=ab 是两个正次数因子，则 0=a(α)b(α)，域无零因子使某较低次因子落在核，矛盾。"
+    },
+    {
+      "relation_id": "mg:8b2ae6cd-ffd3-5197-8e1f-20587eb059eb",
+      "source_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "target_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "strict_eligible": true,
+      "target_statement_hash": "1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "source_version_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7@0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "route_id": "ALG204:revision:K-860A44370F",
+      "step_id": "ALG204:revision:K-860A44370F:basis",
+      "step_text_hash": "0ab0c4ffc8eb0a948b5950894f6e0ddee8df30a5328a09b3decf25287ecf57a4",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:8b2ae6cd-ffd3-5197-8e1f-20587eb059eb",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入同态的核为 (m_α)，像为 F[α]，故由环第一同构定理 F[α]≅F[t]/(m_α)。因 m_α 不可约，商环是域，故 F[α]=F(α)。带余除法给每个类唯一的次数小于 deg m_α 的代表；各标准单项式给基，得到次数公式。"
+    },
+    {
+      "relation_id": "mg:98b4f190-ec61-503b-be08-859cc6fa7cee",
+      "source_id": "mg:6ca03b4e-9c7c-5c32-8450-c58125c651ba",
+      "target_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "strict_eligible": true,
+      "target_statement_hash": "1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "source_version_id": "mg:6ca03b4e-9c7c-5c32-8450-c58125c651ba@8876435e04db66295197674d14f98c6943e86c03ab08800029ef219f2a7823c9",
+      "route_id": "ALG204:revision:K-860A44370F",
+      "step_id": "ALG204:revision:K-860A44370F:basis",
+      "step_text_hash": "0ab0c4ffc8eb0a948b5950894f6e0ddee8df30a5328a09b3decf25287ecf57a4",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:98b4f190-ec61-503b-be08-859cc6fa7cee",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入同态的核为 (m_α)，像为 F[α]，故由环第一同构定理 F[α]≅F[t]/(m_α)。因 m_α 不可约，商环是域，故 F[α]=F(α)。带余除法给每个类唯一的次数小于 deg m_α 的代表；各标准单项式给基，得到次数公式。"
+    },
+    {
+      "relation_id": "mg:fe2a82ba-ff0f-5a94-b58a-8a9210f58e9c",
+      "source_id": "mg:1561ac78-9ab3-5e36-960a-b12ea5fdceea",
+      "target_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "strict_eligible": true,
+      "target_statement_hash": "1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "source_version_id": "mg:1561ac78-9ab3-5e36-960a-b12ea5fdceea@4e33cf144fe9a84768098eb05e202e80cb0e39581e9be2de4ba68b74ff0b16f6",
+      "route_id": "ALG204:revision:K-860A44370F",
+      "step_id": "ALG204:revision:K-860A44370F:basis",
+      "step_text_hash": "0ab0c4ffc8eb0a948b5950894f6e0ddee8df30a5328a09b3decf25287ecf57a4",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:fe2a82ba-ff0f-5a94-b58a-8a9210f58e9c",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入同态的核为 (m_α)，像为 F[α]，故由环第一同构定理 F[α]≅F[t]/(m_α)。因 m_α 不可约，商环是域，故 F[α]=F(α)。带余除法给每个类唯一的次数小于 deg m_α 的代表；各标准单项式给基，得到次数公式。"
+    },
+    {
+      "relation_id": "mg:ff607969-0006-5ef2-9959-9f81580ec174",
+      "source_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58",
+      "target_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "strict_eligible": true,
+      "target_statement_hash": "1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "source_version_id": "mg:3636d0c4-a07e-5b45-a280-ef15867c5f58@0b27293ba7db227478e449a23d20008c5e7c0cd26161ef7a17c28c2850393ad7",
+      "route_id": "ALG204:revision:K-860A44370F",
+      "step_id": "ALG204:revision:K-860A44370F:basis",
+      "step_text_hash": "0ab0c4ffc8eb0a948b5950894f6e0ddee8df30a5328a09b3decf25287ecf57a4",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:ff607969-0006-5ef2-9959-9f81580ec174",
+      "verification_level": "written_use_checked",
+      "actual_use": "代入同态的核为 (m_α)，像为 F[α]，故由环第一同构定理 F[α]≅F[t]/(m_α)。因 m_α 不可约，商环是域，故 F[α]=F(α)。带余除法给每个类唯一的次数小于 deg m_α 的代表；各标准单项式给基，得到次数公式。"
+    },
+    {
+      "relation_id": "mg:13e464ec-822f-5796-a0e2-6b8e175ec270",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a",
+      "strict_eligible": true,
+      "target_statement_hash": "d24d917209b0558f799f86aa23e2d3601c255e31ef605c18577de14933cf7feb",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:revision:K-EEC9364706",
+      "step_id": "ALG204:revision:K-EEC9364706:finite",
+      "step_text_hash": "0fe8e4fbc38501d53c3e9444c9c174c7ff7a6c470e5b68393ffedcfe28799cc0",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:13e464ec-822f-5796-a0e2-6b8e175ec270",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 [E:F]=d<∞，则任意 α∈E 的 1,α,…,α^d 线性相关，得非零零化多项式。若 E 由有限多个 F-代数元 α_i 生成，则 α_i 对前一级生成域仍代数（原 F 多项式仍可用），逐级用单扩张次数公式及塔式公式得到总次数有限。"
+    },
+    {
+      "relation_id": "mg:66aa592d-af62-5a44-8ad2-0aa116c23e6f",
+      "source_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72",
+      "target_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a",
+      "strict_eligible": true,
+      "target_statement_hash": "d24d917209b0558f799f86aa23e2d3601c255e31ef605c18577de14933cf7feb",
+      "source_version_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72@cd23b349a6f14b1fb31740c13dc96b1b359ede357c7b071596d389c70f789e20",
+      "route_id": "ALG204:revision:K-EEC9364706",
+      "step_id": "ALG204:revision:K-EEC9364706:finite",
+      "step_text_hash": "0fe8e4fbc38501d53c3e9444c9c174c7ff7a6c470e5b68393ffedcfe28799cc0",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:66aa592d-af62-5a44-8ad2-0aa116c23e6f",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 [E:F]=d<∞，则任意 α∈E 的 1,α,…,α^d 线性相关，得非零零化多项式。若 E 由有限多个 F-代数元 α_i 生成，则 α_i 对前一级生成域仍代数（原 F 多项式仍可用），逐级用单扩张次数公式及塔式公式得到总次数有限。"
+    },
+    {
+      "relation_id": "mg:7310c29b-6e2b-5b99-a158-0419835f09c0",
+      "source_id": "mg:44810172-948d-53bf-b85e-7db41b56ce57",
+      "target_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a",
+      "strict_eligible": true,
+      "target_statement_hash": "d24d917209b0558f799f86aa23e2d3601c255e31ef605c18577de14933cf7feb",
+      "source_version_id": "mg:44810172-948d-53bf-b85e-7db41b56ce57@3202364a406da5e64a8bca28de1774d040186d6101bcdc683f5cba7fc2ffbf84",
+      "route_id": "ALG204:revision:K-EEC9364706",
+      "step_id": "ALG204:revision:K-EEC9364706:infinite",
+      "step_text_hash": "876fa658cba22488257d3d5d00a96c2cf4fb0e79d8010cf4f1980ce830009bd2",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:7310c29b-6e2b-5b99-a158-0419835f09c0",
+      "verification_level": "written_use_checked",
+      "actual_use": "例如取 ℚ(2^{1/2^j})（j≥1）的递增并，前一级根是后一级根的平方，故并是域。每个元素落在某个有限扩张中，因而代数。Eisenstein（素数 2）给 x^{2^j}−2 不可约，各级次数无界，所以并域不可能有限。"
+    },
+    {
+      "relation_id": "mg:b0e55422-7ad6-5e3b-9410-e69747f95b02",
+      "source_id": "mg:1561ac78-9ab3-5e36-960a-b12ea5fdceea",
+      "target_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "strict_eligible": true,
+      "target_statement_hash": "62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "source_version_id": "mg:1561ac78-9ab3-5e36-960a-b12ea5fdceea@4e33cf144fe9a84768098eb05e202e80cb0e39581e9be2de4ba68b74ff0b16f6",
+      "route_id": "ALG204:revision:K-4AA7DC5F73",
+      "step_id": "ALG204:revision:K-4AA7DC5F73:exist",
+      "step_text_hash": "272eb7c6d72eda2e30922548e26aac7269af63738d00baa2cbee24406f75b967",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:b0e55422-7ad6-5e3b-9410-e69747f95b02",
+      "verification_level": "written_use_checked",
+      "actual_use": "以下构造对非零多项式；非零常数的分裂域为 F。正次数 f 取不可约因子 q（按次数降解）。在 F[t]/(q) 添入一根，按因式定理去掉一线性因子，再对余因子重复；剩余次数逐次下降，故有限步分裂。取所造域中由全部根生成的子域，即分裂域；有限生成的根均代数，故次数有限。"
+    },
+    {
+      "relation_id": "mg:17451515-6e01-5eba-811e-0ab45775ae2f",
+      "source_id": "mg:bdbb3fcb-a97d-53f8-a0b4-ad1b16c485a9",
+      "target_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "strict_eligible": true,
+      "target_statement_hash": "62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "source_version_id": "mg:bdbb3fcb-a97d-53f8-a0b4-ad1b16c485a9@ce0e1f6cf645ea2fd282ab4b3aefefdb6feb253c2793dea5b82dc0914548627e",
+      "route_id": "ALG204:revision:K-4AA7DC5F73",
+      "step_id": "ALG204:revision:K-4AA7DC5F73:exist",
+      "step_text_hash": "272eb7c6d72eda2e30922548e26aac7269af63738d00baa2cbee24406f75b967",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:17451515-6e01-5eba-811e-0ab45775ae2f",
+      "verification_level": "written_use_checked",
+      "actual_use": "以下构造对非零多项式；非零常数的分裂域为 F。正次数 f 取不可约因子 q（按次数降解）。在 F[t]/(q) 添入一根，按因式定理去掉一线性因子，再对余因子重复；剩余次数逐次下降，故有限步分裂。取所造域中由全部根生成的子域，即分裂域；有限生成的根均代数，故次数有限。"
+    },
+    {
+      "relation_id": "mg:3457f2e2-e6b9-5327-8194-9c51b59870da",
+      "source_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a",
+      "target_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "strict_eligible": true,
+      "target_statement_hash": "62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "source_version_id": "mg:eec93647-0613-5a96-8a38-0a3272d45c9a@d24d917209b0558f799f86aa23e2d3601c255e31ef605c18577de14933cf7feb",
+      "route_id": "ALG204:revision:K-4AA7DC5F73",
+      "step_id": "ALG204:revision:K-4AA7DC5F73:exist",
+      "step_text_hash": "272eb7c6d72eda2e30922548e26aac7269af63738d00baa2cbee24406f75b967",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:3457f2e2-e6b9-5327-8194-9c51b59870da",
+      "verification_level": "written_use_checked",
+      "actual_use": "以下构造对非零多项式；非零常数的分裂域为 F。正次数 f 取不可约因子 q（按次数降解）。在 F[t]/(q) 添入一根，按因式定理去掉一线性因子，再对余因子重复；剩余次数逐次下降，故有限步分裂。取所造域中由全部根生成的子域，即分裂域；有限生成的根均代数，故次数有限。"
+    },
+    {
+      "relation_id": "mg:b3792d00-fd43-5841-a938-52e0484cac81",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "strict_eligible": true,
+      "target_statement_hash": "62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:revision:K-4AA7DC5F73",
+      "step_id": "ALG204:revision:K-4AA7DC5F73:unique",
+      "step_text_hash": "747562baf80f1ebb5824ed4872968445e446449045a0319687411b8a644971fd",
+      "conditions": [
+        "域均交换且1≠0，域扩张是含同一单位元的子域嵌入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:b3792d00-fd43-5841-a938-52e0484cac81",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 E,E′ 都是 f 的分裂域，依次列 E 的各不同根。在每一步，下一根对当前子域的最小多项式整除 f（带余除法），其经当前嵌入变换后仍整除 f，而 f 在 E′ 分裂，故可选 E′ 中根延拓。最终嵌入把 E 中不同根单射地送入 E′ 的根集。f 经嵌入后在线性因子上的分解仍完整（含重数），所以这些像已包含 E′ 中全部根；由 E′ 的生成性得满射。唯一的是 F-同构类型，不是指定的同构。"
+    },
+    {
+      "relation_id": "mg:3d297566-0dc4-5ed5-8062-b8be53176e35",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:4fec9c64-000d-568c-859c-1868cf447c31",
+      "strict_eligible": true,
+      "target_statement_hash": "9c93972c5156d6dcede397cf10bad7748b240b5fbe411105f3b2167ed58ab4db",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:revision:NT-FIELDCYCLIC",
+      "step_id": "ALG204:revision:NT-FIELDCYCLIC:exponent",
+      "step_text_hash": "20464fc3b7afe2dbffd49e4ecd8cdcb3f5e07ef53c322fff5db1544c6e748951",
+      "conditions": [
+        "F为有限域；元素阶定义与群阶沿用旧实体"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:3d297566-0dc4-5ed5-8062-b8be53176e35",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 N=|F×|，m 为各元素阶的最小公倍数。Lagrange 给 m|N。对 m 的每个素幂 ℓ^e，选择阶中含该最高 ℓ 次数的元素，再取幂去掉其余互素因子，得到阶 ℓ^e 的元素。乘法群交换，这些互素阶元素的乘积有阶 m：若某幂乘积为 1，则将等式再取除某一因子阶以外的各阶之积次幂，迫使该因子阶整除原幂数。"
+    },
+    {
+      "relation_id": "mg:fcbcc0d8-12a4-5d92-a454-1ff0e3fb8a2d",
+      "source_id": "mg:b1d53886-4737-56c1-8b55-ce55cd87b36f",
+      "target_id": "mg:4fec9c64-000d-568c-859c-1868cf447c31",
+      "strict_eligible": true,
+      "target_statement_hash": "9c93972c5156d6dcede397cf10bad7748b240b5fbe411105f3b2167ed58ab4db",
+      "source_version_id": "mg:b1d53886-4737-56c1-8b55-ce55cd87b36f@6cdf4d92d7e1b0e9de83a57ae32f8aed3bfd893813aa508c4d706e679104ce1b",
+      "route_id": "ALG204:revision:NT-FIELDCYCLIC",
+      "step_id": "ALG204:revision:NT-FIELDCYCLIC:exponent",
+      "step_text_hash": "20464fc3b7afe2dbffd49e4ecd8cdcb3f5e07ef53c322fff5db1544c6e748951",
+      "conditions": [
+        "F为有限域；元素阶定义与群阶沿用旧实体"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:fcbcc0d8-12a4-5d92-a454-1ff0e3fb8a2d",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 N=|F×|，m 为各元素阶的最小公倍数。Lagrange 给 m|N。对 m 的每个素幂 ℓ^e，选择阶中含该最高 ℓ 次数的元素，再取幂去掉其余互素因子，得到阶 ℓ^e 的元素。乘法群交换，这些互素阶元素的乘积有阶 m：若某幂乘积为 1，则将等式再取除某一因子阶以外的各阶之积次幂，迫使该因子阶整除原幂数。"
+    },
+    {
+      "relation_id": "mg:184dee32-be40-5009-98ad-8eaacfba8393",
+      "source_id": "mg:9f848171-c6df-5914-937f-d8eaf738d070",
+      "target_id": "mg:4fec9c64-000d-568c-859c-1868cf447c31",
+      "strict_eligible": true,
+      "target_statement_hash": "9c93972c5156d6dcede397cf10bad7748b240b5fbe411105f3b2167ed58ab4db",
+      "source_version_id": "mg:9f848171-c6df-5914-937f-d8eaf738d070@bf810b3984209ca3bfcc2ba87f563415e89d2cdfe31ae6d6392f455af2398584",
+      "route_id": "ALG204:revision:NT-FIELDCYCLIC",
+      "step_id": "ALG204:revision:NT-FIELDCYCLIC:roots",
+      "step_text_hash": "75e17b63f172e4a1d3a1e088d4ce82fdfdb7d459f2616bb074ff34687d5a6d67",
+      "conditions": [
+        "F为有限域；元素阶定义与群阶沿用旧实体"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:184dee32-be40-5009-98ad-8eaacfba8393",
+      "verification_level": "written_use_checked",
+      "actual_use": "F× 全部是非零多项式 x^m−1 的根，故 N≤m。与 m|N 合得 N=m，上一段所造元素生成全群。若 m=1，空乘积即单位元。"
+    },
+    {
+      "relation_id": "mg:b68929c8-6ecf-5794-b742-7a105bd2a979",
+      "source_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351",
+      "target_id": "mg:775ed6f4-7e7d-5d47-99f4-ac766379479a",
+      "strict_eligible": true,
+      "target_statement_hash": "b89172ccf469d43a1893d01d4bc2b08b85253bf8d5617d01ee9671a53b35c36d",
+      "source_version_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351@b70ef01067ff2660d996daf8f365840227b7bd04a877c1ff7846c8524f809f23",
+      "route_id": "ALG204:AF-CONJ",
+      "step_id": "ALG204:AF-CONJ:action",
+      "step_text_hash": "460e0e9e950534f133d4bf8ee13f0fd8482b625cc3982f16c4d1eb3596b38f42",
+      "conditions": [
+        "任意群，尚不要求有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:b68929c8-6ecf-5794-b742-7a105bd2a979",
+      "verification_level": "written_use_checked",
+      "actual_use": "单位元共轭恒等，(gh)x(gh)⁻¹=g(hxh⁻¹)g⁻¹，所以满足左作用公理。固定 x 的方程等价于 gx=xg；对每个 g 都满足时恰是中心。"
+    },
+    {
+      "relation_id": "mg:9542c9a9-9d4f-5eff-93a5-336c4a953418",
+      "source_id": "mg:996b8416-3ee4-53c8-868e-e1ed65b39c11",
+      "target_id": "mg:775ed6f4-7e7d-5d47-99f4-ac766379479a",
+      "strict_eligible": true,
+      "target_statement_hash": "b89172ccf469d43a1893d01d4bc2b08b85253bf8d5617d01ee9671a53b35c36d",
+      "source_version_id": "mg:996b8416-3ee4-53c8-868e-e1ed65b39c11@0c48107731524e7d673b1f9d5069432b80f270dc799295805453162d5ca34a60",
+      "route_id": "ALG204:AF-CONJ",
+      "step_id": "ALG204:AF-CONJ:action",
+      "step_text_hash": "460e0e9e950534f133d4bf8ee13f0fd8482b625cc3982f16c4d1eb3596b38f42",
+      "conditions": [
+        "任意群，尚不要求有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:9542c9a9-9d4f-5eff-93a5-336c4a953418",
+      "verification_level": "written_use_checked",
+      "actual_use": "单位元共轭恒等，(gh)x(gh)⁻¹=g(hxh⁻¹)g⁻¹，所以满足左作用公理。固定 x 的方程等价于 gx=xg；对每个 g 都满足时恰是中心。"
+    },
+    {
+      "relation_id": "mg:4e93321f-1642-5e8f-a705-4b90b070e0e2",
+      "source_id": "mg:775ed6f4-7e7d-5d47-99f4-ac766379479a",
+      "target_id": "mg:084a515a-6df5-53ed-af9d-28c650519e76",
+      "strict_eligible": true,
+      "target_statement_hash": "3372fa4c6f0b51cc0e4b5508bff9077cc557c17ce6ccab7fb2ed142fa0f8edb1",
+      "source_version_id": "mg:775ed6f4-7e7d-5d47-99f4-ac766379479a@b89172ccf469d43a1893d01d4bc2b08b85253bf8d5617d01ee9671a53b35c36d",
+      "route_id": "ALG204:AF-CLASS",
+      "step_id": "ALG204:AF-CLASS:count",
+      "step_text_hash": "1666041b2cd049f363efe543e91b87c1d3f6d097b7ab7483f4b85bd3b97354bf",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:4e93321f-1642-5e8f-a705-4b90b070e0e2",
+      "verification_level": "written_use_checked",
+      "actual_use": "共轭作用将 G 分成轨道。单元素轨道逐一对应中心元；每个其余轨道按轨道—稳定子双射有 [G:C_G(x_i)] 元。按分割计数。"
+    },
+    {
+      "relation_id": "mg:f7931854-1e0b-564d-853b-a6c731bf0fbb",
+      "source_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "target_id": "mg:084a515a-6df5-53ed-af9d-28c650519e76",
+      "strict_eligible": true,
+      "target_statement_hash": "3372fa4c6f0b51cc0e4b5508bff9077cc557c17ce6ccab7fb2ed142fa0f8edb1",
+      "source_version_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554@2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "route_id": "ALG204:AF-CLASS",
+      "step_id": "ALG204:AF-CLASS:count",
+      "step_text_hash": "1666041b2cd049f363efe543e91b87c1d3f6d097b7ab7483f4b85bd3b97354bf",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:f7931854-1e0b-564d-853b-a6c731bf0fbb",
+      "verification_level": "written_use_checked",
+      "actual_use": "共轭作用将 G 分成轨道。单元素轨道逐一对应中心元；每个其余轨道按轨道—稳定子双射有 [G:C_G(x_i)] 元。按分割计数。"
+    },
+    {
+      "relation_id": "mg:a4503313-707e-5b47-95e5-a9b9f891784b",
+      "source_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "target_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "strict_eligible": true,
+      "target_statement_hash": "f50494e405878b51e83a8e2401ef40ad6542a3cb50a16f57d18414ef1a4d4e92",
+      "source_version_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554@2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "route_id": "ALG204:AF-P-ORBITS",
+      "step_id": "ALG204:AF-P-ORBITS:orbits",
+      "step_text_hash": "fefc0ea7f28746cc2b794c527d33062fa2a2879980d9b1dc28000a48c66352c0",
+      "conditions": [
+        "|P|=p^a，a≥0；X 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:a4503313-707e-5b47-95e5-a9b9f891784b",
+      "verification_level": "written_use_checked",
+      "actual_use": "由轨道—稳定子及 Lagrange，轨道长度是 p 的非负整数次幂。非单元素轨道的长度被 p 整除，单元素轨道恰是固定点。逐轨道求和。"
+    },
+    {
+      "relation_id": "mg:bd0af8bf-718c-5b94-8d2c-ae11bc4b8bcd",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "strict_eligible": true,
+      "target_statement_hash": "f50494e405878b51e83a8e2401ef40ad6542a3cb50a16f57d18414ef1a4d4e92",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-P-ORBITS",
+      "step_id": "ALG204:AF-P-ORBITS:orbits",
+      "step_text_hash": "fefc0ea7f28746cc2b794c527d33062fa2a2879980d9b1dc28000a48c66352c0",
+      "conditions": [
+        "|P|=p^a，a≥0；X 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:bd0af8bf-718c-5b94-8d2c-ae11bc4b8bcd",
+      "verification_level": "written_use_checked",
+      "actual_use": "由轨道—稳定子及 Lagrange，轨道长度是 p 的非负整数次幂。非单元素轨道的长度被 p 整除，单元素轨道恰是固定点。逐轨道求和。"
+    },
+    {
+      "relation_id": "mg:54fcb0c6-095b-56c7-9dc6-737a36bbc9fe",
+      "source_id": "mg:084a515a-6df5-53ed-af9d-28c650519e76",
+      "target_id": "mg:ca031257-ff2d-5f2a-b28d-de059671965e",
+      "strict_eligible": true,
+      "target_statement_hash": "8bbda59e7d74eaf591948cde8987eb268be6a77f4d31661938350deb982244a9",
+      "source_version_id": "mg:084a515a-6df5-53ed-af9d-28c650519e76@3372fa4c6f0b51cc0e4b5508bff9077cc557c17ce6ccab7fb2ed142fa0f8edb1",
+      "route_id": "ALG204:AF-P-CENTER",
+      "step_id": "ALG204:AF-P-CENTER:class",
+      "step_text_hash": "e81b68727bdf07711004087cff50fb8caaad4e033fc06bbd13a45d4442d67de8",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "|P|>1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:54fcb0c6-095b-56c7-9dc6-737a36bbc9fe",
+      "verification_level": "written_use_checked",
+      "actual_use": "按类方程，非单元素共轭类的大小是 p 的正整数次幂，因为它等于中心化子指数（Lagrange）。于是 |Z(P)|≡|P|=0 (mod p)。中心含 e，故大小至少 p。也可对共轭作用直接使用 p 群轨道同余。"
+    },
+    {
+      "relation_id": "mg:b97c45fb-626d-550e-89fc-00e926cb0d09",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:ca031257-ff2d-5f2a-b28d-de059671965e",
+      "strict_eligible": true,
+      "target_statement_hash": "8bbda59e7d74eaf591948cde8987eb268be6a77f4d31661938350deb982244a9",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-P-CENTER",
+      "step_id": "ALG204:AF-P-CENTER:class",
+      "step_text_hash": "e81b68727bdf07711004087cff50fb8caaad4e033fc06bbd13a45d4442d67de8",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "|P|>1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:b97c45fb-626d-550e-89fc-00e926cb0d09",
+      "verification_level": "written_use_checked",
+      "actual_use": "按类方程，非单元素共轭类的大小是 p 的正整数次幂，因为它等于中心化子指数（Lagrange）。于是 |Z(P)|≡|P|=0 (mod p)。中心含 e，故大小至少 p。也可对共轭作用直接使用 p 群轨道同余。"
+    },
+    {
+      "relation_id": "mg:3e19af28-1ba8-572e-be54-e6331a154d44",
+      "source_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351",
+      "target_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "strict_eligible": true,
+      "target_statement_hash": "a56eb4fca6f11a7633c4df71f5a8d7817e524c80542c037935e6ff5a4ca87ea1",
+      "source_version_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351@b70ef01067ff2660d996daf8f365840227b7bd04a877c1ff7846c8524f809f23",
+      "route_id": "ALG204:AF-SYLOW-I",
+      "step_id": "ALG204:AF-SYLOW-I:orbit",
+      "step_text_hash": "5efd84da99bd56c99b3feb11d4d4e0194b99ad8c60b1ef75a1106d6e0bb7c09c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "a≥0，m≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:3e19af28-1ba8-572e-be54-e6331a154d44",
+      "verification_level": "written_use_checked",
+      "actual_use": "G 左乘平移子集，满足左作用律。因 |X| 不被 p 整除，轨道分解中某轨道长度 [G:H] 不被 p 整除，其中 H={g:gA=A} 是所选子集 A 的稳定子。由 Lagrange，p^a 整除 |H|。"
+    },
+    {
+      "relation_id": "mg:66a3f3a7-e16e-5145-9b1a-6d990adfd39a",
+      "source_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "target_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "strict_eligible": true,
+      "target_statement_hash": "a56eb4fca6f11a7633c4df71f5a8d7817e524c80542c037935e6ff5a4ca87ea1",
+      "source_version_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554@2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "route_id": "ALG204:AF-SYLOW-I",
+      "step_id": "ALG204:AF-SYLOW-I:orbit",
+      "step_text_hash": "5efd84da99bd56c99b3feb11d4d4e0194b99ad8c60b1ef75a1106d6e0bb7c09c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "a≥0，m≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:66a3f3a7-e16e-5145-9b1a-6d990adfd39a",
+      "verification_level": "written_use_checked",
+      "actual_use": "G 左乘平移子集，满足左作用律。因 |X| 不被 p 整除，轨道分解中某轨道长度 [G:H] 不被 p 整除，其中 H={g:gA=A} 是所选子集 A 的稳定子。由 Lagrange，p^a 整除 |H|。"
+    },
+    {
+      "relation_id": "mg:ee25b482-f82d-5840-8c36-411999395664",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "strict_eligible": true,
+      "target_statement_hash": "a56eb4fca6f11a7633c4df71f5a8d7817e524c80542c037935e6ff5a4ca87ea1",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-SYLOW-I",
+      "step_id": "ALG204:AF-SYLOW-I:orbit",
+      "step_text_hash": "5efd84da99bd56c99b3feb11d4d4e0194b99ad8c60b1ef75a1106d6e0bb7c09c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "a≥0，m≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:ee25b482-f82d-5840-8c36-411999395664",
+      "verification_level": "written_use_checked",
+      "actual_use": "G 左乘平移子集，满足左作用律。因 |X| 不被 p 整除，轨道分解中某轨道长度 [G:H] 不被 p 整除，其中 H={g:gA=A} 是所选子集 A 的稳定子。由 Lagrange，p^a 整除 |H|。"
+    },
+    {
+      "relation_id": "mg:18fcbca5-a6db-5cdc-9b34-5d295017f47a",
+      "source_id": "mg:6ad04db7-d709-5dbb-8a3d-c81a8166c420",
+      "target_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "strict_eligible": true,
+      "target_statement_hash": "a56eb4fca6f11a7633c4df71f5a8d7817e524c80542c037935e6ff5a4ca87ea1",
+      "source_version_id": "mg:6ad04db7-d709-5dbb-8a3d-c81a8166c420@451a5b0bd6ea4cdca1fa357dbda2118a6af7d73a41c12aea50f37f4f17e86b16",
+      "route_id": "ALG204:AF-SYLOW-I",
+      "step_id": "ALG204:AF-SYLOW-I:free",
+      "step_text_hash": "a73f0f119828d13aee22b319e345225400162a9d69cc6ac0239487a135b9b715",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "a≥0，m≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:18fcbca5-a6db-5cdc-9b34-5d295017f47a",
+      "verification_level": "written_use_checked",
+      "actual_use": "H 在 A 上左乘；对 x∈A，hx=x 蕴含 h=e。每个 H 轨道因而有 |H| 元，故 |H| 整除 |A|=p^a。结合得到 |H|=p^a，符合 Sylow 定义。未使用 Cauchy。"
+    },
+    {
+      "relation_id": "mg:db8c69db-97bf-55cd-a878-43bd5bb496b5",
+      "source_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885",
+      "target_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "strict_eligible": true,
+      "target_statement_hash": "5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "source_version_id": "mg:68a52b7f-4767-5abc-9636-c9364a2cb885@a56eb4fca6f11a7633c4df71f5a8d7817e524c80542c037935e6ff5a4ca87ea1",
+      "route_id": "ALG204:AF-SYLOW-II",
+      "step_id": "ALG204:AF-SYLOW-II:fixed-coset",
+      "step_text_hash": "092ee541bebb5c0f1324ead1f288cfe5d6254042942fec3b37eb901e5695b684",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:db8c69db-97bf-55cd-a878-43bd5bb496b5",
+      "verification_level": "written_use_checked",
+      "actual_use": "先取由 Sylow I 保证的 P。Q 左乘 G/P 这一左陪集集合，大小 m 不被 p 整除。p 群轨道计数给 Q 的固定陪集 gP。对每个 q∈Q，qgP=gP 即 g⁻¹qg∈P，于是 Q⊆gPg⁻¹；同为 Sylow 时等阶包含给等号。"
+    },
+    {
+      "relation_id": "mg:a69dadf5-492b-5d36-b353-ce83c92d100a",
+      "source_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "target_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "strict_eligible": true,
+      "target_statement_hash": "5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "source_version_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173@f50494e405878b51e83a8e2401ef40ad6542a3cb50a16f57d18414ef1a4d4e92",
+      "route_id": "ALG204:AF-SYLOW-II",
+      "step_id": "ALG204:AF-SYLOW-II:fixed-coset",
+      "step_text_hash": "092ee541bebb5c0f1324ead1f288cfe5d6254042942fec3b37eb901e5695b684",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:a69dadf5-492b-5d36-b353-ce83c92d100a",
+      "verification_level": "written_use_checked",
+      "actual_use": "先取由 Sylow I 保证的 P。Q 左乘 G/P 这一左陪集集合，大小 m 不被 p 整除。p 群轨道计数给 Q 的固定陪集 gP。对每个 q∈Q，qgP=gP 即 g⁻¹qg∈P，于是 Q⊆gPg⁻¹；同为 Sylow 时等阶包含给等号。"
+    },
+    {
+      "relation_id": "mg:239988fe-6b7d-54c9-a2c9-5f1637a0c761",
+      "source_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012",
+      "target_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "strict_eligible": true,
+      "target_statement_hash": "5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "source_version_id": "mg:a3527c5c-260e-5b22-ae04-31f7eb6db012@b8c4a8a42d71316bed4535d35fdae61ee1a634e7c99ed36b0ce7c823eb4bf7f0",
+      "route_id": "ALG204:AF-SYLOW-II",
+      "step_id": "ALG204:AF-SYLOW-II:fixed-coset",
+      "step_text_hash": "092ee541bebb5c0f1324ead1f288cfe5d6254042942fec3b37eb901e5695b684",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:239988fe-6b7d-54c9-a2c9-5f1637a0c761",
+      "verification_level": "written_use_checked",
+      "actual_use": "先取由 Sylow I 保证的 P。Q 左乘 G/P 这一左陪集集合，大小 m 不被 p 整除。p 群轨道计数给 Q 的固定陪集 gP。对每个 q∈Q，qgP=gP 即 g⁻¹qg∈P，于是 Q⊆gPg⁻¹；同为 Sylow 时等阶包含给等号。"
+    },
+    {
+      "relation_id": "mg:e5b1e08a-5286-5171-89a3-1ffab32df680",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "strict_eligible": true,
+      "target_statement_hash": "5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-SYLOW-II",
+      "step_id": "ALG204:AF-SYLOW-II:fixed-coset",
+      "step_text_hash": "092ee541bebb5c0f1324ead1f288cfe5d6254042942fec3b37eb901e5695b684",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:e5b1e08a-5286-5171-89a3-1ffab32df680",
+      "verification_level": "written_use_checked",
+      "actual_use": "先取由 Sylow I 保证的 P。Q 左乘 G/P 这一左陪集集合，大小 m 不被 p 整除。p 群轨道计数给 Q 的固定陪集 gP。对每个 q∈Q，qgP=gP 即 g⁻¹qg∈P，于是 Q⊆gPg⁻¹；同为 Sylow 时等阶包含给等号。"
+    },
+    {
+      "relation_id": "mg:cc92d4a2-807c-5530-825a-5126501baa85",
+      "source_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "target_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "strict_eligible": true,
+      "target_statement_hash": "0b64e8dd4fdb98c9f06aefc9b767abce4b752978e0491702ab049a215ce13cd3",
+      "source_version_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36@5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "route_id": "ALG204:AF-SYLOW-III",
+      "step_id": "ALG204:AF-SYLOW-III:divides",
+      "step_text_hash": "c59cc3143331630a830d17f37677b823da09e5f9a4e07eb43c7f5a0ff11c4b82",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:cc92d4a2-807c-5530-825a-5126501baa85",
+      "verification_level": "written_use_checked",
+      "actual_use": "由共轭性，G 对 Sylow 集合的共轭作用传递，P 的稳定子为正规化子 N_G(P)={g:gPg⁻¹=P}。轨道—稳定子给 n_p=[G:N_G(P)]；P≤N_G(P) 使 [G:P]=[G:N_G(P)][N_G(P):P]（逐级 Lagrange），故 n_p|m。"
+    },
+    {
+      "relation_id": "mg:5a44d99d-4266-579e-8067-59fa180635a1",
+      "source_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554",
+      "target_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "strict_eligible": true,
+      "target_statement_hash": "0b64e8dd4fdb98c9f06aefc9b767abce4b752978e0491702ab049a215ce13cd3",
+      "source_version_id": "mg:2a40560a-8bbb-57ce-9bf2-3e549e3e8554@2cecfe3ab90d78730a911680780fd373b3d400bf2ecab971d07969bd053e9fa1",
+      "route_id": "ALG204:AF-SYLOW-III",
+      "step_id": "ALG204:AF-SYLOW-III:divides",
+      "step_text_hash": "c59cc3143331630a830d17f37677b823da09e5f9a4e07eb43c7f5a0ff11c4b82",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:5a44d99d-4266-579e-8067-59fa180635a1",
+      "verification_level": "written_use_checked",
+      "actual_use": "由共轭性，G 对 Sylow 集合的共轭作用传递，P 的稳定子为正规化子 N_G(P)={g:gPg⁻¹=P}。轨道—稳定子给 n_p=[G:N_G(P)]；P≤N_G(P) 使 [G:P]=[G:N_G(P)][N_G(P):P]（逐级 Lagrange），故 n_p|m。"
+    },
+    {
+      "relation_id": "mg:643a0c62-b72d-513f-98cb-50593539d008",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "strict_eligible": true,
+      "target_statement_hash": "0b64e8dd4fdb98c9f06aefc9b767abce4b752978e0491702ab049a215ce13cd3",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-SYLOW-III",
+      "step_id": "ALG204:AF-SYLOW-III:divides",
+      "step_text_hash": "c59cc3143331630a830d17f37677b823da09e5f9a4e07eb43c7f5a0ff11c4b82",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:643a0c62-b72d-513f-98cb-50593539d008",
+      "verification_level": "written_use_checked",
+      "actual_use": "由共轭性，G 对 Sylow 集合的共轭作用传递，P 的稳定子为正规化子 N_G(P)={g:gPg⁻¹=P}。轨道—稳定子给 n_p=[G:N_G(P)]；P≤N_G(P) 使 [G:P]=[G:N_G(P)][N_G(P):P]（逐级 Lagrange），故 n_p|m。"
+    },
+    {
+      "relation_id": "mg:960c94f3-6bc0-52ac-ad8e-949f4fa6ebab",
+      "source_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "target_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "strict_eligible": true,
+      "target_statement_hash": "0b64e8dd4fdb98c9f06aefc9b767abce4b752978e0491702ab049a215ce13cd3",
+      "source_version_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173@f50494e405878b51e83a8e2401ef40ad6542a3cb50a16f57d18414ef1a4d4e92",
+      "route_id": "ALG204:AF-SYLOW-III",
+      "step_id": "ALG204:AF-SYLOW-III:fixed",
+      "step_text_hash": "1de37992aeec1baf6ed83ea84f64f5ba3a50cf830ddd5a4ece245569c8b65aa3",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:960c94f3-6bc0-52ac-ad8e-949f4fa6ebab",
+      "verification_level": "written_use_checked",
+      "actual_use": "让 P 共轭作用于 Sylow 集合。P 本身固定。若另一 Sylow 子群 Q 固定，则 P≤N_G(Q)，而 Q 正规于 N_G(Q)。故 PQ 是子群，|PQ|=|P||Q|/|P∩Q|（按 P∩Q 在 P 的陪集数出不同的 pQ），为 p 幂。它包含 Q 且其阶整除 |G|，只能等于 Q；于是 P=Q。唯一固定点和 p 群轨道计数给模 p 同余。"
+    },
+    {
+      "relation_id": "mg:f1b369f4-75a6-5754-b073-01bf35959bf5",
+      "source_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173",
+      "target_id": "mg:96d3555f-f5f4-5589-963c-30fe7414a0c8",
+      "strict_eligible": true,
+      "target_statement_hash": "13d808593394faa5fbfd0a49e3cb5efe08f3cd15990ad675b6d6eceb0aa5ae45",
+      "source_version_id": "mg:ea1e9ac5-e54e-534e-92d2-2d4000068173@f50494e405878b51e83a8e2401ef40ad6542a3cb50a16f57d18414ef1a4d4e92",
+      "route_id": "ALG204:AF-CAUCHY",
+      "step_id": "ALG204:AF-CAUCHY:count",
+      "step_text_hash": "a4602e2452c6cec5bc9ef47e4c2833af7de35dcf92c3f09775999a3e8d879225",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。",
+        "p∣|G|。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:group"
+      ],
+      "review_id": "ALG204:mg:f1b369f4-75a6-5754-b073-01bf35959bf5",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 p 群轨道同余，固定点数被 p 整除。单位元已贡献一个固定点，故另有 g≠e 满足 g^p=e。由元素阶整除 p 得阶为 p。该证明不依赖 Sylow。"
+    },
+    {
+      "relation_id": "mg:f3ba4e12-cecd-549f-a87c-a446e03804aa",
+      "source_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36",
+      "target_id": "mg:8ff0df56-cdc4-5719-9edd-d8444d58afdb",
+      "strict_eligible": true,
+      "target_statement_hash": "469ec31cb037da6f02d882efbe45a0fbf8deb71c12c8ac69366539557393b695",
+      "source_version_id": "mg:02ecde30-bde3-50e0-96f6-e689fd03bb36@5858bd10b76bd7489e99f4e370ad0e63cb94c8d2e2176ca439de036d900de572",
+      "route_id": "ALG204:AF-SYLOW-APPS",
+      "step_id": "ALG204:AF-SYLOW-APPS:normal",
+      "step_text_hash": "4e9c0bdea7979eaf8f8e1da02ddbc63fbda9fd5b8dff03c646440246c478897c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:small"
+      ],
+      "review_id": "ALG204:mg:f3ba4e12-cecd-549f-a87c-a446e03804aa",
+      "verification_level": "written_use_checked",
+      "actual_use": "唯一性使任意共轭仍是自身；反向由所有 Sylow 共轭。对 pq，n_q|p 且 n_q≡1 mod q，故 n_q=1；n_p|q 且 n_p≡1 mod p，附加条件下 n_p=1。阶 21 因而必有正规 C₇，而 n₃ 可为 1 或 7。"
+    },
+    {
+      "relation_id": "mg:8c0b2ccb-d8d8-51bc-9767-4f7d0775072f",
+      "source_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7",
+      "target_id": "mg:8ff0df56-cdc4-5719-9edd-d8444d58afdb",
+      "strict_eligible": true,
+      "target_statement_hash": "469ec31cb037da6f02d882efbe45a0fbf8deb71c12c8ac69366539557393b695",
+      "source_version_id": "mg:e960ca8a-77f0-54b7-a6f1-20fd61633dd7@0b64e8dd4fdb98c9f06aefc9b767abce4b752978e0491702ab049a215ce13cd3",
+      "route_id": "ALG204:AF-SYLOW-APPS",
+      "step_id": "ALG204:AF-SYLOW-APPS:normal",
+      "step_text_hash": "4e9c0bdea7979eaf8f8e1da02ddbc63fbda9fd5b8dff03c646440246c478897c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:small"
+      ],
+      "review_id": "ALG204:mg:8c0b2ccb-d8d8-51bc-9767-4f7d0775072f",
+      "verification_level": "written_use_checked",
+      "actual_use": "唯一性使任意共轭仍是自身；反向由所有 Sylow 共轭。对 pq，n_q|p 且 n_q≡1 mod q，故 n_q=1；n_p|q 且 n_p≡1 mod p，附加条件下 n_p=1。阶 21 因而必有正规 C₇，而 n₃ 可为 1 或 7。"
+    },
+    {
+      "relation_id": "mg:dd493049-c0ab-5d3c-8165-eb04b1e054e8",
+      "source_id": "mg:a2c1ff82-c5c8-5767-9a49-5b5905765572",
+      "target_id": "mg:8ff0df56-cdc4-5719-9edd-d8444d58afdb",
+      "strict_eligible": true,
+      "target_statement_hash": "469ec31cb037da6f02d882efbe45a0fbf8deb71c12c8ac69366539557393b695",
+      "source_version_id": "mg:a2c1ff82-c5c8-5767-9a49-5b5905765572@523f6c35053f16311622f72a0d13e83e2c2836333bca59021a668e0ca98ad2f8",
+      "route_id": "ALG204:AF-SYLOW-APPS",
+      "step_id": "ALG204:AF-SYLOW-APPS:normal",
+      "step_text_hash": "4e9c0bdea7979eaf8f8e1da02ddbc63fbda9fd5b8dff03c646440246c478897c",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:small"
+      ],
+      "review_id": "ALG204:mg:dd493049-c0ab-5d3c-8165-eb04b1e054e8",
+      "verification_level": "written_use_checked",
+      "actual_use": "唯一性使任意共轭仍是自身；反向由所有 Sylow 共轭。对 pq，n_q|p 且 n_q≡1 mod q，故 n_q=1；n_p|q 且 n_p≡1 mod p，附加条件下 n_p=1。阶 21 因而必有正规 C₇，而 n₃ 可为 1 或 7。"
+    },
+    {
+      "relation_id": "mg:51aceb9e-46c9-591a-b751-d8352a34663a",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:8ff0df56-cdc4-5719-9edd-d8444d58afdb",
+      "strict_eligible": true,
+      "target_statement_hash": "469ec31cb037da6f02d882efbe45a0fbf8deb71c12c8ac69366539557393b695",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-SYLOW-APPS",
+      "step_id": "ALG204:AF-SYLOW-APPS:cyclic",
+      "step_text_hash": "e04051979f63fcb6513d8dc1fcee773df12cfc8876e8d4dc86eacd8dcf073fc6",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:small"
+      ],
+      "review_id": "ALG204:mg:51aceb9e-46c9-591a-b751-d8352a34663a",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 P、Q 都正规，阶互素使交集平凡。对 x∈P,y∈Q，交换子 xyx⁻¹y⁻¹ 同时属于 P、Q，故两子群逐元交换。其非单位元生成各自素数阶群；两生成元相乘的阶为 pq（某次幂为单位元需各分量同时为单位元）。"
+    },
+    {
+      "relation_id": "mg:963e0737-6497-51d1-b5b5-a377fdc1a489",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "strict_eligible": true,
+      "target_statement_hash": "19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:AF-ROOTMAP",
+      "step_id": "ALG204:AF-ROOTMAP:sufficiency",
+      "step_text_hash": "3f001566fd6663c0dca630ba7053e81db43e919a1caf3157945b7521edf11149",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "Ω 只需为含给定嵌入像的域，本条不要求代数闭。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:963e0737-6497-51d1-b5b5-a377fdc1a489",
+      "verification_level": "written_use_checked",
+      "actual_use": "对根 β 用 ι 变换系数再代入。映射从 K[t] 出发，核含 (m)，因此降到 K[t]/(m)。该商为域且映射保 1，故单射。由单扩张商模型得所需嵌入，像为 ι(K)(β)。"
+    },
+    {
+      "relation_id": "mg:3bca4941-579d-5f2f-82fa-0c2ebcbcdf9a",
+      "source_id": "mg:66d41379-81c7-5fe9-b8d1-d9f2cb109a26",
+      "target_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "strict_eligible": true,
+      "target_statement_hash": "19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "source_version_id": "mg:66d41379-81c7-5fe9-b8d1-d9f2cb109a26@cdf2d5a993c075802d7f4b39bfdd897587f682b26218d9f24b48f4f8adb3ae0e",
+      "route_id": "ALG204:AF-ROOTMAP",
+      "step_id": "ALG204:AF-ROOTMAP:sufficiency",
+      "step_text_hash": "3f001566fd6663c0dca630ba7053e81db43e919a1caf3157945b7521edf11149",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "Ω 只需为含给定嵌入像的域，本条不要求代数闭。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:3bca4941-579d-5f2f-82fa-0c2ebcbcdf9a",
+      "verification_level": "written_use_checked",
+      "actual_use": "对根 β 用 ι 变换系数再代入。映射从 K[t] 出发，核含 (m)，因此降到 K[t]/(m)。该商为域且映射保 1，故单射。由单扩张商模型得所需嵌入，像为 ι(K)(β)。"
+    },
+    {
+      "relation_id": "mg:4e29b62f-eb2a-51f6-89cc-0de49a7c3b8c",
+      "source_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "target_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "strict_eligible": true,
+      "target_statement_hash": "e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "source_version_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b@62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "route_id": "ALG204:AF-SEP-CRITERION",
+      "step_id": "ALG204:AF-SEP-CRITERION:gcd",
+      "step_text_hash": "e73a87860f7135475d3d55afea39dc6bb7edfc9e75b8691b6f12547f5f47ab79",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:4e29b62f-eb2a-51f6-89cc-0de49a7c3b8c",
+      "verification_level": "written_use_checked",
+      "actual_use": "在分裂域，对根 a 写 f=(t−a)^r g，g(a)≠0，则 r=1 时 f′(a)=g(a)≠0，r≥2 时 f′(a)=0。因此有重根等价有公共根。若在 K[t] 互素，Bézout 恒等式排除任意扩张中的公共根；若不互素，非恒定公因子在 f 的分裂域有根。"
+    },
+    {
+      "relation_id": "mg:8752f8a6-574b-56b8-8ce8-39cabe8fb58d",
+      "source_id": "mg:62ef85f7-1009-559a-bb34-a77391b46e69",
+      "target_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "strict_eligible": true,
+      "target_statement_hash": "e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "source_version_id": "mg:62ef85f7-1009-559a-bb34-a77391b46e69@097dbe04cc29e4a232008939a624b41145f02e3d70d23408d88daff75a052cfb",
+      "route_id": "ALG204:AF-SEP-CRITERION",
+      "step_id": "ALG204:AF-SEP-CRITERION:gcd",
+      "step_text_hash": "e73a87860f7135475d3d55afea39dc6bb7edfc9e75b8691b6f12547f5f47ab79",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:8752f8a6-574b-56b8-8ce8-39cabe8fb58d",
+      "verification_level": "written_use_checked",
+      "actual_use": "在分裂域，对根 a 写 f=(t−a)^r g，g(a)≠0，则 r=1 时 f′(a)=g(a)≠0，r≥2 时 f′(a)=0。因此有重根等价有公共根。若在 K[t] 互素，Bézout 恒等式排除任意扩张中的公共根；若不互素，非恒定公因子在 f 的分裂域有根。"
+    },
+    {
+      "relation_id": "mg:6603c362-1225-5bf7-a3c1-97c3d9bcda88",
+      "source_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "target_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "strict_eligible": true,
+      "target_statement_hash": "e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "source_version_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a@d3a91e486a7b319198fe6c328851ad67d8dba61f294098bb8db13c3501678509",
+      "route_id": "ALG204:AF-SEP-CRITERION",
+      "step_id": "ALG204:AF-SEP-CRITERION:characteristic",
+      "step_text_hash": "b609d09d57d2b3ab70988eb73e68029be36ff73620ca4fe4a41b8ba776ef188b",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:6603c362-1225-5bf7-a3c1-97c3d9bcda88",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 f 不可约且 f′≠0，由次数下降可知 gcd=1。若 f′=0，则 gcd 为 f（首一归一后），不可分。特征零时非恒定最高次项的导数系数非零，故每个最小多项式可分。"
+    },
+    {
+      "relation_id": "mg:f8a96782-e337-5b33-891c-07aadbc0b383",
+      "source_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "strict_eligible": true,
+      "target_statement_hash": "61d60c8d2cc95d7ed96c467b00f97469229857d53b71b4b82363841a5b20f266",
+      "source_version_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b@62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "route_id": "ALG204:AF-INSEPARABLE",
+      "step_id": "ALG204:AF-INSEPARABLE:irreducible",
+      "step_text_hash": "bb7934a4cad6ae17818b3612461d5978abc5900c304cb496c528b9ffa0665545",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，t 为超越元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:f8a96782-e337-5b33-891c-07aadbc0b383",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 F_p(t) 中，t 在零点的阶为 1，而 p 次幂有 p 的倍数阶（分子、分母中 t 的指数之差乘 p），故 α∉K。在分裂域，x^p−t=(x−α)^p；若有次数 1≤d<p 的首一因子，只能为 (x−α)^d，其 x^{d−1} 系数 −dα 将迫使 α∈K，矛盾。"
+    },
+    {
+      "relation_id": "mg:52b2aa8d-1081-55ad-bf11-c70fcb314fa0",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "strict_eligible": true,
+      "target_statement_hash": "61d60c8d2cc95d7ed96c467b00f97469229857d53b71b4b82363841a5b20f266",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:AF-INSEPARABLE",
+      "step_id": "ALG204:AF-INSEPARABLE:failure",
+      "step_text_hash": "4f90fbed7216d6541208c4e681018ae2f901af97aff1ba174a0e0626de3f83f8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，t 为超越元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:52b2aa8d-1081-55ad-bf11-c70fcb314fa0",
+      "verification_level": "written_use_checked",
+      "actual_use": "最小多项式次数给 p。L 是该多项式的分裂域，所以正规。重根使扩张不可分。α 的可能像只有它本身，根—嵌入双射说明只有恒等。"
+    },
+    {
+      "relation_id": "mg:c4ba8f0a-b524-57d0-aac5-53418ba134fb",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "strict_eligible": true,
+      "target_statement_hash": "61d60c8d2cc95d7ed96c467b00f97469229857d53b71b4b82363841a5b20f266",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-INSEPARABLE",
+      "step_id": "ALG204:AF-INSEPARABLE:failure",
+      "step_text_hash": "4f90fbed7216d6541208c4e681018ae2f901af97aff1ba174a0e0626de3f83f8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，t 为超越元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:c4ba8f0a-b524-57d0-aac5-53418ba134fb",
+      "verification_level": "written_use_checked",
+      "actual_use": "最小多项式次数给 p。L 是该多项式的分裂域，所以正规。重根使扩张不可分。α 的可能像只有它本身，根—嵌入双射说明只有恒等。"
+    },
+    {
+      "relation_id": "mg:a5c54f27-ad90-5173-b2e2-3674e977c7fa",
+      "source_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "strict_eligible": true,
+      "target_statement_hash": "61d60c8d2cc95d7ed96c467b00f97469229857d53b71b4b82363841a5b20f266",
+      "source_version_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a@d3a91e486a7b319198fe6c328851ad67d8dba61f294098bb8db13c3501678509",
+      "route_id": "ALG204:AF-INSEPARABLE",
+      "step_id": "ALG204:AF-INSEPARABLE:failure",
+      "step_text_hash": "4f90fbed7216d6541208c4e681018ae2f901af97aff1ba174a0e0626de3f83f8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，t 为超越元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:a5c54f27-ad90-5173-b2e2-3674e977c7fa",
+      "verification_level": "written_use_checked",
+      "actual_use": "最小多项式次数给 p。L 是该多项式的分裂域，所以正规。重根使扩张不可分。α 的可能像只有它本身，根—嵌入双射说明只有恒等。"
+    },
+    {
+      "relation_id": "mg:3671469e-6491-5bda-8a09-2df31f285292",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:9fd06865-7adf-5a46-8059-bca290c912d5",
+      "strict_eligible": true,
+      "target_statement_hash": "61d60c8d2cc95d7ed96c467b00f97469229857d53b71b4b82363841a5b20f266",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:AF-INSEPARABLE",
+      "step_id": "ALG204:AF-INSEPARABLE:failure",
+      "step_text_hash": "4f90fbed7216d6541208c4e681018ae2f901af97aff1ba174a0e0626de3f83f8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，t 为超越元。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:3671469e-6491-5bda-8a09-2df31f285292",
+      "verification_level": "written_use_checked",
+      "actual_use": "最小多项式次数给 p。L 是该多项式的分裂域，所以正规。重根使扩张不可分。α 的可能像只有它本身，根—嵌入双射说明只有恒等。"
+    },
+    {
+      "relation_id": "mg:6b28bbbb-93ef-5afc-ace3-3d88d2bdfbcc",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "strict_eligible": true,
+      "target_statement_hash": "e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:AF-EMBED-COUNT",
+      "step_id": "ALG204:AF-EMBED-COUNT:tower",
+      "step_text_hash": "b9a5d5dc44984bd0c64948adf9cfa11897252814cd25a3777a384b3dbe9a4075",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "已给代数闭目标 Ω 及嵌入 ι。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:6b28bbbb-93ef-5afc-ace3-3d88d2bdfbcc",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 L 的有限 F 基（这些元素也生成域），逐个添入得到有限简单扩张塔。每个当前嵌入沿下一层的最小多项式之变换延拓，每个不同根恰给一延拓；代数闭性保证至少一个根。各层至多有局部次数那么多延拓，塔公式相乘给上界。从 K 开始计数并取第一层为 K(α) 时，所有 K-共轭根都可由整个扩张的 K-嵌入达到。"
+    },
+    {
+      "relation_id": "mg:39635be1-669d-5d62-b5c7-2d27f9cbf105",
+      "source_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72",
+      "target_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "strict_eligible": true,
+      "target_statement_hash": "e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "source_version_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72@cd23b349a6f14b1fb31740c13dc96b1b359ede357c7b071596d389c70f789e20",
+      "route_id": "ALG204:AF-EMBED-COUNT",
+      "step_id": "ALG204:AF-EMBED-COUNT:tower",
+      "step_text_hash": "b9a5d5dc44984bd0c64948adf9cfa11897252814cd25a3777a384b3dbe9a4075",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "已给代数闭目标 Ω 及嵌入 ι。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:39635be1-669d-5d62-b5c7-2d27f9cbf105",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 L 的有限 F 基（这些元素也生成域），逐个添入得到有限简单扩张塔。每个当前嵌入沿下一层的最小多项式之变换延拓，每个不同根恰给一延拓；代数闭性保证至少一个根。各层至多有局部次数那么多延拓，塔公式相乘给上界。从 K 开始计数并取第一层为 K(α) 时，所有 K-共轭根都可由整个扩张的 K-嵌入达到。"
+    },
+    {
+      "relation_id": "mg:0cbbbbae-2486-5b77-a367-d13c2a9bc6da",
+      "source_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "target_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "strict_eligible": true,
+      "target_statement_hash": "e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "source_version_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a@d3a91e486a7b319198fe6c328851ad67d8dba61f294098bb8db13c3501678509",
+      "route_id": "ALG204:AF-EMBED-COUNT",
+      "step_id": "ALG204:AF-EMBED-COUNT:separable",
+      "step_text_hash": "931002e3dcdb4292ef81ebc5697d7b4ad4bd51dfa3131280de12d7a50d278fd4",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "已给代数闭目标 Ω 及嵌入 ι。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:0cbbbbae-2486-5b77-a367-d13c2a9bc6da",
+      "verification_level": "written_use_checked",
+      "actual_use": "可分时每一生成元在 F 上的最小多项式无重根，它在当前较大子域上的最小多项式是前者因子，也无重根。系数嵌入保持无重根（将 Bézout 恒等式一同映出），故每个分支的根数恰为本层次数。乘积即 [L:F]。此路线不调用原始元素定理。"
+    },
+    {
+      "relation_id": "mg:2ed9bd58-5d94-5a59-8094-a41bd2ce1da1",
+      "source_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "target_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "strict_eligible": true,
+      "target_statement_hash": "e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "source_version_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30@e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "route_id": "ALG204:AF-EMBED-COUNT",
+      "step_id": "ALG204:AF-EMBED-COUNT:separable",
+      "step_text_hash": "931002e3dcdb4292ef81ebc5697d7b4ad4bd51dfa3131280de12d7a50d278fd4",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "已给代数闭目标 Ω 及嵌入 ι。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:field"
+      ],
+      "review_id": "ALG204:mg:2ed9bd58-5d94-5a59-8094-a41bd2ce1da1",
+      "verification_level": "written_use_checked",
+      "actual_use": "可分时每一生成元在 F 上的最小多项式无重根，它在当前较大子域上的最小多项式是前者因子，也无重根。系数嵌入保持无重根（将 Bézout 恒等式一同映出），故每个分支的根数恰为本层次数。乘积即 [L:F]。此路线不调用原始元素定理。"
+    },
+    {
+      "relation_id": "mg:7d5b943e-201e-5245-8cd8-ca3ff531022b",
+      "source_id": "mg:02a0869c-f574-51b4-b5e2-1648ac1afc48",
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "strict_eligible": true,
+      "target_statement_hash": "19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "source_version_id": "mg:02a0869c-f574-51b4-b5e2-1648ac1afc48@04d3eff57c5bd3638159a5b4d59dfc0be94bfce642f8ee72ef613705e02fd190",
+      "route_id": "ALG204:AF-NORMAL-CRITERION",
+      "step_id": "ALG204:AF-NORMAL-CRITERION:target",
+      "step_text_hash": "cae995c5f2d663e28d1bab9ac041e1b071bc748235983dd961a8fbf8a86d890d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:7d5b943e-201e-5245-8cd8-ca3ff531022b",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意有限 L 选一个包含 L 的代数闭 Ω，此处引用代数闭包存在性。若正规，每个 α∈L 的最小多项式在 L 分裂，嵌入的 α 像就在 L。嵌入成为有限维 K 空间的单射端映射，因而满到 L。"
+    },
+    {
+      "relation_id": "mg:51ea46c1-fcb8-5c24-87d6-1009c4609158",
+      "source_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8",
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "strict_eligible": true,
+      "target_statement_hash": "19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "source_version_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8@11db366d5b8c80302b31574ab7a8e21fb1a005892f8d06a1d332ea81cabd90d6",
+      "route_id": "ALG204:AF-NORMAL-CRITERION",
+      "step_id": "ALG204:AF-NORMAL-CRITERION:target",
+      "step_text_hash": "cae995c5f2d663e28d1bab9ac041e1b071bc748235983dd961a8fbf8a86d890d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:51ea46c1-fcb8-5c24-87d6-1009c4609158",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意有限 L 选一个包含 L 的代数闭 Ω，此处引用代数闭包存在性。若正规，每个 α∈L 的最小多项式在 L 分裂，嵌入的 α 像就在 L。嵌入成为有限维 K 空间的单射端映射，因而满到 L。"
+    },
+    {
+      "relation_id": "mg:14b62542-0ce1-56a5-9881-b90322df948c",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "strict_eligible": true,
+      "target_statement_hash": "19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:AF-NORMAL-CRITERION",
+      "step_id": "ALG204:AF-NORMAL-CRITERION:converse",
+      "step_text_hash": "8e653a7f8909d2386af8211c28d6b5bfd5b73564ba9b661eb1549b7095aa3d7d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:14b62542-0ce1-56a5-9881-b90322df948c",
+      "verification_level": "written_use_checked",
+      "actual_use": "若所有嵌入保持 L，对任意 α∈L 及其最小多项式在 Ω 中的根 β，根对应给 K(α)→Ω，再用逐层延拓到 L。像落 L，故 β∈L，证明正规。"
+    },
+    {
+      "relation_id": "mg:c8944af0-9f0a-52ee-a6bd-8b75d2e0c152",
+      "source_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "strict_eligible": true,
+      "target_statement_hash": "19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "source_version_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6@e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "route_id": "ALG204:AF-NORMAL-CRITERION",
+      "step_id": "ALG204:AF-NORMAL-CRITERION:converse",
+      "step_text_hash": "8e653a7f8909d2386af8211c28d6b5bfd5b73564ba9b661eb1549b7095aa3d7d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:c8944af0-9f0a-52ee-a6bd-8b75d2e0c152",
+      "verification_level": "written_use_checked",
+      "actual_use": "若所有嵌入保持 L，对任意 α∈L 及其最小多项式在 Ω 中的根 β，根对应给 K(α)→Ω，再用逐层延拓到 L。像落 L，故 β∈L，证明正规。"
+    },
+    {
+      "relation_id": "mg:60481224-43af-5343-938a-af053a294717",
+      "source_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "target_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "strict_eligible": true,
+      "target_statement_hash": "19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "source_version_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b@62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "route_id": "ALG204:AF-NORMAL-CRITERION",
+      "step_id": "ALG204:AF-NORMAL-CRITERION:split",
+      "step_text_hash": "2874d93d79532b6391398de07c59e8484931f19b9b9c5511d22527b586b8c67d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:60481224-43af-5343-938a-af053a294717",
+      "verification_level": "written_use_checked",
+      "actual_use": "正规时取有限生成元，所有最小多项式都在 L 分裂，其乘积的全部根生成 L（含这些生成元，且都在 L）。反之若 L 是 f 分裂域，则任何 K-嵌入把 f 的根送到 f 的根，从而像落在 L，有限性使其等于 L。"
+    },
+    {
+      "relation_id": "mg:3991357b-f286-5b29-afd9-b3773b75fca3",
+      "source_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8",
+      "target_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "strict_eligible": true,
+      "target_statement_hash": "c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "source_version_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8@1b52eabe29744e7ba2a2db60d1533c85fd5b2368b931a8fd523629aa02d45d19",
+      "route_id": "ALG204:AF-GAL-ORDER",
+      "step_id": "ALG204:AF-GAL-ORDER:count",
+      "step_text_hash": "612785a2b1ae0cc26783a548fcd65c521165acb381d90ec9e858620f2e44d59d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规且可分。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:3991357b-f286-5b29-afd9-b3773b75fca3",
+      "verification_level": "written_use_checked",
+      "actual_use": "取上述正规性判据所用代数闭目标。可分性保证嵌入数等于次数；正规性保证所有嵌入像都是 L，即恰好为 K-自同构。自同构当然也是这组嵌入。"
+    },
+    {
+      "relation_id": "mg:e401b21b-8e28-56cc-8102-4f4d49632b7f",
+      "source_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "target_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "strict_eligible": true,
+      "target_statement_hash": "c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "source_version_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6@e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "route_id": "ALG204:AF-GAL-ORDER",
+      "step_id": "ALG204:AF-GAL-ORDER:count",
+      "step_text_hash": "612785a2b1ae0cc26783a548fcd65c521165acb381d90ec9e858620f2e44d59d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规且可分。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:e401b21b-8e28-56cc-8102-4f4d49632b7f",
+      "verification_level": "written_use_checked",
+      "actual_use": "取上述正规性判据所用代数闭目标。可分性保证嵌入数等于次数；正规性保证所有嵌入像都是 L，即恰好为 K-自同构。自同构当然也是这组嵌入。"
+    },
+    {
+      "relation_id": "mg:86fe3c53-63cf-5e98-baa1-574790f6b383",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "strict_eligible": true,
+      "target_statement_hash": "c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-GAL-ORDER",
+      "step_id": "ALG204:AF-GAL-ORDER:count",
+      "step_text_hash": "612785a2b1ae0cc26783a548fcd65c521165acb381d90ec9e858620f2e44d59d",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规且可分。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:86fe3c53-63cf-5e98-baa1-574790f6b383",
+      "verification_level": "written_use_checked",
+      "actual_use": "取上述正规性判据所用代数闭目标。可分性保证嵌入数等于次数；正规性保证所有嵌入像都是 L，即恰好为 K-自同构。自同构当然也是这组嵌入。"
+    },
+    {
+      "relation_id": "mg:6ba5e2d7-ea36-5e3e-aa18-535592282d62",
+      "source_id": "mg:9c7f97dd-bb5c-57f2-b2ae-9fb547f4a8f8",
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "strict_eligible": true,
+      "target_statement_hash": "e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "source_version_id": "mg:9c7f97dd-bb5c-57f2-b2ae-9fb547f4a8f8@1765f99b52918408a8aff66ec7336a18f448aedb4727bae2bc625948ee974d1d",
+      "route_id": "ALG204:AF-ARTIN",
+      "step_id": "ALG204:AF-ARTIN:upper",
+      "step_text_hash": "8deadea7f1e80ae7372f785db5f6048ac6ca4b673db18008b5c8ab880f6c4d91",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "H 有限且按复合作用在 L 上；不预设 L/F 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:artin"
+      ],
+      "review_id": "ALG204:mg:6ba5e2d7-ea36-5e3e-aa18-535592282d62",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 n=|H|，给任意 n+1 个 x_j∈L。矩阵 (σ(x_j))_{σ∈H,j} 有 n 行 n+1 列，秩至多 n，由秩—零化度知齐次系统在 L 上有非零解 c。取支撑最小的解，并令某个非零坐标等于 1。对任意 τ∈H，把每条方程施以 τ，行按 σ↦τσ 重排，故 τ(c) 仍是解。差 τ(c)−c 的支撑严格缩小（该坐标为零），故差为零。于是 c∈F^{n+1}。恒等行给 Σc_jx_j=0，故 [L:F]≤n。"
+    },
+    {
+      "relation_id": "mg:4cb46600-1fc3-5659-b5d3-356b9a3081db",
+      "source_id": "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92",
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "strict_eligible": true,
+      "target_statement_hash": "e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "source_version_id": "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92@fa04c56f2f4ec8fd2d7fab71c917bfd719547a3ce81cc3ecf71b070d0bd91b06",
+      "route_id": "ALG204:AF-ARTIN",
+      "step_id": "ALG204:AF-ARTIN:upper",
+      "step_text_hash": "8deadea7f1e80ae7372f785db5f6048ac6ca4b673db18008b5c8ab880f6c4d91",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "H 有限且按复合作用在 L 上；不预设 L/F 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:artin"
+      ],
+      "review_id": "ALG204:mg:4cb46600-1fc3-5659-b5d3-356b9a3081db",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 n=|H|，给任意 n+1 个 x_j∈L。矩阵 (σ(x_j))_{σ∈H,j} 有 n 行 n+1 列，秩至多 n，由秩—零化度知齐次系统在 L 上有非零解 c。取支撑最小的解，并令某个非零坐标等于 1。对任意 τ∈H，把每条方程施以 τ，行按 σ↦τσ 重排，故 τ(c) 仍是解。差 τ(c)−c 的支撑严格缩小（该坐标为零），故差为零。于是 c∈F^{n+1}。恒等行给 Σc_jx_j=0，故 [L:F]≤n。"
+    },
+    {
+      "relation_id": "mg:93c1446f-59e5-505e-a616-a29f12ab5099",
+      "source_id": "mg:755433dc-132c-58cc-a8f0-093cfca8e15f",
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "strict_eligible": true,
+      "target_statement_hash": "e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "source_version_id": "mg:755433dc-132c-58cc-a8f0-093cfca8e15f@23d02a1bc38f1af427a02559a3375ed10ffae0bbeebe0be05c2a93aaace5cbae",
+      "route_id": "ALG204:AF-ARTIN",
+      "step_id": "ALG204:AF-ARTIN:lower",
+      "step_text_hash": "98a72f2cab2f60e19245cc0f7ba293288c1923ca3da6ba2ba0ca98ea34f7d817",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "H 有限且按复合作用在 L 上；不预设 L/F 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:artin"
+      ],
+      "review_id": "ALG204:mg:93c1446f-59e5-505e-a616-a29f12ab5099",
+      "verification_level": "written_use_checked",
+      "actual_use": "既已有限，取 F 基 e_1,…,e_d。F 线性映射 L→L 由 d 个基像决定，在以值域 L 为系数域时组成 d 维向量空间。固定 F 的 H 中不同映射由 Dedekind 引理在 L 系数下线性独立，故 n≤d。相同论证表明所有固定 F 的自同构至多 d 个，故恰是 H。"
+    },
+    {
+      "relation_id": "mg:2d91d406-505e-5d10-bae8-61ca3d22a955",
+      "source_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "strict_eligible": true,
+      "target_statement_hash": "e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "source_version_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7@0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "route_id": "ALG204:AF-ARTIN",
+      "step_id": "ALG204:AF-ARTIN:galois",
+      "step_text_hash": "6d6d6bb11ff067d81420da1514a339abc00712c5692130f5f120b2c63989b3b2",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "H 有限且按复合作用在 L 上；不预设 L/F 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:artin"
+      ],
+      "review_id": "ALG204:mg:2d91d406-505e-5d10-bae8-61ca3d22a955",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 α∈L，以 H 轨道中的不同元素为根取乘积 ∏_{β∈Hα}(t−β)。系数被 H 固定，所以属于 F；其根各一次且都在 L。α 的最小多项式整除它，故在 L 无重根地分裂。这对任意 α 成立，给正规与可分。"
+    },
+    {
+      "relation_id": "mg:0eb956ea-6178-53ac-8e24-645fa043294b",
+      "source_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8",
+      "target_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "strict_eligible": true,
+      "target_statement_hash": "e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "source_version_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8@1b52eabe29744e7ba2a2db60d1533c85fd5b2368b931a8fd523629aa02d45d19",
+      "route_id": "ALG204:AF-ARTIN",
+      "step_id": "ALG204:AF-ARTIN:galois",
+      "step_text_hash": "6d6d6bb11ff067d81420da1514a339abc00712c5692130f5f120b2c63989b3b2",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "H 有限且按复合作用在 L 上；不预设 L/F 有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:artin"
+      ],
+      "review_id": "ALG204:mg:0eb956ea-6178-53ac-8e24-645fa043294b",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 α∈L，以 H 轨道中的不同元素为根取乘积 ∏_{β∈Hα}(t−β)。系数被 H 固定，所以属于 F；其根各一次且都在 L。α 的最小多项式整除它，故在 L 无重根地分裂。这对任意 α 成立，给正规与可分。"
+    },
+    {
+      "relation_id": "mg:44fc3ab9-1626-52b1-87f6-04afc4c67931",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:intermediate",
+      "step_text_hash": "f5a9ae06cbf677bb7953ec632b4c8270348eb33541bfa78483aa243823ff7402",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:44fc3ab9-1626-52b1-87f6-04afc4c67931",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意 K⊆F⊆L，L/F 有限且可分，因为在 F 上的最小多项式整除在 K 上的最小多项式。每个 F-嵌入是 K-嵌入，故正规性判据保证保持 L，L/F 正规。于是 H=Gal(L/F) 的阶为 [L:F]。Artin 给 [L:L^H]=|H|，且 F⊆L^H；塔公式迫使 F=L^H。反向从任意 H 出发，Artin 已给 Gal(L/L^H)=H。"
+    },
+    {
+      "relation_id": "mg:8c6f2067-d3e6-5062-a69a-0b3381ec7581",
+      "source_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3@c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:intermediate",
+      "step_text_hash": "f5a9ae06cbf677bb7953ec632b4c8270348eb33541bfa78483aa243823ff7402",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:8c6f2067-d3e6-5062-a69a-0b3381ec7581",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意 K⊆F⊆L，L/F 有限且可分，因为在 F 上的最小多项式整除在 K 上的最小多项式。每个 F-嵌入是 K-嵌入，故正规性判据保证保持 L，L/F 正规。于是 H=Gal(L/F) 的阶为 [L:F]。Artin 给 [L:L^H]=|H|，且 F⊆L^H；塔公式迫使 F=L^H。反向从任意 H 出发，Artin 已给 Gal(L/L^H)=H。"
+    },
+    {
+      "relation_id": "mg:954d8c5b-71c6-5744-907a-4f61ef2e60d4",
+      "source_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:327493ac-8804-519e-8fc8-30ac55c6ffc4@e978e3fee117fc90cf854995d473acb3bbf063f362ef2b8cf92cecd9ba6ac431",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:intermediate",
+      "step_text_hash": "f5a9ae06cbf677bb7953ec632b4c8270348eb33541bfa78483aa243823ff7402",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:954d8c5b-71c6-5744-907a-4f61ef2e60d4",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意 K⊆F⊆L，L/F 有限且可分，因为在 F 上的最小多项式整除在 K 上的最小多项式。每个 F-嵌入是 K-嵌入，故正规性判据保证保持 L，L/F 正规。于是 H=Gal(L/F) 的阶为 [L:F]。Artin 给 [L:L^H]=|H|，且 F⊆L^H；塔公式迫使 F=L^H。反向从任意 H 出发，Artin 已给 Gal(L/L^H)=H。"
+    },
+    {
+      "relation_id": "mg:3e31842e-b925-5a28-87b4-a0ea9f1b2271",
+      "source_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72@cd23b349a6f14b1fb31740c13dc96b1b359ede357c7b071596d389c70f789e20",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:intermediate",
+      "step_text_hash": "f5a9ae06cbf677bb7953ec632b4c8270348eb33541bfa78483aa243823ff7402",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:3e31842e-b925-5a28-87b4-a0ea9f1b2271",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意 K⊆F⊆L，L/F 有限且可分，因为在 F 上的最小多项式整除在 K 上的最小多项式。每个 F-嵌入是 K-嵌入，故正规性判据保证保持 L，L/F 正规。于是 H=Gal(L/F) 的阶为 [L:F]。Artin 给 [L:L^H]=|H|，且 F⊆L^H；塔公式迫使 F=L^H。反向从任意 H 出发，Artin 已给 Gal(L/L^H)=H。"
+    },
+    {
+      "relation_id": "mg:4903a0ae-3380-59af-bac0-ead8264301ca",
+      "source_id": "mg:9c7f97dd-bb5c-57f2-b2ae-9fb547f4a8f8",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:9c7f97dd-bb5c-57f2-b2ae-9fb547f4a8f8@1765f99b52918408a8aff66ec7336a18f448aedb4727bae2bc625948ee974d1d",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:reverse",
+      "step_text_hash": "cb109c866494308123115e2b76e809f4b0bcc3e9cd304dac109772b02e42c9fc",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:4903a0ae-3380-59af-bac0-ead8264301ca",
+      "verification_level": "written_use_checked",
+      "actual_use": "由固定域条款，增加固定的域或群都反转包含关系。对已对应的 F,H，塔公式和 Galois 群阶数给 [F:K]=|G|/|H|=[G:H]。"
+    },
+    {
+      "relation_id": "mg:9cbf8e83-7865-5e7a-bc1c-9cfd59c783d9",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:reverse",
+      "step_text_hash": "cb109c866494308123115e2b76e809f4b0bcc3e9cd304dac109772b02e42c9fc",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:9cbf8e83-7865-5e7a-bc1c-9cfd59c783d9",
+      "verification_level": "written_use_checked",
+      "actual_use": "由固定域条款，增加固定的域或群都反转包含关系。对已对应的 F,H，塔公式和 Galois 群阶数给 [F:K]=|G|/|H|=[G:H]。"
+    },
+    {
+      "relation_id": "mg:f42e52d1-b87b-536f-a414-2d7d4c45e62a",
+      "source_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:ddef2a9f-dc67-5f51-b7d5-911eb7d56bc6@e083c33d27d9b9233ea1847132cd81d0ce460436573a2c73346a741bc8c2ab71",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:normal",
+      "step_text_hash": "9fcd5d03e428606537bf7572d1d2661911cce5011bbf0672a6ca52ca2c1c8514",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:f42e52d1-b87b-536f-a414-2d7d4c45e62a",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接逐元素检验 Gal(L/gF)=gHg⁻¹（变换固定方程）。由对应的单射性，H 正规当且仅当每个 g∈G 保持 F。若 F/K 正规，每个 g|F 必保持 F。反之，每个 K-嵌入 F→Ω 都能延拓至 L，再由 L/K 正规，该延拓是 G 中元素，因此保持 F；正规性判据给 F/K 正规。F/K 的可分性继承自 L/K。"
+    },
+    {
+      "relation_id": "mg:a6c5dea6-c879-5d20-86df-19ca543a5a32",
+      "source_id": "mg:a2c1ff82-c5c8-5767-9a49-5b5905765572",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:a2c1ff82-c5c8-5767-9a49-5b5905765572@523f6c35053f16311622f72a0d13e83e2c2836333bca59021a668e0ca98ad2f8",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:normal",
+      "step_text_hash": "9fcd5d03e428606537bf7572d1d2661911cce5011bbf0672a6ca52ca2c1c8514",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:a6c5dea6-c879-5d20-86df-19ca543a5a32",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接逐元素检验 Gal(L/gF)=gHg⁻¹（变换固定方程）。由对应的单射性，H 正规当且仅当每个 g∈G 保持 F。若 F/K 正规，每个 g|F 必保持 F。反之，每个 K-嵌入 F→Ω 都能延拓至 L，再由 L/K 正规，该延拓是 G 中元素，因此保持 F；正规性判据给 F/K 正规。F/K 的可分性继承自 L/K。"
+    },
+    {
+      "relation_id": "mg:fec220d7-726d-50a0-8aa3-45684cb4a937",
+      "source_id": "mg:f3c11918-ccf9-5918-beed-09a5f769d4ca",
+      "target_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "source_version_id": "mg:f3c11918-ccf9-5918-beed-09a5f769d4ca@b0cc8ea6c2fae00d28f9202b73e67002c372ebe642abe982c072336d710133af",
+      "route_id": "ALG204:AF-CORRESPONDENCE",
+      "step_id": "ALG204:AF-CORRESPONDENCE:quotient",
+      "step_text_hash": "6c7e6ba00eef0c5729489a70cab9a64aa13f1f0660af2e6b0c5d20931f6ce6cf",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。",
+        "L/K 正规、可分；商群公式另要求 F/K 正规。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:fec220d7-726d-50a0-8aa3-45684cb4a937",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正规情形，g↦g|F 是群同态，核正是 H。每个 F 的 K-自同构能延拓至 L 并由正规性属于 G，故限制满射。群第一同构定理得 G/H≅Gal(F/K)。"
+    },
+    {
+      "relation_id": "mg:61faf128-fb31-551b-bb75-ce39309a68e1",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "strict_eligible": true,
+      "target_statement_hash": "9de637a8254ff943989572c75dbd7caa271a179e6bdec3281bc11045a2d9a7c5",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:AF-SQRT2",
+      "step_id": "ALG204:AF-SQRT2:field",
+      "step_text_hash": "904c5fa9bffe458f0ace1df8c40832fc8d63aab050f3997b2d11c222602e3def",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "L 取实二次扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:61faf128-fb31-551b-bb75-ce39309a68e1",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有有理根 r，则 r²=2，与 2 在 r² 中的指数必为偶数矛盾。因此 x²−2 不可约。单扩张次数给 2。两根都在 L 且不同，故正规且由特征零可分。根—嵌入判据给两个自同构，非平凡者平方为恒等。"
+    },
+    {
+      "relation_id": "mg:6fc05291-c925-528c-9354-c161b0f64b18",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "strict_eligible": true,
+      "target_statement_hash": "9de637a8254ff943989572c75dbd7caa271a179e6bdec3281bc11045a2d9a7c5",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-SQRT2",
+      "step_id": "ALG204:AF-SQRT2:field",
+      "step_text_hash": "904c5fa9bffe458f0ace1df8c40832fc8d63aab050f3997b2d11c222602e3def",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "L 取实二次扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:6fc05291-c925-528c-9354-c161b0f64b18",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有有理根 r，则 r²=2，与 2 在 r² 中的指数必为偶数矛盾。因此 x²−2 不可约。单扩张次数给 2。两根都在 L 且不同，故正规且由特征零可分。根—嵌入判据给两个自同构，非平凡者平方为恒等。"
+    },
+    {
+      "relation_id": "mg:00b2dacf-91a4-578d-849d-1ad22cfb9e00",
+      "source_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "strict_eligible": true,
+      "target_statement_hash": "9de637a8254ff943989572c75dbd7caa271a179e6bdec3281bc11045a2d9a7c5",
+      "source_version_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30@e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "route_id": "ALG204:AF-SQRT2",
+      "step_id": "ALG204:AF-SQRT2:field",
+      "step_text_hash": "904c5fa9bffe458f0ace1df8c40832fc8d63aab050f3997b2d11c222602e3def",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "L 取实二次扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:00b2dacf-91a4-578d-849d-1ad22cfb9e00",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有有理根 r，则 r²=2，与 2 在 r² 中的指数必为偶数矛盾。因此 x²−2 不可约。单扩张次数给 2。两根都在 L 且不同，故正规且由特征零可分。根—嵌入判据给两个自同构，非平凡者平方为恒等。"
+    },
+    {
+      "relation_id": "mg:050e36be-2ec3-54ca-915a-11d0dc2f7718",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "strict_eligible": true,
+      "target_statement_hash": "9de637a8254ff943989572c75dbd7caa271a179e6bdec3281bc11045a2d9a7c5",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:AF-SQRT2",
+      "step_id": "ALG204:AF-SQRT2:field",
+      "step_text_hash": "904c5fa9bffe458f0ace1df8c40832fc8d63aab050f3997b2d11c222602e3def",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "L 取实二次扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:050e36be-2ec3-54ca-915a-11d0dc2f7718",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有有理根 r，则 r²=2，与 2 在 r² 中的指数必为偶数矛盾。因此 x²−2 不可约。单扩张次数给 2。两根都在 L 且不同，故正规且由特征零可分。根—嵌入判据给两个自同构，非平凡者平方为恒等。"
+    },
+    {
+      "relation_id": "mg:cf5afbc5-6223-5c49-ae8e-bf000f34c2a6",
+      "source_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72",
+      "target_id": "mg:e8310ccb-468a-59d3-bc97-193f4c3c702a",
+      "strict_eligible": true,
+      "target_statement_hash": "9de637a8254ff943989572c75dbd7caa271a179e6bdec3281bc11045a2d9a7c5",
+      "source_version_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72@cd23b349a6f14b1fb31740c13dc96b1b359ede357c7b071596d389c70f789e20",
+      "route_id": "ALG204:AF-SQRT2",
+      "step_id": "ALG204:AF-SQRT2:intermediate",
+      "step_text_hash": "1f03b8e7244bf325732ea6e615ffa8686941d7bcf33a5efde2b5206738fb71bf",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "L 取实二次扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:cf5afbc5-6223-5c49-ae8e-bf000f34c2a6",
+      "verification_level": "written_use_checked",
+      "actual_use": "塔公式说明任意中间次数整除 2，只能为 1 或 2。因此没有真中间域；改变 √2 符号固定的元素 a+b√2 恰是 b=0 的元素。"
+    },
+    {
+      "relation_id": "mg:f25afbdc-03ec-5d1f-865f-379379e3a2d2",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "strict_eligible": true,
+      "target_statement_hash": "01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:AF-CUBIC-REAL",
+      "step_id": "ALG204:AF-CUBIC-REAL:roots",
+      "step_text_hash": "96376d7fa8b9bde1e30643c944a1a4d418980173df2ddaf3e90e5b7a69688c0c",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 取唯一实立方根。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:f25afbdc-03ec-5d1f-865f-379379e3a2d2",
+      "verification_level": "written_use_checked",
+      "actual_use": "三次 x³−2 若可约便有有理根，若 r³=2 则有理数的 2 指数乘 3 后应为 1，矛盾。其根 α、ωα、ω²α（ω≠1，ω³=1）中仅 α 为实根，另两个不在实子域 K₁，故不正规；特征零保证可分。"
+    },
+    {
+      "relation_id": "mg:df41e200-7690-5bf4-9f1a-b6c69e389416",
+      "source_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8",
+      "target_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "strict_eligible": true,
+      "target_statement_hash": "01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "source_version_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8@11db366d5b8c80302b31574ab7a8e21fb1a005892f8d06a1d332ea81cabd90d6",
+      "route_id": "ALG204:AF-CUBIC-REAL",
+      "step_id": "ALG204:AF-CUBIC-REAL:roots",
+      "step_text_hash": "96376d7fa8b9bde1e30643c944a1a4d418980173df2ddaf3e90e5b7a69688c0c",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 取唯一实立方根。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:df41e200-7690-5bf4-9f1a-b6c69e389416",
+      "verification_level": "written_use_checked",
+      "actual_use": "三次 x³−2 若可约便有有理根，若 r³=2 则有理数的 2 指数乘 3 后应为 1，矛盾。其根 α、ωα、ω²α（ω≠1，ω³=1）中仅 α 为实根，另两个不在实子域 K₁，故不正规；特征零保证可分。"
+    },
+    {
+      "relation_id": "mg:695e67c8-8fdb-5802-9171-9a15380229f7",
+      "source_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "target_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "strict_eligible": true,
+      "target_statement_hash": "01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "source_version_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30@e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "route_id": "ALG204:AF-CUBIC-REAL",
+      "step_id": "ALG204:AF-CUBIC-REAL:roots",
+      "step_text_hash": "96376d7fa8b9bde1e30643c944a1a4d418980173df2ddaf3e90e5b7a69688c0c",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 取唯一实立方根。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:695e67c8-8fdb-5802-9171-9a15380229f7",
+      "verification_level": "written_use_checked",
+      "actual_use": "三次 x³−2 若可约便有有理根，若 r³=2 则有理数的 2 指数乘 3 后应为 1，矛盾。其根 α、ωα、ω²α（ω≠1，ω³=1）中仅 α 为实根，另两个不在实子域 K₁，故不正规；特征零保证可分。"
+    },
+    {
+      "relation_id": "mg:602084b4-c2a8-5562-ba46-55c23b79bc32",
+      "source_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286",
+      "target_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "strict_eligible": true,
+      "target_statement_hash": "01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "source_version_id": "mg:78bef3d2-1f83-5867-b778-b3f75fd71286@19c7703c5e9f8d4c3b5d24d4dbceb45cad9b981706b4720584a8adbd9ab6fcb2",
+      "route_id": "ALG204:AF-CUBIC-REAL",
+      "step_id": "ALG204:AF-CUBIC-REAL:auto",
+      "step_text_hash": "22fd9db2ace4cc5479ec28812e510340320dadea3ac7e2ae196182fe996b62d4",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 取唯一实立方根。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:602084b4-c2a8-5562-ba46-55c23b79bc32",
+      "verification_level": "written_use_checked",
+      "actual_use": "自同构固定 Q，只能把生成元 α 送到 K₁ 内的根，故固定 α，只有恒等。可见不能把自同构数量直接等同于次数。"
+    },
+    {
+      "relation_id": "mg:8ef85ffe-8312-52bf-8cae-eb2f93c63830",
+      "source_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:c19241b1-30cf-58e2-9714-86db8dfcf354@01d9e1413d45b57bb3dabbacea652c1e6d0e1e86282cceb637a3b23000a5d290",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:degree",
+      "step_text_hash": "58fa3b52cc086fa6c2833177016e4f0713e85720e3169c6b4863315b7dea2f57",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:8ef85ffe-8312-52bf-8cae-eb2f93c63830",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。"
+    },
+    {
+      "relation_id": "mg:e0109050-b621-5d2b-8d58-c8a71ce34570",
+      "source_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7@1b1841d706213579c09d77061810990a311fd75c5bccb084210a3d43abf2027c",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:degree",
+      "step_text_hash": "58fa3b52cc086fa6c2833177016e4f0713e85720e3169c6b4863315b7dea2f57",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:e0109050-b621-5d2b-8d58-c8a71ce34570",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。"
+    },
+    {
+      "relation_id": "mg:fb1432ea-9742-540d-a42f-24fc5bd05c33",
+      "source_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:1fbabfc6-8729-524b-b6be-06b14d3d1d72@cd23b349a6f14b1fb31740c13dc96b1b359ede357c7b071596d389c70f789e20",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:degree",
+      "step_text_hash": "58fa3b52cc086fa6c2833177016e4f0713e85720e3169c6b4863315b7dea2f57",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:fb1432ea-9742-540d-a42f-24fc5bd05c33",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。"
+    },
+    {
+      "relation_id": "mg:a5541afc-6b36-5745-8398-3af30544448d",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:degree",
+      "step_text_hash": "58fa3b52cc086fa6c2833177016e4f0713e85720e3169c6b4863315b7dea2f57",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:a5541afc-6b36-5745-8398-3af30544448d",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。"
+    },
+    {
+      "relation_id": "mg:94a1ad8b-15eb-5146-8418-6bea70d2b90c",
+      "source_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30@e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:degree",
+      "step_text_hash": "58fa3b52cc086fa6c2833177016e4f0713e85720e3169c6b4863315b7dea2f57",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:94a1ad8b-15eb-5146-8418-6bea70d2b90c",
+      "verification_level": "written_use_checked",
+      "actual_use": "x³−2 的三个不同根 α,ωα,ω²α 生成 L（可取根之比得 ω）。ω 满足 x²+x+1=0 且非实，所以该二次在实域 Q(α) 无根而不可约。单扩张公式和塔式公式得 2·3=6；作为分裂域正规，特征零给可分。"
+    },
+    {
+      "relation_id": "mg:13a9a8fd-fb2c-5a7b-908d-e0b7f9b8063a",
+      "source_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3@c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:permutations",
+      "step_text_hash": "9eccda304992d1e8c7573f7a80ce172bcc59dfd084cf8d0dce911c8a9c9c6f31",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:13a9a8fd-fb2c-5a7b-908d-e0b7f9b8063a",
+      "verification_level": "written_use_checked",
+      "actual_use": "群作用于三根。固定全部根即固定生成的 L，故作用忠实；有限 Galois 群阶为 6，所以根置换给到 S₃ 的满同构。按 i mod 3 编号根 ω^iα。取 σ:i↦i+1，则 σ(α)=ωα 且 σ(ω)=ω（由根之比）；复共轭 τ:i↦−i 固定 α，送 ω↦ω²。按编号复合得到 σ³=τ²=1、τστ=σ⁻¹，并生成全部六个元素。"
+    },
+    {
+      "relation_id": "mg:111a1875-0b73-5b35-b821-d5ed29d7c999",
+      "source_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:ed4c7cd8-cd1d-53f5-85c2-50de783f9351@b70ef01067ff2660d996daf8f365840227b7bd04a877c1ff7846c8524f809f23",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:permutations",
+      "step_text_hash": "9eccda304992d1e8c7573f7a80ce172bcc59dfd084cf8d0dce911c8a9c9c6f31",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:111a1875-0b73-5b35-b821-d5ed29d7c999",
+      "verification_level": "written_use_checked",
+      "actual_use": "群作用于三根。固定全部根即固定生成的 L，故作用忠实；有限 Galois 群阶为 6，所以根置换给到 S₃ 的满同构。按 i mod 3 编号根 ω^iα。取 σ:i↦i+1，则 σ(α)=ωα 且 σ(ω)=ω（由根之比）；复共轭 τ:i↦−i 固定 α，送 ω↦ω²。按编号复合得到 σ³=τ²=1、τστ=σ⁻¹，并生成全部六个元素。"
+    },
+    {
+      "relation_id": "mg:a976ebd7-f1aa-5278-8629-3bb3a02d7d2c",
+      "source_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7@458b8edddd84657cfd1c39168e647d4e6c472aaf574db40e98776c01e43b768b",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:permutations",
+      "step_text_hash": "9eccda304992d1e8c7573f7a80ce172bcc59dfd084cf8d0dce911c8a9c9c6f31",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:a976ebd7-f1aa-5278-8629-3bb3a02d7d2c",
+      "verification_level": "written_use_checked",
+      "actual_use": "群作用于三根。固定全部根即固定生成的 L，故作用忠实；有限 Galois 群阶为 6，所以根置换给到 S₃ 的满同构。按 i mod 3 编号根 ω^iα。取 σ:i↦i+1，则 σ(α)=ωα 且 σ(ω)=ω（由根之比）；复共轭 τ:i↦−i 固定 α，送 ω↦ω²。按编号复合得到 σ³=τ²=1、τστ=σ⁻¹，并生成全部六个元素。"
+    },
+    {
+      "relation_id": "mg:812c32db-d91d-52fc-aafd-104e48aa10f4",
+      "source_id": "mg:f9198b94-754c-5da9-9329-9f45e65fef8b",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:f9198b94-754c-5da9-9329-9f45e65fef8b@c0c519ba306fe291a2e0f8427c766a4fd2f7d542455e30745c490b4f99e3a8c8",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:permutations",
+      "step_text_hash": "9eccda304992d1e8c7573f7a80ce172bcc59dfd084cf8d0dce911c8a9c9c6f31",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:812c32db-d91d-52fc-aafd-104e48aa10f4",
+      "verification_level": "written_use_checked",
+      "actual_use": "群作用于三根。固定全部根即固定生成的 L，故作用忠实；有限 Galois 群阶为 6，所以根置换给到 S₃ 的满同构。按 i mod 3 编号根 ω^iα。取 σ:i↦i+1，则 σ(α)=ωα 且 σ(ω)=ω（由根之比）；复共轭 τ:i↦−i 固定 α，送 ω↦ω²。按编号复合得到 σ³=τ²=1、τστ=σ⁻¹，并生成全部六个元素。"
+    },
+    {
+      "relation_id": "mg:a406defc-7590-508b-bc48-5881a88bd66d",
+      "source_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:d33db7a1-61b6-56d1-8d3b-21ab29936bd4@75cef6075dcb5250644b06620b08a8ec61937fc2461ba69f6248a1d545892cfb",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:subfields",
+      "step_text_hash": "afe6a4a16c36aec9db1c05f40ac2962624db1ff19abac154bdb0ab0437160ff8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:a406defc-7590-508b-bc48-5881a88bd66d",
+      "verification_level": "written_use_checked",
+      "actual_use": "A₃ 固定 ω，而 x²+x+1 在 Q 上无根，故由塔式公式 [L:Q(ω)]=3，故其固定域正是 Q(ω)。反射 σ^{2j}τ 的作用为 i↦2j−i，恰固定第 j 根；Q(ω^jα) 次数为 3，其在 L 中指数 2，因此是该反射子群的固定域。端点互换。S₃ 的真非平凡子群只有这个三阶群和三个二阶群（Lagrange 与元素阶），故这四个域就是全部真中间域，且彼此不可比较。"
+    },
+    {
+      "relation_id": "mg:cc7c307b-dd51-5dbc-b1cf-58fd22d82d32",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:87f597bc-c023-5ed3-a65f-e9ce9e89b8bb",
+      "strict_eligible": true,
+      "target_statement_hash": "311facab32f8ba7b249270a014d44d5614b751e0c1311e502e097b476a8da65b",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-CUBIC-S3",
+      "step_id": "ALG204:AF-CUBIC-S3:subfields",
+      "step_text_hash": "afe6a4a16c36aec9db1c05f40ac2962624db1ff19abac154bdb0ab0437160ff8",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "α 为实根；ω≠1 且 ω³=1。群乘法为映射复合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:cubic"
+      ],
+      "review_id": "ALG204:mg:cc7c307b-dd51-5dbc-b1cf-58fd22d82d32",
+      "verification_level": "written_use_checked",
+      "actual_use": "A₃ 固定 ω，而 x²+x+1 在 Q 上无根，故由塔式公式 [L:Q(ω)]=3，故其固定域正是 Q(ω)。反射 σ^{2j}τ 的作用为 i↦2j−i，恰固定第 j 根；Q(ω^jα) 次数为 3，其在 L 中指数 2，因此是该反射子群的固定域。端点互换。S₃ 的真非平凡子群只有这个三阶群和三个二阶群（Lagrange 与元素阶），故这四个域就是全部真中间域，且彼此不可比较。"
+    },
+    {
+      "relation_id": "mg:210a021c-b2f7-580e-9058-117f1e2a10d9",
+      "source_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b@62cc3cd5c897599be20fefda074849da058c9dfd82f5385324583a93e0cbccea",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:construct",
+      "step_text_hash": "84183bd3e709aab224a7f8df38dcc0b553d0f975472ab605727fef83c6425041",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:210a021c-b2f7-580e-9058-117f1e2a10d9",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q=p^n。取 x^q−x 在 F_p 上的分裂域。形式导数是 −1，故恰有 q 个不同根。特征 p 二项式中间项系数消失，迭代得 x↦x^q 保持加法和乘法。因此根集对差、积和非零逆元封闭并含 0、1，是子域；由分裂域生成性它等于整个 E。E 是 F_p 向量空间且恰有 p^n 元，故次数为 n。"
+    },
+    {
+      "relation_id": "mg:6b2bdc6b-e975-5338-82dc-b9cfc3f49717",
+      "source_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:6c77421f-c966-55ee-9daa-a83d2c24aa30@e46557c37e10629280ccc144a42ebd4bb7ba71acee7ebbce08843d2d6c87ea12",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:construct",
+      "step_text_hash": "84183bd3e709aab224a7f8df38dcc0b553d0f975472ab605727fef83c6425041",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:6b2bdc6b-e975-5338-82dc-b9cfc3f49717",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q=p^n。取 x^q−x 在 F_p 上的分裂域。形式导数是 −1，故恰有 q 个不同根。特征 p 二项式中间项系数消失，迭代得 x↦x^q 保持加法和乘法。因此根集对差、积和非零逆元封闭并含 0、1，是子域；由分裂域生成性它等于整个 E。E 是 F_p 向量空间且恰有 p^n 元，故次数为 n。"
+    },
+    {
+      "relation_id": "mg:ed112650-fdaa-5012-877b-d160e915c266",
+      "source_id": "mg:c62c63aa-f274-5d04-9e57-47ed8a59d8e9",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:c62c63aa-f274-5d04-9e57-47ed8a59d8e9@757b2181d365b2ce4b850f76ed27abf73e8c65dc44a2a1e99d5af7a00fa694a8",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:construct",
+      "step_text_hash": "84183bd3e709aab224a7f8df38dcc0b553d0f975472ab605727fef83c6425041",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:ed112650-fdaa-5012-877b-d160e915c266",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q=p^n。取 x^q−x 在 F_p 上的分裂域。形式导数是 −1，故恰有 q 个不同根。特征 p 二项式中间项系数消失，迭代得 x↦x^q 保持加法和乘法。因此根集对差、积和非零逆元封闭并含 0、1，是子域；由分裂域生成性它等于整个 E。E 是 F_p 向量空间且恰有 p^n 元，故次数为 n。"
+    },
+    {
+      "relation_id": "mg:f183da28-ffb3-57b9-923a-7b13c5f47e6d",
+      "source_id": "mg:db498633-47d9-5e08-83ad-685960b79e49",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:db498633-47d9-5e08-83ad-685960b79e49@692973116f3d7cb70b7ca99362d6db9b5f402de14e8bd28b0db99131b92ef310",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:unique",
+      "step_text_hash": "56e771dd02eaa203bae1bd9bde84599ce6a1c558a2b17dfdd2121a016e098494",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:f183da28-ffb3-57b9-923a-7b13c5f47e6d",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意有限域的特征为素数，故以其素域为底有 p^d 元。给定大小 p^n 时素数和次数唯一。对每个非零元用乘法群的 Lagrange 定理得 a^{q−1}=1，故每个元都是 x^q−x 的根。该域也是分裂域，由分裂域唯一性得所述同构。"
+    },
+    {
+      "relation_id": "mg:ffb7c9a7-3452-531f-bc3c-4412b27cf36e",
+      "source_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:88da3dd6-e752-5da5-999a-c0ef1ac9bd36@431c76642403f634031cf84270376f59efb581d229adaf4ef52c1a12bbe89324",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:unique",
+      "step_text_hash": "56e771dd02eaa203bae1bd9bde84599ce6a1c558a2b17dfdd2121a016e098494",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:ffb7c9a7-3452-531f-bc3c-4412b27cf36e",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意有限域的特征为素数，故以其素域为底有 p^d 元。给定大小 p^n 时素数和次数唯一。对每个非零元用乘法群的 Lagrange 定理得 a^{q−1}=1，故每个元都是 x^q−x 的根。该域也是分裂域，由分裂域唯一性得所述同构。"
+    },
+    {
+      "relation_id": "mg:da3a31b8-5cce-52e9-be78-b9794eb32c0c",
+      "source_id": "mg:9f848171-c6df-5914-937f-d8eaf738d070",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:9f848171-c6df-5914-937f-d8eaf738d070@bf810b3984209ca3bfcc2ba87f563415e89d2cdfe31ae6d6392f455af2398584",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:frobenius",
+      "step_text_hash": "48294e79644280a8ae006a60e6120ca490abdadbc4ec93d13482957a21d4d853",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:da3a31b8-5cce-52e9-be78-b9794eb32c0c",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fr 是保单位元的同态，且在有限域上单射所以满射，固定 F_p。Fr^n=id；若 1≤k<n 且 Fr^k=id，则所有 q 元都是次数 p^k 的非零多项式 x^{p^k}−x 的根，违反根数界。因此 Fr 阶恰为 n（n=1 时为恒等）。该扩张正规因为是分裂域；对每个元素，其最小多项式整除 x^q−x，故可分。由群阶定理，Fr 的循环子群已占满 Galois 群。"
+    },
+    {
+      "relation_id": "mg:360387dd-e4a3-5f64-a252-5f9dadfd0b22",
+      "source_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:49ed1cce-1723-594f-8d66-bd0766494497@19ca173c06eb1dd03aa5d7a52d4824e0c0df0012a6b75965a8df8e8e83d6a911",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:frobenius",
+      "step_text_hash": "48294e79644280a8ae006a60e6120ca490abdadbc4ec93d13482957a21d4d853",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:360387dd-e4a3-5f64-a252-5f9dadfd0b22",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fr 是保单位元的同态，且在有限域上单射所以满射，固定 F_p。Fr^n=id；若 1≤k<n 且 Fr^k=id，则所有 q 元都是次数 p^k 的非零多项式 x^{p^k}−x 的根，违反根数界。因此 Fr 阶恰为 n（n=1 时为恒等）。该扩张正规因为是分裂域；对每个元素，其最小多项式整除 x^q−x，故可分。由群阶定理，Fr 的循环子群已占满 Galois 群。"
+    },
+    {
+      "relation_id": "mg:58e81136-5b18-52ba-99e3-b83bce6ca2a4",
+      "source_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3",
+      "target_id": "mg:5bd6557b-7594-52c0-bb30-8357b2958d6e",
+      "strict_eligible": true,
+      "target_statement_hash": "91c0c1fe4cc5870a75a48bc02f7e57cdfaad818b5533dfd2ae933cc9fb232441",
+      "source_version_id": "mg:42105b27-a854-53c5-ad77-81c5037b2cb3@c756e4b94d3b52babbb51e3a5875504bf290a82702fc1d3311fdc4f4689c46a7",
+      "route_id": "ALG204:AF-FINITE-FIELD",
+      "step_id": "ALG204:AF-FINITE-FIELD:frobenius",
+      "step_text_hash": "48294e79644280a8ae006a60e6120ca490abdadbc4ec93d13482957a21d4d853",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "p 为素数，n≥1。根集合等式在所取分裂域中理解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "alg:finite"
+      ],
+      "review_id": "ALG204:mg:58e81136-5b18-52ba-99e3-b83bce6ca2a4",
+      "verification_level": "written_use_checked",
+      "actual_use": "Fr 是保单位元的同态，且在有限域上单射所以满射，固定 F_p。Fr^n=id；若 1≤k<n 且 Fr^k=id，则所有 q 元都是次数 p^k 的非零多项式 x^{p^k}−x 的根，违反根数界。因此 Fr 阶恰为 n（n=1 时为恒等）。该扩张正规因为是分裂域；对每个元素，其最小多项式整除 x^q−x，故可分。由群阶定理，Fr 的循环子群已占满 Galois 群。"
+    },
+    {
+      "relation_id": "mg:77e5f8ea-54ea-5846-b134-28cc2398d366",
+      "source_id": "mg:75826ca6-062b-513e-8f38-8759adc90569",
+      "target_id": "mg:6ad04db7-d709-5dbb-8a3d-c81a8166c420",
+      "strict_eligible": true,
+      "target_statement_hash": "451a5b0bd6ea4cdca1fa357dbda2118a6af7d73a41c12aea50f37f4f17e86b16",
+      "source_version_id": "mg:75826ca6-062b-513e-8f38-8759adc90569@f3d5bcc4f98402580bfd13d1022f42c82654e13d0e873b19efc6742a6b89ea69",
+      "route_id": "ALG204:definition:AF-SYLOW",
+      "step_id": "ALG204:definition:AF-SYLOW:K-75826CA606",
+      "step_text_hash": "a681ed1f7c62da83223628653e6289ed2ca7d63924a7d6fe5e8719e8beec2139",
+      "conditions": [
+        "G 为有限群；p 为素数（出现 p 时）。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "alg:sylow"
+      ],
+      "review_id": "ALG204:mg:77e5f8ea-54ea-5846-b134-28cc2398d366",
+      "verification_level": "definition_checked",
+      "actual_use": "p 子群及 Sylow 子群均首先是子群。"
+    },
+    {
+      "relation_id": "mg:ec0c3e29-39b8-56ac-8a12-722818cfd613",
+      "source_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7",
+      "target_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "strict_eligible": true,
+      "target_statement_hash": "d3a91e486a7b319198fe6c328851ad67d8dba61f294098bb8db13c3501678509",
+      "source_version_id": "mg:0117669c-d9b2-51e1-8750-739da01b63a7@0738d13b61fc39ee2e1dc20a260a3f2afb640d702dd5afeeb3e0e153681a9b40",
+      "route_id": "ALG204:definition:AF-SEPARABLE",
+      "step_id": "ALG204:definition:AF-SEPARABLE:K-0117669CD9",
+      "step_text_hash": "516100b1042cee3a421357913cf12578a5f407ee0c297e3cb2ea342d1fa34c74",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:ec0c3e29-39b8-56ac-8a12-722818cfd613",
+      "verification_level": "definition_checked",
+      "actual_use": "代数元可分性由其最小多项式定义。"
+    },
+    {
+      "relation_id": "mg:8e999eec-71ad-5143-85f3-aa9f2f0fb968",
+      "source_id": "mg:9dbecd84-5277-5059-a00c-a22ca8daf158",
+      "target_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8",
+      "strict_eligible": true,
+      "target_statement_hash": "11db366d5b8c80302b31574ab7a8e21fb1a005892f8d06a1d332ea81cabd90d6",
+      "source_version_id": "mg:9dbecd84-5277-5059-a00c-a22ca8daf158@6d140adcb29db84039ee50b14f07c4a64e09adba2fd9203f1cb7e293eedfa693",
+      "route_id": "ALG204:definition:AF-NORMAL",
+      "step_id": "ALG204:definition:AF-NORMAL:K-9DBECD8452",
+      "step_text_hash": "49cabdc3b74dbed59ce20562c3ee7de0c32ee93e79dcc75a5ca879991a8576ae",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "alg:sep"
+      ],
+      "review_id": "ALG204:mg:8e999eec-71ad-5143-85f3-aa9f2f0fb968",
+      "verification_level": "definition_checked",
+      "actual_use": "正规是有限扩张的分裂性质。"
+    },
+    {
+      "relation_id": "mg:73282bc2-c521-576d-be82-ee99c47ce0b3",
+      "source_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a",
+      "target_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8",
+      "strict_eligible": true,
+      "target_statement_hash": "1b52eabe29744e7ba2a2db60d1533c85fd5b2368b931a8fd523629aa02d45d19",
+      "source_version_id": "mg:bfa278c0-65d0-5fbf-a170-5acc21be696a@d3a91e486a7b319198fe6c328851ad67d8dba61f294098bb8db13c3501678509",
+      "route_id": "ALG204:definition:AF-GALOIS",
+      "step_id": "ALG204:definition:AF-GALOIS:AF-SEPARABLE",
+      "step_text_hash": "6ee860e0c95a1bd9c0a23bfd7cc9ca6af71d983acf2a1201fbee4be1920e0ae1",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:73282bc2-c521-576d-be82-ee99c47ce0b3",
+      "verification_level": "definition_checked",
+      "actual_use": "有限 Galois 性要求可分。"
+    },
+    {
+      "relation_id": "mg:d768285f-00a3-520e-ad4f-41c9b92fc3c7",
+      "source_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8",
+      "target_id": "mg:347d7874-f3bc-5d51-8bde-d8c54431aab8",
+      "strict_eligible": true,
+      "target_statement_hash": "1b52eabe29744e7ba2a2db60d1533c85fd5b2368b931a8fd523629aa02d45d19",
+      "source_version_id": "mg:b7904ab3-4daf-5173-9954-54ac42426fa8@11db366d5b8c80302b31574ab7a8e21fb1a005892f8d06a1d332ea81cabd90d6",
+      "route_id": "ALG204:definition:AF-GALOIS",
+      "step_id": "ALG204:definition:AF-GALOIS:AF-NORMAL",
+      "step_text_hash": "6ee860e0c95a1bd9c0a23bfd7cc9ca6af71d983acf2a1201fbee4be1920e0ae1",
+      "conditions": [
+        "域均交换、1≠0；域嵌入保单位元。",
+        "有限域扩张 L/K；一般论证可在包含 L 的固定代数闭域 Ω 中进行。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "alg:galois"
+      ],
+      "review_id": "ALG204:mg:d768285f-00a3-520e-ad4f-41c9b92fc3c7",
+      "verification_level": "definition_checked",
+      "actual_use": "有限 Galois 性要求正规。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

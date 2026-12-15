@@ -1,0 +1,14 @@
+[
+ {"id":"K-7C1CB97DB0","family":"order","expected":true,"scope":"有限测度、1≤p<q≤∞，不是任意测度的包含"},
+ {"id":"K-5AA397FB2F","family":"continuity","expected":false,"scope":"测度从下连续不是拓扑映射连续"},
+ {"id":"FL-COMPACTNESS","family":"topological_compactness","expected":false,"scope":"逻辑紧致性不同于开覆盖紧致性"},
+ {"id":"K-B7C8BF4C0D","family":"topological_compactness","expected":false,"scope":"一般拓扑的序列紧致不同"},
+ {"id":"K-2F854FB8D6","family":"differentiability","expected":false,"scope":"明确不推出可微"},
+ {"id":"K-4089F9F337","family":"decomposition","expected":true,"scope":"矩形矩阵的 SVD"},
+ {"id":"K-181ACB5E4D","family":"equivalence","expected":true,"scope":"双射群同态保持运算，不是身份"},
+ {"id":"K-6551C43973","family":"invariance","expected":true,"scope":"矩阵相似保持特征多项式、行列式与迹"},
+ {"id":"V14-SET-rec","family":"recursion","expected":true,"scope":"集合与ω上的存在唯一递归"},
+ {"id":"ODE-CRITICAL","family":"stability","expected":false,"scope":"同一零线性化不足以判稳定，不是充分判据"},
+ {"id":"K-3864CEDBA5","family":"quotient","expected":true,"scope":"正规子群条件下的商群对应"},
+ {"id":"K-D68875B502","family":"differentiability","expected":false,"scope":"一致收敛不能直接推出逐项求导"}
+]

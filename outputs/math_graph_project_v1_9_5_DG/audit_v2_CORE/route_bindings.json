@@ -1,0 +1,962 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "6ecabc5a51f35d9944338acafde1e2d139b9eca8b99ab6f14359274eba025e21",
+  "routes": {
+    "CORE200:K-210E249199": {
+      "target_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "content_hash": "6e2a07545522e809a4abb5b57de15e9e490e26ccf4c85f864c060dea1c30df5a",
+      "steps": {
+        "CORE200:K-210E249199:omega": {
+          "text": "[omega] 用无穷公理取归纳集 I（含 0=∅ 且对 S(x)=x∪{x} 封闭）。用分离在 I 内取 ω={x∈I: 对每个归纳子集 J⊆I 都有 x∈J}。I 自身是归纳子集。0 属于每个 J，故 0∈ω。若 x∈ω，则 S(x)∈I 且 S(x) 属于每个 J，故 S(x)∈ω。对任意归纳集 A（不要求 A⊆I），A∩I 为归纳子集，故 ω⊆A。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-4AAE22F72C": {
+      "target_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "content_hash": "5fe1bffeb1577154582b1137b388e41a86a3108eab2cb3c0a0e6a07827ca5eb0",
+      "steps": {
+        "CORE200:K-4AAE22F72C:bisection": {
+          "text": "[bisection] 反向设 K 闭有界并有无有限子覆盖的开覆盖。在包含 K 的闭坐标箱内对每个坐标二分，共 2^n 个子箱。若每个子箱与 K 的交都有有限子覆盖，合并即给原箱，矛盾。反复选一个仍无有限子覆盖的子箱（可按固定次序取首个）。得到嵌套闭箱，边长按 2^{-m} 缩小。每个坐标的左端点有上确界，由右端点为上界和区间嵌套知它在每级区间内；边长趋零给唯一共同点 p。实确界完备性用于此处，未用一般紧致性判据。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        }
+      }
+    },
+    "CORE200:K-30C68A4AB5": {
+      "target_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "content_hash": "16572adc00a8bd036bad4460d166da286f9c0c69c797ee0fd6f5f1330433ce3a",
+      "steps": {
+        "CORE200:K-30C68A4AB5:coordinates": {
+          "text": "[coordinates] 设域 F，B=(b_j) 长 m、C=(c_k) 长 n、D=(d_i) 长 p。令 B_T=[T]_{C←B}∈F^{n×m}、A_S=[S]_{D←C}∈F^{p×n}。第 j 列是 T(b_j) 的 C 坐标，故 T(b_j)=Σ_{k=1}^n (B_T)_{kj}c_k；第 k 列是 S(c_k) 的 D 坐标，故 S(c_k)=Σ_{i=1}^p (A_S)_{ik}d_i。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-507603A381": {
+      "target_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "content_hash": "2cd14c7ac58005227aab98afb1be3c95ce025aad406d28c5b82cf3853c9df1b3",
+      "steps": {
+        "CORE200:K-507603A381:minimum": {
+          "text": "[minimum] 欧氏单位球面由欧氏范数的显式连续性而闭，且有界，故按欧氏 Heine–Borel 紧。连续正函数 N(x(u)) 在其上取得最小值 m_N>0：连续像紧，在 ℝ 中闭有界，因而包含其下确界；正性来自 u≠0 和基的线性无关。对非零 u 归一化后得 m_N‖u‖₂≤N(x(u))≤M_N‖u‖₂。复情形把坐标球面视为 ℝ^{2n} 中的球面。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 187
+        }
+      }
+    },
+    "CORE200:NT-WELLORDER": {
+      "target_id": "mg:7c6f9931-179c-5b32-b3da-455f880f2577",
+      "content_hash": "394c55a2e83e45dee379c97517fd222f8b439b75da1f7316488ada461d7544e9",
+      "steps": {
+        "CORE200:NT-WELLORDER:induction": {
+          "text": "[induction] 在已固定的 ω 离散序中，若 B 非空且无最小元，按 n 归纳证明 B∩{0,…,n}=∅。n=0 时若 0∈B 即最小；从 n 到 S(n)，若 S(n)∈B，前段没有 B，故 S(n) 最小，矛盾。所有初段的并是 ω，故 B=∅，矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:CB-FINITE": {
+      "target_id": "mg:02aeacc6-f28c-5d23-bd05-9ef19275d387",
+      "content_hash": "415203618783852e3b30679ef9b3af963769e4b991f126659118aeb0467a88e5",
+      "steps": {
+        "CORE200:CB-FINITE:size": {
+          "text": "[size] 若 [n] 与 [m] 双射，则对 n 归纳：n=0 强迫 m=0；n>0 强迫 m>0，交换值域元素使 n 映到 m，删除这对得到 [n−1] 与 [m−1] 双射，由归纳得 n−1=m−1。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:GT-LEAF": {
+      "target_id": "mg:c150b724-6eb8-5d62-9c9a-51c174c78c3f",
+      "content_hash": "96ce1eb8daba06a0bd650c8a878fd47d12242cb23e316d2b1715b799f307a223",
+      "steps": {
+        "CORE200:GT-LEAF:edge-count": {
+          "text": "[edge-count] 最长路径论证已给叶及删叶后仍为树。对树顶点数 n 归纳：n=1 无边，删叶由 n 降到 n−1 且恰少一边，于是边数 n−1。森林逐分量相加。归纳只用于边数公式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:GT-FIVE": {
+      "target_id": "mg:8b0fc664-0c88-5578-b477-68d9471369b7",
+      "content_hash": "946eb0b0ec5bd138b8c6a865fb5729ef29df19e0cb4bed2fa15f9a76c9eddb6c",
+      "steps": {
+        "CORE200:GT-FIVE:delete-vertex": {
+          "text": "[delete-vertex] 对有限顶点数作归纳。删度至多五的顶点后所得图仍简单且平面，顶点数减一，因此可使用五色归纳假设；补色和 Kempe 链分离沿旧路线，未重新核验 Jordan 技术。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:ST-NATREC-PROOF": {
+      "target_id": "mg:e4d9503a-98cb-5977-b251-6b6f4fdce91f",
+      "content_hash": "1ff18b9a15edf9d80f3e20f52b097959249dd19b34bbdb71ffc270c56bfea97c",
+      "steps": {
+        "CORE200:ST-NATREC-PROOF:finite-approximation": {
+          "text": "[finite-approximation] 对 n∈ω 归纳证明域为 n 的相容递归近似恰一个。n=0 为空；n=0 到 1 新值 a，随后从 n>0 到 n+1，唯一新值是 g(n−1,f(n−1))。不把欲证的全域递归定理用作此处前提。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:GT-MAXFLOW": {
+      "target_id": "mg:1a2b1a2b-7e0c-5e9a-8724-de005a7bf4e9",
+      "content_hash": "d0daecb6aabf727505f23e0e3fadac21a69acd4d11862ecdddf2b245eaec3fbc",
+      "steps": {
+        "CORE200:GT-MAXFLOW:attainment": {
+          "text": "[attainment] 对有限边集，可行流向量在 ℝ^E 中由 0≤f_e≤c_e 及节点守恒等式刻画。零流可行，有限容量给有界性，线性等式和闭区间给闭性。由欧氏 Heine–Borel 得紧，连续流值取最大。该调用不保证任意实容量上的增广算法有限步终止。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-3B6166502B": {
+      "target_id": "mg:3b616650-2b85-52ed-b6c6-e3ab4a331475",
+      "content_hash": "2fa9a134f9bd73ce76b2782c764b79a0be3b408ee7fa6a764320b80d0055ab45",
+      "steps": {
+        "CORE200:K-3B6166502B:base-change": {
+          "text": "[base-change] P=[id_V]_{B←B′}，Q=[id_W]_{C←C′}。按矩阵复合，从 B′ 到 B，再用 A 从 B 到 C，再经 Q⁻¹ 到 C′，因此 A′=Q⁻¹AP。端同态同样换基时 Q=P。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-3636A3AE6D": {
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "content_hash": "1fcc968bf07c3cddb13050aefb986989cae482f176489e526c5f8dad8a1a0ba1",
+      "steps": {
+        "CORE200:K-3636A3AE6D:jacobian": {
+          "text": "[jacobian] 旧证明先给 D(g∘f)(a)=Dg(f(a))∘Df(a)。在三处标准坐标基取矩阵，复合定理给 Jacobian J_g(f(a))J_f(a)，此边仅证明坐标乘法，不承担小 o 估计。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:CB-COMPANION": {
+      "target_id": "mg:543d0826-91a5-596d-abfd-18c12ee2d63c",
+      "content_hash": "68af78463d95645b0418c4aaad66d72aa186dc2733ad8b17779003cf068e14f1",
+      "steps": {
+        "CORE200:CB-COMPANION:iterate": {
+          "text": "[iterate] 一次状态更新 v↦Mv。连续 n 次更新对应 n 次线性映射复合，复合矩阵逐次在左乘 M，从 I 得 M^n。此处不借复合定理代替特征多项式展开。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:GT-WALKPOWERS": {
+      "target_id": "mg:29fca8b1-0f7a-5618-a40f-cc8ed17e53e9",
+      "content_hash": "8954b6386c9c35df7a912a99a2eb068664a359770217076ebe1619c966692db2",
+      "steps": {
+        "CORE200:GT-WALKPOWERS:walk-sum": {
+          "text": "[walk-sum] 固定长度 k 的游走数矩阵为 A^k。按倒数第二个顶点 v 及最后一条弧划分，数目为 Σ_v (A^k)_{iv} A_{vj}，由矩阵乘积的指标公式即 (A^k A)_{ij}=(A^{k+1})_{ij}。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:GT-INCIDENCE": {
+      "target_id": "mg:ee7d33c8-d515-59f3-960d-5529a1b8d4c1",
+      "content_hash": "1ea440fad305fcba436a6cc02bd71d381612c16838e51380d9fe538cbe55f8b7",
+      "steps": {
+        "CORE200:GT-INCIDENCE:incidence-sum": {
+          "text": "[incidence-sum] 由矩阵乘法 (BBᵀ)_{ij}=Σ_e B_{ie}B_{je}。i=j 时每条相邻边给 1；i≠j 时只有连接 i,j 的边给 −1，故恰为 D−A。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-A345A2BC03": {
+      "target_id": "mg:a345a2bc-0311-5fc2-827e-463451906b31",
+      "content_hash": "18abadde570d4c94eb7fc57a7207fa2928b2e3eeb159652dfa001519f831cd18",
+      "steps": {
+        "CORE200:K-A345A2BC03:cauchy": {
+          "text": "[cauchy] 范数等价把任意给定范数中的柯西性传到坐标最大范数。每个实／复坐标完备，且维数有限，可统一取 N 使所有坐标误差小，再用反向范数比较得到原范数收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-20231DDA96": {
+      "target_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "content_hash": "4f547c3a0f1e7c1d22bfe1433417b185f884cc8d2fae4900374ba7fcec438ddb",
+      "steps": {
+        "CORE200:K-20231DDA96:bounded": {
+          "text": "[bounded] 按有限基写 x=Σu_i e_i，‖Tx‖≤Σ‖Te_i‖·max|u_i|；范数等价给 max|u_i|≤C‖x‖。值域不要求有限维，线性有界即连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:K-B9B16C3AFC": {
+      "target_id": "mg:b9b16c3a-fc25-5552-aca6-0c376275fcd4",
+      "content_hash": "7e44abff7f4756ae6da71bf092d9eca4e73b69279a73bd127f6ac723abf14ae1",
+      "steps": {
+        "CORE200:K-B9B16C3AFC:entrywise": {
+          "text": "[entrywise] 固定尺寸矩阵是有限维线性空间。有限多个坐标逐一趋零等价于最大绝对值趋零；用有限维范数等价在最大元素范数与指定矩阵范数之间双向比较。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-GENERAL-COMPACT": {
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "content_hash": "f25790c30b4ec4827515d47c857e3b99337200ec4d5f556342828101518350f8",
+      "steps": {
+        "CORE200:MT-GENERAL-COMPACT:soundness": {
+          "text": "[soundness] 假设 Γ 可推出矛盾，则推导树有限，仅使用某个有限 Δ⊆Γ 的开放假设。可靠性给 Δ 在每个 L 结构中蕴涵矛盾，与 Δ 有模型矛盾。任意集合大小语言不改变规则归纳：每棵有限推导只出现有限个符号；量词特征参数条件仍须满足。这一步只得句法一致，模型由后续集合大小 Henkin 构造另给。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-NONSTANDARD": {
+      "target_id": "mg:3db8662a-4681-5e19-a6f4-f017c39dc0a1",
+      "content_hash": "2d0892fdfad6b999c79ff3239fca449140a38809d94c749e0e69261a16177c69",
+      "steps": {
+        "CORE200:MT-NONSTANDARD:complete-theory": {
+          "text": "[complete-theory] 取 T=Th(ℕ) 为 ℕ 中成立的所有算术句子。经典语义下每个句子 σ 恰有 σ 或 ¬σ 属于 T，因此 Cn(T) 至少推出其中一个；标准 ℕ 满足 T，可靠性保证一致。这里实际用 MT-THEORY 的句法完备与一致性定义。添新常量 c 并要求每个标准数词小于 c，有限部分在 ℕ 中选足够大的 c 即可满足。紧致性给模型，且其中存在超出所有标准数词的元素，所以它不同构于标准 ℕ；句法完备不蕴含范畴性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-SKOLEM-PARADOX": {
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "content_hash": "255e50cb65cc2d4bfb2aa160b87aaa328f9b4ee5abc06411d8dae80b67cb50a0",
+      "steps": {
+        "CORE200:MT-SKOLEM-PARADOX:internal-cantor": {
+          "text": "[internal-cantor] 在 M⊨ZFC 中解释 Cantor 定理：取 M 内的 ω^M 及其内部幂集 p，若 M 内有从 ω^M 满射到 p 的函数 f，则在 M 内由分离取对角集 {n∈ω^M:n∉f(n)}，它与每个 f(n) 在该 n 上不同，矛盾。单点嵌入给严格大于内部 ω^M，因此 M 内判定 p 不可数。外部的 M 可数，p 的外部成员至多可数，外部枚举不必是 M 内的函数。不假设 M 传递。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:definition:MT-Q": {
+      "target_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "content_hash": "8ff1f2fa20430f2c177e5ef9a39cee9d05b38494ae3010fb37356e4324ba22f4",
+      "steps": {
+        "CORE200:definition:MT-Q:language": {
+          "text": "Q含 Sx≠0",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:definition:MT-CODE": {
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "content_hash": "bb8fe8b2e45a41b2a23dc4850123e301bd2fa411383574488589933d303ec4b0",
+      "steps": {
+        "CORE200:definition:MT-CODE:prefix": {
+          "text": "用自然数编码有限串、项、公式与有限证明",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-CON-FORMULA": {
+      "target_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "content_hash": "e75333c45b04744e918b7c9856fe61f26190851c8bbcb196d4c57298a816e0b7",
+      "steps": {
+        "CORE200:MT-CON-FORMULA:false-sentence": {
+          "text": "[false-sentence] 若 T 含 Q，Q 的 ∀x(Sx≠0) 取 x=0，再以等号对称得 T⊢¬(0=S0)。若 T 有对 0=S0 的推导，便与此否定合得矛盾。若 T 导出矛盾，经典爆炸规则可推出 0=S0。对忠实编码该推导关系的标准 Pr_T，标准 ℕ 满足 ¬Pr_T(⌜0=S0⌝) 恰当且仅当外部没有相应的有限 T 推导。书写该算术句本身只需固定语言和编码；Q 参与的是以上等价的选定证明。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-ROSSER": {
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "content_hash": "211af70ff73e79bda3893bdad3c3f83cac5a9b53d32fbd839f9771f4c2f28c48",
+      "steps": {
+        "CORE200:MT-ROSSER:fixed-point": {
+          "text": "[fixed-point] 令 ψ(v) 为 ∀p(Prf_T(p,v)→∃q≤p Prf_T(q,Neg(v))) 的算术表达；Neg 是固定取否定代码的操作，其使用按已选算术化展开。ψ 仅有指定的一个自由变量。对角引理产生闭句 R，Q⊢R↔ψ(⌜R⌝)，因 T⊇Q 同一双条件也在 T 可证。其余两个有限界反证分支沿用原文；本边只绑定构造固定点的步骤，未声称重证证明谓词的可表示性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CORE200:MT-BOUNDED-RUN": {
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "content_hash": "590178be676e3d9a68e37e151c1de8036c304dd62ef520eaac4cfadabb3ff586",
+      "steps": {
+        "CORE200:MT-BOUNDED-RUN:simulate": {
+          "text": "[simulate] 固定 MT-UNIVERSAL 的 U 及程序输入编码，取 c₀(e,x) 为初配置。把停机状态设为吸收态，令 c_{t+1}=step(c_t)。固定机器的有限转移和配置读写可用自然数有限串编码的原始递归操作表达；原始递归迭代给 c_t，检查是否为停机态即 H(e,x,t)，含义是至迟 t 步停机。这里用 U 的通用性识别 U(e,x)↓ 与 φ_e(x)↓。Q 逐数词证明正实例以及非停机方向使用标准模型可靠性，另沿原文。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:aa1dfa93-0f68-558c-8b98-e0bdedd8b019",
+      "source_id": "mg:9053ffbb-d754-571c-9b1b-57de944e11bf",
+      "target_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "strict_eligible": true,
+      "target_statement_hash": "4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "source_version_id": "mg:9053ffbb-d754-571c-9b1b-57de944e11bf@1149ff0f57f48a08430a72243c3b03140d3f5caece0a8b068aa42e4726e61179",
+      "route_id": "CORE200:K-210E249199",
+      "step_id": "CORE200:K-210E249199:omega",
+      "step_text_hash": "dbb293d81dc44988a20944c4c426828eaed4b6a84b0038e45448370bb7487bca",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "ZF中构造的ω；允许公式的集合参数"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:aa1dfa93-0f68-558c-8b98-e0bdedd8b019",
+      "verification_level": "written_use_checked",
+      "actual_use": "用无穷公理取归纳集 I（含 0=∅ 且对 S(x)=x∪{x} 封闭）。用分离在 I 内取 ω={x∈I: 对每个归纳子集 J⊆I 都有 x∈J}。I 自身是归纳子集。0 属于每个 J，故 0∈ω。若 x∈ω，则 S(x)∈I 且 S(x) 属于每个 J，故 S(x)∈ω。对任意归纳集 A（不要求 A⊆I），A∩I 为归纳子集，故 ω⊆A。"
+    },
+    {
+      "relation_id": "mg:f50a1571-3acb-54c1-a7aa-e97c4debac9d",
+      "source_id": "mg:93416cc5-7af1-5255-8375-a763b398d3e4",
+      "target_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "strict_eligible": true,
+      "target_statement_hash": "4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "source_version_id": "mg:93416cc5-7af1-5255-8375-a763b398d3e4@b01bab2a0763f3820c024630764fb53084e8d4b60fc6d82195b3a12cc8d66314",
+      "route_id": "CORE200:K-210E249199",
+      "step_id": "CORE200:K-210E249199:omega",
+      "step_text_hash": "dbb293d81dc44988a20944c4c426828eaed4b6a84b0038e45448370bb7487bca",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "ZF中构造的ω；允许公式的集合参数"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:f50a1571-3acb-54c1-a7aa-e97c4debac9d",
+      "verification_level": "written_use_checked",
+      "actual_use": "用无穷公理取归纳集 I（含 0=∅ 且对 S(x)=x∪{x} 封闭）。用分离在 I 内取 ω={x∈I: 对每个归纳子集 J⊆I 都有 x∈J}。I 自身是归纳子集。0 属于每个 J，故 0∈ω。若 x∈ω，则 S(x)∈I 且 S(x) 属于每个 J，故 S(x)∈ω。对任意归纳集 A（不要求 A⊆I），A∩I 为归纳子集，故 ω⊆A。"
+    },
+    {
+      "relation_id": "mg:0888bd8d-9e03-5b66-934a-5a34982cb36f",
+      "source_id": "mg:fae290f5-6476-5622-9107-8acf8f860b83",
+      "target_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "strict_eligible": true,
+      "target_statement_hash": "b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "source_version_id": "mg:fae290f5-6476-5622-9107-8acf8f860b83@b5eed73d5680cec25aef6a1c933210ff3fa14ff2dc7e350eb2dc792fcf93d727",
+      "route_id": "CORE200:K-4AAE22F72C",
+      "step_id": "CORE200:K-4AAE22F72C:bisection",
+      "step_text_hash": "aee27fecb500e9ebc03c2268dce0d84ecd7276e2e6fbec77c93db8294580d347",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限维；欧氏拓扑；紧指任意开覆盖有有限子覆盖"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:0888bd8d-9e03-5b66-934a-5a34982cb36f",
+      "verification_level": "written_use_checked",
+      "actual_use": "反向设 K 闭有界并有无有限子覆盖的开覆盖。在包含 K 的闭坐标箱内对每个坐标二分，共 2^n 个子箱。若每个子箱与 K 的交都有有限子覆盖，合并即给原箱，矛盾。反复选一个仍无有限子覆盖的子箱（可按固定次序取首个）。得到嵌套闭箱，边长按 2^{-m} 缩小。每个坐标的左端点有上确界，由右端点为上界和区间嵌套知它在每级区间内；边长趋零给唯一共同点 p。实确界完备性用于此处，未用一般紧致性判据。"
+    },
+    {
+      "relation_id": "mg:dca8e09c-819c-5ecc-95dd-4cb73898100b",
+      "source_id": "mg:9ec24570-510c-598d-8525-eeac173fee73",
+      "target_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "strict_eligible": true,
+      "target_statement_hash": "0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "source_version_id": "mg:9ec24570-510c-598d-8525-eeac173fee73@eabfafc88f85307267d6cd5e178da0fd76616578a4817678f5429533aae7d935",
+      "route_id": "CORE200:K-30C68A4AB5",
+      "step_id": "CORE200:K-30C68A4AB5:coordinates",
+      "step_text_hash": "f269e86de0954a4776776499c14d8afbf94770a251c0924d16f060e6de308700",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "T:V→W，S:W→Z，基配合一致"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:dca8e09c-819c-5ecc-95dd-4cb73898100b",
+      "verification_level": "written_use_checked",
+      "actual_use": "设域 F，B=(b_j) 长 m、C=(c_k) 长 n、D=(d_i) 长 p。令 B_T=[T]_{C←B}∈F^{n×m}、A_S=[S]_{D←C}∈F^{p×n}。第 j 列是 T(b_j) 的 C 坐标，故 T(b_j)=Σ_{k=1}^n (B_T)_{kj}c_k；第 k 列是 S(c_k) 的 D 坐标，故 S(c_k)=Σ_{i=1}^p (A_S)_{ik}d_i。"
+    },
+    {
+      "relation_id": "mg:f609b1f0-1bff-5712-9f2b-63611096ed53",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "strict_eligible": true,
+      "target_statement_hash": "d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CORE200:K-507603A381",
+      "step_id": "CORE200:K-507603A381:minimum",
+      "step_text_hash": "89749b63d25b3838575b8298ddc2e6f33a007d92311e5900e90467bd004216fc",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限维；标量域ℝ或ℂ"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:f609b1f0-1bff-5712-9f2b-63611096ed53",
+      "verification_level": "written_use_checked",
+      "actual_use": "欧氏单位球面由欧氏范数的显式连续性而闭，且有界，故按欧氏 Heine–Borel 紧。连续正函数 N(x(u)) 在其上取得最小值 m_N>0：连续像紧，在 ℝ 中闭有界，因而包含其下确界；正性来自 u≠0 和基的线性无关。对非零 u 归一化后得 m_N‖u‖₂≤N(x(u))≤M_N‖u‖₂。复情形把坐标球面视为 ℝ^{2n} 中的球面。"
+    },
+    {
+      "relation_id": "mg:7c6d127f-2b58-56dc-ad76-68c7f60d11d6",
+      "source_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "target_id": "mg:7c6f9931-179c-5b32-b3da-455f880f2577",
+      "strict_eligible": true,
+      "target_statement_hash": "621832d434bff335421c0d2a5b08af7898d6982a4a3c0eecf4dbcbc03dc42336",
+      "source_version_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795@4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "route_id": "CORE200:NT-WELLORDER",
+      "step_id": "CORE200:NT-WELLORDER:induction",
+      "step_text_hash": "394c55a2e83e45dee379c97517fd222f8b439b75da1f7316488ada461d7544e9",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "沿用旧ω构造及自然数通常序"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:7c6d127f-2b58-56dc-ad76-68c7f60d11d6",
+      "verification_level": "written_use_checked",
+      "actual_use": "在已固定的 ω 离散序中，若 B 非空且无最小元，按 n 归纳证明 B∩{0,…,n}=∅。n=0 时若 0∈B 即最小；从 n 到 S(n)，若 S(n)∈B，前段没有 B，故 S(n) 最小，矛盾。所有初段的并是 ω，故 B=∅，矛盾。"
+    },
+    {
+      "relation_id": "mg:634a54b0-7152-564b-a8f8-5c5bb1a0daf6",
+      "source_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "target_id": "mg:02aeacc6-f28c-5d23-bd05-9ef19275d387",
+      "strict_eligible": true,
+      "target_statement_hash": "e8418caae4101c8b9c5dc8960ae27056b7fc9ee5d7387a69ee89e73ef442edc2",
+      "source_version_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795@4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "route_id": "CORE200:CB-FINITE",
+      "step_id": "CORE200:CB-FINITE:size",
+      "step_text_hash": "415203618783852e3b30679ef9b3af963769e4b991f126659118aeb0467a88e5",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限集合；不调用任意集合的良序化"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:634a54b0-7152-564b-a8f8-5c5bb1a0daf6",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 [n] 与 [m] 双射，则对 n 归纳：n=0 强迫 m=0；n>0 强迫 m>0，交换值域元素使 n 映到 m，删除这对得到 [n−1] 与 [m−1] 双射，由归纳得 n−1=m−1。"
+    },
+    {
+      "relation_id": "mg:bab5a0e0-782e-5c5b-9752-b8f877b0e53c",
+      "source_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "target_id": "mg:c150b724-6eb8-5d62-9c9a-51c174c78c3f",
+      "strict_eligible": true,
+      "target_statement_hash": "79ad6320714d341495bc8fe1b4d31ba6c52871a8d505f00ee2a4b3046f9e73e0",
+      "source_version_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795@4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "route_id": "CORE200:GT-LEAF",
+      "step_id": "CORE200:GT-LEAF:edge-count",
+      "step_text_hash": "96ce1eb8daba06a0bd650c8a878fd47d12242cb23e316d2b1715b799f307a223",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限简单无向；叶通常度1，单点树根叶术语另约定"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:bab5a0e0-782e-5c5b-9752-b8f877b0e53c",
+      "verification_level": "written_use_checked",
+      "actual_use": "最长路径论证已给叶及删叶后仍为树。对树顶点数 n 归纳：n=1 无边，删叶由 n 降到 n−1 且恰少一边，于是边数 n−1。森林逐分量相加。归纳只用于边数公式。"
+    },
+    {
+      "relation_id": "mg:99c17743-00d0-5d9b-aeb6-99f1b4d936fb",
+      "source_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "target_id": "mg:8b0fc664-0c88-5578-b477-68d9471369b7",
+      "strict_eligible": true,
+      "target_statement_hash": "69ed0cef048ef82aceb65cb1da5f41b855363c73dad6084b0939bc365971d438",
+      "source_version_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795@4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "route_id": "CORE200:GT-FIVE",
+      "step_id": "CORE200:GT-FIVE:delete-vertex",
+      "step_text_hash": "946eb0b0ec5bd138b8c6a865fb5729ef29df19e0cb4bed2fa15f9a76c9eddb6c",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "简单平面图；非平面图不套用；Jordan分离引用仍是外部基础"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:99c17743-00d0-5d9b-aeb6-99f1b4d936fb",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有限顶点数作归纳。删度至多五的顶点后所得图仍简单且平面，顶点数减一，因此可使用五色归纳假设；补色和 Kempe 链分离沿旧路线，未重新核验 Jordan 技术。"
+    },
+    {
+      "relation_id": "mg:54556f43-3d7c-5956-96a8-0a92679f606e",
+      "source_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795",
+      "target_id": "mg:e4d9503a-98cb-5977-b251-6b6f4fdce91f",
+      "strict_eligible": true,
+      "target_statement_hash": "6e3a10602027fda822775a13596a03aa0be7982f39b169a2f43d9567d43bd305",
+      "source_version_id": "mg:210e2491-990a-53c7-8bf3-f584606fa795@4236cf8980dcaade5ad4527d141ea480329a6293ff394e7dbd76920820018fb8",
+      "route_id": "CORE200:ST-NATREC-PROOF",
+      "step_id": "CORE200:ST-NATREC-PROOF:finite-approximation",
+      "step_text_hash": "1ff18b9a15edf9d80f3e20f52b097959249dd19b34bbdb71ffc270c56bfea97c",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "ZF；a∈X且g:ω×X→X为集合函数"
+      ],
+      "evidence_refs": [
+        "core:set"
+      ],
+      "review_id": "CORE200:mg:54556f43-3d7c-5956-96a8-0a92679f606e",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 n∈ω 归纳证明域为 n 的相容递归近似恰一个。n=0 为空；n=0 到 1 新值 a，随后从 n>0 到 n+1，唯一新值是 g(n−1,f(n−1))。不把欲证的全域递归定理用作此处前提。"
+    },
+    {
+      "relation_id": "mg:dad3b880-4a18-57c0-8207-8f7cb5d752a2",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:1a2b1a2b-7e0c-5e9a-8724-de005a7bf4e9",
+      "strict_eligible": true,
+      "target_statement_hash": "6da70fbc2b864a6f88f4c92a311993076e95f022cce7da96dcc27f429a02638f",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CORE200:GT-MAXFLOW",
+      "step_id": "CORE200:GT-MAXFLOW:attainment",
+      "step_text_hash": "d0daecb6aabf727505f23e0e3fadac21a69acd4d11862ecdddf2b245eaec3fbc",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限容量实数；s≠t；允许反平行原弧按ID处理"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:dad3b880-4a18-57c0-8207-8f7cb5d752a2",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有限边集，可行流向量在 ℝ^E 中由 0≤f_e≤c_e 及节点守恒等式刻画。零流可行，有限容量给有界性，线性等式和闭区间给闭性。由欧氏 Heine–Borel 得紧，连续流值取最大。该调用不保证任意实容量上的增广算法有限步终止。"
+    },
+    {
+      "relation_id": "mg:2dc63f13-d787-5b35-9eed-637a76fb96a4",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:3b616650-2b85-52ed-b6c6-e3ab4a331475",
+      "strict_eligible": true,
+      "target_statement_hash": "bca5f74e274efe52b86a19911f4dfe5f2e0ee0afb460aea60ebae411a80a2093",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CORE200:K-3B6166502B",
+      "step_id": "CORE200:K-3B6166502B:base-change",
+      "step_text_hash": "2fa9a134f9bd73ce76b2782c764b79a0be3b408ee7fa6a764320b80d0055ab45",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "A=[T]_{C←B}；P、Q 分别把 B′、C′ 坐标转成 B、C 坐标"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:2dc63f13-d787-5b35-9eed-637a76fb96a4",
+      "verification_level": "written_use_checked",
+      "actual_use": "P=[id_V]_{B←B′}，Q=[id_W]_{C←C′}。按矩阵复合，从 B′ 到 B，再用 A 从 B 到 C，再经 Q⁻¹ 到 C′，因此 A′=Q⁻¹AP。端同态同样换基时 Q=P。"
+    },
+    {
+      "relation_id": "mg:d02321f5-7532-5834-ba6c-c3c74a7eca85",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "strict_eligible": true,
+      "target_statement_hash": "9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CORE200:K-3636A3AE6D",
+      "step_id": "CORE200:K-3636A3AE6D:jacobian",
+      "step_text_hash": "1fcc968bf07c3cddb13050aefb986989cae482f176489e526c5f8dad8a1a0ba1",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:d02321f5-7532-5834-ba6c-c3c74a7eca85",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧证明先给 D(g∘f)(a)=Dg(f(a))∘Df(a)。在三处标准坐标基取矩阵，复合定理给 Jacobian J_g(f(a))J_f(a)，此边仅证明坐标乘法，不承担小 o 估计。"
+    },
+    {
+      "relation_id": "mg:0c8295f4-eb97-53d7-b912-8c47026652a2",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:543d0826-91a5-596d-abfd-18c12ee2d63c",
+      "strict_eligible": true,
+      "target_statement_hash": "dbce0d91923aa3aec0b5282d8119169f188303202f2c542141a01f2587a9401d",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CORE200:CB-COMPANION",
+      "step_id": "CORE200:CB-COMPANION:iterate",
+      "step_text_hash": "68af78463d95645b0418c4aaad66d72aa186dc2733ad8b17779003cf068e14f1",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "d≥1；状态顺序固定；特征值说法限域"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:0c8295f4-eb97-53d7-b912-8c47026652a2",
+      "verification_level": "written_use_checked",
+      "actual_use": "一次状态更新 v↦Mv。连续 n 次更新对应 n 次线性映射复合，复合矩阵逐次在左乘 M，从 I 得 M^n。此处不借复合定理代替特征多项式展开。"
+    },
+    {
+      "relation_id": "mg:2d38d0b4-55c6-57e8-b330-8829120a1db5",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:29fca8b1-0f7a-5618-a40f-cc8ed17e53e9",
+      "strict_eligible": true,
+      "target_statement_hash": "06f31c635e050fb1d52f8fcee0cf61b1ecd20c66a24b8ddcbb919d6612980370",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CORE200:GT-WALKPOWERS",
+      "step_id": "CORE200:GT-WALKPOWERS:walk-sum",
+      "step_text_hash": "8954b6386c9c35df7a912a99a2eb068664a359770217076ebe1619c966692db2",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "k∈N₀；允许游走重用顶点/边；矩阵计数约定固定"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:2d38d0b4-55c6-57e8-b330-8829120a1db5",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定长度 k 的游走数矩阵为 A^k。按倒数第二个顶点 v 及最后一条弧划分，数目为 Σ_v (A^k)_{iv} A_{vj}，由矩阵乘积的指标公式即 (A^k A)_{ij}=(A^{k+1})_{ij}。"
+    },
+    {
+      "relation_id": "mg:dd165843-025c-5b1e-abb2-58ab6ee8be3d",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:ee7d33c8-d515-59f3-960d-5529a1b8d4c1",
+      "strict_eligible": true,
+      "target_statement_hash": "d5f64fb4545aae4cccdca83ac1ff3c8ac9eb3732b29aceb3b5e20857d077e040",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CORE200:GT-INCIDENCE",
+      "step_id": "CORE200:GT-INCIDENCE:incidence-sum",
+      "step_text_hash": "1ea440fad305fcba436a6cc02bd71d381612c16838e51380d9fe538cbe55f8b7",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "有限简单无向；数学上的任意定向不把原图改成有向图"
+      ],
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CORE200:mg:dd165843-025c-5b1e-abb2-58ab6ee8be3d",
+      "verification_level": "written_use_checked",
+      "actual_use": "由矩阵乘法 (BBᵀ)_{ij}=Σ_e B_{ie}B_{je}。i=j 时每条相邻边给 1；i≠j 时只有连接 i,j 的边给 −1，故恰为 D−A。"
+    },
+    {
+      "relation_id": "mg:fe71f2b4-cd88-5e3a-b5dc-f4ce56ab1d65",
+      "source_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "target_id": "mg:a345a2bc-0311-5fc2-827e-463451906b31",
+      "strict_eligible": true,
+      "target_statement_hash": "df60dd5c2bd136d9aecdb7920852036efb84a1d1589ede34289c48461d3428e6",
+      "source_version_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93@d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "route_id": "CORE200:K-A345A2BC03",
+      "step_id": "CORE200:K-A345A2BC03:cauchy",
+      "step_text_hash": "18abadde570d4c94eb7fc57a7207fa2928b2e3eeb159652dfa001519f831cd18",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "ℝ 序列完备；ℂ 按坐标继承完备；维数有限"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:fe71f2b4-cd88-5e3a-b5dc-f4ce56ab1d65",
+      "verification_level": "written_use_checked",
+      "actual_use": "范数等价把任意给定范数中的柯西性传到坐标最大范数。每个实／复坐标完备，且维数有限，可统一取 N 使所有坐标误差小，再用反向范数比较得到原范数收敛。"
+    },
+    {
+      "relation_id": "mg:eb3fd6e8-4b93-5fbb-88fe-a31f0d5b70de",
+      "source_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "target_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "strict_eligible": true,
+      "target_statement_hash": "577b1ea4411aae225ab0a755fe07810220cdcf82dc49a5404e7bfcafbb8290d9",
+      "source_version_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93@d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "route_id": "CORE200:K-20231DDA96",
+      "step_id": "CORE200:K-20231DDA96:bounded",
+      "step_text_hash": "4f547c3a0f1e7c1d22bfe1433417b185f884cc8d2fae4900374ba7fcec438ddb",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "实／复赋范空间；仅定义域要求有限维"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:eb3fd6e8-4b93-5fbb-88fe-a31f0d5b70de",
+      "verification_level": "written_use_checked",
+      "actual_use": "按有限基写 x=Σu_i e_i，‖Tx‖≤Σ‖Te_i‖·max|u_i|；范数等价给 max|u_i|≤C‖x‖。值域不要求有限维，线性有界即连续。"
+    },
+    {
+      "relation_id": "mg:bbe4d0f8-938d-5280-a368-a554876e8edb",
+      "source_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "target_id": "mg:b9b16c3a-fc25-5552-aca6-0c376275fcd4",
+      "strict_eligible": true,
+      "target_statement_hash": "75310aa2ad8f9a8c8a709dc996a02ee0ae3e30af5d6e65b10131fd479d474e14",
+      "source_version_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93@d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "route_id": "CORE200:K-B9B16C3AFC",
+      "step_id": "CORE200:K-B9B16C3AFC:entrywise",
+      "step_text_hash": "7e44abff7f4756ae6da71bf092d9eca4e73b69279a73bd127f6ac723abf14ae1",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "固定有限尺寸；实／复矩阵"
+      ],
+      "evidence_refs": [
+        "core:analysis"
+      ],
+      "review_id": "CORE200:mg:bbe4d0f8-938d-5280-a368-a554876e8edb",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定尺寸矩阵是有限维线性空间。有限多个坐标逐一趋零等价于最大绝对值趋零；用有限维范数等价在最大元素范数与指定矩阵范数之间双向比较。"
+    },
+    {
+      "relation_id": "mg:ee75205c-0ea0-5ae1-ae30-9a0c53d75806",
+      "source_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf",
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "strict_eligible": true,
+      "target_statement_hash": "864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "source_version_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf@56f98c8be66743eb5d85be1794b71746da2778219cd48dfbc950ee8074416956",
+      "route_id": "CORE200:MT-GENERAL-COMPACT",
+      "step_id": "CORE200:MT-GENERAL-COMPACT:soundness",
+      "step_text_hash": "f25790c30b4ec4827515d47c857e3b99337200ec4d5f556342828101518350f8",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "任意集合大小一阶签名；非空语义；本路线的元理论用ZFC"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:ee75205c-0ea0-5ae1-ae30-9a0c53d75806",
+      "verification_level": "written_use_checked",
+      "actual_use": "假设 Γ 可推出矛盾，则推导树有限，仅使用某个有限 Δ⊆Γ 的开放假设。可靠性给 Δ 在每个 L 结构中蕴涵矛盾，与 Δ 有模型矛盾。任意集合大小语言不改变规则归纳：每棵有限推导只出现有限个符号；量词特征参数条件仍须满足。这一步只得句法一致，模型由后续集合大小 Henkin 构造另给。"
+    },
+    {
+      "relation_id": "mg:46039372-b5ff-5563-a6e2-36ef6d966c96",
+      "source_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "target_id": "mg:3db8662a-4681-5e19-a6f4-f017c39dc0a1",
+      "strict_eligible": true,
+      "target_statement_hash": "45be451a49ecc0028557a4272428d8412f806e0eae46f589d1c0ec9194e8044a",
+      "source_version_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b@90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "route_id": "CORE200:MT-NONSTANDARD",
+      "step_id": "CORE200:MT-NONSTANDARD:complete-theory",
+      "step_text_hash": "2d0892fdfad6b999c79ff3239fca449140a38809d94c749e0e69261a16177c69",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "经典可数一阶语言；算术取标准ℕ的全句子理论"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:46039372-b5ff-5563-a6e2-36ef6d966c96",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 T=Th(ℕ) 为 ℕ 中成立的所有算术句子。经典语义下每个句子 σ 恰有 σ 或 ¬σ 属于 T，因此 Cn(T) 至少推出其中一个；标准 ℕ 满足 T，可靠性保证一致。这里实际用 MT-THEORY 的句法完备与一致性定义。添新常量 c 并要求每个标准数词小于 c，有限部分在 ℕ 中选足够大的 c 即可满足。紧致性给模型，且其中存在超出所有标准数词的元素，所以它不同构于标准 ℕ；句法完备不蕴含范畴性。"
+    },
+    {
+      "relation_id": "mg:4555b66b-7fd4-5b4a-896d-1e7e66c5a0b8",
+      "source_id": "mg:e2c5c22d-da73-5474-bcff-185d99fa8033",
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "strict_eligible": true,
+      "target_statement_hash": "62941787b428184b863949a5d091a401a1ec14e94525736dc3cf2c8f4630dd32",
+      "source_version_id": "mg:e2c5c22d-da73-5474-bcff-185d99fa8033@8ad59e6e929d1aaa298848e8748486672699c70398121fe9df24945d1140a44b",
+      "route_id": "CORE200:MT-SKOLEM-PARADOX",
+      "step_id": "CORE200:MT-SKOLEM-PARADOX:internal-cantor",
+      "step_text_hash": "255e50cb65cc2d4bfb2aa160b87aaa328f9b4ee5abc06411d8dae80b67cb50a0",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "若ZFC一致，经典集合论元理论给可数模型M；不假设M传递"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:4555b66b-7fd4-5b4a-896d-1e7e66c5a0b8",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 M⊨ZFC 中解释 Cantor 定理：取 M 内的 ω^M 及其内部幂集 p，若 M 内有从 ω^M 满射到 p 的函数 f，则在 M 内由分离取对角集 {n∈ω^M:n∉f(n)}，它与每个 f(n) 在该 n 上不同，矛盾。单点嵌入给严格大于内部 ω^M，因此 M 内判定 p 不可数。外部的 M 可数，p 的外部成员至多可数，外部枚举不必是 M 内的函数。不假设 M 传递。"
+    },
+    {
+      "relation_id": "mg:d5603419-6181-54c2-ba8e-d0fc8d5d5d4b",
+      "source_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "target_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "strict_eligible": true,
+      "target_statement_hash": "4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "source_version_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12@a338edf991ae09cda6327a5ef7881b700a94e6e9577cee27297656b234a64a50",
+      "route_id": "CORE200:definition:MT-Q",
+      "step_id": "CORE200:definition:MT-Q:language",
+      "step_text_hash": "edc7245f88ec29f172c15f35ad00fb97e992221307823542ec9e2dfcf8c82354",
+      "locator_kind": "definition_clause",
+      "conditions": [
+        "经典带等号一阶逻辑；语言{0,S,+,×}；以下取全称闭包"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:d5603419-6181-54c2-ba8e-d0fc8d5d5d4b",
+      "verification_level": "definition_checked",
+      "actual_use": "Q 的七个全称闭包在带等号的语言 {0,S,+,×} 中形成，0 是常量，S 一元，+ 和 × 二元。语法先固定；标准 ℕ 是此语言的一个解释，用来核对模型满足公理，不是 Q 的定义本身，也不把归纳模式加入 Q。"
+    },
+    {
+      "relation_id": "mg:fba29f7a-5638-5029-bb7d-6e503cdd9020",
+      "source_id": "mg:313add2d-d505-5fb0-97f3-3bdc39904b69",
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "strict_eligible": true,
+      "target_statement_hash": "0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "source_version_id": "mg:313add2d-d505-5fb0-97f3-3bdc39904b69@b3eebd6a015b5cb7ce870169f3c8edd16ce46a901d6e1e6d4412ff54ba590862",
+      "route_id": "CORE200:definition:MT-CODE",
+      "step_id": "CORE200:definition:MT-CODE:prefix",
+      "step_text_hash": "869cd121fe5380f43326da79485d2382673c2d13d1778a8bd20cca9f730f1f4c",
+      "locator_kind": "definition_clause",
+      "conditions": [
+        "采用有效符号表和固定无歧义前缀语法；在证明内保留规则、指针及公理证书"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:fba29f7a-5638-5029-bb7d-6e503cdd9020",
+      "verification_level": "definition_checked",
+      "actual_use": "先固定可有效译码的符号及其元数。读前缀项时，变量、常量关闭一个待解析位置；遇 n 元函数符号关闭一个位置并添 n 个依次解析的位置。待解析位置在输入未结束前不得用完，读完须恰好为零。递归项规则用结构归纳保证合法项被接受；反之，按每个元数分出相邻子串并递归重建，保证只接受合法项。素数幂编码把符号串编码为数，不能单凭其指数形状断定是合法项。"
+    },
+    {
+      "relation_id": "mg:ae3dc8c4-2c3d-5582-b4cf-52965ea117ea",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "strict_eligible": true,
+      "target_statement_hash": "5f1bbf88af1ab4b231c589684036a710e528955514c3a269c8af9f141a7f6e1d",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "route_id": "CORE200:MT-CON-FORMULA",
+      "step_id": "CORE200:MT-CON-FORMULA:false-sentence",
+      "step_text_hash": "e75333c45b04744e918b7c9856fe61f26190851c8bbcb196d4c57298a816e0b7",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "T 扩展 Robinson 算术 Q；经典推导；标准证明谓词忠实编码该呈现"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:ae3dc8c4-2c3d-5582-b4cf-52965ea117ea",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 T 含 Q，Q 的 ∀x(Sx≠0) 取 x=0，再以等号对称得 T⊢¬(0=S0)。若 T 有对 0=S0 的推导，便与此否定合得矛盾。若 T 导出矛盾，经典爆炸规则可推出 0=S0。对忠实编码该推导关系的标准 Pr_T，标准 ℕ 满足 ¬Pr_T(⌜0=S0⌝) 恰当且仅当外部没有相应的有限 T 推导。书写该算术句本身只需固定语言和编码；Q 参与的是以上等价的选定证明。"
+    },
+    {
+      "relation_id": "mg:2a57e69b-ac15-577e-ae15-7d1cc1c3acc0",
+      "source_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "strict_eligible": true,
+      "target_statement_hash": "78fe65f0b4cc0a4887ea7b2882781309cfb8db75e7f69bf2a62a5a238a4df090",
+      "source_version_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2@2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "route_id": "CORE200:MT-ROSSER",
+      "step_id": "CORE200:MT-ROSSER:fixed-point",
+      "step_text_hash": "211af70ff73e79bda3893bdad3c3f83cac5a9b53d32fbd839f9771f4c2f28c48",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "T为c.e.呈现、一致、经典且包含Q；证明检验有逐数词表示"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:2a57e69b-ac15-577e-ae15-7d1cc1c3acc0",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 ψ(v) 为 ∀p(Prf_T(p,v)→∃q≤p Prf_T(q,Neg(v))) 的算术表达；Neg 是固定取否定代码的操作，其使用按已选算术化展开。ψ 仅有指定的一个自由变量。对角引理产生闭句 R，Q⊢R↔ψ(⌜R⌝)，因 T⊇Q 同一双条件也在 T 可证。其余两个有限界反证分支沿用原文；本边只绑定构造固定点的步骤，未声称重证证明谓词的可表示性。"
+    },
+    {
+      "relation_id": "mg:6a94af06-bc47-5765-a42e-5356a4a35c8a",
+      "source_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "strict_eligible": true,
+      "target_statement_hash": "e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "source_version_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90@4c375be6b017a72267f45064404c3cff820cfc8c15695d06e3753bea5ce81694",
+      "route_id": "CORE200:MT-BOUNDED-RUN",
+      "step_id": "CORE200:MT-BOUNDED-RUN:simulate",
+      "step_text_hash": "590178be676e3d9a68e37e151c1de8036c304dd62ef520eaac4cfadabb3ff586",
+      "locator_kind": "proof_step",
+      "conditions": [
+        "固定通用机及自然数配置编码；标准ℕ与有限公理Q"
+      ],
+      "evidence_refs": [
+        "core:logic"
+      ],
+      "review_id": "CORE200:mg:6a94af06-bc47-5765-a42e-5356a4a35c8a",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 MT-UNIVERSAL 的 U 及程序输入编码，取 c₀(e,x) 为初配置。把停机状态设为吸收态，令 c_{t+1}=step(c_t)。固定机器的有限转移和配置读写可用自然数有限串编码的原始递归操作表达；原始递归迭代给 c_t，检查是否为停机态即 H(e,x,t)，含义是至迟 t 步停机。这里用 U 的通用性识别 U(e,x)↓ 与 φ_e(x)↓。Q 逐数词证明正实例以及非停机方向使用标准模型可靠性，另沿原文。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

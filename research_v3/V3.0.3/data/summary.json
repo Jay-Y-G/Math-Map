@@ -1,0 +1,83 @@
+{
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "files": {
+    "all.html": {
+      "bytes": 1405865,
+      "sha256": "6c554eac9e51b7628bc73bb70ee1a72e69294fa36e940dd7910214898fb0405a"
+    },
+    "fourier_pde.html": {
+      "bytes": 1405866,
+      "sha256": "e7d3c01ee78417771de45882ea72c31aa521c4afc6b677ce7a183eb38052e47d"
+    },
+    "linear.html": {
+      "bytes": 1405861,
+      "sha256": "bc9cb73bcd805ef61b09fdae3b2acdf9a705b6abb1b23d188183e6075b655ad9"
+    },
+    "logic_set.html": {
+      "bytes": 1405864,
+      "sha256": "13b3c6ba806356520fc01380eb2ac0f7b53bdad389a3b6f357876c9031187a5f"
+    },
+    "payload.json": {
+      "bytes": 1743685,
+      "sha256": "e9e154c09d273c11f7817ed55b0fb79ca0185e7047c321bcd4a619dfe153be3d"
+    },
+    "smoothness.html": {
+      "bytes": 1405865,
+      "sha256": "6c554eac9e51b7628bc73bb70ee1a72e69294fa36e940dd7910214898fb0405a"
+    }
+  },
+  "included_node_records": 308,
+  "included_relation_records": 409,
+  "parent_checkpoint_sha256": "476d960e4038d5c2a6a0808f810bb5bfe8ea1397dfb413049c480a39d0ffb08c",
+  "statistics": {
+    "fourier_pde": {
+      "entities": 10,
+      "excluded_nodes": 2567,
+      "incident": 106,
+      "internal": 15,
+      "internal_located": 11,
+      "internal_nonstrict": 4,
+      "internal_strict": 11,
+      "outside_endpoints": 75,
+      "outside_relation_count": 6070,
+      "selected": 17
+    },
+    "linear": {
+      "entities": 8,
+      "excluded_nodes": 2569,
+      "incident": 168,
+      "internal": 19,
+      "internal_located": 0,
+      "internal_nonstrict": 11,
+      "internal_strict": 8,
+      "outside_endpoints": 98,
+      "outside_relation_count": 6008,
+      "selected": 15
+    },
+    "logic_set": {
+      "entities": 7,
+      "excluded_nodes": 2572,
+      "incident": 84,
+      "internal": 9,
+      "internal_located": 2,
+      "internal_nonstrict": 4,
+      "internal_strict": 5,
+      "outside_endpoints": 58,
+      "outside_relation_count": 6092,
+      "selected": 12
+    },
+    "smoothness": {
+      "entities": 4,
+      "excluded_nodes": 2571,
+      "incident": 58,
+      "internal": 5,
+      "internal_located": 0,
+      "internal_nonstrict": 4,
+      "internal_strict": 1,
+      "outside_endpoints": 41,
+      "outside_relation_count": 6118,
+      "selected": 13
+    }
+  },
+  "unique_selected_nodes": 56
+}

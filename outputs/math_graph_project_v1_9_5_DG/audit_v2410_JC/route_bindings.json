@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "1c7056655d5965a0e8abb4a7a25332156710fcf1adb97a0f534467562eead991",
+  "routes": {
+    "audit_v2410_JC:K-45B07D5775": {
+      "target_id": "mg:45b07d57-7586-593e-a384-4b5b4263e886",
+      "content_hash": "a9f7ac30dd8631bf47e999d4d0a3a0b19db389ca9096a7dd55f8b31a5582111f",
+      "steps": {
+        "audit_v2410_JC:K-45B07D5775:mg:e2cd3096-dac6-596d-9ee2-33d9c326c2c0": {
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "text": "[primary] 零空间取空直和。非零时由既有最小多项式整除性质 K-893E331BC7，m_T 整除已经在 F 分裂的 χ_T，故 m_T=∏_λ(t−λ)^{a_λ}。调用主分解 K-36F010A8BA，V 是各 T 不变的 G_λ=ker(T−λI)^{a_λ} 的直和，N=T−λI 在相应 G_λ 上幂零。",
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:e2cd3096-dac6-596d-9ee2-33d9c326c2c0",
+      "source_id": "mg:36f010a8-ba28-5224-9564-1a852db26942",
+      "target_id": "mg:45b07d57-7586-593e-a384-4b5b4263e886",
+      "strict_eligible": true,
+      "source_version_id": "mg:36f010a8-ba28-5224-9564-1a852db26942@1ad5a8a14b4e0e2e76acbf0b5a169efa54637c802b30e9308f0377488b8aad8c",
+      "target_statement_hash": "4eae27a2ad43e947d0d323ac1c73ae20f14aeac13820746c1b22ddca3a5279ab",
+      "conditions": [
+        "T 为有限维 F-线性自同态，χ_T 在 F 上完全分裂。"
+      ],
+      "route_id": "audit_v2410_JC:K-45B07D5775",
+      "step_id": "audit_v2410_JC:K-45B07D5775:mg:e2cd3096-dac6-596d-9ee2-33d9c326c2c0",
+      "step_text_hash": "459f49c53c53db13116fed881e473fbe9a7876dd1ea4955f7a19b2f27e2f8de0",
+      "locator_kind": "proof_step",
+      "review_id": "audit_v2410_JC:relation:mg:e2cd3096-dac6-596d-9ee2-33d9c326c2c0",
+      "evidence_refs": [
+        "gov2410:miller:jordan"
+      ],
+      "verification_level": "written_use_checked",
+      "actual_use": "在已分裂的最小多项式上调用主分解，将 T 分到幂零部分，之后才构造链基。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

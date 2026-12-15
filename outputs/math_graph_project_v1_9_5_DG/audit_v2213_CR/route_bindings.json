@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "211847b60d8e1b054e71629657027dd3aea0b413eefc0d1b6bf5ac3bea5e163d",
+  "routes": {
+    "CR2213:DG-CONSTANT-RANK": {
+      "target_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "content_hash": "a820c76f1b247617819e4b35c803efb45dfa9cee80ae2f990f8eb5c67a230491",
+      "steps": {
+        "CR2213:DG-CONSTANT-RANK:coordinates": {
+          "text": "[coordinates] 取以 p、F(p) 为原点的坐标。DG-DIFFERENTIAL 说明坐标雅可比表示切映射，故坐标函数 f 的导数在原点附近恒为秩 r。若 r>0，可重排源、靶坐标，使前 r 个输出关于前 r 个输入的 r 阶子块在 0 处可逆。记源坐标为 (x,y)∈ℝʳ×ℝᵐ⁻ʳ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CR2213:DG-CONSTANT-RANK:inverse": {
+          "text": "[inverse] 在源坐标域定义 H(x,y)=(f₁(x,y),…,fᵣ(x,y),y)。DH(0) 为块上三角，对角块是选中的可逆子块和单位阵。由 DG-LOCALINVERSE，H 是原点开邻域间的光滑微分同胚。以 (u,v)=H(x,y) 为新源坐标并缩小到 U×V，令 U、V 是含原点的凸开球，f∘H⁻¹=(u,g(u,v))。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 151
+        },
+        "CR2213:DG-CONSTANT-RANK:block": {
+          "text": "[block] DG-CHAIN 与 H 的光滑局部逆保证 d(f∘H⁻¹) 与 df 有相同秩，因为右乘的 dH⁻¹ 是同构。其矩阵为 [I 0; Dᵤg Dᵥg]。首 r 列线性独立并张成列空间，每个后列顶端为零，只能是零线性组合。因此 Dᵥg=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 324
+        },
+        "CR2213:DG-CONSTANT-RANK:constant": {
+          "text": "[constant] 对固定 u，在 V 中沿 0 到 v 的线段，把 g 各分量与该线段复合。链式法则给每个一元导数为零，由 Lagrange 中值定理，各分量端点值相同，故 g(u,v)=g(u,0)。若 r=0，df=0，直接在缩小的凸坐标邻域中沿线段使用同一论证，得到 f 常为 0。若源横向或靶横向维数为零，相应块和恒定化步骤为空。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 453
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:f926a250-c9cf-522d-9a13-4e4fa206f918",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "strict_eligible": true,
+      "target_statement_hash": "8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "route_id": "CR2213:DG-CONSTANT-RANK",
+      "step_id": "CR2213:DG-CONSTANT-RANK:coordinates",
+      "step_text_hash": "948922e3702ec8b5f618cb1bf1670f677957780b8aadc7b7c8c92df9c491b856",
+      "conditions": [
+        "F 是有限维实、无边界光滑流形之间的 C∞ 映射。",
+        "在 p 的一个开邻域上 rank dF 恒为 r。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cr2213:lee-rank"
+      ],
+      "review_id": "CR2213:relation:mg:f926a250-c9cf-522d-9a13-4e4fa206f918",
+      "verification_level": "written_use_checked",
+      "actual_use": "坐标雅可比表示 dF，使内在秩假设成为坐标矩阵在同一邻域中的秩条件。"
+    },
+    {
+      "relation_id": "mg:0d3a382a-88f3-5a43-b1be-2dca15208c42",
+      "source_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "target_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "strict_eligible": true,
+      "target_statement_hash": "8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "source_version_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6@d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "route_id": "CR2213:DG-CONSTANT-RANK",
+      "step_id": "CR2213:DG-CONSTANT-RANK:inverse",
+      "step_text_hash": "6230f81c394acb95fab2c009d2e898adc5c0e3d8e55a738bc6ca5f2226da9214",
+      "conditions": [
+        "F 是有限维实、无边界光滑流形之间的 C∞ 映射。",
+        "在 p 的一个开邻域上 rank dF 恒为 r。",
+        "此调用的 H 是等维无边界流形之间的光滑映射，DH(0) 可逆。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cr2213:lee-rank"
+      ],
+      "review_id": "CR2213:relation:mg:0d3a382a-88f3-5a43-b1be-2dca15208c42",
+      "verification_level": "written_use_checked",
+      "actual_use": "方形源坐标变换 H 的微分由可逆主子块与单位阵构成；由已有局部逆定理取得光滑局部逆。"
+    },
+    {
+      "relation_id": "mg:96a0a189-efe7-5d12-b9ea-8df2642fe555",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "strict_eligible": true,
+      "target_statement_hash": "8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "route_id": "CR2213:DG-CONSTANT-RANK",
+      "step_id": "CR2213:DG-CONSTANT-RANK:block",
+      "step_text_hash": "c0abea4fdd70cb9e93d478e166964abd106ab02dc9920ce9f9aed879b25cec0f",
+      "conditions": [
+        "F 是有限维实、无边界光滑流形之间的 C∞ 映射。",
+        "在 p 的一个开邻域上 rank dF 恒为 r。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cr2213:lee-rank"
+      ],
+      "review_id": "CR2213:relation:mg:96a0a189-efe7-5d12-b9ea-8df2642fe555",
+      "verification_level": "written_use_checked",
+      "actual_use": "按链法则将重新参数后的切映射写成 df 与 dH⁻¹ 的复合；右因子 dH⁻¹ 是同构，故保持秩。"
+    },
+    {
+      "relation_id": "mg:e9df30bb-5428-50a5-994a-ea9707218d57",
+      "source_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "target_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "strict_eligible": true,
+      "target_statement_hash": "8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "source_version_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b@48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "route_id": "CR2213:DG-CONSTANT-RANK",
+      "step_id": "CR2213:DG-CONSTANT-RANK:constant",
+      "step_text_hash": "867d0abde19120529a188a75b42e6a84ea7194d7e21a556ab8a3b3f3c55418ad",
+      "conditions": [
+        "F 是有限维实、无边界光滑流形之间的 C∞ 映射。",
+        "在 p 的一个开邻域上 rank dF 恒为 r。",
+        "线段两端及其间均在坐标定义域，复合分量在闭区间连续、内部可导。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cr2213:lee-rank"
+      ],
+      "review_id": "CR2213:relation:mg:e9df30bb-5428-50a5-994a-ea9707218d57",
+      "verification_level": "written_use_checked",
+      "actual_use": "在凸开球的闭线段上逐分量调用一元中值定理，将横向导数为零变成端点相等。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

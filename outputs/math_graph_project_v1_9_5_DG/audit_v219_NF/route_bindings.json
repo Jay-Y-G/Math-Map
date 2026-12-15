@@ -1,0 +1,796 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "6eccd040dcf3476c534250f2f36081d500a5130a92564037aba5cf9a3ff2289e",
+  "routes": {
+    "NF219:K-CCCDD8E922": {
+      "target_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "content_hash": "e55316fcd75376f634a47b15a72bc446b7d6cd15dc298a116ec0f67563f11768",
+      "steps": {
+        "NF219:K-CCCDD8E922:surject": {
+          "text": "[surject] 令 I+J=R，取 u∈I、v∈J 使 u+v=1。对任意代表 a,b，va+ub 在模 I 下等于 a，在模 J 下等于 b。因此自然的含幺环同态 R→R/I×R/J 满射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:K-CCCDD8E922:kernel": {
+          "text": "[kernel] 核恰为同时模 I,J 为零的元素，即 I∩J。显然 IJ⊂I∩J；若 x∈I∩J，则 x=xu+xv，而 x∈J、u∈I 且 x∈I、v∈J，故 x∈IJ；由此自然诱导商环同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 100
+        },
+        "NF219:K-CCCDD8E922:finite": {
+          "text": "[finite] 若 I₁,…,Iₖ 两两互素，则对 i<k 取 uᵢ∈Iᵢ 且 uᵢ≡1 mod Iₖ；其积属于 ∏_{i<k}Iᵢ 且仍模 Iₖ 为 1，故该积理想与 Iₖ 互素。两理想情形与归纳给出 I₁∩⋯∩Iₖ=I₁⋯Iₖ，以及 R/(I₁⋯Iₖ)≅∏R/Iᵢ，仍为自然映射。这里只用环、理想和商映射的基本性质。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 200
+        }
+      }
+    },
+    "NF219:NF-CG-STEP": {
+      "target_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "content_hash": "79e6c353d02cc2747591cef13ff75d49eb1ef55352cf82c4224249d70021b471",
+      "steps": {
+        "NF219:NF-CG-STEP:scope": {
+          "text": "[scope] 使用就近舍入相对模型处理已存储输入；精确零可取 δ=0。渐进下溢的绝对误差应另计；上溢、其他舍入模式、输入扰动不在本界内。真正 FMA 只最终舍入一次，本路线使用分开的运算。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-CG-STEP:dots": {
+          "text": "[dots] 对每行使用先乘后按序求和，从第一个乘积开始的 NUM-DOT，得 |w|≤γₙ|A||p̂|；对 N=r̂ᵀr̂ 与 N⁺=r̂₊ᵀr̂₊，各计算值满足 |ε|≤γₙN 或 γₙN⁺。D=p̂ᵀA p̂ 的分母计算误差满足 |D̂−D|≤γₙ|p̂|ᵀ|q̂|+|p̂|ᵀ|w|，先比较已算点积与 p̂ᵀq̂，再代入 q̂=A p̂+w。消去时不可改称小相对误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 97
+        },
+        "NF219:NF-CG-STEP:quotients": {
+          "text": "[quotients] 写 â=a+εₐ,d̂=d+ε_d、t=a/d，fl(â/d̂)=(â/d̂)(1+δ)。相减得 (εₐ−tε_d)/d̂+δâ/d̂，绝对值由三项控制。分别用 (N,D) 与 (N⁺,N) 代入 α、β；参考值均取自当前存储向量，并未把它们当精确 CG 轨迹。可用 d̂−误差界认证真分母为正；若实际分母不正或发生越界，本步界不能作为继续运行的许可。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 288
+        },
+        "NF219:NF-CG-STEP:updates": {
+          "text": "[updates] 用 NI-ROUND-GAP 的逐分量两操作界登记 ξ=fl(x̂+fl(α̂p̂))−(x̂+α̂p̂)、ζ=fl(r̂−fl(α̂q̂))−(r̂−α̂q̂)。同样将 p̂₊=fl(r̂₊+fl(β̂p̂)) 展开，每分量中 r̂₊ 的系数误差至多 u、β̂p̂ 的至多 γ₂。方向误差因此至多 γ₂(|r̂₊|+|β̂||p̂|)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 482
+        }
+      }
+    },
+    "NF219:NF-GAP": {
+      "target_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "content_hash": "0e5f9c03d24eecf82e5b52c99dcaf6739656286d58e44380d418ffa74392a9e0",
+      "steps": {
+        "NF219:NF-GAP:sum": {
+          "text": "[sum] 令 g₀ 的分量上界为 G₀。由 r*=b−Ax̂、g=r*−r̂ 及实际更新相减，gₖ₊₁=gₖ+α̂ₖwₖ−Aξₖ−ζₖ；q̂ 的正号来自减去递推残差，x̂ 与 r̂ 更新误差均取负号。叠加绝对值，Gⱼ=G₀+∑_{k<j}(|α̂ₖ||wₖ|+|A||ξₖ|+|ζₖ|) 逐分量支配 |gⱼ|；各项可使用已证明的局部上界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-GAP:total": {
+          "text": "[total] 令 q̃=fl(Ax̂)、s=b−q̃，则 |q̃−Ax̂|≤γₙ|A||x̂|，|fl(s)−s|≤u|s|≤u(|b|+|q̃|)；NI-STOPPING 给出只依赖 |A||x̂| 的保守包络；若保存了 q̃，可从同一分解得更紧的 E=γₙ|A||x̂|+u(|b|+|q̃|)。三角不等式给 |r̃−r̂|≤E+G，亦有 |g|≤min(G,|r̃−r̂|+E)。精确正交、共轭所用的精确步长与更新恒等式已被扰动；不能由这个上界断言所有轨迹的正交性、n 步终止或收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 172
+        }
+      }
+    },
+    "NF219:NF-SPD-ROUND": {
+      "target_id": "mg:3d5b4fe5-7e27-590e-82ca-7dd074b0813d",
+      "content_hash": "00d270f65212fa8e8872cb517122a3b8ee27b47bbe247e601f89b228c6ca4f65",
+      "steps": {
+        "NF219:NF-SPD-ROUND:round": {
+          "text": "[round] 两个特征向量为 (1,1)、(1,−1)，特征值为 1±2499/2500。0.9996 落在相邻格点 0.999 和 1.00 之间，距后者 0.0004、距前者 0.0006，故存储交叉项为 1.00，非中点。存储矩阵的第二个 Cholesky 主元为 1−1²=0；逆不存在，2-范数条件数取无穷；CG 正分母无保证，核方向误差即使非零也可能对应零残差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-SPD-ROUND:underflow": {
+          "text": "[underflow] 另取已存储 0.01 与 0.0049；积为 0.000049，小于半个最小次正规步长，因而舍入至 0。相对误差 1 超过 u=0.005。这不同于正常输入存储阶段的信息损失。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 190
+        }
+      }
+    },
+    "NF219:NF-PREC-POS": {
+      "target_id": "mg:3bca9646-1d7f-5eba-abb8-12b2310db09b",
+      "content_hash": "1b2bcf4b18ab3d38cbbffed4251a2e80afe3cce662a86ef18a87ff73231d30df",
+      "steps": {
+        "NF219:NF-PREC-POS:identity": {
+          "text": "[identity] 由 NI-PREC-ERROR，令 z=M⁻¹r，则 ẑ−z=−M⁻¹ρ，||ẑ−z||_M=||ρ||_{M⁻¹}。故 rᵀẑ=||r||²_{M⁻¹}−⟨r,ρ⟩_{M⁻¹}，按该内积的 Cauchy–Schwarz 得下界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-PREC-POS:certify": {
+          "text": "[certify] 已证 mI≼M≼LI 时，||ρ||₂/√m < ||r||₂/√L 是充分条件；若下界大于由 NUM-DOT 得到的 γₙ∑|rᵢẑᵢ|，已算内积也为正。使用实测内层残差时另加它的舍入包络。无此条件时即便 M=I，取 ẑ=−r 也会给负分子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 131
+        },
+        "NF219:NF-PREC-POS:scope": {
+          "text": "[scope] NI-PCG-TRANSFORM/NI-PCG 中的等价变换只适用于固定线性 SPD 逆作用的精确应用；固定矩阵的近似求解仍可能随迭代变化或非线性。当前正性判据不提供共轭性、n 步终止或 flexible Krylov 收敛保证。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 267
+        }
+      }
+    },
+    "NF219:NF-CERT": {
+      "target_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810",
+      "content_hash": "aad3601b277d637ab382259ccba7bc1de947b5ca3dae7fa02e2c8c061aca2bff",
+      "steps": {
+        "NF219:NF-CERT:residual": {
+          "text": "[residual] 采用 NF-GAP 在 NI-STOPPING 基础上证明的包络 E=γₙ|A||x̂|+u(|b|+|q̃|)，其中 q̃=fl(Ax̂)。于是 ||r*||₂≤B=|| |r̃|+E ||₂。实际认证使用精确数或向外舍入上界。绝对/相对残差证书分别用 B 和 B/||b||₂（分母非零且用保守下界）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-CERT:spectrum": {
+          "text": "[spectrum] 对称 A 满足 mI≼A≼LI 的一组可直接验证的界：m=min_i(aᵢᵢ−∑_{j≠i}|aᵢⱼ|)，L=max_i(aᵢᵢ+∑_{j≠i}|aᵢⱼ|)。由 2|xᵢxⱼ|≤xᵢ²+xⱼ² 得之，m 可能不正，此方法可能无法认证。若 m>0，NI-RESIDUAL 的 e=−A⁻¹r* 与谱界给 ||e||₂≤B/m、||e||_A≤B/√m。用 ||b||₂≤L||x*||₂ 得相对前向界 (L/m)B/||b||₂。近似特征值不能直接当作已证下界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 166
+        },
+        "NF219:NF-CERT:backward": {
+          "text": "[backward] NUM-ETA 的联合范数型后向误差以 ||A||₂||x̂||₂+||b||₂ 为分母，若可验证正下界 d 可报 η≤B/d；若仅允许扰动右端，则可用 B/||b||₂（b≠0）。小后向不保证小前向，无正谱下界时此路线不颁发前向证书。所有证书针对存储问题；原始系统要另加 b₀−b+(A−A₀)x̂ 的缺陷及原始矩阵的正谱界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 409
+        }
+      }
+    },
+    "NF219:NF-FEM-RATES": {
+      "target_id": "mg:b0d91024-2aea-5ba5-9f88-c0358c58cce2",
+      "content_hash": "9fd5b201a2edc0bf96d6b9f1e4f0ec75763f2e8abfb8588ec624cc4eea026250",
+      "steps": {
+        "NF219:NF-FEM-RATES:galerkin": {
+          "text": "[galerkin] 在 H₀¹ 取能量内积 ∫v'w'：u−uₕ 与 Vₕ 正交；PT-CEA 的结论在同一能量范数下取常数 1，也可由正交勾股直接看到。u∈H¹ 在一维有绝对连续代表（弱导数的积分原函数与 u 差常数）。每个单元 K 上 ∫_K (u−Iₕu)'=0，而测试函数导数为常数，故 Iₕu 满足同一 Galerkin 方程；正定性给 uₕ=Iₕu。若 f∈L²，弱方程给 u''=−f（分布意义），所以 u∈H²。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-FEM-RATES:interpolation": {
+          "text": "[interpolation] 对 g=u'，单元插值导数是 g 的平均。由 g 的绝对连续代表与 Cauchy–Schwarz，|g(t)−g(s)|≤√h||g'||_{L²(K)}；取平均、积分得 ||(u−Iₕu)'||_{L²(K)}≤h||u''||_{L²(K)}。累加平方得能量界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 217
+        },
+        "NF219:NF-FEM-RATES:l2": {
+          "text": "[l2] 误差 e=u−Iₕu 在每个单元左端为零，故 |e(t)|≤√h||e'||_{L²(K)}。积分、加和给 ||e||₂≤h||e'||₂，再代入上一步得到 h² 阶。不用对偶正则性；此证明用一维常系数情形的插值恒等式，不直接推广到多维或变系数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 368
+        }
+      }
+    },
+    "NF219:NF-FEM-EXACT": {
+      "target_id": "mg:0fae9008-158b-593f-be65-e308407a277d",
+      "content_hash": "9b09888f5fd9f899772cf7cfa084e422368b0e5d979bf4c2ef1acad5831ef0d5",
+      "steps": {
+        "NF219:NF-FEM-EXACT:assembly": {
+          "text": "[assembly] 帽函数导数为 ±1/h，故刚度对角 2/h、近邻 −1/h，其余零；载荷等于每个帽函数面积 h。令 vᵢ=u(ih) 可直接检查 (2vᵢ−vᵢ₋₁−vᵢ₊₁)/h=h（端点零），亦由前一定理知 uₕ=Iₕu。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-FEM-EXACT:integrals": {
+          "text": "[integrals] 以单元局部坐标 t 从 0 到 h，二次多项式 u 的二阶导数为 −1 且插值差在两端零，所以 e=t(h−t)/2，e'=(h−2t)/2。直接多项式积分得 h³/12 和 h⁵/120；N=1/h 个单元相加得声称的平方范数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 118
+        }
+      }
+    },
+    "NF219:NF-FEM-SOLVE": {
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "content_hash": "1d2c876e2ea99aaa8737ed43dc4385d0c3d65f4b68cf8eec1a1d11f0316f376d",
+      "steps": {
+        "NF219:NF-FEM-SOLVE:split": {
+          "text": "[split] 由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-FEM-SOLVE:assembly": {
+          "text": "[assembly] 存储装配 A_s,b_s 与精确 Aₕ,bₕ 不同时，rₕ=(bₕ−b_s)+r_s+(A_s−Aₕ)x。按 NF-CERT 的重算界给 ||r_s||≤B_s；故在已证 mₕ≤λ_min(Aₕ) 且 mₕ>0 时，代数能量误差≤(B_s+||bₕ−b_s||+||A_s−Aₕ||||x||)/√mₕ，再与离散估计平方相加。不能只把存储残差或装配误差捏合进连续 PDE 项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 174
+        },
+        "NF219:NF-FEM-SOLVE:lower": {
+          "text": "[lower] 对本例 n=N−1 个内点，补齐 x₀=x_N=0，组装恒等式 xᵀAₕx=N∑(xⱼ−xⱼ₋₁)²。由逐项 Cauchy–Schwarz，||x||²≤nN∑(Δx)²，故 1/n 是可验证下界（n≥1）；不依赖浮点特征值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 375
+        }
+      }
+    },
+    "NF219:NF-DECIMAL-CG": {
+      "target_id": "mg:7e7a5f40-e8a1-59c2-88cf-09e2b1c66959",
+      "content_hash": "786e9e8893df473087b6c45d6a1cb07cd2e7d0db1f5b220dcd4f5c69632e8eba",
+      "steps": {
+        "NF219:NF-DECIMAL-CG:simulate": {
+          "text": "[simulate] 用精确有理数保存所有状态；三位十进制每次加减乘除独立舍入。完整日志列出每个乘积、累加、分子、分母和向量更新，同时用未舍入的 A,x 给真实残差，用指定舍入顺序重算。用单步界和间隙递推独立核对误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "NF219:NF-DECIMAL-CG:compare": {
+          "text": "[compare] 测试得 r̂₀ᵀr̂₁=−1/100、p̂₀ᵀA p̂₁=−3/100；第二步的真实、递推、重算残差分别为 (3/500,1/500)、(3/1000,−1/1000)、(3/500,0)。同样输入下精确有理 CG 两步归零，故精确性质不能原样用于有限精度轨迹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 111
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:f05aca9a-9487-5943-b247-3f27642fb8f7",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "strict_eligible": true,
+      "target_statement_hash": "acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "route_id": "NF219:NF-CG-STEP",
+      "step_id": "NF219:NF-CG-STEP:scope",
+      "step_text_hash": "f1d245b5d74b7418c03a94b927ddf789198a4fa012345504fa041652c2bb1fb2",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "初始残差和步内向量存储；分母及除法结果须满足所述条件；零残差的停止另认证。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "num:model"
+      ],
+      "review_id": "NF219:relation:NUM-ROUND->NF-CG-STEP",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用就近舍入相对模型处理已存储输入；精确零可取 δ=0。渐进下溢的绝对误差应另计；上溢、其他舍入模式、输入扰动不在本界内。真正 FMA 只最终舍入一次，本路线使用分开的运算。"
+    },
+    {
+      "relation_id": "mg:2c7ccc10-af3d-589f-8c8a-383978683028",
+      "source_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "target_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "strict_eligible": true,
+      "target_statement_hash": "acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "source_version_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10@fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "route_id": "NF219:NF-CG-STEP",
+      "step_id": "NF219:NF-CG-STEP:dots",
+      "step_text_hash": "1cac6acbba0ab972d970f0542868924c00356c053dc4164e99c123ceabc8ebaa",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "初始残差和步内向量存储；分母及除法结果须满足所述条件；零残差的停止另认证。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "num:round"
+      ],
+      "review_id": "NF219:relation:NUM-DOT->NF-CG-STEP",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每行使用先乘后按序求和，从第一个乘积开始的 NUM-DOT，得 |w|≤γₙ|A||p̂|；对 N=r̂ᵀr̂ 与 N⁺=r̂₊ᵀr̂₊，各计算值满足 |ε|≤γₙN 或 γₙN⁺。D=p̂ᵀA p̂ 的分母计算误差满足 |D̂−D|≤γₙ|p̂|ᵀ|q̂|+|p̂|ᵀ|w|，先比较已算点积与 p̂ᵀq̂，再代入 q̂=A p̂+w。消去时不可改称小相对误差。"
+    },
+    {
+      "relation_id": "mg:1ef18042-ff91-5159-829a-09001b68e452",
+      "source_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "target_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "strict_eligible": true,
+      "target_statement_hash": "acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "source_version_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3@6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "route_id": "NF219:NF-CG-STEP",
+      "step_id": "NF219:NF-CG-STEP:updates",
+      "step_text_hash": "b746c562e3470e2aad907bb0db5f9b064df3b0c2301bc939cf47d49dca1c8581",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "初始残差和步内向量存储；分母及除法结果须满足所述条件；零残差的停止另认证。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "ni:round"
+      ],
+      "review_id": "NF219:relation:NI-ROUND-GAP->NF-CG-STEP",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 NI-ROUND-GAP 的逐分量两操作界登记 ξ=fl(x̂+fl(α̂p̂))−(x̂+α̂p̂)、ζ=fl(r̂−fl(α̂q̂))−(r̂−α̂q̂)。同样将 p̂₊=fl(r̂₊+fl(β̂p̂)) 展开，每分量中 r̂₊ 的系数误差至多 u、β̂p̂ 的至多 γ₂。方向误差因此至多 γ₂(|r̂₊|+|β̂||p̂|)。"
+    },
+    {
+      "relation_id": "mg:5524f04c-b926-5bd7-afaf-9897b567bd23",
+      "source_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95",
+      "target_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "strict_eligible": true,
+      "target_statement_hash": "acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "source_version_id": "mg:b705220c-0e92-52c0-8338-cfe3fc142a95@dda60edeebc7afb350091cfd8ae2142da7748096cb4cc79c4d4dd3949167331c",
+      "route_id": "NF219:NF-CG-STEP",
+      "step_id": "NF219:NF-CG-STEP:updates",
+      "step_text_hash": "b746c562e3470e2aad907bb0db5f9b064df3b0c2301bc939cf47d49dca1c8581",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "初始残差和步内向量存储；分母及除法结果须满足所述条件；零残差的停止另认证。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "num:round"
+      ],
+      "review_id": "NF219:relation:NUM-GAMMA->NF-CG-STEP",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 NI-ROUND-GAP 的逐分量两操作界登记 ξ=fl(x̂+fl(α̂p̂))−(x̂+α̂p̂)、ζ=fl(r̂−fl(α̂q̂))−(r̂−α̂q̂)。同样将 p̂₊=fl(r̂₊+fl(β̂p̂)) 展开，每分量中 r̂₊ 的系数误差至多 u、β̂p̂ 的至多 γ₂。方向误差因此至多 γ₂(|r̂₊|+|β̂||p̂|)。"
+    },
+    {
+      "relation_id": "mg:98744c4f-71b6-50a9-9809-55e7209811ff",
+      "source_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3",
+      "target_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "strict_eligible": true,
+      "target_statement_hash": "f38a82232ddacb41184615a29174ca616a31f8f9d7e8502858f3aa5d77721618",
+      "source_version_id": "mg:bd055eea-0fd0-5376-bfe5-1a81fe437fe3@6b31da7831b9f2e2d4c2253690e081e5a3e289fa98c580d7fb1f7f98a8507724",
+      "route_id": "NF219:NF-GAP",
+      "step_id": "NF219:NF-GAP:sum",
+      "step_text_hash": "9daadeb3149ea850eb6888ddf83bdc584af9ac7091d55b2ad749b36a2de3efd1",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "已知初始间隙上界；重算残差有分量误差包络 E。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:greenbaum",
+        "ni:round"
+      ],
+      "review_id": "NF219:relation:NI-ROUND-GAP->NF-GAP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 g₀ 的分量上界为 G₀。由 r*=b−Ax̂、g=r*−r̂ 及实际更新相减，gₖ₊₁=gₖ+α̂ₖwₖ−Aξₖ−ζₖ；q̂ 的正号来自减去递推残差，x̂ 与 r̂ 更新误差均取负号。叠加绝对值，Gⱼ=G₀+∑_{k<j}(|α̂ₖ||wₖ|+|A||ξₖ|+|ζₖ|) 逐分量支配 |gⱼ|；各项可使用已证明的局部上界。"
+    },
+    {
+      "relation_id": "mg:af67289d-3152-5810-898b-acc6219d7e21",
+      "source_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "target_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "strict_eligible": true,
+      "target_statement_hash": "f38a82232ddacb41184615a29174ca616a31f8f9d7e8502858f3aa5d77721618",
+      "source_version_id": "mg:db0083d8-c346-5593-a49e-7570074f3246@acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "route_id": "NF219:NF-GAP",
+      "step_id": "NF219:NF-GAP:sum",
+      "step_text_hash": "9daadeb3149ea850eb6888ddf83bdc584af9ac7091d55b2ad749b36a2de3efd1",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "已知初始间隙上界；重算残差有分量误差包络 E。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:greenbaum",
+        "nf:higham"
+      ],
+      "review_id": "NF219:relation:NF-CG-STEP->NF-GAP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 g₀ 的分量上界为 G₀。由 r*=b−Ax̂、g=r*−r̂ 及实际更新相减，gₖ₊₁=gₖ+α̂ₖwₖ−Aξₖ−ζₖ；q̂ 的正号来自减去递推残差，x̂ 与 r̂ 更新误差均取负号。叠加绝对值，Gⱼ=G₀+∑_{k<j}(|α̂ₖ||wₖ|+|A||ξₖ|+|ζₖ|) 逐分量支配 |gⱼ|；各项可使用已证明的局部上界。"
+    },
+    {
+      "relation_id": "mg:9fde01cd-e1df-5612-b475-74c67a8d70d7",
+      "source_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571",
+      "target_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "strict_eligible": true,
+      "target_statement_hash": "f38a82232ddacb41184615a29174ca616a31f8f9d7e8502858f3aa5d77721618",
+      "source_version_id": "mg:ff67b12f-2a5a-513e-b224-317ea79c4571@7307d55afbaaf1b9d5c6d36b686fd75f30c75c37193bf343dd73e6590f075365",
+      "route_id": "NF219:NF-GAP",
+      "step_id": "NF219:NF-GAP:total",
+      "step_text_hash": "4e30a873bdfc7190df857a3ac1d209bae4df0e6788c1feff69c7506e9e67bd73",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "已知初始间隙上界；重算残差有分量误差包络 E。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:greenbaum",
+        "ni:round"
+      ],
+      "review_id": "NF219:relation:NI-STOPPING->NF-GAP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 q̃=fl(Ax̂)、s=b−q̃，则 |q̃−Ax̂|≤γₙ|A||x̂|，|fl(s)−s|≤u|s|≤u(|b|+|q̃|)；NI-STOPPING 给出只依赖 |A||x̂| 的保守包络；若保存了 q̃，可从同一分解得更紧的 E=γₙ|A||x̂|+u(|b|+|q̃|)。三角不等式给 |r̃−r̂|≤E+G，亦有 |g|≤min(G,|r̃−r̂|+E)。精确正交、共轭所用的精确步长与更新恒等式已被扰动；不能由这个上界断言所有轨迹的正交性、n 步终止或收敛。"
+    },
+    {
+      "relation_id": "mg:d1b142b2-b657-5a40-b7f4-14096da1d88c",
+      "source_id": "mg:f977c692-c146-5efb-b184-df8586e16035",
+      "target_id": "mg:3bca9646-1d7f-5eba-abb8-12b2310db09b",
+      "strict_eligible": true,
+      "target_statement_hash": "0a40e7395b828aede8582cc7e6a024c4fd695a537057ecfe04fa9885512588b6",
+      "source_version_id": "mg:f977c692-c146-5efb-b184-df8586e16035@85ad99a0784e0f3023f7789f07fac8a4c3ab9c7c0991bbefbbab34285ed12ca8",
+      "route_id": "NF219:NF-PREC-POS",
+      "step_id": "NF219:NF-PREC-POS:identity",
+      "step_text_hash": "d0736c199e20bf37e59f473afb44ba28a20db7788e4f61add204c6c6e05b43dd",
+      "conditions": [
+        "M 实对称正定，r≠0，ρ=r−M ẑ 以存储 M,r,ẑ 为基准。",
+        "判定舍入内积时另要求内积正常范围及 nu<1；用经验证的谱界和保守舍入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "ni:pcg"
+      ],
+      "review_id": "NF219:relation:NI-PREC-ERROR->NF-PREC-POS",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 NI-PREC-ERROR，令 z=M⁻¹r，则 ẑ−z=−M⁻¹ρ，||ẑ−z||_M=||ρ||_{M⁻¹}。故 rᵀẑ=||r||²_{M⁻¹}−⟨r,ρ⟩_{M⁻¹}，按该内积的 Cauchy–Schwarz 得下界。"
+    },
+    {
+      "relation_id": "mg:74673e1f-125d-5b99-a386-fa7b47ac578d",
+      "source_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "target_id": "mg:3bca9646-1d7f-5eba-abb8-12b2310db09b",
+      "strict_eligible": true,
+      "target_statement_hash": "0a40e7395b828aede8582cc7e6a024c4fd695a537057ecfe04fa9885512588b6",
+      "source_version_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10@fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "route_id": "NF219:NF-PREC-POS",
+      "step_id": "NF219:NF-PREC-POS:certify",
+      "step_text_hash": "52e1c943ba3c0ebcf04caa49a1ac04d260597b0103b0414bfa29cee8fcd5ea45",
+      "conditions": [
+        "M 实对称正定，r≠0，ρ=r−M ẑ 以存储 M,r,ẑ 为基准。",
+        "判定舍入内积时另要求内积正常范围及 nu<1；用经验证的谱界和保守舍入。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "num:round"
+      ],
+      "review_id": "NF219:relation:NUM-DOT->NF-PREC-POS",
+      "verification_level": "written_use_checked",
+      "actual_use": "已证 mI≼M≼LI 时，||ρ||₂/√m < ||r||₂/√L 是充分条件；若下界大于由 NUM-DOT 得到的 γₙ∑|rᵢẑᵢ|，已算内积也为正。使用实测内层残差时另加它的舍入包络。无此条件时即便 M=I，取 ẑ=−r 也会给负分子。"
+    },
+    {
+      "relation_id": "mg:ea731f27-1261-5412-bbe2-19e8029bfcf6",
+      "source_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "target_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810",
+      "strict_eligible": true,
+      "target_statement_hash": "6f4a054187d6d88a7066ccfc4059642e50ec7d5be1679c2a600d11ddc34bd85a",
+      "source_version_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf@f38a82232ddacb41184615a29174ca616a31f8f9d7e8502858f3aa5d77721618",
+      "route_id": "NF219:NF-CERT",
+      "step_id": "NF219:NF-CERT:residual",
+      "step_text_hash": "c41fe242e850bf00bbec3cc7f365bfb995d161b53f652487625fa1545fd0319f",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "谱下界须可验证；若使用相对残差或相对前向公式须 b≠0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "nf:greenbaum"
+      ],
+      "review_id": "NF219:relation:NF-GAP->NF-CERT",
+      "verification_level": "written_use_checked",
+      "actual_use": "采用 NF-GAP 在 NI-STOPPING 基础上证明的包络 E=γₙ|A||x̂|+u(|b|+|q̃|)，其中 q̃=fl(Ax̂)。于是 ||r*||₂≤B=|| |r̃|+E ||₂。实际认证使用精确数或向外舍入上界。绝对/相对残差证书分别用 B 和 B/||b||₂（分母非零且用保守下界）。"
+    },
+    {
+      "relation_id": "mg:b761abc4-bcab-5cb3-956d-42517c76f33d",
+      "source_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "target_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810",
+      "strict_eligible": true,
+      "target_statement_hash": "6f4a054187d6d88a7066ccfc4059642e50ec7d5be1679c2a600d11ddc34bd85a",
+      "source_version_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9@0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "route_id": "NF219:NF-CERT",
+      "step_id": "NF219:NF-CERT:spectrum",
+      "step_text_hash": "5f9628188216b730416d5d38084b4522b3602032675e63c85c1b06ee7180fbc2",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "谱下界须可验证；若使用相对残差或相对前向公式须 b≠0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "ni:energy"
+      ],
+      "review_id": "NF219:relation:NI-RESIDUAL->NF-CERT",
+      "verification_level": "written_use_checked",
+      "actual_use": "对称 A 满足 mI≼A≼LI 的一组可直接验证的界：m=min_i(aᵢᵢ−∑_{j≠i}|aᵢⱼ|)，L=max_i(aᵢᵢ+∑_{j≠i}|aᵢⱼ|)。由 2|xᵢxⱼ|≤xᵢ²+xⱼ² 得之，m 可能不正，此方法可能无法认证。若 m>0，NI-RESIDUAL 的 e=−A⁻¹r* 与谱界给 ||e||₂≤B/m、||e||_A≤B/√m。用 ||b||₂≤L||x*||₂ 得相对前向界 (L/m)B/||b||₂。近似特征值不能直接当作已证下界。"
+    },
+    {
+      "relation_id": "mg:8af376bb-6444-5451-9d22-2490b42c5bfe",
+      "source_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662",
+      "target_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810",
+      "strict_eligible": true,
+      "target_statement_hash": "6f4a054187d6d88a7066ccfc4059642e50ec7d5be1679c2a600d11ddc34bd85a",
+      "source_version_id": "mg:063100c0-7799-580f-ab95-ac6f44a74662@ce27c8aa153ac50bfef8b346244b1dbd077b8c7242eb98d916153d9e1af8582d",
+      "route_id": "NF219:NF-CERT",
+      "step_id": "NF219:NF-CERT:backward",
+      "step_text_hash": "3dcdec985a4cee2a00f40b04bef1ef177a735bf8b1bc40b0941c567746db4e26",
+      "conditions": [
+        "A,b 及当前迭代量以存储值为精确输入；存储 A 实对称正定。",
+        "逐标量运算，舍入至最近；只在精确中间结果为零或位于相对模型有效的正常范围时使用界；无上溢；无 FMA；nu<1（两操作界另要求 2u<1）。",
+        "实数绝对值及向量不等式按分量解释；书面上界以精确或保守向外计算。",
+        "谱下界须可验证；若使用相对残差或相对前向公式须 b≠0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:higham",
+        "num:conditioning"
+      ],
+      "review_id": "NF219:relation:NUM-ETA->NF-CERT",
+      "verification_level": "written_use_checked",
+      "actual_use": "NUM-ETA 的联合范数型后向误差以 ||A||₂||x̂||₂+||b||₂ 为分母，若可验证正下界 d 可报 η≤B/d；若仅允许扰动右端，则可用 B/||b||₂（b≠0）。小后向不保证小前向，无正谱下界时此路线不颁发前向证书。所有证书针对存储问题；原始系统要另加 b₀−b+(A−A₀)x̂ 的缺陷及原始矩阵的正谱界。"
+    },
+    {
+      "relation_id": "mg:37712089-f93f-5a7f-bbe6-7d8f9c7a5812",
+      "source_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "target_id": "mg:b0d91024-2aea-5ba5-9f88-c0358c58cce2",
+      "strict_eligible": true,
+      "target_statement_hash": "dfdd1ed4191cfb60adbca70bc9b438166fa626ce6ed7ee357835ca6a65582027",
+      "source_version_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf@3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "route_id": "NF219:NF-FEM-RATES",
+      "step_id": "NF219:NF-FEM-RATES:galerkin",
+      "step_text_hash": "a9046e7f5d184a43dc24d98ced6a8982914c1e72b5c6ca301ce78e915b3e5370",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "u∈H²(0,1)∩H₀¹(0,1)，例如 f∈L² 的一维弱解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem",
+        "ni:fem"
+      ],
+      "review_id": "NF219:relation:NI-POISSON-ENERGY->NF-FEM-RATES",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H₀¹ 取能量内积 ∫v'w'：u−uₕ 与 Vₕ 正交；PT-CEA 的结论在同一能量范数下取常数 1，也可由正交勾股直接看到。u∈H¹ 在一维有绝对连续代表（弱导数的积分原函数与 u 差常数）。每个单元 K 上 ∫_K (u−Iₕu)'=0，而测试函数导数为常数，故 Iₕu 满足同一 Galerkin 方程；正定性给 uₕ=Iₕu。若 f∈L²，弱方程给 u''=−f（分布意义），所以 u∈H²。"
+    },
+    {
+      "relation_id": "mg:89fd5f93-f342-56da-9989-24d76737513a",
+      "source_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "target_id": "mg:b0d91024-2aea-5ba5-9f88-c0358c58cce2",
+      "strict_eligible": true,
+      "target_statement_hash": "dfdd1ed4191cfb60adbca70bc9b438166fa626ce6ed7ee357835ca6a65582027",
+      "source_version_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96@e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "route_id": "NF219:NF-FEM-RATES",
+      "step_id": "NF219:NF-FEM-RATES:galerkin",
+      "step_text_hash": "a9046e7f5d184a43dc24d98ced6a8982914c1e72b5c6ca301ce78e915b3e5370",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "u∈H²(0,1)∩H₀¹(0,1)，例如 f∈L² 的一维弱解。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem",
+        "pde:lm"
+      ],
+      "review_id": "NF219:relation:PT-CEA->NF-FEM-RATES",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H₀¹ 取能量内积 ∫v'w'：u−uₕ 与 Vₕ 正交；PT-CEA 的结论在同一能量范数下取常数 1，也可由正交勾股直接看到。u∈H¹ 在一维有绝对连续代表（弱导数的积分原函数与 u 差常数）。每个单元 K 上 ∫_K (u−Iₕu)'=0，而测试函数导数为常数，故 Iₕu 满足同一 Galerkin 方程；正定性给 uₕ=Iₕu。若 f∈L²，弱方程给 u''=−f（分布意义），所以 u∈H²。"
+    },
+    {
+      "relation_id": "mg:af66bf41-8095-52ac-be45-abf58e4bc029",
+      "source_id": "mg:b0d91024-2aea-5ba5-9f88-c0358c58cce2",
+      "target_id": "mg:0fae9008-158b-593f-be65-e308407a277d",
+      "strict_eligible": true,
+      "target_statement_hash": "7ce6811f0796eb336c66d86527eef8096d743e28f5987f1ced25acc9b4c2f653",
+      "source_version_id": "mg:b0d91024-2aea-5ba5-9f88-c0358c58cce2@dfdd1ed4191cfb60adbca70bc9b438166fa626ce6ed7ee357835ca6a65582027",
+      "route_id": "NF219:NF-FEM-EXACT",
+      "step_id": "NF219:NF-FEM-EXACT:assembly",
+      "step_text_hash": "1883e787db007c0b5d9293359343599cdc6df85a1848a83f9ad16885be2f5765",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "f=1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem"
+      ],
+      "review_id": "NF219:relation:NF-FEM-RATES->NF-FEM-EXACT",
+      "verification_level": "written_use_checked",
+      "actual_use": "帽函数导数为 ±1/h，故刚度对角 2/h、近邻 −1/h，其余零；载荷等于每个帽函数面积 h。令 vᵢ=u(ih) 可直接检查 (2vᵢ−vᵢ₋₁−vᵢ₊₁)/h=h（端点零），亦由前一定理知 uₕ=Iₕu。"
+    },
+    {
+      "relation_id": "mg:19a56255-c65d-5352-96ad-44fbfd8d6166",
+      "source_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf@3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "route_id": "NF219:NF-FEM-SOLVE",
+      "step_id": "NF219:NF-FEM-SOLVE:split",
+      "step_text_hash": "e1c3e01a41b05ce2bf6f696609ec0416e9c135d860e839408f1661829b4790f9",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem",
+        "ni:fem"
+      ],
+      "review_id": "NF219:relation:NI-POISSON-ENERGY->NF-FEM-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。"
+    },
+    {
+      "relation_id": "mg:101af4aa-3ce5-5e59-adee-6a91d9ea870e",
+      "source_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9@0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "route_id": "NF219:NF-FEM-SOLVE",
+      "step_id": "NF219:NF-FEM-SOLVE:split",
+      "step_text_hash": "e1c3e01a41b05ce2bf6f696609ec0416e9c135d860e839408f1661829b4790f9",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem",
+        "ni:energy"
+      ],
+      "review_id": "NF219:relation:NI-RESIDUAL->NF-FEM-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。"
+    },
+    {
+      "relation_id": "mg:4b41089b-1822-5597-a224-808449ae9ca0",
+      "source_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:a5704b06-e6ef-5da0-9e01-84150e27e810@6f4a054187d6d88a7066ccfc4059642e50ec7d5be1679c2a600d11ddc34bd85a",
+      "route_id": "NF219:NF-FEM-SOLVE",
+      "step_id": "NF219:NF-FEM-SOLVE:assembly",
+      "step_text_hash": "a7187f080fe417ebbc08fadc77dba39d17eb3faff125adc230ccd2181e7ff745",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:fem",
+        "nf:higham"
+      ],
+      "review_id": "NF219:relation:NF-CERT->NF-FEM-SOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "存储装配 A_s,b_s 与精确 Aₕ,bₕ 不同时，rₕ=(bₕ−b_s)+r_s+(A_s−Aₕ)x。按 NF-CERT 的重算界给 ||r_s||≤B_s；故在已证 mₕ≤λ_min(Aₕ) 且 mₕ>0 时，代数能量误差≤(B_s+||bₕ−b_s||+||A_s−Aₕ||||x||)/√mₕ，再与离散估计平方相加。不能只把存储残差或装配误差捏合进连续 PDE 项。"
+    },
+    {
+      "relation_id": "mg:fe946c80-c8b0-5cdc-b489-783a68638c6c",
+      "source_id": "mg:db0083d8-c346-5593-a49e-7570074f3246",
+      "target_id": "mg:7e7a5f40-e8a1-59c2-88cf-09e2b1c66959",
+      "strict_eligible": true,
+      "target_statement_hash": "d85c7f910cfdaaa57e3135a1ebd7e9ffdab1ffbb1ca9617c5ac5275c46a2dff1",
+      "source_version_id": "mg:db0083d8-c346-5593-a49e-7570074f3246@acf2db4b0a7a3eab8c03112da601e527ff4937c1d7ee29217d345ddd85872662",
+      "route_id": "NF219:NF-DECIMAL-CG",
+      "step_id": "NF219:NF-DECIMAL-CG:simulate",
+      "step_text_hash": "37f994d4dfe92965521f4ea8ea6a64a2df93aef605f475ea1a7b0ebd40a7f242",
+      "conditions": [
+        "除四则各自舍入外不使用 FMA；点积以第一个已舍入乘积开始，按列累加。",
+        "阶码跨度包含本例的全部正常非零中间量；正中取偶；结果见精确模拟日志。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:greenbaum",
+        "nf:higham"
+      ],
+      "review_id": "NF219:relation:NF-CG-STEP->NF-DECIMAL-CG",
+      "verification_level": "written_use_checked",
+      "actual_use": "用精确有理数保存所有状态；三位十进制每次加减乘除独立舍入。完整日志列出每个乘积、累加、分子、分母和向量更新，同时用未舍入的 A,x 给真实残差，用指定舍入顺序重算。用单步界和间隙递推独立核对误差。"
+    },
+    {
+      "relation_id": "mg:1bb914f1-5d7f-5938-a9a5-261c42ab7f66",
+      "source_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf",
+      "target_id": "mg:7e7a5f40-e8a1-59c2-88cf-09e2b1c66959",
+      "strict_eligible": true,
+      "target_statement_hash": "d85c7f910cfdaaa57e3135a1ebd7e9ffdab1ffbb1ca9617c5ac5275c46a2dff1",
+      "source_version_id": "mg:47a383be-af28-5b55-ba32-1804d4cb41bf@f38a82232ddacb41184615a29174ca616a31f8f9d7e8502858f3aa5d77721618",
+      "route_id": "NF219:NF-DECIMAL-CG",
+      "step_id": "NF219:NF-DECIMAL-CG:simulate",
+      "step_text_hash": "37f994d4dfe92965521f4ea8ea6a64a2df93aef605f475ea1a7b0ebd40a7f242",
+      "conditions": [
+        "除四则各自舍入外不使用 FMA；点积以第一个已舍入乘积开始，按列累加。",
+        "阶码跨度包含本例的全部正常非零中间量；正中取偶；结果见精确模拟日志。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "nf:greenbaum"
+      ],
+      "review_id": "NF219:relation:NF-GAP->NF-DECIMAL-CG",
+      "verification_level": "written_use_checked",
+      "actual_use": "用精确有理数保存所有状态；三位十进制每次加减乘除独立舍入。完整日志列出每个乘积、累加、分子、分母和向量更新，同时用未舍入的 A,x 给真实残差，用指定舍入顺序重算。用单步界和间隙递推独立核对误差。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

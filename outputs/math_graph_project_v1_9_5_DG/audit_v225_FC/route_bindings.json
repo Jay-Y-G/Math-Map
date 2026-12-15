@@ -1,0 +1,651 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "5e53ebf954b92e83aef2f79b11f1ff9de8909d2883eb6e70871efcecd751b2ef",
+  "routes": {
+    "FC225:K-4361504703": {
+      "target_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e",
+      "content_hash": "6c77196f6b5cd57a61cacb362d3b09aeb9489b7eefd08c2e9e4eda0752bd79b4",
+      "steps": {
+        "FC225:K-4361504703:quotient": {
+          "text": "[quotient] 设 f:I→ℝ，a∈int I，f 在 a 处双侧有限可导。由内点与局部极值假设，取 δ>0 使 (a−δ,a+δ)⊂I 且极值不等式在这里成立。令 D(h)=(f(a+h)−f(a))/h（0<|h|<δ）。导数定义给左右差商同趋 f′(a)，不要求其他点可导。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "FC225:K-6E0913C7FD": {
+      "target_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396",
+      "content_hash": "8ce031d633b4a6199c2e864f88ddc75464847c770a3407e01cae377e7ab3b31d",
+      "steps": {
+        "FC225:K-6E0913C7FD:sup": {
+          "text": "[sup] 左端点集合非空，且由嵌套知每个 rₖ 都是全部 ℓⱼ 的上界：j≥k 用 Iⱼ⊆Iₖ，j<k 用 ℓⱼ≤ℓₖ。由实数确界公理令 ξ=supⱼ ℓⱼ，故 ℓₖ≤ξ≤rₖ 对每个 k 成立。任何两个公共点距离≤rₖ−ℓₖ 对所有 k 成立，故公共点唯一。不用柯西准则或单调收敛定理。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 211
+        },
+        "FC225:K-6E0913C7FD:subsequence": {
+          "text": "[subsequence] 从 n₀=0 开始，每步取满足 nₖ>nₖ₋₁ 且 a_{nₖ}∈Iₖ 的最小下标（k≥1）；无限下标集不可能只含有限前缀，故可取。因 ξ,a_{nₖ}∈Iₖ，距离被长度 2⁻ᵏ(r₀−ℓ₀) 控制。对任意 ε>0 取 K 使 k≥K 时该界<ε，依实数列收敛的 ε–N 定义得到 a_{nₖ}→ξ。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 358
+        }
+      }
+    },
+    "FC225:K-A9C3B93C07": {
+      "target_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "content_hash": "b1f5430ba236ae151b4c5b43db57bd6b23dcbffc5d094ba679864a1377ad74e6",
+      "steps": {
+        "FC225:K-A9C3B93C07:necessity": {
+          "text": "[necessity] 若 aₙ→a，则给 ε>0，收敛定义以 ε/2 给同一个 N 控制尾部每一指标。对 m,n≥N，用绝对值度量的三角不等式得 |aₙ−aₘ|≤|aₙ−a|+|aₘ−a|<ε/2+ε/2=ε。这就是柯西条件，不用实数完备性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "FC225:K-A9C3B93C07:extract": {
+          "text": "[extract] Bolzano–Weierstrass 用于该有界实数列，得到严格递增下标 nₖ 的子列趋于 a∈ℝ。所用版本从确界公理和闭区间二分取得，没有反用本柯西准则。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 246
+        }
+      }
+    },
+    "FC225:K-F1C4950C28": {
+      "target_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8",
+      "content_hash": "1eb53af88d66997e6b76bd344e94ead1901f6edba3fbea9908f491b87541bb8e",
+      "steps": {
+        "FC225:K-F1C4950C28:threshold": {
+          "text": "[threshold] 若同一序列 xₙ 同时趋于 x 和 y，给 ε>0，分别用 ε/2 取得 Nₓ、Nᵧ。从 n≥max(Nₓ,Nᵧ) 起，d(xₙ,x) 和 d(xₙ,y) 都小于 ε/2。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "FC225:K-F1C4950C28:metric": {
+          "text": "[metric] 对称性及三角不等式给 0≤d(x,y)≤d(x,xₙ)+d(xₙ,y)<ε。若 d(x,y)>0，取 ε=d(x,y) 即矛盾；故 d(x,y)=0，正定性给 x=y。未假定完备、紧致、有限维或另加 Hausdorff；也没预先要求序列有界。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 100
+        }
+      }
+    },
+    "FC225:K-E9618C4566": {
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "content_hash": "3b868aa2c8f90bdd6eb80bcdc246ac169cf0601df9233a0d2c79d3c731e6acfa",
+      "steps": {
+        "FC225:K-E9618C4566:closed": {
+          "text": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "FC225:K-E9618C4566:closure": {
+          "text": "[closure] 若 A 不闭，取 x∈cl A∖A。每个邻域与 A 相交，特别是球 B(x,1/n)；这是 x 处可数邻域基，因为任意邻域包含某个 B(x,r)，对足够大的 n 有 1/n<r。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 107
+        },
+        "FC225:K-E9618C4566:selection": {
+          "text": "[selection] 在通常集合论背景下逐 n 选 xₙ∈A∩B(x,1/n)。依开球定义 d(xₙ,x)<1/n；给 ε>0 取 N>1/ε，则 n≥N 时距离<ε。于是 xₙ→x∉A，否定序列封闭。此处是构造反证序列，无需环境完备，更不需要预先知道极限唯一性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 208
+        }
+      }
+    },
+    "CT210:K-18CE894EA3": {
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "content_hash": "a846d958ef58f5232cbcd8b818b2efb58f5fb01caea0168f0e5a8a06cb05598e",
+      "steps": {
+        "CT210:K-18CE894EA3:FERMAT": {
+          "text": "[FERMAT] 内点 ξ 可导，Fermat 驻点定理（左右差商符号相反而同趋一个数）给 f′(ξ)=0。连续性必须包括端点：f(0)=f(1)=0、f(x)=x (0<x<1) 反驳省略此条件的版本。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 149
+        }
+      }
+    },
+    "CT210:K-85A9AD935C": {
+      "target_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "content_hash": "0a55024a006926fc585ea4e5c644417a167f4e19ef98c61e2946917c8d78e893",
+      "steps": {
+        "CT210:K-85A9AD935C:ROLLE": {
+          "text": "[ROLLE] 设 a<b，f 在 [a,b] 连续、(a,b) 可导。令 m=(f(b)−f(a))/(b−a)，F(x)=f(x)−m(x−a)。F 继承连续性、可导性，且 F(a)=F(b)=f(a)。Rolle 给 ξ∈(a,b) 使 F′(ξ)=0；由导数的差商线性性 F′=f′−m，故 f′(ξ)=m。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "BC223:K-8806B7C45E": {
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "content_hash": "c022f8d80e99e60d78db103339b5fd1602d779e42200a22b7f4d2de7ca7cec88",
+      "steps": {
+        "BC223:K-8806B7C45E:closed": {
+          "text": "[closed] 设 X 完备且 A 闭。A 中的 Cauchy 列在 X 中收敛，闭集的序列判据把极限留在 A，因而 A 在限制度量下完备。空集没有 Cauchy 列，按通常约定真值为空真；Banach 定理另要求非空。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "BC223:K-8806B7C45E:complete": {
+          "text": "[complete] 若 A 完备，任取 x∈闭包(A)。当 A 非空时选 aₙ∈A∩B(x,1/n)，则 aₙ→x，因而 Cauchy；在 A 中也有极限 a。度量极限唯一性给 a=x，所以 A 闭。这个方向无须 X 完备。空集合显然闭。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 113
+        }
+      }
+    },
+    "BC223:K-CFD316AE65": {
+      "target_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "content_hash": "ab32419cb5f98f2d67a180ce305555aefe1342c365cd694f0b7057c3899669c8",
+      "steps": {
+        "BC223:K-CFD316AE65:uniform": {
+          "text": "[uniform] 若 fₙ 在一致范数 Cauchy，则每个 x 的 fₙ(x) 是 Cauchy；实数 Cauchy 准则给极限，复数按两实坐标处理。记点值为 f(x)。取 N 使 n,m≥N 时每点 |fₙ(x)−fₘ(x)|≤ε/2，同一个 N 可用在所有 x。固定 x 令 m→∞ 再取上确界，得 ‖fₙ−f‖∞≤ε/2。固定一个 n≥N 也得到 f 有界。有限维向量版本逐坐标成立，有限坐标最大范数与欧氏范数由常数 √m 比较。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 109
+        }
+      }
+    },
+    "CORE200:K-A345A2BC03": {
+      "target_id": "mg:a345a2bc-0311-5fc2-827e-463451906b31",
+      "content_hash": "18abadde570d4c94eb7fc57a7207fa2928b2e3eeb159652dfa001519f831cd18",
+      "steps": {
+        "CORE200:K-A345A2BC03:cauchy": {
+          "text": "[cauchy] 范数等价把任意给定范数中的柯西性传到坐标最大范数。每个实／复坐标完备，且维数有限，可统一取 N 使所有坐标误差小，再用反向范数比较得到原范数收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:de112abf-9553-55b0-a8e2-c747ab0b14c5",
+      "source_id": "mg:239cc55e-b35f-5a12-bf8a-ce6dc7c8fe9a",
+      "target_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e",
+      "strict_eligible": true,
+      "target_statement_hash": "156a0c4d7b3d7ab708e6c0ccdf9769f533aab7a0027e86e8431f155748e901cd",
+      "source_version_id": "mg:239cc55e-b35f-5a12-bf8a-ce6dc7c8fe9a@8811b6525205f2b1894c5d63626e4b96c585d483695aa0722764e32749bb3fe1",
+      "route_id": "FC225:K-4361504703",
+      "step_id": "FC225:K-4361504703:quotient",
+      "step_text_hash": "b0485abf69b09d9a34ba8e42ee76df7345981c980dccb02475fd24b6da585ae1",
+      "conditions": [
+        "实值函数；区间内点 a 的双侧邻域有定义；a 处双侧有限可导且为局部极值"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt",
+        "fc225:derivative"
+      ],
+      "review_id": "FC225:relation:K-239CC55EB3->K-4361504703",
+      "verification_level": "written_use_checked",
+      "actual_use": "[quotient] 设 f:I→ℝ，a∈int I，f 在 a 处双侧有限可导。由内点与局部极值假设，取 δ>0 使 (a−δ,a+δ)⊂I 且极值不等式在这里成立。令 D(h)=(f(a+h)−f(a))/h（0<|h|<δ）。导数定义给左右差商同趋 f′(a)，不要求其他点可导。"
+    },
+    {
+      "relation_id": "mg:0fcb8ff6-3e89-54f2-939a-8c4c1bb2a251",
+      "source_id": "mg:fae290f5-6476-5622-9107-8acf8f860b83",
+      "target_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396",
+      "strict_eligible": true,
+      "target_statement_hash": "ef15ba05eb156098dd13ac95106716605a9706794ff8bfc74f0b26392e2b3a14",
+      "source_version_id": "mg:fae290f5-6476-5622-9107-8acf8f860b83@b5eed73d5680cec25aef6a1c933210ff3fa14ff2dc7e350eb2dc792fcf93d727",
+      "route_id": "FC225:K-6E0913C7FD",
+      "step_id": "FC225:K-6E0913C7FD:sup",
+      "step_text_hash": "7e130f1d61efc89a0d4bdd8c9846e1247e3e6be4d0793a922cae06f517838eca",
+      "conditions": [
+        "实数完备；数列有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "fc225:sequences"
+      ],
+      "review_id": "FC225:relation:K-FAE290F564->K-6E0913C7FD",
+      "verification_level": "written_use_checked",
+      "actual_use": "[sup] 左端点集合非空，且由嵌套知每个 rₖ 都是全部 ℓⱼ 的上界：j≥k 用 Iⱼ⊆Iₖ，j<k 用 ℓⱼ≤ℓₖ。由实数确界公理令 ξ=supⱼ ℓⱼ，故 ℓₖ≤ξ≤rₖ 对每个 k 成立。任何两个公共点距离≤rₖ−ℓₖ 对所有 k 成立，故公共点唯一。不用柯西准则或单调收敛定理。"
+    },
+    {
+      "relation_id": "mg:9277cb97-4ea6-573d-8952-a42c1b9d6ca3",
+      "source_id": "mg:c4999d3d-1461-550b-b3ef-33c2cf0ff048",
+      "target_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396",
+      "strict_eligible": true,
+      "target_statement_hash": "ef15ba05eb156098dd13ac95106716605a9706794ff8bfc74f0b26392e2b3a14",
+      "source_version_id": "mg:c4999d3d-1461-550b-b3ef-33c2cf0ff048@e7b25ecf0ad149030202fa8d3291b2502a9badddb07c72c799600a4575d0c964",
+      "route_id": "FC225:K-6E0913C7FD",
+      "step_id": "FC225:K-6E0913C7FD:subsequence",
+      "step_text_hash": "a3b050f61777905319b220124fc7f8298e83e48c114eb84462b77f83faf1c29d",
+      "conditions": [
+        "实数有序域的确界公理；有界实数列"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "fc225:sequences",
+        "web:seq"
+      ],
+      "review_id": "FC225:relation:K-C4999D3D14->K-6E0913C7FD",
+      "verification_level": "written_use_checked",
+      "actual_use": "[subsequence] 从 n₀=0 开始，每步取满足 nₖ>nₖ₋₁ 且 a_{nₖ}∈Iₖ 的最小下标（k≥1）；无限下标集不可能只含有限前缀，故可取。因 ξ,a_{nₖ}∈Iₖ，距离被长度 2⁻ᵏ(r₀−ℓ₀) 控制。对任意 ε>0 取 K 使 k≥K 时该界<ε，依实数列收敛的 ε–N 定义得到 a_{nₖ}→ξ。"
+    },
+    {
+      "relation_id": "mg:35973fc9-99b6-59f3-b149-8c8b2909af44",
+      "source_id": "mg:c4999d3d-1461-550b-b3ef-33c2cf0ff048",
+      "target_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "strict_eligible": true,
+      "target_statement_hash": "987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "source_version_id": "mg:c4999d3d-1461-550b-b3ef-33c2cf0ff048@e7b25ecf0ad149030202fa8d3291b2502a9badddb07c72c799600a4575d0c964",
+      "route_id": "FC225:K-A9C3B93C07",
+      "step_id": "FC225:K-A9C3B93C07:necessity",
+      "step_text_hash": "ef9d7d512e2cad2b988be76e09255f3547c4b19f70c4b40abfe025d5fd017fd4",
+      "conditions": [
+        "实数通常绝对值度量；充分方向使用确界公理所推出的有界列子列定理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "fc225:sequences",
+        "web:seq"
+      ],
+      "review_id": "FC225:relation:K-C4999D3D14->K-A9C3B93C07",
+      "verification_level": "written_use_checked",
+      "actual_use": "[necessity] 若 aₙ→a，则给 ε>0，收敛定义以 ε/2 给同一个 N 控制尾部每一指标。对 m,n≥N，用绝对值度量的三角不等式得 |aₙ−aₘ|≤|aₙ−a|+|aₘ−a|<ε/2+ε/2=ε。这就是柯西条件，不用实数完备性。"
+    },
+    {
+      "relation_id": "mg:9cc3c2ba-6dc5-5c23-a60a-84505183284a",
+      "source_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83",
+      "target_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "strict_eligible": true,
+      "target_statement_hash": "987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "source_version_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83@4bc414b5a32db57a9cf4ba8bdff72a955406328c1aaefecd7698f91a52959d7b",
+      "route_id": "FC225:K-A9C3B93C07",
+      "step_id": "FC225:K-A9C3B93C07:necessity",
+      "step_text_hash": "ef9d7d512e2cad2b988be76e09255f3547c4b19f70c4b40abfe025d5fd017fd4",
+      "conditions": [
+        "实数通常绝对值度量；充分方向使用确界公理所推出的有界列子列定理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "fc225:sequences"
+      ],
+      "review_id": "FC225:relation:K-842B137E20->K-A9C3B93C07",
+      "verification_level": "written_use_checked",
+      "actual_use": "[necessity] 若 aₙ→a，则给 ε>0，收敛定义以 ε/2 给同一个 N 控制尾部每一指标。对 m,n≥N，用绝对值度量的三角不等式得 |aₙ−aₘ|≤|aₙ−a|+|aₘ−a|<ε/2+ε/2=ε。这就是柯西条件，不用实数完备性。"
+    },
+    {
+      "relation_id": "mg:5ac36135-e82f-5204-b6ff-224f39f91490",
+      "source_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396",
+      "target_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "strict_eligible": true,
+      "target_statement_hash": "987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "source_version_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396@ef15ba05eb156098dd13ac95106716605a9706794ff8bfc74f0b26392e2b3a14",
+      "route_id": "FC225:K-A9C3B93C07",
+      "step_id": "FC225:K-A9C3B93C07:extract",
+      "step_text_hash": "87fd0016ac2220b4f140f2c73a8bc3a79885c2b074bddaabf7987da29f6fcf2c",
+      "conditions": [
+        "实数完备性；通常绝对值度量"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "fc225:sequences"
+      ],
+      "review_id": "FC225:relation:K-6E0913C7FD->K-A9C3B93C07",
+      "verification_level": "written_use_checked",
+      "actual_use": "[extract] Bolzano–Weierstrass 用于该有界实数列，得到严格递增下标 nₖ 的子列趋于 a∈ℝ。所用版本从确界公理和闭区间二分取得，没有反用本柯西准则。"
+    },
+    {
+      "relation_id": "mg:aa59ed37-a620-5396-982f-39c515504f1c",
+      "source_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1",
+      "target_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8",
+      "strict_eligible": true,
+      "target_statement_hash": "18070f2bdff4bff4d0c26ee9dbc4e8e1c7a4a40caad365ed9bc78df73fb3cc46",
+      "source_version_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1@f25a1cf993c041e534b8e64b741a6823da7b26d6b9f0cc25a443bc734e287078",
+      "route_id": "FC225:K-F1C4950C28",
+      "step_id": "FC225:K-F1C4950C28:threshold",
+      "step_text_hash": "ee8e4172a2cbfa1f3087343da61d9f7f0a5d2879d68af4cb4a2146581c6428b4",
+      "conditions": [
+        "任意度量空间；比较的是同一序列的两个假定极限"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:metric"
+      ],
+      "review_id": "FC225:relation:K-1EB478C766->K-F1C4950C28",
+      "verification_level": "written_use_checked",
+      "actual_use": "[threshold] 若同一序列 xₙ 同时趋于 x 和 y，给 ε>0，分别用 ε/2 取得 Nₓ、Nᵧ。从 n≥max(Nₓ,Nᵧ) 起，d(xₙ,x) 和 d(xₙ,y) 都小于 ε/2。"
+    },
+    {
+      "relation_id": "mg:f2bb216a-c038-5ae3-8c0c-3dd34cf52ad0",
+      "source_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83",
+      "target_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8",
+      "strict_eligible": true,
+      "target_statement_hash": "18070f2bdff4bff4d0c26ee9dbc4e8e1c7a4a40caad365ed9bc78df73fb3cc46",
+      "source_version_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83@4bc414b5a32db57a9cf4ba8bdff72a955406328c1aaefecd7698f91a52959d7b",
+      "route_id": "FC225:K-F1C4950C28",
+      "step_id": "FC225:K-F1C4950C28:metric",
+      "step_text_hash": "088a0dad2239473304e9956a6dac818fb56b243546034af9b06392e2c07fc665",
+      "conditions": [
+        "任意度量空间；比较的是同一序列的两个假定极限"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:metric",
+        "ref:own"
+      ],
+      "review_id": "FC225:relation:K-842B137E20->K-F1C4950C28",
+      "verification_level": "written_use_checked",
+      "actual_use": "[metric] 对称性及三角不等式给 0≤d(x,y)≤d(x,xₙ)+d(xₙ,y)<ε。若 d(x,y)>0，取 ε=d(x,y) 即矛盾；故 d(x,y)=0，正定性给 x=y。未假定完备、紧致、有限维或另加 Hausdorff；也没预先要求序列有界。"
+    },
+    {
+      "relation_id": "mg:0cab84f3-10c4-5018-a4db-701c8fb69482",
+      "source_id": "mg:86ef3841-dbb9-5a92-8b0d-fb644c01b55c",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:86ef3841-dbb9-5a92-8b0d-fb644c01b55c@a756064188c313e5ca379fdf26edd6fc8586775e4d0b2174a5123d0281f8682a",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:closed",
+      "step_text_hash": "d5fd6797cd3ed4e0e7437cf05625572e6f784ad9aede93feff860bc68aaab98d",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology",
+        "v13:sharifi-top1"
+      ],
+      "review_id": "FC225:relation:K-86EF3841DB->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。"
+    },
+    {
+      "relation_id": "mg:6dc97874-2d6b-5d7b-9d3c-8826a13ab6a5",
+      "source_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1@8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:closed",
+      "step_text_hash": "d5fd6797cd3ed4e0e7437cf05625572e6f784ad9aede93feff860bc68aaab98d",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology"
+      ],
+      "review_id": "FC225:relation:K-28E2627F2A->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。"
+    },
+    {
+      "relation_id": "mg:ebe91111-3fe0-5a2f-947a-653152622da5",
+      "source_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1@f25a1cf993c041e534b8e64b741a6823da7b26d6b9f0cc25a443bc734e287078",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:closed",
+      "step_text_hash": "d5fd6797cd3ed4e0e7437cf05625572e6f784ad9aede93feff860bc68aaab98d",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology"
+      ],
+      "review_id": "FC225:relation:K-1EB478C766->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。"
+    },
+    {
+      "relation_id": "mg:7188e039-f5ea-5ab1-8f3a-a91948b1e1fa",
+      "source_id": "mg:b37efef8-6e2b-5a7f-9e4a-62503a99b783",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:b37efef8-6e2b-5a7f-9e4a-62503a99b783@6efbf369da1257af5008ce8480f6ed627c96b3bfa6d908df6c92b351da0f46cd",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:closure",
+      "step_text_hash": "430a3732ca7b497eb8c81ef85a637f0bbfe3c2e183b84e916c73c0c82c7dc608",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology",
+        "v13:sharifi-top1"
+      ],
+      "review_id": "FC225:relation:K-B37EFEF86E->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closure] 若 A 不闭，取 x∈cl A∖A。每个邻域与 A 相交，特别是球 B(x,1/n)；这是 x 处可数邻域基，因为任意邻域包含某个 B(x,r)，对足够大的 n 有 1/n<r。"
+    },
+    {
+      "relation_id": "mg:8c00b573-119b-51e9-9b38-f75ba6991b4f",
+      "source_id": "mg:3e474807-d0d8-597a-8811-3cf796585f97",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:3e474807-d0d8-597a-8811-3cf796585f97@79facb3b1ae9a8f7f028d903435141e09cf599f63e074ac072507d594db656b1",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:selection",
+      "step_text_hash": "a3edf602c8b4d57e2f80c77a0a9e2292c75f7b22edb5d667a343a39d7b8dc1ed",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology"
+      ],
+      "review_id": "FC225:relation:K-3E474807D0->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[selection] 在通常集合论背景下逐 n 选 xₙ∈A∩B(x,1/n)。依开球定义 d(xₙ,x)<1/n；给 ε>0 取 N>1/ε，则 n≥N 时距离<ε。于是 xₙ→x∉A，否定序列封闭。此处是构造反证序列，无需环境完备，更不需要预先知道极限唯一性。"
+    },
+    {
+      "relation_id": "mg:b06deb6b-5e7d-55ff-bb55-adc1adb96b5a",
+      "source_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e",
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "strict_eligible": true,
+      "target_statement_hash": "77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "source_version_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e@156a0c4d7b3d7ab708e6c0ccdf9769f533aab7a0027e86e8431f155748e901cd",
+      "route_id": "CT210:K-18CE894EA3",
+      "step_id": "CT210:K-18CE894EA3:FERMAT",
+      "step_text_hash": "a19cc1fc41400f6eb4e16be19e04960cf248a0cca49e72d0f0d2a34ce8d5665e",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt",
+        "fc225:derivative"
+      ],
+      "review_id": "FC225:relation:K-4361504703->K-18CE894EA3",
+      "verification_level": "written_use_checked",
+      "actual_use": "[FERMAT] 内点 ξ 可导，Fermat 驻点定理（左右差商符号相反而同趋一个数）给 f′(ξ)=0。连续性必须包括端点：f(0)=f(1)=0、f(x)=x (0<x<1) 反驳省略此条件的版本。"
+    },
+    {
+      "relation_id": "mg:24982fc0-77a2-51b2-a7c7-28a2ef8dc502",
+      "source_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "target_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "strict_eligible": true,
+      "target_statement_hash": "48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "source_version_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44@77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "route_id": "CT210:K-85A9AD935C",
+      "step_id": "CT210:K-85A9AD935C:ROLLE",
+      "step_text_hash": "0a55024a006926fc585ea4e5c644417a167f4e19ef98c61e2946917c8d78e893",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt"
+      ],
+      "review_id": "FC225:relation:K-18CE894EA3->K-85A9AD935C",
+      "verification_level": "written_use_checked",
+      "actual_use": "[ROLLE] 设 a<b，f 在 [a,b] 连续、(a,b) 可导。令 m=(f(b)−f(a))/(b−a)，F(x)=f(x)−m(x−a)。F 继承连续性、可导性，且 F(a)=F(b)=f(a)。Rolle 给 ξ∈(a,b) 使 F′(ξ)=0；由导数的差商线性性 F′=f′−m，故 f′(ξ)=m。"
+    },
+    {
+      "relation_id": "mg:5180224d-ec89-5599-858a-d02b89856527",
+      "source_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "strict_eligible": true,
+      "target_statement_hash": "de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "source_version_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6@27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "route_id": "BC223:K-8806B7C45E",
+      "step_id": "BC223:K-8806B7C45E:closed",
+      "step_text_hash": "48d43d18111e919e1b65560d0059169e2eee57ef0850a88fbffccd11d991b7af",
+      "conditions": [
+        "指定具体度量；完备性不只是拓扑性质。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-complete",
+        "v13:lebl-metric",
+        "v13:wilkins-metric",
+        "fc225:topology"
+      ],
+      "review_id": "FC225:relation:K-E9618C4566->K-8806B7C45E",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closed] 设 X 完备且 A 闭。A 中的 Cauchy 列在 X 中收敛，闭集的序列判据把极限留在 A，因而 A 在限制度量下完备。空集没有 Cauchy 列，按通常约定真值为空真；Banach 定理另要求非空。"
+    },
+    {
+      "relation_id": "mg:ea186534-3105-5324-a21c-be9ec6add056",
+      "source_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8",
+      "target_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "strict_eligible": true,
+      "target_statement_hash": "de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "source_version_id": "mg:f1c4950c-2875-55e0-b9c6-6253916961b8@18070f2bdff4bff4d0c26ee9dbc4e8e1c7a4a40caad365ed9bc78df73fb3cc46",
+      "route_id": "BC223:K-8806B7C45E",
+      "step_id": "BC223:K-8806B7C45E:complete",
+      "step_text_hash": "9bc5c194accb8427aede684bcd4c231ba6fac442a86c5baba4abf79e05715fe1",
+      "conditions": [
+        "指定具体度量；完备性不只是拓扑性质。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-complete",
+        "v13:lebl-metric",
+        "v13:wilkins-metric",
+        "fc225:metric"
+      ],
+      "review_id": "FC225:relation:K-F1C4950C28->K-8806B7C45E",
+      "verification_level": "written_use_checked",
+      "actual_use": "[complete] 若 A 完备，任取 x∈闭包(A)。当 A 非空时选 aₙ∈A∩B(x,1/n)，则 aₙ→x，因而 Cauchy；在 A 中也有极限 a。度量极限唯一性给 a=x，所以 A 闭。这个方向无须 X 完备。空集合显然闭。"
+    },
+    {
+      "relation_id": "mg:477ee65a-f38d-53e1-a69b-1e6df6bd017e",
+      "source_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "target_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+      "strict_eligible": true,
+      "target_statement_hash": "cd683c2fa8bab076c6857e189230b5f991e2a81f37b26d144c61980fd9a2531d",
+      "source_version_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939@987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "route_id": "BC223:K-CFD316AE65",
+      "step_id": "BC223:K-CFD316AE65:uniform",
+      "step_text_hash": "0f825e60e17e0e2591df3ddbfc5d2298cd22d519ff90dc14af45ecea76084423",
+      "conditions": [
+        "K 非空紧 Hausdorff；标量完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:lebl-metric",
+        "ref:own",
+        "fc225:sequences"
+      ],
+      "review_id": "FC225:relation:K-A9C3B93C07->K-CFD316AE65",
+      "verification_level": "written_use_checked",
+      "actual_use": "[uniform] 若 fₙ 在一致范数 Cauchy，则每个 x 的 fₙ(x) 是 Cauchy；实数 Cauchy 准则给极限，复数按两实坐标处理。记点值为 f(x)。取 N 使 n,m≥N 时每点 |fₙ(x)−fₘ(x)|≤ε/2，同一个 N 可用在所有 x。固定 x 令 m→∞ 再取上确界，得 ‖fₙ−f‖∞≤ε/2。固定一个 n≥N 也得到 f 有界。有限维向量版本逐坐标成立，有限坐标最大范数与欧氏范数由常数 √m 比较。"
+    },
+    {
+      "relation_id": "mg:badff77d-20fc-5ee0-931d-342de58cb3d7",
+      "source_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "target_id": "mg:a345a2bc-0311-5fc2-827e-463451906b31",
+      "strict_eligible": true,
+      "target_statement_hash": "df60dd5c2bd136d9aecdb7920852036efb84a1d1589ede34289c48461d3428e6",
+      "source_version_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939@987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "route_id": "CORE200:K-A345A2BC03",
+      "step_id": "CORE200:K-A345A2BC03:cauchy",
+      "step_text_hash": "18abadde570d4c94eb7fc57a7207fa2928b2e3eeb159652dfa001519f831cd18",
+      "conditions": [
+        "ℝ 序列完备；ℂ 按坐标继承完备；维数有限"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "core:analysis",
+        "fc225:sequences"
+      ],
+      "review_id": "FC225:relation:K-A9C3B93C07->K-A345A2BC03",
+      "verification_level": "written_use_checked",
+      "actual_use": "[cauchy] 范数等价把任意给定范数中的柯西性传到坐标最大范数。每个实／复坐标完备，且维数有限，可统一取 N 使所有坐标误差小，再用反向范数比较得到原范数收敛。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

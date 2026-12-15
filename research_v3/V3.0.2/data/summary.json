@@ -1,0 +1,25 @@
+{
+  "D1_difference_counts": {
+    "continent": 16,
+    "domain": 18,
+    "module": 84
+  },
+  "D1_sha256": "ff6a2857514f270bf8983ae95bc0eb66018cfe91f0f634434323de888f9e89aa",
+  "D2_sha256": "6177a9b1a82837d19df800099fe8b69b3a9e4fa160c063df2859a2bea56260b6",
+  "alternate_entries": 19,
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "binding_count": 2284,
+  "candidate_template_instances": 35,
+  "entities": 281,
+  "entries": 2584,
+  "internal_proof_routes": 454,
+  "joint_premise_groups": "not inferred",
+  "located_strict": 2216,
+  "math_routes": 6176,
+  "note": "Primary first catalog membership, not formal geography. No node count proportional areas, no new math relations.",
+  "physical_form": "unselected",
+  "previous_checkpoint_sha256": "876f063b8a682ad0c39246ebb1eb915c77d0e8710d79aa4caaa5de0b9c939fcf",
+  "strict_routes": 3391,
+  "strict_unlocated": 1175,
+  "template_count": 12
+}

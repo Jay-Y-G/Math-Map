@@ -1,0 +1,2136 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "b22f2db3e348471280cb2136cab07e01339fb5ae53ee5176a19c12e274a46008",
+  "routes": {
+    "PT214:PT-WEAK": {
+      "target_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "content_hash": "eee393093b8d1103c6e922448a460a120edbacf625766ab64491cd77f99e34f9",
+      "steps": {
+        "PT214:PT-WEAK:coordinates": {
+          "text": "[coordinates] 给 Hilbert 空间中的有界列 x_j，令 K 为其闭线性张成。对生成列作 Gram–Schmidt 并跳过线性相关项，得有限或可数正交归一基 e_k。按坐标逐次抽子列，再对角抽取，使各 ⟨x_j,e_k⟩ 趋于 c_k。每个有限的 Σ|c_k|²≤sup‖x_j‖²，故由完备性 x=Σc_ke_k∈K。对有限线性组合先检查内积收敛，再用一致范数界和稠密性推广到 K，借对 K 的正交投影推广到整个空间。Riesz 表示说明这正是弱收敛。正交归一序列弱趋零而范数恒为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:PT-TRANSLATION": {
+      "target_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "content_hash": "d2652b5d82124791db34d297824bc0e4975b7389dde56e067e2cb50c868615b6",
+      "steps": {
+        "PT214:PT-TRANSLATION:density": {
+          "text": "[density] 对 F∈L²(ℝⁿ)，C_c 稠密。紧支撑连续函数平移在 L² 中连续（共同紧支撑且一致连续），一般 F 由平移等距和稠密性推广。卷积差用 Jensen 和 Tonelli 得 ‖ρ_ε*F−F‖₂²≤∫ρ_ε(y)‖F(·−y)−F‖₂²dy→0。分布检验给全空间 H¹ 的导数与平移、卷积交换，从而同样 H¹ 收敛；开集的紧子区局部可先截断，再由此光滑逼近。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:PT-HALF": {
+      "target_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "content_hash": "ec994c75644a8d512b66cb0b573c345f683c4fbb9249b63ff8b259ade5197fc1",
+      "steps": {
+        "PT214:PT-HALF:estimate": {
+          "text": "[estimate] 在 H={t>0}，对光滑到边界且紧支撑的 v，法向微积分给 |v(x′,0)|²=−2Re∫₀^∞ overline(v)∂_t v dt，远端项为零。对 x′ 积分并用 Cauchy–Schwarz，‖v(·,0)‖₂²≤2‖v‖₂‖∂_t v‖₂≤‖v‖²_{H¹}。半盒局部取截断，常数还依赖截断导数与图卡尺寸。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-HALF:dense": {
+          "text": "[dense] 先用大尺度截断把 v∈H¹(H) 的支撑限制在有界闭半球，乘积法则及尾部积分给 H¹ 收敛。对有界支撑的 v，把 v 及各个弱导数分别按 L² 零延拓，不预设零延拓过程在全空间有弱导数。先用 v(x′,t+δ) 将定义扩至 t>−δ，再卷积半径 δ/2，在 t≥0 所有取样都在原半空间内。该光滑函数及其导数在 H 上分别是各 L² 零延拓的平移卷积；全空间 L² 平移与卷积连续给 H¹ 逼近。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 173
+        },
+        "PT214:PT-HALF:unique": {
+          "text": "[unique] 边界估计使任意这样的逼近列边界限制在 L² 中 Cauchy，两逼近列的差趋零，故极限只依赖 H¹ 等价类。由线性和连续性唯一延拓。若 v 还在闭半空间连续，局部连续性和紧支撑使上述平移光滑在边界的紧集上一致逼近经典值，故迹与经典值一致。边界使用 (n−1) 维测度，n=1 时为点的计数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 381
+        }
+      }
+    },
+    "PT214:PT-CHART": {
+      "target_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "content_hash": "084e2f592d1c252ac9bac31419a7faf917ac8547cdb5da58e4ff9f0e50ec8f98",
+      "steps": {
+        "PT214:PT-CHART:shear": {
+          "text": "[shear] 有界 Lipschitz 边界经刚性坐标在有限个图卡中写成 t=φ(x′)，区域局部为 t>φ(x′)。展平用 S(x′,s)=(x′,s+φ(x′))，双向 Lipschitz；对积分，由 Fubini 在竖直线作平移可知体积保持，故 L² 范数转移。图面映射 x′↦(x′,φ(x′)) 及其投影双向 Lipschitz；Hausdorff 测度由直径覆盖定义，L-Lipschitz 映射使 (n−1) 维测度至多乘 L^{n−1}，故图面范数与底面范数等价，无需精确面积密度。图面 Fubini 给 n 维零测。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-CHART:gradient": {
+          "text": "[gradient] 对内部紧子图先平滑 φ。其平滑近似局部一致收敛且各偏导一致有界（差商由 Lipschitz 常数控制）；在任一紧盒可抽 L² 弱子列，检验函数分部积分识别为 φ 的弱偏导，且界传到极限（对水平集积分检验）。对光滑 v，光滑剪切的导数公式传到弱极限：光滑 v 的系数在内部紧集一致收敛，乘有界弱收敛的 ∂φ 仍可配对。因此 ∂_{x_i}(v∘S)=(∂_{x_i}v)∘S+(∂_tv)∘S·∂_iφ，∂_s(v∘S)=(∂_tv)∘S。再对一般 v 在内部紧子图用局部 H¹ 光滑逼近和体积保持传递等式。逐步穷尽开图，得整体范数上界；反向以 −φ 同理。只对该剪切使用这些公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 270
+        }
+      }
+    },
+    "PT214:PT-EXTEND": {
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "content_hash": "ba1a34865687050725be2a982ee298e830085eec47a1ca01667b0f28937f6709",
+      "steps": {
+        "PT214:PT-EXTEND:reflection": {
+          "text": "[reflection] 对半空间先在 PT-HALF 的光滑逼近类上定义 ṽ(x′,s)=v(x′,|s|)。在两半空间分别积分分部，切向无界面项，法向边界项因两侧取值相同对消。各弱导数在下方反射，法向带负号。‖ṽ‖_{H¹(ℝⁿ)}²=2‖v‖_{H¹(H)}²，故按稠密性和完备性有连续线性反射算子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-EXTEND:localize": {
+          "text": "[localize] 取有限 Lipschitz 图卡及内域覆盖，用从属光滑分片单位将 u 分解。分片覆盖可缩小，选光滑截断在缩小覆盖上为 1 再除以总和。边界部分的支撑紧含图卡侧边和上下边之间，展平后可选对称高度的小柱，使反射支撑仍在原图内。把局部乘积在侧外零延拓成半空间函数，反射，拉回，按图外取零（必要时以图卡内截断保持支撑）。内部部分直接零延拓。剪切范数界、乘积法则和有限求和给连续线性 E:H¹(Ω)→H¹(ℝⁿ)，在 Ω 内等于 u 且像支撑在固定大盒内。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 157
+        },
+        "PT214:PT-EXTEND:distinguish": {
+          "text": "[distinguish] 对任意开集，H₀¹ 的零延拓由测试函数等距延拓再取闭包，任意 H¹ 函数的零延拓则可能在界面产生跳跃分布，例如半区间上常数 1。反射算子扩的是已知内部函数；边界 H^{1/2} 的右逆输入是边界数据，另需分数阶迹定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 393
+        }
+      }
+    },
+    "PT214:PDE-TRACE": {
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "content_hash": "2c6da5eb36f6a6f2af2a802a8fe081cdf5d5cc4b64282a28e4ee02b5466a5915",
+      "steps": {
+        "PT214:PDE-TRACE:representatives": {
+          "text": "[representatives] H¹ 按体积 a.e. 取商，边界图面是体积零测，任意给代表在图面赋值不决定边界表面等价类。H₀¹ 的基本定义先取内部测试函数的 H¹ 闭包。以下由连续延拓定义迹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PDE-TRACE:global": {
+          "text": "[global] 用 PT-EXTEND 的有界反射延拓后在 ℝⁿ 卷积，则光滑限制在 H¹(Ω) 中稠密。在光滑到闭域的 v 上，取局部光滑截断，以剪切展平。该展平乘积在闭半图连续，PT-HALF 的连续值兼容性和图面测度比较给每片边界限制的 L² 范数≤C‖v‖_{H¹(Ω)}。有限求和得全局估计。在光滑稠密类上连续延拓定义唯一的线性 Tr；不同图卡共享同一光滑限制的极限，故胶合一致。一般连续到闭域的 u 用局部展平半空间迹：局部平移光滑的统一极限是经典限制。这些局部算子在光滑稠密类与 Tr 一致，连续性推广到 u。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 102
+        },
+        "PT214:PDE-TRACE:forward": {
+          "text": "[forward] 每个内部测试函数的经典边界限制为零，沿 H₀¹ 的定义取 H¹ 极限，再用连续性得 H₀¹⊂ker Tr。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 367
+        },
+        "PT214:PDE-TRACE:zero-extension": {
+          "text": "[zero-extension] 若 Tr u=0，局部边界分片的展平函数 w 也有零半空间迹（局部算子从光滑限制延拓，并与乘光滑因子的边界限制交换）。取 PT-HALF 的逼近 w_j。对全空间测试函数积分分部时，法向会出现 w_j(·,0) 配对项，该项由 L² 迹趋零；所有体积项因 H¹ 收敛收敛。因而 w 的零延拓属于 H¹，弱梯度是对应零延拓；切向本无界面项。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 432
+        },
+        "PT214:PDE-TRACE:inward": {
+          "text": "[inward] 把 w 的 H¹ 零延拓向 s>0 平移 δ（函数取 w̃(x′,s−δ)）；支撑离边界至少 δ，仍位于展平图内（δ 小于原有侧上下余量）。卷积半径<δ/2 仍紧支撑在半空间内部，H¹ 收敛至 w。拉回域内虽然因 φ 仅 Lipschitz 而不必光滑，但支撑紧含 Ω，且以图卡范数界保持 H¹ 收敛。把每个拉回函数再零延拓并以小于其离 ∂Ω 距离的半径光滑到 C_c^∞(Ω)，选误差趋零。内部片直接光滑；有限拼合得到 u∈H₀¹。一般开集是否有合适迹及刻画要另行核查。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 620
+        }
+      }
+    },
+    "PT214:PT-HALFORDER": {
+      "target_id": "mg:e04852ba-f87d-59e5-8637-a6ec2f0fe865",
+      "content_hash": "945757a84eaed508926030c48d16430c31b95f5e8ac7b5499d1831846b1ce95d",
+      "steps": {
+        "PT214:PT-HALFORDER:source": {
+          "text": "[source] 外部技术定理：有界 Lipschitz 域中，Tr:H¹→H^{1/2}(∂Ω) 有界满射并有有界线性右逆。n≥2 时用图卡分片与图面坐标定义范数：各边界局部化坐标函数 g_j（零延拓到 ℝ^{n−1}）的 ‖g_j‖₂² 加双重积分 ∫∫|g_j(x)−g_j(y)|²/|x−y|^n dxdy，有限片求和；等价范数可直接用紧边界的表面测度 Gagliardo 范数。图卡双向 Lipschitz 比较距离和测度，光滑分片乘法有界，因为乘子的差≤C min(1,|x−y|)，乘出项在对角附近可积且远处核可积；用共同细化得到等价。n=1 时有限端点用 Euclidean 范数，可用端点附近分片线性函数抬升。n≥2 的分数阶界、满射及抬升引用本节点书目；PDE-TRACE 的 L² 迹由共同稠密光滑限制保证等于这条迹再嵌入 L²，值域为 H^{1/2} 而不作 L² 普遍满射声明。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:PT-RELLICH": {
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "content_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "steps": {
+        "PT214:PT-RELLICH:extension": {
+          "text": "[extension] 令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:PT-CACTION": {
+      "target_id": "mg:57b321ba-a6e6-5709-9a31-f4793495f3cb",
+      "content_hash": "1d5253c9c345af7d3d8ef0b600a33d4ea8fd7f3fd1f97e2bc20f9c89a1a7af5e",
+      "steps": {
+        "PT214:PT-CACTION:local-test": {
+          "text": "[local-test] 取相对紧球 B_R⊂⊂Ω（闭包也在 Ω），η∈C_c^∞(B_R)，0≤η≤1，在 B_r 上为 1。对任意常数 c，w=u−c。η²w 是紧支撑 H¹，按局部光滑逼近可作为弱测试，右左两端由 L²、L∞ 连续性传递，无需二阶导数。∇(η²w)=η²∇u+2ηw∇η。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-CACTION:energy": {
+          "text": "[energy] 令 X=‖η∇u‖₂，Y=‖w∇η‖₂，F=‖ηf‖₂，W=‖ηw‖₂。λX²≤2ΛXY+FW≤(λ/2)X²+(2Λ²/λ)Y²+FW。即 X²≤(4Λ²/λ²)Y²+(2/λ)FW。取 ‖∇η‖∞≤C/(R−r)，再用 Young 分拆 FW，得 ‖∇u‖²_{L²(B_r)}≤C[(R−r)⁻²‖u−c‖²_{L²(B_R)}+(R−r)²‖f‖²_{L²(B_R)}]，C 只依椭圆参数与截断的维数常数。A 仅要求有界可测且椭圆；估计本身只控制一阶能量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 149
+        }
+      }
+    },
+    "PT214:PT-QUOTIENT": {
+      "target_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "content_hash": "8746d19c35acc1d1dd3b7f42d20b316714d875814379ed6421846f58b3d2765c",
+      "steps": {
+        "PT214:PT-QUOTIENT:algebra": {
+          "text": "[algebra] 设 D_i^h u(x)=(u(x+he_i)−u(x))/h，要求 x 及 x+he_i 在域内；局部估计额外要求中间整段在较大区域。直接展开 D^h(ab)=(a(·+he_i))D^h b+(D^h a)b。对支持与平移均留在域内的 φ，变元平移给 ∫D^h u φ=−∫u D^{−h}φ，积分扩至含支持的同一内域即可。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-QUOTIENT:bound": {
+          "text": "[bound] 令 W⊂⊂U⊂⊂Ω，|h|<dist(W,ℝⁿ∖U)，且不跨出 U。光滑 u 有 D^h u(x)=∫₀¹ ∂ᵢu(x+the_i)dt，连续偏导使其在紧集上一致收敛到 ∂ᵢu。Jensen 与平移不变给 ‖D^h u‖_{L²(W)}≤‖∂ᵢu‖_{L²(U)}。对 H¹ 可固定 h 在包含整段的内域光滑逼近，再传到极限。同法对 W^{1,∞}_loc 系数由平滑梯度一致有界及局部收敛得到 ‖D^h A‖∞≤‖∂ᵢA‖∞（逐分量或矩阵算子范数）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 176
+        },
+        "PT214:PT-QUOTIENT:weak": {
+          "text": "[weak] 反过来，若 v∈L²(U)，且沿 h_j→0 有 ‖D_i^{h_j}v‖_{L²(W)}≤C，则 L²(W) Hilbert 弱紧性给子列弱趋 g，‖g‖≤C（弱下半连续性可用与 g 的内积验证）。对 φ∈C_c^∞(W)，离散分部积分和 D^{−h_j}φ→∂ᵢφ（含支撑的 L²）给 ∫gφ=−∫v∂ᵢφ，故 ∂ᵢv=g。应用于 v=∂_j u 即识别二阶弱导数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 412
+        }
+      }
+    },
+    "PT214:PT-INTH2": {
+      "target_id": "mg:c7ba6433-e0cf-57e7-b218-9d0a08f56e22",
+      "content_hash": "f38fa01ca8a513051f6499abadc8056eded008320a08954f73ab3de2dd2a2896",
+      "steps": {
+        "PT214:PT-INTH2:test": {
+          "text": "[test] 给 V⊂⊂U⊂⊂Ω，选 V 上为 1、紧支撑在 U 的光滑 η∈[0,1]。固定 i，取 |h| 小于截断支撑至 ∂U 的一半距离，使涉及的正负平移一直在 U。写 w=D_i^h u、ζ=η²w、φ=−D_i^{−h}ζ。固定 h 时 w 在内域是 H¹（导数与平移交换），故 φ 为紧支撑 H¹，可由光滑逼近合法测试。由差商分部和乘积公式得 ∫[A(x+h e_i)∇w+(D^h A)∇u]·∇ζ=−∫f D^{−h}ζ。此处 f 保持原形。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-INTH2:absorption": {
+          "text": "[absorption] 记 X=‖η∇w‖₂，B=‖u‖_{H¹(U)}，F=‖f‖_{L²(U)}，L 为系数弱导数界，Λ 为系数范数界。差商界给截断区域 ‖w‖₂≤B。主项≥λX²。由 ∇ζ=η²∇w+2ηw∇η，主项交叉部分≤2Λ‖∇η‖∞BX，系数差项≤LB(X+2‖∇η‖∞B)。右侧≤F‖D^{−h}ζ‖₂≤F‖∂ᵢζ‖₂≤F(X+2‖∇η‖∞B)，用 ζ 的全空间零延拓计算该范数。Young 吸收所有含 X 的项至 λX²/2，得 X²≤C(B²+F²)，C 与 h 无关，只依 n、λ、Λ、局部 W^{1,∞} 界及 η。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 232
+        },
+        "PT214:PT-INTH2:limit": {
+          "text": "[limit] 在 V 上 η=1，因此对每个 i,j 有 ‖D_i^h ∂_j u‖_{L²(V)}≤C(B+F)。用差商弱识别引理（内部使用 Hilbert 弱紧性）取得 ∂ᵢ∂ⱼu∈L²(V) 及相同界；有限对求和连同一阶范数得 ‖u‖_{H²(V)}≤C(‖u‖_{H¹(U)}+‖f‖_{L²(U)})。无需边界几何，也未作经典求导。Caccioppoli 是同类局部能量方法，但这里测试的是差商并须估计 D^h A。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 505
+        }
+      }
+    },
+    "PT214:PDE-JUMP-COEFF": {
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "content_hash": "d0d4d9da1ae9adfb4efae8e3f58f6694d63c18b6db5dbea7585fb38ab9e556d6",
+      "steps": {
+        "PT214:PDE-JUMP-COEFF:flux": {
+          "text": "[flux] 沿用 a=1,2 与 q=5/12−x。∫₀^{1/2}q=1/12，(1/2)∫_{1/2}^{1}q=−1/12，始终积分得到连续分片二次 u 且 u(0)=u(1)=0。其一阶弱导数 q/a 有界，因接点值相同，分部积分内部项抵消。由迹与零迹刻画得 u∈H₀¹。因 au′=q a.e.，对内部测试 ∫au′v′=−∫q′v=∫v，密度给全部 H₀¹ 测试，椭圆弱解定理给唯一。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PDE-JUMP-COEFF:failure": {
+          "text": "[failure] q(1/2)=−1/12，故斜率左右分别 −1/12 与 −1/24，跳幅为 1/24。u″ 分布为分片经典二阶导数（−1、−1/2），再加 (1/24)δ_{1/2}。点质量无 L² 代表：取在接点等于 1、支撑缩到接点的光滑测试，L² 范数趋零而点质量配对不变。故 u 在任何包含接点的内区都非 H²。A 的差商近接点幅值为 1/|h|，故不满足内点定理要求的系数差商界。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 201
+        }
+      }
+    },
+    "PT214:PT-CORNER": {
+      "target_id": "mg:cb118b26-4263-54cf-b15c-3cef14381687",
+      "content_hash": "2a1571c12e1ddd25ceab6c352d49d5cfc670fcb3dc2bce33de4d25b517417f58",
+      "steps": {
+        "PT214:PT-CORNER:construct": {
+          "text": "[construct] 取 Ω={0<r<1,0<θ<3π/2}，边界为 Lipschitz（凹角经旋转为 Lipschitz 图）。取径向 χ∈C∞，χ=1 于 r≤1/4，χ=0 于 r≥1/2，a=2/3。u=χr^a sin(aθ) 到闭域连续且在两直边与外弧、原点均为零。近原点 |u|≤r^a、|∇u|≤Cr^{a−1}，极坐标面积 r dr dθ 给 L² 及梯度平方可积（2a−1>−1）。原点在边界，内部测试支撑与之有正距离，故这些经典导数也是真正弱导数。由零迹刻画得 H₀¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-CORNER:pde": {
+          "text": "[pde] 在 r>0，Δ(r^a sin(aθ))=0，来自 ∂rr+r⁻¹∂r+r⁻²∂θθ 的直接计算；故 f=−[χ″+(2a+1)χ′/r]r^a sin(aθ) 仅支撑在 1/4≤r≤1/2 且有界。内部经典分部积分给弱式，再用 H₀¹ 密度传递到所有弱测试；齐次 Poisson 理论给唯一。u 在远离角点的区域光滑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 250
+        },
+        "PT214:PT-CORNER:diverge": {
+          "text": "[diverge] 近角点 ∂rr u=a(a−1)r^{a−2}sin(aθ)。在固定角子区间上正弦有正下界，平方积分下界含 ∫₀^{1/4} r^{2a−3}dr，指数 −5/3，发散。若 Cartesian Hessian 各分量在 L²，则其在单位径向双作用也在 L²，与该径向二阶量矛盾。这是边界导致的全局 H² 失败；任意内紧集离角有正距离。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 418
+        }
+      }
+    },
+    "PT214:PT-DIRICHLET": {
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "content_hash": "a6b5f31da6c93130d725c243a2193c28e2b0334afe013a953d26c87058ad58bf",
+      "steps": {
+        "PT214:PT-DIRICHLET:lift": {
+          "text": "[lift] 对有界 Lipschitz Ω，实 A 满足有界与椭圆，F∈H⁻¹，g∈H^{1/2}(∂Ω)。调用分数阶迹右逆 R，置 G=Rg。则 u=G+w 取迹为 g 当且仅当 w∈H₀¹，使用零迹刻画。弱方程变成 a(w,v)=F(v)−∫(A∇G)·∇v。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-DIRICHLET:estimate": {
+          "text": "[estimate] 在 H₀¹ 的等价梯度范数下，右端界为 ‖F‖_{∇,*}+Λ‖∇G‖₂。a 的有界常数≤Λ，强制常数≥λ。Lax–Milgram 给 w 唯一和 ‖∇w‖₂≤λ⁻¹(‖F‖_{∇,*}+Λ‖∇G‖₂)。由 Poincaré 合并得到 ‖u‖_{H¹}≤C(‖F‖_{H⁻¹}+‖g‖_{H^{1/2}})。换另一抬升时解不变，因为两解差属 H₀¹ 且用差作测试、椭圆性使差为零。本节点的分数阶抬升来自外部定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 135
+        }
+      }
+    },
+    "PT214:PT-CEA": {
+      "target_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "content_hash": "90df1a29e85d2d5b883005b7c2eabcf368fea52eb7840aa33015c6ec28f69d85",
+      "steps": {
+        "PT214:PT-CEA:variational": {
+          "text": "[variational] 在有界 Ω 的 H₀¹ 梯度范数下，给连续椭圆双线性型 a 及保形有限维子空间 V_h。连续和离散弱解都由 Lax–Milgram 给出。在离散测试相减得 a(u−u_h,v_h)=0。取任意 w_h，e=u−u_h，得 λ‖e‖²≤a(e,e)=a(e,u−w_h)≤Λ‖e‖‖u−w_h‖，取下确界得 Céa。若 a 对称正定，取由 a 诱导的能量范数，正交直接给精确最佳逼近。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PT-CEA:numerical": {
+          "text": "[numerical] 固定基刚度矩阵对称情形 SPD，因为非零系数向量表示非零试探函数，二次型正。连续误差 u−u_h 与代数误差 u_h−u_h^{iter} 分别由逼近与离散求解控制；可分别界定并用三角不等式（对称时甚至能量正交）。NI-POISSON-FEM 及 NI-POISSON-ENERGY 是一维实例；CG 在精确算术中控制离散 SPD 系统误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 207
+        },
+        "PT214:PT-CEA:approximation": {
+          "text": "[approximation] 一维分片线性节点插值 I_hu 对 H² 函数有 ‖(u−I_hu)′‖₂≤h‖u″‖₂：每小区间插值斜率是 u′ 平均值，用 |v(x)−v(y)|≤|x−y|^{1/2}‖v′‖_{L²(K)}（H¹ 一维绝对连续代表由积分原函数与弱导零为常数获得），平均后平方积分并求和。故 H² 时能代入 Céa；弱解存在性本身不提供该正则性。未假定任意 Lipschitz 域的全局 H² 或未经证明的高阶插值率。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 392
+        }
+      }
+    },
+    "PT214:PDE-H01": {
+      "target_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "content_hash": "25b96cb77e2e871be574d4198163725130ce07f8babe599dfb50c12f9902499e",
+      "steps": {
+        "PT214:PDE-H01:meaning": {
+          "text": "[meaning] 闭包定义适用于任意开集；对有界 Lipschitz 区域，零迹等价性在 PDE-TRACE 节点推导。本节点为定义，不沿反向证明建立回边。另可直接把内部测试函数逐项零延拓到 ℝⁿ，范数不变，故 H₀¹ 的零延拓有全空间弱梯度。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:FA-WEAK": {
+      "target_id": "mg:79a3c2c7-75d6-576a-a519-652c46c462db",
+      "content_hash": "86ef677845a145a867734b0191e08fea8167ec2a0fc2fdf73204c498e07cfe99",
+      "steps": {
+        "PT214:FA-WEAK:scope": {
+          "text": "[scope] 若 x_n→x 于范数，对任意连续线性泛函 ℓ，有 |ℓ(x_n−x)|≤‖ℓ‖‖x_n−x‖→0。Hilbert 空间中 Riesz 表示把所有此类测试化为内积；弱子列紧性在 PT-WEAK 内证明。配固定正交归一系的系数平方可和，故归一向量列弱趋零但范数恒 1。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:PDE-POISSON-CLASSIC": {
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "content_hash": "9149a631641034137339d5ccfac99b98d259b20582b332fe7547f4ace15105c6",
+      "steps": {
+        "PT214:PDE-POISSON-CLASSIC:equation": {
+          "text": "[equation] 对 u∈C²(Ω)∩H₀¹ 且 f=−Δu∈L²，先对内部测试函数分部积分，用光滑弱导计算及无边界项得 ∫∇u·∇v=∫fv。沿测试函数 H¹ 闭包逼近，把等式推广到 H₀¹，Cauchy–Schwarz 保证两端收敛，即旧 Poisson 弱形式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:PDE-POISSON-CLASSIC:boundary": {
+          "text": "[boundary] 若 Ω 有界 Lipschitz 且 u 还属于 C¹(闭Ω)，则 u 与 ∇u 有界故为 H¹；若经典连续边值为零，由已证明的 L² 迹与零核刻画得 u∈H₀¹。此方向只需 L² 迹和零核刻画。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 138
+        }
+      }
+    },
+    "PT214:PDE-INTERVAL": {
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "content_hash": "1d2e54a2734f81b6d596e037097cf6733cb164e75601751bd302819c164e31fc",
+      "steps": {
+        "PT214:PDE-INTERVAL:example": {
+          "text": "[example] u=x(1−x)/2 在 [0,1] 光滑且经典端值为零，由迹刻画属于 H₀¹。按上述经典到弱解计算，−u″=1 给弱式，再由齐次 Dirichlet 定理得唯一。取 v=u 得 ∫|u′|²=∫u=1/12，故能量 J(u)=−1/24。直接积分确认为 ∫₀¹(1/2−x)²dx=1/12。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PT214:NI-POISSON-ENERGY": {
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "content_hash": "225dcf73ae77d515e8bd7ed15ec43e252d3a13ba15796f3ded55330bcae4e29f",
+      "steps": {
+        "PT214:NI-POISSON-ENERGY:continuous-discrete": {
+          "text": "[continuous-discrete] 在 (0,1) 上由齐次 Poisson 弱式，连续 u 是能量极小点，因 J(v)−J(u)=½‖(v−u)′‖₂²。连续分片线性且端值为零的 V_h 函数弱导数等于分片斜率（连续拼接消除内界面项），并由迹核等于 H₀¹ 成为保形子空间。离散弱式给 ∫(u−u_h)′v_h′=0，故用能量内积正交得到最佳逼近，也得到在 V_h 上唯一极小点。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PT214:NI-POISSON-ENERGY:algebra": {
+          "text": "[algebra] 一次帽函数基的同一能量在系数空间是 ½xᵀAx−bᵀx；对非零系数，试探函数梯度范数非零，所以 A 为 SPD。CG 迭代的是该矩阵系统，能量误差 ‖x_k−x_h‖_A 对应离散函数与 u_h 的梯度误差。它与 u−u_h 的逼近误差平方相加（由 Galerkin 正交），不会补偿连续解正则性不足。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 197
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:d7da5aed-fe0f-5d31-922a-dbcd78526d71",
+      "source_id": "mg:79a3c2c7-75d6-576a-a519-652c46c462db",
+      "target_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "strict_eligible": true,
+      "target_statement_hash": "d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "source_version_id": "mg:79a3c2c7-75d6-576a-a519-652c46c462db@5daa835c0b5ebd11e73adef3e7f526cfff60e0b2ed68a72dd468b30c5ed7c9e9",
+      "route_id": "PT214:PT-WEAK",
+      "step_id": "PT214:PT-WEAK:coordinates",
+      "step_text_hash": "eee393093b8d1103c6e922448a460a120edbacf625766ab64491cd77f99e34f9",
+      "conditions": [
+        "仅所生成闭子空间需要可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "v15fa:banach",
+        "v15fa:vienna"
+      ],
+      "review_id": "PT214:relation:FA-WEAK->PT-WEAK",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 Hilbert 空间中的有界列 x_j，令 K 为其闭线性张成。对生成列作 Gram–Schmidt 并跳过线性相关项，得有限或可数正交归一基 e_k。按坐标逐次抽子列，再对角抽取，使各 ⟨x_j,e_k⟩ 趋于 c_k。每个有限的 Σ|c_k|²≤sup‖x_j‖²，故由完备性 x=Σc_ke_k∈K。对有限线性组合先检查内积收敛，再用一致范数界和稠密性推广到 K，借对 K 的正交投影推广到整个空间。Riesz 表示说明这正是弱收敛。正交归一序列弱趋零而范数恒为 1。"
+    },
+    {
+      "relation_id": "mg:f4b99994-4e37-5ba7-a0ab-ca8df73930bb",
+      "source_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "target_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "strict_eligible": true,
+      "target_statement_hash": "d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "source_version_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20@2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "route_id": "PT214:PT-WEAK",
+      "step_id": "PT214:PT-WEAK:coordinates",
+      "step_text_hash": "eee393093b8d1103c6e922448a460a120edbacf625766ab64491cd77f99e34f9",
+      "conditions": [
+        "仅所生成闭子空间需要可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "v15fa:hilbert",
+        "v15fa:vienna",
+        "analysis201:hilbert"
+      ],
+      "review_id": "PT214:relation:FA-RIESZ->PT-WEAK",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 Hilbert 空间中的有界列 x_j，令 K 为其闭线性张成。对生成列作 Gram–Schmidt 并跳过线性相关项，得有限或可数正交归一基 e_k。按坐标逐次抽子列，再对角抽取，使各 ⟨x_j,e_k⟩ 趋于 c_k。每个有限的 Σ|c_k|²≤sup‖x_j‖²，故由完备性 x=Σc_ke_k∈K。对有限线性组合先检查内积收敛，再用一致范数界和稠密性推广到 K，借对 K 的正交投影推广到整个空间。Riesz 表示说明这正是弱收敛。正交归一序列弱趋零而范数恒为 1。"
+    },
+    {
+      "relation_id": "mg:be670bcb-d0f1-5d05-bfc6-2700af285be2",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "strict_eligible": true,
+      "target_statement_hash": "d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "PT214:PT-WEAK",
+      "step_id": "PT214:PT-WEAK:coordinates",
+      "step_text_hash": "eee393093b8d1103c6e922448a460a120edbacf625766ab64491cd77f99e34f9",
+      "conditions": [
+        "仅所生成闭子空间需要可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "analysis201:hilbert"
+      ],
+      "review_id": "PT214:relation:K-29C5F1642F->PT-WEAK",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 Hilbert 空间中的有界列 x_j，令 K 为其闭线性张成。对生成列作 Gram–Schmidt 并跳过线性相关项，得有限或可数正交归一基 e_k。按坐标逐次抽子列，再对角抽取，使各 ⟨x_j,e_k⟩ 趋于 c_k。每个有限的 Σ|c_k|²≤sup‖x_j‖²，故由完备性 x=Σc_ke_k∈K。对有限线性组合先检查内积收敛，再用一致范数界和稠密性推广到 K，借对 K 的正交投影推广到整个空间。Riesz 表示说明这正是弱收敛。正交归一序列弱趋零而范数恒为 1。"
+    },
+    {
+      "relation_id": "mg:f36ff52b-898b-53d4-bf28-d6e53ffa7369",
+      "source_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "target_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "strict_eligible": true,
+      "target_statement_hash": "70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "source_version_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0@bb8ef3c06d66e7757b1033404af1fb959d5a8085d6feda6c61cb94ba53fc6085",
+      "route_id": "PT214:PT-TRANSLATION",
+      "step_id": "PT214:PT-TRANSLATION:density",
+      "step_text_hash": "d2652b5d82124791db34d297824bc0e4975b7389dde56e067e2cb50c868615b6",
+      "conditions": [
+        "ℝⁿ；标准非负紧支撑光滑核，质量 1"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "mu:hunter"
+      ],
+      "review_id": "PT214:relation:MU-DENSITY->PT-TRANSLATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 F∈L²(ℝⁿ)，C_c 稠密。紧支撑连续函数平移在 L² 中连续（共同紧支撑且一致连续），一般 F 由平移等距和稠密性推广。卷积差用 Jensen 和 Tonelli 得 ‖ρ_ε*F−F‖₂²≤∫ρ_ε(y)‖F(·−y)−F‖₂²dy→0。分布检验给全空间 H¹ 的导数与平移、卷积交换，从而同样 H¹ 收敛；开集的紧子区局部可先截断，再由此光滑逼近。"
+    },
+    {
+      "relation_id": "mg:b4f8f1b4-9e33-52e3-924a-97ce93e7d230",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "strict_eligible": true,
+      "target_statement_hash": "70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "PT214:PT-TRANSLATION",
+      "step_id": "PT214:PT-TRANSLATION:density",
+      "step_text_hash": "d2652b5d82124791db34d297824bc0e4975b7389dde56e067e2cb50c868615b6",
+      "conditions": [
+        "ℝⁿ；标准非负紧支撑光滑核，质量 1"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "PT214:relation:K-346A749EF1->PT-TRANSLATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 F∈L²(ℝⁿ)，C_c 稠密。紧支撑连续函数平移在 L² 中连续（共同紧支撑且一致连续），一般 F 由平移等距和稠密性推广。卷积差用 Jensen 和 Tonelli 得 ‖ρ_ε*F−F‖₂²≤∫ρ_ε(y)‖F(·−y)−F‖₂²dy→0。分布检验给全空间 H¹ 的导数与平移、卷积交换，从而同样 H¹ 收敛；开集的紧子区局部可先截断，再由此光滑逼近。"
+    },
+    {
+      "relation_id": "mg:e1a5fed1-095b-54e2-bf17-a5734cbd5d71",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "strict_eligible": true,
+      "target_statement_hash": "70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PT214:PT-TRANSLATION",
+      "step_id": "PT214:PT-TRANSLATION:density",
+      "step_text_hash": "d2652b5d82124791db34d297824bc0e4975b7389dde56e067e2cb50c868615b6",
+      "conditions": [
+        "ℝⁿ；标准非负紧支撑光滑核，质量 1"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKDERIV->PT-TRANSLATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 F∈L²(ℝⁿ)，C_c 稠密。紧支撑连续函数平移在 L² 中连续（共同紧支撑且一致连续），一般 F 由平移等距和稠密性推广。卷积差用 Jensen 和 Tonelli 得 ‖ρ_ε*F−F‖₂²≤∫ρ_ε(y)‖F(·−y)−F‖₂²dy→0。分布检验给全空间 H¹ 的导数与平移、卷积交换，从而同样 H¹ 收敛；开集的紧子区局部可先截断，再由此光滑逼近。"
+    },
+    {
+      "relation_id": "mg:32e8560f-a781-5ca5-ab3f-ac5b39137c61",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "strict_eligible": true,
+      "target_statement_hash": "04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "PT214:PT-HALF",
+      "step_id": "PT214:PT-HALF:estimate",
+      "step_text_hash": "f2fa6c93baf10bd933fea4a28a8e4ee47abb90e50632ddece419baadf818c6dc",
+      "conditions": [
+        "半空间 x_n>0；边界按 n−1 维测度"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "PT214:relation:K-DC647BF845->PT-HALF",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H={t>0}，对光滑到边界且紧支撑的 v，法向微积分给 |v(x′,0)|²=−2Re∫₀^∞ overline(v)∂_t v dt，远端项为零。对 x′ 积分并用 Cauchy–Schwarz，‖v(·,0)‖₂²≤2‖v‖₂‖∂_t v‖₂≤‖v‖²_{H¹}。半盒局部取截断，常数还依赖截断导数与图卡尺寸。"
+    },
+    {
+      "relation_id": "mg:7c6d9313-a636-59df-a217-570aeab3da24",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "strict_eligible": true,
+      "target_statement_hash": "04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PT214:PT-HALF",
+      "step_id": "PT214:PT-HALF:estimate",
+      "step_text_hash": "f2fa6c93baf10bd933fea4a28a8e4ee47abb90e50632ddece419baadf818c6dc",
+      "conditions": [
+        "半空间 x_n>0；边界按 n−1 维测度"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:K-2ECA052C93->PT-HALF",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H={t>0}，对光滑到边界且紧支撑的 v，法向微积分给 |v(x′,0)|²=−2Re∫₀^∞ overline(v)∂_t v dt，远端项为零。对 x′ 积分并用 Cauchy–Schwarz，‖v(·,0)‖₂²≤2‖v‖₂‖∂_t v‖₂≤‖v‖²_{H¹}。半盒局部取截断，常数还依赖截断导数与图卡尺寸。"
+    },
+    {
+      "relation_id": "mg:c621df84-a526-5599-a472-accbb2022f24",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "strict_eligible": true,
+      "target_statement_hash": "04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-HALF",
+      "step_id": "PT214:PT-HALF:dense",
+      "step_text_hash": "99cccd02578f5870bfcd97ca383d9fbd5fd21e804319e4ff85383753dee3181c",
+      "conditions": [
+        "半空间 x_n>0；边界按 n−1 维测度"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-HALF",
+      "verification_level": "written_use_checked",
+      "actual_use": "先用大尺度截断把 v∈H¹(H) 的支撑限制在有界闭半球，乘积法则及尾部积分给 H¹ 收敛。对有界支撑的 v，把 v 及各个弱导数分别按 L² 零延拓，不预设零延拓过程在全空间有弱导数。先用 v(x′,t+δ) 将定义扩至 t>−δ，再卷积半径 δ/2，在 t≥0 所有取样都在原半空间内。该光滑函数及其导数在 H 上分别是各 L² 零延拓的平移卷积；全空间 L² 平移与卷积连续给 H¹ 逼近。"
+    },
+    {
+      "relation_id": "mg:80ffaa7e-f046-51d5-9af9-4dfd2032592a",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "strict_eligible": true,
+      "target_statement_hash": "04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PT214:PT-HALF",
+      "step_id": "PT214:PT-HALF:dense",
+      "step_text_hash": "99cccd02578f5870bfcd97ca383d9fbd5fd21e804319e4ff85383753dee3181c",
+      "conditions": [
+        "半空间 x_n>0；边界按 n−1 维测度"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKCALC->PT-HALF",
+      "verification_level": "written_use_checked",
+      "actual_use": "先用大尺度截断把 v∈H¹(H) 的支撑限制在有界闭半球，乘积法则及尾部积分给 H¹ 收敛。对有界支撑的 v，把 v 及各个弱导数分别按 L² 零延拓，不预设零延拓过程在全空间有弱导数。先用 v(x′,t+δ) 将定义扩至 t>−δ，再卷积半径 δ/2，在 t≥0 所有取样都在原半空间内。该光滑函数及其导数在 H 上分别是各 L² 零延拓的平移卷积；全空间 L² 平移与卷积连续给 H¹ 逼近。"
+    },
+    {
+      "relation_id": "mg:ac34c64a-d9f7-579c-b764-079a93cbbf9c",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "strict_eligible": true,
+      "target_statement_hash": "0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "PT214:PT-CHART",
+      "step_id": "PT214:PT-CHART:shear",
+      "step_text_hash": "525e3be209233497de5bdaff18ce6680d45e9b6df19392b29bcdc17c396dd680",
+      "conditions": [
+        "Lipschitz 图；局部刚性坐标；n=1 时用端点"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "PT214:relation:K-346A749EF1->PT-CHART",
+      "verification_level": "written_use_checked",
+      "actual_use": "有界 Lipschitz 边界经刚性坐标在有限个图卡中写成 t=φ(x′)，区域局部为 t>φ(x′)。展平用 S(x′,s)=(x′,s+φ(x′))，双向 Lipschitz；对积分，由 Fubini 在竖直线作平移可知体积保持，故 L² 范数转移。图面映射 x′↦(x′,φ(x′)) 及其投影双向 Lipschitz；Hausdorff 测度由直径覆盖定义，L-Lipschitz 映射使 (n−1) 维测度至多乘 L^{n−1}，故图面范数与底面范数等价，无需精确面积密度。图面 Fubini 给 n 维零测。"
+    },
+    {
+      "relation_id": "mg:3ad536d9-a38d-5d07-8393-a2dba8e19634",
+      "source_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "target_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "strict_eligible": true,
+      "target_statement_hash": "0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "source_version_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521@d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "route_id": "PT214:PT-CHART",
+      "step_id": "PT214:PT-CHART:gradient",
+      "step_text_hash": "cfd1bb6103243ea9bc26819e033a1ec7c118bed032492b0ebcff1f660e925098",
+      "conditions": [
+        "Lipschitz 图；局部刚性坐标；n=1 时用端点"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-WEAK->PT-CHART",
+      "verification_level": "written_use_checked",
+      "actual_use": "对内部紧子图先平滑 φ。其平滑近似局部一致收敛且各偏导一致有界（差商由 Lipschitz 常数控制）；在任一紧盒可抽 L² 弱子列，检验函数分部积分识别为 φ 的弱偏导，且界传到极限（对水平集积分检验）。对光滑 v，光滑剪切的导数公式传到弱极限：光滑 v 的系数在内部紧集一致收敛，乘有界弱收敛的 ∂φ 仍可配对。因此 ∂_{x_i}(v∘S)=(∂_{x_i}v)∘S+(∂_tv)∘S·∂_iφ，∂_s(v∘S)=(∂_tv)∘S。再对一般 v 在内部紧子图用局部 H¹ 光滑逼近和体积保持传递等式。逐步穷尽开图，得整体范数上界；反向以 −φ 同理。只对该剪切使用这些公式。"
+    },
+    {
+      "relation_id": "mg:1f3d883d-8fc4-58c5-828c-9736719299bd",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "strict_eligible": true,
+      "target_statement_hash": "0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-CHART",
+      "step_id": "PT214:PT-CHART:gradient",
+      "step_text_hash": "cfd1bb6103243ea9bc26819e033a1ec7c118bed032492b0ebcff1f660e925098",
+      "conditions": [
+        "Lipschitz 图；局部刚性坐标；n=1 时用端点"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-CHART",
+      "verification_level": "written_use_checked",
+      "actual_use": "对内部紧子图先平滑 φ。其平滑近似局部一致收敛且各偏导一致有界（差商由 Lipschitz 常数控制）；在任一紧盒可抽 L² 弱子列，检验函数分部积分识别为 φ 的弱偏导，且界传到极限（对水平集积分检验）。对光滑 v，光滑剪切的导数公式传到弱极限：光滑 v 的系数在内部紧集一致收敛，乘有界弱收敛的 ∂φ 仍可配对。因此 ∂_{x_i}(v∘S)=(∂_{x_i}v)∘S+(∂_tv)∘S·∂_iφ，∂_s(v∘S)=(∂_tv)∘S。再对一般 v 在内部紧子图用局部 H¹ 光滑逼近和体积保持传递等式。逐步穷尽开图，得整体范数上界；反向以 −φ 同理。只对该剪切使用这些公式。"
+    },
+    {
+      "relation_id": "mg:6e350c9d-c88b-58d4-81fe-e99d01c89a3d",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "strict_eligible": true,
+      "target_statement_hash": "0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PT214:PT-CHART",
+      "step_id": "PT214:PT-CHART:gradient",
+      "step_text_hash": "cfd1bb6103243ea9bc26819e033a1ec7c118bed032492b0ebcff1f660e925098",
+      "conditions": [
+        "Lipschitz 图；局部刚性坐标；n=1 时用端点"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKDERIV->PT-CHART",
+      "verification_level": "written_use_checked",
+      "actual_use": "对内部紧子图先平滑 φ。其平滑近似局部一致收敛且各偏导一致有界（差商由 Lipschitz 常数控制）；在任一紧盒可抽 L² 弱子列，检验函数分部积分识别为 φ 的弱偏导，且界传到极限（对水平集积分检验）。对光滑 v，光滑剪切的导数公式传到弱极限：光滑 v 的系数在内部紧集一致收敛，乘有界弱收敛的 ∂φ 仍可配对。因此 ∂_{x_i}(v∘S)=(∂_{x_i}v)∘S+(∂_tv)∘S·∂_iφ，∂_s(v∘S)=(∂_tv)∘S。再对一般 v 在内部紧子图用局部 H¹ 光滑逼近和体积保持传递等式。逐步穷尽开图，得整体范数上界；反向以 −φ 同理。只对该剪切使用这些公式。"
+    },
+    {
+      "relation_id": "mg:3036e44c-5d2a-5348-8397-c18ed11ae57a",
+      "source_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658@04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:reflection",
+      "step_text_hash": "f40f57e117455cd166d1f1b8d3f8322236b0fee3510d90e4bd87896f46cc900a",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-HALF->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "对半空间先在 PT-HALF 的光滑逼近类上定义 ṽ(x′,s)=v(x′,|s|)。在两半空间分别积分分部，切向无界面项，法向边界项因两侧取值相同对消。各弱导数在下方反射，法向带负号。‖ṽ‖_{H¹(ℝⁿ)}²=2‖v‖_{H¹(H)}²，故按稠密性和完备性有连续线性反射算子。"
+    },
+    {
+      "relation_id": "mg:f22984ec-999d-5e09-b491-347afef144d1",
+      "source_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20@eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:reflection",
+      "step_text_hash": "f40f57e117455cd166d1f1b8d3f8322236b0fee3510d90e4bd87896f46cc900a",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-COMPLETE->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "对半空间先在 PT-HALF 的光滑逼近类上定义 ṽ(x′,s)=v(x′,|s|)。在两半空间分别积分分部，切向无界面项，法向边界项因两侧取值相同对消。各弱导数在下方反射，法向带负号。‖ṽ‖_{H¹(ℝⁿ)}²=2‖v‖_{H¹(H)}²，故按稠密性和完备性有连续线性反射算子。"
+    },
+    {
+      "relation_id": "mg:ffade834-2d10-5c64-9dda-b383a431c3f7",
+      "source_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1@0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:localize",
+      "step_text_hash": "0adb36c4be38803a3fd45040f429f052c5396ecf5d47b2b265efc5eddf527847",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-CHART->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "取有限 Lipschitz 图卡及内域覆盖，用从属光滑分片单位将 u 分解。分片覆盖可缩小，选光滑截断在缩小覆盖上为 1 再除以总和。边界部分的支撑紧含图卡侧边和上下边之间，展平后可选对称高度的小柱，使反射支撑仍在原图内。把局部乘积在侧外零延拓成半空间函数，反射，拉回，按图外取零（必要时以图卡内截断保持支撑）。内部部分直接零延拓。剪切范数界、乘积法则和有限求和给连续线性 E:H¹(Ω)→H¹(ℝⁿ)，在 Ω 内等于 u 且像支撑在固定大盒内。"
+    },
+    {
+      "relation_id": "mg:83ede30b-3493-5785-9d6e-e3a685e22674",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:localize",
+      "step_text_hash": "0adb36c4be38803a3fd45040f429f052c5396ecf5d47b2b265efc5eddf527847",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKCALC->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "取有限 Lipschitz 图卡及内域覆盖，用从属光滑分片单位将 u 分解。分片覆盖可缩小，选光滑截断在缩小覆盖上为 1 再除以总和。边界部分的支撑紧含图卡侧边和上下边之间，展平后可选对称高度的小柱，使反射支撑仍在原图内。把局部乘积在侧外零延拓成半空间函数，反射，拉回，按图外取零（必要时以图卡内截断保持支撑）。内部部分直接零延拓。剪切范数界、乘积法则和有限求和给连续线性 E:H¹(Ω)→H¹(ℝⁿ)，在 Ω 内等于 u 且像支撑在固定大盒内。"
+    },
+    {
+      "relation_id": "mg:6883135d-4ff4-5a9b-9b58-2152fc4c70fb",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:distinguish",
+      "step_text_hash": "9e7ad8fd36f7b80d315647339e6780313521ab0eddb8c21c65890bdb359e1e73",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H01->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意开集，H₀¹ 的零延拓由测试函数等距延拓再取闭包，任意 H¹ 函数的零延拓则可能在界面产生跳跃分布，例如半区间上常数 1。反射算子扩的是已知内部函数；边界 H^{1/2} 的右逆输入是边界数据，另需分数阶迹定理。"
+    },
+    {
+      "relation_id": "mg:4243efec-535d-5fb6-8c0c-c49faab2154f",
+      "source_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "target_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "strict_eligible": true,
+      "target_statement_hash": "ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "source_version_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78@98f9d7545acb185c9cf10e705582eeaf6a7b37316d00a561906a84483a9ed275",
+      "route_id": "PT214:PT-EXTEND",
+      "step_id": "PT214:PT-EXTEND:distinguish",
+      "step_text_hash": "9e7ad8fd36f7b80d315647339e6780313521ab0eddb8c21c65890bdb359e1e73",
+      "conditions": [
+        "有限图卡、反射及内域截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-ABS->PT-EXTEND",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意开集，H₀¹ 的零延拓由测试函数等距延拓再取闭包，任意 H¹ 函数的零延拓则可能在界面产生跳跃分布，例如半区间上常数 1。反射算子扩的是已知内部函数；边界 H^{1/2} 的右逆输入是边界数据，另需分数阶迹定理。"
+    },
+    {
+      "relation_id": "mg:9bd2b64a-1e9b-5037-82ad-89f1c0a12427",
+      "source_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6@ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:representatives",
+      "step_text_hash": "1410ec30b476bbb3f683b739dfa9b4e7490c38dd1b3fe0cdd5329c3f9c63f29b",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H1->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "H¹ 按体积 a.e. 取商，边界图面是体积零测，任意给代表在图面赋值不决定边界表面等价类。H₀¹ 的基本定义先取内部测试函数的 H¹ 闭包。以下由连续延拓定义迹。"
+    },
+    {
+      "relation_id": "mg:8bc01f86-e549-5865-8d9e-c19983637359",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:representatives",
+      "step_text_hash": "1410ec30b476bbb3f683b739dfa9b4e7490c38dd1b3fe0cdd5329c3f9c63f29b",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H01->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "H¹ 按体积 a.e. 取商，边界图面是体积零测，任意给代表在图面赋值不决定边界表面等价类。H₀¹ 的基本定义先取内部测试函数的 H¹ 闭包。以下由连续延拓定义迹。"
+    },
+    {
+      "relation_id": "mg:4e150686-71ee-57d8-b8b6-9f9437b5eb03",
+      "source_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:d0e12207-af72-53fd-9e09-a1ecaa0aafb1@0ff8aca2020547d8ed86b2ad3a939e8b307b988c05759cc3128dcd2d6ed4b80e",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:representatives",
+      "step_text_hash": "1410ec30b476bbb3f683b739dfa9b4e7490c38dd1b3fe0cdd5329c3f9c63f29b",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-CHART->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "H¹ 按体积 a.e. 取商，边界图面是体积零测，任意给代表在图面赋值不决定边界表面等价类。H₀¹ 的基本定义先取内部测试函数的 H¹ 闭包。以下由连续延拓定义迹。"
+    },
+    {
+      "relation_id": "mg:ae701373-d224-5242-8d81-59c86df13ce3",
+      "source_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c@ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:global",
+      "step_text_hash": "06207dc3e4c5ec970ce6c1981254048515e92c54ca46590c5910a4a2a4508ac2",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-EXTEND->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 PT-EXTEND 的有界反射延拓后在 ℝⁿ 卷积，则光滑限制在 H¹(Ω) 中稠密。在光滑到闭域的 v 上，取局部光滑截断，以剪切展平。该展平乘积在闭半图连续，PT-HALF 的连续值兼容性和图面测度比较给每片边界限制的 L² 范数≤C‖v‖_{H¹(Ω)}。有限求和得全局估计。在光滑稠密类上连续延拓定义唯一的线性 Tr；不同图卡共享同一光滑限制的极限，故胶合一致。一般连续到闭域的 u 用局部展平半空间迹：局部平移光滑的统一极限是经典限制。这些局部算子在光滑稠密类与 Tr 一致，连续性推广到 u。"
+    },
+    {
+      "relation_id": "mg:d9a8d994-a166-5f39-9d12-6d0f67aa429d",
+      "source_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:514d89fc-1193-557c-81cd-f7355e8e4658@04bedadc2be0341c9519cce3bb5de5d555917f179991ef740be60d2dda951542",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:global",
+      "step_text_hash": "06207dc3e4c5ec970ce6c1981254048515e92c54ca46590c5910a4a2a4508ac2",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-HALF->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 PT-EXTEND 的有界反射延拓后在 ℝⁿ 卷积，则光滑限制在 H¹(Ω) 中稠密。在光滑到闭域的 v 上，取局部光滑截断，以剪切展平。该展平乘积在闭半图连续，PT-HALF 的连续值兼容性和图面测度比较给每片边界限制的 L² 范数≤C‖v‖_{H¹(Ω)}。有限求和得全局估计。在光滑稠密类上连续延拓定义唯一的线性 Tr；不同图卡共享同一光滑限制的极限，故胶合一致。一般连续到闭域的 u 用局部展平半空间迹：局部平移光滑的统一极限是经典限制。这些局部算子在光滑稠密类与 Tr 一致，连续性推广到 u。"
+    },
+    {
+      "relation_id": "mg:5760842f-e5d7-51d4-b64b-314e492edc36",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:global",
+      "step_text_hash": "06207dc3e4c5ec970ce6c1981254048515e92c54ca46590c5910a4a2a4508ac2",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 PT-EXTEND 的有界反射延拓后在 ℝⁿ 卷积，则光滑限制在 H¹(Ω) 中稠密。在光滑到闭域的 v 上，取局部光滑截断，以剪切展平。该展平乘积在闭半图连续，PT-HALF 的连续值兼容性和图面测度比较给每片边界限制的 L² 范数≤C‖v‖_{H¹(Ω)}。有限求和得全局估计。在光滑稠密类上连续延拓定义唯一的线性 Tr；不同图卡共享同一光滑限制的极限，故胶合一致。一般连续到闭域的 u 用局部展平半空间迹：局部平移光滑的统一极限是经典限制。这些局部算子在光滑稠密类与 Tr 一致，连续性推广到 u。"
+    },
+    {
+      "relation_id": "mg:50094e09-59ab-50de-9f9b-5b7985fce2a9",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_eligible": true,
+      "target_statement_hash": "0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PT214:PDE-TRACE",
+      "step_id": "PT214:PDE-TRACE:zero-extension",
+      "step_text_hash": "aa0afa2eb5a7cd298200a793acaca55b06377916752203fd82762b05f6dadfc4",
+      "conditions": [
+        "Ω 为有界 Lipschitz 区域；迹采用边界表面测度。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKDERIV->PDE-TRACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 Tr u=0，局部边界分片的展平函数 w 也有零半空间迹（局部算子从光滑限制延拓，并与乘光滑因子的边界限制交换）。取 PT-HALF 的逼近 w_j。对全空间测试函数积分分部时，法向会出现 w_j(·,0) 配对项，该项由 L² 迹趋零；所有体积项因 H¹ 收敛收敛。因而 w 的零延拓属于 H¹，弱梯度是对应零延拓；切向本无界面项。"
+    },
+    {
+      "relation_id": "mg:66251693-02b8-5ab4-ba15-e5c7529c5899",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:e04852ba-f87d-59e5-8637-a6ec2f0fe865",
+      "strict_eligible": true,
+      "target_statement_hash": "9facb68f9660867a5acbe886a75f281db1c1e562b3c20ca8e9520d9d450d3186",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PT-HALFORDER",
+      "step_id": "PT214:PT-HALFORDER:source",
+      "step_text_hash": "945757a84eaed508926030c48d16430c31b95f5e8ac7b5499d1831846b1ce95d",
+      "conditions": [
+        "有界 Lipschitz 域；分数阶范数见正文"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PT-HALFORDER",
+      "verification_level": "written_use_checked",
+      "actual_use": "外部技术定理：有界 Lipschitz 域中，Tr:H¹→H^{1/2}(∂Ω) 有界满射并有有界线性右逆。n≥2 时用图卡分片与图面坐标定义范数：各边界局部化坐标函数 g_j（零延拓到 ℝ^{n−1}）的 ‖g_j‖₂² 加双重积分 ∫∫|g_j(x)−g_j(y)|²/|x−y|^n dxdy，有限片求和；等价范数可直接用紧边界的表面测度 Gagliardo 范数。图卡双向 Lipschitz 比较距离和测度，光滑分片乘法有界，因为乘子的差≤C min(1,|x−y|)，乘出项在对角附近可积且远处核可积；用共同细化得到等价。n=1 时有限端点用 Euclidean 范数，可用端点附近分片线性函数抬升。n≥2 的分数阶界、满射及抬升引用本节点书目；PDE-TRACE 的 L² 迹由共同稠密光滑限制保证等于这条迹再嵌入 L²，值域为 H^{1/2} 而不作 L² 普遍满射声明。"
+    },
+    {
+      "relation_id": "mg:17bc5fdb-f660-57da-a580-577cdd33e370",
+      "source_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c",
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "strict_eligible": true,
+      "target_statement_hash": "643d64efb164e60be600edf6afccfb1520489464192b079c03bdde6d1401fcb6",
+      "source_version_id": "mg:0d5b3ae5-62a8-5d8f-9249-b068e4d0a56c@ef25189f4cfae90cfc2c0baaf9a4cc32f1fb815f990f7d1154adba922d885be6",
+      "route_id": "PT214:PT-RELLICH",
+      "step_id": "PT214:PT-RELLICH:extension",
+      "step_text_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "conditions": [
+        "一般 H¹；此范围需要所用 Lipschitz 延拓"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PT-EXTEND->PT-RELLICH",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。"
+    },
+    {
+      "relation_id": "mg:3c7165de-396c-5d20-855e-fe3f8270bdca",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "strict_eligible": true,
+      "target_statement_hash": "643d64efb164e60be600edf6afccfb1520489464192b079c03bdde6d1401fcb6",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-RELLICH",
+      "step_id": "PT214:PT-RELLICH:extension",
+      "step_text_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "conditions": [
+        "一般 H¹；此范围需要所用 Lipschitz 延拓"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-RELLICH",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。"
+    },
+    {
+      "relation_id": "mg:2a5c22a9-ebc2-5fa6-89eb-06204f7e336a",
+      "source_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "strict_eligible": true,
+      "target_statement_hash": "643d64efb164e60be600edf6afccfb1520489464192b079c03bdde6d1401fcb6",
+      "source_version_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc@e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "route_id": "PT214:PT-RELLICH",
+      "step_id": "PT214:PT-RELLICH:extension",
+      "step_text_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "conditions": [
+        "一般 H¹；此范围需要所用 Lipschitz 延拓"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces",
+        "pde:compact"
+      ],
+      "review_id": "PT214:relation:PDE-RELLICH->PT-RELLICH",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。"
+    },
+    {
+      "relation_id": "mg:a3ccb60a-5c7f-59d7-9848-662f55238d72",
+      "source_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "strict_eligible": true,
+      "target_statement_hash": "643d64efb164e60be600edf6afccfb1520489464192b079c03bdde6d1401fcb6",
+      "source_version_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6@ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "route_id": "PT214:PT-RELLICH",
+      "step_id": "PT214:PT-RELLICH:extension",
+      "step_text_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "conditions": [
+        "一般 H¹；此范围需要所用 Lipschitz 延拓"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H1->PT-RELLICH",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。"
+    },
+    {
+      "relation_id": "mg:b056356e-7737-5625-afe0-ef89cb0b27d9",
+      "source_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "target_id": "mg:e82a63ec-269e-573a-97f8-8bbd6b862a25",
+      "strict_eligible": true,
+      "target_statement_hash": "643d64efb164e60be600edf6afccfb1520489464192b079c03bdde6d1401fcb6",
+      "source_version_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521@d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "route_id": "PT214:PT-RELLICH",
+      "step_id": "PT214:PT-RELLICH:extension",
+      "step_text_hash": "25aaa1e332b4c657565c0aab20df9221d92b64dfd35374f4252488412e2fb516",
+      "conditions": [
+        "一般 H¹；此范围需要所用 Lipschitz 延拓"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-WEAK->PT-RELLICH",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 u_j 在有界 Lipschitz Ω 的 H¹ 中有界。反射拼合的 E u_j 在全空间 H¹ 中一致有界，支撑同在固定盒。取严格包含该盒的更大盒 B，卷积半径足够小给内部测试函数逼近，故 E u_j|_B∈H₀¹(B)。用原有有界任意开集的 PDE-RELLICH 得到 L²(B) 强收敛子列，限制回 Ω 即得 H¹(Ω) 紧嵌入 L²(Ω)。弱 H¹ 子列可另用 Hilbert 弱紧性，其 L² 极限与强极限一致（连续嵌入与弱极限唯一）。旧 H₀¹ 版本无需任何 Lipschitz 条件。"
+    },
+    {
+      "relation_id": "mg:351c47e2-c12d-5775-a867-b12317b99dc7",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:57b321ba-a6e6-5709-9a31-f4793495f3cb",
+      "strict_eligible": true,
+      "target_statement_hash": "32f99248e791738fb4252c1fc7c10cdea21095559e69d1a1082a410b1ea23bd9",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PT214:PT-CACTION",
+      "step_id": "PT214:PT-CACTION:local-test",
+      "step_text_hash": "a5d921efcc14f9a47a48d32e97d415d80bea1329b6e1244afa2d19d2b2558929",
+      "conditions": [
+        "实值；A 有界可测且一致椭圆；f∈L²_loc；u∈H¹_loc"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKCALC->PT-CACTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "取相对紧球 B_R⊂⊂Ω（闭包也在 Ω），η∈C_c^∞(B_R)，0≤η≤1，在 B_r 上为 1。对任意常数 c，w=u−c。η²w 是紧支撑 H¹，按局部光滑逼近可作为弱测试，右左两端由 L²、L∞ 连续性传递，无需二阶导数。∇(η²w)=η²∇u+2ηw∇η。"
+    },
+    {
+      "relation_id": "mg:c76a6072-3193-5f23-ac53-8675c90b0322",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:57b321ba-a6e6-5709-9a31-f4793495f3cb",
+      "strict_eligible": true,
+      "target_statement_hash": "32f99248e791738fb4252c1fc7c10cdea21095559e69d1a1082a410b1ea23bd9",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-CACTION",
+      "step_id": "PT214:PT-CACTION:local-test",
+      "step_text_hash": "a5d921efcc14f9a47a48d32e97d415d80bea1329b6e1244afa2d19d2b2558929",
+      "conditions": [
+        "实值；A 有界可测且一致椭圆；f∈L²_loc；u∈H¹_loc"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-CACTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "取相对紧球 B_R⊂⊂Ω（闭包也在 Ω），η∈C_c^∞(B_R)，0≤η≤1，在 B_r 上为 1。对任意常数 c，w=u−c。η²w 是紧支撑 H¹，按局部光滑逼近可作为弱测试，右左两端由 L²、L∞ 连续性传递，无需二阶导数。∇(η²w)=η²∇u+2ηw∇η。"
+    },
+    {
+      "relation_id": "mg:e3fb5400-a7d3-5d72-8cd1-1bd5cbbccd14",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:57b321ba-a6e6-5709-9a31-f4793495f3cb",
+      "strict_eligible": true,
+      "target_statement_hash": "32f99248e791738fb4252c1fc7c10cdea21095559e69d1a1082a410b1ea23bd9",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PT214:PT-CACTION",
+      "step_id": "PT214:PT-CACTION:energy",
+      "step_text_hash": "0f42af065d31b5ac81fac49ff040eb094ec8652bb3fcf844808632a1f5850957",
+      "conditions": [
+        "实值；A 有界可测且一致椭圆；f∈L²_loc；u∈H¹_loc"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior"
+      ],
+      "review_id": "PT214:relation:K-2ECA052C93->PT-CACTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 X=‖η∇u‖₂，Y=‖w∇η‖₂，F=‖ηf‖₂，W=‖ηw‖₂。λX²≤2ΛXY+FW≤(λ/2)X²+(2Λ²/λ)Y²+FW。即 X²≤(4Λ²/λ²)Y²+(2/λ)FW。取 ‖∇η‖∞≤C/(R−r)，再用 Young 分拆 FW，得 ‖∇u‖²_{L²(B_r)}≤C[(R−r)⁻²‖u−c‖²_{L²(B_R)}+(R−r)²‖f‖²_{L²(B_R)}]，C 只依椭圆参数与截断的维数常数。A 仅要求有界可测且椭圆；估计本身只控制一阶能量。"
+    },
+    {
+      "relation_id": "mg:2e3d08bc-782a-581f-97e2-40c3085ceefc",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "strict_eligible": true,
+      "target_statement_hash": "7a0a82168b67b927c3d15829ea858986d8ac74b0325730ec48528eb481a64e0f",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-QUOTIENT",
+      "step_id": "PT214:PT-QUOTIENT:bound",
+      "step_text_hash": "151f3190dbbbbca41637bb0445e041fc55f61572e0343d535d0f00ad83a71e92",
+      "conditions": [
+        "平移和相关线段保持在较大内域；沿 h_j→0 的一致界已足够"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-QUOTIENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 W⊂⊂U⊂⊂Ω，|h|<dist(W,ℝⁿ∖U)，且不跨出 U。光滑 u 有 D^h u(x)=∫₀¹ ∂ᵢu(x+the_i)dt，连续偏导使其在紧集上一致收敛到 ∂ᵢu。Jensen 与平移不变给 ‖D^h u‖_{L²(W)}≤‖∂ᵢu‖_{L²(U)}。对 H¹ 可固定 h 在包含整段的内域光滑逼近，再传到极限。同法对 W^{1,∞}_loc 系数由平滑梯度一致有界及局部收敛得到 ‖D^h A‖∞≤‖∂ᵢA‖∞（逐分量或矩阵算子范数）。"
+    },
+    {
+      "relation_id": "mg:9034d07a-a144-5dc1-95d8-409d488dc787",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "strict_eligible": true,
+      "target_statement_hash": "7a0a82168b67b927c3d15829ea858986d8ac74b0325730ec48528eb481a64e0f",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "PT214:PT-QUOTIENT",
+      "step_id": "PT214:PT-QUOTIENT:bound",
+      "step_text_hash": "151f3190dbbbbca41637bb0445e041fc55f61572e0343d535d0f00ad83a71e92",
+      "conditions": [
+        "平移和相关线段保持在较大内域；沿 h_j→0 的一致界已足够"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "PT214:relation:K-DC647BF845->PT-QUOTIENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 W⊂⊂U⊂⊂Ω，|h|<dist(W,ℝⁿ∖U)，且不跨出 U。光滑 u 有 D^h u(x)=∫₀¹ ∂ᵢu(x+the_i)dt，连续偏导使其在紧集上一致收敛到 ∂ᵢu。Jensen 与平移不变给 ‖D^h u‖_{L²(W)}≤‖∂ᵢu‖_{L²(U)}。对 H¹ 可固定 h 在包含整段的内域光滑逼近，再传到极限。同法对 W^{1,∞}_loc 系数由平滑梯度一致有界及局部收敛得到 ‖D^h A‖∞≤‖∂ᵢA‖∞（逐分量或矩阵算子范数）。"
+    },
+    {
+      "relation_id": "mg:1517f2d1-704a-547a-b774-7c39d55b67da",
+      "source_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521",
+      "target_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "strict_eligible": true,
+      "target_statement_hash": "7a0a82168b67b927c3d15829ea858986d8ac74b0325730ec48528eb481a64e0f",
+      "source_version_id": "mg:6eadb1d6-072f-5a14-b4b1-9a69b44bf521@d579c5bc3155589853566e1aa3d8a8d515f2f641ae093ec4338206c62ac15d65",
+      "route_id": "PT214:PT-QUOTIENT",
+      "step_id": "PT214:PT-QUOTIENT:weak",
+      "step_text_hash": "3b5c8953ca866c8f561a897239f9e0225e8ae9f32ed5c257463d3344f25151fa",
+      "conditions": [
+        "平移和相关线段保持在较大内域；沿 h_j→0 的一致界已足够"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-WEAK->PT-QUOTIENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "反过来，若 v∈L²(U)，且沿 h_j→0 有 ‖D_i^{h_j}v‖_{L²(W)}≤C，则 L²(W) Hilbert 弱紧性给子列弱趋 g，‖g‖≤C（弱下半连续性可用与 g 的内积验证）。对 φ∈C_c^∞(W)，离散分部积分和 D^{−h_j}φ→∂ᵢφ（含支撑的 L²）给 ∫gφ=−∫v∂ᵢφ，故 ∂ᵢv=g。应用于 v=∂_j u 即识别二阶弱导数。"
+    },
+    {
+      "relation_id": "mg:5a28f40f-658d-5286-bfd3-8a85d5dacbf4",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "strict_eligible": true,
+      "target_statement_hash": "7a0a82168b67b927c3d15829ea858986d8ac74b0325730ec48528eb481a64e0f",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PT214:PT-QUOTIENT",
+      "step_id": "PT214:PT-QUOTIENT:weak",
+      "step_text_hash": "3b5c8953ca866c8f561a897239f9e0225e8ae9f32ed5c257463d3344f25151fa",
+      "conditions": [
+        "平移和相关线段保持在较大内域；沿 h_j→0 的一致界已足够"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKDERIV->PT-QUOTIENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "反过来，若 v∈L²(U)，且沿 h_j→0 有 ‖D_i^{h_j}v‖_{L²(W)}≤C，则 L²(W) Hilbert 弱紧性给子列弱趋 g，‖g‖≤C（弱下半连续性可用与 g 的内积验证）。对 φ∈C_c^∞(W)，离散分部积分和 D^{−h_j}φ→∂ᵢφ（含支撑的 L²）给 ∫gφ=−∫v∂ᵢφ，故 ∂ᵢv=g。应用于 v=∂_j u 即识别二阶弱导数。"
+    },
+    {
+      "relation_id": "mg:0ef1982e-0b25-5653-847e-28a60c0070dd",
+      "source_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb",
+      "target_id": "mg:c7ba6433-e0cf-57e7-b218-9d0a08f56e22",
+      "strict_eligible": true,
+      "target_statement_hash": "acf0bcb949326935387a8b35a5c2d644473793e8f8f93664f9d6b99614fb2c17",
+      "source_version_id": "mg:5bf6202d-52cf-598f-8a70-b5b3786ae0bb@7a0a82168b67b927c3d15829ea858986d8ac74b0325730ec48528eb481a64e0f",
+      "route_id": "PT214:PT-INTH2",
+      "step_id": "PT214:PT-INTH2:test",
+      "step_text_hash": "b4d831d9bcf618969eecbeb227680cc3a4674df0f1287aa76102f087eec9ef0b",
+      "conditions": [
+        "实值；主部散度形式；V⊂⊂U⊂⊂Ω；允许不对称 A"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior"
+      ],
+      "review_id": "PT214:relation:PT-QUOTIENT->PT-INTH2",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 V⊂⊂U⊂⊂Ω，选 V 上为 1、紧支撑在 U 的光滑 η∈[0,1]。固定 i，取 |h| 小于截断支撑至 ∂U 的一半距离，使涉及的正负平移一直在 U。写 w=D_i^h u、ζ=η²w、φ=−D_i^{−h}ζ。固定 h 时 w 在内域是 H¹（导数与平移交换），故 φ 为紧支撑 H¹，可由光滑逼近合法测试。由差商分部和乘积公式得 ∫[A(x+h e_i)∇w+(D^h A)∇u]·∇ζ=−∫f D^{−h}ζ。此处 f 保持原形。"
+    },
+    {
+      "relation_id": "mg:195952ec-8053-500e-aeba-cc79ab9f99ab",
+      "source_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+      "target_id": "mg:c7ba6433-e0cf-57e7-b218-9d0a08f56e22",
+      "strict_eligible": true,
+      "target_statement_hash": "acf0bcb949326935387a8b35a5c2d644473793e8f8f93664f9d6b99614fb2c17",
+      "source_version_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5@70d2b85628fb46f2db300451ec9f0889300caa094af3d0d37f9633ba7103e431",
+      "route_id": "PT214:PT-INTH2",
+      "step_id": "PT214:PT-INTH2:test",
+      "step_text_hash": "b4d831d9bcf618969eecbeb227680cc3a4674df0f1287aa76102f087eec9ef0b",
+      "conditions": [
+        "实值；主部散度形式；V⊂⊂U⊂⊂Ω；允许不对称 A"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PT-TRANSLATION->PT-INTH2",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 V⊂⊂U⊂⊂Ω，选 V 上为 1、紧支撑在 U 的光滑 η∈[0,1]。固定 i，取 |h| 小于截断支撑至 ∂U 的一半距离，使涉及的正负平移一直在 U。写 w=D_i^h u、ζ=η²w、φ=−D_i^{−h}ζ。固定 h 时 w 在内域是 H¹（导数与平移交换），故 φ 为紧支撑 H¹，可由光滑逼近合法测试。由差商分部和乘积公式得 ∫[A(x+h e_i)∇w+(D^h A)∇u]·∇ζ=−∫f D^{−h}ζ。此处 f 保持原形。"
+    },
+    {
+      "relation_id": "mg:dbf120ef-a104-5aa8-b69b-15646c89e179",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:c7ba6433-e0cf-57e7-b218-9d0a08f56e22",
+      "strict_eligible": true,
+      "target_statement_hash": "acf0bcb949326935387a8b35a5c2d644473793e8f8f93664f9d6b99614fb2c17",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PT214:PT-INTH2",
+      "step_id": "PT214:PT-INTH2:test",
+      "step_text_hash": "b4d831d9bcf618969eecbeb227680cc3a4674df0f1287aa76102f087eec9ef0b",
+      "conditions": [
+        "实值；主部散度形式；V⊂⊂U⊂⊂Ω；允许不对称 A"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKCALC->PT-INTH2",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 V⊂⊂U⊂⊂Ω，选 V 上为 1、紧支撑在 U 的光滑 η∈[0,1]。固定 i，取 |h| 小于截断支撑至 ∂U 的一半距离，使涉及的正负平移一直在 U。写 w=D_i^h u、ζ=η²w、φ=−D_i^{−h}ζ。固定 h 时 w 在内域是 H¹（导数与平移交换），故 φ 为紧支撑 H¹，可由光滑逼近合法测试。由差商分部和乘积公式得 ∫[A(x+h e_i)∇w+(D^h A)∇u]·∇ζ=−∫f D^{−h}ζ。此处 f 保持原形。"
+    },
+    {
+      "relation_id": "mg:60f6375e-4769-5a37-a096-6c92a1352741",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:c7ba6433-e0cf-57e7-b218-9d0a08f56e22",
+      "strict_eligible": true,
+      "target_statement_hash": "acf0bcb949326935387a8b35a5c2d644473793e8f8f93664f9d6b99614fb2c17",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PT214:PT-INTH2",
+      "step_id": "PT214:PT-INTH2:absorption",
+      "step_text_hash": "98df816281320918d1dde47d750cbd2b656765e473d8094a600c186a001dabb7",
+      "conditions": [
+        "实值；主部散度形式；V⊂⊂U⊂⊂Ω；允许不对称 A"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:interior"
+      ],
+      "review_id": "PT214:relation:K-2ECA052C93->PT-INTH2",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 X=‖η∇w‖₂，B=‖u‖_{H¹(U)}，F=‖f‖_{L²(U)}，L 为系数弱导数界，Λ 为系数范数界。差商界给截断区域 ‖w‖₂≤B。主项≥λX²。由 ∇ζ=η²∇w+2ηw∇η，主项交叉部分≤2Λ‖∇η‖∞BX，系数差项≤LB(X+2‖∇η‖∞B)。右侧≤F‖D^{−h}ζ‖₂≤F‖∂ᵢζ‖₂≤F(X+2‖∇η‖∞B)，用 ζ 的全空间零延拓计算该范数。Young 吸收所有含 X 的项至 λX²/2，得 X²≤C(B²+F²)，C 与 h 无关，只依 n、λ、Λ、局部 W^{1,∞} 界及 η。"
+    },
+    {
+      "relation_id": "mg:edc61640-792d-5a0d-922a-163190c06693",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PT214:PDE-JUMP-COEFF",
+      "step_id": "PT214:PDE-JUMP-COEFF:flux",
+      "step_text_hash": "4df58711393f11631ead50e0166145204c73cd713763bb13a7a03fc911e7b826",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic",
+        "pde:trace",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKDERIV->PDE-JUMP-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用 a=1,2 与 q=5/12−x。∫₀^{1/2}q=1/12，(1/2)∫_{1/2}^{1}q=−1/12，始终积分得到连续分片二次 u 且 u(0)=u(1)=0。其一阶弱导数 q/a 有界，因接点值相同，分部积分内部项抵消。由迹与零迹刻画得 u∈H₀¹。因 au′=q a.e.，对内部测试 ∫au′v′=−∫q′v=∫v，密度给全部 H₀¹ 测试，椭圆弱解定理给唯一。"
+    },
+    {
+      "relation_id": "mg:6f3b34aa-4dda-5ec0-8c5a-c12cf41b1c64",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PDE-JUMP-COEFF",
+      "step_id": "PT214:PDE-JUMP-COEFF:flux",
+      "step_text_hash": "4df58711393f11631ead50e0166145204c73cd713763bb13a7a03fc911e7b826",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PDE-JUMP-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用 a=1,2 与 q=5/12−x。∫₀^{1/2}q=1/12，(1/2)∫_{1/2}^{1}q=−1/12，始终积分得到连续分片二次 u 且 u(0)=u(1)=0。其一阶弱导数 q/a 有界，因接点值相同，分部积分内部项抵消。由迹与零迹刻画得 u∈H₀¹。因 au′=q a.e.，对内部测试 ∫au′v′=−∫q′v=∫v，密度给全部 H₀¹ 测试，椭圆弱解定理给唯一。"
+    },
+    {
+      "relation_id": "mg:7de8fdc3-64e9-5abc-93a5-847a4be690df",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PT214:PDE-JUMP-COEFF",
+      "step_id": "PT214:PDE-JUMP-COEFF:flux",
+      "step_text_hash": "4df58711393f11631ead50e0166145204c73cd713763bb13a7a03fc911e7b826",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic",
+        "pde:trace",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H01->PDE-JUMP-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用 a=1,2 与 q=5/12−x。∫₀^{1/2}q=1/12，(1/2)∫_{1/2}^{1}q=−1/12，始终积分得到连续分片二次 u 且 u(0)=u(1)=0。其一阶弱导数 q/a 有界，因接点值相同，分部积分内部项抵消。由迹与零迹刻画得 u∈H₀¹。因 au′=q a.e.，对内部测试 ∫au′v′=−∫q′v=∫v，密度给全部 H₀¹ 测试，椭圆弱解定理给唯一。"
+    },
+    {
+      "relation_id": "mg:71e108da-b878-5581-bf85-23d57c499b70",
+      "source_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c@89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "route_id": "PT214:PDE-JUMP-COEFF",
+      "step_id": "PT214:PDE-JUMP-COEFF:flux",
+      "step_text_hash": "4df58711393f11631ead50e0166145204c73cd713763bb13a7a03fc911e7b826",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-DIVERGENCE->PDE-JUMP-COEFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用 a=1,2 与 q=5/12−x。∫₀^{1/2}q=1/12，(1/2)∫_{1/2}^{1}q=−1/12，始终积分得到连续分片二次 u 且 u(0)=u(1)=0。其一阶弱导数 q/a 有界，因接点值相同，分部积分内部项抵消。由迹与零迹刻画得 u∈H₀¹。因 au′=q a.e.，对内部测试 ∫au′v′=−∫q′v=∫v，密度给全部 H₀¹ 测试，椭圆弱解定理给唯一。"
+    },
+    {
+      "relation_id": "mg:afb39434-4ea5-5480-919f-d5d7f891b0d3",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:cb118b26-4263-54cf-b15c-3cef14381687",
+      "strict_eligible": true,
+      "target_statement_hash": "a141b1ab1aee0b01b7946e7d9d14e09f151b359dccdc04aeed48f8003c3b0f56",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PT-CORNER",
+      "step_id": "PT214:PT-CORNER:construct",
+      "step_text_hash": "e8a365bba87bf0b57ea92375a0446faedbfd48cc7236be272b69ff97054929ba",
+      "conditions": [
+        "二维半径 1 的 3π/2 扇形；光滑径向截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:corner",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PT-CORNER",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Ω={0<r<1,0<θ<3π/2}，边界为 Lipschitz（凹角经旋转为 Lipschitz 图）。取径向 χ∈C∞，χ=1 于 r≤1/4，χ=0 于 r≥1/2，a=2/3。u=χr^a sin(aθ) 到闭域连续且在两直边与外弧、原点均为零。近原点 |u|≤r^a、|∇u|≤Cr^{a−1}，极坐标面积 r dr dθ 给 L² 及梯度平方可积（2a−1>−1）。原点在边界，内部测试支撑与之有正距离，故这些经典导数也是真正弱导数。由零迹刻画得 H₀¹。"
+    },
+    {
+      "relation_id": "mg:110e98e7-2820-5f33-a665-9ad3c6848350",
+      "source_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12",
+      "target_id": "mg:cb118b26-4263-54cf-b15c-3cef14381687",
+      "strict_eligible": true,
+      "target_statement_hash": "a141b1ab1aee0b01b7946e7d9d14e09f151b359dccdc04aeed48f8003c3b0f56",
+      "source_version_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12@7342f35ecfff63a6720c32695f1d4d498856390210579f05ef652a3446b14cbb",
+      "route_id": "PT214:PT-CORNER",
+      "step_id": "PT214:PT-CORNER:construct",
+      "step_text_hash": "e8a365bba87bf0b57ea92375a0446faedbfd48cc7236be272b69ff97054929ba",
+      "conditions": [
+        "二维半径 1 的 3π/2 扇形；光滑径向截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:corner",
+        "web:multiint",
+        "cb:change"
+      ],
+      "review_id": "PT214:relation:K-0C76DA0439->PT-CORNER",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Ω={0<r<1,0<θ<3π/2}，边界为 Lipschitz（凹角经旋转为 Lipschitz 图）。取径向 χ∈C∞，χ=1 于 r≤1/4，χ=0 于 r≥1/2，a=2/3。u=χr^a sin(aθ) 到闭域连续且在两直边与外弧、原点均为零。近原点 |u|≤r^a、|∇u|≤Cr^{a−1}，极坐标面积 r dr dθ 给 L² 及梯度平方可积（2a−1>−1）。原点在边界，内部测试支撑与之有正距离，故这些经典导数也是真正弱导数。由零迹刻画得 H₀¹。"
+    },
+    {
+      "relation_id": "mg:9f364f32-10b6-56b7-a425-6f52f93837f1",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:cb118b26-4263-54cf-b15c-3cef14381687",
+      "strict_eligible": true,
+      "target_statement_hash": "a141b1ab1aee0b01b7946e7d9d14e09f151b359dccdc04aeed48f8003c3b0f56",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PT214:PT-CORNER",
+      "step_id": "PT214:PT-CORNER:pde",
+      "step_text_hash": "2b1706735ed71dda9f1af195918f63ad1fc6717c6c64a7e607c370ca76858be8",
+      "conditions": [
+        "二维半径 1 的 3π/2 扇形；光滑径向截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:corner",
+        "pde:spaces"
+      ],
+      "review_id": "PT214:relation:PDE-H01->PT-CORNER",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 r>0，Δ(r^a sin(aθ))=0，来自 ∂rr+r⁻¹∂r+r⁻²∂θθ 的直接计算；故 f=−[χ″+(2a+1)χ′/r]r^a sin(aθ) 仅支撑在 1/4≤r≤1/2 且有界。内部经典分部积分给弱式，再用 H₀¹ 密度传递到所有弱测试；齐次 Poisson 理论给唯一。u 在远离角点的区域光滑。"
+    },
+    {
+      "relation_id": "mg:1d210e30-ed48-5bfd-abe8-61bd2c57d6f2",
+      "source_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "target_id": "mg:cb118b26-4263-54cf-b15c-3cef14381687",
+      "strict_eligible": true,
+      "target_statement_hash": "a141b1ab1aee0b01b7946e7d9d14e09f151b359dccdc04aeed48f8003c3b0f56",
+      "source_version_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c@f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "route_id": "PT214:PT-CORNER",
+      "step_id": "PT214:PT-CORNER:pde",
+      "step_text_hash": "2b1706735ed71dda9f1af195918f63ad1fc6717c6c64a7e607c370ca76858be8",
+      "conditions": [
+        "二维半径 1 的 3π/2 扇形；光滑径向截断"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:corner",
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-POISSON->PT-CORNER",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 r>0，Δ(r^a sin(aθ))=0，来自 ∂rr+r⁻¹∂r+r⁻²∂θθ 的直接计算；故 f=−[χ″+(2a+1)χ′/r]r^a sin(aθ) 仅支撑在 1/4≤r≤1/2 且有界。内部经典分部积分给弱式，再用 H₀¹ 密度传递到所有弱测试；齐次 Poisson 理论给唯一。u 在远离角点的区域光滑。"
+    },
+    {
+      "relation_id": "mg:123db10e-dad8-5735-9506-09cbab64d4cd",
+      "source_id": "mg:e04852ba-f87d-59e5-8637-a6ec2f0fe865",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:e04852ba-f87d-59e5-8637-a6ec2f0fe865@9facb68f9660867a5acbe886a75f281db1c1e562b3c20ca8e9520d9d450d3186",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:lift",
+      "step_text_hash": "3c04e592e571d6403e7388318cc1da7f807dc6fe7d7ce0ff76ebd9d5f183da6d",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional"
+      ],
+      "review_id": "PT214:relation:PT-HALFORDER->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有界 Lipschitz Ω，实 A 满足有界与椭圆，F∈H⁻¹，g∈H^{1/2}(∂Ω)。调用分数阶迹右逆 R，置 G=Rg。则 u=G+w 取迹为 g 当且仅当 w∈H₀¹，使用零迹刻画。弱方程变成 a(w,v)=F(v)−∫(A∇G)·∇v。"
+    },
+    {
+      "relation_id": "mg:c4c14045-8b37-5b40-8125-328202fb9a82",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:lift",
+      "step_text_hash": "3c04e592e571d6403e7388318cc1da7f807dc6fe7d7ce0ff76ebd9d5f183da6d",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有界 Lipschitz Ω，实 A 满足有界与椭圆，F∈H⁻¹，g∈H^{1/2}(∂Ω)。调用分数阶迹右逆 R，置 G=Rg。则 u=G+w 取迹为 g 当且仅当 w∈H₀¹，使用零迹刻画。弱方程变成 a(w,v)=F(v)−∫(A∇G)·∇v。"
+    },
+    {
+      "relation_id": "mg:78d30a8c-c25f-571b-b448-b4eaaa506315",
+      "source_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4@79eeb410afd33704718e2d44e5c9d1dc751a1f2cf85287a83dbb53c01e77b8c1",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:lift",
+      "step_text_hash": "3c04e592e571d6403e7388318cc1da7f807dc6fe7d7ce0ff76ebd9d5f183da6d",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-HMINUS1->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有界 Lipschitz Ω，实 A 满足有界与椭圆，F∈H⁻¹，g∈H^{1/2}(∂Ω)。调用分数阶迹右逆 R，置 G=Rg。则 u=G+w 取迹为 g 当且仅当 w∈H₀¹，使用零迹刻画。弱方程变成 a(w,v)=F(v)−∫(A∇G)·∇v。"
+    },
+    {
+      "relation_id": "mg:b3bf62d5-22fa-59e3-ab05-a371910b8ddf",
+      "source_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b@6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:estimate",
+      "step_text_hash": "ca092e1ea8fbee1975e70c238e62c2a0b483176b9bce766422e54117d2e5ab0a",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:lm"
+      ],
+      "review_id": "PT214:relation:PDE-LAXMILGRAM->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H₀¹ 的等价梯度范数下，右端界为 ‖F‖_{∇,*}+Λ‖∇G‖₂。a 的有界常数≤Λ，强制常数≥λ。Lax–Milgram 给 w 唯一和 ‖∇w‖₂≤λ⁻¹(‖F‖_{∇,*}+Λ‖∇G‖₂)。由 Poincaré 合并得到 ‖u‖_{H¹}≤C(‖F‖_{H⁻¹}+‖g‖_{H^{1/2}})。换另一抬升时解不变，因为两解差属 H₀¹ 且用差作测试、椭圆性使差为零。本节点的分数阶抬升来自外部定理。"
+    },
+    {
+      "relation_id": "mg:b91c088b-8f01-5733-b2b7-dd3029fe0236",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:estimate",
+      "step_text_hash": "ca092e1ea8fbee1975e70c238e62c2a0b483176b9bce766422e54117d2e5ab0a",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:poincare"
+      ],
+      "review_id": "PT214:relation:PDE-ENERGYNORM->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H₀¹ 的等价梯度范数下，右端界为 ‖F‖_{∇,*}+Λ‖∇G‖₂。a 的有界常数≤Λ，强制常数≥λ。Lax–Milgram 给 w 唯一和 ‖∇w‖₂≤λ⁻¹(‖F‖_{∇,*}+Λ‖∇G‖₂)。由 Poincaré 合并得到 ‖u‖_{H¹}≤C(‖F‖_{H⁻¹}+‖g‖_{H^{1/2}})。换另一抬升时解不变，因为两解差属 H₀¹ 且用差作测试、椭圆性使差为零。本节点的分数阶抬升来自外部定理。"
+    },
+    {
+      "relation_id": "mg:455c5770-f2cd-5714-8172-cf6ad7c371dd",
+      "source_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "target_id": "mg:e1318f8d-5bdd-5480-9717-0637c17fe762",
+      "strict_eligible": true,
+      "target_statement_hash": "629372684910857c989ae4a4f1de649be36bb8623cb68c473a6f3b669c06b1de",
+      "source_version_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6@0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "route_id": "PT214:PT-DIRICHLET",
+      "step_id": "PT214:PT-DIRICHLET:estimate",
+      "step_text_hash": "ca092e1ea8fbee1975e70c238e62c2a0b483176b9bce766422e54117d2e5ab0a",
+      "conditions": [
+        "实值；A 有界一致椭圆；借外部分数阶迹右逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pt:fractional",
+        "pde:poincare"
+      ],
+      "review_id": "PT214:relation:PDE-POINCARE->PT-DIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 H₀¹ 的等价梯度范数下，右端界为 ‖F‖_{∇,*}+Λ‖∇G‖₂。a 的有界常数≤Λ，强制常数≥λ。Lax–Milgram 给 w 唯一和 ‖∇w‖₂≤λ⁻¹(‖F‖_{∇,*}+Λ‖∇G‖₂)。由 Poincaré 合并得到 ‖u‖_{H¹}≤C(‖F‖_{H⁻¹}+‖g‖_{H^{1/2}})。换另一抬升时解不变，因为两解差属 H₀¹ 且用差作测试、椭圆性使差为零。本节点的分数阶抬升来自外部定理。"
+    },
+    {
+      "relation_id": "mg:88074877-9856-5051-971c-68d97008e3fb",
+      "source_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "target_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "strict_eligible": true,
+      "target_statement_hash": "e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "source_version_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b@6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "route_id": "PT214:PT-CEA",
+      "step_id": "PT214:PT-CEA:variational",
+      "step_text_hash": "c401ef607f5733023df29301d5394009ac1838d90668954e271b3cf39c1b8d02",
+      "conditions": [
+        "有界域；V_h⊂H₀¹；SPD 只适用对称型；插值率另需 H²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm"
+      ],
+      "review_id": "PT214:relation:PDE-LAXMILGRAM->PT-CEA",
+      "verification_level": "written_use_checked",
+      "actual_use": "在有界 Ω 的 H₀¹ 梯度范数下，给连续椭圆双线性型 a 及保形有限维子空间 V_h。连续和离散弱解都由 Lax–Milgram 给出。在离散测试相减得 a(u−u_h,v_h)=0。取任意 w_h，e=u−u_h，得 λ‖e‖²≤a(e,e)=a(e,u−w_h)≤Λ‖e‖‖u−w_h‖，取下确界得 Céa。若 a 对称正定，取由 a 诱导的能量范数，正交直接给精确最佳逼近。"
+    },
+    {
+      "relation_id": "mg:e397edcb-e4f1-54b9-a96b-a200c3dc4c58",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "strict_eligible": true,
+      "target_statement_hash": "e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "PT214:PT-CEA",
+      "step_id": "PT214:PT-CEA:variational",
+      "step_text_hash": "c401ef607f5733023df29301d5394009ac1838d90668954e271b3cf39c1b8d02",
+      "conditions": [
+        "有界域；V_h⊂H₀¹；SPD 只适用对称型；插值率另需 H²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm",
+        "pde:poincare"
+      ],
+      "review_id": "PT214:relation:PDE-ENERGYNORM->PT-CEA",
+      "verification_level": "written_use_checked",
+      "actual_use": "在有界 Ω 的 H₀¹ 梯度范数下，给连续椭圆双线性型 a 及保形有限维子空间 V_h。连续和离散弱解都由 Lax–Milgram 给出。在离散测试相减得 a(u−u_h,v_h)=0。取任意 w_h，e=u−u_h，得 λ‖e‖²≤a(e,e)=a(e,u−w_h)≤Λ‖e‖‖u−w_h‖，取下确界得 Céa。若 a 对称正定，取由 a 诱导的能量范数，正交直接给精确最佳逼近。"
+    },
+    {
+      "relation_id": "mg:c5bd684e-d267-57b4-819f-7d2f6b4d8192",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "strict_eligible": true,
+      "target_statement_hash": "e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "PT214:PT-CEA",
+      "step_id": "PT214:PT-CEA:numerical",
+      "step_text_hash": "74b2327daf53f1b66be7a704f11e725d1cd6b7daa4e04d709326931b6425d428",
+      "conditions": [
+        "有界域；V_h⊂H₀¹；SPD 只适用对称型；插值率另需 H²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm",
+        "ni:cg"
+      ],
+      "review_id": "PT214:relation:NI-CG->PT-CEA",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定基刚度矩阵对称情形 SPD，因为非零系数向量表示非零试探函数，二次型正。连续误差 u−u_h 与代数误差 u_h−u_h^{iter} 分别由逼近与离散求解控制；可分别界定并用三角不等式（对称时甚至能量正交）。NI-POISSON-FEM 及 NI-POISSON-ENERGY 是一维实例；CG 在精确算术中控制离散 SPD 系统误差。"
+    },
+    {
+      "relation_id": "mg:6982d869-55d2-5085-9626-67b22203d66b",
+      "source_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+      "target_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "strict_eligible": true,
+      "target_statement_hash": "e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "source_version_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e@ae9f63db3cfa7de456a8bf5f2c79705ec499aa4ee0b198f46f4d264928da8851",
+      "route_id": "PT214:PT-CEA",
+      "step_id": "PT214:PT-CEA:approximation",
+      "step_text_hash": "fc31e44a9ecf55af219c19db0280c35a60176a3af753b2c277c5e60c3601a988",
+      "conditions": [
+        "有界域；V_h⊂H₀¹；SPD 只适用对称型；插值率另需 H²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm",
+        "mu:hunter"
+      ],
+      "review_id": "PT214:relation:MU-PRIMITIVE->PT-CEA",
+      "verification_level": "written_use_checked",
+      "actual_use": "一维分片线性节点插值 I_hu 对 H² 函数有 ‖(u−I_hu)′‖₂≤h‖u″‖₂：每小区间插值斜率是 u′ 平均值，用 |v(x)−v(y)|≤|x−y|^{1/2}‖v′‖_{L²(K)}（H¹ 一维绝对连续代表由积分原函数与弱导零为常数获得），平均后平方积分并求和。故 H² 时能代入 Céa；弱解存在性本身不提供该正则性。未假定任意 Lipschitz 域的全局 H² 或未经证明的高阶插值率。"
+    },
+    {
+      "relation_id": "mg:2de56f79-0e97-5388-b62f-55b92198e867",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PT214:PDE-POISSON-CLASSIC",
+      "step_id": "PT214:PDE-POISSON-CLASSIC:equation",
+      "step_text_hash": "cb9b304c1ff6e96f06ee8b089bd1f5f5f6e4076d214bd72de41652109e97854f",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet",
+        "pde:weak"
+      ],
+      "review_id": "PT214:relation:PDE-WEAKCALC->PDE-POISSON-CLASSIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 u∈C²(Ω)∩H₀¹ 且 f=−Δu∈L²，先对内部测试函数分部积分，用光滑弱导计算及无边界项得 ∫∇u·∇v=∫fv。沿测试函数 H¹ 闭包逼近，把等式推广到 H₀¹，Cauchy–Schwarz 保证两端收敛，即旧 Poisson 弱形式。"
+    },
+    {
+      "relation_id": "mg:1d11bfc8-c2f5-55b5-8146-bd74301305ab",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PT214:PDE-POISSON-CLASSIC",
+      "step_id": "PT214:PDE-POISSON-CLASSIC:equation",
+      "step_text_hash": "cb9b304c1ff6e96f06ee8b089bd1f5f5f6e4076d214bd72de41652109e97854f",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet",
+        "pde:spaces",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-H01->PDE-POISSON-CLASSIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 u∈C²(Ω)∩H₀¹ 且 f=−Δu∈L²，先对内部测试函数分部积分，用光滑弱导计算及无边界项得 ∫∇u·∇v=∫fv。沿测试函数 H¹ 闭包逼近，把等式推广到 H₀¹，Cauchy–Schwarz 保证两端收敛，即旧 Poisson 弱形式。"
+    },
+    {
+      "relation_id": "mg:908d8c1b-a930-5970-82da-698b85ad5083",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PT214:PDE-POISSON-CLASSIC",
+      "step_id": "PT214:PDE-POISSON-CLASSIC:equation",
+      "step_text_hash": "cb9b304c1ff6e96f06ee8b089bd1f5f5f6e4076d214bd72de41652109e97854f",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:K-2ECA052C93->PDE-POISSON-CLASSIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 u∈C²(Ω)∩H₀¹ 且 f=−Δu∈L²，先对内部测试函数分部积分，用光滑弱导计算及无边界项得 ∫∇u·∇v=∫fv。沿测试函数 H¹ 闭包逼近，把等式推广到 H₀¹，Cauchy–Schwarz 保证两端收敛，即旧 Poisson 弱形式。"
+    },
+    {
+      "relation_id": "mg:d8b0d3d7-6447-55ed-8381-cfbbfe551a0d",
+      "source_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596@c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "route_id": "PT214:PDE-POISSON-CLASSIC",
+      "step_id": "PT214:PDE-POISSON-CLASSIC:equation",
+      "step_text_hash": "cb9b304c1ff6e96f06ee8b089bd1f5f5f6e4076d214bd72de41652109e97854f",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-POISSON-FORM->PDE-POISSON-CLASSIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 u∈C²(Ω)∩H₀¹ 且 f=−Δu∈L²，先对内部测试函数分部积分，用光滑弱导计算及无边界项得 ∫∇u·∇v=∫fv。沿测试函数 H¹ 闭包逼近，把等式推广到 H₀¹，Cauchy–Schwarz 保证两端收敛，即旧 Poisson 弱形式。"
+    },
+    {
+      "relation_id": "mg:8a573b74-7033-51c0-816a-0b6234b58953",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PDE-POISSON-CLASSIC",
+      "step_id": "PT214:PDE-POISSON-CLASSIC:boundary",
+      "step_text_hash": "10b22e4310df5a7647e51c7c603788066ab15a53ddc9975ad2af8d5d56334208",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PDE-POISSON-CLASSIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 Ω 有界 Lipschitz 且 u 还属于 C¹(闭Ω)，则 u 与 ∇u 有界故为 H¹；若经典连续边值为零，由已证明的 L² 迹与零核刻画得 u∈H₀¹。此方向只需 L² 迹和零核刻画。"
+    },
+    {
+      "relation_id": "mg:532e1c6e-1c0e-51b1-9a37-fb5477268c28",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:PDE-INTERVAL",
+      "step_id": "PT214:PDE-INTERVAL:example",
+      "step_text_hash": "1d2e54a2734f81b6d596e037097cf6733cb164e75601751bd302819c164e31fc",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->PDE-INTERVAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "u=x(1−x)/2 在 [0,1] 光滑且经典端值为零，由迹刻画属于 H₀¹。按上述经典到弱解计算，−u″=1 给弱式，再由齐次 Dirichlet 定理得唯一。取 v=u 得 ∫|u′|²=∫u=1/12，故能量 J(u)=−1/24。直接积分确认为 ∫₀¹(1/2−x)²dx=1/12。"
+    },
+    {
+      "relation_id": "mg:ee2783d0-cb4d-5011-83d3-0665579f28a8",
+      "source_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd@0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "route_id": "PT214:PDE-INTERVAL",
+      "step_id": "PT214:PDE-INTERVAL:example",
+      "step_text_hash": "1d2e54a2734f81b6d596e037097cf6733cb164e75601751bd302819c164e31fc",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-POISSON-CLASSIC->PDE-INTERVAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "u=x(1−x)/2 在 [0,1] 光滑且经典端值为零，由迹刻画属于 H₀¹。按上述经典到弱解计算，−u″=1 给弱式，再由齐次 Dirichlet 定理得唯一。取 v=u 得 ∫|u′|²=∫u=1/12，故能量 J(u)=−1/24。直接积分确认为 ∫₀¹(1/2−x)²dx=1/12。"
+    },
+    {
+      "relation_id": "mg:515bb4e0-cea6-581b-8ea5-2acd2d7efdd2",
+      "source_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c@f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "route_id": "PT214:PDE-INTERVAL",
+      "step_id": "PT214:PDE-INTERVAL:example",
+      "step_text_hash": "1d2e54a2734f81b6d596e037097cf6733cb164e75601751bd302819c164e31fc",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-POISSON->PDE-INTERVAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "u=x(1−x)/2 在 [0,1] 光滑且经典端值为零，由迹刻画属于 H₀¹。按上述经典到弱解计算，−u″=1 给弱式，再由齐次 Dirichlet 定理得唯一。取 v=u 得 ∫|u′|²=∫u=1/12，故能量 J(u)=−1/24。直接积分确认为 ∫₀¹(1/2−x)²dx=1/12。"
+    },
+    {
+      "relation_id": "mg:4589b6f0-867c-5054-98ef-e393a8ab0739",
+      "source_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c@f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "route_id": "PT214:NI-POISSON-ENERGY",
+      "step_id": "PT214:NI-POISSON-ENERGY:continuous-discrete",
+      "step_text_hash": "9410b0ba633a36fcc7a1c5c71a25961f29bce83ebadf8f69076ce597a5cd026d",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem",
+        "pde:dirichlet"
+      ],
+      "review_id": "PT214:relation:PDE-POISSON->NI-POISSON-ENERGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 (0,1) 上由齐次 Poisson 弱式，连续 u 是能量极小点，因 J(v)−J(u)=½‖(v−u)′‖₂²。连续分片线性且端值为零的 V_h 函数弱导数等于分片斜率（连续拼接消除内界面项），并由迹核等于 H₀¹ 成为保形子空间。离散弱式给 ∫(u−u_h)′v_h′=0，故用能量内积正交得到最佳逼近，也得到在 V_h 上唯一极小点。"
+    },
+    {
+      "relation_id": "mg:2b67ba70-59ab-54bd-85c7-3c2fcdaf5d6c",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PT214:NI-POISSON-ENERGY",
+      "step_id": "PT214:NI-POISSON-ENERGY:continuous-discrete",
+      "step_text_hash": "9410b0ba633a36fcc7a1c5c71a25961f29bce83ebadf8f69076ce597a5cd026d",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem",
+        "pde:trace"
+      ],
+      "review_id": "PT214:relation:PDE-TRACE->NI-POISSON-ENERGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 (0,1) 上由齐次 Poisson 弱式，连续 u 是能量极小点，因 J(v)−J(u)=½‖(v−u)′‖₂²。连续分片线性且端值为零的 V_h 函数弱导数等于分片斜率（连续拼接消除内界面项），并由迹核等于 H₀¹ 成为保形子空间。离散弱式给 ∫(u−u_h)′v_h′=0，故用能量内积正交得到最佳逼近，也得到在 V_h 上唯一极小点。"
+    },
+    {
+      "relation_id": "mg:21feaddf-3f61-5fc3-8b03-624f3a2ba36d",
+      "source_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:7ff3f046-22d7-5847-9766-ee9d0d5f1f96@e8b736a0502f785fc618cf0d7166e1c8ff785059038eb1eb82b94a89885a1859",
+      "route_id": "PT214:NI-POISSON-ENERGY",
+      "step_id": "PT214:NI-POISSON-ENERGY:continuous-discrete",
+      "step_text_hash": "9410b0ba633a36fcc7a1c5c71a25961f29bce83ebadf8f69076ce597a5cd026d",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem",
+        "pde:lm"
+      ],
+      "review_id": "PT214:relation:PT-CEA->NI-POISSON-ENERGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 (0,1) 上由齐次 Poisson 弱式，连续 u 是能量极小点，因 J(v)−J(u)=½‖(v−u)′‖₂²。连续分片线性且端值为零的 V_h 函数弱导数等于分片斜率（连续拼接消除内界面项），并由迹核等于 H₀¹ 成为保形子空间。离散弱式给 ∫(u−u_h)′v_h′=0，故用能量内积正交得到最佳逼近，也得到在 V_h 上唯一极小点。"
+    },
+    {
+      "relation_id": "mg:564989e2-56ed-5da2-9c5e-64fb5b27cdd4",
+      "source_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7",
+      "target_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "strict_eligible": true,
+      "target_statement_hash": "3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "source_version_id": "mg:a4c93ee4-1d0b-584f-8d21-36abf7ab77f7@6812d0b514a4a0e684f7e9ae2cd6dd6449a897a5c06be2efd44cfc1d19bb6b1e",
+      "route_id": "PT214:NI-POISSON-ENERGY",
+      "step_id": "PT214:NI-POISSON-ENERGY:algebra",
+      "step_text_hash": "4ad06898729aed9e57db4be9d6398e6d32e0deefd758711fa9cf91e8b273e8e3",
+      "conditions": [
+        "一维齐次 Dirichlet 模型与上述均匀分片一次空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ni:fem",
+        "ni:cg"
+      ],
+      "review_id": "PT214:relation:NI-CG->NI-POISSON-ENERGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "一次帽函数基的同一能量在系数空间是 ½xᵀAx−bᵀx；对非零系数，试探函数梯度范数非零，所以 A 为 SPD。CG 迭代的是该矩阵系统，能量误差 ‖x_k−x_h‖_A 对应离散函数与 u_h 的梯度误差。它与 u−u_h 的逼近误差平方相加（由 Galerkin 正交），不会补偿连续解正则性不足。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,1330 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "679dbad4eec15590006a01021832524f92a925c21c9e6a13d6517d12275e15c1",
+  "routes": {
+    "DC:dc-cochains": {
+      "target_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb",
+      "content_hash": "54ea74be767d3713c51297e5f582d1ea448c3aa7f36ab462b74807ac1845f9d6",
+      "steps": {
+        "DC:dc-cochains:dual": {
+          "text": "[dual] 加法及实数倍逐值定义群同态，δ 线性。∂²=0 给 δ²φ(c)=φ(∂²c)=0。实线性延拓识别此空间为 Hom_R(C_k(X;Z)⊗R,R)，是基上全部函数的直积，而非有限支撑直和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-cohomology": {
+      "target_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "content_hash": "e7b8b5b693a4ad150c2822bd922df9c558e1ef8a28e9e4029f6b3f2fdfedc0ed",
+      "steps": {
+        "DC:dc-cohomology:quotient": {
+          "text": "[quotient] 平方零使像落在核中，商运算良定义。链映射保持边界，故 δf*=f*δ，保持上周期和上边界；对每个单形展开即可验证恒等与复合律。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-smooth": {
+      "target_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "content_hash": "80883d14ac0be4b43697bd657c5c3bad73309bf9d28e11f69b40f750f3529d90",
+      "steps": {
+        "DC:dc-smooth:faces": {
+          "text": "[faces] 面包含是仿射光滑映射。延拓映射的开邻域与该仿射面相交后限制，给面单形所需延拓；同样适用于重心细分的仿射子单形和光滑映射复合。两次删除面的交错项逐对抵消，∂²=0。包含一般不满射，例如到 R 的 |t−1/2| 连续单形不能成为光滑单形。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-field-dual": {
+      "target_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "content_hash": "c93102973ee6c4a197a96606f5f84b56875898a529e1648f5b8cb52980e72c88",
+      "steps": {
+        "DC:dc-field-dual:restriction": {
+          "text": "[restriction] 上周期正好是消去 B_k 的线性泛函，限制 Z_k 后下降到 H_k。任意 H_k 泛函可从 Z_k 延拓至 C_k，给满射；在 Z_k 上为零的 φ 可定义泛函 ψ(∂c)=φ(c) 于 B_{k−1}，良定义因差在 Z_k。将 ψ 延拓至 C_{k−1} 得 φ=δψ，故核正好上边界。这也对无限维成立，使用向量空间基的延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-simplex-stokes": {
+      "target_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "content_hash": "29f6651b3feff6c83060b4393e0587c8a142c4f8dd0b35a0ebc4b30774d612da",
+      "steps": {
+        "DC:dc-simplex-stokes:coordinates": {
+          "text": "[coordinates] 用 x_i≥0、Σx_i≤1 的坐标及 v₀=0,v_i=e_i，写 β=Σ_j(−1)^{j−1}b_j dx¹…omit dxʲ…dxⁿ。dβ=(Σ∂jb_j)dx¹…dxⁿ。对 x_j 从0到1−Σ_{l≠j}x_l 积分，得到斜面 b_j 项减坐标面 b_j 项。斜面用 x_j=1−Σ其他坐标参数化，各项正好合成该面的拉回；坐标面及斜面的取向由外法向优先行列式给删除顶点的 (−1)^i。基本定理、连续系数的单形累次积分即可完成，不把旧无角点 Stokes 直接套在单形上。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-simplex-stokes:low": {
+          "text": "[low] n=1 为端值差，n=2 与 GB-STOKES-TRIANGLE 的三边方向相同。仿射单形方向相反时积分和边界统一反号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 258
+        }
+      }
+    },
+    "DC:dc-integration": {
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "content_hash": "10d0bc99cbb89389aaa8a14e5c6d0f67357120d4cdf35ab21627de5d4756b97c",
+      "steps": {
+        "DC:dc-integration:cochain": {
+          "text": "[cochain] 可延拓光滑 σ 的拉回系数在紧单形可积，旧顶形式积分定义确定数值。对 ω 及有限链都线性；对所有 σ 的赋值是合法上链，不要求有限支撑。取 k+1 单形，逐面交错积分用单形 Stokes 等于 ∫d(σ*ω)=∫σ*dω。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-natural": {
+      "target_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "content_hash": "dae34b2bb384778868fcb122cd788cd5f60afea62f5d55d994f0e7a383cf1721",
+      "steps": {
+        "DC:dc-natural:evaluate": {
+          "text": "[evaluate] 对每个光滑 σ 展开，σ*f*ω=(f∘σ)*ω，由拉回复合律得到积分相等。下方的 f_sm^* 是对链后复合的对偶，类型不同于形式拉回；下降到上同调使用两个上链映射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-local": {
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "content_hash": "7f550c73b833831060b0e2f9b6348bab8178ac710f202affc0a94a31df005009",
+      "steps": {
+        "DC:dc-local:contract": {
+          "text": "[contract] de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-local:zero": {
+          "text": "[zero] 一点的奇异链在每次数有一个常值生成元，边界交错系数为偶次数1、奇次数0（零次无边界），故 H₀=R、正次零。I₀ 将常数1送到每个点值1，给零次恒等。对分支，链是直和而上链是直积，形式亦按分支自由选择。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 138
+        }
+      }
+    },
+    "DC:dc-small": {
+      "target_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "content_hash": "f949f4e22fcc4f9c46db2b182e3e7a92fa2563c1381aebbeedd275f3a5efc7f9",
+      "steps": {
+        "DC:dc-small:subdivision": {
+          "text": "[subdivision] 旧重心细分及其链同伦均用定义单形内的仿射单形；复合光滑 σ 后仍光滑，且像保持在原 σ 的像内。有限链上用 Lebesgue 数和网格收缩，某次 Sd^N 成为小链。对循环 z，z−Sd^Nz=∂Dz，给满射。若小循环 z=∂b，取 N 使 b 变小；D 在小链上仍小，z=∂(Sd^Nb+Dz)，给单射。N 随有限链选，不假设统一 N。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-small:exact": {
+          "text": "[exact] U,V 的链基交集正是 W 中单形，故相加的核由 (c,−c) 给出；相加满射只对 S 成立。实对偶上同调比较用 field dual。普通单形横跨 U,V 时不在 S，是朴素 MV 满射的反例。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 185
+        }
+      }
+    },
+    "DC:dc-mv": {
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "content_hash": "022328cc21cd87424cf36962ca620478d0ada20d1ed806957ecbeda25f6b738a",
+      "steps": {
+        "DC:dc-mv:dual": {
+          "text": "[dual] W 的单形基是 U 的单形基子集，任意上链赋值可延拓到其余基为零，故差映射满射。核是交上相等的上链，它们唯一胶合到 S 的单形基上。各映射与上边界交换。与 DR-MV 相同的三处追图给长正合列；S* 的上同调经小链比较识别为全光滑奇异上同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-mv:connector": {
+          "text": "[connector] 对闭 η 于 W，选 de Rham 提升 (a,b) 使 a−b=η，胶合 (da,db) 为 c。积分后 (Ia,Ib) 是 Iη 的上链提升，边界为 (I da,I db)，在 S 上胶合的上链恰为 I c 的限制；因此两个连接映射一致。该论证实际选择了提升，非仅凭其他方块自然就断言连接方块交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 130
+        }
+      }
+    },
+    "DC:dc-glue": {
+      "target_id": "mg:06381427-9525-544d-9f13-7d4d60853046",
+      "content_hash": "0ebb960d9aa150385060f4fc24cc0e9f925ba666b2a110720c925f64bb090065",
+      "steps": {
+        "DC:dc-glue:inject": {
+          "text": "[inject] 取 de Rham 类 x 且 Ix=0。其限制 r(x) 经同构后零，故 r(x)=0，于是 x=δa。由 δIa=0，Ia=q b；用 U,V 同构提升 b，得 I(a−q b′)=0，再用 W 单射得 a=q b′，故 x=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-finite": {
+      "target_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "content_hash": "2aa3f45b968405a8c908b937fd93ac3224b0e82cfdca2192a0a221a896adbab3",
+      "steps": {
+        "DC:dc-finite:induct": {
+          "text": "[induct] 对覆盖数 n 归纳，n=1 用局部比较。A 为前 n−1 集之并，B 为第 n 集。A 已由归纳满足比较；A∩B 由 U_j∩B 的至多 n−1 集覆盖，它们的有限交集仍为原良好覆盖的交集，故也由归纳满足比较。空交集给零复形。两集胶合定理完成归纳，不能仅对紧子集擅取统一有限覆盖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-finite:continuous": {
+          "text": "[continuous] 光滑链包含的 i* 是自然同构，故其逆也自然；与积分自然性复合得所列自然比较。技术输入沿 DC-SMOOTH-COMPARE 审核状态继承。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 151
+        }
+      }
+    },
+    "DC:dc-examples": {
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "content_hash": "d40392d54eaa4c986fcd19cd711b0a87954c59ba8a24c47b017567845e010f40",
+      "steps": {
+        "DC:dc-examples:coefficients": {
+          "text": "[coefficients] 有限自由整数胞腔复形用 Smith 形的可逆整数基变换，可在 R 下沿用；非零整数对角元在 R 上成为可逆数，故整数有限挠因子被消去。链群的实化保留胞腔—奇异比较的链同伦或相对骨架证明；再用实对偶公式计算上同调。不把 Hom_Z 在所有群上的正合性或整数 UCT 的 Ext 项无条件省略。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DC:dc-examples:models": {
+          "text": "[models] RP² 的 ∂₂ 为乘2，故实 H¹,H² 均零而整数 H₁=Z/2。Klein 的 ∂₂=(0,2)^T，故实 H¹=R,H²=0，而整数 H₁=Z⊕Z/2。圆周、球面和环面按既有胞腔模型；它们的 de Rham 独立周期/MV 结果相符，但这些例子不能证明一般比较。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 162
+        }
+      }
+    },
+    "DC:dc-no-chain-product": {
+      "target_id": "mg:9dacd997-bbce-5eb4-b98d-6fdd8525a489",
+      "content_hash": "491090488bbe6858d916ed1cd0fd805b224a8618a79a654fe4612cab52f2efc5",
+      "steps": {
+        "DC:dc-no-chain-product:interval": {
+          "text": "[interval] 在 [0,1] 取零形式 f(t)=t、一形式 α=dt 及恒等一单形。I(fα)=∫₀¹t dt=1/2；按 AW 前0面后1面的约定，(If∪Iα)(σ)=f(0)∫dt=0。这里只展示未来 AW 定义的有限实例，不提前建立一般杯积或乘法比较定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:dc-smooth-cohomology": {
+      "target_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "content_hash": "08231d495a36086e45267c054ff7de80e4e945c3f0bf479e982f9fda8082c0ac",
+      "steps": {
+        "DC:dc-smooth-cohomology:dualize": {
+          "text": "[dualize] 光滑链比较的整链同伦等式张量 R 后仍成立。取实对偶反向得到上链同伦等式，因此限制映射诱导同构。亦可通过实链同调同构和 field dual 的自然性得出。自然性来自包含，不要求任意选定的链同伦逆自然。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DC:definition:dc-integration": {
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "content_hash": "2fce3c165abc79a17c27f78f0b0c95384e8c1990c8de5d48cbc4369e32adf113",
+      "steps": {
+        "DC:definition:dc-integration:dg-pullback": {
+          "text": "I_k(ω)(σ)=∫Δ^k σ*ω，只对光滑奇异单形定义后线性延拓为上链。I₀(f)(p)=f(p)，δIω=I(dω)，故给 H_dR→H_sm 的线性映射。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:f52de55c-31c3-5fe5-948d-9ac39df50076",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb",
+      "strict_eligible": true,
+      "target_statement_hash": "84d3e42282269d55c4fa2474b1d366ea7a8f5794d1eb611564d7e321538758aa",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-cochains",
+      "step_id": "DC:dc-cochains:dual",
+      "step_text_hash": "54ea74be767d3713c51297e5f582d1ea448c3aa7f36ab462b74807ac1845f9d6",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-SH-COMPLEX→DC-COCHAINS",
+      "verification_level": "written_use_checked",
+      "actual_use": "加法及实数倍逐值定义群同态，δ 线性。∂²=0 给 δ²φ(c)=φ(∂²c)=0。实线性延拓识别此空间为 Hom_R(C_k(X;Z)⊗R,R)，是基上全部函数的直积，而非有限支撑直和。"
+    },
+    {
+      "relation_id": "mg:185ba64f-2770-5565-b48f-9aae9901e9f7",
+      "source_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb",
+      "target_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "strict_eligible": true,
+      "target_statement_hash": "290715a16df9210abbd91d3395b641f4731e5f60100e7bf11e591a3d8bc3b9b1",
+      "source_version_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb@84d3e42282269d55c4fa2474b1d366ea7a8f5794d1eb611564d7e321538758aa",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-cohomology",
+      "step_id": "DC:dc-cohomology:quotient",
+      "step_text_hash": "e7b8b5b693a4ad150c2822bd922df9c558e1ef8a28e9e4029f6b3f2fdfedc0ed",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-COCHAINS→DC-COHOMOLOGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "平方零使像落在核中，商运算良定义。链映射保持边界，故 δf*=f*δ，保持上周期和上边界；对每个单形展开即可验证恒等与复合律。"
+    },
+    {
+      "relation_id": "mg:a2f93158-4f2e-5484-adde-7cbbb94aa4df",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "strict_eligible": true,
+      "target_statement_hash": "290715a16df9210abbd91d3395b641f4731e5f60100e7bf11e591a3d8bc3b9b1",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-cohomology",
+      "step_id": "DC:dc-cohomology:quotient",
+      "step_text_hash": "e7b8b5b693a4ad150c2822bd922df9c558e1ef8a28e9e4029f6b3f2fdfedc0ed",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-SH-CHAINMAP→DC-COHOMOLOGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "平方零使像落在核中，商运算良定义。链映射保持边界，故 δf*=f*δ，保持上周期和上边界；对每个单形展开即可验证恒等与复合律。"
+    },
+    {
+      "relation_id": "mg:1bbc8eaa-e941-5c10-a462-4656446ab858",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "strict_eligible": true,
+      "target_statement_hash": "b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-smooth",
+      "step_id": "DC:dc-smooth:faces",
+      "step_text_hash": "80883d14ac0be4b43697bd657c5c3bad73309bf9d28e11f69b40f750f3529d90",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-SH-COMPLEX→DC-SMOOTH",
+      "verification_level": "written_use_checked",
+      "actual_use": "面包含是仿射光滑映射。延拓映射的开邻域与该仿射面相交后限制，给面单形所需延拓；同样适用于重心细分的仿射子单形和光滑映射复合。两次删除面的交错项逐对抵消，∂²=0。包含一般不满射，例如到 R 的 |t−1/2| 连续单形不能成为光滑单形。"
+    },
+    {
+      "relation_id": "mg:b8e3fc27-add3-5f0f-8ef5-4247fa7bbe72",
+      "source_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb",
+      "target_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "strict_eligible": true,
+      "target_statement_hash": "b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "source_version_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb@84d3e42282269d55c4fa2474b1d366ea7a8f5794d1eb611564d7e321538758aa",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-smooth",
+      "step_id": "DC:dc-smooth:faces",
+      "step_text_hash": "80883d14ac0be4b43697bd657c5c3bad73309bf9d28e11f69b40f750f3529d90",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-COCHAINS→DC-SMOOTH",
+      "verification_level": "written_use_checked",
+      "actual_use": "面包含是仿射光滑映射。延拓映射的开邻域与该仿射面相交后限制，给面单形所需延拓；同样适用于重心细分的仿射子单形和光滑映射复合。两次删除面的交错项逐对抵消，∂²=0。包含一般不满射，例如到 R 的 |t−1/2| 连续单形不能成为光滑单形。"
+    },
+    {
+      "relation_id": "mg:6b24dd78-f60b-54a3-b819-2e3986b94498",
+      "source_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb",
+      "target_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "strict_eligible": true,
+      "target_statement_hash": "deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "source_version_id": "mg:2edd1a0e-f01e-5247-a3f0-74e4d6c692bb@84d3e42282269d55c4fa2474b1d366ea7a8f5794d1eb611564d7e321538758aa",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-field-dual",
+      "step_id": "DC:dc-field-dual:restriction",
+      "step_text_hash": "afb58869fc832fd435ac0e361dbc919d918a063e9c78ebf8d9042de33f697a92",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-COCHAINS→DC-FIELD-DUAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "上周期正好是消去 B_k 的线性泛函，限制 Z_k 后下降到 H_k。任意 H_k 泛函可从 Z_k 延拓至 C_k，给满射；在 Z_k 上为零的 φ 可定义泛函 ψ(∂c)=φ(c) 于 B_{k−1}，良定义因差在 Z_k。将 ψ 延拓至 C_{k−1} 得 φ=δψ，故核正好上边界。这也对无限维成立，使用向量空间基的延拓。"
+    },
+    {
+      "relation_id": "mg:4116011e-d025-5774-981e-a1def610582e",
+      "source_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "target_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "strict_eligible": true,
+      "target_statement_hash": "deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "source_version_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2@290715a16df9210abbd91d3395b641f4731e5f60100e7bf11e591a3d8bc3b9b1",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-field-dual",
+      "step_id": "DC:dc-field-dual:restriction",
+      "step_text_hash": "afb58869fc832fd435ac0e361dbc919d918a063e9c78ebf8d9042de33f697a92",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-COHOMOLOGY→DC-FIELD-DUAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "上周期正好是消去 B_k 的线性泛函，限制 Z_k 后下降到 H_k。任意 H_k 泛函可从 Z_k 延拓至 C_k，给满射；在 Z_k 上为零的 φ 可定义泛函 ψ(∂c)=φ(c) 于 B_{k−1}，良定义因差在 Z_k。将 ψ 延拓至 C_{k−1} 得 φ=δψ，故核正好上边界。这也对无限维成立，使用向量空间基的延拓。"
+    },
+    {
+      "relation_id": "mg:7d6c0615-3c89-5ae3-8f22-571e8339a1b9",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "strict_eligible": true,
+      "target_statement_hash": "fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-simplex-stokes",
+      "step_id": "DC:dc-simplex-stokes:coordinates",
+      "step_text_hash": "7ae0ecfc4a9e6bc27021fa6b5e1700c67cf99a8ecf90b8f45cd67cb399a7d96c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DG-D→DC-SIMPLEX-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 x_i≥0、Σx_i≤1 的坐标及 v₀=0,v_i=e_i，写 β=Σ_j(−1)^{j−1}b_j dx¹…omit dxʲ…dxⁿ。dβ=(Σ∂jb_j)dx¹…dxⁿ。对 x_j 从0到1−Σ_{l≠j}x_l 积分，得到斜面 b_j 项减坐标面 b_j 项。斜面用 x_j=1−Σ其他坐标参数化，各项正好合成该面的拉回；坐标面及斜面的取向由外法向优先行列式给删除顶点的 (−1)^i。基本定理、连续系数的单形累次积分即可完成，不把旧无角点 Stokes 直接套在单形上。"
+    },
+    {
+      "relation_id": "mg:c129a2e5-6d10-567e-b0a1-038e3781e8fd",
+      "source_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753",
+      "target_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "strict_eligible": true,
+      "target_statement_hash": "fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "source_version_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753@0fef921eb6eb652cddcae5549cecfe1879bf8573d30418f0857c09b3bb755aa3",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-simplex-stokes",
+      "step_id": "DC:dc-simplex-stokes:coordinates",
+      "step_text_hash": "7ae0ecfc4a9e6bc27021fa6b5e1700c67cf99a8ecf90b8f45cd67cb399a7d96c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DG-INTEGRATION→DC-SIMPLEX-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 x_i≥0、Σx_i≤1 的坐标及 v₀=0,v_i=e_i，写 β=Σ_j(−1)^{j−1}b_j dx¹…omit dxʲ…dxⁿ。dβ=(Σ∂jb_j)dx¹…dxⁿ。对 x_j 从0到1−Σ_{l≠j}x_l 积分，得到斜面 b_j 项减坐标面 b_j 项。斜面用 x_j=1−Σ其他坐标参数化，各项正好合成该面的拉回；坐标面及斜面的取向由外法向优先行列式给删除顶点的 (−1)^i。基本定理、连续系数的单形累次积分即可完成，不把旧无角点 Stokes 直接套在单形上。"
+    },
+    {
+      "relation_id": "mg:864aedc5-60e3-5017-831b-2527362ac268",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "strict_eligible": true,
+      "target_statement_hash": "fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-simplex-stokes",
+      "step_id": "DC:dc-simplex-stokes:coordinates",
+      "step_text_hash": "7ae0ecfc4a9e6bc27021fa6b5e1700c67cf99a8ecf90b8f45cd67cb399a7d96c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-K-DC647BF845→DC-SIMPLEX-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 x_i≥0、Σx_i≤1 的坐标及 v₀=0,v_i=e_i，写 β=Σ_j(−1)^{j−1}b_j dx¹…omit dxʲ…dxⁿ。dβ=(Σ∂jb_j)dx¹…dxⁿ。对 x_j 从0到1−Σ_{l≠j}x_l 积分，得到斜面 b_j 项减坐标面 b_j 项。斜面用 x_j=1−Σ其他坐标参数化，各项正好合成该面的拉回；坐标面及斜面的取向由外法向优先行列式给删除顶点的 (−1)^i。基本定理、连续系数的单形累次积分即可完成，不把旧无角点 Stokes 直接套在单形上。"
+    },
+    {
+      "relation_id": "mg:1b5807cd-4a92-50ca-aaa5-65217a941d16",
+      "source_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "target_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "strict_eligible": true,
+      "target_statement_hash": "fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "source_version_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4@a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-simplex-stokes",
+      "step_id": "DC:dc-simplex-stokes:low",
+      "step_text_hash": "84aeeedb5427c33d663bcb61e7b69252574539291f328e9c164e4d915e9c20f1",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-GB-STOKES-TRIANGLE→DC-SIMPLEX-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "n=1 为端值差，n=2 与 GB-STOKES-TRIANGLE 的三边方向相同。仿射单形方向相反时积分和边界统一反号。"
+    },
+    {
+      "relation_id": "mg:0e4de39a-30a5-53ba-93f0-daf30ef9cbd0",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "strict_eligible": true,
+      "target_statement_hash": "f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-integration",
+      "step_id": "DC:dc-integration:cochain",
+      "step_text_hash": "10d0bc99cbb89389aaa8a14e5c6d0f67357120d4cdf35ab21627de5d4756b97c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-SMOOTH→DC-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "可延拓光滑 σ 的拉回系数在紧单形可积，旧顶形式积分定义确定数值。对 ω 及有限链都线性；对所有 σ 的赋值是合法上链，不要求有限支撑。取 k+1 单形，逐面交错积分用单形 Stokes 等于 ∫d(σ*ω)=∫σ*dω。"
+    },
+    {
+      "relation_id": "mg:83edc33b-6dba-5a2a-a97e-3137e7cae7c3",
+      "source_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "strict_eligible": true,
+      "target_statement_hash": "f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "source_version_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b@fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-integration",
+      "step_id": "DC:dc-integration:cochain",
+      "step_text_hash": "10d0bc99cbb89389aaa8a14e5c6d0f67357120d4cdf35ab21627de5d4756b97c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-SIMPLEX-STOKES→DC-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "可延拓光滑 σ 的拉回系数在紧单形可积，旧顶形式积分定义确定数值。对 ω 及有限链都线性；对所有 σ 的赋值是合法上链，不要求有限支撑。取 k+1 单形，逐面交错积分用单形 Stokes 等于 ∫d(σ*ω)=∫σ*dω。"
+    },
+    {
+      "relation_id": "mg:86a47a0b-2982-5c25-b6e1-4f6bf1940f12",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "strict_eligible": true,
+      "target_statement_hash": "f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-integration",
+      "step_id": "DC:dc-integration:cochain",
+      "step_text_hash": "10d0bc99cbb89389aaa8a14e5c6d0f67357120d4cdf35ab21627de5d4756b97c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DR-CALCULUS→DC-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "可延拓光滑 σ 的拉回系数在紧单形可积，旧顶形式积分定义确定数值。对 ω 及有限链都线性；对所有 σ 的赋值是合法上链，不要求有限支撑。取 k+1 单形，逐面交错积分用单形 Stokes 等于 ∫d(σ*ω)=∫σ*dω。"
+    },
+    {
+      "relation_id": "mg:8de88390-557d-58ed-b7b5-85599838e073",
+      "source_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "strict_eligible": true,
+      "target_statement_hash": "f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "source_version_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2@290715a16df9210abbd91d3395b641f4731e5f60100e7bf11e591a3d8bc3b9b1",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-integration",
+      "step_id": "DC:dc-integration:cochain",
+      "step_text_hash": "10d0bc99cbb89389aaa8a14e5c6d0f67357120d4cdf35ab21627de5d4756b97c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-COHOMOLOGY→DC-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "可延拓光滑 σ 的拉回系数在紧单形可积，旧顶形式积分定义确定数值。对 ω 及有限链都线性；对所有 σ 的赋值是合法上链，不要求有限支撑。取 k+1 单形，逐面交错积分用单形 Stokes 等于 ∫d(σ*ω)=∫σ*dω。"
+    },
+    {
+      "relation_id": "mg:105cf191-ec8c-5da3-9128-44a52816f4a6",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "strict_eligible": true,
+      "target_statement_hash": "84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-natural",
+      "step_id": "DC:dc-natural:evaluate",
+      "step_text_hash": "dae34b2bb384778868fcb122cd788cd5f60afea62f5d55d994f0e7a383cf1721",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-INTEGRATION→DC-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个光滑 σ 展开，σ*f*ω=(f∘σ)*ω，由拉回复合律得到积分相等。下方的 f_sm^* 是对链后复合的对偶，类型不同于形式拉回；下降到上同调使用两个上链映射。"
+    },
+    {
+      "relation_id": "mg:91100026-d046-5be9-964f-5a501b16656b",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "strict_eligible": true,
+      "target_statement_hash": "84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-natural",
+      "step_id": "DC:dc-natural:evaluate",
+      "step_text_hash": "dae34b2bb384778868fcb122cd788cd5f60afea62f5d55d994f0e7a383cf1721",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DG-PULLBACK→DC-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个光滑 σ 展开，σ*f*ω=(f∘σ)*ω，由拉回复合律得到积分相等。下方的 f_sm^* 是对链后复合的对偶，类型不同于形式拉回；下降到上同调使用两个上链映射。"
+    },
+    {
+      "relation_id": "mg:3ebf6093-0085-58c0-88ad-db47b2e8ddfe",
+      "source_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "target_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "strict_eligible": true,
+      "target_statement_hash": "84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "source_version_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f@20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-natural",
+      "step_id": "DC:dc-natural:evaluate",
+      "step_text_hash": "dae34b2bb384778868fcb122cd788cd5f60afea62f5d55d994f0e7a383cf1721",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DR-FUNCTOR→DC-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个光滑 σ 展开，σ*f*ω=(f∘σ)*ω，由拉回复合律得到积分相等。下方的 f_sm^* 是对链后复合的对偶，类型不同于形式拉回；下降到上同调使用两个上链映射。"
+    },
+    {
+      "relation_id": "mg:19a71b72-955a-5d9f-8883-2b6988cf71c8",
+      "source_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f@20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:contract",
+      "step_text_hash": "9c2d57d98e66481e37813822f23c76e5257d3d322b71daf8431910b0ed5ad79b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DR-FUNCTOR→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。"
+    },
+    {
+      "relation_id": "mg:4f753e5f-0b44-5f27-a642-dd70aeff2dc0",
+      "source_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f@af2bcc9145ed434c76f11eaad8ffc70c5c6856e7fcc275184af4a4772bf71996",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:contract",
+      "step_text_hash": "9c2d57d98e66481e37813822f23c76e5257d3d322b71daf8431910b0ed5ad79b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DR-POINCARE→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。"
+    },
+    {
+      "relation_id": "mg:fbfcf569-1aa5-5452-b9cf-dc9b50c09fc6",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:contract",
+      "step_text_hash": "9c2d57d98e66481e37813822f23c76e5257d3d322b71daf8431910b0ed5ad79b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-FIELD-DUAL→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。"
+    },
+    {
+      "relation_id": "mg:dff1fc1e-a8c5-5fd9-add0-4447b34354cc",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:contract",
+      "step_text_hash": "9c2d57d98e66481e37813822f23c76e5257d3d322b71daf8431910b0ed5ad79b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-SH-INVAR→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。"
+    },
+    {
+      "relation_id": "mg:7144251a-d93f-5650-961c-a2fac6a5c963",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:contract",
+      "step_text_hash": "9c2d57d98e66481e37813822f23c76e5257d3d322b71daf8431910b0ed5ad79b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-SMOOTH→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "de Rham 侧用光滑同伦不变性及一点计算。光滑链侧对光滑收缩用标准棱柱分成 k+1 个仿射单形、符号 (−1)^i，组合满足 ∂P+P∂=F₁#−F₀#，所有复合仍可延拓光滑；即旧奇异棱柱证明在光滑子复形中成立。再用实对偶同构得同调为一点的对偶。"
+    },
+    {
+      "relation_id": "mg:064d4857-13b3-58ab-a6b8-0603f46334aa",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "strict_eligible": true,
+      "target_statement_hash": "4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-local",
+      "step_id": "DC:dc-local:zero",
+      "step_text_hash": "151cd79023db073ff6e310493d77bce6150307e7cc9446ae86da8fc02785ab69",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-INTEGRATION→DC-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "一点的奇异链在每次数有一个常值生成元，边界交错系数为偶次数1、奇次数0（零次无边界），故 H₀=R、正次零。I₀ 将常数1送到每个点值1，给零次恒等。对分支，链是直和而上链是直积，形式亦按分支自由选择。"
+    },
+    {
+      "relation_id": "mg:f6676eb8-07ce-5b30-8933-ea6f01306044",
+      "source_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "target_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "strict_eligible": true,
+      "target_statement_hash": "db340f7cfff6b2749f0437f7959dbac344fe106f82da4db6a4fb1cae9a998fa5",
+      "source_version_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8@d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-small",
+      "step_id": "DC:dc-small:subdivision",
+      "step_text_hash": "1c8ce8dad1ead41fdfe6b83e75cb3be72f50b2a42d2768e6ba8a1a7ab8f127d9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-SH-SMALL→DC-SMALL",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧重心细分及其链同伦均用定义单形内的仿射单形；复合光滑 σ 后仍光滑，且像保持在原 σ 的像内。有限链上用 Lebesgue 数和网格收缩，某次 Sd^N 成为小链。对循环 z，z−Sd^Nz=∂Dz，给满射。若小循环 z=∂b，取 N 使 b 变小；D 在小链上仍小，z=∂(Sd^Nb+Dz)，给单射。N 随有限链选，不假设统一 N。"
+    },
+    {
+      "relation_id": "mg:3b366474-37dd-5fb6-950f-328f4488470a",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "strict_eligible": true,
+      "target_statement_hash": "db340f7cfff6b2749f0437f7959dbac344fe106f82da4db6a4fb1cae9a998fa5",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-small",
+      "step_id": "DC:dc-small:subdivision",
+      "step_text_hash": "1c8ce8dad1ead41fdfe6b83e75cb3be72f50b2a42d2768e6ba8a1a7ab8f127d9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-SMOOTH→DC-SMALL",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧重心细分及其链同伦均用定义单形内的仿射单形；复合光滑 σ 后仍光滑，且像保持在原 σ 的像内。有限链上用 Lebesgue 数和网格收缩，某次 Sd^N 成为小链。对循环 z，z−Sd^Nz=∂Dz，给满射。若小循环 z=∂b，取 N 使 b 变小；D 在小链上仍小，z=∂(Sd^Nb+Dz)，给单射。N 随有限链选，不假设统一 N。"
+    },
+    {
+      "relation_id": "mg:0f6353d8-7d33-5f1c-87ba-b4ef23f6a33c",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "strict_eligible": true,
+      "target_statement_hash": "db340f7cfff6b2749f0437f7959dbac344fe106f82da4db6a4fb1cae9a998fa5",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-small",
+      "step_id": "DC:dc-small:exact",
+      "step_text_hash": "393109c01ccf7c6f13d9dbb2f5fda21c0f31781b84956d2d36f18d99af8057d7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-FIELD-DUAL→DC-SMALL",
+      "verification_level": "written_use_checked",
+      "actual_use": "U,V 的链基交集正是 W 中单形，故相加的核由 (c,−c) 给出；相加满射只对 S 成立。实对偶上同调比较用 field dual。普通单形横跨 U,V 时不在 S，是朴素 MV 满射的反例。"
+    },
+    {
+      "relation_id": "mg:74fbe22c-0b0f-58ba-8ebe-8fa71a079c24",
+      "source_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "strict_eligible": true,
+      "target_statement_hash": "46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "source_version_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92@db340f7cfff6b2749f0437f7959dbac344fe106f82da4db6a4fb1cae9a998fa5",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-mv",
+      "step_id": "DC:dc-mv:dual",
+      "step_text_hash": "55a86a6c825e18e7abeb0a05115b65290bd02113d847d71e2e3443130895572c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-SMALL→DC-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "W 的单形基是 U 的单形基子集，任意上链赋值可延拓到其余基为零，故差映射满射。核是交上相等的上链，它们唯一胶合到 S 的单形基上。各映射与上边界交换。与 DR-MV 相同的三处追图给长正合列；S* 的上同调经小链比较识别为全光滑奇异上同调。"
+    },
+    {
+      "relation_id": "mg:149661f1-8b63-53a4-99a6-c60818e4a0d0",
+      "source_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2",
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "strict_eligible": true,
+      "target_statement_hash": "46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "source_version_id": "mg:22cb1c7e-942b-5ed0-9854-447533001ee2@290715a16df9210abbd91d3395b641f4731e5f60100e7bf11e591a3d8bc3b9b1",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-mv",
+      "step_id": "DC:dc-mv:dual",
+      "step_text_hash": "55a86a6c825e18e7abeb0a05115b65290bd02113d847d71e2e3443130895572c",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-COHOMOLOGY→DC-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "W 的单形基是 U 的单形基子集，任意上链赋值可延拓到其余基为零，故差映射满射。核是交上相等的上链，它们唯一胶合到 S 的单形基上。各映射与上边界交换。与 DR-MV 相同的三处追图给长正合列；S* 的上同调经小链比较识别为全光滑奇异上同调。"
+    },
+    {
+      "relation_id": "mg:67534e13-1c09-5b3e-8b43-12ebec478312",
+      "source_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "strict_eligible": true,
+      "target_statement_hash": "46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "source_version_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b@c2eeede562dd87f8ceb1d71186105a9bef1de17882fd8f789f55ea4df41a70da",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-mv",
+      "step_id": "DC:dc-mv:connector",
+      "step_text_hash": "c5af0969a184f5350df60ebb631eb6ade6db539189e704b258ae74b61837d752",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DR-MV→DC-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭 η 于 W，选 de Rham 提升 (a,b) 使 a−b=η，胶合 (da,db) 为 c。积分后 (Ia,Ib) 是 Iη 的上链提升，边界为 (I da,I db)，在 S 上胶合的上链恰为 I c 的限制；因此两个连接映射一致。该论证实际选择了提升，非仅凭其他方块自然就断言连接方块交换。"
+    },
+    {
+      "relation_id": "mg:148b6ccf-7f76-574a-8a0f-4fad6c04ab77",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "strict_eligible": true,
+      "target_statement_hash": "46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-mv",
+      "step_id": "DC:dc-mv:connector",
+      "step_text_hash": "c5af0969a184f5350df60ebb631eb6ade6db539189e704b258ae74b61837d752",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-INTEGRATION→DC-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭 η 于 W，选 de Rham 提升 (a,b) 使 a−b=η，胶合 (da,db) 为 c。积分后 (Ia,Ib) 是 Iη 的上链提升，边界为 (I da,I db)，在 S 上胶合的上链恰为 I c 的限制；因此两个连接映射一致。该论证实际选择了提升，非仅凭其他方块自然就断言连接方块交换。"
+    },
+    {
+      "relation_id": "mg:5f2f3e4a-7706-5e8e-ab73-18e7a4df61e0",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "strict_eligible": true,
+      "target_statement_hash": "46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-mv",
+      "step_id": "DC:dc-mv:connector",
+      "step_text_hash": "c5af0969a184f5350df60ebb631eb6ade6db539189e704b258ae74b61837d752",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-NATURAL→DC-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭 η 于 W，选 de Rham 提升 (a,b) 使 a−b=η，胶合 (da,db) 为 c。积分后 (Ia,Ib) 是 Iη 的上链提升，边界为 (I da,I db)，在 S 上胶合的上链恰为 I c 的限制；因此两个连接映射一致。该论证实际选择了提升，非仅凭其他方块自然就断言连接方块交换。"
+    },
+    {
+      "relation_id": "mg:d50f57dc-3ad8-53e7-9931-ad311c40b08a",
+      "source_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879",
+      "target_id": "mg:06381427-9525-544d-9f13-7d4d60853046",
+      "strict_eligible": true,
+      "target_statement_hash": "ef7703b7505a39f250dcca610106b58ce45b0a3a8e5dad35856e1af20911cbd0",
+      "source_version_id": "mg:4468ae89-e073-525e-b6bc-e5398fab6879@46603d95194d4548ba008ddf3c69aa1440314cf5320d48a65071235b0e6a6ac7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-glue",
+      "step_id": "DC:dc-glue:inject",
+      "step_text_hash": "8af85a0b541b78782ab9d5f0b349064d33fe06671aac0aa9983f0827d1a2202f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-MV→DC-GLUE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 de Rham 类 x 且 Ix=0。其限制 r(x) 经同构后零，故 r(x)=0，于是 x=δa。由 δIa=0，Ia=q b；用 U,V 同构提升 b，得 I(a−q b′)=0，再用 W 单射得 a=q b′，故 x=0。"
+    },
+    {
+      "relation_id": "mg:d587d5ee-2d5c-56e9-93b2-7b51614af8bd",
+      "source_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "target_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "strict_eligible": true,
+      "target_statement_hash": "80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "source_version_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da@4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-finite",
+      "step_id": "DC:dc-finite:induct",
+      "step_text_hash": "9732cab28a0d08614590a167e0aa446771ffb01b8eb8d15ecc8b7b8a9985c885",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-LOCAL→DC-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对覆盖数 n 归纳，n=1 用局部比较。A 为前 n−1 集之并，B 为第 n 集。A 已由归纳满足比较；A∩B 由 U_j∩B 的至多 n−1 集覆盖，它们的有限交集仍为原良好覆盖的交集，故也由归纳满足比较。空交集给零复形。两集胶合定理完成归纳，不能仅对紧子集擅取统一有限覆盖。"
+    },
+    {
+      "relation_id": "mg:6097a14d-f9af-531a-bd13-facd370a6428",
+      "source_id": "mg:06381427-9525-544d-9f13-7d4d60853046",
+      "target_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "strict_eligible": true,
+      "target_statement_hash": "80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "source_version_id": "mg:06381427-9525-544d-9f13-7d4d60853046@ef7703b7505a39f250dcca610106b58ce45b0a3a8e5dad35856e1af20911cbd0",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-finite",
+      "step_id": "DC:dc-finite:induct",
+      "step_text_hash": "9732cab28a0d08614590a167e0aa446771ffb01b8eb8d15ecc8b7b8a9985c885",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-GLUE→DC-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对覆盖数 n 归纳，n=1 用局部比较。A 为前 n−1 集之并，B 为第 n 集。A 已由归纳满足比较；A∩B 由 U_j∩B 的至多 n−1 集覆盖，它们的有限交集仍为原良好覆盖的交集，故也由归纳满足比较。空交集给零复形。两集胶合定理完成归纳，不能仅对紧子集擅取统一有限覆盖。"
+    },
+    {
+      "relation_id": "mg:cec6e9bd-a6cf-551a-bb2e-e773daa65070",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "strict_eligible": true,
+      "target_statement_hash": "80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-finite",
+      "step_id": "DC:dc-finite:continuous",
+      "step_text_hash": "9f3935abadedfefa6497c1e41670d077f530bf24bfa8b983866f4e0db6f28b73",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-SMOOTH-COHOMOLOGY→DC-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "光滑链包含的 i* 是自然同构，故其逆也自然；与积分自然性复合得所列自然比较。技术输入沿 DC-SMOOTH-COMPARE 审核状态继承。"
+    },
+    {
+      "relation_id": "mg:665b83e9-de73-5d7d-b3c6-dde912bb1721",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "strict_eligible": true,
+      "target_statement_hash": "80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-finite",
+      "step_id": "DC:dc-finite:continuous",
+      "step_text_hash": "9f3935abadedfefa6497c1e41670d077f530bf24bfa8b983866f4e0db6f28b73",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:derham"
+      ],
+      "review_id": "V198-DC-DC-NATURAL→DC-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "光滑链包含的 i* 是自然同构，故其逆也自然；与积分自然性复合得所列自然比较。技术输入沿 DC-SMOOTH-COMPARE 审核状态继承。"
+    },
+    {
+      "relation_id": "mg:9d01e632-728c-53aa-b09d-e4ae286172c7",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:coefficients",
+      "step_text_hash": "6ad55002253249265bd2f535d748d341971d3c0f5027372723a6e48cadadc2e3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-CELL-COMPARE→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限自由整数胞腔复形用 Smith 形的可逆整数基变换，可在 R 下沿用；非零整数对角元在 R 上成为可逆数，故整数有限挠因子被消去。链群的实化保留胞腔—奇异比较的链同伦或相对骨架证明；再用实对偶公式计算上同调。不把 Hom_Z 在所有群上的正合性或整数 UCT 的 Ext 项无条件省略。"
+    },
+    {
+      "relation_id": "mg:eff83bf8-bd7f-5c10-af23-e11c55acd550",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:coefficients",
+      "step_text_hash": "6ad55002253249265bd2f535d748d341971d3c0f5027372723a6e48cadadc2e3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-CELL-EULER→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限自由整数胞腔复形用 Smith 形的可逆整数基变换，可在 R 下沿用；非零整数对角元在 R 上成为可逆数，故整数有限挠因子被消去。链群的实化保留胞腔—奇异比较的链同伦或相对骨架证明；再用实对偶公式计算上同调。不把 Hom_Z 在所有群上的正合性或整数 UCT 的 Ext 项无条件省略。"
+    },
+    {
+      "relation_id": "mg:6b187e17-9a75-595b-ac51-1a0295e0291c",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:coefficients",
+      "step_text_hash": "6ad55002253249265bd2f535d748d341971d3c0f5027372723a6e48cadadc2e3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-PID-SMITH→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限自由整数胞腔复形用 Smith 形的可逆整数基变换，可在 R 下沿用；非零整数对角元在 R 上成为可逆数，故整数有限挠因子被消去。链群的实化保留胞腔—奇异比较的链同伦或相对骨架证明；再用实对偶公式计算上同调。不把 Hom_Z 在所有群上的正合性或整数 UCT 的 Ext 项无条件省略。"
+    },
+    {
+      "relation_id": "mg:ed0171bd-d8e1-51cd-9f6a-282afa59af39",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:coefficients",
+      "step_text_hash": "6ad55002253249265bd2f535d748d341971d3c0f5027372723a6e48cadadc2e3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-FIELD-DUAL→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限自由整数胞腔复形用 Smith 形的可逆整数基变换，可在 R 下沿用；非零整数对角元在 R 上成为可逆数，故整数有限挠因子被消去。链群的实化保留胞腔—奇异比较的链同伦或相对骨架证明；再用实对偶公式计算上同调。不把 Hom_Z 在所有群上的正合性或整数 UCT 的 Ext 项无条件省略。"
+    },
+    {
+      "relation_id": "mg:71d85a88-4172-5cfd-84e0-ad5435202c11",
+      "source_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089@db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:models",
+      "step_text_hash": "41f1391de1ce47db0c91c28bb6f248619ba72558a08969f9762ab49a8242ad65",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DR-CIRCLE→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 ∂₂ 为乘2，故实 H¹,H² 均零而整数 H₁=Z/2。Klein 的 ∂₂=(0,2)^T，故实 H¹=R,H²=0，而整数 H₁=Z⊕Z/2。圆周、球面和环面按既有胞腔模型；它们的 de Rham 独立周期/MV 结果相符，但这些例子不能证明一般比较。"
+    },
+    {
+      "relation_id": "mg:f334c853-555d-57bf-b866-37e8baaa9005",
+      "source_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b@bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:models",
+      "step_text_hash": "41f1391de1ce47db0c91c28bb6f248619ba72558a08969f9762ab49a8242ad65",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DR-TORUS→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 ∂₂ 为乘2，故实 H¹,H² 均零而整数 H₁=Z/2。Klein 的 ∂₂=(0,2)^T，故实 H¹=R,H²=0，而整数 H₁=Z⊕Z/2。圆周、球面和环面按既有胞腔模型；它们的 de Rham 独立周期/MV 结果相符，但这些例子不能证明一般比较。"
+    },
+    {
+      "relation_id": "mg:51709b05-3af6-5f8e-8cbb-a2cf8e11053a",
+      "source_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "target_id": "mg:97248c0d-6b18-5f62-a048-d26a8e1b1a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b14f45f3fb1a56c423563de11952ed6c77df46b5b56b1b8ac8ada42738d79acd",
+      "source_version_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d@4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-examples",
+      "step_id": "DC:dc-examples:models",
+      "step_text_hash": "41f1391de1ce47db0c91c28bb6f248619ba72558a08969f9762ab49a8242ad65",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DR-SPHERE→DC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 ∂₂ 为乘2，故实 H¹,H² 均零而整数 H₁=Z/2。Klein 的 ∂₂=(0,2)^T，故实 H¹=R,H²=0，而整数 H₁=Z⊕Z/2。圆周、球面和环面按既有胞腔模型；它们的 de Rham 独立周期/MV 结果相符，但这些例子不能证明一般比较。"
+    },
+    {
+      "relation_id": "mg:ac0b24a5-10ea-5ca0-9c59-76977a6541af",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:9dacd997-bbce-5eb4-b98d-6fdd8525a489",
+      "strict_eligible": true,
+      "target_statement_hash": "0a1390dd696ebafaab0c182ddff61b034e995b83af9fe147f4e57385405036d4",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-no-chain-product",
+      "step_id": "DC:dc-no-chain-product:interval",
+      "step_text_hash": "491090488bbe6858d916ed1cd0fd805b224a8618a79a654fe4612cab52f2efc5",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DC-INTEGRATION→DC-NO-CHAIN-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 [0,1] 取零形式 f(t)=t、一形式 α=dt 及恒等一单形。I(fα)=∫₀¹t dt=1/2；按 AW 前0面后1面的约定，(If∪Iα)(σ)=f(0)∫dt=0。这里只展示未来 AW 定义的有限实例，不提前建立一般杯积或乘法比较定理。"
+    },
+    {
+      "relation_id": "mg:9c5471c8-84ce-5507-9869-b26c5cd706c1",
+      "source_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "target_id": "mg:9dacd997-bbce-5eb4-b98d-6fdd8525a489",
+      "strict_eligible": true,
+      "target_statement_hash": "0a1390dd696ebafaab0c182ddff61b034e995b83af9fe147f4e57385405036d4",
+      "source_version_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075@b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-no-chain-product",
+      "step_id": "DC:dc-no-chain-product:interval",
+      "step_text_hash": "491090488bbe6858d916ed1cd0fd805b224a8618a79a654fe4612cab52f2efc5",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:singular"
+      ],
+      "review_id": "V198-DC-DR-RING→DC-NO-CHAIN-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 [0,1] 取零形式 f(t)=t、一形式 α=dt 及恒等一单形。I(fα)=∫₀¹t dt=1/2；按 AW 前0面后1面的约定，(If∪Iα)(σ)=f(0)∫dt=0。这里只展示未来 AW 定义的有限实例，不提前建立一般杯积或乘法比较定理。"
+    },
+    {
+      "relation_id": "mg:3810a698-588e-5329-b2b3-a9c1c92ccc47",
+      "source_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "target_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "strict_eligible": true,
+      "target_statement_hash": "1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "source_version_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906@87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-smooth-cohomology",
+      "step_id": "DC:dc-smooth-cohomology:dualize",
+      "step_text_hash": "08231d495a36086e45267c054ff7de80e4e945c3f0bf479e982f9fda8082c0ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-SMOOTH-COMPARE→DC-SMOOTH-COHOMOLOGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "光滑链比较的整链同伦等式张量 R 后仍成立。取实对偶反向得到上链同伦等式，因此限制映射诱导同构。亦可通过实链同调同构和 field dual 的自然性得出。自然性来自包含，不要求任意选定的链同伦逆自然。"
+    },
+    {
+      "relation_id": "mg:10b5aec5-7415-5934-8584-b885f0271fa5",
+      "source_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700",
+      "target_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "strict_eligible": true,
+      "target_statement_hash": "1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "source_version_id": "mg:2c23e6b5-5c74-594f-849e-aec96b477700@deec1c2ab38634c71b94bca18c1c0e5a2b54c53b4537a3e638fa558b974396f7",
+      "locator_kind": "proof_step",
+      "route_id": "DC:dc-smooth-cohomology",
+      "step_id": "DC:dc-smooth-cohomology:dualize",
+      "step_text_hash": "08231d495a36086e45267c054ff7de80e4e945c3f0bf479e982f9fda8082c0ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DC-FIELD-DUAL→DC-SMOOTH-COHOMOLOGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "光滑链比较的整链同伦等式张量 R 后仍成立。取实对偶反向得到上链同伦等式，因此限制映射诱导同构。亦可通过实链同调同构和 field dual 的自然性得出。自然性来自包含，不要求任意选定的链同伦逆自然。"
+    },
+    {
+      "relation_id": "mg:5f2b7144-ab77-5747-861a-45be60c3f3ed",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "strict_eligible": true,
+      "target_statement_hash": "f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "locator_kind": "definition_clause",
+      "route_id": "DC:definition:dc-integration",
+      "step_id": "DC:definition:dc-integration:dg-pullback",
+      "step_text_hash": "2fce3c165abc79a17c27f78f0b0c95384e8c1990c8de5d48cbc4369e32adf113",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "evidence_refs": [
+        "dc:smooth"
+      ],
+      "review_id": "V198-DC-DG-PULLBACK→DC-INTEGRATION",
+      "verification_level": "definition_checked",
+      "actual_use": "积分比较定义实际使用微分形式拉回。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

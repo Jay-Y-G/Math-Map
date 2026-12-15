@@ -1,0 +1,377 @@
+[
+  {
+    "classification": "TN",
+    "disposition": "连续统是基数",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "ST-CONTINUUM",
+      "field": "statement",
+      "field_sha256": "fae89d1ae30177190bbfa330e846428310a75dfb2cea854ba3e0aad3d2f46c01",
+      "hypotheses": [
+        "实数与P(ω)等势在ZF中可证；本条CH、GCH以ZFC的初始序数约定陈述"
+      ],
+      "node_id": "mg:6e14e885-2d34-5761-b6e7-3d2b10ac3089",
+      "quote": "𝔠=|ℝ|=2^ℵ₀=ℶ₁。CH为2^ℵ₀=ℵ₁；GCH为每个无限基数κ有2^κ=κ⁺，在ZFC中等价于逐序数ℶ_α=ℵ_α。",
+      "range": [
+        0,
+        63
+      ],
+      "scope": null
+    },
+    "expected": false,
+    "family": "continuity",
+    "prediction": "abstain_no_supported_pattern",
+    "role": "cardinal_not_mapping"
+  },
+  {
+    "classification": "TN",
+    "disposition": "无限群单射不必满射",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-6F2FB07B1D",
+      "field": "statement",
+      "field_sha256": "27eeaf9cadf0e2e4e51e76410182132d77da3c7990e2a08b27574bff613f9a52",
+      "hypotheses": [
+        "映射保持指定运算；商群要求正规子群。"
+      ],
+      "node_id": "mg:6f2fb07b-1de6-511f-9d18-bc339c149d2c",
+      "quote": "加法群ℤ的自同态n↦2n单射但不满射；不能把有限维线性端同态的单射满射等价推广到任意群或模。",
+      "range": [
+        0,
+        46
+      ],
+      "scope": {
+        "hypotheses_text": "映射保持指定运算；商群要求正规子群。",
+        "policy": "只在本节点明确假设下使用；教学顺序不产生证明依赖。"
+      }
+    },
+    "expected": false,
+    "family": "equivalence",
+    "prediction": "abstain_role_or_polarity",
+    "role": "negated_counterexample"
+  },
+  {
+    "classification": "TN",
+    "disposition": "c00缺完备性",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "FA-NONCOMPLETEUBP",
+      "field": "statement",
+      "field_sha256": "d67407b42aad8b51a6567ca515f04eb6a98e9555c7c5b84f57c22989a0e8334c",
+      "hypotheses": [
+        "X不完备；值域ℝ/ℂ；不能删去UBP的源空间Banach条件"
+      ],
+      "node_id": "mg:a222e76d-8ad7-59b5-90f2-0631978dbc43",
+      "quote": "X=c00配sup范数，T_n(x)=n x_n。每个T_n有界且对每个固定x，sup_n|T_nx|有限，但‖T_n‖=n无界。",
+      "range": [
+        0,
+        65
+      ],
+      "scope": {
+        "hypotheses_text": "X不完备；值域ℝ/ℂ；不能删去UBP的源空间Banach条件",
+        "policy": "第一变量线性内积约定；完备、维数、域与算子类别按本条限制"
+      }
+    },
+    "expected": false,
+    "family": "completeness",
+    "prediction": "abstain_no_supported_pattern",
+    "role": "counterexample"
+  },
+  {
+    "classification": "TN",
+    "disposition": "Banach空间是前提",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "FA-UBP",
+      "field": "statement",
+      "field_sha256": "7862aa826f3963cce0d3362da304e495d7e17422d22a4837905c355e81adbc38",
+      "hypotheses": [
+        "可为任意指标族；X完备不可删"
+      ],
+      "node_id": "mg:d22393a9-2775-5384-9a65-31cf296b2fea",
+      "quote": "X Banach、Y赋范，算子族𝒜⊂B(X,Y)若对每个x有sup_{T∈𝒜}‖Tx‖<∞，则sup_{T∈𝒜}‖T‖<∞；Y不必完备。",
+      "range": [
+        0,
+        68
+      ],
+      "scope": {
+        "hypotheses_text": "可为任意指标族；X完备不可删",
+        "policy": "第一变量线性内积约定；完备、维数、域与算子类别按本条限制"
+      }
+    },
+    "expected": false,
+    "family": "completeness",
+    "prediction": "abstain_role_or_polarity",
+    "role": "assumption"
+  },
+  {
+    "classification": "TN",
+    "disposition": "测度完备非度量完备",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-A5F8528B5E",
+      "field": "statement",
+      "field_sha256": "ab2b2a9886883134d1b57fe84de71244d602cd31e6425663e7ef6ee5b189ef9e",
+      "hypotheses": [
+        "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。"
+      ],
+      "node_id": "mg:a5f8528b-5e8b-553b-9f06-dcfe55831bdc",
+      "quote": "可测N且μ(N)=0称零测集。若每个零测集的任意子集也可测（从而测度零），则测度空间完备。",
+      "range": [
+        0,
+        45
+      ],
+      "scope": {
+        "hypotheses_text": "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。",
+        "policy": "只在本节点明确假设下使用；教学顺序不产生证明依赖。"
+      }
+    },
+    "expected": false,
+    "family": "completeness",
+    "prediction": "abstain_role_or_polarity",
+    "role": "different_object"
+  },
+  {
+    "classification": "TN",
+    "disposition": "算子紧性",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "FA-DIAGCOMPACT",
+      "field": "statement",
+      "field_sha256": "3f62d47137fa635ebcb80b37c401050d488c503e989de35c25eceb4da6f00da8",
+      "hypotheses": [
+        "ℓ²实或复；a有界"
+      ],
+      "node_id": "mg:b5edc822-1f95-53be-adae-cd27f62fedad",
+      "quote": "有界标量列a_n定义T_a(x_n)=(a_nx_n)。‖T_a‖=sup|a_n|，且T_a紧当且仅当a_n→0。",
+      "range": [
+        0,
+        58
+      ],
+      "scope": {
+        "hypotheses_text": "ℓ²实或复；a有界",
+        "policy": "第一变量线性内积约定；完备、维数、域与算子类别按本条限制"
+      }
+    },
+    "expected": false,
+    "family": "topological_compactness",
+    "prediction": "abstain_role_or_polarity",
+    "role": "different_object"
+  },
+  {
+    "classification": "TN",
+    "disposition": "矩形支撑不推出独立",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "PR-RECTANGLE",
+      "field": "statement",
+      "field_sha256": "9deb76f2094db4a9740ee7565755f05a741ad69b3cd6f6866488aa06b01ad173",
+      "hypotheses": [
+        "特指正密度区域与拓扑支撑；不混同离散支撑"
+      ],
+      "node_id": "mg:24f402d1-e091-5062-9140-a74a38916bea",
+      "quote": "在(0,1)²取密度f=1+(2x−1)(2y−1)，区外为0。非负，积分1，两边缘均U(0,1)，正密度区域为整开方形但f不等于边缘积1，故不独立。拓扑支撑为闭方形。",
+      "range": [
+        0,
+        84
+      ],
+      "scope": {
+        "convention": "real random variables; Lp equality modulo P-null sets; Gamma rate convention",
+        "hypotheses_text": "特指正密度区域与拓扑支撑；不混同离散支撑"
+      }
+    },
+    "expected": false,
+    "family": "product",
+    "prediction": "abstain_role_or_polarity",
+    "role": "negated_counterexample"
+  },
+  {
+    "classification": "TP",
+    "disposition": "拓扑闭包",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-194CA9C565",
+      "field": "statement",
+      "field_sha256": "ee8eb2b2447997800b975ee131714b2c029caaf1647450a48086435c7f34058f",
+      "hypotheses": [
+        "(X,τ)为一般拓扑空间，不默认分离或可数公理。"
+      ],
+      "node_id": "mg:194ca9c5-65ca-5371-aa9b-bced108930d4",
+      "quote": "A在X中稠密指cl A=X；等价地每个非空开集与A相交。",
+      "range": [
+        0,
+        28
+      ],
+      "scope": {
+        "hypotheses_text": "(X,τ)为一般拓扑空间，不默认分离或可数公理。",
+        "policy": "只在本节点明确假设下使用；教学顺序不产生证明依赖。"
+      }
+    },
+    "expected": true,
+    "family": "density",
+    "prediction": "candidate_needs_review",
+    "role": "definition"
+  },
+  {
+    "classification": "TP",
+    "disposition": "联合分布等于边缘乘积；密度等式a.e.",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "PR-FACTOR",
+      "field": "statement",
+      "field_sha256": "5feed49197889ab0156bbabb706eb27f9ae6e4b4af5cc38173099a907df7c81a",
+      "hypotheses": [
+        "有限维Borel背景；密度版本非逐点唯一"
+      ],
+      "node_id": "mg:621b12d8-e18b-5419-af56-c321a1af4db4",
+      "quote": "实随机向量X、Y独立当且仅当μ_XY=μ_X⊗μ_Y。离散时等价p_XY=p_Xp_Y在所有点成立；有联合Lebesgue密度时等价f_XY=f_Xf_Y a.e.。不依赖某张支撑图看似矩形。",
+      "range": [
+        0,
+        96
+      ],
+      "scope": {
+        "convention": "real random variables; Lp equality modulo P-null sets; Gamma rate convention",
+        "hypotheses_text": "有限维Borel背景；密度版本非逐点唯一"
+      }
+    },
+    "expected": true,
+    "family": "product",
+    "prediction": "candidate_needs_review",
+    "role": "conditional_equivalence"
+  },
+  {
+    "classification": "TP",
+    "disposition": "简单无向图，核维数等于分量数",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "GT-LAPKERNEL",
+      "field": "statement",
+      "field_sha256": "07f42882dd151490e081c9e7c1270aedfc5f70043225eb7608053ae485131c6a",
+      "hypotheses": [
+        "实对称L；n=0时c=0；n=1零特征值1重但不定义λ₂"
+      ],
+      "node_id": "mg:674c8674-db3a-59a6-86e7-a7d54adce250",
+      "quote": "简单无向图有c分量，则ker L恰为各分量上常值的向量，dim ker L=c、rank L=n−c；零特征值代数重数也c。n≥2时第二小特征值λ₂>0⇔连通。",
+      "range": [
+        0,
+        80
+      ],
+      "scope": {
+        "convention": "finite graph type, loops and parallel edges explicit; walks versus paths; labelled versus unlabelled trees; algorithm preconditions and representation",
+        "hypotheses_text": "实对称L；n=0时c=0；n=1零特征值1重但不定义λ₂"
+      }
+    },
+    "expected": true,
+    "family": "dimension",
+    "prediction": "candidate_needs_review",
+    "role": "conclusion"
+  },
+  {
+    "classification": "TP",
+    "disposition": "Lp 1≤p<∞；连续周期时一致",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "HA-FEJERCONV",
+      "field": "statement",
+      "field_sha256": "370c0a813e4cf6bc2619c4d82f15fe6ef789d649abcc60a8950839c338b8bcb4",
+      "hypotheses": [
+        "圆周归一化；连续须端点匹配"
+      ],
+      "node_id": "mg:08c8b691-4994-5788-8497-4b1b1b3ffb2e",
+      "quote": "f∈Lp(T)，1≤p<∞，则σ_Nf→f于Lp；连续周期f时一致收敛。由此三角多项式在C(T)一致稠密。并不推出原部分和S_N一致收敛。",
+      "range": [
+        0,
+        69
+      ],
+      "scope": {
+        "fourier_convention": "angular unnormalized forward; inverse1/(2pi); circle probability Haar",
+        "hypotheses_text": "圆周归一化；连续须端点匹配"
+      }
+    },
+    "expected": true,
+    "family": "limit",
+    "prediction": "candidate_needs_review",
+    "role": "conditional_conclusion"
+  },
+  {
+    "classification": "TP",
+    "disposition": "双对偶典范单射；有限维同构",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-1CB656A22A",
+      "field": "statement",
+      "field_sha256": "1721a517361f8fd33d5a9c3f2f31d65d9e1b41a1e39fd14343c25f02fb74b38a",
+      "hypotheses": [
+        "V 为 F 向量空间"
+      ],
+      "node_id": "mg:1cb656a2-2a17-576d-a9c5-5278d4a1b141",
+      "quote": "ι:V→V**，ι(v)(φ)=φ(v) 为线性单射；若 V 有限维则为同构。",
+      "range": [
+        0,
+        39
+      ],
+      "scope": {
+        "hypotheses_text": "V 为 F 向量空间",
+        "policy": "仅此节点的明确前提有效；不从学科标签推定有限维、标量域或完备性"
+      }
+    },
+    "expected": true,
+    "family": "duality",
+    "prediction": "candidate_needs_review",
+    "role": "construction"
+  },
+  {
+    "classification": "TP",
+    "disposition": "不同特征值的特征空间直和",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-8B61291FB2",
+      "field": "statement",
+      "field_sha256": "fb806bffd026aecffbf4948ea894eaef4e24893e9f22fd4931019660e2460203",
+      "hypotheses": [
+        "λ₁,…,λ_r 两两不同"
+      ],
+      "node_id": "mg:8b61291f-b24b-50cd-9431-d5494879b446",
+      "quote": "对应的特征空间之和为直和；各取非零特征向量所得族线性无关。",
+      "range": [
+        0,
+        29
+      ],
+      "scope": {
+        "hypotheses_text": "λ₁,…,λ_r 两两不同",
+        "policy": "仅此节点的明确前提有效；不从学科标签推定有限维、标量域或完备性"
+      }
+    },
+    "expected": true,
+    "family": "decomposition",
+    "prediction": "candidate_needs_review",
+    "role": "conclusion"
+  },
+  {
+    "classification": "TP",
+    "disposition": "同一域有界函数，一致收敛等价sup范数收敛",
+    "evaluation": "external report exposed regression, not independent holdout",
+    "evidence": {
+      "display_id": "K-3A7F4EE9C6",
+      "field": "statement",
+      "field_sha256": "4f57a4bd6c303aa455cba570e06fa8ef786e8f343b8bc4c9996248c70ad5cd20",
+      "hypotheses": [
+        "X 非空；所有函数有界以处于同一赋范空间"
+      ],
+      "node_id": "mg:3a7f4ee9-c63b-54f3-b0f9-df0ef773ac43",
+      "quote": "对有界函数 f_n,f:X→ℝ/ℂ，f_n 一致收敛于 f 当且仅当 ‖f_n−f‖∞→0。",
+      "range": [
+        0,
+        46
+      ],
+      "scope": {
+        "hypotheses_text": "X 非空；所有函数有界以处于同一赋范空间",
+        "policy": "仅此节点的明确前提有效；不从学科标签推定有限维、标量域或完备性"
+      }
+    },
+    "expected": true,
+    "family": "equivalence",
+    "prediction": "candidate_needs_review",
+    "role": "conditional_equivalence"
+  }
+]

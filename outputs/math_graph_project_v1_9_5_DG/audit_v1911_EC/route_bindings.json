@@ -1,0 +1,2153 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "6276df57adb4a8f3471fa1a61f5a39b5b5ec220986b6b913c464e417e84a6fb5",
+  "routes": {
+    "EC:ec-matrix": {
+      "target_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "content_hash": "f99b367d7a6b38f64cf8c37da82bbdff276ba1656db6d448ea9385a512e428fb",
+      "steps": {
+        "EC:ec-matrix:leibniz": {
+          "text": "[leibniz] 在各点取局部截面，联络可限制到开集：若截面在某邻域为零，以支撑在该邻域的函数乘它，在该点 Leibniz 迫使其联络值为零。按分量用 Leibniz 得 du+A u。对 e′ 的各列，∇(e g)=e(Ag+dg)，再写成 e′ A′ 得变换式。dg 项使 A 本身不是张量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-affine": {
+      "target_id": "mg:40378319-8199-5a2c-a36f-53768b34c7f2",
+      "content_hash": "29ddd22accec804bbf497ff09fc00c1a850f056542449e2b036da518ceb0dd80",
+      "steps": {
+        "EC:ec-affine:difference": {
+          "text": "[difference] 两项 df⊗s 抵消，差按函数线性，故用局部标架只依赖 s 的点值；亦可在 A 的变换式中直接消去非齐次项。加回 B 不改变 Leibniz。若两联络均满足度量导数规则，则两式相减得 ⟨Bs,t⟩+⟨s,Bt⟩=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-metric-connection": {
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "content_hash": "396b969b0d43edc9c7dbdbfd8153fa82004d3226b5ebf0129f8fbe7cca32661a",
+      "steps": {
+        "EC:ec-metric-connection:construction": {
+          "text": "[construction] 在正定度量下对局部标架作光滑 Gram–Schmidt，使各片有正交标架。有丛定向时可调整一列的符号取正向。每片用逐分量微分作为局部度量相容联络。引用 Lee 2.23 的任意开覆盖分片单位：支撑内加权并延零，局部有限求和；Σρᵢ=1 保证 Leibniz 的 df 项及度量导数规则都正确。DR-PARTITION 的二开覆盖状态保持。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-metric-connection:pullback": {
+          "text": "[pullback] A′ 的变换式逐项与光滑拉回交换，故以 f*A 定义的局部算子能胶合。正交标架拉回仍正交，故反对称的局部系数保持度量相容。任意截面用拉回标架中的自己的函数系数，而不要求是某原截面的拉回。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 186
+        }
+      }
+    },
+    "EC:ec-curvature": {
+      "target_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "content_hash": "c381580da72c1cb12db6dda5ce4e58bfbe1b931f654c4004b7d9c9a0e3a68dbc",
+      "steps": {
+        "EC:ec-curvature:square": {
+          "text": "[square] 对 E 值 k 形式 e ξ 定义 D(e ξ)=e(dξ+A∧ξ)，矩阵乘法结合外积。由 d(g ξ′)=dg∧ξ′+g dξ′ 及 A′ 公式可知该规则全局一致。展开 D²，d(A∧ξ)=dA∧ξ−A∧dξ，两个 A∧dξ 项抵消。故 D² 是矩阵值二形式乘法，对截面及评价向量都按函数线性；因 s=e u=e′u′，两结果给 F′=g⁻¹Fg。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-curvature:tangent": {
+          "text": "[tangent] 把 D(∇s) 评价在 X,Y，外微分公式产生 X、Y 的导数和 −∇_[X,Y]s，两个 A 项补齐协变导数。对 E=TM，这就是原 RG-CURVATURE 的符号；Levi–Civita 只是特定选择。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 186
+        }
+      }
+    },
+    "EC:ec-so2": {
+      "target_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "content_hash": "6ccc5eb19718a6ce95270f67cc2adbd071089251c319bab0e84e54eb31048123",
+      "steps": {
+        "EC:ec-so2:matrix": {
+          "text": "[matrix] 度量相容给 ∇e₁=ωe₂、∇e₂=−ωe₁，故 A=Jω 且 A∧A=J² ω∧ω=0。每个 SO(2) 过渡在局部有实角提升，R_ψ 与 J 交换，R_ψ⁻¹dR_ψ=Jdψ，代入规范式得到约定。不同实角提升相差局部常数 2π 的整数倍。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-euler-form": {
+      "target_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "content_hash": "18a2f65b5a51184277a02bc04a2a923bdc8945c9cd72c27f5f0d42b3e9fe8b0b",
+      "steps": {
+        "EC:ec-euler-form:global": {
+          "text": "[global] 正向正交标架相变使 ω 增加局部 dψ，故 dω 逐点一致。闭性来自 d²=0。此步骤只说明形式的全局性与闭性，类的联络独立性另证。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-angular": {
+      "target_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "content_hash": "9ccc027f0c82ecb3f75c2074d2685f08cfcc1d372b1b1f0499a0c966b256d34b",
+      "steps": {
+        "EC:ec-angular:angles": {
+          "text": "[angles] θ 在圆弧上取实角，换支差局部常数；对 e′=eR_ψ，同一单位向量要求 θ′=θ−ψ。ω′=ω+dψ，故 dθ′+π*ω′=dθ+π*ω。角形式在总圆丛全局定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-angular:fiber": {
+          "text": "[fiber] 限制到固定纤维，底空间的一形式项为零，正向一周 θ 增 2π，故积分 1。求外微分只剩 π*dω/(2π)=−π*e_∇。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 93
+        }
+      }
+    },
+    "EC:ec-form-natural": {
+      "target_id": "mg:3a9fc104-77e6-5ec4-a7c3-4548c453b3df",
+      "content_hash": "10103cafda7c88dcadd6db93f39e16738f0691a3a4e2e58db5d316c5e7994339",
+      "steps": {
+        "EC:ec-form-natural:naturality": {
+          "text": "[naturality] 在拉回正向正交标架中局部矩阵是 f*A，微分与拉回交换。交织联络的等距丛同构用同一标架作同样计算。反向可取 e′=(e₁,−e₂)，J 在该常值反射下变号，故 ω′=−ω。角坐标也变为 −θ，两项共同反号。任意保定向丛同构在不指定度量和联络时，自然的是最终上同调类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-connection-independence": {
+      "target_id": "mg:d8d90ec4-a582-5984-a86a-a26397ee2dc1",
+      "content_hash": "0223a325bd8ca280478915ba66345689a057e1c8f8d8988ecd4dec49d2ce1ee6",
+      "steps": {
+        "EC:ec-connection-independence:cancel": {
+          "text": "[cancel] 使用同一组正向正交标架。两条联络的非齐次 dψ 完全抵消；亦可用反对称差矩阵 B=Jb 与 SO(2) 共轭不变性。对全局 b 求外微分得结论。不同度量的类独立性在与拓扑 Euler 类比较后得出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-thom-form": {
+      "target_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "content_hash": "ea775f56e02a060f5a361ff6846a6a9b1ab380171d7a6e79cf28e4cd3808f1f2",
+      "steps": {
+        "EC:ec-thom-form:extension": {
+          "text": "[extension] 半径在去零处光滑，径向归一化与标架相容，故式子全局。近零 ρ=−1、dρ=0，由 dΨ=−π*e 得 τ=π*e，在零处光滑。两片光滑表达在重叠相等，闭性分别来自 d²=0 与 de=0。唯一性因去零子集稠密。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-primitive-boundary": {
+      "target_id": "mg:960dd16c-b998-57b7-8a39-ff8133e3bfa2",
+      "content_hash": "8fc4f178ca14435e6fdb0ce818576de575492871e114adb4d668877f6e61ed01",
+      "steps": {
+        "EC:ec-primitive-boundary:circulation": {
+          "text": "[circulation] 若一形式在圆心邻域光滑，其在小圆上的积分绝对值至多为系数上界乘圆周长度，趋于 0。这里积分恒为 −1，矛盾。这里排除的是该原始形式的延拓；例如单个平坦纤维的 τ 在普通绝对复形中可恰当，但相对原始形式须满足边界条件。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-disk-forms": {
+      "target_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4",
+      "content_hash": "3435a99044e60f3fb416b8756a8d847538ff6662e5c38ee2a0c6a1da516249e3",
+      "steps": {
+        "EC:ec-disk-forms:complex": {
+          "text": "[complex] 核由 d 保持且 d²=0。与球丛形成复形短正合列，给相对长正合列；该列的连接映射用先取提升后求 d 的构造。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 133
+        }
+      }
+    },
+    "EC:ec-disk-integration": {
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "content_hash": "1a47c5a53b734c0bf0c893688e404460bc5a2a3d940df03448f21c861ed5eed4",
+      "steps": {
+        "EC:ec-disk-integration:stokes": {
+          "text": "[stokes] 在盘丛局部领圈延拓形式以定义单形拉回，限制在单形上的拉回与延拓选择无关。两种延拓在半空间上相同，故各阶导数在边界由连续性相同。拉回在标准单形边界光滑，应用已证明的单形交错 Stokes 给 δI=Id；不将带角单形当作无边界流形。球丛上的单形若代入相对形式，值为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-disk-integration:diagram": {
+          "text": "[diagram] 球丛光滑单形的基注入盘丛光滑单形的基：若同一映射光滑到 E 且像在 S，靠单形的邻域可经径向归一化得到 S 值延拓。球丛上链可对其余基置零，故限制逐度满射。积分逐单形与包含、忘却相对条件和零截面拉回交换，构成两个短正合复形的比较图，连接自然。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 144
+        }
+      }
+    },
+    "EC:ec-disk-absolute": {
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "content_hash": "f0d8822df3664c008769999c5c6fcfee31c4902d07f23888112bc156e6c64999",
+      "steps": {
+        "EC:ec-disk-absolute:smooth-retract": {
+          "text": "[smooth-retract] 包含 D→E 有光滑同伦逆 k(v)=v/(1+‖v‖²)^(1/2)，其像落于盘内，直线同伦在 E 内及限制于 D 内分别给逆关系。公式在环境中光滑；同伦棱柱分片的单形仍具环境光滑延拓，且像保持在适用空间内。普通链同样用该同伦。形式端的积分同伦算子由同一光滑同伦给出，公式在边界仍由邻域延拓成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-disk-absolute:transfer": {
+          "text": "[transfer] 积分和普通到光滑的限制与包含自然。E 无边界，用 DC-GENERAL 的绝对积分同构及 DC-SMOOTH-COHOMOLOGY 的普通／光滑比较作比较图，横向的同伦等价给 D 两个同构。若底 M 已有有限光滑良好覆盖，可借 E 与 M 的光滑纤维收缩，在绝对积分部分用 DC-FINITE；光滑链比较的外部状态保留。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 168
+        }
+      }
+    },
+    "EC:ec-relative-compare": {
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "content_hash": "1dea78440eebe6181f95b4d11d7e0023799a85af894bfd1155ae0915c8b0e420",
+      "steps": {
+        "EC:ec-relative-compare:exact": {
+          "text": "[exact] 形式、光滑上链、普通上链均有相对核、盘丛、球丛的短正合复形。形式的满射用领圈，光滑／普通上链用基延拓。积分与限制组成交换图，连接同态自然，因为可将所选提升映到另一复形再求微分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-relative-compare:five": {
+          "text": "[five] 盘丛绝对比较由上条，球丛 S 本身无边界，绝对比较用 DC-GENERAL 与 DC-SMOOTH-COHOMOLOGY。两次五引理分别给相对积分和相对光滑限制同构。若 M 与 S(E) 均已给定有限光滑良好覆盖，绝对积分的两处一般比较可换 DC-FINITE。仍引用无边界光滑奇异链比较；没有另引一个未说明的相对定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 98
+        }
+      }
+    },
+    "EC:ec-disk-period": {
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "content_hash": "9481eb881ec7a3dc0ae045d1935e5a4edb81b77170d867ff54049bf71c85a3c7",
+      "steps": {
+        "EC:ec-disk-period:chain": {
+          "text": "[chain] 以正向单位标架把方形参数化为 q(r,t)=r(cos 2πt,sin 2πt)，取 dr∧dt 方向。用两条阶梯单形作有向方形链，边 t=0 与 t=1 的映射相同而抵消。r=1 是正向边界圆 γ，r=0 是负号的常值一单形 c。补一项常值二单形（其边界为 c）即得 ∂z=γ。由盘对长正合列和圆的正生成元，z 给相对正基本链；这些单形均可在环境纤维延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-disk-period:pair": {
+          "text": "[pair] 常值二单形积分零；两个阶梯单形的积分相加是参数方形积分。由固定纤维的截断导数及正向角度，该积分为 ρ(1)−ρ(0)=1。因为 τ 在半径 b<1 外为零，给相对闭形式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 189
+        }
+      }
+    },
+    "EC:ec-real-thom": {
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "content_hash": "b29cb60ada6869b2dd5247740c5e8fa6b97f8029375f4a30e92b26379fefaf48",
+      "steps": {
+        "EC:ec-real-thom:normalize": {
+          "text": "[normalize] 整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-representative": {
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "content_hash": "a735e3c01c7788ae2224ca04aace4fa345fba64c4bd1a5c734a19af553b9e742",
+      "steps": {
+        "EC:ec-representative:zero": {
+          "text": "[zero] 近零截面 τ=π*e_∇，故 s₀*τ=e_∇。在盘球对上先忘却相对条件再沿零截面拉回，与比较及系数实化交换。代入 D_rel([τ])=u_R，右侧是 VB 所定义的 s₀*j(u_E) 的实像。两者等于同一个拓扑类；没有用某个底空间积分值替代类的识别。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-representative:independence": {
+          "text": "[independence] 任意给定的度量和相容联络都产生同一整数类的实像。因此更换度量或联络仍给相同 de Rham 类；保定向丛同构下该类自然。固定同一度量时另有直接的外微分差公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 137
+        }
+      }
+    },
+    "EC:ec-surface": {
+      "target_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "content_hash": "4dd54379d366134aa374563fc2ed83cfca1df3649aca3ca0c9215a0cfef62b4e",
+      "steps": {
+        "EC:ec-surface:specialize": {
+          "text": "[specialize] Levi–Civita 联络满足度量相容，切丛定向取底定向。由既有 GB 符号 dω=−K dA 得 e_∇=(K/2π)dA。应用秩二代表定理即可，不调用 Gauss–Bonnet 的总积分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "EC:ec-euler-number": {
+      "target_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "content_hash": "2cea8682f27cf0beaefb70c7f588a7380b21466de071e25bdbb9772da91795ae",
+      "steps": {
+        "EC:ec-euler-number:evaluate": {
+          "text": "[evaluate] 整数链上的积分配对经系数映射实化不改变整数值。取与定向相容的有限光滑剖分，将正向二维面相加给基本循环（共同边抵消，内部局部方向为 +1，按引用的 Hatcher Theorem 3.26(a)，基本类由局部定向确定）。单形积分逐面相加等于曲面积分。因此先由 EC-SURFACE 得第一个等号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-euler-number:gb": {
+          "text": "[gb] 第二个等号单独应用 GB-CLOSED。EC-SURFACE 的证明不使用本节点或 GB-CLOSED，GB 原证明也不反过来调用本节点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 160
+        }
+      }
+    },
+    "EC:ec-examples": {
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "content_hash": "f3d390bd68d2db8a63aca349c8592bf4b33dece978f1964924f19d3b120fcdfb",
+      "steps": {
+        "EC:ec-examples:trivial": {
+          "text": "[trivial] 常值正交标架的零矩阵给平坦联络。在平面平凡丛中全局 ω=x dy，J 反对称使联络相容，dω=dx∧dy，因此 Euler 形式是显式恰当形式，与平凡丛的拓扑类零一致。欧氏切丛取平移标架，Levi–Civita 的矩阵为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "EC:ec-examples:surface": {
+          "text": "[surface] 标准球半径 a 有 K=a⁻²，面积 4πa²，曲率代表配对给 2，独立对照 VB 的零点计算。标准平坦环面由 ℝ²/ℤ² 的平移标架降下，曲率零；更换任意光滑 Riemann 度量，拓扑 Euler 数仍为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 124
+        }
+      }
+    },
+    "EC:definition:ec-connection": {
+      "target_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "content_hash": "68df37b6dec81e75a485af76e29e3516938f5a3fcd9ecbd33ef5256627d31162",
+      "steps": {
+        "EC:definition:ec-connection:vb-bundle": {
+          "text": "Ω^k(M;E)=Γ(Λ^kT*M⊗E)。联络是实线性算子 ∇:Γ(E)→Ω¹(M;E)，满足 ∇(fs)=df⊗s+f∇s。记 ∇_X s 为在 X 上评价。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "EC:definition:ec-connection:vb-sections": {
+          "text": "Ω^k(M;E)=Γ(Λ^kT*M⊗E)。联络是实线性算子 ∇:Γ(E)→Ω¹(M;E)，满足 ∇(fs)=df⊗s+f∇s。记 ∇_X s 为在 X 上评价。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:bd1eabb6-52d2-5055-af4e-336deb626f96",
+      "source_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "target_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "strict_eligible": true,
+      "target_statement_hash": "7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "source_version_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507@dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-matrix",
+      "step_id": "EC:ec-matrix:leibniz",
+      "step_text_hash": "f99b367d7a6b38f64cf8c37da82bbdff276ba1656db6d448ea9385a512e428fb",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-CONNECTION→EC-MATRIX",
+      "verification_level": "written_use_checked",
+      "actual_use": "在各点取局部截面，联络可限制到开集：若截面在某邻域为零，以支撑在该邻域的函数乘它，在该点 Leibniz 迫使其联络值为零。按分量用 Leibniz 得 du+A u。对 e′ 的各列，∇(e g)=e(Ag+dg)，再写成 e′ A′ 得变换式。dg 项使 A 本身不是张量。"
+    },
+    {
+      "relation_id": "mg:f6bb1268-a647-5d5d-a58b-51f6d2cfcdd2",
+      "source_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "target_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "strict_eligible": true,
+      "target_statement_hash": "7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "source_version_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70@762526f1be198b97251706520e400fb3ee5d7b75bc6eda6d86d501b5391ffd08",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-matrix",
+      "step_id": "EC:ec-matrix:leibniz",
+      "step_text_hash": "f99b367d7a6b38f64cf8c37da82bbdff276ba1656db6d448ea9385a512e428fb",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-VB-FRAME→EC-MATRIX",
+      "verification_level": "written_use_checked",
+      "actual_use": "在各点取局部截面，联络可限制到开集：若截面在某邻域为零，以支撑在该邻域的函数乘它，在该点 Leibniz 迫使其联络值为零。按分量用 Leibniz 得 du+A u。对 e′ 的各列，∇(e g)=e(Ag+dg)，再写成 e′ A′ 得变换式。dg 项使 A 本身不是张量。"
+    },
+    {
+      "relation_id": "mg:f1bf19e6-115e-5a66-ae6c-fdb5d455c3c7",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:40378319-8199-5a2c-a36f-53768b34c7f2",
+      "strict_eligible": true,
+      "target_statement_hash": "dbb0f48f933c8a353a633f83baf642755083bb8842ca45a3408941b3ec424788",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-affine",
+      "step_id": "EC:ec-affine:difference",
+      "step_text_hash": "29ddd22accec804bbf497ff09fc00c1a850f056542449e2b036da518ceb0dd80",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-MATRIX→EC-AFFINE",
+      "verification_level": "written_use_checked",
+      "actual_use": "两项 df⊗s 抵消，差按函数线性，故用局部标架只依赖 s 的点值；亦可在 A 的变换式中直接消去非齐次项。加回 B 不改变 Leibniz。若两联络均满足度量导数规则，则两式相减得 ⟨Bs,t⟩+⟨s,Bt⟩=0。"
+    },
+    {
+      "relation_id": "mg:35de8147-5b62-57a7-b940-b28f3cc93603",
+      "source_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "target_id": "mg:40378319-8199-5a2c-a36f-53768b34c7f2",
+      "strict_eligible": true,
+      "target_statement_hash": "dbb0f48f933c8a353a633f83baf642755083bb8842ca45a3408941b3ec424788",
+      "source_version_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507@dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-affine",
+      "step_id": "EC:ec-affine:difference",
+      "step_text_hash": "29ddd22accec804bbf497ff09fc00c1a850f056542449e2b036da518ceb0dd80",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-CONNECTION→EC-AFFINE",
+      "verification_level": "written_use_checked",
+      "actual_use": "两项 df⊗s 抵消，差按函数线性，故用局部标架只依赖 s 的点值；亦可在 A 的变换式中直接消去非齐次项。加回 B 不改变 Leibniz。若两联络均满足度量导数规则，则两式相减得 ⟨Bs,t⟩+⟨s,Bt⟩=0。"
+    },
+    {
+      "relation_id": "mg:b50c15ec-c28c-5f0b-b454-f6f14ed4b7e3",
+      "source_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "strict_eligible": true,
+      "target_statement_hash": "8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "source_version_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507@dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-metric-connection",
+      "step_id": "EC:ec-metric-connection:construction",
+      "step_text_hash": "9aac0220617ce8dbc525f27eaf7d436b005481241a021e8ae06e5adb6186cc90",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:partition"
+      ],
+      "review_id": "V1911-EC-EC-CONNECTION→EC-METRIC-CONNECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正定度量下对局部标架作光滑 Gram–Schmidt，使各片有正交标架。有丛定向时可调整一列的符号取正向。每片用逐分量微分作为局部度量相容联络。引用 Lee 2.23 的任意开覆盖分片单位：支撑内加权并延零，局部有限求和；Σρᵢ=1 保证 Leibniz 的 df 项及度量导数规则都正确。DR-PARTITION 的二开覆盖状态保持。"
+    },
+    {
+      "relation_id": "mg:4d7c5f8e-74e4-5f7b-a68c-bbe2108ce93e",
+      "source_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847",
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "strict_eligible": true,
+      "target_statement_hash": "8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "source_version_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847@bd4787c42f26df4f832cc44885e52868e19c84dc8456f41268249dd9e72cf1eb",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-metric-connection",
+      "step_id": "EC:ec-metric-connection:construction",
+      "step_text_hash": "9aac0220617ce8dbc525f27eaf7d436b005481241a021e8ae06e5adb6186cc90",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:partition"
+      ],
+      "review_id": "V1911-EC-VB-METRIC→EC-METRIC-CONNECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正定度量下对局部标架作光滑 Gram–Schmidt，使各片有正交标架。有丛定向时可调整一列的符号取正向。每片用逐分量微分作为局部度量相容联络。引用 Lee 2.23 的任意开覆盖分片单位：支撑内加权并延零，局部有限求和；Σρᵢ=1 保证 Leibniz 的 df 项及度量导数规则都正确。DR-PARTITION 的二开覆盖状态保持。"
+    },
+    {
+      "relation_id": "mg:53685014-04a2-5f28-b63e-f1dd21890112",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "strict_eligible": true,
+      "target_statement_hash": "8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-metric-connection",
+      "step_id": "EC:ec-metric-connection:construction",
+      "step_text_hash": "9aac0220617ce8dbc525f27eaf7d436b005481241a021e8ae06e5adb6186cc90",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:partition"
+      ],
+      "review_id": "V1911-EC-VB-ORIENTATION→EC-METRIC-CONNECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正定度量下对局部标架作光滑 Gram–Schmidt，使各片有正交标架。有丛定向时可调整一列的符号取正向。每片用逐分量微分作为局部度量相容联络。引用 Lee 2.23 的任意开覆盖分片单位：支撑内加权并延零，局部有限求和；Σρᵢ=1 保证 Leibniz 的 df 项及度量导数规则都正确。DR-PARTITION 的二开覆盖状态保持。"
+    },
+    {
+      "relation_id": "mg:07ca1bee-2dad-5244-a1f4-44eeff9889b4",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "strict_eligible": true,
+      "target_statement_hash": "8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-metric-connection",
+      "step_id": "EC:ec-metric-connection:pullback",
+      "step_text_hash": "f99e2be8a2cd078b8a3b00a3d471a498d480f4e330ac572461afec246f9b124a",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:partition"
+      ],
+      "review_id": "V1911-EC-EC-MATRIX→EC-METRIC-CONNECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "A′ 的变换式逐项与光滑拉回交换，故以 f*A 定义的局部算子能胶合。正交标架拉回仍正交，故反对称的局部系数保持度量相容。任意截面用拉回标架中的自己的函数系数，而不要求是某原截面的拉回。"
+    },
+    {
+      "relation_id": "mg:d98ebf0e-129f-5156-b64d-cc4ba6440a31",
+      "source_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "target_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "strict_eligible": true,
+      "target_statement_hash": "8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "source_version_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6@2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-metric-connection",
+      "step_id": "EC:ec-metric-connection:pullback",
+      "step_text_hash": "f99e2be8a2cd078b8a3b00a3d471a498d480f4e330ac572461afec246f9b124a",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:partition"
+      ],
+      "review_id": "V1911-EC-VB-OPERATIONS→EC-METRIC-CONNECTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "A′ 的变换式逐项与光滑拉回交换，故以 f*A 定义的局部算子能胶合。正交标架拉回仍正交，故反对称的局部系数保持度量相容。任意截面用拉回标架中的自己的函数系数，而不要求是某原截面的拉回。"
+    },
+    {
+      "relation_id": "mg:6eb44165-28cb-5cfb-9d85-5107317efc6d",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "strict_eligible": true,
+      "target_statement_hash": "680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-curvature",
+      "step_id": "EC:ec-curvature:square",
+      "step_text_hash": "806a92f32df112431bb4487edea070b2d99cc678adc85bf08d40b913ae2b800c",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-MATRIX→EC-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 E 值 k 形式 e ξ 定义 D(e ξ)=e(dξ+A∧ξ)，矩阵乘法结合外积。由 d(g ξ′)=dg∧ξ′+g dξ′ 及 A′ 公式可知该规则全局一致。展开 D²，d(A∧ξ)=dA∧ξ−A∧dξ，两个 A∧dξ 项抵消。故 D² 是矩阵值二形式乘法，对截面及评价向量都按函数线性；因 s=e u=e′u′，两结果给 F′=g⁻¹Fg。"
+    },
+    {
+      "relation_id": "mg:4467e4c4-95db-593c-a08e-d24feab335d3",
+      "source_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "target_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "strict_eligible": true,
+      "target_statement_hash": "680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "source_version_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507@dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-curvature",
+      "step_id": "EC:ec-curvature:square",
+      "step_text_hash": "806a92f32df112431bb4487edea070b2d99cc678adc85bf08d40b913ae2b800c",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-CONNECTION→EC-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 E 值 k 形式 e ξ 定义 D(e ξ)=e(dξ+A∧ξ)，矩阵乘法结合外积。由 d(g ξ′)=dg∧ξ′+g dξ′ 及 A′ 公式可知该规则全局一致。展开 D²，d(A∧ξ)=dA∧ξ−A∧dξ，两个 A∧dξ 项抵消。故 D² 是矩阵值二形式乘法，对截面及评价向量都按函数线性；因 s=e u=e′u′，两结果给 F′=g⁻¹Fg。"
+    },
+    {
+      "relation_id": "mg:f3605452-5cb2-578b-b192-2af8b94d0508",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "strict_eligible": true,
+      "target_statement_hash": "680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-curvature",
+      "step_id": "EC:ec-curvature:square",
+      "step_text_hash": "806a92f32df112431bb4487edea070b2d99cc678adc85bf08d40b913ae2b800c",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-DR-CALCULUS→EC-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 E 值 k 形式 e ξ 定义 D(e ξ)=e(dξ+A∧ξ)，矩阵乘法结合外积。由 d(g ξ′)=dg∧ξ′+g dξ′ 及 A′ 公式可知该规则全局一致。展开 D²，d(A∧ξ)=dA∧ξ−A∧dξ，两个 A∧dξ 项抵消。故 D² 是矩阵值二形式乘法，对截面及评价向量都按函数线性；因 s=e u=e′u′，两结果给 F′=g⁻¹Fg。"
+    },
+    {
+      "relation_id": "mg:2c4b6595-f10b-5abe-afd0-5109b86173d9",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "strict_eligible": true,
+      "target_statement_hash": "680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-curvature",
+      "step_id": "EC:ec-curvature:tangent",
+      "step_text_hash": "6b3dc80ad6ffd73b28e1df76e3c28f5651835c04d6bc9f06114c86b1459c5b57",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-RG-CURVATURE→EC-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 D(∇s) 评价在 X,Y，外微分公式产生 X、Y 的导数和 −∇_[X,Y]s，两个 A 项补齐协变导数。对 E=TM，这就是原 RG-CURVATURE 的符号；Levi–Civita 只是特定选择。"
+    },
+    {
+      "relation_id": "mg:784ef505-8f59-5efa-a34a-bc61d752fc95",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "strict_eligible": true,
+      "target_statement_hash": "abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-so2",
+      "step_id": "EC:ec-so2:matrix",
+      "step_text_hash": "6ccc5eb19718a6ce95270f67cc2adbd071089251c319bab0e84e54eb31048123",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-MATRIX→EC-SO2",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容给 ∇e₁=ωe₂、∇e₂=−ωe₁，故 A=Jω 且 A∧A=J² ω∧ω=0。每个 SO(2) 过渡在局部有实角提升，R_ψ 与 J 交换，R_ψ⁻¹dR_ψ=Jdψ，代入规范式得到约定。不同实角提升相差局部常数 2π 的整数倍。"
+    },
+    {
+      "relation_id": "mg:6be6f49b-0070-54f9-b6b1-2f0ac8262c82",
+      "source_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "target_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "strict_eligible": true,
+      "target_statement_hash": "abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "source_version_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991@680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-so2",
+      "step_id": "EC:ec-so2:matrix",
+      "step_text_hash": "6ccc5eb19718a6ce95270f67cc2adbd071089251c319bab0e84e54eb31048123",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-EC-CURVATURE→EC-SO2",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容给 ∇e₁=ωe₂、∇e₂=−ωe₁，故 A=Jω 且 A∧A=J² ω∧ω=0。每个 SO(2) 过渡在局部有实角提升，R_ψ 与 J 交换，R_ψ⁻¹dR_ψ=Jdψ，代入规范式得到约定。不同实角提升相差局部常数 2π 的整数倍。"
+    },
+    {
+      "relation_id": "mg:67d7c611-ec06-5a03-87f4-07eeed164a19",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "strict_eligible": true,
+      "target_statement_hash": "abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-so2",
+      "step_id": "EC:ec-so2:matrix",
+      "step_text_hash": "6ccc5eb19718a6ce95270f67cc2adbd071089251c319bab0e84e54eb31048123",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-VB-ORIENTATION→EC-SO2",
+      "verification_level": "written_use_checked",
+      "actual_use": "度量相容给 ∇e₁=ωe₂、∇e₂=−ωe₁，故 A=Jω 且 A∧A=J² ω∧ω=0。每个 SO(2) 过渡在局部有实角提升，R_ψ 与 J 交换，R_ψ⁻¹dR_ψ=Jdψ，代入规范式得到约定。不同实角提升相差局部常数 2π 的整数倍。"
+    },
+    {
+      "relation_id": "mg:88bcdeea-6de4-507b-9258-95f10eee0040",
+      "source_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "target_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "strict_eligible": true,
+      "target_statement_hash": "1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "source_version_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2@abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-form",
+      "step_id": "EC:ec-euler-form:global",
+      "step_text_hash": "18a2f65b5a51184277a02bc04a2a923bdc8945c9cd72c27f5f0d42b3e9fe8b0b",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-SO2→EC-EULER-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "正向正交标架相变使 ω 增加局部 dψ，故 dω 逐点一致。闭性来自 d²=0。此步骤只说明形式的全局性与闭性，类的联络独立性另证。"
+    },
+    {
+      "relation_id": "mg:a34b4337-7b9a-5963-a1c6-54b23bd603f5",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "strict_eligible": true,
+      "target_statement_hash": "1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-form",
+      "step_id": "EC:ec-euler-form:global",
+      "step_text_hash": "18a2f65b5a51184277a02bc04a2a923bdc8945c9cd72c27f5f0d42b3e9fe8b0b",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-DR-CALCULUS→EC-EULER-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "正向正交标架相变使 ω 增加局部 dψ，故 dω 逐点一致。闭性来自 d²=0。此步骤只说明形式的全局性与闭性，类的联络独立性另证。"
+    },
+    {
+      "relation_id": "mg:7faf1cf7-0964-53c7-9e84-406f6fb331e6",
+      "source_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "target_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "strict_eligible": true,
+      "target_statement_hash": "cd668d05ae22995e38e6fae68d4df5eed91a19453326f2174bc3dbe452601513",
+      "source_version_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2@abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-angular",
+      "step_id": "EC:ec-angular:angles",
+      "step_text_hash": "1366bffcafa0c0412923e0f30512d582236998a89135bbe395684f44685344c9",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-SO2→EC-ANGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "θ 在圆弧上取实角，换支差局部常数；对 e′=eR_ψ，同一单位向量要求 θ′=θ−ψ。ω′=ω+dψ，故 dθ′+π*ω′=dθ+π*ω。角形式在总圆丛全局定义。"
+    },
+    {
+      "relation_id": "mg:e0ac3a5d-a97e-5f01-aa56-2bf6fb9f03f5",
+      "source_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "target_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "strict_eligible": true,
+      "target_statement_hash": "cd668d05ae22995e38e6fae68d4df5eed91a19453326f2174bc3dbe452601513",
+      "source_version_id": "mg:ab235463-3977-5905-88e8-b2c226db847c@1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-angular",
+      "step_id": "EC:ec-angular:fiber",
+      "step_text_hash": "0298deebadf439ea72e92d205709e2aa96faeac42969453d2732c9b832cf0699",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-EULER-FORM→EC-ANGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "限制到固定纤维，底空间的一形式项为零，正向一周 θ 增 2π，故积分 1。求外微分只剩 π*dω/(2π)=−π*e_∇。"
+    },
+    {
+      "relation_id": "mg:398746a9-08c1-59c5-87a2-96eff3718e9a",
+      "source_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b",
+      "target_id": "mg:3a9fc104-77e6-5ec4-a7c3-4548c453b3df",
+      "strict_eligible": true,
+      "target_statement_hash": "7a4578f79c7b4640d5479bbafa0f4b38968d12b38d52feb44f51a739b0a83a6a",
+      "source_version_id": "mg:6694cb4e-abfc-51dc-96c3-9b954998e00b@8ce1f8284e440679e3e0611f633d06dbaf544604237b792f5bff7306e3166cb4",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-form-natural",
+      "step_id": "EC:ec-form-natural:naturality",
+      "step_text_hash": "10103cafda7c88dcadd6db93f39e16738f0691a3a4e2e58db5d316c5e7994339",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-METRIC-CONNECTION→EC-FORM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在拉回正向正交标架中局部矩阵是 f*A，微分与拉回交换。交织联络的等距丛同构用同一标架作同样计算。反向可取 e′=(e₁,−e₂)，J 在该常值反射下变号，故 ω′=−ω。角坐标也变为 −θ，两项共同反号。任意保定向丛同构在不指定度量和联络时，自然的是最终上同调类。"
+    },
+    {
+      "relation_id": "mg:8bdf35be-77bf-53ce-9b44-173ff636ccdf",
+      "source_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "target_id": "mg:3a9fc104-77e6-5ec4-a7c3-4548c453b3df",
+      "strict_eligible": true,
+      "target_statement_hash": "7a4578f79c7b4640d5479bbafa0f4b38968d12b38d52feb44f51a739b0a83a6a",
+      "source_version_id": "mg:ab235463-3977-5905-88e8-b2c226db847c@1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-form-natural",
+      "step_id": "EC:ec-form-natural:naturality",
+      "step_text_hash": "10103cafda7c88dcadd6db93f39e16738f0691a3a4e2e58db5d316c5e7994339",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-EULER-FORM→EC-FORM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在拉回正向正交标架中局部矩阵是 f*A，微分与拉回交换。交织联络的等距丛同构用同一标架作同样计算。反向可取 e′=(e₁,−e₂)，J 在该常值反射下变号，故 ω′=−ω。角坐标也变为 −θ，两项共同反号。任意保定向丛同构在不指定度量和联络时，自然的是最终上同调类。"
+    },
+    {
+      "relation_id": "mg:1743e393-9f57-5c22-894d-f9934a445530",
+      "source_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "target_id": "mg:3a9fc104-77e6-5ec4-a7c3-4548c453b3df",
+      "strict_eligible": true,
+      "target_statement_hash": "7a4578f79c7b4640d5479bbafa0f4b38968d12b38d52feb44f51a739b0a83a6a",
+      "source_version_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0@cd668d05ae22995e38e6fae68d4df5eed91a19453326f2174bc3dbe452601513",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-form-natural",
+      "step_id": "EC:ec-form-natural:naturality",
+      "step_text_hash": "10103cafda7c88dcadd6db93f39e16738f0691a3a4e2e58db5d316c5e7994339",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-ANGULAR→EC-FORM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在拉回正向正交标架中局部矩阵是 f*A，微分与拉回交换。交织联络的等距丛同构用同一标架作同样计算。反向可取 e′=(e₁,−e₂)，J 在该常值反射下变号，故 ω′=−ω。角坐标也变为 −θ，两项共同反号。任意保定向丛同构在不指定度量和联络时，自然的是最终上同调类。"
+    },
+    {
+      "relation_id": "mg:aa7283e1-0bc5-5821-b8ed-d62ae0066b1f",
+      "source_id": "mg:40378319-8199-5a2c-a36f-53768b34c7f2",
+      "target_id": "mg:d8d90ec4-a582-5984-a86a-a26397ee2dc1",
+      "strict_eligible": true,
+      "target_statement_hash": "de97125bcd710ff38db5b99bbb73e55a48e5d5ad58e1f2b4d27f96cb260a504d",
+      "source_version_id": "mg:40378319-8199-5a2c-a36f-53768b34c7f2@dbb0f48f933c8a353a633f83baf642755083bb8842ca45a3408941b3ec424788",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-connection-independence",
+      "step_id": "EC:ec-connection-independence:cancel",
+      "step_text_hash": "0223a325bd8ca280478915ba66345689a057e1c8f8d8988ecd4dec49d2ce1ee6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "两联络均与同一个给定纤维度量相容。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-AFFINE→EC-CONNECTION-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用同一组正向正交标架。两条联络的非齐次 dψ 完全抵消；亦可用反对称差矩阵 B=Jb 与 SO(2) 共轭不变性。对全局 b 求外微分得结论。不同度量的类独立性在与拓扑 Euler 类比较后得出。"
+    },
+    {
+      "relation_id": "mg:39f3e267-dd6a-54aa-b1d8-24107a7cd1eb",
+      "source_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "target_id": "mg:d8d90ec4-a582-5984-a86a-a26397ee2dc1",
+      "strict_eligible": true,
+      "target_statement_hash": "de97125bcd710ff38db5b99bbb73e55a48e5d5ad58e1f2b4d27f96cb260a504d",
+      "source_version_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2@abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-connection-independence",
+      "step_id": "EC:ec-connection-independence:cancel",
+      "step_text_hash": "0223a325bd8ca280478915ba66345689a057e1c8f8d8988ecd4dec49d2ce1ee6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "两联络均与同一个给定纤维度量相容。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-SO2→EC-CONNECTION-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用同一组正向正交标架。两条联络的非齐次 dψ 完全抵消；亦可用反对称差矩阵 B=Jb 与 SO(2) 共轭不变性。对全局 b 求外微分得结论。不同度量的类独立性在与拓扑 Euler 类比较后得出。"
+    },
+    {
+      "relation_id": "mg:4d36d21f-511b-5668-abb6-23074be22d85",
+      "source_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "target_id": "mg:d8d90ec4-a582-5984-a86a-a26397ee2dc1",
+      "strict_eligible": true,
+      "target_statement_hash": "de97125bcd710ff38db5b99bbb73e55a48e5d5ad58e1f2b4d27f96cb260a504d",
+      "source_version_id": "mg:ab235463-3977-5905-88e8-b2c226db847c@1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-connection-independence",
+      "step_id": "EC:ec-connection-independence:cancel",
+      "step_text_hash": "0223a325bd8ca280478915ba66345689a057e1c8f8d8988ecd4dec49d2ce1ee6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "两联络均与同一个给定纤维度量相容。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-EULER-FORM→EC-CONNECTION-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用同一组正向正交标架。两条联络的非齐次 dψ 完全抵消；亦可用反对称差矩阵 B=Jb 与 SO(2) 共轭不变性。对全局 b 求外微分得结论。不同度量的类独立性在与拓扑 Euler 类比较后得出。"
+    },
+    {
+      "relation_id": "mg:2a3d19df-696b-5761-84a4-ff234f8f1c37",
+      "source_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "target_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "strict_eligible": true,
+      "target_statement_hash": "2eb518b43e9978d1b636f170e0a9019e2f6a7de6c7b39c84f45dc36c838036d5",
+      "source_version_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0@cd668d05ae22995e38e6fae68d4df5eed91a19453326f2174bc3dbe452601513",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-thom-form",
+      "step_id": "EC:ec-thom-form:extension",
+      "step_text_hash": "cfd0f291955be0b242855c467ebca4862c98a3df41e4cc6b2f7d311bc85060bd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-ANGULAR→EC-THOM-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "半径在去零处光滑，径向归一化与标架相容，故式子全局。近零 ρ=−1、dρ=0，由 dΨ=−π*e 得 τ=π*e，在零处光滑。两片光滑表达在重叠相等，闭性分别来自 d²=0 与 de=0。唯一性因去零子集稠密。"
+    },
+    {
+      "relation_id": "mg:f5e87fb8-c0b0-5412-8172-f2e575db35f9",
+      "source_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "target_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "strict_eligible": true,
+      "target_statement_hash": "2eb518b43e9978d1b636f170e0a9019e2f6a7de6c7b39c84f45dc36c838036d5",
+      "source_version_id": "mg:ab235463-3977-5905-88e8-b2c226db847c@1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-thom-form",
+      "step_id": "EC:ec-thom-form:extension",
+      "step_text_hash": "cfd0f291955be0b242855c467ebca4862c98a3df41e4cc6b2f7d311bc85060bd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-EULER-FORM→EC-THOM-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "半径在去零处光滑，径向归一化与标架相容，故式子全局。近零 ρ=−1、dρ=0，由 dΨ=−π*e 得 τ=π*e，在零处光滑。两片光滑表达在重叠相等，闭性分别来自 d²=0 与 de=0。唯一性因去零子集稠密。"
+    },
+    {
+      "relation_id": "mg:44a8de33-dfc4-551a-89e1-de332a231efd",
+      "source_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "target_id": "mg:960dd16c-b998-57b7-8a39-ff8133e3bfa2",
+      "strict_eligible": true,
+      "target_statement_hash": "7a9a99aa7dff028bd16bf01ad2fc4ff0dbd8fe0d51e1bfaafea631dc8bab1071",
+      "source_version_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881@2eb518b43e9978d1b636f170e0a9019e2f6a7de6c7b39c84f45dc36c838036d5",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-primitive-boundary",
+      "step_id": "EC:ec-primitive-boundary:circulation",
+      "step_text_hash": "8fc4f178ca14435e6fdb0ce818576de575492871e114adb4d668877f6e61ed01",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-THOM-FORM→EC-PRIMITIVE-BOUNDARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "若一形式在圆心邻域光滑，其在小圆上的积分绝对值至多为系数上界乘圆周长度，趋于 0。这里积分恒为 −1，矛盾。这里排除的是该原始形式的延拓；例如单个平坦纤维的 τ 在普通绝对复形中可恰当，但相对原始形式须满足边界条件。"
+    },
+    {
+      "relation_id": "mg:4776d015-18de-5a53-bedf-d07a4a53e18b",
+      "source_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0",
+      "target_id": "mg:960dd16c-b998-57b7-8a39-ff8133e3bfa2",
+      "strict_eligible": true,
+      "target_statement_hash": "7a9a99aa7dff028bd16bf01ad2fc4ff0dbd8fe0d51e1bfaafea631dc8bab1071",
+      "source_version_id": "mg:cd3b8459-eafc-5756-8245-5a08a8d077e0@cd668d05ae22995e38e6fae68d4df5eed91a19453326f2174bc3dbe452601513",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-primitive-boundary",
+      "step_id": "EC:ec-primitive-boundary:circulation",
+      "step_text_hash": "8fc4f178ca14435e6fdb0ce818576de575492871e114adb4d668877f6e61ed01",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-ANGULAR→EC-PRIMITIVE-BOUNDARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "若一形式在圆心邻域光滑，其在小圆上的积分绝对值至多为系数上界乘圆周长度，趋于 0。这里积分恒为 −1，矛盾。这里排除的是该原始形式的延拓；例如单个平坦纤维的 τ 在普通绝对复形中可恰当，但相对原始形式须满足边界条件。"
+    },
+    {
+      "relation_id": "mg:45501bbb-0919-577c-8445-14c6592e1226",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4",
+      "strict_eligible": true,
+      "target_statement_hash": "2ed949ff244f5b49e677206252476049742a1fea3d394f1efdd09ff09b5060ee",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-forms",
+      "step_id": "EC:ec-disk-forms:complex",
+      "step_text_hash": "86a8aa9d9d2d06f59ad366add32561eaecffdbf72003edb32ca29d418940705b",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DR-CALCULUS→EC-DISK-FORMS",
+      "verification_level": "written_use_checked",
+      "actual_use": "核由 d 保持且 d²=0。与球丛形成复形短正合列，给相对长正合列；该列的连接映射用先取提升后求 d 的构造。"
+    },
+    {
+      "relation_id": "mg:85e24d82-3102-55a2-93dd-6a0383b04196",
+      "source_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4@2ed949ff244f5b49e677206252476049742a1fea3d394f1efdd09ff09b5060ee",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:stokes",
+      "step_text_hash": "19b2f85df2091b39d3e8c7c7246de6e449c23f96749ffd09abde19893e724cab",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-EC-DISK-FORMS→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在盘丛局部领圈延拓形式以定义单形拉回，限制在单形上的拉回与延拓选择无关。两种延拓在半空间上相同，故各阶导数在边界由连续性相同。拉回在标准单形边界光滑，应用已证明的单形交错 Stokes 给 δI=Id；不将带角单形当作无边界流形。球丛上的单形若代入相对形式，值为零。"
+    },
+    {
+      "relation_id": "mg:75806f3c-8d80-512d-be90-5719654d8f1e",
+      "source_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:198b345c-242b-5bba-b2cd-6ea40260333b@fd8587e4fb78dbf103f454a674cd2ce91d3a871acaa970d6ea5f4d8df2e9132f",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:stokes",
+      "step_text_hash": "19b2f85df2091b39d3e8c7c7246de6e449c23f96749ffd09abde19893e724cab",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-SIMPLEX-STOKES→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在盘丛局部领圈延拓形式以定义单形拉回，限制在单形上的拉回与延拓选择无关。两种延拓在半空间上相同，故各阶导数在边界由连续性相同。拉回在标准单形边界光滑，应用已证明的单形交错 Stokes 给 δI=Id；不将带角单形当作无边界流形。球丛上的单形若代入相对形式，值为零。"
+    },
+    {
+      "relation_id": "mg:362a6b4a-8adc-584b-9982-306cc5adc940",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:stokes",
+      "step_text_hash": "19b2f85df2091b39d3e8c7c7246de6e449c23f96749ffd09abde19893e724cab",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-INTEGRATION→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在盘丛局部领圈延拓形式以定义单形拉回，限制在单形上的拉回与延拓选择无关。两种延拓在半空间上相同，故各阶导数在边界由连续性相同。拉回在标准单形边界光滑，应用已证明的单形交错 Stokes 给 δI=Id；不将带角单形当作无边界流形。球丛上的单形若代入相对形式，值为零。"
+    },
+    {
+      "relation_id": "mg:bd5ab1d7-7727-5b67-b64b-a7ea93a3a903",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:stokes",
+      "step_text_hash": "19b2f85df2091b39d3e8c7c7246de6e449c23f96749ffd09abde19893e724cab",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-SMOOTH→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在盘丛局部领圈延拓形式以定义单形拉回，限制在单形上的拉回与延拓选择无关。两种延拓在半空间上相同，故各阶导数在边界由连续性相同。拉回在标准单形边界光滑，应用已证明的单形交错 Stokes 给 δI=Id；不将带角单形当作无边界流形。球丛上的单形若代入相对形式，值为零。"
+    },
+    {
+      "relation_id": "mg:6694e67c-ee0d-5c70-af60-e2bc2cc3df63",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:diagram",
+      "step_text_hash": "dcefc4e477009a3423595a5bb5ba004b0ba651857bd6f417cb7d25d1c1df5dfb",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-VB-RELATIVE→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "球丛光滑单形的基注入盘丛光滑单形的基：若同一映射光滑到 E 且像在 S，靠单形的邻域可经径向归一化得到 S 值延拓。球丛上链可对其余基置零，故限制逐度满射。积分逐单形与包含、忘却相对条件和零截面拉回交换，构成两个短正合复形的比较图，连接自然。"
+    },
+    {
+      "relation_id": "mg:1f13587b-1a84-5f1b-97b3-71b847cf6560",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "strict_eligible": true,
+      "target_statement_hash": "4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-integration",
+      "step_id": "EC:ec-disk-integration:diagram",
+      "step_text_hash": "dcefc4e477009a3423595a5bb5ba004b0ba651857bd6f417cb7d25d1c1df5dfb",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-NATURAL→EC-DISK-INTEGRATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "球丛光滑单形的基注入盘丛光滑单形的基：若同一映射光滑到 E 且像在 S，靠单形的邻域可经径向归一化得到 S 值延拓。球丛上链可对其余基置零，故限制逐度满射。积分逐单形与包含、忘却相对条件和零截面拉回交换，构成两个短正合复形的比较图，连接自然。"
+    },
+    {
+      "relation_id": "mg:57c933db-4555-5b68-a916-c3cc5047ca0f",
+      "source_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b@eb2d8ec6869fc4a80dfe1e28eae8e0ef1afaff191b8a62c7992cb1af73865d6b",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:smooth-retract",
+      "step_text_hash": "f046e5963bcaeceb5d4c1d4a71b30226c1e5732aa43c7dc3df7d6be8b71b39d6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DR-HOMOTOPY→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含 D→E 有光滑同伦逆 k(v)=v/(1+‖v‖²)^(1/2)，其像落于盘内，直线同伦在 E 内及限制于 D 内分别给逆关系。公式在环境中光滑；同伦棱柱分片的单形仍具环境光滑延拓，且像保持在适用空间内。普通链同样用该同伦。形式端的积分同伦算子由同一光滑同伦给出，公式在边界仍由邻域延拓成立。"
+    },
+    {
+      "relation_id": "mg:c25a07e5-d8c5-58f8-9cb9-f97e3e44009c",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:smooth-retract",
+      "step_text_hash": "f046e5963bcaeceb5d4c1d4a71b30226c1e5732aa43c7dc3df7d6be8b71b39d6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-SH-INVAR→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含 D→E 有光滑同伦逆 k(v)=v/(1+‖v‖²)^(1/2)，其像落于盘内，直线同伦在 E 内及限制于 D 内分别给逆关系。公式在环境中光滑；同伦棱柱分片的单形仍具环境光滑延拓，且像保持在适用空间内。普通链同样用该同伦。形式端的积分同伦算子由同一光滑同伦给出，公式在边界仍由邻域延拓成立。"
+    },
+    {
+      "relation_id": "mg:3efb17c0-5d1b-5398-a70e-69f4203ea789",
+      "source_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866@4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:smooth-retract",
+      "step_text_hash": "f046e5963bcaeceb5d4c1d4a71b30226c1e5732aa43c7dc3df7d6be8b71b39d6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-EC-DISK-INTEGRATION→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含 D→E 有光滑同伦逆 k(v)=v/(1+‖v‖²)^(1/2)，其像落于盘内，直线同伦在 E 内及限制于 D 内分别给逆关系。公式在环境中光滑；同伦棱柱分片的单形仍具环境光滑延拓，且像保持在适用空间内。普通链同样用该同伦。形式端的积分同伦算子由同一光滑同伦给出，公式在边界仍由邻域延拓成立。"
+    },
+    {
+      "relation_id": "mg:3d98c1e9-ff1a-5eed-b69b-6ee3c62290b4",
+      "source_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004@f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:transfer",
+      "step_text_hash": "02cda55f7d5c454e801a8e12aa96b5db26070f0058ff17f72c72e44af58405cd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-GENERAL→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分和普通到光滑的限制与包含自然。E 无边界，用 DC-GENERAL 的绝对积分同构及 DC-SMOOTH-COHOMOLOGY 的普通／光滑比较作比较图，横向的同伦等价给 D 两个同构。若底 M 已有有限光滑良好覆盖，可借 E 与 M 的光滑纤维收缩，在绝对积分部分用 DC-FINITE；光滑链比较的外部状态保留。"
+    },
+    {
+      "relation_id": "mg:804bfb38-e59a-5f9c-822a-3c31fc5146b5",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:transfer",
+      "step_text_hash": "02cda55f7d5c454e801a8e12aa96b5db26070f0058ff17f72c72e44af58405cd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-SMOOTH-COHOMOLOGY→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分和普通到光滑的限制与包含自然。E 无边界，用 DC-GENERAL 的绝对积分同构及 DC-SMOOTH-COHOMOLOGY 的普通／光滑比较作比较图，横向的同伦等价给 D 两个同构。若底 M 已有有限光滑良好覆盖，可借 E 与 M 的光滑纤维收缩，在绝对积分部分用 DC-FINITE；光滑链比较的外部状态保留。"
+    },
+    {
+      "relation_id": "mg:5dab0c40-1843-5be4-8454-cf2f897a49db",
+      "source_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "target_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "strict_eligible": true,
+      "target_statement_hash": "8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "source_version_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79@80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-absolute",
+      "step_id": "EC:ec-disk-absolute:transfer",
+      "step_text_hash": "02cda55f7d5c454e801a8e12aa96b5db26070f0058ff17f72c72e44af58405cd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-FINITE→EC-DISK-ABSOLUTE",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分和普通到光滑的限制与包含自然。E 无边界，用 DC-GENERAL 的绝对积分同构及 DC-SMOOTH-COHOMOLOGY 的普通／光滑比较作比较图，横向的同伦等价给 D 两个同构。若底 M 已有有限光滑良好覆盖，可借 E 与 M 的光滑纤维收缩，在绝对积分部分用 DC-FINITE；光滑链比较的外部状态保留。"
+    },
+    {
+      "relation_id": "mg:a56507f9-7a8a-51eb-9811-c1b37062ff5a",
+      "source_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:0fe5db15-e3cb-5667-ae98-8aaa81415dd4@2ed949ff244f5b49e677206252476049742a1fea3d394f1efdd09ff09b5060ee",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:exact",
+      "step_text_hash": "e288c8cc178bf859894fe39b6723522e549d96d0eed83a6c660f35aaad71483a",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-EC-DISK-FORMS→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "形式、光滑上链、普通上链均有相对核、盘丛、球丛的短正合复形。形式的满射用领圈，光滑／普通上链用基延拓。积分与限制组成交换图，连接同态自然，因为可将所选提升映到另一复形再求微分。"
+    },
+    {
+      "relation_id": "mg:8ef93241-657e-544d-ae68-b174441dfe73",
+      "source_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866@4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:exact",
+      "step_text_hash": "e288c8cc178bf859894fe39b6723522e549d96d0eed83a6c660f35aaad71483a",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-EC-DISK-INTEGRATION→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "形式、光滑上链、普通上链均有相对核、盘丛、球丛的短正合复形。形式的满射用领圈，光滑／普通上链用基延拓。积分与限制组成交换图，连接同态自然，因为可将所选提升映到另一复形再求微分。"
+    },
+    {
+      "relation_id": "mg:f908a18e-620a-5c4f-aefc-ed733c434393",
+      "source_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:c27fb1e1-d884-5158-ac4a-b0c3d20eefad@8af0103ada6eff2545a25f63e7c3ceb3502e4c615a164a9b4f5f75e52d36a28a",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:five",
+      "step_text_hash": "13c049b4d21b93d3a0d21cf37d86e691bc8e1ef8c7836157e8f7aef491f206aa",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-EC-DISK-ABSOLUTE→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘丛绝对比较由上条，球丛 S 本身无边界，绝对比较用 DC-GENERAL 与 DC-SMOOTH-COHOMOLOGY。两次五引理分别给相对积分和相对光滑限制同构。若 M 与 S(E) 均已给定有限光滑良好覆盖，绝对积分的两处一般比较可换 DC-FINITE。仍引用无边界光滑奇异链比较；没有另引一个未说明的相对定理。"
+    },
+    {
+      "relation_id": "mg:30b13f5d-fea2-5cd7-9975-01fd378db8d3",
+      "source_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004@f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:five",
+      "step_text_hash": "13c049b4d21b93d3a0d21cf37d86e691bc8e1ef8c7836157e8f7aef491f206aa",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-GENERAL→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘丛绝对比较由上条，球丛 S 本身无边界，绝对比较用 DC-GENERAL 与 DC-SMOOTH-COHOMOLOGY。两次五引理分别给相对积分和相对光滑限制同构。若 M 与 S(E) 均已给定有限光滑良好覆盖，绝对积分的两处一般比较可换 DC-FINITE。仍引用无边界光滑奇异链比较；没有另引一个未说明的相对定理。"
+    },
+    {
+      "relation_id": "mg:7d371003-0ed6-5912-8b58-5b9e2906c1f1",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:five",
+      "step_text_hash": "13c049b4d21b93d3a0d21cf37d86e691bc8e1ef8c7836157e8f7aef491f206aa",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-SMOOTH-COHOMOLOGY→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘丛绝对比较由上条，球丛 S 本身无边界，绝对比较用 DC-GENERAL 与 DC-SMOOTH-COHOMOLOGY。两次五引理分别给相对积分和相对光滑限制同构。若 M 与 S(E) 均已给定有限光滑良好覆盖，绝对积分的两处一般比较可换 DC-FINITE。仍引用无边界光滑奇异链比较；没有另引一个未说明的相对定理。"
+    },
+    {
+      "relation_id": "mg:33d5eba4-e16f-5151-9252-d12dbfee6acd",
+      "source_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "target_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "strict_eligible": true,
+      "target_statement_hash": "6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "source_version_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79@80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-relative-compare",
+      "step_id": "EC:ec-relative-compare:five",
+      "step_text_hash": "13c049b4d21b93d3a0d21cf37d86e691bc8e1ef8c7836157e8f7aef491f206aa",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:relative"
+      ],
+      "review_id": "V1911-EC-DC-FINITE→EC-RELATIVE-COMPARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘丛绝对比较由上条，球丛 S 本身无边界，绝对比较用 DC-GENERAL 与 DC-SMOOTH-COHOMOLOGY。两次五引理分别给相对积分和相对光滑限制同构。若 M 与 S(E) 均已给定有限光滑良好覆盖，绝对积分的两处一般比较可换 DC-FINITE。仍引用无边界光滑奇异链比较；没有另引一个未说明的相对定理。"
+    },
+    {
+      "relation_id": "mg:73d68cb6-00ca-5c02-b7d7-75f2ac954b5a",
+      "source_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "strict_eligible": true,
+      "target_statement_hash": "4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "source_version_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b@bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-period",
+      "step_id": "EC:ec-disk-period:chain",
+      "step_text_hash": "017d5abe0bcd4a1f43549f6e47418ffa46265e99c07d8bccbbbba019b99a8cbd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-CUP-SHUFFLE→EC-DISK-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "以正向单位标架把方形参数化为 q(r,t)=r(cos 2πt,sin 2πt)，取 dr∧dt 方向。用两条阶梯单形作有向方形链，边 t=0 与 t=1 的映射相同而抵消。r=1 是正向边界圆 γ，r=0 是负号的常值一单形 c。补一项常值二单形（其边界为 c）即得 ∂z=γ。由盘对长正合列和圆的正生成元，z 给相对正基本链；这些单形均可在环境纤维延拓。"
+    },
+    {
+      "relation_id": "mg:bf178e24-6892-55f2-8469-3633642e2a0c",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "strict_eligible": true,
+      "target_statement_hash": "4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-period",
+      "step_id": "EC:ec-disk-period:chain",
+      "step_text_hash": "017d5abe0bcd4a1f43549f6e47418ffa46265e99c07d8bccbbbba019b99a8cbd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-VB-FIBER→EC-DISK-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "以正向单位标架把方形参数化为 q(r,t)=r(cos 2πt,sin 2πt)，取 dr∧dt 方向。用两条阶梯单形作有向方形链，边 t=0 与 t=1 的映射相同而抵消。r=1 是正向边界圆 γ，r=0 是负号的常值一单形 c。补一项常值二单形（其边界为 c）即得 ∂z=γ。由盘对长正合列和圆的正生成元，z 给相对正基本链；这些单形均可在环境纤维延拓。"
+    },
+    {
+      "relation_id": "mg:a5c70e28-f936-505d-af55-a1b0ceaead7f",
+      "source_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "strict_eligible": true,
+      "target_statement_hash": "4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "source_version_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4@573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-period",
+      "step_id": "EC:ec-disk-period:chain",
+      "step_text_hash": "017d5abe0bcd4a1f43549f6e47418ffa46265e99c07d8bccbbbba019b99a8cbd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-SH-CIRCLE→EC-DISK-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "以正向单位标架把方形参数化为 q(r,t)=r(cos 2πt,sin 2πt)，取 dr∧dt 方向。用两条阶梯单形作有向方形链，边 t=0 与 t=1 的映射相同而抵消。r=1 是正向边界圆 γ，r=0 是负号的常值一单形 c。补一项常值二单形（其边界为 c）即得 ∂z=γ。由盘对长正合列和圆的正生成元，z 给相对正基本链；这些单形均可在环境纤维延拓。"
+    },
+    {
+      "relation_id": "mg:00ee59b8-0f86-57bc-89fd-bfaf1bcc44ca",
+      "source_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866",
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "strict_eligible": true,
+      "target_statement_hash": "4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "source_version_id": "mg:e72bcf36-7389-5372-a311-b73dcc4ad866@4462f4f61471ed43b3faa210f32e3799b3deded7fd61f5be0af1c1c327d00ea8",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-period",
+      "step_id": "EC:ec-disk-period:chain",
+      "step_text_hash": "017d5abe0bcd4a1f43549f6e47418ffa46265e99c07d8bccbbbba019b99a8cbd",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-DISK-INTEGRATION→EC-DISK-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "以正向单位标架把方形参数化为 q(r,t)=r(cos 2πt,sin 2πt)，取 dr∧dt 方向。用两条阶梯单形作有向方形链，边 t=0 与 t=1 的映射相同而抵消。r=1 是正向边界圆 γ，r=0 是负号的常值一单形 c。补一项常值二单形（其边界为 c）即得 ∂z=γ。由盘对长正合列和圆的正生成元，z 给相对正基本链；这些单形均可在环境纤维延拓。"
+    },
+    {
+      "relation_id": "mg:8d140044-ecc6-5ee5-887b-08bd58d54538",
+      "source_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "target_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "strict_eligible": true,
+      "target_statement_hash": "4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "source_version_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881@2eb518b43e9978d1b636f170e0a9019e2f6a7de6c7b39c84f45dc36c838036d5",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-disk-period",
+      "step_id": "EC:ec-disk-period:pair",
+      "step_text_hash": "fe005dc3577294c50ff0f7f75a86379875236eab1436e7a3d6b84c5775101501",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-THOM-FORM→EC-DISK-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值二单形积分零；两个阶梯单形的积分相加是参数方形积分。由固定纤维的截断导数及正向角度，该积分为 ρ(1)−ρ(0)=1。因为 τ 在半径 b<1 外为零，给相对闭形式。"
+    },
+    {
+      "relation_id": "mg:dc22a8b5-0504-58c4-b678-5967cbcc2557",
+      "source_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881",
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "strict_eligible": true,
+      "target_statement_hash": "0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "source_version_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881@23535bdd61e903c2cf546caa3d94bdecb927d577706063b2464d75f989efde0b",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-real-thom",
+      "step_id": "EC:ec-real-thom:normalize",
+      "step_text_hash": "a9a122b502a912abde0569c721c1079153fa9dd8ddff70a7940a6dcb2482bda6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:thom"
+      ],
+      "review_id": "V1911-EC-VB-THOM-FINITE→EC-REAL-THOM",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。"
+    },
+    {
+      "relation_id": "mg:acf08db2-7609-5afa-a345-1d568de63166",
+      "source_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "strict_eligible": true,
+      "target_statement_hash": "0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "source_version_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9@1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-real-thom",
+      "step_id": "EC:ec-real-thom:normalize",
+      "step_text_hash": "a9a122b502a912abde0569c721c1079153fa9dd8ddff70a7940a6dcb2482bda6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:thom"
+      ],
+      "review_id": "V1911-EC-VB-THOM-GENERAL→EC-REAL-THOM",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。"
+    },
+    {
+      "relation_id": "mg:19c98bad-f091-5b84-aee7-66b92fe556f0",
+      "source_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf",
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "strict_eligible": true,
+      "target_statement_hash": "0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "source_version_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf@5c74878a845120193e2fed7b0c41e82ade70030fd02c688ca15e0e8477b53cfd",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-real-thom",
+      "step_id": "EC:ec-real-thom:normalize",
+      "step_text_hash": "a9a122b502a912abde0569c721c1079153fa9dd8ddff70a7940a6dcb2482bda6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:thom"
+      ],
+      "review_id": "V1911-EC-VB-DISK-PAIR→EC-REAL-THOM",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。"
+    },
+    {
+      "relation_id": "mg:27289bdc-f798-5e08-b201-f10f66b2f607",
+      "source_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "strict_eligible": true,
+      "target_statement_hash": "0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "source_version_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821@6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-real-thom",
+      "step_id": "EC:ec-real-thom:normalize",
+      "step_text_hash": "a9a122b502a912abde0569c721c1079153fa9dd8ddff70a7940a6dcb2482bda6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:thom"
+      ],
+      "review_id": "V1911-EC-EC-RELATIVE-COMPARE→EC-REAL-THOM",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。"
+    },
+    {
+      "relation_id": "mg:6200bfc8-c220-54fa-96f5-ac3abb48eca1",
+      "source_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5",
+      "target_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "strict_eligible": true,
+      "target_statement_hash": "0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "source_version_id": "mg:54f07743-0a59-5e65-872d-dda20df55aa5@4698d36d33fe137f3c86704ef657cb6e590d6d5175685c3a6d3e31e67217b01d",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-real-thom",
+      "step_id": "EC:ec-real-thom:normalize",
+      "step_text_hash": "a9a122b502a912abde0569c721c1079153fa9dd8ddff70a7940a6dcb2482bda6",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。 D、S 为闭单位盘丛及其光滑边界；使用实上同调。"
+      ],
+      "evidence_refs": [
+        "ec:thom"
+      ],
+      "review_id": "V1911-EC-EC-DISK-PERIOD→EC-REAL-THOM",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Thom 类由有限覆盖证明或一般外部定理得到，盘球对比较保持各纤维方向。逐值系数映射 ℤ→ℝ 保持自然限制，把在各正向相对基本链上取 +1 的整数类送为同样归一化的实类。相对 de Rham 比较和纤维周期引理表明 τ 的比较类也处处取 +1。"
+    },
+    {
+      "relation_id": "mg:07097f86-3f3c-52c8-ac53-4071df5a91a2",
+      "source_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881",
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "strict_eligible": true,
+      "target_statement_hash": "4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "source_version_id": "mg:cbe3b6eb-b7f0-5a76-ab86-b9aadb1c5881@2eb518b43e9978d1b636f170e0a9019e2f6a7de6c7b39c84f45dc36c838036d5",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-representative",
+      "step_id": "EC:ec-representative:zero",
+      "step_text_hash": "38a53c35d5632cae251a3af6785310b9b82cdef91c92e7259b002fd424b30779",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-THOM-FORM→EC-REPRESENTATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "近零截面 τ=π*e_∇，故 s₀*τ=e_∇。在盘球对上先忘却相对条件再沿零截面拉回，与比较及系数实化交换。代入 D_rel([τ])=u_R，右侧是 VB 所定义的 s₀*j(u_E) 的实像。两者等于同一个拓扑类；没有用某个底空间积分值替代类的识别。"
+    },
+    {
+      "relation_id": "mg:11da0e80-700b-5bf3-9967-bc1628154209",
+      "source_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821",
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "strict_eligible": true,
+      "target_statement_hash": "4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "source_version_id": "mg:e98e54db-1cd3-5351-afaa-cd0043ccd821@6af35f623234b509f1e87b32c2ef7f8ef24202811cf05885f8ec111edc729db1",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-representative",
+      "step_id": "EC:ec-representative:zero",
+      "step_text_hash": "38a53c35d5632cae251a3af6785310b9b82cdef91c92e7259b002fd424b30779",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-RELATIVE-COMPARE→EC-REPRESENTATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "近零截面 τ=π*e_∇，故 s₀*τ=e_∇。在盘球对上先忘却相对条件再沿零截面拉回，与比较及系数实化交换。代入 D_rel([τ])=u_R，右侧是 VB 所定义的 s₀*j(u_E) 的实像。两者等于同一个拓扑类；没有用某个底空间积分值替代类的识别。"
+    },
+    {
+      "relation_id": "mg:5a481db3-a6ec-5fa2-bfc3-e44e49565e79",
+      "source_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c",
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "strict_eligible": true,
+      "target_statement_hash": "4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "source_version_id": "mg:6a3aa9be-8612-5c7d-b4bf-0170fe91de3c@0c2f9a4c1eb7569f06a9efb3c9268c5182405295014b71311cef0958ef185846",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-representative",
+      "step_id": "EC:ec-representative:zero",
+      "step_text_hash": "38a53c35d5632cae251a3af6785310b9b82cdef91c92e7259b002fd424b30779",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-EC-REAL-THOM→EC-REPRESENTATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "近零截面 τ=π*e_∇，故 s₀*τ=e_∇。在盘球对上先忘却相对条件再沿零截面拉回，与比较及系数实化交换。代入 D_rel([τ])=u_R，右侧是 VB 所定义的 s₀*j(u_E) 的实像。两者等于同一个拓扑类；没有用某个底空间积分值替代类的识别。"
+    },
+    {
+      "relation_id": "mg:36719170-f214-5073-9fe3-e47c1b7bc6a4",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "strict_eligible": true,
+      "target_statement_hash": "4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-representative",
+      "step_id": "EC:ec-representative:zero",
+      "step_text_hash": "38a53c35d5632cae251a3af6785310b9b82cdef91c92e7259b002fd424b30779",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-VB-EULER→EC-REPRESENTATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "近零截面 τ=π*e_∇，故 s₀*τ=e_∇。在盘球对上先忘却相对条件再沿零截面拉回，与比较及系数实化交换。代入 D_rel([τ])=u_R，右侧是 VB 所定义的 s₀*j(u_E) 的实像。两者等于同一个拓扑类；没有用某个底空间积分值替代类的识别。"
+    },
+    {
+      "relation_id": "mg:b21bed6f-5a94-5dfb-b269-1af0174458bc",
+      "source_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56",
+      "target_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "strict_eligible": true,
+      "target_statement_hash": "4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "source_version_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56@f6b399c448ae82b64b61b1e16520ca20ea556746c884598caf928559d523333a",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-representative",
+      "step_id": "EC:ec-representative:independence",
+      "step_text_hash": "ac16d2e6698fe471f0e14f1b71f01a12d3a37ae5c9c890ae9cb090467ff7c597",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。"
+      ],
+      "evidence_refs": [
+        "ec:angular"
+      ],
+      "review_id": "V1911-EC-VB-EULER-NATURAL→EC-REPRESENTATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意给定的度量和相容联络都产生同一整数类的实像。因此更换度量或联络仍给相同 de Rham 类；保定向丛同构下该类自然。固定同一度量时另有直接的外微分差公式。"
+    },
+    {
+      "relation_id": "mg:58f85bc1-952b-5485-b149-1777cd22e649",
+      "source_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "target_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "strict_eligible": true,
+      "target_statement_hash": "b28a742d0e0df7fe6f2523e9e93c406aa9cedfbc836982ad55df84831a794cbc",
+      "source_version_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970@4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-surface",
+      "step_id": "EC:ec-surface:specialize",
+      "step_text_hash": "4dd54379d366134aa374563fc2ed83cfca1df3649aca3ca0c9215a0cfef62b4e",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "E=TM，M 为定向 Riemann 曲面。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-EC-REPRESENTATIVE→EC-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "Levi–Civita 联络满足度量相容，切丛定向取底定向。由既有 GB 符号 dω=−K dA 得 e_∇=(K/2π)dA。应用秩二代表定理即可，不调用 Gauss–Bonnet 的总积分。"
+    },
+    {
+      "relation_id": "mg:5633d52c-ed0b-5078-a7ac-16c6b77a2677",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "strict_eligible": true,
+      "target_statement_hash": "b28a742d0e0df7fe6f2523e9e93c406aa9cedfbc836982ad55df84831a794cbc",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-surface",
+      "step_id": "EC:ec-surface:specialize",
+      "step_text_hash": "4dd54379d366134aa374563fc2ed83cfca1df3649aca3ca0c9215a0cfef62b4e",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "E=TM，M 为定向 Riemann 曲面。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-GB-CURVATUREFORM→EC-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "Levi–Civita 联络满足度量相容，切丛定向取底定向。由既有 GB 符号 dω=−K dA 得 e_∇=(K/2π)dA。应用秩二代表定理即可，不调用 Gauss–Bonnet 的总积分。"
+    },
+    {
+      "relation_id": "mg:328fb3bf-0e53-58d5-b7aa-dcce7f3b7226",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "strict_eligible": true,
+      "target_statement_hash": "b28a742d0e0df7fe6f2523e9e93c406aa9cedfbc836982ad55df84831a794cbc",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-surface",
+      "step_id": "EC:ec-surface:specialize",
+      "step_text_hash": "4dd54379d366134aa374563fc2ed83cfca1df3649aca3ca0c9215a0cfef62b4e",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "E=TM，M 为定向 Riemann 曲面。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-RG-LEVI→EC-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "Levi–Civita 联络满足度量相容，切丛定向取底定向。由既有 GB 符号 dω=−K dA 得 e_∇=(K/2π)dA。应用秩二代表定理即可，不调用 Gauss–Bonnet 的总积分。"
+    },
+    {
+      "relation_id": "mg:ad6d2276-4aaa-5c38-a06d-cde81a58eb96",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "strict_eligible": true,
+      "target_statement_hash": "b28a742d0e0df7fe6f2523e9e93c406aa9cedfbc836982ad55df84831a794cbc",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-surface",
+      "step_id": "EC:ec-surface:specialize",
+      "step_text_hash": "4dd54379d366134aa374563fc2ed83cfca1df3649aca3ca0c9215a0cfef62b4e",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "E=TM，M 为定向 Riemann 曲面。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-VB-ORIENTATION→EC-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "Levi–Civita 联络满足度量相容，切丛定向取底定向。由既有 GB 符号 dω=−K dA 得 e_∇=(K/2π)dA。应用秩二代表定理即可，不调用 Gauss–Bonnet 的总积分。"
+    },
+    {
+      "relation_id": "mg:44bad73a-e628-55fc-a479-98c46074e9a4",
+      "source_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e",
+      "target_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "strict_eligible": true,
+      "target_statement_hash": "6e4ae2e6ca9912f5fc79865850b0099d051405043b1d2c727e3846586897fdb7",
+      "source_version_id": "mg:112e00fc-dc32-508d-809f-c7d33f9be97e@b28a742d0e0df7fe6f2523e9e93c406aa9cedfbc836982ad55df84831a794cbc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-number",
+      "step_id": "EC:ec-euler-number:evaluate",
+      "step_text_hash": "db07c69ecdf6be3d07dfd8faddf11aaceb2c1a440f83ce00746f6379bb0489e2",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "闭定向 Riemann 曲面；光滑剖分及基本类沿用已注明的外部输入。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-EC-SURFACE→EC-EULER-NUMBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数链上的积分配对经系数映射实化不改变整数值。取与定向相容的有限光滑剖分，将正向二维面相加给基本循环（共同边抵消，内部局部方向为 +1，按引用的 Hatcher Theorem 3.26(a)，基本类由局部定向确定）。单形积分逐面相加等于曲面积分。因此先由 EC-SURFACE 得第一个等号。"
+    },
+    {
+      "relation_id": "mg:a28823aa-9c3c-5fbd-b53a-f1d14c5d57c9",
+      "source_id": "mg:de336eec-f941-53db-9877-bdbabc952460",
+      "target_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "strict_eligible": true,
+      "target_statement_hash": "6e4ae2e6ca9912f5fc79865850b0099d051405043b1d2c727e3846586897fdb7",
+      "source_version_id": "mg:de336eec-f941-53db-9877-bdbabc952460@b13d16f7da691ab574f7465e50f137f7078fa03fb61af4fa010066100932d77d",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-number",
+      "step_id": "EC:ec-euler-number:evaluate",
+      "step_text_hash": "db07c69ecdf6be3d07dfd8faddf11aaceb2c1a440f83ce00746f6379bb0489e2",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "闭定向 Riemann 曲面；光滑剖分及基本类沿用已注明的外部输入。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-GB-TRIANGULATION→EC-EULER-NUMBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数链上的积分配对经系数映射实化不改变整数值。取与定向相容的有限光滑剖分，将正向二维面相加给基本循环（共同边抵消，内部局部方向为 +1，按引用的 Hatcher Theorem 3.26(a)，基本类由局部定向确定）。单形积分逐面相加等于曲面积分。因此先由 EC-SURFACE 得第一个等号。"
+    },
+    {
+      "relation_id": "mg:702dff4a-0ea9-5681-891e-a38c3a82e09c",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "strict_eligible": true,
+      "target_statement_hash": "6e4ae2e6ca9912f5fc79865850b0099d051405043b1d2c727e3846586897fdb7",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-number",
+      "step_id": "EC:ec-euler-number:evaluate",
+      "step_text_hash": "db07c69ecdf6be3d07dfd8faddf11aaceb2c1a440f83ce00746f6379bb0489e2",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "闭定向 Riemann 曲面；光滑剖分及基本类沿用已注明的外部输入。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-DC-INTEGRATION→EC-EULER-NUMBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数链上的积分配对经系数映射实化不改变整数值。取与定向相容的有限光滑剖分，将正向二维面相加给基本循环（共同边抵消，内部局部方向为 +1，按引用的 Hatcher Theorem 3.26(a)，基本类由局部定向确定）。单形积分逐面相加等于曲面积分。因此先由 EC-SURFACE 得第一个等号。"
+    },
+    {
+      "relation_id": "mg:3094aa18-957b-54fc-b6f9-0c32ddeeee8e",
+      "source_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "target_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "strict_eligible": true,
+      "target_statement_hash": "6e4ae2e6ca9912f5fc79865850b0099d051405043b1d2c727e3846586897fdb7",
+      "source_version_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0@672ad33f7ee61fb3aa60693aeabea467be00519ba807baa145044a94f102f7a7",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-euler-number",
+      "step_id": "EC:ec-euler-number:gb",
+      "step_text_hash": "8bd3b89f53c0924e4f987e7b4aa750982dd8cd3139d4cd91facf92ac9a934b0b",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "闭定向 Riemann 曲面；光滑剖分及基本类沿用已注明的外部输入。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-GB-CLOSED→EC-EULER-NUMBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "第二个等号单独应用 GB-CLOSED。EC-SURFACE 的证明不使用本节点或 GB-CLOSED，GB 原证明也不反过来调用本节点。"
+    },
+    {
+      "relation_id": "mg:3db56e72-6808-5166-a88f-a952911abea6",
+      "source_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2@abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:trivial",
+      "step_text_hash": "dea4b2c35b330a46781042c4eb5cbe133791576df462718fa4732426fbbc7ead",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-EC-SO2→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值正交标架的零矩阵给平坦联络。在平面平凡丛中全局 ω=x dy，J 反对称使联络相容，dω=dx∧dy，因此 Euler 形式是显式恰当形式，与平凡丛的拓扑类零一致。欧氏切丛取平移标架，Levi–Civita 的矩阵为零。"
+    },
+    {
+      "relation_id": "mg:e0950a94-08bf-516a-937f-f485a2679361",
+      "source_id": "mg:ab235463-3977-5905-88e8-b2c226db847c",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:ab235463-3977-5905-88e8-b2c226db847c@1d41bbbc74e6d9be9a90603590d961254e0683b6ff8cac8fb72438cd5923d78e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:trivial",
+      "step_text_hash": "dea4b2c35b330a46781042c4eb5cbe133791576df462718fa4732426fbbc7ead",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-EC-EULER-FORM→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值正交标架的零矩阵给平坦联络。在平面平凡丛中全局 ω=x dy，J 反对称使联络相容，dω=dx∧dy，因此 Euler 形式是显式恰当形式，与平凡丛的拓扑类零一致。欧氏切丛取平移标架，Levi–Civita 的矩阵为零。"
+    },
+    {
+      "relation_id": "mg:d9a0cda8-125e-504f-806d-ca78b4f55be7",
+      "source_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090@d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:trivial",
+      "step_text_hash": "dea4b2c35b330a46781042c4eb5cbe133791576df462718fa4732426fbbc7ead",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-VB-OBSTRUCTION→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值正交标架的零矩阵给平坦联络。在平面平凡丛中全局 ω=x dy，J 反对称使联络相容，dω=dx∧dy，因此 Euler 形式是显式恰当形式，与平凡丛的拓扑类零一致。欧氏切丛取平移标架，Levi–Civita 的矩阵为零。"
+    },
+    {
+      "relation_id": "mg:6c0b16a3-f230-56f4-9233-42103971a795",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:trivial",
+      "step_text_hash": "dea4b2c35b330a46781042c4eb5cbe133791576df462718fa4732426fbbc7ead",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-RG-LEVI→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值正交标架的零矩阵给平坦联络。在平面平凡丛中全局 ω=x dy，J 反对称使联络相容，dω=dx∧dy，因此 Euler 形式是显式恰当形式，与平凡丛的拓扑类零一致。欧氏切丛取平移标架，Levi–Civita 的矩阵为零。"
+    },
+    {
+      "relation_id": "mg:b98c4e67-e57b-546f-b398-4085661addf1",
+      "source_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0@30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:surface",
+      "step_text_hash": "0caea59b81a38d0ed84812ab1f3eb62c47d5f6f4aa9619595e406ee4dcd41b33",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-RG-SPHERE→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "标准球半径 a 有 K=a⁻²，面积 4πa²，曲率代表配对给 2，独立对照 VB 的零点计算。标准平坦环面由 ℝ²/ℤ² 的平移标架降下，曲率零；更换任意光滑 Riemann 度量，拓扑 Euler 数仍为零。"
+    },
+    {
+      "relation_id": "mg:a36ca0ac-3bff-5379-bfd0-7d55f4331e0e",
+      "source_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:912b950f-65cf-594b-a12f-ac8aeb93b14d@6e4ae2e6ca9912f5fc79865850b0099d051405043b1d2c727e3846586897fdb7",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:surface",
+      "step_text_hash": "0caea59b81a38d0ed84812ab1f3eb62c47d5f6f4aa9619595e406ee4dcd41b33",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-EC-EULER-NUMBER→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "标准球半径 a 有 K=a⁻²，面积 4πa²，曲率代表配对给 2，独立对照 VB 的零点计算。标准平坦环面由 ℝ²/ℤ² 的平移标架降下，曲率零；更换任意光滑 Riemann 度量，拓扑 Euler 数仍为零。"
+    },
+    {
+      "relation_id": "mg:893417d7-7410-54aa-ab9f-6055f9fb8017",
+      "source_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "target_id": "mg:c3780e51-a301-5bd3-95b1-850e46379442",
+      "strict_eligible": true,
+      "target_statement_hash": "a0cbe7be0f140174de3b2c471317d51b76510aef68a10df9c3ee07de950ab837",
+      "source_version_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d@f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "locator_kind": "proof_step",
+      "route_id": "EC:ec-examples",
+      "step_id": "EC:ec-examples:surface",
+      "step_text_hash": "0caea59b81a38d0ed84812ab1f3eb62c47d5f6f4aa9619595e406ee4dcd41b33",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。 E 为定向秩二，配有光滑正定纤维度量及度量相容联络。",
+        "标准球面取 a>0；平坦环面取平移商度量。"
+      ],
+      "evidence_refs": [
+        "ec:surface"
+      ],
+      "review_id": "V1911-EC-VB-SPHERE→EC-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "标准球半径 a 有 K=a⁻²，面积 4πa²，曲率代表配对给 2，独立对照 VB 的零点计算。标准平坦环面由 ℝ²/ℤ² 的平移标架降下，曲率零；更换任意光滑 Riemann 度量，拓扑 Euler 数仍为零。"
+    },
+    {
+      "relation_id": "mg:947234d0-1f99-58d8-b1b9-5cdac3895a24",
+      "source_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c",
+      "target_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "strict_eligible": true,
+      "target_statement_hash": "dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "source_version_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c@ba49b8b202c875dd995402e04c0db0360adfd606faef59f5899272d8335f640b",
+      "locator_kind": "definition_clause",
+      "route_id": "EC:definition:ec-connection",
+      "step_id": "EC:definition:ec-connection:vb-bundle",
+      "step_text_hash": "68df37b6dec81e75a485af76e29e3516938f5a3fcd9ecbd33ef5256627d31162",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-VB-BUNDLE→EC-CONNECTION",
+      "verification_level": "definition_checked",
+      "actual_use": "联络的定义域和丛值形式使用同一实向量丛。"
+    },
+    {
+      "relation_id": "mg:6f640660-3a92-57d1-b462-e3b1c58f52a7",
+      "source_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "target_id": "mg:14b44089-5ee2-513f-b977-8b1797aea507",
+      "strict_eligible": true,
+      "target_statement_hash": "dd0e6a466fb2b643a0119614de5eb9be2c8b5f430a6bdceb427e7601b4abca67",
+      "source_version_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab@c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "locator_kind": "definition_clause",
+      "route_id": "EC:definition:ec-connection",
+      "step_id": "EC:definition:ec-connection:vb-sections",
+      "step_text_hash": "68df37b6dec81e75a485af76e29e3516938f5a3fcd9ecbd33ef5256627d31162",
+      "conditions": [
+        "有限维 Hausdorff 第二可数光滑流形 M，本批取无边界；M 可非紧、可不定向。E 为有限秩实光滑向量丛。"
+      ],
+      "evidence_refs": [
+        "ec:conn"
+      ],
+      "review_id": "V1911-EC-VB-SECTIONS→EC-CONNECTION",
+      "verification_level": "definition_checked",
+      "actual_use": "定义域为光滑截面，乘以函数仍是截面。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

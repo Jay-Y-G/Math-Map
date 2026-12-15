@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "6ab7862cadac298126be8596db3ca0fbf45dfd45dbf606c09175d8bf77029e69",
+  "routes": {
+    "SA220:SA-RESIDUAL": {
+      "target_id": "mg:15a2774c-d97d-5154-a73d-2af8009919f7",
+      "content_hash": "0c80556a54d4b90576e58988818145f550a4f9ad126744d462f827a61e6390c4",
+      "steps": {
+        "SA220:SA-RESIDUAL:rows": {
+          "text": "[rows] 对第 i 行用 NUM-DOT：w_i=q̃_i−(A_s x)_i，|w_i|≤γ_n∑_j |(A_s)_{ij}x_j|。逐行结论与任何谱假设无关。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SA220:SA-RESIDUAL:subtraction": {
+          "text": "[subtraction] 以 s=b_s−q̃ 作为最后一次运算的精确结果。由 NUM-ROUND，r̃=s+d 且 |d|≤u|s|（精确零也成立）。代入 r̃−r_s=d−w，三角不等式给所求。只允许使用经过核验的向外计算，次正规下溢需要另计绝对误差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 86
+        }
+      }
+    },
+    "SA220:NF-FEM-SOLVE": {
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "content_hash": "0b62db2ca2c607b8bf1a843b91fc1b0217294237e1a4cba1600a03fd14c2f660",
+      "steps": {
+        "SA220:NF-FEM-SOLVE:split": {
+          "text": "[split] 由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SA220:NF-FEM-SOLVE:assembly": {
+          "text": "[assembly] 令 r_s=b_s−A_sx。恒等式 r_h=(b_h−b_s)+r_s+(A_s−A_h)x。若 A_s 的重算满足 SA-RESIDUAL 的位数、顺序及正常范围要求，则使用 B_s=|| |r̃|+E ||₂，无需 A_s 正定，也不对 A_s 使用 SPD 证书。于是 ||r_h||₂≤B_s+||b_h−b_s||₂+||A_s−A_h||₂||x||₂。由前一式，若精确 A_h 有已证谱界 m_h>0，代数能量误差至多此残差界除以 √m_h。装配范数或其上界也需可验证。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 174
+        },
+        "SA220:NF-FEM-SOLVE:lower": {
+          "text": "[lower] 对本例 n=N−1 个内点，补齐 x₀=x_N=0，组装恒等式 xᵀAₕx=N∑(xⱼ−xⱼ₋₁)²。由逐项 Cauchy–Schwarz，||x||²≤nN∑(Δx)²，故 1/n 是可验证下界（n≥1）；不依赖浮点特征值。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 430
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:da9099d9-17be-56a7-a0ba-5253e9e5b9bb",
+      "source_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10",
+      "target_id": "mg:15a2774c-d97d-5154-a73d-2af8009919f7",
+      "strict_eligible": true,
+      "target_statement_hash": "6cb1273a6d72c6bea9a52af8f63394838e559a60d0b09310ec5005d849434f67",
+      "source_version_id": "mg:e1a1b871-8483-5ab0-96da-2c261626ac10@fbaee020781a6afe5b98fceda576a49ed4f1b623e4ff8fb79c58d758028a6f2e",
+      "route_id": "SA220:SA-RESIDUAL",
+      "step_id": "SA220:SA-RESIDUAL:rows",
+      "step_text_hash": "bbc0139bf4638866b3d18595a03037240ee375296958eb7de1297e88eba1ae52",
+      "conditions": [
+        "存储输入按精确数解释，维数相容，n≥1，nu<1。",
+        "逐标量就近舍入，点积从第一乘积始顺序求和且乘加分离。每次精确非零结果在相对模型有效范围内，无上溢；零结果精确。本引理不需要对称性、可逆性或正定性。",
+        "证书包络以精确或保守向外计算。"
+      ],
+      "locator_kind": "proof_step",
+      "verification_level": "written_use_checked",
+      "evidence_refs": [
+        "num:round",
+        "nf:higham"
+      ],
+      "review_id": "SA220:NUM-DOT->SA-RESIDUAL",
+      "actual_use": "对第 i 行用 NUM-DOT：w_i=q̃_i−(A_s x)_i，|w_i|≤γ_n∑_j |(A_s)_{ij}x_j|。逐行结论与任何谱假设无关。"
+    },
+    {
+      "relation_id": "mg:b5790ef2-942a-57fd-b8db-d9b99618b578",
+      "source_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b",
+      "target_id": "mg:15a2774c-d97d-5154-a73d-2af8009919f7",
+      "strict_eligible": true,
+      "target_statement_hash": "6cb1273a6d72c6bea9a52af8f63394838e559a60d0b09310ec5005d849434f67",
+      "source_version_id": "mg:050749f2-544b-5edb-a685-23a99afc5b9b@28aae2360feb643ff78895a19f37030271bdac4567621c013b857e3e958eacfe",
+      "route_id": "SA220:SA-RESIDUAL",
+      "step_id": "SA220:SA-RESIDUAL:subtraction",
+      "step_text_hash": "c28784cfa8319cb6880633bec564ca2e1e5acec0d982c8104d229eec1d8f48f3",
+      "conditions": [
+        "存储输入按精确数解释，维数相容，n≥1，nu<1。",
+        "逐标量就近舍入，点积从第一乘积始顺序求和且乘加分离。每次精确非零结果在相对模型有效范围内，无上溢；零结果精确。本引理不需要对称性、可逆性或正定性。",
+        "证书包络以精确或保守向外计算。"
+      ],
+      "locator_kind": "proof_step",
+      "verification_level": "written_use_checked",
+      "evidence_refs": [
+        "num:model",
+        "nf:higham"
+      ],
+      "review_id": "SA220:NUM-ROUND->SA-RESIDUAL",
+      "actual_use": "以 s=b_s−q̃ 作为最后一次运算的精确结果。由 NUM-ROUND，r̃=s+d 且 |d|≤u|s|（精确零也成立）。代入 r̃−r_s=d−w，三角不等式给所求。只允许使用经过核验的向外计算，次正规下溢需要另计绝对误差。"
+    },
+    {
+      "relation_id": "mg:19a56255-c65d-5352-96ad-44fbfd8d6166",
+      "source_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:23de15f8-44f3-5f50-9711-a149119309cf@3a6eb883761b829a925e370f20ece16be7a57f1e88c98cbdf88c6ca03c3815d0",
+      "route_id": "SA220:NF-FEM-SOLVE",
+      "step_id": "SA220:NF-FEM-SOLVE:split",
+      "step_text_hash": "e1c3e01a41b05ce2bf6f696609ec0416e9c135d860e839408f1661829b4790f9",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。"
+      ],
+      "locator_kind": "proof_step",
+      "verification_level": "written_use_checked",
+      "evidence_refs": [
+        "ni:fem",
+        "nf:fem"
+      ],
+      "review_id": "SA220:NI-POISSON-ENERGY->NF-FEM-SOLVE",
+      "actual_use": "由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。"
+    },
+    {
+      "relation_id": "mg:101af4aa-3ce5-5e59-adee-6a91d9ea870e",
+      "source_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:84bb0790-56c4-5c72-85f4-cd38fc9d9ec9@0afc7741a332b75d19065dc1be8b21ed6a3c2e9bd628359b756fd57a47621ea7",
+      "route_id": "SA220:NF-FEM-SOLVE",
+      "step_id": "SA220:NF-FEM-SOLVE:split",
+      "step_text_hash": "e1c3e01a41b05ce2bf6f696609ec0416e9c135d860e839408f1661829b4790f9",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。"
+      ],
+      "locator_kind": "proof_step",
+      "verification_level": "written_use_checked",
+      "evidence_refs": [
+        "ni:energy",
+        "nf:fem"
+      ],
+      "review_id": "SA220:NI-RESIDUAL->NF-FEM-SOLVE",
+      "actual_use": "由 Poisson 的 Galerkin 正交性，u−uₕ 与 uₕ−uₕ⁽ᵏ⁾（属于 Vₕ）在能量内积正交；平方勾股给精确拆分。令 rₕ=bₕ−Aₕx；它只是连续弱残差限制到 Vₕ 后在测试基上的坐标，不是连续 PDE 残差本身。系数差为 Aₕ⁻¹rₕ，NI-RESIDUAL 的能量恒等式给代数误差平方 rₕᵀAₕ⁻¹rₕ。"
+    },
+    {
+      "relation_id": "mg:90090515-a420-5a79-bfbd-a3f1fac1df79",
+      "source_id": "mg:15a2774c-d97d-5154-a73d-2af8009919f7",
+      "target_id": "mg:af82d537-6077-5981-981c-60488955d7ec",
+      "strict_eligible": true,
+      "target_statement_hash": "35f20935f2a2f6322f7965fe0f72e6dd95f066b28671baf0b329441276b0408d",
+      "source_version_id": "mg:15a2774c-d97d-5154-a73d-2af8009919f7@6cb1273a6d72c6bea9a52af8f63394838e559a60d0b09310ec5005d849434f67",
+      "route_id": "SA220:NF-FEM-SOLVE",
+      "step_id": "SA220:NF-FEM-SOLVE:assembly",
+      "step_text_hash": "c89b01c3aad4fb262efeb28b05733d3c608b2daa79cb61e93ad0cbc77b364c0f",
+      "conditions": [
+        "区间 (0,1)，齐次 Dirichlet，常扩散系数 1；均匀网格长 h=1/N，N≥2。",
+        "连续分片线性共形元、精确积分和精确离散问题；能量范数为 ||v'||₂。",
+        "迭代函数属于离散空间；装配比较使用相同基与自由度；前向证书须提供精确刚度的可验证正下界。",
+        "存储输入按精确数解释，维数相容，n≥1，nu<1。",
+        "逐标量就近舍入，点积从第一乘积始顺序求和且乘加分离。每次精确非零结果在相对模型有效范围内，无上溢；零结果精确。本引理不需要对称性、可逆性或正定性。",
+        "证书包络以精确或保守向外计算。"
+      ],
+      "locator_kind": "proof_step",
+      "verification_level": "written_use_checked",
+      "evidence_refs": [
+        "nf:higham",
+        "nf:fem"
+      ],
+      "review_id": "SA220:SA-RESIDUAL->NF-FEM-SOLVE",
+      "actual_use": "令 r_s=b_s−A_sx。恒等式 r_h=(b_h−b_s)+r_s+(A_s−A_h)x。若 A_s 的重算满足 SA-RESIDUAL 的位数、顺序及正常范围要求，则使用 B_s=|| |r̃|+E ||₂，无需 A_s 正定，也不对 A_s 使用 SPD 证书。于是 ||r_h||₂≤B_s+||b_h−b_s||₂+||A_s−A_h||₂||x||₂。由前一式，若精确 A_h 有已证谱界 m_h>0，代数能量误差至多此残差界除以 √m_h。装配范数或其上界也需可验证。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

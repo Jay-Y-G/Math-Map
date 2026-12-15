@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "classical-excluded-middle",
+  "source_node_alias": "FL-CLASSICAL",
+  "target_statement": [
+    "or",
+    [
+      "pred",
+      "P",
+      []
+    ],
+    [
+      "not",
+      [
+        "pred",
+        "P",
+        []
+      ]
+    ]
+  ],
+  "logic_system": "classical-fol-nd-fl-subset",
+  "signature": {
+    "constants": [],
+    "functions": {},
+    "relations": {
+      "P": 0
+    }
+  },
+  "assumptions": {},
+  "derivation": [
+    {
+      "step_id": "h",
+      "rule": "assume",
+      "conclusion": [
+        "not",
+        [
+          "or",
+          [
+            "pred",
+            "P",
+            []
+          ],
+          [
+            "not",
+            [
+              "pred",
+              "P",
+              []
+            ]
+          ]
+        ]
+      ],
+      "premises": [],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "hp",
+      "rule": "assume",
+      "conclusion": [
+        "pred",
+        "P",
+        []
+      ],
+      "premises": [],
+      "scope": [
+        "h",
+        "hp"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "left",
+      "rule": "orI",
+      "conclusion": [
+        "or",
+        [
+          "pred",
+          "P",
+          []
+        ],
+        [
+          "not",
+          [
+            "pred",
+            "P",
+            []
+          ]
+        ]
+      ],
+      "premises": [
+        "hp"
+      ],
+      "scope": [
+        "h",
+        "hp"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "conflict",
+      "rule": "notE",
+      "conclusion": [
+        "bot"
+      ],
+      "premises": [
+        "left",
+        "h"
+      ],
+      "scope": [
+        "h",
+        "hp"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "notp",
+      "rule": "notI",
+      "conclusion": [
+        "not",
+        [
+          "pred",
+          "P",
+          []
+        ]
+      ],
+      "premises": [
+        "conflict"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [
+        "hp"
+      ],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "right",
+      "rule": "orI",
+      "conclusion": [
+        "or",
+        [
+          "pred",
+          "P",
+          []
+        ],
+        [
+          "not",
+          [
+            "pred",
+            "P",
+            []
+          ]
+        ]
+      ],
+      "premises": [
+        "notp"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "absurd",
+      "rule": "notE",
+      "conclusion": [
+        "bot"
+      ],
+      "premises": [
+        "right",
+        "h"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "out",
+      "rule": "RAA",
+      "conclusion": [
+        "or",
+        [
+          "pred",
+          "P",
+          []
+        ],
+        [
+          "not",
+          [
+            "pred",
+            "P",
+            []
+          ]
+        ]
+      ],
+      "premises": [
+        "absurd"
+      ],
+      "scope": [],
+      "discharged_assumptions": [
+        "h"
+      ],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    }
+  ],
+  "root_step": "out",
+  "checker_version": "1.0.0",
+  "verification_scope": "指定形式判断的实例证书；知识节点的规则模式及一般性结论维持原审核等级。",
+  "written_route": "在 ¬(P∨¬P) 下由 P 得矛盾，撤销 P 得 ¬P，继而再得矛盾。最后用经典反证撤销外层假设。",
+  "source_node_id": "mg:6f887d40-a535-5968-8739-77f234e2a834"
+}

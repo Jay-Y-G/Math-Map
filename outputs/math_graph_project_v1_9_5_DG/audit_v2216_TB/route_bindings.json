@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "65961218ac9f3400f70b10e3fd607b7c16fbad65ef810c12983107abb04820b3",
+  "routes": {
+    "TB2216:DG-BUNDLES": {
+      "target_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "content_hash": "abcd65c3cf1484ec6d7433ce4a8f856aaee9faa4c7b90ecfd3c7397f09c19c32",
+      "steps": {
+        "TB2216:DG-BUNDLES:fibers": {
+          "text": "[fibers] 设 M 为 n 维实 Hausdorff、第二可数、无边界光滑流形。对坐标 φ:U→O⊂ℝⁿ，以 DG-TANGENT 的坐标导子基将每个 TₚM 同构到 ℝⁿ，记列坐标 v_φ。取对偶基用于 Tₚ*M，记协向量的列坐标为 w_φ，使 α(v)=w_φᵀv_φ。逐纤维得到两种双射 Φ_U:π⁻¹(U)→O×ℝⁿ，首坐标为 x=φ(p)，第二坐标分别为 v_φ 和 w_φ。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TB2216:DG-BUNDLES:transition": {
+          "text": "[transition] 在 ψ 与 φ 的重叠处，令 y=f(x)=(ψ∘φ⁻¹)(x)、A(x)=Df_x。由 DG-DIFFERENTIAL，切坐标满足 v_ψ=A(x)v_φ。对偶配对对所有 v_φ 满足 w_ψᵀA(x)v_φ=w_φᵀv_φ，故 w_ψ=A(x)⁻ᵀw_φ。A 处处可逆，逆矩阵元素在 GL(n,ℝ) 上由伴随式与行列式的商给出光滑函数。两种过渡均光滑且逐纤维线性，交换 φ、ψ 得到逆。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 198
+        },
+        "TB2216:DG-BUNDLES:cocycle": {
+          "text": "[cocycle] 若第三张图通过 z=g(y) 过渡，记 B(y)=Dg_y。由 DG-CHAIN，直接过渡的 Jacobian 是 B(y)A(x)，等于两次切坐标变换。由于 (BA)⁻ᵀ=B⁻ᵀA⁻ᵀ，协向量的逐次变换亦等于直接变换。因此三重重叠的两套过渡都相容。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 408
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:7c2a75f7-86c3-587b-a102-0d3691c9b8e7",
+      "source_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "target_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "strict_eligible": true,
+      "target_statement_hash": "fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "source_version_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f@0878bfaf209de648fe79405001e5721bfc90cbc6cdcd1b39c65fd6fc2db9d1f7",
+      "route_id": "TB2216:DG-BUNDLES",
+      "step_id": "TB2216:DG-BUNDLES:fibers",
+      "step_text_hash": "0934a4e93b01c1e537bba2c32e7a7bdf9a5f371e5f312567693c7cfaa7055e24",
+      "conditions": [
+        "M 为 n 维实 Hausdorff、第二可数、无边界光滑流形；采用列向量约定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tb2216:lee-tangent",
+        "tb2216:lee-cotangent"
+      ],
+      "review_id": "TB2216:relation:mg:7c2a75f7-86c3-587b-a102-0d3691c9b8e7",
+      "verification_level": "written_use_checked",
+      "actual_use": "用坐标导子基将同一点切空间线性同构到 ℝⁿ，随后取对偶基定义余切坐标。"
+    },
+    {
+      "relation_id": "mg:66a32baa-2fbc-5925-924b-76d90b62dcbb",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "strict_eligible": true,
+      "target_statement_hash": "fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "route_id": "TB2216:DG-BUNDLES",
+      "step_id": "TB2216:DG-BUNDLES:transition",
+      "step_text_hash": "e4eeaeb4ca6387576b92c5f3f1916f2d1bd45d6315190cbbd5cd7fcf0400d164",
+      "conditions": [
+        "M 为 n 维实 Hausdorff、第二可数、无边界光滑流形；采用列向量约定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tb2216:lee-tangent",
+        "tb2216:lee-cotangent"
+      ],
+      "review_id": "TB2216:relation:mg:66a32baa-2fbc-5925-924b-76d90b62dcbb",
+      "verification_level": "written_use_checked",
+      "actual_use": "用切映射的坐标 Jacobian 公式得到 v_ψ=A v_φ，再从配对不变量解出逆转置。"
+    },
+    {
+      "relation_id": "mg:115c7eb6-2de6-5a3d-8bcd-60af530f1ad5",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "strict_eligible": true,
+      "target_statement_hash": "fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "route_id": "TB2216:DG-BUNDLES",
+      "step_id": "TB2216:DG-BUNDLES:cocycle",
+      "step_text_hash": "62751406c1fb1ad86bd23b2a70f7d50a7673404d8da4591439b9c619292301ef",
+      "conditions": [
+        "M 为 n 维实 Hausdorff、第二可数、无边界光滑流形；采用列向量约定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tb2216:lee-tangent",
+        "tb2216:lee-cotangent"
+      ],
+      "review_id": "TB2216:relation:mg:115c7eb6-2de6-5a3d-8bcd-60af530f1ad5",
+      "verification_level": "written_use_checked",
+      "actual_use": "在三重重叠上用切映射复合定律计算直接 Jacobian BA，对比两次过渡，并对偶化。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

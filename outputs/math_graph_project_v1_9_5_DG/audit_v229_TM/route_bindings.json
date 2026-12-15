@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "412f6d7238db28e46db2ab1db62768d9628ac8e42c4c00eeb1c278b80438ec9f",
+  "routes": {
+    "TM229:K-E084BDE359": {
+      "target_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "content_hash": "070c168af9d86a210280063cd0a949b073a08f87dda7ff183c8d059fc9beae39",
+      "steps": {
+        "TM229:K-E084BDE359:forward-composition": {
+          "text": "[forward-composition] 设 q:X→Y 是商映射，h:Y→Z 连续。由 [final-topology]，q 在给定的拓扑下连续。对 q 和 h 应用「连续映射复合」K-1D9EB06E99，得到 h∘q:X→Z 连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 447
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:40825cf8-5d4d-5fe2-969b-b81580119a96",
+      "source_id": "mg:1d9eb06e-99af-5331-8589-4e3930e3d4ae",
+      "target_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "strict_eligible": true,
+      "target_statement_hash": "92c961a2b8a1d8cf943f3ca4fe78f4c7e2667d173148fb08d3a1fb88ac53ed23",
+      "source_version_id": "mg:1d9eb06e-99af-5331-8589-4e3930e3d4ae@3abea8de8eba9a66dd8a8bc389a8e6f181768d04b6b63fa38f0a88eb3f2950cb",
+      "locator_kind": "proof_step",
+      "route_id": "TM229:K-E084BDE359",
+      "step_id": "TM229:K-E084BDE359:forward-composition",
+      "step_text_hash": "b795d512cb04bd72005debf15f5ca6cf781bdf38a88420f85112c7338359d828",
+      "conditions": [
+        "源、目标均明确带指定拓扑；不把连续双射自动当同胚。"
+      ],
+      "evidence_refs": [
+        "tm229:sharifi-continuity",
+        "tm229:sharifi-quotients"
+      ],
+      "review_id": "TM229:relation:mg:40825cf8-5d4d-5fe2-969b-b81580119a96",
+      "verification_level": "written_use_checked",
+      "actual_use": "[forward-composition] 设 q:X→Y 是商映射，h:Y→Z 连续。由 [final-topology]，q 在给定的拓扑下连续。对 q 和 h 应用「连续映射复合」K-1D9EB06E99，得到 h∘q:X→Z 连续。",
+      "target_application_scope": [
+        "X、Y、Z 是带指定拓扑的拓扑空间。q:X→Y 为商映射，按定义满射且 Y 的开集恰为 q 下原像开的子集。",
+        "集合层面的纤维常值分解只要求 q 满射。在 q 为给定拓扑下的商映射时，分解因子连续当且仅当原映射连续。"
+      ],
+      "source_material": {
+        "alias": "K-1D9EB06E99",
+        "statement": "恒等映射连续，连续映射的复合连续。",
+        "hypotheses": [
+          "源、目标均明确带指定拓扑；不把连续双射自动当同胚。"
+        ],
+        "revision": 2,
+        "route_id": "TM229:K-1D9EB06E99",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "02a07627cce2ea40b130ad9bcd838587439647fa03194bcb4c8ce42e46ae373d"
+      }
+    }
+  ],
+  "legacy_proof_links": {}
+}

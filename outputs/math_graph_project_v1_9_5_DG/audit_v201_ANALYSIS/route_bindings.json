@@ -1,0 +1,1336 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "799cbf5f015b89ab98ab38aec665813503302b3ddf622401c9d7c90cc3944127",
+  "routes": {
+    "ANALYSIS201:definition:K-8452F44410": {
+      "target_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d",
+      "content_hash": "34d9b024dc1da576472d0829f3e1806543f8f0d4310d0e1cab6894b269517998",
+      "steps": {
+        "ANALYSIS201:definition:K-8452F44410:definition": {
+          "text": "由f构造F(x)=∫_a^x f(t)dt，称变上限积分函数。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-7DCAAB5341": {
+      "target_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76",
+      "content_hash": "e7b54796ee4def99c44293b2bb6ecba11a4f8fa3063f2e8a245f44ee5c4d9ceb",
+      "steps": {
+        "ANALYSIS201:K-7DCAAB5341:bound": {
+          "text": "[bound] 设 f 在有限闭区间 [a,b] 上 Riemann 可积。其限制到任意闭子区间仍可积：对 Darboux 分割插入子区间端点后，上下和差不增；子区间的上下和差不大于全区间的差，因此按 Darboux 判据可积；记 F(x)=∫_a^x f。若 x≤y，区间可加给 F(y)−F(x)=∫_x^y f。由 −M≤f≤M 及保序，−M(y−x)≤F(y)−F(x)≤M(y−x)。交换 x、y 即得 |F(y)−F(x)|≤M|y−x|，包括端点的相对连续性。这里没有用 f 连续。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-0C54FB3B66": {
+      "target_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "content_hash": "da5382d7c28c6dc629e6bb1cbc93b42ccfc99da23e4fbaf1eb459ec3c945c985",
+      "steps": {
+        "ANALYSIS201:K-0C54FB3B66:quotient": {
+          "text": "[quotient] 设 f 在 [a,b] 可积，且在给定 x 连续。对 x+h∈[a,b]、h≠0，由积分区间可加和反向约定，(F(x+h)−F(x))/h−f(x)=h⁻¹∫_x^{x+h}(f(t)−f(x))dt。由保序或积分三角不等式，绝对值至多为连接 x 与 x+h 的闭区间上 sup|f(t)−f(x)|。连续性使该上界趋零，因此 F′(x)=f(x)。h<0 时反向积分与负分母抵消，同一估计成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-DC647BF845": {
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "content_hash": "a0dd228f78f716196911e0f9fd9ecd5be4315bb001ef3a24f101319794177f2f",
+      "steps": {
+        "ANALYSIS201:K-DC647BF845:integrable": {
+          "text": "[integrable] 为免把积分存在性藏在结论里，令 g=G′，在闭区间 C¹ 情形按连续延拓读端点值。由欧氏 Heine–Borel，[a,b] 紧。g 连续因而有界且一致连续：对每一点取小球使球内函数值距中心值小于 ε/2，用半径减半的球取有限子覆盖，再取这些半径的正最小值。于是网格充分细时每小区间振幅小于 ε，Darboux 上下和差≤ε(b−a)，由积分判据知 g 可积。紧致性的已登记路线使用实数确界完备性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ANALYSIS201:K-DC647BF845:primitive": {
+          "text": "[primitive] 记 H(x)=∫_a^x g。变上限连续性给 H 在闭区间连续，差商定理给 H′=g 于开区间。若 G 在闭区间连续且在开区间满足 G′=g，G−H 在闭区间连续、开区间导数为零，对 a 与任意 x>a 应用 Lagrange 中值定理得 G(x)−H(x)=G(a)。故 ∫_a^b g=G(b)−G(a)。若 g 闭区间连续，H 在两端还有上一条的一侧导数。该推导不需额外假设 G 在端点有双侧导数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 214
+        }
+      }
+    },
+    "ANALYSIS201:K-5E30687070": {
+      "target_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "content_hash": "060ce70dc0a80065d2913da5aa006af00a81257f65d8d9ed3f17ab453b96eaa0",
+      "steps": {
+        "ANALYSIS201:K-5E30687070:simple": {
+          "text": "[simple] 任取有限值非负简单函数 s≤f 及 0<c<1。A_n={f_n≥c s} 递增，并覆盖 {s>0}：若 s(x)>0，f_n(x)→f(x)≥s(x)>c s(x)，最终进入。于是 f_n≥c s 1_{A_n}。将 s 写为有限个正值乘互不相交水平集的示性函数，对每个水平集与 A_n 的交应用测度从下连续，得 lim_n∫s1_{A_n}=∫s；某一项可为无穷大，有限个非负项取极限无抵消。故 I≥c∫s。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 119
+        },
+        "ANALYSIS201:K-5E30687070:supremum": {
+          "text": "[supremum] 若 ∫s=∞，任取一个 c>0 已有 I=∞。否则令 c↑1 得 I≥∫s。对所有 s 取上确界，按非负积分定义得 I≥∫f。与另一不等式合得结论，未要求 μ(X) 有限或 σ 有限。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 336
+        }
+      }
+    },
+    "ANALYSIS201:K-B8DD37D89F": {
+      "target_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "content_hash": "8858c9e96b8240da318396e67c5f8b6d706b983d69b093df4b1d6763c82e1ec7",
+      "steps": {
+        "ANALYSIS201:K-B8DD37D89F:tail": {
+          "text": "[tail] 对非负可测 f_n 令 g_n=inf_{k≥n} f_k。可数下确界可测；因尾部缩小，g_n↑liminf f_n。单调收敛给 ∫liminf f_n=lim_n∫g_n。每个 k≥n 有 ∫g_n≤∫f_k，取尾部下确界得 ∫g_n≤inf_{k≥n}∫f_k；取 n 极限即所求。所有量均在扩展非负实数内，无 ∞−∞。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-DF39A3B5FF": {
+      "target_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "content_hash": "499261fff421d63c0e0800cf7f140513e0e61ab5585066eccc40836f144a957e",
+      "steps": {
+        "ANALYSIS201:K-DF39A3B5FF:control": {
+          "text": "[control] 在一个共同可测零集外，所有 |f_n|≤g，g 有限，且 f_n→f；可将函数在该零集上同时改为零。取极限得 |f|≤g，因此 f 可积。设 h_n=|f_n−f|，则 0≤h_n≤2g 且 h_n→0。对非负 2g−h_n 用 Fatou：∫2g≤liminf_n(∫2g−∫h_n)=∫2g−limsup_n∫h_n。∫2g 有限，故 limsup∫h_n≤0，即 L¹ 收敛。最后 |∫f_n−∫f|≤∫h_n→0。实值和复值均适用，复值积分用实、虚部定义。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-9714A29E6D": {
+      "target_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be",
+      "content_hash": "3e8f2150ba33d3e5bd9ff4015fadbb041da9a61afb237a68e3f89a7b492dceee",
+      "steps": {
+        "ANALYSIS201:K-9714A29E6D:limit": {
+          "text": "[limit] 这些闭球非空、嵌套，直径≤2r_n→0。完备度量闭集套定理给共同点；其证明在此可见：m≥n 时 x_m 属于第 n 球，中心列因而柯西，完备性给极限，闭性将极限留在每一球。该点属于 O 及所有 U_n，所以交稠密。若非空空间是可数个无处稠密集的并，对各闭包补集用结论得到矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 207
+        }
+      }
+    },
+    "ANALYSIS201:FA-CONVEXPROJ": {
+      "target_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+      "content_hash": "0f2d1ce9f2e160e6a945139a29e8fe922e7b5289c005b26b033221b52f613f01",
+      "steps": {
+        "ANALYSIS201:FA-CONVEXPROJ:minimize": {
+          "text": "[minimize] 令 d=inf_{c∈C}‖x−c‖。因 C 非空，0≤d<∞，取 ‖x−c_n‖→d 的极小化序列。由内积展开得平行四边形恒等式，且中点 (c_n+c_m)/2∈C，故 ‖c_n−c_m‖²=2‖x−c_n‖²+2‖x−c_m‖²−4‖x−(c_n+c_m)/2‖²≤2‖x−c_n‖²+2‖x−c_m‖²−4d²→0。Hilbert 空间在内积范数下完备，故 c_n→p；C 闭给 p∈C，范数连续给 ‖x−p‖=d。两个极小点代入同一不等式，距离为零。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:FA-RIESZ": {
+      "target_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "content_hash": "13b35672ec8e49368ce786568eac8347dde2dfa9ce65eb9e123462ce39e599da",
+      "steps": {
+        "ANALYSIS201:FA-RIESZ:kernel": {
+          "text": "[kernel] 约定第一变量线性、第二变量共轭线性。若 f=0 取 y=0。否则 N=ker f 因连续性是闭线性子空间。选 z 使 f(z)≠0，取 u=z−P_N z。正交投影给 u⊥N；f(u)=f(z)≠0，故 u≠0。对任意 x，x−(f(x)/f(u))u∈N，取与 u 的内积得 ⟨x,u⟩=(f(x)/f(u))‖u‖²。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ANALYSIS201:FA-RIESZ:normalize": {
+          "text": "[normalize] 令 y=overline(f(u))u/‖u‖²，则第二槽的共轭把系数变回 f(u)/‖u‖²，故 f(x)=⟨x,y⟩；实情形共轭无效。若 y,y′ 都表示 f，代入 x=y−y′ 得 ‖y−y′‖²=0。由 Cauchy–Schwarz，‖f‖≤‖y‖；若 y≠0，令 x=y/‖y‖ 给等号，零泛函亦然。由第二槽共轭线性，复情形 y↦f_y 是共轭线性等距对应。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 172
+        }
+      }
+    },
+    "ANALYSIS201:FA-COMPACTEXPAND": {
+      "target_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0",
+      "content_hash": "379e1682e7f4ffd81d10532efcd6d5e223cbb4b2dcba69593e7bfa639281fe57",
+      "steps": {
+        "ANALYSIS201:FA-COMPACTEXPAND:quadratic": {
+          "text": "[quadratic] 自伴性使 q(x)=⟨Tx,x⟩ 为实。若 H≠0，置 m=sup_{‖x‖=1}|q(x)|≤‖T‖。对单位 x,y，复情形以单位相位旋转 y（实情形可换号），使 ⟨Tx,y⟩ 实且非负。自伴给 4Re⟨Tx,y⟩=q(x+y)−q(x−y)。用 |q(v)|≤m‖v‖² 及平行四边形恒等式得 |⟨Tx,y⟩|≤m；取 y=Tx/‖Tx‖（Tx≠0）即 ‖T‖≤m。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ANALYSIS201:FA-COMPACTEXPAND:attainment": {
+          "text": "[attainment] 若 T≠0，m>0，取单位 x_n 使 |q(x_n)|→m，并取固定符号 ε∈{−1,1} 的子列使 εq(x_n)→m。置 λ=εm。由 ‖Tx_n‖≤m 得 ‖(T−λI)x_n‖²≤2m(m−εq(x_n))→0。紧性给 Tx_n 的收敛子列，故 λx_n=Tx_n−(T−λI)x_n 同时收敛。其极限除以 λ 得单位 x，由 T 连续知 Tx=λx。这里不假定单位球紧、H 可分或弱紧性定理。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 199
+        },
+        "ANALYSIS201:FA-COMPACTEXPAND:spectrum": {
+          "text": "[spectrum] 对复 H，任取非零 ζ 不在所列 λ_j 中。由 λ_j→0（或表有限）得 ζ 离 {0}∪{λ_j} 的距离 δ>0。正交分解 H=M⊕ker T，其中 M 上的正交展开来自有限投影的 Bessel 界及稠密性，或闭子空间投影。在 M 的各 e_j 坐标上乘 (λ_j−ζ)⁻¹，在 ker T 上乘 −ζ⁻¹；正交性给算子范数≤δ⁻¹，逐分量检验它是 T−ζI 的双边逆。故每个非零谱点都是所列实特征值；特征值本身因非单射确为谱点。实 Hilbert 上展开照常；若讨论复谱，用复化，紧性由实、虚部先后抽子列保持。一般有界自伴算子可有非离散谱：L²[0,1] 上的乘 t 算子无特征值，因为单点零测。对任何 ζ∈[0,1]，取 |t−ζ|≤1/n 集合的归一化示性函数，单位向量的残差≤1/n，故无有界逆。对 ζ∉[0,1]，乘 (t−ζ)⁻¹ 给有界逆。这个算子也不紧：取 [1/2,1] 内两两不交正测区间的归一化示性函数，其像仍正交且范数≥1/2。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 900
+        }
+      }
+    },
+    "ANALYSIS201:K-29C5F1642F": {
+      "target_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "content_hash": "d8ddbe1c0c4786ea06caab755dce3c254d258bc0b3e80dd0873f3142b5656dca",
+      "steps": {
+        "ANALYSIS201:K-29C5F1642F:subspace": {
+          "text": "[subspace] 设 M 为闭线性子空间。将闭凸集定理应用于 M，得唯一最近点 p。用 c=p±v 及复情形 p±iv 得 x−p∈M⊥。反向由勾股恒等式 ‖x−m‖²=‖x−p‖²+‖p−m‖² 知正交分解的 M 分量就是最近点。交 M∩M⊥={0}，故分解唯一，逐向量相加及标量乘说明 x↦p 线性，且 ‖p‖≤‖x‖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-A4DC170FD4": {
+      "target_id": "mg:a4dc170f-d4b0-569b-98eb-f0d589f0c18b",
+      "content_hash": "87007ddde03a8233cf40d7a84f056893b474e788847a382b7a8aab41ed359a57",
+      "steps": {
+        "ANALYSIS201:K-A4DC170FD4:local-primitive": {
+          "text": "[local-primitive] 对任意区间 I 和基点 a∈I，连续 f 在每个有限闭子区间可积。每个内点 x 可取包含 a、x 及 x 邻域的有限闭子区间，应用局部差商证明得 F′(x)=f(x)。若 I 含端点，则相应读为单侧结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:ODE-INTEGRAL": {
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "content_hash": "44853fc64e6b6aeaeed2f247b2e43eb2c5888375331411caa2a6e52861563052",
+      "steps": {
+        "ANALYSIS201:ODE-INTEGRAL:forward": {
+          "text": "[forward] 若 x 是 C¹ 初值解，在 t₀ 与 t 之间对每个分量用 Newton–Leibniz，得 x(t)−x(t₀)=∫_{t₀}^t x′(s)ds=∫_{t₀}^t f(s,x(s))ds；t<t₀ 用反向积分。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ANALYSIS201:ODE-INTEGRAL:backward": {
+          "text": "[backward] 若 x 连续且满足积分方程，解图在定义域内且 f 连续，故 s↦f(s,x(s)) 连续。逐分量应用变上限积分求导得内点 x′(t)=f(t,x(t))；t=t₀ 给初值，闭区间端点按单侧读。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 120
+        }
+      }
+    },
+    "ANALYSIS201:K-BD052AA730": {
+      "target_id": "mg:bd052aa7-30da-577f-93ab-73a5d38e7b35",
+      "content_hash": "d226c32676d7f35a33300f87abe3f7791c0424c38a4660dda6eeae8587ee39f5",
+      "steps": {
+        "ANALYSIS201:K-BD052AA730:line-integrals": {
+          "text": "[line-integrals] 令 g(t)=f(a+th)，0≤t≤1。g∈C²；两次 Newton–Leibniz 给 g(1)−g(0)−g′(0)=∫_0^1∫_0^t g″(s)ds dt。用 g″(s)=D²f(a+sh)[h,h]，连续性给与 D²f(a)[h,h] 的差一致 o(‖h‖²)，常数项积分系数为 1/2。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:K-E154F1AC60": {
+      "target_id": "mg:e154f1ac-60e0-522a-be0b-1932f2e66e9e",
+      "content_hash": "b2ab1864fdb40f5717d1915a19e3dfc579cca6ae65e2c569bd68a3d3d0a77ad4",
+      "steps": {
+        "ANALYSIS201:K-E154F1AC60:partial": {
+          "text": "[partial] 对非负级数，其可测部分和递增，单调收敛和有限线性给逐项积分，允许 +∞。对绝对积分可和的有符号或复值级数，先对 Σ|f_j| 用此结论。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ANALYSIS201:K-E154F1AC60:absolute": {
+          "text": "[absolute] 因 ∫Σ|f_j|<∞，这个可测和在几乎处处有限。部分和逐点几乎处处收敛，绝对值被可积的 Σ|f_j| 控制，故用控制收敛交换极限与积分。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 80
+        }
+      }
+    },
+    "ANALYSIS201:K-A2B07F4675": {
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "content_hash": "e0f7a6b73b70b65c990e924444842e545d6428dc44a6b3adb9197cb3fa10bede",
+      "steps": {
+        "ANALYSIS201:K-A2B07F4675:fatou-majorant": {
+          "text": "[fatou-majorant] 在 1≤p<∞ 的子列证明，设相邻差 d_j 满足 Σ‖d_j‖_p<∞。h_N=Σ_{j≤N}|d_j|，Minkowski 给 ‖h_N‖_p≤Σ‖d_j‖_p。对 h_N^p 用 Fatou 得 ∫(Σ|d_j|)^p 有限，故差级数 a.e. 绝对可和；对各尾和重复得 L^p 尾误差趋零。p=∞ 的一致 a.e. 路线不使用这个步骤。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:PL-VITALI": {
+      "target_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "content_hash": "428e85e42654d2b9f92d332935db5976660c4b0693edd0a125bc2f854de4ac9d",
+      "steps": {
+        "ANALYSIS201:PL-VITALI:integrable-limit": {
+          "text": "[integrable-limit] 从依概率收敛抽 a.e. 收敛子列 X_{n_j}。一致可积给 sup_n E|X_n| 有限，因此 Fatou 给 E|X|≤liminf_j E|X_{n_j}|<∞。这里只给极限可积，L¹ 收敛还需统一尾控制。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:HA-L1BOUND": {
+      "target_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+      "content_hash": "e33c908fa4b134dce4625db74ecb9ab49614acf6a9918a05d61d92c2d2fff092",
+      "steps": {
+        "ANALYSIS201:HA-L1BOUND:frequency-shift": {
+          "text": "[frequency-shift] 对任意 h_n→0，|f(t)|·|e^{−ih_nt}−1|→0 并由 2|f| 控制。DCT 使其积分趋零，且此积分控制所有频率 ξ 处的差，故一致连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:PL-CFPROPS": {
+      "target_id": "mg:652ee630-b994-59a8-9878-e1af25254139",
+      "content_hash": "ecd9ebd02d5fa47261b3ff878296e625c84cbb82a80cbd35aad29c7fd2a52a32",
+      "steps": {
+        "ANALYSIS201:PL-CFPROPS:frequency-shift": {
+          "text": "[frequency-shift] 对任意 h_n→0，|e^{ih_n X}−1| 在共同概率空间逐点趋零且不超过可积常数 2。DCT 给其期望趋零；|φ(t+h_n)−φ(t)|≤E|e^{ih_n X}−1| 与 t 无关。正定性另由有限二次型展开。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:PL-CFMOM": {
+      "target_id": "mg:dceaf508-e153-5875-a2e4-dfe40a750ffd",
+      "content_hash": "943ce9d8dceda9281abb53eb6caed352189efc44e2d72f30455ea5b6d024ec2f",
+      "steps": {
+        "ANALYSIS201:PL-CFMOM:difference-quotient": {
+          "text": "[difference-quotient] 逐阶差商中 |(e^{ihX}−1)/h|≤|X|；再乘 |X|^{j−1}，由有限 k 阶绝对矩得 j≤k 时的可积控制。DCT 给交换差商极限和期望；导数连续也可同样验证。中心情形将二阶指数余项除 t²，由 C X² 控制，逐点趋零，DCT 给 o(t²)。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:PL-SLLN": {
+      "target_id": "mg:7478437d-33ef-589c-af14-beeafd84ff91",
+      "content_hash": "4da48dea7ccf05f6edb2aa3457d8e46693fab8d5d95d0541cdec336d3c6c9229",
+      "steps": {
+        "ANALYSIS201:PL-SLLN:expectations": {
+          "text": "[expectations] 在共同概率空间对 Y_n=X_n1_{|X_n|≤n} 的期望，先用同分布把它写为 E[X_1 1_{|X_1|≤n}]。后一个序列 a.e. 趋 X_1 且由 |X_1|∈L¹ 控制，DCT 给 EY_n→EX_1，再作 Cesàro 平均。不能对变动的 X_n 直接假定逐点收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:FA-UBP": {
+      "target_id": "mg:d22393a9-2775-5384-9a65-31cf296b2fea",
+      "content_hash": "ff2b0d4e6de029ba149eabd4e43720b659e06cd1670db575d660183812798f75",
+      "steps": {
+        "ANALYSIS201:FA-UBP:closed-cover": {
+          "text": "[closed-cover] 令 E_n=⋂_{T∈𝒜}{x:‖Tx‖≤n}。各 T 连续使 E_n 闭；逐点有界保证覆盖 X。若每个 E_n 内部空，它们为无处稠密闭集，与 Banach 空间 Baire 性矛盾，故某 E_n 含开球。这里只绑定从闭覆盖得到内点的步骤。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:FA-OPEN": {
+      "target_id": "mg:40052e36-b32d-5880-a6c1-5072fba9c684",
+      "content_hash": "dcce57783f698dc94ba6f8f0cb97c707e38e91252119dd1dcef0fd45e3dab1cb",
+      "steps": {
+        "ANALYSIS201:FA-OPEN:closed-images": {
+          "text": "[closed-images] 对开单位球 B_X，满射给 Y=⋃_{n≥1}overline(T(n B_X))。这些集合闭；Y 完备，Baire 给某一闭包有内点。对该球内的两点作差并用 T 线性，得到原点附近的球包含于 overline(T(2n B_X))，再缩放。去掉闭包的几何迭代沿原路线，未在本次升级。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:FA-ADJOINT": {
+      "target_id": "mg:7abc577e-0488-5b84-9070-e126ceb04ec7",
+      "content_hash": "877030c67ed65536808dd5c04ee837f81eff2ede109f4a433a33730a5cb9530b",
+      "steps": {
+        "ANALYSIS201:FA-ADJOINT:functional": {
+          "text": "[functional] 固定 y∈K，则 x↦⟨Tx,y⟩ 是第一变量线性的有界泛函，范数≤‖T‖‖y‖。Hilbert Riesz 给唯一表示向量 z∈H，故定义 T*y=z。泛函关于 y 共轭线性，而表示向量对应也共轭线性，两个共轭使 T* 线性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:FA-ORTHCLOSURE": {
+      "target_id": "mg:13089381-2ed1-51ba-84ee-41f8ad9b0d02",
+      "content_hash": "d54b78ca4918eadf6f604d4fb06911f2eb86180b157e0baa61ebd81e90699f70",
+      "steps": {
+        "ANALYSIS201:FA-ORTHCLOSURE:project-closure": {
+          "text": "[project-closure] 把 x∈(M⊥)⊥ 按闭子空间 overline(M) 的正交投影写为 x=p+u，u∈M⊥（内积连续）。因 x⊥u 且 p⊥u，得 ‖u‖²=0，故 x∈overline(M)。反向由内积连续成立。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "ANALYSIS201:PR-PROJECTION": {
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "content_hash": "679c4b5d1f349282b4b814c75a0c6d0c30ac90df6d98035cf50b540c453ca6b2",
+      "steps": {
+        "ANALYSIS201:PR-PROJECTION:least-squares": {
+          "text": "[least-squares] 已有路线先由 L² 收敛的 a.e. 子列证明 L²(𝒢) 在 L²(ℱ) 中闭。应用闭子空间投影得唯一 Z，且 X−Z⊥L²(𝒢)；把 1_A（A∈𝒢）代入，得 ∫_A(X−Z)=0，由条件期望刻画识别。最小化 E|X−Z|² 与投影的勾股公式同一。一般 L¹ 不用本投影。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:456ef423-6907-5f33-afa4-b19374046523",
+      "source_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e",
+      "target_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d",
+      "strict_eligible": true,
+      "target_statement_hash": "6777e3511e9e1b80b8622a15894fd68ed911727a54a6dcff3295df776a04e426",
+      "source_version_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e@2f348af00baeefdcf80d915dc47355ff5b2c51e4ff09daeab3f3ed414aad0365",
+      "route_id": "ANALYSIS201:definition:K-8452F44410",
+      "step_id": "ANALYSIS201:definition:K-8452F44410:definition",
+      "step_text_hash": "34d9b024dc1da576472d0829f3e1806543f8f0d4310d0e1cab6894b269517998",
+      "conditions": [
+        "f在[a,b]上Riemann可积；x∈[a,b]"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:456ef423-6907-5f33-afa4-b19374046523",
+      "verification_level": "definition_checked",
+      "actual_use": "变上限积分以区间上的 Riemann 定积分为对象。"
+    },
+    {
+      "relation_id": "mg:94d1f6d5-3dfa-5d10-859a-1164db4d96ef",
+      "source_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d",
+      "target_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76",
+      "strict_eligible": true,
+      "target_statement_hash": "c79fa7634851d9d546dc05771c41dd8b1378e25549f6add3e35df847e3b80cca",
+      "source_version_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d@6777e3511e9e1b80b8622a15894fd68ed911727a54a6dcff3295df776a04e426",
+      "route_id": "ANALYSIS201:K-7DCAAB5341",
+      "step_id": "ANALYSIS201:K-7DCAAB5341:bound",
+      "step_text_hash": "e7b54796ee4def99c44293b2bb6ecba11a4f8fa3063f2e8a245f44ee5c4d9ceb",
+      "conditions": [
+        "M=sup|f|<∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:94d1f6d5-3dfa-5d10-859a-1164db4d96ef",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 在有限闭区间 [a,b] 上 Riemann 可积。其限制到任意闭子区间仍可积：对 Darboux 分割插入子区间端点后，上下和差不增；子区间的上下和差不大于全区间的差，因此按 Darboux 判据可积；记 F(x)=∫_a^x f。若 x≤y，区间可加给 F(y)−F(x)=∫_x^y f。由 −M≤f≤M 及保序，−M(y−x)≤F(y)−F(x)≤M(y−x)。交换 x、y 即得 |F(y)−F(x)|≤M|y−x|，包括端点的相对连续性。这里没有用 f 连续。"
+    },
+    {
+      "relation_id": "mg:75a83426-c40c-51a9-b89e-a1598f59743c",
+      "source_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "target_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76",
+      "strict_eligible": true,
+      "target_statement_hash": "c79fa7634851d9d546dc05771c41dd8b1378e25549f6add3e35df847e3b80cca",
+      "source_version_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93@1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "route_id": "ANALYSIS201:K-7DCAAB5341",
+      "step_id": "ANALYSIS201:K-7DCAAB5341:bound",
+      "step_text_hash": "e7b54796ee4def99c44293b2bb6ecba11a4f8fa3063f2e8a245f44ee5c4d9ceb",
+      "conditions": [
+        "M=sup|f|<∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:75a83426-c40c-51a9-b89e-a1598f59743c",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 在有限闭区间 [a,b] 上 Riemann 可积。其限制到任意闭子区间仍可积：对 Darboux 分割插入子区间端点后，上下和差不增；子区间的上下和差不大于全区间的差，因此按 Darboux 判据可积；记 F(x)=∫_a^x f。若 x≤y，区间可加给 F(y)−F(x)=∫_x^y f。由 −M≤f≤M 及保序，−M(y−x)≤F(y)−F(x)≤M(y−x)。交换 x、y 即得 |F(y)−F(x)|≤M|y−x|，包括端点的相对连续性。这里没有用 f 连续。"
+    },
+    {
+      "relation_id": "mg:a199cb37-02c9-5555-9c60-a53f4a850ffa",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76",
+      "strict_eligible": true,
+      "target_statement_hash": "c79fa7634851d9d546dc05771c41dd8b1378e25549f6add3e35df847e3b80cca",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "ANALYSIS201:K-7DCAAB5341",
+      "step_id": "ANALYSIS201:K-7DCAAB5341:bound",
+      "step_text_hash": "e7b54796ee4def99c44293b2bb6ecba11a4f8fa3063f2e8a245f44ee5c4d9ceb",
+      "conditions": [
+        "M=sup|f|<∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:a199cb37-02c9-5555-9c60-a53f4a850ffa",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 在有限闭区间 [a,b] 上 Riemann 可积。其限制到任意闭子区间仍可积：对 Darboux 分割插入子区间端点后，上下和差不增；子区间的上下和差不大于全区间的差，因此按 Darboux 判据可积；记 F(x)=∫_a^x f。若 x≤y，区间可加给 F(y)−F(x)=∫_x^y f。由 −M≤f≤M 及保序，−M(y−x)≤F(y)−F(x)≤M(y−x)。交换 x、y 即得 |F(y)−F(x)|≤M|y−x|，包括端点的相对连续性。这里没有用 f 连续。"
+    },
+    {
+      "relation_id": "mg:2dee29c0-eaf2-5e06-b52c-9712f62f1683",
+      "source_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d",
+      "target_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "strict_eligible": true,
+      "target_statement_hash": "ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "source_version_id": "mg:8452f444-1031-5bf0-9869-24c64ab2087d@6777e3511e9e1b80b8622a15894fd68ed911727a54a6dcff3295df776a04e426",
+      "route_id": "ANALYSIS201:K-0C54FB3B66",
+      "step_id": "ANALYSIS201:K-0C54FB3B66:quotient",
+      "step_text_hash": "36e28756a28bd28f17e45d3e5b545f83333a0a222ec33da067df5af1ad830c6c",
+      "conditions": [
+        "有限闭区间；内点连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:2dee29c0-eaf2-5e06-b52c-9712f62f1683",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 在 [a,b] 可积，且在给定 x 连续。对 x+h∈[a,b]、h≠0，由积分区间可加和反向约定，(F(x+h)−F(x))/h−f(x)=h⁻¹∫_x^{x+h}(f(t)−f(x))dt。由保序或积分三角不等式，绝对值至多为连接 x 与 x+h 的闭区间上 sup|f(t)−f(x)|。连续性使该上界趋零，因此 F′(x)=f(x)。h<0 时反向积分与负分母抵消，同一估计成立。"
+    },
+    {
+      "relation_id": "mg:e16718f0-ef9e-5875-8374-b36a4d1cd4a1",
+      "source_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "target_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "strict_eligible": true,
+      "target_statement_hash": "ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "source_version_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93@1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "route_id": "ANALYSIS201:K-0C54FB3B66",
+      "step_id": "ANALYSIS201:K-0C54FB3B66:quotient",
+      "step_text_hash": "36e28756a28bd28f17e45d3e5b545f83333a0a222ec33da067df5af1ad830c6c",
+      "conditions": [
+        "有限闭区间；内点连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:e16718f0-ef9e-5875-8374-b36a4d1cd4a1",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 在 [a,b] 可积，且在给定 x 连续。对 x+h∈[a,b]、h≠0，由积分区间可加和反向约定，(F(x+h)−F(x))/h−f(x)=h⁻¹∫_x^{x+h}(f(t)−f(x))dt。由保序或积分三角不等式，绝对值至多为连接 x 与 x+h 的闭区间上 sup|f(t)−f(x)|。连续性使该上界趋零，因此 F′(x)=f(x)。h<0 时反向积分与负分母抵消，同一估计成立。"
+    },
+    {
+      "relation_id": "mg:d07e4d64-d45e-5047-897c-9e31f2cc9a76",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "strict_eligible": true,
+      "target_statement_hash": "646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "ANALYSIS201:K-DC647BF845",
+      "step_id": "ANALYSIS201:K-DC647BF845:integrable",
+      "step_text_hash": "c8f1dd757c1192311a4d20a657d0588e0e3f138d4806e2cdb010e61c6fbbefc9",
+      "conditions": [
+        "a<b有限；F在闭区间为C¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:d07e4d64-d45e-5047-897c-9e31f2cc9a76",
+      "verification_level": "written_use_checked",
+      "actual_use": "为免把积分存在性藏在结论里，令 g=G′，在闭区间 C¹ 情形按连续延拓读端点值。由欧氏 Heine–Borel，[a,b] 紧。g 连续因而有界且一致连续：对每一点取小球使球内函数值距中心值小于 ε/2，用半径减半的球取有限子覆盖，再取这些半径的正最小值。于是网格充分细时每小区间振幅小于 ε，Darboux 上下和差≤ε(b−a)，由积分判据知 g 可积。紧致性的已登记路线使用实数确界完备性。"
+    },
+    {
+      "relation_id": "mg:ca9da24b-54d5-5c3f-8a33-c6568e7aa18f",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "strict_eligible": true,
+      "target_statement_hash": "646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "ANALYSIS201:K-DC647BF845",
+      "step_id": "ANALYSIS201:K-DC647BF845:integrable",
+      "step_text_hash": "c8f1dd757c1192311a4d20a657d0588e0e3f138d4806e2cdb010e61c6fbbefc9",
+      "conditions": [
+        "a<b有限；F在闭区间为C¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:ca9da24b-54d5-5c3f-8a33-c6568e7aa18f",
+      "verification_level": "written_use_checked",
+      "actual_use": "为免把积分存在性藏在结论里，令 g=G′，在闭区间 C¹ 情形按连续延拓读端点值。由欧氏 Heine–Borel，[a,b] 紧。g 连续因而有界且一致连续：对每一点取小球使球内函数值距中心值小于 ε/2，用半径减半的球取有限子覆盖，再取这些半径的正最小值。于是网格充分细时每小区间振幅小于 ε，Darboux 上下和差≤ε(b−a)，由积分判据知 g 可积。紧致性的已登记路线使用实数确界完备性。"
+    },
+    {
+      "relation_id": "mg:ea1cc873-b5d7-5477-9e73-5b5ff54c4c59",
+      "source_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76",
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "strict_eligible": true,
+      "target_statement_hash": "646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "source_version_id": "mg:7dcaab53-4126-5236-9877-f2bd4e4ded76@c79fa7634851d9d546dc05771c41dd8b1378e25549f6add3e35df847e3b80cca",
+      "route_id": "ANALYSIS201:K-DC647BF845",
+      "step_id": "ANALYSIS201:K-DC647BF845:primitive",
+      "step_text_hash": "8472eaca37a820c653236603ee1d0bb558295ad3d0cf0faf9fb3bd9511739bfd",
+      "conditions": [
+        "a<b有限；F在闭区间为C¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:ea1cc873-b5d7-5477-9e73-5b5ff54c4c59",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 H(x)=∫_a^x g。变上限连续性给 H 在闭区间连续，差商定理给 H′=g 于开区间。若 G 在闭区间连续且在开区间满足 G′=g，G−H 在闭区间连续、开区间导数为零，对 a 与任意 x>a 应用 Lagrange 中值定理得 G(x)−H(x)=G(a)。故 ∫_a^b g=G(b)−G(a)。若 g 闭区间连续，H 在两端还有上一条的一侧导数。该推导不需额外假设 G 在端点有双侧导数。"
+    },
+    {
+      "relation_id": "mg:54553503-7374-5031-9f77-d1194bbb8c03",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "strict_eligible": true,
+      "target_statement_hash": "646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "ANALYSIS201:K-DC647BF845",
+      "step_id": "ANALYSIS201:K-DC647BF845:primitive",
+      "step_text_hash": "8472eaca37a820c653236603ee1d0bb558295ad3d0cf0faf9fb3bd9511739bfd",
+      "conditions": [
+        "a<b有限；F在闭区间为C¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:54553503-7374-5031-9f77-d1194bbb8c03",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 H(x)=∫_a^x g。变上限连续性给 H 在闭区间连续，差商定理给 H′=g 于开区间。若 G 在闭区间连续且在开区间满足 G′=g，G−H 在闭区间连续、开区间导数为零，对 a 与任意 x>a 应用 Lagrange 中值定理得 G(x)−H(x)=G(a)。故 ∫_a^b g=G(b)−G(a)。若 g 闭区间连续，H 在两端还有上一条的一侧导数。该推导不需额外假设 G 在端点有双侧导数。"
+    },
+    {
+      "relation_id": "mg:25d7fdf5-b0c9-5627-b6c3-0135b9ee03a4",
+      "source_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "target_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "strict_eligible": true,
+      "target_statement_hash": "646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "source_version_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b@48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "route_id": "ANALYSIS201:K-DC647BF845",
+      "step_id": "ANALYSIS201:K-DC647BF845:primitive",
+      "step_text_hash": "8472eaca37a820c653236603ee1d0bb558295ad3d0cf0faf9fb3bd9511739bfd",
+      "conditions": [
+        "a<b有限；F在闭区间为C¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:25d7fdf5-b0c9-5627-b6c3-0135b9ee03a4",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 H(x)=∫_a^x g。变上限连续性给 H 在闭区间连续，差商定理给 H′=g 于开区间。若 G 在闭区间连续且在开区间满足 G′=g，G−H 在闭区间连续、开区间导数为零，对 a 与任意 x>a 应用 Lagrange 中值定理得 G(x)−H(x)=G(a)。故 ∫_a^b g=G(b)−G(a)。若 g 闭区间连续，H 在两端还有上一条的一侧导数。该推导不需额外假设 G 在端点有双侧导数。"
+    },
+    {
+      "relation_id": "mg:8dc381b0-7abc-5823-b284-b9c7c5fa0557",
+      "source_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33",
+      "target_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "strict_eligible": true,
+      "target_statement_hash": "038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "source_version_id": "mg:e387ebee-2bdd-5c89-a3a8-17bc4e248c33@a60b3ae402e30e4bb4aca17ad34865f0bd9f6f4a080c8e067dc94766045e1f7f",
+      "route_id": "ANALYSIS201:K-5E30687070",
+      "step_id": "ANALYSIS201:K-5E30687070:simple",
+      "step_text_hash": "8ea9596cfadc031c0dba67501ecef2479445daa0376c9f458ec035b478b77b35",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:8dc381b0-7abc-5823-b284-b9c7c5fa0557",
+      "verification_level": "written_use_checked",
+      "actual_use": "任取有限值非负简单函数 s≤f 及 0<c<1。A_n={f_n≥c s} 递增，并覆盖 {s>0}：若 s(x)>0，f_n(x)→f(x)≥s(x)>c s(x)，最终进入。于是 f_n≥c s 1_{A_n}。将 s 写为有限个正值乘互不相交水平集的示性函数，对每个水平集与 A_n 的交应用测度从下连续，得 lim_n∫s1_{A_n}=∫s；某一项可为无穷大，有限个非负项取极限无抵消。故 I≥c∫s。"
+    },
+    {
+      "relation_id": "mg:36fe2cf6-ca2e-530a-ae96-886b8db7593f",
+      "source_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+      "target_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "strict_eligible": true,
+      "target_statement_hash": "038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "source_version_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2@3141ff7061ebf2091ce06da636e827a6e58b92dcdf3e889765d41a0a5db1855a",
+      "route_id": "ANALYSIS201:K-5E30687070",
+      "step_id": "ANALYSIS201:K-5E30687070:simple",
+      "step_text_hash": "8ea9596cfadc031c0dba67501ecef2479445daa0376c9f458ec035b478b77b35",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:36fe2cf6-ca2e-530a-ae96-886b8db7593f",
+      "verification_level": "written_use_checked",
+      "actual_use": "任取有限值非负简单函数 s≤f 及 0<c<1。A_n={f_n≥c s} 递增，并覆盖 {s>0}：若 s(x)>0，f_n(x)→f(x)≥s(x)>c s(x)，最终进入。于是 f_n≥c s 1_{A_n}。将 s 写为有限个正值乘互不相交水平集的示性函数，对每个水平集与 A_n 的交应用测度从下连续，得 lim_n∫s1_{A_n}=∫s；某一项可为无穷大，有限个非负项取极限无抵消。故 I≥c∫s。"
+    },
+    {
+      "relation_id": "mg:e9f3c78e-6aa9-537b-b073-57c5cb93eca6",
+      "source_id": "mg:1dc9a8aa-f22c-5ad2-b0ef-e3f88536d390",
+      "target_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "strict_eligible": true,
+      "target_statement_hash": "038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "source_version_id": "mg:1dc9a8aa-f22c-5ad2-b0ef-e3f88536d390@779b5b1b4f7f6aa35e66bf8e4299615a03e244b01574f5166a12e1bcf589eaee",
+      "route_id": "ANALYSIS201:K-5E30687070",
+      "step_id": "ANALYSIS201:K-5E30687070:supremum",
+      "step_text_hash": "eb5f7e5a316a37da1a3462f332bc04a848c82fd81727d7189e90fd95f5c73ccc",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:e9f3c78e-6aa9-537b-b073-57c5cb93eca6",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 ∫s=∞，任取一个 c>0 已有 I=∞。否则令 c↑1 得 I≥∫s。对所有 s 取上确界，按非负积分定义得 I≥∫f。与另一不等式合得结论，未要求 μ(X) 有限或 σ 有限。"
+    },
+    {
+      "relation_id": "mg:6b09bf00-6c23-5b09-91fa-78d5987176c6",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "strict_eligible": true,
+      "target_statement_hash": "70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "ANALYSIS201:K-B8DD37D89F",
+      "step_id": "ANALYSIS201:K-B8DD37D89F:tail",
+      "step_text_hash": "bc0437248f5ad0dfae964c6bab1cc7fecaca9336b8c245960a688018862d43e7",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:6b09bf00-6c23-5b09-91fa-78d5987176c6",
+      "verification_level": "written_use_checked",
+      "actual_use": "对非负可测 f_n 令 g_n=inf_{k≥n} f_k。可数下确界可测；因尾部缩小，g_n↑liminf f_n。单调收敛给 ∫liminf f_n=lim_n∫g_n。每个 k≥n 有 ∫g_n≤∫f_k，取尾部下确界得 ∫g_n≤inf_{k≥n}∫f_k；取 n 极限即所求。所有量均在扩展非负实数内，无 ∞−∞。"
+    },
+    {
+      "relation_id": "mg:6c269146-6c22-54a1-b2db-0cfca2e02a4c",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "strict_eligible": true,
+      "target_statement_hash": "3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "ANALYSIS201:K-DF39A3B5FF",
+      "step_id": "ANALYSIS201:K-DF39A3B5FF:control",
+      "step_text_hash": "170a39045bd9a4aa65b9b280e30ce14d2330b4041ad8c9bcf13aaed78e43b338",
+      "conditions": [
+        "同一测度空间；存在共同非负可积控制函数g；可测f及f_n。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:6c269146-6c22-54a1-b2db-0cfca2e02a4c",
+      "verification_level": "written_use_checked",
+      "actual_use": "在一个共同可测零集外，所有 |f_n|≤g，g 有限，且 f_n→f；可将函数在该零集上同时改为零。取极限得 |f|≤g，因此 f 可积。设 h_n=|f_n−f|，则 0≤h_n≤2g 且 h_n→0。对非负 2g−h_n 用 Fatou：∫2g≤liminf_n(∫2g−∫h_n)=∫2g−limsup_n∫h_n。∫2g 有限，故 limsup∫h_n≤0，即 L¹ 收敛。最后 |∫f_n−∫f|≤∫h_n→0。实值和复值均适用，复值积分用实、虚部定义。"
+    },
+    {
+      "relation_id": "mg:7a94e46f-18a3-57d4-bd21-0322d03b14c1",
+      "source_id": "mg:ae9c136c-4617-5b6b-bdab-4e45e0163e64",
+      "target_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be",
+      "strict_eligible": true,
+      "target_statement_hash": "75f4eef996d9839efe7484120736cb8d40ec2206d3d4d9c56d1b5a8eb8ac9ad8",
+      "source_version_id": "mg:ae9c136c-4617-5b6b-bdab-4e45e0163e64@8d1e61464ceb41483687b2fa11b522aee6e700737c9076132a65dc51d859c1fe",
+      "route_id": "ANALYSIS201:K-9714A29E6D",
+      "step_id": "ANALYSIS201:K-9714A29E6D:limit",
+      "step_text_hash": "6e8b0cfd0ae9f04d775ae86db0726c7e1bc336d334cc6dafdc95d80de3291b6e",
+      "conditions": [
+        "度量完备；最后非第一纲结论要求空间非空。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:baire"
+      ],
+      "review_id": "ANALYSIS201:mg:7a94e46f-18a3-57d4-bd21-0322d03b14c1",
+      "verification_level": "written_use_checked",
+      "actual_use": "这些闭球非空、嵌套，直径≤2r_n→0。完备度量闭集套定理给共同点；其证明在此可见：m≥n 时 x_m 属于第 n 球，中心列因而柯西，完备性给极限，闭性将极限留在每一球。该点属于 O 及所有 U_n，所以交稠密。若非空空间是可数个无处稠密集的并，对各闭包补集用结论得到矛盾。"
+    },
+    {
+      "relation_id": "mg:0f3629b1-03dc-5c65-baec-b97011eb2e36",
+      "source_id": "mg:b564a5ea-f167-5ce9-926c-b806c3760b26",
+      "target_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+      "strict_eligible": true,
+      "target_statement_hash": "c6b135e7588f49842d4ad212e61cf460232efc5ab10863e9da6be389009c1327",
+      "source_version_id": "mg:b564a5ea-f167-5ce9-926c-b806c3760b26@e77648a2051e7549b73d0b68cdd0faddcacc61a790f4b687f4c6d9f1732018dc",
+      "route_id": "ANALYSIS201:FA-CONVEXPROJ",
+      "step_id": "ANALYSIS201:FA-CONVEXPROJ:minimize",
+      "step_text_hash": "ac3f3c4a76742d7574a094b22bba35c257b7956d1f2d29520304f95acd58a86b",
+      "conditions": [
+        "H实/复Hilbert；C非空、闭、凸"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:0f3629b1-03dc-5c65-baec-b97011eb2e36",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 d=inf_{c∈C}‖x−c‖。因 C 非空，0≤d<∞，取 ‖x−c_n‖→d 的极小化序列。由内积展开得平行四边形恒等式，且中点 (c_n+c_m)/2∈C，故 ‖c_n−c_m‖²=2‖x−c_n‖²+2‖x−c_m‖²−4‖x−(c_n+c_m)/2‖²≤2‖x−c_n‖²+2‖x−c_m‖²−4d²→0。Hilbert 空间在内积范数下完备，故 c_n→p；C 闭给 p∈C，范数连续给 ‖x−p‖=d。两个极小点代入同一不等式，距离为零。"
+    },
+    {
+      "relation_id": "mg:8aa8eede-0280-5a41-aabf-3917dc1ece60",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "strict_eligible": true,
+      "target_statement_hash": "2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "ANALYSIS201:FA-RIESZ",
+      "step_id": "ANALYSIS201:FA-RIESZ:kernel",
+      "step_text_hash": "09a830486502ec13156142b782b234f4a96ee7d7ae509d7a7ea1358d73bc126a",
+      "conditions": [
+        "H实/复Hilbert；f连续线性；非仅任意内积空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:8aa8eede-0280-5a41-aabf-3917dc1ece60",
+      "verification_level": "written_use_checked",
+      "actual_use": "约定第一变量线性、第二变量共轭线性。若 f=0 取 y=0。否则 N=ker f 因连续性是闭线性子空间。选 z 使 f(z)≠0，取 u=z−P_N z。正交投影给 u⊥N；f(u)=f(z)≠0，故 u≠0。对任意 x，x−(f(x)/f(u))u∈N，取与 u 的内积得 ⟨x,u⟩=(f(x)/f(u))‖u‖²。"
+    },
+    {
+      "relation_id": "mg:6930f17e-0dab-571f-8cc0-ede390946cf9",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "strict_eligible": true,
+      "target_statement_hash": "2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "ANALYSIS201:FA-RIESZ",
+      "step_id": "ANALYSIS201:FA-RIESZ:normalize",
+      "step_text_hash": "a7c25c6630780dd3932622c683b05b107819e863acac5bc0f743967326a6c366",
+      "conditions": [
+        "H实/复Hilbert；f连续线性；非仅任意内积空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:6930f17e-0dab-571f-8cc0-ede390946cf9",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 y=overline(f(u))u/‖u‖²，则第二槽的共轭把系数变回 f(u)/‖u‖²，故 f(x)=⟨x,y⟩；实情形共轭无效。若 y,y′ 都表示 f，代入 x=y−y′ 得 ‖y−y′‖²=0。由 Cauchy–Schwarz，‖f‖≤‖y‖；若 y≠0，令 x=y/‖y‖ 给等号，零泛函亦然。由第二槽共轭线性，复情形 y↦f_y 是共轭线性等距对应。"
+    },
+    {
+      "relation_id": "mg:391cc9df-60f2-5ad2-afcc-26b74f385888",
+      "source_id": "mg:f420b3fd-cb3f-514f-b56e-6cff4cd0829c",
+      "target_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0",
+      "strict_eligible": true,
+      "target_statement_hash": "2d69740dd8daaf075c9677ccc3673fe806415f741b021e3501200f7bbf3463e6",
+      "source_version_id": "mg:f420b3fd-cb3f-514f-b56e-6cff4cd0829c@76b79b29b378bc344088c5a2a1c9ec4df8342793edd0e3a2a0ae946d2e988622",
+      "route_id": "ANALYSIS201:FA-COMPACTEXPAND",
+      "step_id": "ANALYSIS201:FA-COMPACTEXPAND:quadratic",
+      "step_text_hash": "f1ed19114964b063fa0f80d7cf9ce2ea9486cea64e0d6a6dbd22dbc5ebe0d239",
+      "conditions": [
+        "实或复Hilbert；只限紧自伴；H不要求可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:391cc9df-60f2-5ad2-afcc-26b74f385888",
+      "verification_level": "written_use_checked",
+      "actual_use": "自伴性使 q(x)=⟨Tx,x⟩ 为实。若 H≠0，置 m=sup_{‖x‖=1}|q(x)|≤‖T‖。对单位 x,y，复情形以单位相位旋转 y（实情形可换号），使 ⟨Tx,y⟩ 实且非负。自伴给 4Re⟨Tx,y⟩=q(x+y)−q(x−y)。用 |q(v)|≤m‖v‖² 及平行四边形恒等式得 |⟨Tx,y⟩|≤m；取 y=Tx/‖Tx‖（Tx≠0）即 ‖T‖≤m。"
+    },
+    {
+      "relation_id": "mg:3d625531-f06c-52b8-b828-3bb0fce15624",
+      "source_id": "mg:c1596d23-a70e-5c58-aed1-f9c089e99dcf",
+      "target_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0",
+      "strict_eligible": true,
+      "target_statement_hash": "2d69740dd8daaf075c9677ccc3673fe806415f741b021e3501200f7bbf3463e6",
+      "source_version_id": "mg:c1596d23-a70e-5c58-aed1-f9c089e99dcf@cfbd4a761ae28656cc06da1f888026739cf2236a34a56d92d5e4a70af6da1239",
+      "route_id": "ANALYSIS201:FA-COMPACTEXPAND",
+      "step_id": "ANALYSIS201:FA-COMPACTEXPAND:attainment",
+      "step_text_hash": "a692a0ebc7902495c1fafd006eaed73bb29b3f5d96d771fc25277d68fc91dad7",
+      "conditions": [
+        "实或复Hilbert；只限紧自伴；H不要求可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:3d625531-f06c-52b8-b828-3bb0fce15624",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 T≠0，m>0，取单位 x_n 使 |q(x_n)|→m，并取固定符号 ε∈{−1,1} 的子列使 εq(x_n)→m。置 λ=εm。由 ‖Tx_n‖≤m 得 ‖(T−λI)x_n‖²≤2m(m−εq(x_n))→0。紧性给 Tx_n 的收敛子列，故 λx_n=Tx_n−(T−λI)x_n 同时收敛。其极限除以 λ 得单位 x，由 T 连续知 Tx=λx。这里不假定单位球紧、H 可分或弱紧性定理。"
+    },
+    {
+      "relation_id": "mg:5e4678fe-f114-5ef5-8806-368fa1b72a54",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0",
+      "strict_eligible": true,
+      "target_statement_hash": "2d69740dd8daaf075c9677ccc3673fe806415f741b021e3501200f7bbf3463e6",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "ANALYSIS201:FA-COMPACTEXPAND",
+      "step_id": "ANALYSIS201:FA-COMPACTEXPAND:spectrum",
+      "step_text_hash": "9c6000fbc2eac216ab10caf6cca754b230d41423b2eb40f995cffd7bafa97f22",
+      "conditions": [
+        "实或复Hilbert；只限紧自伴；H不要求可分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:5e4678fe-f114-5ef5-8806-368fa1b72a54",
+      "verification_level": "written_use_checked",
+      "actual_use": "对复 H，任取非零 ζ 不在所列 λ_j 中。由 λ_j→0（或表有限）得 ζ 离 {0}∪{λ_j} 的距离 δ>0。正交分解 H=M⊕ker T，其中 M 上的正交展开来自有限投影的 Bessel 界及稠密性，或闭子空间投影。在 M 的各 e_j 坐标上乘 (λ_j−ζ)⁻¹，在 ker T 上乘 −ζ⁻¹；正交性给算子范数≤δ⁻¹，逐分量检验它是 T−ζI 的双边逆。故每个非零谱点都是所列实特征值；特征值本身因非单射确为谱点。实 Hilbert 上展开照常；若讨论复谱，用复化，紧性由实、虚部先后抽子列保持。一般有界自伴算子可有非离散谱：L²[0,1] 上的乘 t 算子无特征值，因为单点零测。对任何 ζ∈[0,1]，取 |t−ζ|≤1/n 集合的归一化示性函数，单位向量的残差≤1/n，故无有界逆。对 ζ∉[0,1]，乘 (t−ζ)⁻¹ 给有界逆。这个算子也不紧：取 [1/2,1] 内两两不交正测区间的归一化示性函数，其像仍正交且范数≥1/2。"
+    },
+    {
+      "relation_id": "mg:55f87167-a891-503a-a687-2150631208f1",
+      "source_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+      "target_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "strict_eligible": true,
+      "target_statement_hash": "51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "source_version_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639@c6b135e7588f49842d4ad212e61cf460232efc5ab10863e9da6be389009c1327",
+      "route_id": "ANALYSIS201:K-29C5F1642F",
+      "step_id": "ANALYSIS201:K-29C5F1642F:subspace",
+      "step_text_hash": "d8ddbe1c0c4786ea06caab755dce3c254d258bc0b3e80dd0873f3142b5656dca",
+      "conditions": [
+        "实复内积空间，内积范数完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:55f87167-a891-503a-a687-2150631208f1",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 M 为闭线性子空间。将闭凸集定理应用于 M，得唯一最近点 p。用 c=p±v 及复情形 p±iv 得 x−p∈M⊥。反向由勾股恒等式 ‖x−m‖²=‖x−p‖²+‖p−m‖² 知正交分解的 M 分量就是最近点。交 M∩M⊥={0}，故分解唯一，逐向量相加及标量乘说明 x↦p 线性，且 ‖p‖≤‖x‖。"
+    },
+    {
+      "relation_id": "mg:80df58f5-c19e-5e7e-9375-65ca3c9b621f",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:a4dc170f-d4b0-569b-98eb-f0d589f0c18b",
+      "strict_eligible": true,
+      "target_statement_hash": "640beaa590ef3ae0a82f56a52f683600778bf011ec3195467dcbf702f2ea6a5f",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "ANALYSIS201:K-A4DC170FD4",
+      "step_id": "ANALYSIS201:K-A4DC170FD4:local-primitive",
+      "step_text_hash": "87007ddde03a8233cf40d7a84f056893b474e788847a382b7a8aab41ed359a57",
+      "conditions": [
+        "f在区间连续；点间有限线段可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:80df58f5-c19e-5e7e-9375-65ca3c9b621f",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意区间 I 和基点 a∈I，连续 f 在每个有限闭子区间可积。每个内点 x 可取包含 a、x 及 x 邻域的有限闭子区间，应用局部差商证明得 F′(x)=f(x)。若 I 含端点，则相应读为单侧结论。"
+    },
+    {
+      "relation_id": "mg:a661bfc6-cfc1-5ad4-8369-0f918a8eccf5",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "ANALYSIS201:ODE-INTEGRAL",
+      "step_id": "ANALYSIS201:ODE-INTEGRAL:forward",
+      "step_text_hash": "2e41e6626dfe0a94467b8cc41a5f4dde670ec2bd143c2b1573852fbe5289960e",
+      "conditions": [
+        "解图在D内；同一区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:a661bfc6-cfc1-5ad4-8369-0f918a8eccf5",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 x 是 C¹ 初值解，在 t₀ 与 t 之间对每个分量用 Newton–Leibniz，得 x(t)−x(t₀)=∫_{t₀}^t x′(s)ds=∫_{t₀}^t f(s,x(s))ds；t<t₀ 用反向积分。"
+    },
+    {
+      "relation_id": "mg:6b5ca10b-0e17-5586-8aee-257e48319a07",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:b9505569-74b4-5a7d-b370-ceecd38e2694",
+      "strict_eligible": true,
+      "target_statement_hash": "cd0c5a67a15f6fe39c488c088293fa102870a97d344bae746f6c17f115fc4c07",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "ANALYSIS201:ODE-INTEGRAL",
+      "step_id": "ANALYSIS201:ODE-INTEGRAL:backward",
+      "step_text_hash": "c4f5c440325bfb8a0c5ba86f19654bf118f59cacd7d964c70e824589e933e346",
+      "conditions": [
+        "解图在D内；同一区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:6b5ca10b-0e17-5586-8aee-257e48319a07",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 x 连续且满足积分方程，解图在定义域内且 f 连续，故 s↦f(s,x(s)) 连续。逐分量应用变上限积分求导得内点 x′(t)=f(t,x(t))；t=t₀ 给初值，闭区间端点按单侧读。"
+    },
+    {
+      "relation_id": "mg:40f184cb-327a-54e7-b025-7ff5df637d8e",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:bd052aa7-30da-577f-93ab-73a5d38e7b35",
+      "strict_eligible": true,
+      "target_statement_hash": "fcc31bfa36ec0fa672e8dfa2977214b530c3949679d901164b986712ce86c386",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "ANALYSIS201:K-BD052AA730",
+      "step_id": "ANALYSIS201:K-BD052AA730:line-integrals",
+      "step_text_hash": "d226c32676d7f35a33300f87abe3f7791c0424c38a4660dda6eeae8587ee39f5",
+      "conditions": [
+        "a为开域内点；f为C²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:ftc"
+      ],
+      "review_id": "ANALYSIS201:mg:40f184cb-327a-54e7-b025-7ff5df637d8e",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 g(t)=f(a+th)，0≤t≤1。g∈C²；两次 Newton–Leibniz 给 g(1)−g(0)−g′(0)=∫_0^1∫_0^t g″(s)ds dt。用 g″(s)=D²f(a+sh)[h,h]，连续性给与 D²f(a)[h,h] 的差一致 o(‖h‖²)，常数项积分系数为 1/2。"
+    },
+    {
+      "relation_id": "mg:ebe8486b-df96-56bb-b586-526ee438e7eb",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:e154f1ac-60e0-522a-be0b-1932f2e66e9e",
+      "strict_eligible": true,
+      "target_statement_hash": "93d3677b90dceafca34716b30610fd2e3755fb32623b283531ef4ad6ac46ba28",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "ANALYSIS201:K-E154F1AC60",
+      "step_id": "ANALYSIS201:K-E154F1AC60:partial",
+      "step_text_hash": "df2eeb4b5971309c8fd4eef7dff7a910f4d6c07a4a185ea1c069bde66e8991e6",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:ebe8486b-df96-56bb-b586-526ee438e7eb",
+      "verification_level": "written_use_checked",
+      "actual_use": "对非负级数，其可测部分和递增，单调收敛和有限线性给逐项积分，允许 +∞。对绝对积分可和的有符号或复值级数，先对 Σ|f_j| 用此结论。"
+    },
+    {
+      "relation_id": "mg:c52e7484-7c96-5a12-819c-e7bf6ccda094",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:e154f1ac-60e0-522a-be0b-1932f2e66e9e",
+      "strict_eligible": true,
+      "target_statement_hash": "93d3677b90dceafca34716b30610fd2e3755fb32623b283531ef4ad6ac46ba28",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "ANALYSIS201:K-E154F1AC60",
+      "step_id": "ANALYSIS201:K-E154F1AC60:absolute",
+      "step_text_hash": "e0ec678ab3300f2673d1ce50fabf4cb191f8f890a973578f35361ebb241af825",
+      "conditions": [
+        "非负积分允许+∞；有符号可积要求绝对积分有限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:c52e7484-7c96-5a12-819c-e7bf6ccda094",
+      "verification_level": "written_use_checked",
+      "actual_use": "因 ∫Σ|f_j|<∞，这个可测和在几乎处处有限。部分和逐点几乎处处收敛，绝对值被可积的 Σ|f_j| 控制，故用控制收敛交换极限与积分。"
+    },
+    {
+      "relation_id": "mg:cc4dae11-da23-5710-bbed-738f56260eb7",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "strict_eligible": true,
+      "target_statement_hash": "8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "ANALYSIS201:K-A2B07F4675",
+      "step_id": "ANALYSIS201:K-A2B07F4675:fatou-majorant",
+      "step_text_hash": "e0f7a6b73b70b65c990e924444842e545d6428dc44a6b3adb9197cb3fa10bede",
+      "conditions": [
+        "函数先按几乎处处相等取商；p≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:cc4dae11-da23-5710-bbed-738f56260eb7",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 1≤p<∞ 的子列证明，设相邻差 d_j 满足 Σ‖d_j‖_p<∞。h_N=Σ_{j≤N}|d_j|，Minkowski 给 ‖h_N‖_p≤Σ‖d_j‖_p。对 h_N^p 用 Fatou 得 ∫(Σ|d_j|)^p 有限，故差级数 a.e. 绝对可和；对各尾和重复得 L^p 尾误差趋零。p=∞ 的一致 a.e. 路线不使用这个步骤。"
+    },
+    {
+      "relation_id": "mg:2de01ca5-4e2b-56ca-bf8c-83a1185a5fe7",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "strict_eligible": true,
+      "target_statement_hash": "3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "ANALYSIS201:PL-VITALI",
+      "step_id": "ANALYSIS201:PL-VITALI:integrable-limit",
+      "step_text_hash": "428e85e42654d2b9f92d332935db5976660c4b0693edd0a125bc2f854de4ac9d",
+      "conditions": [
+        "实可积序列；共同空间；UI不是单纯L¹有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:2de01ca5-4e2b-56ca-bf8c-83a1185a5fe7",
+      "verification_level": "written_use_checked",
+      "actual_use": "从依概率收敛抽 a.e. 收敛子列 X_{n_j}。一致可积给 sup_n E|X_n| 有限，因此 Fatou 给 E|X|≤liminf_j E|X_{n_j}|<∞。这里只给极限可积，L¹ 收敛还需统一尾控制。"
+    },
+    {
+      "relation_id": "mg:48232555-9330-5110-a65a-a1deb9ddc820",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+      "strict_eligible": true,
+      "target_statement_hash": "9208ffbf8e60822f372fdb75f3ecd6ecdb45eb2b3f89ff52787e2592cef9fd38",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "ANALYSIS201:HA-L1BOUND",
+      "step_id": "ANALYSIS201:HA-L1BOUND:frequency-shift",
+      "step_text_hash": "e33c908fa4b134dce4625db74ecb9ab49614acf6a9918a05d61d92c2d2fff092",
+      "conditions": [
+        "复L¹；所有ξ点的连续代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:48232555-9330-5110-a65a-a1deb9ddc820",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意 h_n→0，|f(t)|·|e^{−ih_nt}−1|→0 并由 2|f| 控制。DCT 使其积分趋零，且此积分控制所有频率 ξ 处的差，故一致连续。"
+    },
+    {
+      "relation_id": "mg:f859fa99-4cc9-5e33-9c08-28fe6d3be4c1",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:652ee630-b994-59a8-9878-e1af25254139",
+      "strict_eligible": true,
+      "target_statement_hash": "0411f3400abdc40b23ff30e696b35ef9d36d5d73f244e63910406c461b1c170a",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "ANALYSIS201:PL-CFPROPS",
+      "step_id": "ANALYSIS201:PL-CFPROPS:frequency-shift",
+      "step_text_hash": "ecd9ebd02d5fa47261b3ff878296e625c84cbb82a80cbd35aad29c7fd2a52a32",
+      "conditions": [
+        "任意Borel概率；有限多个指标"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:f859fa99-4cc9-5e33-9c08-28fe6d3be4c1",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意 h_n→0，|e^{ih_n X}−1| 在共同概率空间逐点趋零且不超过可积常数 2。DCT 给其期望趋零；|φ(t+h_n)−φ(t)|≤E|e^{ih_n X}−1| 与 t 无关。正定性另由有限二次型展开。"
+    },
+    {
+      "relation_id": "mg:cd1c2fae-7130-521b-9bf3-bfc402837d27",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:dceaf508-e153-5875-a2e4-dfe40a750ffd",
+      "strict_eligible": true,
+      "target_statement_hash": "a828f19fb4eb95981fbbd29bd1579807bc3c11d3a40f30b9ff198e0b26f36eda",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "ANALYSIS201:PL-CFMOM",
+      "step_id": "ANALYSIS201:PL-CFMOM:difference-quotient",
+      "step_text_hash": "943ce9d8dceda9281abb53eb6caed352189efc44e2d72f30455ea5b6d024ec2f",
+      "conditions": [
+        "实X；所列绝对矩条件"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:cd1c2fae-7130-521b-9bf3-bfc402837d27",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐阶差商中 |(e^{ihX}−1)/h|≤|X|；再乘 |X|^{j−1}，由有限 k 阶绝对矩得 j≤k 时的可积控制。DCT 给交换差商极限和期望；导数连续也可同样验证。中心情形将二阶指数余项除 t²，由 C X² 控制，逐点趋零，DCT 给 o(t²)。"
+    },
+    {
+      "relation_id": "mg:e810903d-2212-531b-90cc-12a94d85db05",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:7478437d-33ef-589c-af14-beeafd84ff91",
+      "strict_eligible": true,
+      "target_statement_hash": "764784528d598a14e8b0c19e6c5bfef680e38e43f2db1acd1d75c65d63f57a49",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "ANALYSIS201:PL-SLLN",
+      "step_id": "ANALYSIS201:PL-SLLN:expectations",
+      "step_text_hash": "4da48dea7ccf05f6edb2aa3457d8e46693fab8d5d95d0541cdec336d3c6c9229",
+      "conditions": [
+        "相互独立同分布；有限绝对一阶矩"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:measure"
+      ],
+      "review_id": "ANALYSIS201:mg:e810903d-2212-531b-90cc-12a94d85db05",
+      "verification_level": "written_use_checked",
+      "actual_use": "在共同概率空间对 Y_n=X_n1_{|X_n|≤n} 的期望，先用同分布把它写为 E[X_1 1_{|X_1|≤n}]。后一个序列 a.e. 趋 X_1 且由 |X_1|∈L¹ 控制，DCT 给 EY_n→EX_1，再作 Cesàro 平均。不能对变动的 X_n 直接假定逐点收敛。"
+    },
+    {
+      "relation_id": "mg:3df770cc-5ef7-5607-b2bc-5c37d0b6bcf3",
+      "source_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be",
+      "target_id": "mg:d22393a9-2775-5384-9a65-31cf296b2fea",
+      "strict_eligible": true,
+      "target_statement_hash": "5e55f94c19d27b6544a99437d4b9a183780f36b2ca42ad42090f1393daf5943b",
+      "source_version_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be@75f4eef996d9839efe7484120736cb8d40ec2206d3d4d9c56d1b5a8eb8ac9ad8",
+      "route_id": "ANALYSIS201:FA-UBP",
+      "step_id": "ANALYSIS201:FA-UBP:closed-cover",
+      "step_text_hash": "ff2b0d4e6de029ba149eabd4e43720b659e06cd1670db575d660183812798f75",
+      "conditions": [
+        "可为任意指标族；X完备不可删"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:baire"
+      ],
+      "review_id": "ANALYSIS201:mg:3df770cc-5ef7-5607-b2bc-5c37d0b6bcf3",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 E_n=⋂_{T∈𝒜}{x:‖Tx‖≤n}。各 T 连续使 E_n 闭；逐点有界保证覆盖 X。若每个 E_n 内部空，它们为无处稠密闭集，与 Banach 空间 Baire 性矛盾，故某 E_n 含开球。这里只绑定从闭覆盖得到内点的步骤。"
+    },
+    {
+      "relation_id": "mg:f61fa30e-9352-5150-a12f-8fee9619f8b9",
+      "source_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be",
+      "target_id": "mg:40052e36-b32d-5880-a6c1-5072fba9c684",
+      "strict_eligible": true,
+      "target_statement_hash": "c084c7532dce102e55b5dcadc94ff19da779433b74a57ea376efa315b9dac5e8",
+      "source_version_id": "mg:9714a29e-6d12-5c61-8530-2812be09f2be@75f4eef996d9839efe7484120736cb8d40ec2206d3d4d9c56d1b5a8eb8ac9ad8",
+      "route_id": "ANALYSIS201:FA-OPEN",
+      "step_id": "ANALYSIS201:FA-OPEN:closed-images",
+      "step_text_hash": "dcce57783f698dc94ba6f8f0cb97c707e38e91252119dd1dcef0fd45e3dab1cb",
+      "conditions": [
+        "X,Y同一实/复标量域；两者均完备"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:baire"
+      ],
+      "review_id": "ANALYSIS201:mg:f61fa30e-9352-5150-a12f-8fee9619f8b9",
+      "verification_level": "written_use_checked",
+      "actual_use": "对开单位球 B_X，满射给 Y=⋃_{n≥1}overline(T(n B_X))。这些集合闭；Y 完备，Baire 给某一闭包有内点。对该球内的两点作差并用 T 线性，得到原点附近的球包含于 overline(T(2n B_X))，再缩放。去掉闭包的几何迭代沿原路线，未在本次升级。"
+    },
+    {
+      "relation_id": "mg:f1a05234-0756-5517-ae2d-efe3861fc6e0",
+      "source_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "target_id": "mg:7abc577e-0488-5b84-9070-e126ceb04ec7",
+      "strict_eligible": true,
+      "target_statement_hash": "79193924591d7b5335830f0075212693c93f5f18ffc552c6283ac5f86390ee5b",
+      "source_version_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20@2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "route_id": "ANALYSIS201:FA-ADJOINT",
+      "step_id": "ANALYSIS201:FA-ADJOINT:functional",
+      "step_text_hash": "877030c67ed65536808dd5c04ee837f81eff2ede109f4a433a33730a5cb9530b",
+      "conditions": [
+        "H,K同一实/复域Hilbert；第一变量线性"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:f1a05234-0756-5517-ae2d-efe3861fc6e0",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 y∈K，则 x↦⟨Tx,y⟩ 是第一变量线性的有界泛函，范数≤‖T‖‖y‖。Hilbert Riesz 给唯一表示向量 z∈H，故定义 T*y=z。泛函关于 y 共轭线性，而表示向量对应也共轭线性，两个共轭使 T* 线性。"
+    },
+    {
+      "relation_id": "mg:6ced1fe6-4c2a-5aa8-832e-14d601c2c901",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:13089381-2ed1-51ba-84ee-41f8ad9b0d02",
+      "strict_eligible": true,
+      "target_statement_hash": "c5200d2dac8e86be9150dc239604228b64b15174a7f7efd9408954770bac5b55",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "ANALYSIS201:FA-ORTHCLOSURE",
+      "step_id": "ANALYSIS201:FA-ORTHCLOSURE:project-closure",
+      "step_text_hash": "d54b78ca4918eadf6f604d4fb06911f2eb86180b157e0baa61ebd81e90699f70",
+      "conditions": [
+        "不要求M闭；H须Hilbert"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:6ced1fe6-4c2a-5aa8-832e-14d601c2c901",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 x∈(M⊥)⊥ 按闭子空间 overline(M) 的正交投影写为 x=p+u，u∈M⊥（内积连续）。因 x⊥u 且 p⊥u，得 ‖u‖²=0，故 x∈overline(M)。反向由内积连续成立。"
+    },
+    {
+      "relation_id": "mg:183119df-eae1-522b-91bd-5c9f600532c2",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict_eligible": true,
+      "target_statement_hash": "aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "ANALYSIS201:PR-PROJECTION",
+      "step_id": "ANALYSIS201:PR-PROJECTION:least-squares",
+      "step_text_hash": "679c4b5d1f349282b4b814c75a0c6d0c30ac90df6d98035cf50b540c453ca6b2",
+      "conditions": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "analysis201:hilbert"
+      ],
+      "review_id": "ANALYSIS201:mg:183119df-eae1-522b-91bd-5c9f600532c2",
+      "verification_level": "written_use_checked",
+      "actual_use": "已有路线先由 L² 收敛的 a.e. 子列证明 L²(𝒢) 在 L²(ℱ) 中闭。应用闭子空间投影得唯一 Z，且 X−Z⊥L²(𝒢)；把 1_A（A∈𝒢）代入，得 ∫_A(X−Z)=0，由条件期望刻画识别。最小化 E|X−Z|² 与投影的勾股公式同一。一般 L¹ 不用本投影。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

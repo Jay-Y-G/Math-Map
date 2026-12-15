@@ -1,0 +1,2641 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "dbd6c8c1eb1edd44a246df1fb72068d992f2c8dc04bdea941db47ca858fd368d",
+  "routes": {
+    "GB:gb-surface": {
+      "target_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "content_hash": "1f80be2877737001990072fb3322d5fb284b8645d9afb4b41c5e1dba9e661823",
+      "steps": {
+        "GB:gb-surface:frame": {
+          "text": "[frame] 先归一化 ∂₁ 得 e₁，再从 ∂₂ 减去 g(∂₂,e₁)e₁ 并归一化得 e₂。正定性使分母光滑且严格正，所得标架与坐标基同向。J e₁=e₂、J e₂=−e₁；任意正向正交基按 SO(2) 旋转，故 J 与标架选择无关。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-surface:identify": {
+          "text": "[identify] 二维切空间的唯一二维平面就是自身。RG-SECTION 已证明换基不改变 K，故该标架式与旧定义相同；面积形式在此基的值为 1，从正坐标的 Gram 行列式得到原体积形式的二维式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 123
+        }
+      }
+    },
+    "GB:gb-area": {
+      "target_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "content_hash": "f78e92ee73c25db6c27f1e7812bcc0aeb3b82f559aecb3febe784ddd69316b1f",
+      "steps": {
+        "GB:gb-area:jacobian": {
+          "text": "[jacobian] 令 x=x(y)，A=Dx/Dy。度量矩阵变为 AᵀgA，平方根行列式乘 |det A|；正向图 det A>0，与二形式基的变换一致。换元公式使系数积分一致。K 已由切平面定义保持。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-form": {
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "content_hash": "a5e9199058d875e4199accd59c3e7043c4a7521db3064afd8f54d086ef74f154",
+      "steps": {
+        "GB:gb-form:form": {
+          "text": "[form] 联络第一槽 C∞-线性使 ω 对 X 按函数线性，标架中系数光滑。对 g(eᵢ,eᵢ)=1 求导得 ∇eᵢ 垂直 eᵢ；对 g(e₁,e₂)=0 求导得到交叉系数互为负号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-gauge": {
+      "target_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "content_hash": "5dbf2b0322e9e4b91871ce27515b339881bd8e2f05ca7e2456f906a339d0e946",
+      "steps": {
+        "GB:gb-gauge:rotate": {
+          "text": "[rotate] 对 e′₁ 用 Leibniz 法则展开，e₁ 分量为 −sinψ(Xψ+ω(X))，e₂ 分量为 cosψ(Xψ+ω(X))，因而等于 (ω+dψ)(X)e′₂。任一点附近，单位复数转角避开一条射线后可用局部 arg；不同实提升差常数 2πn，微分一致。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-curvatureform": {
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "content_hash": "4492ca28bbd90f5423ab25fa499d3cac3299f334417150abc48cca4d44ccd49a",
+      "steps": {
+        "GB:gb-curvatureform:exterior": {
+          "text": "[exterior] 一形式的坐标外微分展开后可写为 dω(X,Y)=Xω(Y)−Yω(X)−ω([X,Y])。把 X,Y 分量的导数展开，正好由括号项消去；所余是坐标定义 dω。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-curvatureform:compute": {
+          "text": "[compute] ∇_X∇_Y e₁=X(ω(Y))e₂−ω(Y)ω(X)e₁；交换 X,Y 后 e₁ 项抵消，再减 ∇_[X,Y]e₁ 得所列式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 92
+        },
+        "GB:gb-curvatureform:sign": {
+          "text": "[sign] 取 X=e₁,Y=e₂，dω(e₁,e₂)=g(R(e₁,e₂)e₁,e₂)=−g(R(e₁,e₂)e₂,e₁)=−K，使用曲率后一对反对称。dA(e₁,e₂)=1，二维二形式由此值确定；过渡形式的外微分一致。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 169
+        }
+      }
+    },
+    "GB:gb-cartan": {
+      "target_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "content_hash": "9e41937036c4a787619234bad310b1ecf9a13e5626d1f22e8a92ce4618b35360",
+      "steps": {
+        "GB:gb-cartan:torsion": {
+          "text": "[torsion] ηⁱ(Y)=g(eᵢ,Y)，对 X 求导并减去 Y 方向的对应项及 ηⁱ([X,Y])。无挠使 ∇_X Y−∇_Y X−[X,Y] 消去，留下 g(∇_X eᵢ,Y)−g(∇_Y eᵢ,X)，分别给两条楔公式；第三条采用前一曲率恒等式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-kg": {
+      "target_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "content_hash": "480ea8a134339280531c454500840db42772406545f084a49c8bb840f6e32abd",
+      "steps": {
+        "GB:gb-kg:unit": {
+          "text": "[unit] 速度光滑且正，使 s(t)=∫‖γ̇‖dt 严格增加，局部逆给弧长参数。由度量相容，g(D_sT,T)=0，故二维切空间内 D_sT=k_g JT。单位速测地线满足 D_sT=0，从而 k_g=0；反之也成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-angle": {
+      "target_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "content_hash": "c146146c3528862475ed1e139284a4d8389db25d5d035d0e9c4fd0ecef9d1a01",
+      "steps": {
+        "GB:gb-angle:differentiate": {
+          "text": "[differentiate] 沿曲线对 T 求协变导数。两系数导数与联络项合并为 (θ′+ω(T))(−sinθ e₁+cosθ e₂)=(θ′+ω(T))JT，再内积 JT 得公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-angle:angle": {
+          "text": "[angle] 沿区间可依次选不跨分支割线的 arg 并在相邻区间调整 2π 整数；故可连续光滑提升。换标架时 θ′_new=d(θ−ψ)/ds，ω_new(T)=ω(T)+dψ(T)，二者相加不变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 95
+        }
+      }
+    },
+    "GB:gb-boundary": {
+      "target_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "content_hash": "f62893a521fc78a04b16511356cb46a8206752c22794ef45964123f39512c213",
+      "steps": {
+        "GB:gb-boundary:corners": {
+          "text": "[corners] 在正向正交平面内，令入射切向量的反向射线与出射射线围成区域内部角 α，沿有向边界从入射 T 到出射 T 的主转角为 π−α。α=π 为光滑插入点，不新增贡献。转角按区域内部选定，排除尖点及 0、2π 退化角。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-boundary:reverse": {
+          "text": "[reverse] 只反转曲线时 T↦−T，D_sT 的几何向量不变，JT 反号，故 k_g 反号，入出切线调换使转角反号。若同时把曲面定向反转，J↦−J、诱导 T↦−T，则 J_new T_new=JT，k_g 保持；内角 α 不变，τ 亦保持。K 与 dA 积分的双反号见 GB-AREA。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 116
+        }
+      }
+    },
+    "GB:gb-stokes-triangle": {
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "content_hash": "888b86e2526fe38ec71986548b9a37756e8a5ec8d591774b7e4f50faa4055b3c",
+      "steps": {
+        "GB:gb-stokes-triangle:ftc": {
+          "text": "[ftc] dβ=(∂uQ−∂vP)du∧dv。先对 u 积分 Q 项得 ∫₀¹[Q(1−v,v)−Q(0,v)]dv；对 v 积分负 P 项得 ∫₀¹[P(u,0)−P(u,1−u)]du。三条边为底边 (u,0)、斜边 (1−v,v)、左边 (0,v) 反向，边积分逐项恰是这四项。连续系数在三角形上的累次积分可由内接矩形划分、矩形 Fubini 和边界小矩形总面积趋零得到，误差由系数的一致界控制。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-stokes-triangle:pullback": {
+          "text": "[pullback] 对光滑 F 和局部一形式 β=βᵢ dxⁱ，F*β=βᵢ(F)∂aFⁱduᵃ。外微分的二阶 F 项因对称性消去，余项按链式法则等于 F*(dβ)。曲面积分及曲线积分的换元定义将参考式送到曲面三角形，角点未被删除。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 204
+        }
+      }
+    },
+    "GB:gb-stokes-proof": {
+      "target_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "content_hash": "03be261ecabbd562cbc88bb81b658c3d555e632e97bbfcb13d1c76a497d1233c",
+      "steps": {
+        "GB:gb-stokes-proof:local": {
+          "text": "[local] 在全平面局部图，β=Pdx+Qdy 紧支撑，两个偏导全线积分均为零。在半平面 x≥0，∫dβ=∫(∂xQ−∂yP)dxdy=−∫Q(0,y)dy；边界外向 −∂x，要取切向 −∂y 才与 dx∧dy 同向，所以边界积分同为 −∫Qdy。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-stokes-proof:partition": {
+          "text": "[partition] 取从属于正向内点图与边界半平面图的局部有限光滑分片单位 ρᵢ；紧支撑上仅有限项。Σd(ρᵢβ)=dβ，因为 Σρᵢ=1、Σdρᵢ=0。每一项图内应用上一步，对边界也有 Σρᵢ=1，求和完成。分片单位的存在作为既有光滑流形标准前提保留；本批不把其技术构造升级。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 128
+        }
+      }
+    },
+    "GB:gb-turn": {
+      "target_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "content_hash": "41b1547a578f88b655cea860897954f482a1368ba95b51f087fac8aceb7f018b",
+      "steps": {
+        "GB:gb-turn:homotopy": {
+          "text": "[homotopy] 把 dF 的两个坐标列写在标架中得光滑 A(z)∈GL⁺(2)。沿边界将 A(z) 变为 A((1−t)z+t z₀)，z₀ 取参考区域内点；满秩一直保持。对切向量归一化，并以角点对应的主外角连接方向，得到方向圆周到 S¹ 的连续同伦。参考三角形角点始终凸，正定向可逆线性变换保持此性质，外角保持在 (0,π)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-turn:degree": {
+          "text": "[degree] 实角沿参数区间的提升终差为 2πn，同伦中该终差连续而 n 为整数，故不变。t=1 后是固定正行列式线性像；参考圆盘的切线转一周，参考三角形的三个外角因内角和 π 总和 2π。任意 GL⁺(2) 可由两列的 Gram–Schmidt 写为正旋转乘正对角上三角，正对角连续变 1、非对角变 0、旋转角变 0，故同伦到恒等。由此总转角为 2π。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 169
+        }
+      }
+    },
+    "GB:gb-local": {
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "content_hash": "c75fbcf1799166e80d99e6d8385b14304a9da64180a58abf63517771c7c15d95",
+      "steps": {
+        "GB:gb-local:integrate": {
+          "text": "[integrate] 在每条光滑弧对角度—联络式积分，得到 ∫kg ds=ΣΔθ+∫∂Dω。总转角引理使 ΣΔθ=2π−Στ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-local:stokes": {
+          "text": "[stokes] 三角形情形直接用允许角点的 Stokes 引理，∫∂Dω=∫Ddω=−∫DKdA。圆盘光滑边界用二维光滑 Stokes 的证明记录。代回即得等式。换局部标架时两个角度与联络变化抵消，故各片可以使用不同标架。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 66
+        }
+      }
+    },
+    "GB:gb-sum": {
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "content_hash": "acd97760b15894e420a3bdf6e35ac3e5fab93d95a05f939c104de86df7e951e6",
+      "steps": {
+        "GB:gb-sum:edges": {
+          "text": "[edges] 取每片由 M 诱导的定向，公共内边在两片中的 T 互为负向。曲面 J 相同，沿反向曲线 k_g 变号而 ds 为正，所以两个内边积分抵消。K dA 在所有面上可加，因为有限条边面积为零；剩余边界恰为 ∂M 的正方向。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-sum:count": {
+          "text": "[count] 面公式相加为 I+Σ片外角=2πF，I=∫MKdA+∫∂Mkgds。加回目标边界外角和 πV_b−Σα_q，得 I+Στ=−πF+2πVᵢ+πV_b。由 3F=2Eᵢ+E_b、E_b=V_b，右端等于 2π(Vᵢ+V_b−Eᵢ−E_b+F)。有限光滑三角剖分给同一空间有限 CW 结构，既有 Euler–Poincaré 公式把其 V−E+F 识别为奇异同调自由秩的交错和，拓扑性依据来自该旧定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 252
+        }
+      }
+    },
+    "GB:gb-global": {
+      "target_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "content_hash": "56d314edba849d86af4a08ed18a69714e2a48f76ba0effb826cbb77ded2642d6",
+      "steps": {
+        "GB:gb-global:choose": {
+          "text": "[choose] 采用已列明来源和证明边界的适容剖分存在性定理；每片缩进正向图后由 Gram–Schmidt 取覆盖其闭像的标架，参数三角形的局部定理适用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-global:sum": {
+          "text": "[sum] 对该剖分应用已逐项证明的内边抵消和顶点计数定理。得到公式的 χ 为既有 Euler 拓扑不变量。剖分存在性的技术构造仍是外部引用，不由公式循环推出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 80
+        }
+      }
+    },
+    "GB:gb-closed": {
+      "target_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "content_hash": "19cc775f21f0ef93ec050c5b84427ffdd181a8f1c087ef64e49bd17b2daddbce",
+      "steps": {
+        "GB:gb-closed:empty": {
+          "text": "[empty] 把紧曲面 Gauss–Bonnet 的空边界积分及空角点和设为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-genus": {
+      "target_id": "mg:782fa1d3-00d7-59f1-a0c9-811c3f0a8b22",
+      "content_hash": "a2c0734542c1d89b464297b3fab419aa1d3fd5a587cab5cc24f1af45014f7f4a",
+      "steps": {
+        "GB:gb-genus:cells": {
+          "text": "[cells] g≥1 的标准 4g 边形按字 a₁b₁a₁⁻¹b₁⁻¹…a_gb_ga_g⁻¹b_g⁻¹ 配对。每组四边的端点等价关系把四端点相连，所有顶点最终为一个；有 2g 条一胞腔和一个二胞腔，所以 χ=1−2g+1。g=0 取 S² 一个零胞腔和一个二胞腔。CELL-EULER 保证同胚曲面采用相同 χ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-genus:curvature": {
+          "text": "[curvature] 对标准模型上的任意光滑正定度量，用闭曲面总曲率公式代入 χ=2−2g。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 160
+        }
+      }
+    },
+    "GB:gb-disk": {
+      "target_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "content_hash": "1e36c9da9c69eae96d8d7ed913a36b05378c5dffe739415ce3de491c5babea2e",
+      "steps": {
+        "GB:gb-disk:circle": {
+          "text": "[circle] γ(t)=a(cos t,sin t)，T=(−sin t,cos t)，JT=(−cos t,−sin t)。欧氏联络是普通导数，D_sT=JT/a，故 kg=1/a；ds=a dt，积分 2π，面积曲率由欧氏平直为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-disk:topology": {
+          "text": "[topology] 闭圆盘有一个零胞腔、一个边界一胞腔及一个二胞腔，χ=1−1+1=1。与全局公式独立相符。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "GB:gb-sphere": {
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "content_hash": "c4776fcb55ab506ad9bfb47cf32d69c8c283444501eca6ae44817bb0f5b3fae2",
+      "steps": {
+        "GB:gb-sphere:integral": {
+          "text": "[integral] RG-SPHERE 给 K=a⁻² 及度量 a²(dθ²+sin²θ dφ²)。面积系数 a²sinθ，对 θ∈(0,π), φ∈(0,2π) 积分为 4πa²，曲率积分 4π；两极零面积。CELL-EULER 给 χ(S²)=2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-sphere:frame": {
+          "text": "[frame] 将 e₁=a⁻¹∂θ、e₂=(a sinθ)⁻¹∂φ 代入已知 Christoffel 系数，ω(∂θ)=0、ω(∂φ)=cosθ。外微分为 −sinθ dθ∧dφ，符合负 KdA。这个标架只覆盖去极点域。若球面有全局正交标架，则其全局 ω 经无边界二维 Stokes 积分为 0，但该 dω 的积分应为 −4π，矛盾；这用显式球面积分，不调用 Gauss–Bonnet。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 129
+        }
+      }
+    },
+    "GB:gb-hemisphere": {
+      "target_id": "mg:e9a64607-884f-57f2-a8fa-0485a32de564",
+      "content_hash": "cff5d0c23a2225d0dcf7d253747cd316d75bdb0def135fd1f274cccc460248bd",
+      "steps": {
+        "GB:gb-hemisphere:cap": {
+          "text": "[cap] 面积积分把球坐标 θ 范围取 0 到 π/2，得 2πa²。正边界在赤道 φ 增加；RG-GREAT-CIRCLE 给该弧长大圆的协变加速度为零，所以 kg=0。半球与闭圆盘同胚，有限 CW Euler 值为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-torus": {
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "content_hash": "61d97cae7531e3c3e4db9108f9330e034f8095c75f2231bb0db64d9b2fb9e58f",
+      "steps": {
+        "GB:gb-torus:metric": {
+          "text": "[metric] 嵌入 F=((b+r cosu)cosv,(b+r cosu)sinv,r sinu)，两偏导正交且长度 r、b+r cosu。以 e₁=r⁻¹∂u、e₂=(b+r cosu)⁻¹∂v 取正标架。用 Levi–Civita 系数公式得 ω=(∂u(b+r cosu)/r)dv=−sin u dv，故 dω=−cosu du∧dv。由 dω=−KdA 得 K。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-torus:total": {
+          "text": "[total] KdA=cosu du dv，两个周期积分给零。u=0 处 K=1/[r(b+r)]>0，u=π 处 K=−1/[r(b−r)]<0。CELL-EULER 已有 χ(T²)=0；闭曲面公式在任意环面度量下也给总积分零，但本模型计算独立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 191
+        }
+      }
+    },
+    "GB:gb-triangle": {
+      "target_id": "mg:519ed7ce-3112-501a-95f8-2a45df799cb4",
+      "content_hash": "b141ae55b44fd5a929995e178156a58e4edfef6daec46b94583ab9499ba75efa",
+      "steps": {
+        "GB:gb-triangle:excess": {
+          "text": "[excess] 每条单位速测地边 kg=0。将 χ=1、K=a⁻² 和三个外角 π−α_i 代入带边界全局公式，解出面积。对位于局部参数圆盘的三角形，也可直接由 GB-LOCAL 独立推出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "GB:gb-limits": {
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "content_hash": "79afafdd154a62edaac4dd9445ab3019039307f95cbc6f1e587926ed1967f5ae",
+      "steps": {
+        "GB:gb-limits:noncompact": {
+          "text": "[noncompact] 整平面收缩到一点，H₀=Z、其余同调为零，因此 χ=1；平直度量 K=0 给曲率积分 0。缺少紧性使目标等式失效。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "GB:gb-limits:equator": {
+          "text": "[equator] 赤道空间加速度长度为 1/a，方向法向于球面；其切向协变投影为零。圆环内边按诱导方向为顺时针，由反向规则其曲率积分为 −2π，外边为 +2π；圆环收缩到圆周故 χ=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "GB:definition:gb-form": {
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "content_hash": "474a3d1e1dc6efed3319cb0e5b0c3c79b46b4fba1d50303c321e192ff415f4a4",
+      "steps": {
+        "GB:definition:gb-form:dg-forms": {
+          "text": "给定局部正向正交标准标架，定义 ω(X)=g(∇_X e₁,e₂)。它是光滑一形式，满足 ∇_X e₁=ω(X)e₂，∇_X e₂=−ω(X)e₁。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "GB:definition:gb-form:dg-metric": {
+          "text": "给定局部正向正交标准标架，定义 ω(X)=g(∇_X e₁,e₂)。它是光滑一形式，满足 ∇_X e₁=ω(X)e₂，∇_X e₂=−ω(X)e₁。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:abf2a78b-179e-5fc0-b4e0-04c38e8f4339",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "strict_eligible": true,
+      "target_statement_hash": "e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-surface",
+      "step_id": "GB:gb-surface:frame",
+      "step_text_hash": "1d08304765f5594aca642a2fa6fe3237887ebd69b19ec089a004e64854d0de6e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-METRIC→GB-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "先归一化 ∂₁ 得 e₁，再从 ∂₂ 减去 g(∂₂,e₁)e₁ 并归一化得 e₂。正定性使分母光滑且严格正，所得标架与坐标基同向。J e₁=e₂、J e₂=−e₁；任意正向正交基按 SO(2) 旋转，故 J 与标架选择无关。"
+    },
+    {
+      "relation_id": "mg:f6d0b9ef-7174-50d3-89c7-163261b9f5f0",
+      "source_id": "mg:3d6fb513-12be-5160-bb20-4daebd4e4c7c",
+      "target_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "strict_eligible": true,
+      "target_statement_hash": "e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "source_version_id": "mg:3d6fb513-12be-5160-bb20-4daebd4e4c7c@362a1d0157a14666d1e44583d0bff54a09e592f55bbb2aef9e7ced031720c508",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-surface",
+      "step_id": "GB:gb-surface:frame",
+      "step_text_hash": "1d08304765f5594aca642a2fa6fe3237887ebd69b19ec089a004e64854d0de6e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-ORIENTATION→GB-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "先归一化 ∂₁ 得 e₁，再从 ∂₂ 减去 g(∂₂,e₁)e₁ 并归一化得 e₂。正定性使分母光滑且严格正，所得标架与坐标基同向。J e₁=e₂、J e₂=−e₁；任意正向正交基按 SO(2) 旋转，故 J 与标架选择无关。"
+    },
+    {
+      "relation_id": "mg:190bbbca-f2f0-568b-90ba-52430d74e58f",
+      "source_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936",
+      "target_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "strict_eligible": true,
+      "target_statement_hash": "e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "source_version_id": "mg:a93f5992-3206-53b5-9308-d436c72ef936@5c9a4450848d9c36524574ac592190b321bf16cf9d18ae19a9d6b47ea05e2c8d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-surface",
+      "step_id": "GB:gb-surface:identify",
+      "step_text_hash": "d204debbe65337eccdcd4c114c58979b3218eda3aa6b3ec4926ec3090a03edae",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-SECTION→GB-SURFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "二维切空间的唯一二维平面就是自身。RG-SECTION 已证明换基不改变 K，故该标架式与旧定义相同；面积形式在此基的值为 1，从正坐标的 Gram 行列式得到原体积形式的二维式。"
+    },
+    {
+      "relation_id": "mg:252f3056-2a12-570c-ade9-a502ac50ec9a",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "strict_eligible": true,
+      "target_statement_hash": "c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-area",
+      "step_id": "GB:gb-area:jacobian",
+      "step_text_hash": "5e1638caeba2e652117492b981316e1b5c25a5051dcc39d14251f92624d116ae",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "积分区域紧致；边界可为有限分段光滑。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-AREA",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 x=x(y)，A=Dx/Dy。度量矩阵变为 AᵀgA，平方根行列式乘 |det A|；正向图 det A>0，与二形式基的变换一致。换元公式使系数积分一致。K 已由切平面定义保持。"
+    },
+    {
+      "relation_id": "mg:14b17625-7f2b-53a3-bc48-178a53b9e4c7",
+      "source_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753",
+      "target_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "strict_eligible": true,
+      "target_statement_hash": "c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "source_version_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753@0fef921eb6eb652cddcae5549cecfe1879bf8573d30418f0857c09b3bb755aa3",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-area",
+      "step_id": "GB:gb-area:jacobian",
+      "step_text_hash": "5e1638caeba2e652117492b981316e1b5c25a5051dcc39d14251f92624d116ae",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "积分区域紧致；边界可为有限分段光滑。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-INTEGRATION→GB-AREA",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 x=x(y)，A=Dx/Dy。度量矩阵变为 AᵀgA，平方根行列式乘 |det A|；正向图 det A>0，与二形式基的变换一致。换元公式使系数积分一致。K 已由切平面定义保持。"
+    },
+    {
+      "relation_id": "mg:fe3e16b3-e219-5cad-9e05-65d9e4427be0",
+      "source_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:417c09bc-579f-5766-a936-64202d9f6d5d@92b8abc0034f850b84b03f0a86d86a8acbc66f26751dc854a885b575a9f3f274",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-form",
+      "step_id": "GB:gb-form:form",
+      "step_text_hash": "a5e9199058d875e4199accd59c3e7043c4a7521db3064afd8f54d086ef74f154",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-CONNECTION→GB-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "联络第一槽 C∞-线性使 ω 对 X 按函数线性，标架中系数光滑。对 g(eᵢ,eᵢ)=1 求导得 ∇eᵢ 垂直 eᵢ；对 g(e₁,e₂)=0 求导得到交叉系数互为负号。"
+    },
+    {
+      "relation_id": "mg:9fd13195-c311-5850-affa-09d9f2f162ab",
+      "source_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:241c026e-ef29-5894-a0b5-886f3f3ac507@1c6443d79c341532d220347d2510bacf6739869d428394a02de755c9056cbc7e",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-form",
+      "step_id": "GB:gb-form:form",
+      "step_text_hash": "a5e9199058d875e4199accd59c3e7043c4a7521db3064afd8f54d086ef74f154",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-LEVI→GB-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "联络第一槽 C∞-线性使 ω 对 X 按函数线性，标架中系数光滑。对 g(eᵢ,eᵢ)=1 求导得 ∇eᵢ 垂直 eᵢ；对 g(e₁,e₂)=0 求导得到交叉系数互为负号。"
+    },
+    {
+      "relation_id": "mg:16a48a3a-4ba0-5dd4-9385-071a7d899397",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-form",
+      "step_id": "GB:gb-form:form",
+      "step_text_hash": "a5e9199058d875e4199accd59c3e7043c4a7521db3064afd8f54d086ef74f154",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-COMPAT→GB-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "联络第一槽 C∞-线性使 ω 对 X 按函数线性，标架中系数光滑。对 g(eᵢ,eᵢ)=1 求导得 ∇eᵢ 垂直 eᵢ；对 g(e₁,e₂)=0 求导得到交叉系数互为负号。"
+    },
+    {
+      "relation_id": "mg:f902844c-6b0b-5fcf-af0d-723813a1007c",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-form",
+      "step_id": "GB:gb-form:form",
+      "step_text_hash": "a5e9199058d875e4199accd59c3e7043c4a7521db3064afd8f54d086ef74f154",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-FORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "联络第一槽 C∞-线性使 ω 对 X 按函数线性，标架中系数光滑。对 g(eᵢ,eᵢ)=1 求导得 ∇eᵢ 垂直 eᵢ；对 g(e₁,e₂)=0 求导得到交叉系数互为负号。"
+    },
+    {
+      "relation_id": "mg:62f1d4dc-81fc-5ce8-a9ab-688ed660497b",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "strict_eligible": true,
+      "target_statement_hash": "22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-gauge",
+      "step_id": "GB:gb-gauge:rotate",
+      "step_text_hash": "2266816d4bfb45c44023f021c573baaa613a76383e101ad020a48972691e0c12",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "ψ 是过渡角在该局部交集上的光滑实值提升。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-GAUGE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 e′₁ 用 Leibniz 法则展开，e₁ 分量为 −sinψ(Xψ+ω(X))，e₂ 分量为 cosψ(Xψ+ω(X))，因而等于 (ω+dψ)(X)e′₂。任一点附近，单位复数转角避开一条射线后可用局部 arg；不同实提升差常数 2πn，微分一致。"
+    },
+    {
+      "relation_id": "mg:07994d1e-dfa2-5ed0-8c22-1909d3220e94",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "strict_eligible": true,
+      "target_statement_hash": "22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-gauge",
+      "step_id": "GB:gb-gauge:rotate",
+      "step_text_hash": "2266816d4bfb45c44023f021c573baaa613a76383e101ad020a48972691e0c12",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "ψ 是过渡角在该局部交集上的光滑实值提升。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-D→GB-GAUGE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 e′₁ 用 Leibniz 法则展开，e₁ 分量为 −sinψ(Xψ+ω(X))，e₂ 分量为 cosψ(Xψ+ω(X))，因而等于 (ω+dψ)(X)e′₂。任一点附近，单位复数转角避开一条射线后可用局部 arg；不同实提升差常数 2πn，微分一致。"
+    },
+    {
+      "relation_id": "mg:a9fab9f8-b959-560f-8f99-482d54faf3c7",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:exterior",
+      "step_text_hash": "ac9368fad3fbab79e1a558fd1f8bb65b2a51025a106dbba62a9f82932c98d04f",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-D→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "一形式的坐标外微分展开后可写为 dω(X,Y)=Xω(Y)−Yω(X)−ω([X,Y])。把 X,Y 分量的导数展开，正好由括号项消去；所余是坐标定义 dω。"
+    },
+    {
+      "relation_id": "mg:31087552-c75e-5f72-8307-c42870838ca1",
+      "source_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:925f0a4a-34aa-59c3-993c-33f68ac9ce8a@b9e888731d5b03df00c2305cf243bd91529dfd812a19f73e9cb5da081ba380f4",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:exterior",
+      "step_text_hash": "ac9368fad3fbab79e1a558fd1f8bb65b2a51025a106dbba62a9f82932c98d04f",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-BRACKET→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "一形式的坐标外微分展开后可写为 dω(X,Y)=Xω(Y)−Yω(X)−ω([X,Y])。把 X,Y 分量的导数展开，正好由括号项消去；所余是坐标定义 dω。"
+    },
+    {
+      "relation_id": "mg:ac31d435-44ff-58cb-8b28-a911937184b9",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:compute",
+      "step_text_hash": "c796203dc99ba096541689089e38f7635b28d33b0df482dd402da031f92332ad",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "∇_X∇_Y e₁=X(ω(Y))e₂−ω(Y)ω(X)e₁；交换 X,Y 后 e₁ 项抵消，再减 ∇_[X,Y]e₁ 得所列式。"
+    },
+    {
+      "relation_id": "mg:a775e76b-9ec4-5b21-8b8f-b24dc91db86c",
+      "source_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:4f1816b1-504c-59d3-895c-6d42d0c9fac9@c6de13a3c14d4dc7f7e848ceecf09e0b0acd47bf964e2c3a3e4cb720f6ea1818",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:compute",
+      "step_text_hash": "c796203dc99ba096541689089e38f7635b28d33b0df482dd402da031f92332ad",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-CURVATURE→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "∇_X∇_Y e₁=X(ω(Y))e₂−ω(Y)ω(X)e₁；交换 X,Y 后 e₁ 项抵消，再减 ∇_[X,Y]e₁ 得所列式。"
+    },
+    {
+      "relation_id": "mg:6735837f-7d35-5d62-b874-cb7355bdace7",
+      "source_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:dd26c71c-af78-5965-8d63-892e36c8ad3d@3d897b6b5ace77daa874f4179c71579494f0ba2ac0a74a497ae2084312d8bdbe",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:sign",
+      "step_text_hash": "d76f57aa12a8816294755571ca810b18ef489330db0ef5208d4bef96148a29c9",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-SYMMETRY→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 X=e₁,Y=e₂，dω(e₁,e₂)=g(R(e₁,e₂)e₁,e₂)=−g(R(e₁,e₂)e₂,e₁)=−K，使用曲率后一对反对称。dA(e₁,e₂)=1，二维二形式由此值确定；过渡形式的外微分一致。"
+    },
+    {
+      "relation_id": "mg:f49a4b11-5e14-514b-874f-90d932910d48",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:sign",
+      "step_text_hash": "d76f57aa12a8816294755571ca810b18ef489330db0ef5208d4bef96148a29c9",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 X=e₁,Y=e₂，dω(e₁,e₂)=g(R(e₁,e₂)e₁,e₂)=−g(R(e₁,e₂)e₂,e₁)=−K，使用曲率后一对反对称。dA(e₁,e₂)=1，二维二形式由此值确定；过渡形式的外微分一致。"
+    },
+    {
+      "relation_id": "mg:d4e7dd99-d16c-5e5a-a1f5-373ec16304f3",
+      "source_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "target_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "strict_eligible": true,
+      "target_statement_hash": "59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "source_version_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3@22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-curvatureform",
+      "step_id": "GB:gb-curvatureform:sign",
+      "step_text_hash": "d76f57aa12a8816294755571ca810b18ef489330db0ef5208d4bef96148a29c9",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-GAUGE→GB-CURVATUREFORM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 X=e₁,Y=e₂，dω(e₁,e₂)=g(R(e₁,e₂)e₁,e₂)=−g(R(e₁,e₂)e₂,e₁)=−K，使用曲率后一对反对称。dA(e₁,e₂)=1，二维二形式由此值确定；过渡形式的外微分一致。"
+    },
+    {
+      "relation_id": "mg:c1be29e2-b64e-5dc7-b8d7-72f11a5c109d",
+      "source_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c",
+      "target_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "strict_eligible": true,
+      "target_statement_hash": "864ebc35da7fa89a130b355a54d105f2f8aeb06cb6ca1f0c8d730a18da614243",
+      "source_version_id": "mg:e0c37117-7847-5d3f-a30c-d56f08fd9e0c@936492dbb3b9faaa1d57361a9cd3ba0aafe02ee4b9045faac1418ee150b541ee",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-cartan",
+      "step_id": "GB:gb-cartan:torsion",
+      "step_text_hash": "9e41937036c4a787619234bad310b1ecf9a13e5626d1f22e8a92ce4618b35360",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "Levi–Civita 无挠。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-TORSION→GB-CARTAN",
+      "verification_level": "written_use_checked",
+      "actual_use": "ηⁱ(Y)=g(eᵢ,Y)，对 X 求导并减去 Y 方向的对应项及 ηⁱ([X,Y])。无挠使 ∇_X Y−∇_Y X−[X,Y] 消去，留下 g(∇_X eᵢ,Y)−g(∇_Y eᵢ,X)，分别给两条楔公式；第三条采用前一曲率恒等式。"
+    },
+    {
+      "relation_id": "mg:2c4cae69-34a3-5d99-bbb3-eac12c3d3288",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "strict_eligible": true,
+      "target_statement_hash": "864ebc35da7fa89a130b355a54d105f2f8aeb06cb6ca1f0c8d730a18da614243",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-cartan",
+      "step_id": "GB:gb-cartan:torsion",
+      "step_text_hash": "9e41937036c4a787619234bad310b1ecf9a13e5626d1f22e8a92ce4618b35360",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "Levi–Civita 无挠。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-COMPAT→GB-CARTAN",
+      "verification_level": "written_use_checked",
+      "actual_use": "ηⁱ(Y)=g(eᵢ,Y)，对 X 求导并减去 Y 方向的对应项及 ηⁱ([X,Y])。无挠使 ∇_X Y−∇_Y X−[X,Y] 消去，留下 g(∇_X eᵢ,Y)−g(∇_Y eᵢ,X)，分别给两条楔公式；第三条采用前一曲率恒等式。"
+    },
+    {
+      "relation_id": "mg:4986acf9-96e8-5616-981c-68455a1a98fc",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "strict_eligible": true,
+      "target_statement_hash": "864ebc35da7fa89a130b355a54d105f2f8aeb06cb6ca1f0c8d730a18da614243",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-cartan",
+      "step_id": "GB:gb-cartan:torsion",
+      "step_text_hash": "9e41937036c4a787619234bad310b1ecf9a13e5626d1f22e8a92ce4618b35360",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "Levi–Civita 无挠。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-CARTAN",
+      "verification_level": "written_use_checked",
+      "actual_use": "ηⁱ(Y)=g(eᵢ,Y)，对 X 求导并减去 Y 方向的对应项及 ηⁱ([X,Y])。无挠使 ∇_X Y−∇_Y X−[X,Y] 消去，留下 g(∇_X eᵢ,Y)−g(∇_Y eᵢ,X)，分别给两条楔公式；第三条采用前一曲率恒等式。"
+    },
+    {
+      "relation_id": "mg:1b95a243-99df-5a8c-b2e2-2c9671e825c5",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "strict_eligible": true,
+      "target_statement_hash": "864ebc35da7fa89a130b355a54d105f2f8aeb06cb6ca1f0c8d730a18da614243",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-cartan",
+      "step_id": "GB:gb-cartan:torsion",
+      "step_text_hash": "9e41937036c4a787619234bad310b1ecf9a13e5626d1f22e8a92ce4618b35360",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "Levi–Civita 无挠。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-CURVATUREFORM→GB-CARTAN",
+      "verification_level": "written_use_checked",
+      "actual_use": "ηⁱ(Y)=g(eᵢ,Y)，对 X 求导并减去 Y 方向的对应项及 ηⁱ([X,Y])。无挠使 ∇_X Y−∇_Y X−[X,Y] 消去，留下 g(∇_X eᵢ,Y)−g(∇_Y eᵢ,X)，分别给两条楔公式；第三条采用前一曲率恒等式。"
+    },
+    {
+      "relation_id": "mg:a69aebf7-8672-5cef-bb70-6bc4753d10a3",
+      "source_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4",
+      "target_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "strict_eligible": true,
+      "target_statement_hash": "1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "source_version_id": "mg:bd1266ea-a9e4-5059-b87a-8863d96573c4@7768bc629af20afc6d9756903fd5d31b45e20022b1793910f1018a67bff69760",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-kg",
+      "step_id": "GB:gb-kg:unit",
+      "step_text_hash": "480ea8a134339280531c454500840db42772406545f084a49c8bb840f6e32abd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "曲线至少 C² 且速度非零；参数 t 沿曲线正方向增加。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-RG-ALONG→GB-KG",
+      "verification_level": "written_use_checked",
+      "actual_use": "速度光滑且正，使 s(t)=∫‖γ̇‖dt 严格增加，局部逆给弧长参数。由度量相容，g(D_sT,T)=0，故二维切空间内 D_sT=k_g JT。单位速测地线满足 D_sT=0，从而 k_g=0；反之也成立。"
+    },
+    {
+      "relation_id": "mg:f277426f-c146-519e-bbad-5091ed0191bb",
+      "source_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707",
+      "target_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "strict_eligible": true,
+      "target_statement_hash": "1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "source_version_id": "mg:baf679ae-6588-5bc9-9bb3-01a2594e8707@23cbdec61cf05cd3c34726da73997d64760157b8fa21502890dbc85d288e8f9e",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-kg",
+      "step_id": "GB:gb-kg:unit",
+      "step_text_hash": "480ea8a134339280531c454500840db42772406545f084a49c8bb840f6e32abd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "曲线至少 C² 且速度非零；参数 t 沿曲线正方向增加。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-RG-COMPAT→GB-KG",
+      "verification_level": "written_use_checked",
+      "actual_use": "速度光滑且正，使 s(t)=∫‖γ̇‖dt 严格增加，局部逆给弧长参数。由度量相容，g(D_sT,T)=0，故二维切空间内 D_sT=k_g JT。单位速测地线满足 D_sT=0，从而 k_g=0；反之也成立。"
+    },
+    {
+      "relation_id": "mg:ea0b23ad-a567-5da4-865c-2e4cae6a5612",
+      "source_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5",
+      "target_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "strict_eligible": true,
+      "target_statement_hash": "1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "source_version_id": "mg:089c0184-61d9-52ba-8562-4c48c48651f5@76092f5d9cc5e50faed73ddcb7f62dbd5754bbcd38d56bdf52d3ffdda76e6ebc",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-kg",
+      "step_id": "GB:gb-kg:unit",
+      "step_text_hash": "480ea8a134339280531c454500840db42772406545f084a49c8bb840f6e32abd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "曲线至少 C² 且速度非零；参数 t 沿曲线正方向增加。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-RG-GEODESIC→GB-KG",
+      "verification_level": "written_use_checked",
+      "actual_use": "速度光滑且正，使 s(t)=∫‖γ̇‖dt 严格增加，局部逆给弧长参数。由度量相容，g(D_sT,T)=0，故二维切空间内 D_sT=k_g JT。单位速测地线满足 D_sT=0，从而 k_g=0；反之也成立。"
+    },
+    {
+      "relation_id": "mg:25db37e7-e4f3-51dd-b731-7b146ba2d42f",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "strict_eligible": true,
+      "target_statement_hash": "1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-kg",
+      "step_id": "GB:gb-kg:unit",
+      "step_text_hash": "480ea8a134339280531c454500840db42772406545f084a49c8bb840f6e32abd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "曲线至少 C² 且速度非零；参数 t 沿曲线正方向增加。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-KG",
+      "verification_level": "written_use_checked",
+      "actual_use": "速度光滑且正，使 s(t)=∫‖γ̇‖dt 严格增加，局部逆给弧长参数。由度量相容，g(D_sT,T)=0，故二维切空间内 D_sT=k_g JT。单位速测地线满足 D_sT=0，从而 k_g=0；反之也成立。"
+    },
+    {
+      "relation_id": "mg:57e7c5bd-4630-5e9e-a06f-60e3596b46e9",
+      "source_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "target_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "strict_eligible": true,
+      "target_statement_hash": "4f3c331d37d67a752181d4d78a0a06c393b8232e88dc2fe75adae986c1b9578f",
+      "source_version_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472@1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-angle",
+      "step_id": "GB:gb-angle:differentiate",
+      "step_text_hash": "2b40eca4a7f66a359b65faa686095b7da28708ff303c1c3d4237663a4773b132",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "θ 为沿参数区间的实角提升，ω 使用 GB-FORM 的号数。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-KG→GB-ANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿曲线对 T 求协变导数。两系数导数与联络项合并为 (θ′+ω(T))(−sinθ e₁+cosθ e₂)=(θ′+ω(T))JT，再内积 JT 得公式。"
+    },
+    {
+      "relation_id": "mg:58eb6eab-981a-5049-8fab-7c5232ab1550",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "strict_eligible": true,
+      "target_statement_hash": "4f3c331d37d67a752181d4d78a0a06c393b8232e88dc2fe75adae986c1b9578f",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-angle",
+      "step_id": "GB:gb-angle:differentiate",
+      "step_text_hash": "2b40eca4a7f66a359b65faa686095b7da28708ff303c1c3d4237663a4773b132",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "θ 为沿参数区间的实角提升，ω 使用 GB-FORM 的号数。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-ANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿曲线对 T 求协变导数。两系数导数与联络项合并为 (θ′+ω(T))(−sinθ e₁+cosθ e₂)=(θ′+ω(T))JT，再内积 JT 得公式。"
+    },
+    {
+      "relation_id": "mg:fc985a80-b998-53e0-9976-dffa78400ad9",
+      "source_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "target_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "strict_eligible": true,
+      "target_statement_hash": "4f3c331d37d67a752181d4d78a0a06c393b8232e88dc2fe75adae986c1b9578f",
+      "source_version_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3@22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-angle",
+      "step_id": "GB:gb-angle:angle",
+      "step_text_hash": "b29f3fd6444cd92fdd3fbb1f9e2231749a90a9826bee465ff3b1895d2bb557c7",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "θ 为沿参数区间的实角提升，ω 使用 GB-FORM 的号数。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-GAUGE→GB-ANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿区间可依次选不跨分支割线的 arg 并在相邻区间调整 2π 整数；故可连续光滑提升。换标架时 θ′_new=d(θ−ψ)/ds，ω_new(T)=ω(T)+dψ(T)，二者相加不变。"
+    },
+    {
+      "relation_id": "mg:2c4bc984-1ece-56f4-aeea-b58314522dc1",
+      "source_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30",
+      "target_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "strict_eligible": true,
+      "target_statement_hash": "7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "source_version_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30@83a4dfc4972312724d039bc76801075eb52155c5206a91ca9dce76df761c8dd0",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-boundary",
+      "step_id": "GB:gb-boundary:corners",
+      "step_text_hash": "1d8dfc1372f3b75b0aebb98ed1bf1f5cdd77698358a75828df228112e8e36e0f",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "ν_out 表示单位外法向。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-DG-BOUNDARYORIENTATION→GB-BOUNDARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正向正交平面内，令入射切向量的反向射线与出射射线围成区域内部角 α，沿有向边界从入射 T 到出射 T 的主转角为 π−α。α=π 为光滑插入点，不新增贡献。转角按区域内部选定，排除尖点及 0、2π 退化角。"
+    },
+    {
+      "relation_id": "mg:46c1670c-f700-5aa4-863d-d15c4e5827a7",
+      "source_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "target_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "strict_eligible": true,
+      "target_statement_hash": "7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "source_version_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472@1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-boundary",
+      "step_id": "GB:gb-boundary:corners",
+      "step_text_hash": "1d8dfc1372f3b75b0aebb98ed1bf1f5cdd77698358a75828df228112e8e36e0f",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "ν_out 表示单位外法向。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-KG→GB-BOUNDARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正向正交平面内，令入射切向量的反向射线与出射射线围成区域内部角 α，沿有向边界从入射 T 到出射 T 的主转角为 π−α。α=π 为光滑插入点，不新增贡献。转角按区域内部选定，排除尖点及 0、2π 退化角。"
+    },
+    {
+      "relation_id": "mg:fc8f03ea-4ea2-5572-9214-177e26ab27f3",
+      "source_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "target_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "strict_eligible": true,
+      "target_statement_hash": "7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "source_version_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6@c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-boundary",
+      "step_id": "GB:gb-boundary:reverse",
+      "step_text_hash": "7654e11c0eefca45a5b5f4be94d8ede271c80f1f5c1953b213f6232a79676df9",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "ν_out 表示单位外法向。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-AREA→GB-BOUNDARY",
+      "verification_level": "written_use_checked",
+      "actual_use": "只反转曲线时 T↦−T，D_sT 的几何向量不变，JT 反号，故 k_g 反号，入出切线调换使转角反号。若同时把曲面定向反转，J↦−J、诱导 T↦−T，则 J_new T_new=JT，k_g 保持；内角 α 不变，τ 亦保持。K 与 dA 积分的双反号见 GB-AREA。"
+    },
+    {
+      "relation_id": "mg:8e3abf2a-e24e-5c58-b907-8550246f0c2f",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:ftc",
+      "step_text_hash": "160ffa843de6d4479dc3fb9f225f58be95d30def4e4260372ce72c17c46a805d",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-D→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "dβ=(∂uQ−∂vP)du∧dv。先对 u 积分 Q 项得 ∫₀¹[Q(1−v,v)−Q(0,v)]dv；对 v 积分负 P 项得 ∫₀¹[P(u,0)−P(u,1−u)]du。三条边为底边 (u,0)、斜边 (1−v,v)、左边 (0,v) 反向，边积分逐项恰是这四项。连续系数在三角形上的累次积分可由内接矩形划分、矩形 Fubini 和边界小矩形总面积趋零得到，误差由系数的一致界控制。"
+    },
+    {
+      "relation_id": "mg:b63d82cd-15ab-5970-9593-67fe44a735e0",
+      "source_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753@0fef921eb6eb652cddcae5549cecfe1879bf8573d30418f0857c09b3bb755aa3",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:ftc",
+      "step_text_hash": "160ffa843de6d4479dc3fb9f225f58be95d30def4e4260372ce72c17c46a805d",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-INTEGRATION→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "dβ=(∂uQ−∂vP)du∧dv。先对 u 积分 Q 项得 ∫₀¹[Q(1−v,v)−Q(0,v)]dv；对 v 积分负 P 项得 ∫₀¹[P(u,0)−P(u,1−u)]du。三条边为底边 (u,0)、斜边 (1−v,v)、左边 (0,v) 反向，边积分逐项恰是这四项。连续系数在三角形上的累次积分可由内接矩形划分、矩形 Fubini 和边界小矩形总面积趋零得到，误差由系数的一致界控制。"
+    },
+    {
+      "relation_id": "mg:e645ae8f-3f89-5ed6-9a78-bc2bf7e10bc7",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:ftc",
+      "step_text_hash": "160ffa843de6d4479dc3fb9f225f58be95d30def4e4260372ce72c17c46a805d",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-K-DC647BF845→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "dβ=(∂uQ−∂vP)du∧dv。先对 u 积分 Q 项得 ∫₀¹[Q(1−v,v)−Q(0,v)]dv；对 v 积分负 P 项得 ∫₀¹[P(u,0)−P(u,1−u)]du。三条边为底边 (u,0)、斜边 (1−v,v)、左边 (0,v) 反向，边积分逐项恰是这四项。连续系数在三角形上的累次积分可由内接矩形划分、矩形 Fubini 和边界小矩形总面积趋零得到，误差由系数的一致界控制。"
+    },
+    {
+      "relation_id": "mg:a29cfc17-d268-590f-b008-5651aa7e32fc",
+      "source_id": "mg:50cfd6d3-7c7b-5c58-a4a7-21af116a5279",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:50cfd6d3-7c7b-5c58-a4a7-21af116a5279@60b133ce321dbbf6736b2d2601a8f8094e190725cfb02aaf04138707e532cb4e",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:ftc",
+      "step_text_hash": "160ffa843de6d4479dc3fb9f225f58be95d30def4e4260372ce72c17c46a805d",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-K-50CFD6D37C→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "dβ=(∂uQ−∂vP)du∧dv。先对 u 积分 Q 项得 ∫₀¹[Q(1−v,v)−Q(0,v)]dv；对 v 积分负 P 项得 ∫₀¹[P(u,0)−P(u,1−u)]du。三条边为底边 (u,0)、斜边 (1−v,v)、左边 (0,v) 反向，边积分逐项恰是这四项。连续系数在三角形上的累次积分可由内接矩形划分、矩形 Fubini 和边界小矩形总面积趋零得到，误差由系数的一致界控制。"
+    },
+    {
+      "relation_id": "mg:14ed5e34-f43d-50d3-842c-5423ef813a0b",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:pullback",
+      "step_text_hash": "fd3e3697c195ce7523edd253de3090eaf95202877da3ef0acfcaf522f27ff37a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-CHAIN→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对光滑 F 和局部一形式 β=βᵢ dxⁱ，F*β=βᵢ(F)∂aFⁱduᵃ。外微分的二阶 F 项因对称性消去，余项按链式法则等于 F*(dβ)。曲面积分及曲线积分的换元定义将参考式送到曲面三角形，角点未被删除。"
+    },
+    {
+      "relation_id": "mg:f37a78d2-70ed-5d03-915c-672aaeccd270",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:pullback",
+      "step_text_hash": "fd3e3697c195ce7523edd253de3090eaf95202877da3ef0acfcaf522f27ff37a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-PULLBACK→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对光滑 F 和局部一形式 β=βᵢ dxⁱ，F*β=βᵢ(F)∂aFⁱduᵃ。外微分的二阶 F 项因对称性消去，余项按链式法则等于 F*(dβ)。曲面积分及曲线积分的换元定义将参考式送到曲面三角形，角点未被删除。"
+    },
+    {
+      "relation_id": "mg:95672e45-652a-58bf-b9e3-556221dd1593",
+      "source_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "target_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "strict_eligible": true,
+      "target_statement_hash": "a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "source_version_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6@c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-triangle",
+      "step_id": "GB:gb-stokes-triangle:pullback",
+      "step_text_hash": "fd3e3697c195ce7523edd253de3090eaf95202877da3ef0acfcaf522f27ff37a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "边界按逆时针方向；嵌入和形式在闭单形附近光滑延拓。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-AREA→GB-STOKES-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对光滑 F 和局部一形式 β=βᵢ dxⁱ，F*β=βᵢ(F)∂aFⁱduᵃ。外微分的二阶 F 项因对称性消去，余项按链式法则等于 F*(dβ)。曲面积分及曲线积分的换元定义将参考式送到曲面三角形，角点未被删除。"
+    },
+    {
+      "relation_id": "mg:80e38340-1bbd-5738-b2a4-9fcdadb5dff2",
+      "source_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "target_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "strict_eligible": true,
+      "target_statement_hash": "6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "source_version_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea@adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-proof",
+      "step_id": "GB:gb-stokes-proof:local",
+      "step_text_hash": "8781dcbfc7b75bccab1945a72259a048569d9e712d858ee206df2d8cad2dd0f1",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "β 光滑紧支撑；紧致时自动满足；此条光滑边界无角点。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-LOCALSTOKES→GB-STOKES-PROOF",
+      "verification_level": "written_use_checked",
+      "actual_use": "在全平面局部图，β=Pdx+Qdy 紧支撑，两个偏导全线积分均为零。在半平面 x≥0，∫dβ=∫(∂xQ−∂yP)dxdy=−∫Q(0,y)dy；边界外向 −∂x，要取切向 −∂y 才与 dx∧dy 同向，所以边界积分同为 −∫Qdy。"
+    },
+    {
+      "relation_id": "mg:5fcb790f-af76-59e3-a1f5-cfc57bd9581d",
+      "source_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30",
+      "target_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "strict_eligible": true,
+      "target_statement_hash": "6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "source_version_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30@83a4dfc4972312724d039bc76801075eb52155c5206a91ca9dce76df761c8dd0",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-proof",
+      "step_id": "GB:gb-stokes-proof:local",
+      "step_text_hash": "8781dcbfc7b75bccab1945a72259a048569d9e712d858ee206df2d8cad2dd0f1",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "β 光滑紧支撑；紧致时自动满足；此条光滑边界无角点。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-BOUNDARYORIENTATION→GB-STOKES-PROOF",
+      "verification_level": "written_use_checked",
+      "actual_use": "在全平面局部图，β=Pdx+Qdy 紧支撑，两个偏导全线积分均为零。在半平面 x≥0，∫dβ=∫(∂xQ−∂yP)dxdy=−∫Q(0,y)dy；边界外向 −∂x，要取切向 −∂y 才与 dx∧dy 同向，所以边界积分同为 −∫Qdy。"
+    },
+    {
+      "relation_id": "mg:88c05543-e015-52fa-8f4c-fd4362ef47c5",
+      "source_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753",
+      "target_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "strict_eligible": true,
+      "target_statement_hash": "6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "source_version_id": "mg:ca662b40-f2f0-5ef3-b1e0-035424cef753@0fef921eb6eb652cddcae5549cecfe1879bf8573d30418f0857c09b3bb755aa3",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-stokes-proof",
+      "step_id": "GB:gb-stokes-proof:partition",
+      "step_text_hash": "bb776307d0af961203be2ad7a0cd6905e0d281b052b51b8e121d53f03ee22873",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "β 光滑紧支撑；紧致时自动满足；此条光滑边界无角点。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-DG-INTEGRATION→GB-STOKES-PROOF",
+      "verification_level": "written_use_checked",
+      "actual_use": "取从属于正向内点图与边界半平面图的局部有限光滑分片单位 ρᵢ；紧支撑上仅有限项。Σd(ρᵢβ)=dβ，因为 Σρᵢ=1、Σdρᵢ=0。每一项图内应用上一步，对边界也有 Σρᵢ=1，求和完成。分片单位的存在作为既有光滑流形标准前提保留；本批不把其技术构造升级。"
+    },
+    {
+      "relation_id": "mg:f4b56837-b708-52dc-b84e-47ce692ad000",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "strict_eligible": true,
+      "target_statement_hash": "d0cbe709a08483faba0bfd6561a80ba6cdb2a5062c75b09c7aa4f00ff3b7ab28",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-turn",
+      "step_id": "GB:gb-turn:homotopy",
+      "step_text_hash": "fe7ce67c1e6cba7c6a233832f8516e185ba14598b68f8f0298ecc4a9516ab2d3",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "一个覆盖该圆盘像的光滑正向标架；三角形像缩入坐标域后满足。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-TURN",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 dF 的两个坐标列写在标架中得光滑 A(z)∈GL⁺(2)。沿边界将 A(z) 变为 A((1−t)z+t z₀)，z₀ 取参考区域内点；满秩一直保持。对切向量归一化，并以角点对应的主外角连接方向，得到方向圆周到 S¹ 的连续同伦。参考三角形角点始终凸，正定向可逆线性变换保持此性质，外角保持在 (0,π)。"
+    },
+    {
+      "relation_id": "mg:e2538d2a-49b0-544c-b877-37bfcab451d9",
+      "source_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "target_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "strict_eligible": true,
+      "target_statement_hash": "d0cbe709a08483faba0bfd6561a80ba6cdb2a5062c75b09c7aa4f00ff3b7ab28",
+      "source_version_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3@7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-turn",
+      "step_id": "GB:gb-turn:homotopy",
+      "step_text_hash": "fe7ce67c1e6cba7c6a233832f8516e185ba14598b68f8f0298ecc4a9516ab2d3",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "一个覆盖该圆盘像的光滑正向标架；三角形像缩入坐标域后满足。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-BOUNDARY→GB-TURN",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 dF 的两个坐标列写在标架中得光滑 A(z)∈GL⁺(2)。沿边界将 A(z) 变为 A((1−t)z+t z₀)，z₀ 取参考区域内点；满秩一直保持。对切向量归一化，并以角点对应的主外角连接方向，得到方向圆周到 S¹ 的连续同伦。参考三角形角点始终凸，正定向可逆线性变换保持此性质，外角保持在 (0,π)。"
+    },
+    {
+      "relation_id": "mg:b4d7add7-20a7-5a54-989e-b88d2254210d",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "strict_eligible": true,
+      "target_statement_hash": "d0cbe709a08483faba0bfd6561a80ba6cdb2a5062c75b09c7aa4f00ff3b7ab28",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-turn",
+      "step_id": "GB:gb-turn:homotopy",
+      "step_text_hash": "fe7ce67c1e6cba7c6a233832f8516e185ba14598b68f8f0298ecc4a9516ab2d3",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "一个覆盖该圆盘像的光滑正向标架；三角形像缩入坐标域后满足。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-DG-DIFFERENTIAL→GB-TURN",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 dF 的两个坐标列写在标架中得光滑 A(z)∈GL⁺(2)。沿边界将 A(z) 变为 A((1−t)z+t z₀)，z₀ 取参考区域内点；满秩一直保持。对切向量归一化，并以角点对应的主外角连接方向，得到方向圆周到 S¹ 的连续同伦。参考三角形角点始终凸，正定向可逆线性变换保持此性质，外角保持在 (0,π)。"
+    },
+    {
+      "relation_id": "mg:bbd7bdf1-abca-510f-83d6-1fba7c3332d3",
+      "source_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "target_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "strict_eligible": true,
+      "target_statement_hash": "d0cbe709a08483faba0bfd6561a80ba6cdb2a5062c75b09c7aa4f00ff3b7ab28",
+      "source_version_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3@4f3c331d37d67a752181d4d78a0a06c393b8232e88dc2fe75adae986c1b9578f",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-turn",
+      "step_id": "GB:gb-turn:degree",
+      "step_text_hash": "24db9e9d3abafff939bdfa8f7a84bd2cb78c94fb0e96dc36322f220c9507e7da",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "一个覆盖该圆盘像的光滑正向标架；三角形像缩入坐标域后满足。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-ANGLE→GB-TURN",
+      "verification_level": "written_use_checked",
+      "actual_use": "实角沿参数区间的提升终差为 2πn，同伦中该终差连续而 n 为整数，故不变。t=1 后是固定正行列式线性像；参考圆盘的切线转一周，参考三角形的三个外角因内角和 π 总和 2π。任意 GL⁺(2) 可由两列的 Gram–Schmidt 写为正旋转乘正对角上三角，正对角连续变 1、非对角变 0、旋转角变 0，故同伦到恒等。由此总转角为 2π。"
+    },
+    {
+      "relation_id": "mg:0ad61e65-4ee7-5bbc-82d1-d55b6c5847a6",
+      "source_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:63715966-be46-520a-993d-0fa6de45c4b3@4f3c331d37d67a752181d4d78a0a06c393b8232e88dc2fe75adae986c1b9578f",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:integrate",
+      "step_text_hash": "0702dfcea618cb0c1c835ddbec260219d22076d1a919da65f936fdb62ca57314",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-ANGLE→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每条光滑弧对角度—联络式积分，得到 ∫kg ds=ΣΔθ+∫∂Dω。总转角引理使 ΣΔθ=2π−Στ。"
+    },
+    {
+      "relation_id": "mg:8ca0beff-05e5-5adb-8f9e-2281a7c81053",
+      "source_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:09672b6d-2855-567b-97a9-63a7771e119d@d0cbe709a08483faba0bfd6561a80ba6cdb2a5062c75b09c7aa4f00ff3b7ab28",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:integrate",
+      "step_text_hash": "0702dfcea618cb0c1c835ddbec260219d22076d1a919da65f936fdb62ca57314",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-TURN→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每条光滑弧对角度—联络式积分，得到 ∫kg ds=ΣΔθ+∫∂Dω。总转角引理使 ΣΔθ=2π−Στ。"
+    },
+    {
+      "relation_id": "mg:ae3e1a65-4b27-5b50-aead-b6b3d08bb8fd",
+      "source_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4@a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:stokes",
+      "step_text_hash": "6d5239765bf03d3be36c230fbfb5387ddf04e8de87473da19fd544ad8582d492",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-STOKES-TRIANGLE→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "三角形情形直接用允许角点的 Stokes 引理，∫∂Dω=∫Ddω=−∫DKdA。圆盘光滑边界用二维光滑 Stokes 的证明记录。代回即得等式。换局部标架时两个角度与联络变化抵消，故各片可以使用不同标架。"
+    },
+    {
+      "relation_id": "mg:a3d0f35f-c9b3-547c-9c6f-7067eac8017c",
+      "source_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8@6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:stokes",
+      "step_text_hash": "6d5239765bf03d3be36c230fbfb5387ddf04e8de87473da19fd544ad8582d492",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-STOKES-PROOF→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "三角形情形直接用允许角点的 Stokes 引理，∫∂Dω=∫Ddω=−∫DKdA。圆盘光滑边界用二维光滑 Stokes 的证明记录。代回即得等式。换局部标架时两个角度与联络变化抵消，故各片可以使用不同标架。"
+    },
+    {
+      "relation_id": "mg:ff04ad18-7515-5bd2-9b95-894ca10a6add",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:stokes",
+      "step_text_hash": "6d5239765bf03d3be36c230fbfb5387ddf04e8de87473da19fd544ad8582d492",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-CURVATUREFORM→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "三角形情形直接用允许角点的 Stokes 引理，∫∂Dω=∫Ddω=−∫DKdA。圆盘光滑边界用二维光滑 Stokes 的证明记录。代回即得等式。换局部标架时两个角度与联络变化抵消，故各片可以使用不同标架。"
+    },
+    {
+      "relation_id": "mg:1bf70a15-1d0c-5f7d-a525-39c86622176d",
+      "source_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "target_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "strict_eligible": true,
+      "target_statement_hash": "de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "source_version_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3@22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-local",
+      "step_id": "GB:gb-local:stokes",
+      "step_text_hash": "6d5239765bf03d3be36c230fbfb5387ddf04e8de87473da19fd544ad8582d492",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "F 与标架满足 GB-TURN；边界方向为区域诱导方向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-GAUGE→GB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "三角形情形直接用允许角点的 Stokes 引理，∫∂Dω=∫Ddω=−∫DKdA。圆盘光滑边界用二维光滑 Stokes 的证明记录。代回即得等式。换局部标架时两个角度与联络变化抵消，故各片可以使用不同标架。"
+    },
+    {
+      "relation_id": "mg:c77071ac-2a90-5c77-ab58-b5825d2b60f9",
+      "source_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d",
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "strict_eligible": true,
+      "target_statement_hash": "598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "source_version_id": "mg:cdc78c93-06c1-5bcd-bc6d-8ddd2f6c352d@de0666e88b2c26f6e4d4a9e5ec4c0630667d7b18acb2d6fa8cf5ee676b0421fe",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sum",
+      "step_id": "GB:gb-sum:edges",
+      "step_text_hash": "0804f6b694684141ceac100b6dcd1d885a501e9228d32b1dcf0efa00f53fe19a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "已给定适容光滑三角剖分，各片满足局部定理。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-LOCAL→GB-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取每片由 M 诱导的定向，公共内边在两片中的 T 互为负向。曲面 J 相同，沿反向曲线 k_g 变号而 ds 为正，所以两个内边积分抵消。K dA 在所有面上可加，因为有限条边面积为零；剩余边界恰为 ∂M 的正方向。"
+    },
+    {
+      "relation_id": "mg:1adb99ce-595d-5e32-adf9-7cafc62f58e2",
+      "source_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "strict_eligible": true,
+      "target_statement_hash": "598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "source_version_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3@7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sum",
+      "step_id": "GB:gb-sum:edges",
+      "step_text_hash": "0804f6b694684141ceac100b6dcd1d885a501e9228d32b1dcf0efa00f53fe19a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "已给定适容光滑三角剖分，各片满足局部定理。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-BOUNDARY→GB-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取每片由 M 诱导的定向，公共内边在两片中的 T 互为负向。曲面 J 相同，沿反向曲线 k_g 变号而 ds 为正，所以两个内边积分抵消。K dA 在所有面上可加，因为有限条边面积为零；剩余边界恰为 ∂M 的正方向。"
+    },
+    {
+      "relation_id": "mg:03436364-5830-5357-8a06-7684a67eef4e",
+      "source_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "strict_eligible": true,
+      "target_statement_hash": "598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "source_version_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6@c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sum",
+      "step_id": "GB:gb-sum:edges",
+      "step_text_hash": "0804f6b694684141ceac100b6dcd1d885a501e9228d32b1dcf0efa00f53fe19a",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "已给定适容光滑三角剖分，各片满足局部定理。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-AREA→GB-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "取每片由 M 诱导的定向，公共内边在两片中的 T 互为负向。曲面 J 相同，沿反向曲线 k_g 变号而 ds 为正，所以两个内边积分抵消。K dA 在所有面上可加，因为有限条边面积为零；剩余边界恰为 ∂M 的正方向。"
+    },
+    {
+      "relation_id": "mg:97b97a5f-f19c-5a5c-8e70-9d059f1ead90",
+      "source_id": "mg:de336eec-f941-53db-9877-bdbabc952460",
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "strict_eligible": true,
+      "target_statement_hash": "598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "source_version_id": "mg:de336eec-f941-53db-9877-bdbabc952460@b13d16f7da691ab574f7465e50f137f7078fa03fb61af4fa010066100932d77d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sum",
+      "step_id": "GB:gb-sum:count",
+      "step_text_hash": "e59742af52e82704be07531d02fca47bf0fc2d6de59c619c97526e4df893ae7c",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "已给定适容光滑三角剖分，各片满足局部定理。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-TRIANGULATION→GB-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "面公式相加为 I+Σ片外角=2πF，I=∫MKdA+∫∂Mkgds。加回目标边界外角和 πV_b−Σα_q，得 I+Στ=−πF+2πVᵢ+πV_b。由 3F=2Eᵢ+E_b、E_b=V_b，右端等于 2π(Vᵢ+V_b−Eᵢ−E_b+F)。有限光滑三角剖分给同一空间有限 CW 结构，既有 Euler–Poincaré 公式把其 V−E+F 识别为奇异同调自由秩的交错和，拓扑性依据来自该旧定理。"
+    },
+    {
+      "relation_id": "mg:48c828db-1eb9-5719-8b42-7b9bc7b87940",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "strict_eligible": true,
+      "target_statement_hash": "598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sum",
+      "step_id": "GB:gb-sum:count",
+      "step_text_hash": "e59742af52e82704be07531d02fca47bf0fc2d6de59c619c97526e4df893ae7c",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。",
+        "已给定适容光滑三角剖分，各片满足局部定理。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-CELL-EULER→GB-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "面公式相加为 I+Σ片外角=2πF，I=∫MKdA+∫∂Mkgds。加回目标边界外角和 πV_b−Σα_q，得 I+Στ=−πF+2πVᵢ+πV_b。由 3F=2Eᵢ+E_b、E_b=V_b，右端等于 2π(Vᵢ+V_b−Eᵢ−E_b+F)。有限光滑三角剖分给同一空间有限 CW 结构，既有 Euler–Poincaré 公式把其 V−E+F 识别为奇异同调自由秩的交错和，拓扑性依据来自该旧定理。"
+    },
+    {
+      "relation_id": "mg:4b2249cf-d043-504e-b34d-4fa32525c5e8",
+      "source_id": "mg:de336eec-f941-53db-9877-bdbabc952460",
+      "target_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "strict_eligible": true,
+      "target_statement_hash": "5b8d6b019e059c2f44ffcb5524e1ff84442200220de23a5be2f4622735cee0b2",
+      "source_version_id": "mg:de336eec-f941-53db-9877-bdbabc952460@b13d16f7da691ab574f7465e50f137f7078fa03fb61af4fa010066100932d77d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-global",
+      "step_id": "GB:gb-global:choose",
+      "step_text_hash": "4ab3e47fc8f7963b04367c110b091f7c0834dc8cc5759f0d0519a38bfeecbb4e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-TRIANGULATION→GB-GLOBAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "采用已列明来源和证明边界的适容剖分存在性定理；每片缩进正向图后由 Gram–Schmidt 取覆盖其闭像的标架，参数三角形的局部定理适用。"
+    },
+    {
+      "relation_id": "mg:64fd528e-c3eb-5708-8188-dcdd728a8dce",
+      "source_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709",
+      "target_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "strict_eligible": true,
+      "target_statement_hash": "5b8d6b019e059c2f44ffcb5524e1ff84442200220de23a5be2f4622735cee0b2",
+      "source_version_id": "mg:0b2bc791-f246-59af-a4d4-1a3d8255c709@e05b7712ad5c0a8b6643168267510e4e20c20eeee8ea87a88c78fdd3edeb8c71",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-global",
+      "step_id": "GB:gb-global:choose",
+      "step_text_hash": "4ab3e47fc8f7963b04367c110b091f7c0834dc8cc5759f0d0519a38bfeecbb4e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-SURFACE→GB-GLOBAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "采用已列明来源和证明边界的适容剖分存在性定理；每片缩进正向图后由 Gram–Schmidt 取覆盖其闭像的标架，参数三角形的局部定理适用。"
+    },
+    {
+      "relation_id": "mg:698bb38d-67ee-52c3-ba47-aada0214de04",
+      "source_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87",
+      "target_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "strict_eligible": true,
+      "target_statement_hash": "5b8d6b019e059c2f44ffcb5524e1ff84442200220de23a5be2f4622735cee0b2",
+      "source_version_id": "mg:cf4ec7c2-ea99-5207-9e84-c8106a538f87@598a980154115ae8a79ed9f8b411fdb1b82a701d3bcc8d0380b95410b57c0c8a",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-global",
+      "step_id": "GB:gb-global:sum",
+      "step_text_hash": "2da864328d3b3ca3fb95a007559fa4e4bdacf778fc552eb49a162284a2e4cebf",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "紧致定向曲面，边界有限分段光滑且各段正则；仅有限无尖点角点，内角 α∈(0,2π)。度量在边界及角点的局部邻域光滑延拓。允许边界为空及有限个连通分支。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-SUM→GB-GLOBAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对该剖分应用已逐项证明的内边抵消和顶点计数定理。得到公式的 χ 为既有 Euler 拓扑不变量。剖分存在性的技术构造仍是外部引用，不由公式循环推出。"
+    },
+    {
+      "relation_id": "mg:19062621-0a93-55d9-ab43-1aafeb60e71d",
+      "source_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "target_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "strict_eligible": true,
+      "target_statement_hash": "672ad33f7ee61fb3aa60693aeabea467be00519ba807baa145044a94f102f7a7",
+      "source_version_id": "mg:21405a7a-895d-5798-8475-d303a2795013@5b8d6b019e059c2f44ffcb5524e1ff84442200220de23a5be2f4622735cee0b2",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-closed",
+      "step_id": "GB:gb-closed:empty",
+      "step_text_hash": "19cc775f21f0ef93ec050c5b84427ffdd181a8f1c087ef64e49bd17b2daddbce",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "M 紧致且无边界。"
+      ],
+      "evidence_refs": [
+        "gb:lee"
+      ],
+      "review_id": "V196-GB-GB-GLOBAL→GB-CLOSED",
+      "verification_level": "written_use_checked",
+      "actual_use": "把紧曲面 Gauss–Bonnet 的空边界积分及空角点和设为零。"
+    },
+    {
+      "relation_id": "mg:2c8212d4-6347-5620-b05b-f2ee12c4124d",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:782fa1d3-00d7-59f1-a0c9-811c3f0a8b22",
+      "strict_eligible": true,
+      "target_statement_hash": "2cce6c6fb343ebecfe6c5c04c787b01d3193bdcdc427c6aec9213fbe62c81148",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-genus",
+      "step_id": "GB:gb-genus:cells",
+      "step_text_hash": "2c7ed87c148d5c1d3dc85d30e0ed1cac3e5af5b85be84bd55e9b7945cf3df8d4",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "g 为非负整数；已给定到标准亏格 g 曲面的同胚；紧致无边界。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-CELL-EULER→GB-GENUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "g≥1 的标准 4g 边形按字 a₁b₁a₁⁻¹b₁⁻¹…a_gb_ga_g⁻¹b_g⁻¹ 配对。每组四边的端点等价关系把四端点相连，所有顶点最终为一个；有 2g 条一胞腔和一个二胞腔，所以 χ=1−2g+1。g=0 取 S² 一个零胞腔和一个二胞腔。CELL-EULER 保证同胚曲面采用相同 χ。"
+    },
+    {
+      "relation_id": "mg:5c076756-00d7-50f1-82d0-c7d9a4a9a84d",
+      "source_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "target_id": "mg:782fa1d3-00d7-59f1-a0c9-811c3f0a8b22",
+      "strict_eligible": true,
+      "target_statement_hash": "2cce6c6fb343ebecfe6c5c04c787b01d3193bdcdc427c6aec9213fbe62c81148",
+      "source_version_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0@672ad33f7ee61fb3aa60693aeabea467be00519ba807baa145044a94f102f7a7",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-genus",
+      "step_id": "GB:gb-genus:curvature",
+      "step_text_hash": "08a571789964f1052c1367b112a3124f32112dd0dcce856f6a79a972bca52722",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "g 为非负整数；已给定到标准亏格 g 曲面的同胚；紧致无边界。"
+      ],
+      "evidence_refs": [
+        "gb:global"
+      ],
+      "review_id": "V196-GB-GB-CLOSED→GB-GENUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对标准模型上的任意光滑正定度量，用闭曲面总曲率公式代入 χ=2−2g。"
+    },
+    {
+      "relation_id": "mg:8954bf6c-8ac4-517e-b232-37a45cdc637e",
+      "source_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "target_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "strict_eligible": true,
+      "target_statement_hash": "2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "source_version_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a@b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-disk",
+      "step_id": "GB:gb-disk:circle",
+      "step_text_hash": "b1bd5255bf78317494c158f5a9e1fe1d2e6ef57a1864f607019aef2831dbcb07",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标准平面取向，a>0。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-RG-EUCLID→GB-DISK",
+      "verification_level": "written_use_checked",
+      "actual_use": "γ(t)=a(cos t,sin t)，T=(−sin t,cos t)，JT=(−cos t,−sin t)。欧氏联络是普通导数，D_sT=JT/a，故 kg=1/a；ds=a dt，积分 2π，面积曲率由欧氏平直为零。"
+    },
+    {
+      "relation_id": "mg:5bacd4f3-2dbc-519d-b353-b59632b6cd46",
+      "source_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "target_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "strict_eligible": true,
+      "target_statement_hash": "2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "source_version_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472@1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-disk",
+      "step_id": "GB:gb-disk:circle",
+      "step_text_hash": "b1bd5255bf78317494c158f5a9e1fe1d2e6ef57a1864f607019aef2831dbcb07",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标准平面取向，a>0。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-KG→GB-DISK",
+      "verification_level": "written_use_checked",
+      "actual_use": "γ(t)=a(cos t,sin t)，T=(−sin t,cos t)，JT=(−cos t,−sin t)。欧氏联络是普通导数，D_sT=JT/a，故 kg=1/a；ds=a dt，积分 2π，面积曲率由欧氏平直为零。"
+    },
+    {
+      "relation_id": "mg:da23d8aa-c783-5284-94bd-dddc5bab14fd",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "strict_eligible": true,
+      "target_statement_hash": "2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-disk",
+      "step_id": "GB:gb-disk:topology",
+      "step_text_hash": "aed1e934247d31c577df895908db2845ea9351c87ef82db171393e3fdeaf9350",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标准平面取向，a>0。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-CELL-EULER→GB-DISK",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭圆盘有一个零胞腔、一个边界一胞腔及一个二胞腔，χ=1−1+1=1。与全局公式独立相符。"
+    },
+    {
+      "relation_id": "mg:9c1b158d-7862-5d4e-90f0-0c74e87d6fb2",
+      "source_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0@30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:integral",
+      "step_text_hash": "450596d28e8dac39b9160cdf621c5dd021fa789473a18abf6c8281cb13258333",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-SPHERE→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "RG-SPHERE 给 K=a⁻² 及度量 a²(dθ²+sin²θ dφ²)。面积系数 a²sinθ，对 θ∈(0,π), φ∈(0,2π) 积分为 4πa²，曲率积分 4π；两极零面积。CELL-EULER 给 χ(S²)=2。"
+    },
+    {
+      "relation_id": "mg:54f5a4e4-d560-50f5-9261-1d056a87fadd",
+      "source_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:fa2869a9-93c6-5788-a3e0-c895e46036f6@c09cbadd9aaf8395adffe371ebefc271bbe80889fda27fc34cea930abb2e793b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:integral",
+      "step_text_hash": "450596d28e8dac39b9160cdf621c5dd021fa789473a18abf6c8281cb13258333",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-AREA→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "RG-SPHERE 给 K=a⁻² 及度量 a²(dθ²+sin²θ dφ²)。面积系数 a²sinθ，对 θ∈(0,π), φ∈(0,2π) 积分为 4πa²，曲率积分 4π；两极零面积。CELL-EULER 给 χ(S²)=2。"
+    },
+    {
+      "relation_id": "mg:d4a2ae84-1602-50fb-82b3-45d249bfeb58",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:integral",
+      "step_text_hash": "450596d28e8dac39b9160cdf621c5dd021fa789473a18abf6c8281cb13258333",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-CELL-EULER→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "RG-SPHERE 给 K=a⁻² 及度量 a²(dθ²+sin²θ dφ²)。面积系数 a²sinθ，对 θ∈(0,π), φ∈(0,2π) 积分为 4πa²，曲率积分 4π；两极零面积。CELL-EULER 给 χ(S²)=2。"
+    },
+    {
+      "relation_id": "mg:77b62c03-ba27-5d89-9ebc-15b3cbbbf63f",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:frame",
+      "step_text_hash": "81302f02582aaeb8cf90e82483118e07e0acf9e2b8f392ba20f4106f43e8c767",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 e₁=a⁻¹∂θ、e₂=(a sinθ)⁻¹∂φ 代入已知 Christoffel 系数，ω(∂θ)=0、ω(∂φ)=cosθ。外微分为 −sinθ dθ∧dφ，符合负 KdA。这个标架只覆盖去极点域。若球面有全局正交标架，则其全局 ω 经无边界二维 Stokes 积分为 0，但该 dω 的积分应为 −4π，矛盾；这用显式球面积分，不调用 Gauss–Bonnet。"
+    },
+    {
+      "relation_id": "mg:d3378f11-013f-5eec-8735-38779666142d",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:frame",
+      "step_text_hash": "81302f02582aaeb8cf90e82483118e07e0acf9e2b8f392ba20f4106f43e8c767",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-CURVATUREFORM→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 e₁=a⁻¹∂θ、e₂=(a sinθ)⁻¹∂φ 代入已知 Christoffel 系数，ω(∂θ)=0、ω(∂φ)=cosθ。外微分为 −sinθ dθ∧dφ，符合负 KdA。这个标架只覆盖去极点域。若球面有全局正交标架，则其全局 ω 经无边界二维 Stokes 积分为 0，但该 dω 的积分应为 −4π，矛盾；这用显式球面积分，不调用 Gauss–Bonnet。"
+    },
+    {
+      "relation_id": "mg:22ae0439-7a3a-5311-8b14-c541812e35f8",
+      "source_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "target_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "strict_eligible": true,
+      "target_statement_hash": "f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "source_version_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8@6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-sphere",
+      "step_id": "GB:gb-sphere:frame",
+      "step_text_hash": "81302f02582aaeb8cf90e82483118e07e0acf9e2b8f392ba20f4106f43e8c767",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "R(X,Y)Z=∇_X∇_Y Z−∇_Y∇_X Z−∇_[X,Y]Z；球面截面曲率为 +1/a²。",
+        "a>0；球坐标 0<θ<π。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-STOKES-PROOF→GB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 e₁=a⁻¹∂θ、e₂=(a sinθ)⁻¹∂φ 代入已知 Christoffel 系数，ω(∂θ)=0、ω(∂φ)=cosθ。外微分为 −sinθ dθ∧dφ，符合负 KdA。这个标架只覆盖去极点域。若球面有全局正交标架，则其全局 ω 经无边界二维 Stokes 积分为 0，但该 dω 的积分应为 −4π，矛盾；这用显式球面积分，不调用 Gauss–Bonnet。"
+    },
+    {
+      "relation_id": "mg:ae17478f-5de2-5b61-9771-84335af0e536",
+      "source_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "target_id": "mg:e9a64607-884f-57f2-a8fa-0485a32de564",
+      "strict_eligible": true,
+      "target_statement_hash": "2f04fb4265223694e0187662e3a3f323b6e182dbdd60e06f5aaeb8929568ed70",
+      "source_version_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a@f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-hemisphere",
+      "step_id": "GB:gb-hemisphere:cap",
+      "step_text_hash": "cff5d0c23a2225d0dcf7d253747cd316d75bdb0def135fd1f274cccc460248bd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "半径 a>0，北半球取与 (θ,φ) 一致的曲面定向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-SPHERE→GB-HEMISPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "面积积分把球坐标 θ 范围取 0 到 π/2，得 2πa²。正边界在赤道 φ 增加；RG-GREAT-CIRCLE 给该弧长大圆的协变加速度为零，所以 kg=0。半球与闭圆盘同胚，有限 CW Euler 值为 1。"
+    },
+    {
+      "relation_id": "mg:bada2a00-1f26-5c8f-a13a-84a89bd13adb",
+      "source_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "target_id": "mg:e9a64607-884f-57f2-a8fa-0485a32de564",
+      "strict_eligible": true,
+      "target_statement_hash": "2f04fb4265223694e0187662e3a3f323b6e182dbdd60e06f5aaeb8929568ed70",
+      "source_version_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513@482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-hemisphere",
+      "step_id": "GB:gb-hemisphere:cap",
+      "step_text_hash": "cff5d0c23a2225d0dcf7d253747cd316d75bdb0def135fd1f274cccc460248bd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "半径 a>0，北半球取与 (θ,φ) 一致的曲面定向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-RG-GREAT-CIRCLE→GB-HEMISPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "面积积分把球坐标 θ 范围取 0 到 π/2，得 2πa²。正边界在赤道 φ 增加；RG-GREAT-CIRCLE 给该弧长大圆的协变加速度为零，所以 kg=0。半球与闭圆盘同胚，有限 CW Euler 值为 1。"
+    },
+    {
+      "relation_id": "mg:179dfba9-8ac4-5acb-b454-a1c38da1eb10",
+      "source_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "target_id": "mg:e9a64607-884f-57f2-a8fa-0485a32de564",
+      "strict_eligible": true,
+      "target_statement_hash": "2f04fb4265223694e0187662e3a3f323b6e182dbdd60e06f5aaeb8929568ed70",
+      "source_version_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472@1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-hemisphere",
+      "step_id": "GB:gb-hemisphere:cap",
+      "step_text_hash": "cff5d0c23a2225d0dcf7d253747cd316d75bdb0def135fd1f274cccc460248bd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "半径 a>0，北半球取与 (θ,φ) 一致的曲面定向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-KG→GB-HEMISPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "面积积分把球坐标 θ 范围取 0 到 π/2，得 2πa²。正边界在赤道 φ 增加；RG-GREAT-CIRCLE 给该弧长大圆的协变加速度为零，所以 kg=0。半球与闭圆盘同胚，有限 CW Euler 值为 1。"
+    },
+    {
+      "relation_id": "mg:103eb400-c7b5-598d-851d-97886fbc5032",
+      "source_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "target_id": "mg:e9a64607-884f-57f2-a8fa-0485a32de564",
+      "strict_eligible": true,
+      "target_statement_hash": "2f04fb4265223694e0187662e3a3f323b6e182dbdd60e06f5aaeb8929568ed70",
+      "source_version_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab@2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-hemisphere",
+      "step_id": "GB:gb-hemisphere:cap",
+      "step_text_hash": "cff5d0c23a2225d0dcf7d253747cd316d75bdb0def135fd1f274cccc460248bd",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "半径 a>0，北半球取与 (θ,φ) 一致的曲面定向。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-DISK→GB-HEMISPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "面积积分把球坐标 θ 范围取 0 到 π/2，得 2πa²。正边界在赤道 φ 增加；RG-GREAT-CIRCLE 给该弧长大圆的协变加速度为零，所以 kg=0。半球与闭圆盘同胚，有限 CW Euler 值为 1。"
+    },
+    {
+      "relation_id": "mg:9fa71f63-dcce-5481-8e37-47bd1a8b1007",
+      "source_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e",
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "strict_eligible": true,
+      "target_statement_hash": "70819bb2a35b7e84ec557b57317cd0482e8d29686e7ff45871aadf68c7a4c195",
+      "source_version_id": "mg:b25dd0fb-05d3-50a7-9a1c-f470d3db0a6e@947079584d0faf08b0c4b94af4a6bcdf4b22ad7a1ca9bbe2baf6a8b36831ad52",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-torus",
+      "step_id": "GB:gb-torus:metric",
+      "step_text_hash": "cb1ee9855d32986abfde963988d6d0602bfd1e33a1f1fc67a39eedde646e0256",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "u,v 均模 2π，b>r>0。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-RG-LC-COEFF→GB-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "嵌入 F=((b+r cosu)cosv,(b+r cosu)sinv,r sinu)，两偏导正交且长度 r、b+r cosu。以 e₁=r⁻¹∂u、e₂=(b+r cosu)⁻¹∂v 取正标架。用 Levi–Civita 系数公式得 ω=(∂u(b+r cosu)/r)dv=−sin u dv，故 dω=−cosu du∧dv。由 dω=−KdA 得 K。"
+    },
+    {
+      "relation_id": "mg:61b1c0e4-e6e2-55c3-a8a6-525c5e65ff9c",
+      "source_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "strict_eligible": true,
+      "target_statement_hash": "70819bb2a35b7e84ec557b57317cd0482e8d29686e7ff45871aadf68c7a4c195",
+      "source_version_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df@5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-torus",
+      "step_id": "GB:gb-torus:metric",
+      "step_text_hash": "cb1ee9855d32986abfde963988d6d0602bfd1e33a1f1fc67a39eedde646e0256",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "u,v 均模 2π，b>r>0。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-FORM→GB-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "嵌入 F=((b+r cosu)cosv,(b+r cosu)sinv,r sinu)，两偏导正交且长度 r、b+r cosu。以 e₁=r⁻¹∂u、e₂=(b+r cosu)⁻¹∂v 取正标架。用 Levi–Civita 系数公式得 ω=(∂u(b+r cosu)/r)dv=−sin u dv，故 dω=−cosu du∧dv。由 dω=−KdA 得 K。"
+    },
+    {
+      "relation_id": "mg:0c509155-d6bd-5b46-8955-d9783381d1c4",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "strict_eligible": true,
+      "target_statement_hash": "70819bb2a35b7e84ec557b57317cd0482e8d29686e7ff45871aadf68c7a4c195",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-torus",
+      "step_id": "GB:gb-torus:metric",
+      "step_text_hash": "cb1ee9855d32986abfde963988d6d0602bfd1e33a1f1fc67a39eedde646e0256",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "u,v 均模 2π，b>r>0。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-CURVATUREFORM→GB-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "嵌入 F=((b+r cosu)cosv,(b+r cosu)sinv,r sinu)，两偏导正交且长度 r、b+r cosu。以 e₁=r⁻¹∂u、e₂=(b+r cosu)⁻¹∂v 取正标架。用 Levi–Civita 系数公式得 ω=(∂u(b+r cosu)/r)dv=−sin u dv，故 dω=−cosu du∧dv。由 dω=−KdA 得 K。"
+    },
+    {
+      "relation_id": "mg:828b50e0-9932-5151-866e-471158efc750",
+      "source_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "strict_eligible": true,
+      "target_statement_hash": "70819bb2a35b7e84ec557b57317cd0482e8d29686e7ff45871aadf68c7a4c195",
+      "source_version_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11@3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-torus",
+      "step_id": "GB:gb-torus:total",
+      "step_text_hash": "cc40d57b6d2840e3a4042d2c23b30f56baebc1c88cc092f3dc17f62fd61aa237",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "u,v 均模 2π，b>r>0。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-CELL-EULER→GB-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA=cosu du dv，两个周期积分给零。u=0 处 K=1/[r(b+r)]>0，u=π 处 K=−1/[r(b−r)]<0。CELL-EULER 已有 χ(T²)=0；闭曲面公式在任意环面度量下也给总积分零，但本模型计算独立。"
+    },
+    {
+      "relation_id": "mg:ee07c5fb-e5e2-5d7f-a3ff-805d825d87b6",
+      "source_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "target_id": "mg:c0d19d14-2aaa-5099-b7ef-47ca0d383e8a",
+      "strict_eligible": true,
+      "target_statement_hash": "70819bb2a35b7e84ec557b57317cd0482e8d29686e7ff45871aadf68c7a4c195",
+      "source_version_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0@672ad33f7ee61fb3aa60693aeabea467be00519ba807baa145044a94f102f7a7",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-torus",
+      "step_id": "GB:gb-torus:total",
+      "step_text_hash": "cc40d57b6d2840e3a4042d2c23b30f56baebc1c88cc092f3dc17f62fd61aa237",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "u,v 均模 2π，b>r>0。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-GB-CLOSED→GB-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA=cosu du dv，两个周期积分给零。u=0 处 K=1/[r(b+r)]>0，u=π 处 K=−1/[r(b−r)]<0。CELL-EULER 已有 χ(T²)=0；闭曲面公式在任意环面度量下也给总积分零，但本模型计算独立。"
+    },
+    {
+      "relation_id": "mg:b25830b7-b791-5cc2-8ef3-832f51e56001",
+      "source_id": "mg:21405a7a-895d-5798-8475-d303a2795013",
+      "target_id": "mg:519ed7ce-3112-501a-95f8-2a45df799cb4",
+      "strict_eligible": true,
+      "target_statement_hash": "33e7968d13d48c0f459c88e0032d142b1184896e55abcf424432b33239e3ff6c",
+      "source_version_id": "mg:21405a7a-895d-5798-8475-d303a2795013@5b8d6b019e059c2f44ffcb5524e1ff84442200220de23a5be2f4622735cee0b2",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-triangle",
+      "step_id": "GB:gb-triangle:excess",
+      "step_text_hash": "c1906b513446149047e581472710bb08c0eb862e14a0658bc4bfe1303caf5e0e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "a>0；三条正则测地弧、无尖点的简单闭边界，选择其圆盘一侧。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-GLOBAL→GB-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条单位速测地边 kg=0。将 χ=1、K=a⁻² 和三个外角 π−α_i 代入带边界全局公式，解出面积。对位于局部参数圆盘的三角形，也可直接由 GB-LOCAL 独立推出。"
+    },
+    {
+      "relation_id": "mg:5648d58f-34c2-5899-96e2-ecf7eaa617f9",
+      "source_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "target_id": "mg:519ed7ce-3112-501a-95f8-2a45df799cb4",
+      "strict_eligible": true,
+      "target_statement_hash": "33e7968d13d48c0f459c88e0032d142b1184896e55abcf424432b33239e3ff6c",
+      "source_version_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab@2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-triangle",
+      "step_id": "GB:gb-triangle:excess",
+      "step_text_hash": "c1906b513446149047e581472710bb08c0eb862e14a0658bc4bfe1303caf5e0e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "a>0；三条正则测地弧、无尖点的简单闭边界，选择其圆盘一侧。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-DISK→GB-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条单位速测地边 kg=0。将 χ=1、K=a⁻² 和三个外角 π−α_i 代入带边界全局公式，解出面积。对位于局部参数圆盘的三角形，也可直接由 GB-LOCAL 独立推出。"
+    },
+    {
+      "relation_id": "mg:4f4e4cb7-7585-5177-ad28-6315158f475d",
+      "source_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0",
+      "target_id": "mg:519ed7ce-3112-501a-95f8-2a45df799cb4",
+      "strict_eligible": true,
+      "target_statement_hash": "33e7968d13d48c0f459c88e0032d142b1184896e55abcf424432b33239e3ff6c",
+      "source_version_id": "mg:f65136cb-f1ef-5e67-bc59-2b6688605ad0@30e6bfbc6937ce37004f4acb0f49925583f6ea55612aa3e197b160b58a7de0c1",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-triangle",
+      "step_id": "GB:gb-triangle:excess",
+      "step_text_hash": "c1906b513446149047e581472710bb08c0eb862e14a0658bc4bfe1303caf5e0e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "a>0；三条正则测地弧、无尖点的简单闭边界，选择其圆盘一侧。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-RG-SPHERE→GB-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条单位速测地边 kg=0。将 χ=1、K=a⁻² 和三个外角 π−α_i 代入带边界全局公式，解出面积。对位于局部参数圆盘的三角形，也可直接由 GB-LOCAL 独立推出。"
+    },
+    {
+      "relation_id": "mg:365fd93b-c10c-567d-862b-035c9723c579",
+      "source_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472",
+      "target_id": "mg:519ed7ce-3112-501a-95f8-2a45df799cb4",
+      "strict_eligible": true,
+      "target_statement_hash": "33e7968d13d48c0f459c88e0032d142b1184896e55abcf424432b33239e3ff6c",
+      "source_version_id": "mg:38f255ec-6e69-5e99-81f5-1a6f70761472@1b8bee257fe31414aff1ca8b00905198e17580e84cfa4f009ad2c91d02f4d25d",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-triangle",
+      "step_id": "GB:gb-triangle:excess",
+      "step_text_hash": "c1906b513446149047e581472710bb08c0eb862e14a0658bc4bfe1303caf5e0e",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "a>0；三条正则测地弧、无尖点的简单闭边界，选择其圆盘一侧。"
+      ],
+      "evidence_refs": [
+        "gb:local"
+      ],
+      "review_id": "V196-GB-GB-KG→GB-TRIANGLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条单位速测地边 kg=0。将 χ=1、K=a⁻² 和三个外角 π−α_i 代入带边界全局公式，解出面积。对位于局部参数圆盘的三角形，也可直接由 GB-LOCAL 独立推出。"
+    },
+    {
+      "relation_id": "mg:7324e38a-5e50-55ee-b496-0b2df3df49c2",
+      "source_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a",
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "strict_eligible": true,
+      "target_statement_hash": "8b3b4b9da8d3aecb5bcf1e16057382e1c59ab6061498e42b83268e8bfc4a909c",
+      "source_version_id": "mg:9e6497ca-71a5-578b-8357-3466683d495a@b51f53247a6b65adb0dd1d7f5f8490f9c6b31054c9edda5a2b107d2ed2a3e490",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-limits",
+      "step_id": "GB:gb-limits:noncompact",
+      "step_text_hash": "4de112e221fe27976704891c3e80a4c16282bdfaf25b22b0cf212a0f76147683",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "圆环 0<a<b，欧氏取向；球面 a>0。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-RG-EUCLID→GB-LIMITS",
+      "verification_level": "written_use_checked",
+      "actual_use": "整平面收缩到一点，H₀=Z、其余同调为零，因此 χ=1；平直度量 K=0 给曲率积分 0。缺少紧性使目标等式失效。"
+    },
+    {
+      "relation_id": "mg:5fc9a45e-0882-5746-a032-d745823bd28e",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "strict_eligible": true,
+      "target_statement_hash": "8b3b4b9da8d3aecb5bcf1e16057382e1c59ab6061498e42b83268e8bfc4a909c",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-limits",
+      "step_id": "GB:gb-limits:noncompact",
+      "step_text_hash": "4de112e221fe27976704891c3e80a4c16282bdfaf25b22b0cf212a0f76147683",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "圆环 0<a<b，欧氏取向；球面 a>0。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-SH-INVAR→GB-LIMITS",
+      "verification_level": "written_use_checked",
+      "actual_use": "整平面收缩到一点，H₀=Z、其余同调为零，因此 χ=1；平直度量 K=0 给曲率积分 0。缺少紧性使目标等式失效。"
+    },
+    {
+      "relation_id": "mg:b05b79f5-9876-5a21-91c7-af0551b3474d",
+      "source_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513",
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "strict_eligible": true,
+      "target_statement_hash": "8b3b4b9da8d3aecb5bcf1e16057382e1c59ab6061498e42b83268e8bfc4a909c",
+      "source_version_id": "mg:b6c9f458-f2b0-5427-a996-5af2e15f4513@482385fa00ffb50ec36cad91790e1c683a1ab2535f8416284abb6ea316d41378",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-limits",
+      "step_id": "GB:gb-limits:equator",
+      "step_text_hash": "d92f8d8913d78f5c8db9c61b7af853b26f730702d795c933bf0569063ecef123",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "圆环 0<a<b，欧氏取向；球面 a>0。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-RG-GREAT-CIRCLE→GB-LIMITS",
+      "verification_level": "written_use_checked",
+      "actual_use": "赤道空间加速度长度为 1/a，方向法向于球面；其切向协变投影为零。圆环内边按诱导方向为顺时针，由反向规则其曲率积分为 −2π，外边为 +2π；圆环收缩到圆周故 χ=0。"
+    },
+    {
+      "relation_id": "mg:b3fdc5ba-e1a5-520b-9b03-28c46bbf001d",
+      "source_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3",
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "strict_eligible": true,
+      "target_statement_hash": "8b3b4b9da8d3aecb5bcf1e16057382e1c59ab6061498e42b83268e8bfc4a909c",
+      "source_version_id": "mg:06ddd4c5-e6ee-51c5-a7c3-93bcf3c4afe3@7af7e82ac0306013d56dd062c42f18d0f7dc5372112c048edd2323142eed1019",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-limits",
+      "step_id": "GB:gb-limits:equator",
+      "step_text_hash": "d92f8d8913d78f5c8db9c61b7af853b26f730702d795c933bf0569063ecef123",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "圆环 0<a<b，欧氏取向；球面 a>0。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-BOUNDARY→GB-LIMITS",
+      "verification_level": "written_use_checked",
+      "actual_use": "赤道空间加速度长度为 1/a，方向法向于球面；其切向协变投影为零。圆环内边按诱导方向为顺时针，由反向规则其曲率积分为 −2π，外边为 +2π；圆环收缩到圆周故 χ=0。"
+    },
+    {
+      "relation_id": "mg:f24726ca-e1a4-591f-9d60-a22c04337dc1",
+      "source_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab",
+      "target_id": "mg:730b0ed2-c645-5c63-9aea-de7f2c3edf44",
+      "strict_eligible": true,
+      "target_statement_hash": "8b3b4b9da8d3aecb5bcf1e16057382e1c59ab6061498e42b83268e8bfc4a909c",
+      "source_version_id": "mg:caeb3050-d925-5a49-a6fa-68f1042006ab@2726162e9337c6efed4c212e55448d99c9f963a952cf2ba221a1c7a6dab64664",
+      "locator_kind": "proof_step",
+      "route_id": "GB:gb-limits",
+      "step_id": "GB:gb-limits:equator",
+      "step_text_hash": "d92f8d8913d78f5c8db9c61b7af853b26f730702d795c933bf0569063ecef123",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "圆环 0<a<b，欧氏取向；球面 a>0。"
+      ],
+      "evidence_refs": [
+        "gb:boundary"
+      ],
+      "review_id": "V196-GB-GB-DISK→GB-LIMITS",
+      "verification_level": "written_use_checked",
+      "actual_use": "赤道空间加速度长度为 1/a，方向法向于球面；其切向协变投影为零。圆环内边按诱导方向为顺时针，由反向规则其曲率积分为 −2π，外边为 +2π；圆环收缩到圆周故 χ=0。"
+    },
+    {
+      "relation_id": "mg:ebc05c0b-e6de-53bc-bd59-252c1e5746e7",
+      "source_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3@319ebaa8c2b7fdf6c6de7961ec99d6ecbbb43a1aecc495628427d6edafa09632",
+      "locator_kind": "definition_clause",
+      "route_id": "GB:definition:gb-form",
+      "step_id": "GB:definition:gb-form:dg-forms",
+      "step_text_hash": "474a3d1e1dc6efed3319cb0e5b0c3c79b46b4fba1d50303c321e192ff415f4a4",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-FORMS→GB-FORM",
+      "verification_level": "definition_checked",
+      "actual_use": "联络形式按旧一形式身份解释其余切线性与光滑性。"
+    },
+    {
+      "relation_id": "mg:c16508cb-7d9b-56af-b180-b8a4c31a5942",
+      "source_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d",
+      "target_id": "mg:c21a8538-1165-5267-ae70-2c7e455944df",
+      "strict_eligible": true,
+      "target_statement_hash": "5aed0aedd442c9acc9bad428e4fb676e966017fac33b9f985ad7c07a09645105",
+      "source_version_id": "mg:c5f5c4e1-acf2-5f3e-a9c2-e154fce2407d@6aab71c7f011df6e103795bcf29f63f3af369459f0a948ee4636846234310f18",
+      "locator_kind": "definition_clause",
+      "route_id": "GB:definition:gb-form",
+      "step_id": "GB:definition:gb-form:dg-metric",
+      "step_text_hash": "474a3d1e1dc6efed3319cb0e5b0c3c79b46b4fba1d50303c321e192ff415f4a4",
+      "conditions": [
+        "二维实 Hausdorff 第二可数光滑曲面；g 光滑正定，Levi–Civita 联络沿用 RG-LEVI。",
+        "选定曲面定向；J 是切平面正向旋转 π/2，dA 为该定向的 Riemann 面积形式。",
+        "标架定义域内。"
+      ],
+      "evidence_refs": [
+        "gb:frames"
+      ],
+      "review_id": "V196-GB-DG-METRIC→GB-FORM",
+      "verification_level": "definition_checked",
+      "actual_use": "联络一形式用既有度量内积 g 定义。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

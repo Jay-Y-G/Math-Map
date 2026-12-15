@@ -1,0 +1,6866 @@
+[
+  {
+    "concept_id": "mc:continuity",
+    "field": "name",
+    "node_id": "mg:12e9b14f-4400-57d5-ad15-b9fa59224f87",
+    "polarity": "affirmed",
+    "quote": "连续函数",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:695348d9-aa29-58df-8d13-52c7c17fbc8a"
+  },
+  {
+    "concept_id": "mc:continuity",
+    "field": "name",
+    "node_id": "mg:7191ffe1-dffb-55d2-a485-653e961b4e2b",
+    "polarity": "affirmed",
+    "quote": "函数连续性",
+    "range": [
+      2,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c1a07890-ca1d-595f-bfc2-423d171f3f15"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "statement",
+    "node_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+    "polarity": "affirmed",
+    "quote": "紧集",
+    "range": [
+      2,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9b37241e-b637-5978-8869-09d04f934e77"
+  },
+  {
+    "concept_id": "mc:continuity",
+    "field": "statement",
+    "node_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+    "polarity": "affirmed",
+    "quote": "连续映射",
+    "range": [
+      7,
+      11
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7fdebf36-e895-5644-9c04-4b3860ed108f"
+  },
+  {
+    "concept_id": "mc:uniform-continuity",
+    "field": "name",
+    "node_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+    "polarity": "affirmed",
+    "quote": "一致连续性",
+    "range": [
+      7,
+      12
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:808c99f2-6ea5-5f50-aeb8-7429bd57be40"
+  },
+  {
+    "concept_id": "mc:uniform-continuity",
+    "field": "name",
+    "node_id": "mg:d9d3fd75-43f5-50af-9b05-fbb349552bd8",
+    "polarity": "affirmed",
+    "quote": "一致连续",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ba159c47-81e6-5220-9f35-826d238338ea"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "name",
+    "node_id": "mg:d7b53e76-9b11-5c65-9e7d-007f5b51846f",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0f31cdcc-d6fd-5125-a5fc-e078da1eca74"
+  },
+  {
+    "concept_id": "mc:group",
+    "field": "statement",
+    "node_id": "mg:d7b53e76-9b11-5c65-9e7d-007f5b51846f",
+    "polarity": "affirmed",
+    "quote": "阿贝尔群",
+    "range": [
+      14,
+      18
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:383d60e3-af9b-5427-8e4d-8c6af44bc378"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:7adc3fa1-89d3-53ec-bb26-1bf3eabcfad0",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      6,
+      10
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:06b606b1-9e36-5553-965e-87cb5f635bc8"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "statement",
+    "node_id": "mg:f99614b1-7389-5267-b48d-045a49c38211",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      46,
+      50
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:969d3168-9299-55f6-a45e-0e839509eb67"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:8f121333-1911-545f-a87b-c162c8404ca6",
+    "polarity": "affirmed",
+    "quote": "线性无关",
+    "range": [
+      31,
+      35
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:723d0d74-9186-58e6-8ae8-c9064d62fdb8"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb60001c-8757-5502-b5d5-78688cf6cfcb"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:bf72201c-f679-5906-8b8a-1a4029f44371"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:ddbc387b-8045-55be-84c9-a80bd00df7be",
+    "polarity": "affirmed",
+    "quote": "线性无关",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:86c1a8b1-69ad-5d0f-856b-62860de743bc"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:2ff300a4-2dec-575e-9478-bf8c82499572",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      23,
+      26
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fb08c2b4-44dc-51ca-a839-bba093e4d5e3"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:ec77f710-083f-5d88-8679-c25dfb5eb8e0",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:92ba53fc-c5c8-5f8e-91d0-2b56b40cd950"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:fef6a3a0-2a59-593b-8679-fbad94fabd48",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cee502a2-c42a-5a63-96b0-8c0db4e6b31a"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:f33b2004-855b-5db9-9f63-90d916da6784",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      10,
+      14
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:98ff15b8-ec26-5673-9c75-c76ba1b0bf6b"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "name",
+    "node_id": "mg:f33b2004-855b-5db9-9f63-90d916da6784",
+    "polarity": "affirmed",
+    "quote": "线性映射",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:20143990-6c1a-5f25-8218-14ebbae8d7ec"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "name",
+    "node_id": "mg:235c4ad7-b56c-5b00-99fb-bc3e5668eefb",
+    "polarity": "affirmed",
+    "quote": "线性映射",
+    "range": [
+      4,
+      8
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9180fa12-b969-5d6a-8c27-feace1e86803"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "statement",
+    "node_id": "mg:efe2e687-0a7b-58cc-9705-85622c1c7cf7",
+    "polarity": "affirmed",
+    "quote": "线性映射",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:41721f8e-d838-5e6a-91ac-cff303567ac2"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "statement",
+    "node_id": "mg:efe2e687-0a7b-58cc-9705-85622c1c7cf7",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      17,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:460d7d83-df4d-50fe-a3a6-5e2583c6ce8c"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:ce0a6038-3348-5f22-aad4-cec07c508522",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:34b967da-94fe-5be4-8b3e-c22f6294fb45"
+  },
+  {
+    "concept_id": "mc:injectivity",
+    "field": "statement",
+    "node_id": "mg:ce0a6038-3348-5f22-aad4-cec07c508522",
+    "polarity": "affirmed",
+    "quote": "单射",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1d2e6544-8de8-5c1d-aa03-adce9a1b2aa3"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "statement",
+    "node_id": "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      26,
+      30
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2d123f90-569f-5c89-855d-f36f9605a277"
+  },
+  {
+    "concept_id": "mc:quotient-vector-space",
+    "field": "name",
+    "node_id": "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852",
+    "polarity": "affirmed",
+    "quote": "商空间",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2869b96f-9829-5d91-bebb-22711930568f"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "statement",
+    "node_id": "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      29,
+      32
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a0623fbf-e563-50e5-aa79-99512d600b3b"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:0fed823e-868e-59aa-a92e-d2ea8cd62928",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      14,
+      18
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:503064e2-0eb8-59a5-973c-6042f6f0257f"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "name",
+    "node_id": "mg:0fed823e-868e-59aa-a92e-d2ea8cd62928",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      2,
+      4
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e7846d5a-fc53-55e7-8c8d-bb5ab49efe29"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8849d4fa-4903-5545-925f-2c606532850d"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      18,
+      20
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:54ce3d1d-1f50-57d3-85ef-2a75b9103c17"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:fd06993d-8f55-5981-8284-ff09c1ffc5a1",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:232c5459-db70-5b5f-8efd-1a302fd706c6"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "name",
+    "node_id": "mg:fd06993d-8f55-5981-8284-ff09c1ffc5a1",
+    "polarity": "affirmed",
+    "quote": "标准正交",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d83ac8bf-77fb-5261-961d-f21db3d7f660"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:fd06993d-8f55-5981-8284-ff09c1ffc5a1",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      20,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d2ba614b-1e24-5df4-84fd-c531ae567b42"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      18,
+      20
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6e1fdd04-7615-5652-a2fb-3e7218879d85"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "statement",
+    "node_id": "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+    "polarity": "affirmed",
+    "quote": "标准正交",
+    "range": [
+      57,
+      61
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7e70bab9-0f94-57fd-9d52-8c3bab785232"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "hypotheses/0",
+    "node_id": "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+    "polarity": "affirmed",
+    "quote": "线性无关",
+    "range": [
+      9,
+      13
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:906755b5-6f6f-59d2-bd67-1484766f3b9a"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:83a95ed5-f266-5048-aaa2-fc45c0533879"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7fdf534d-2b67-542c-9882-5659b04a97f9"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:bbd93622-301e-542a-b030-8403c46244df",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      6,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:85c66d58-4b40-5152-a6d5-18f7869b12bc"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:bbd93622-301e-542a-b030-8403c46244df",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7771a978-1e80-51d0-a017-3f228ea5fe11"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:a95d948e-7e12-5ffc-9387-40f3222b9add",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      6,
+      10
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:40927713-aa61-5bd7-923f-5bb937b94aad"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:feb7735a-e8e9-5270-a4be-04636b341d34",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      23,
+      26
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7a9239b6-d8da-5e71-9ca8-366521949b67"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:e08c8274-a81f-59b2-858f-520c4c0bf911",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d30de501-0a90-50e9-911f-eb8f6e12395d"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:e08c8274-a81f-59b2-858f-520c4c0bf911",
+    "polarity": "affirmed",
+    "quote": "一组基",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9f06ba69-01ca-521d-b5c9-8bd25cb4b311"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:a3d15cbe-ca67-52dc-a796-73bf695487d2",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e2c4e154-b669-5560-b8a1-db1ee43986a4"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "name",
+    "node_id": "mg:a97032f2-890f-5b2c-a5df-f5b99f982a00",
+    "polarity": "affirmed",
+    "quote": "线性映射",
+    "range": [
+      9,
+      13
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d3f26ce8-87a1-5c26-a1c7-53e5c34146d3"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:312d5783-eee6-5fb1-84a5-bb49185bb7b1",
+    "polarity": "affirmed",
+    "quote": "一组基",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:db3bb0b2-e693-5488-8977-c64e6511f03c"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:a51626af-3a1a-51e9-acb1-2a6d4f0cc4ae",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0431cae4-9f2a-58d9-b824-3e6be52b1ed7"
+  },
+  {
+    "concept_id": "mc:injectivity",
+    "field": "statement",
+    "node_id": "mg:d1656e56-9f2d-5895-84e3-52ef5b593ab0",
+    "polarity": "affirmed",
+    "quote": "单射",
+    "range": [
+      9,
+      11
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d709e45c-3993-51bc-9d0e-7f358ac61b1d"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:54c9c528-d44e-572d-875a-167c53ba0279",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:be3544f7-dd7f-5328-8ad3-b1738ebaa943"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:54c9c528-d44e-572d-875a-167c53ba0279",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      23,
+      25
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4555630f-3e27-5ae3-a6bd-dd67334ac5c4"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:69f2f8ee-e263-55b4-ba68-113fe046e1eb",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      18,
+      20
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3c3d613e-1661-5059-88b8-11488b64c94b"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "hypotheses/0",
+    "node_id": "mg:69f2f8ee-e263-55b4-ba68-113fe046e1eb",
+    "polarity": "affirmed",
+    "quote": "线性无关",
+    "range": [
+      9,
+      13
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1fb64cc8-81ce-5e6e-bdcb-a47cb860c137"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:cc9fc544-e748-503c-a439-86c027b98ca7",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c67a44bb-b06a-5d4b-a4c8-161abc95c61b"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "statement",
+    "node_id": "mg:cc9fc544-e748-503c-a439-86c027b98ca7",
+    "polarity": "affirmed",
+    "quote": "标准正交",
+    "range": [
+      4,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ef36638c-76ae-567a-82c9-4ca7f50fd594"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:cc9fc544-e748-503c-a439-86c027b98ca7",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:feec5526-e99e-5041-bab7-d597d712fc52"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:cc9fc544-e748-503c-a439-86c027b98ca7",
+    "polarity": "affirmed",
+    "quote": "正交基",
+    "range": [
+      6,
+      9
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:483f4dd8-0fd4-5aca-9b7d-ea276e6e0c47"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:390a6a77-745b-5548-82c6-c6baffa4fa63",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      6,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0f4d3310-60fa-52a5-ad3c-24230c6cbe75"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "statement",
+    "node_id": "mg:390a6a77-745b-5548-82c6-c6baffa4fa63",
+    "polarity": "affirmed",
+    "quote": "标准正交",
+    "range": [
+      1,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d4b49273-19fd-557c-a2d5-047f7df5f1a5"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:390a6a77-745b-5548-82c6-c6baffa4fa63",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0d178c92-ba58-5f48-9715-f9cc61bd4ae0"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:390a6a77-745b-5548-82c6-c6baffa4fa63",
+    "polarity": "affirmed",
+    "quote": "正交基",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8b4a60d0-dcb7-5f76-89fb-e087c3e36267"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983",
+    "polarity": "affirmed",
+    "quote": "紧致性",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5ae31285-7095-5902-aefc-2c04fd6d7c52"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:b7c8bf4c-0dc4-537c-b55e-1a41ee3910f3",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb537657-7fee-5748-813d-3dfa8be768ff"
+  },
+  {
+    "concept_id": "mc:sequential-compactness",
+    "field": "name",
+    "node_id": "mg:b7c8bf4c-0dc4-537c-b55e-1a41ee3910f3",
+    "polarity": "affirmed",
+    "quote": "序列紧致性",
+    "range": [
+      0,
+      5
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b9856a7c-ccbe-5a68-86b0-121ce05d7705"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:70ce5271-8fa4-5717-8129-d1ce7f399161",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3cd45369-ca8f-53e3-b9e0-e0f44e1cfdb4"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:7fa08730-d175-563b-a7ee-642a520b38b4",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5ac6b42a-711e-5374-9a21-ce1cd91baadb"
+  },
+  {
+    "concept_id": "mc:cauchy-sequence",
+    "field": "statement",
+    "node_id": "mg:7fa08730-d175-563b-a7ee-642a520b38b4",
+    "polarity": "affirmed",
+    "quote": "柯西列",
+    "range": [
+      14,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d993ebb9-a5b2-5779-9c81-a65eab0f3faa"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:1e249a51-2c1e-5792-acd4-f583b65ad4c9",
+    "polarity": "affirmed",
+    "quote": "紧致性",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e0d1ebd7-1502-5098-b805-1503f70b39f8"
+  },
+  {
+    "concept_id": "mc:sequential-compactness",
+    "field": "statement",
+    "node_id": "mg:1e249a51-2c1e-5792-acd4-f583b65ad4c9",
+    "polarity": "affirmed",
+    "quote": "序列紧致",
+    "range": [
+      13,
+      17
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b7baa503-abb3-5793-9955-fd5d6bc49177"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:21a5c2ce-66f2-54e9-9707-80ffc38ea62c",
+    "polarity": "affirmed",
+    "quote": "紧致空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f24b0629-ef2f-593c-9d26-6f0b435706ae"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1b26997a-bbf5-5b9b-8237-bf3e28d0aff9"
+  },
+  {
+    "concept_id": "mc:continuity",
+    "field": "statement",
+    "node_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+    "polarity": "affirmed",
+    "quote": "连续映射",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5ab4be5e-c846-5ebb-80f6-be24c7ae588a"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:b0f2b03e-5cf4-5977-bf54-23b59270bdb3",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:28d0ec38-ed96-5aee-8803-d58bb7cfcb16"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:c7125b07-28d4-588c-b6d2-ba763a344877",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4813da7a-1308-5ce2-8368-d1be5ff90da0"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:bec11f85-3603-5d06-a349-bd991fc7d183",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5a2f93bf-84e1-5800-8be8-eba5c36ee591"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:e1f46efb-92d9-5c58-94ae-3c8de0864a71",
+    "polarity": "affirmed",
+    "quote": "紧致性",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:449678e5-bf9f-5463-90e8-48120408826c"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "statement",
+    "node_id": "mg:053e5669-60b0-539a-bf71-54d054943ebd",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      29,
+      31
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:02d290f2-0d61-5a17-a7db-39d7af4ca7e8"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:86980a84-cd02-5772-a0d1-7111787dac1e",
+    "polarity": "affirmed",
+    "quote": "紧致性",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:71ae3c81-7e56-58fe-92e6-82563206646c"
+  },
+  {
+    "concept_id": "mc:sequential-compactness",
+    "field": "statement",
+    "node_id": "mg:86980a84-cd02-5772-a0d1-7111787dac1e",
+    "polarity": "affirmed",
+    "quote": "序列紧致",
+    "range": [
+      24,
+      28
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:259cae15-0af7-5d86-b4b5-b1186e2b5e38"
+  },
+  {
+    "concept_id": "mc:cauchy-sequence",
+    "field": "statement",
+    "node_id": "mg:86980a84-cd02-5772-a0d1-7111787dac1e",
+    "polarity": "affirmed",
+    "quote": "柯西列",
+    "range": [
+      29,
+      32
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:dcc5e7b7-fdab-5c1c-b54d-b196e541d889"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:3151da56-dc46-5bc7-9682-3ee59838e871",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2ff4166a-cbae-5a67-8419-a20f76c7d783"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:30ea2222-1b95-53ff-84d1-41f490482080",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2fdbd7d7-3e51-5f1a-a9e6-eebe9e8c9a2e"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/0",
+    "node_id": "mg:2a2d5135-8934-5f00-bd53-0fbfa9df4d1a",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4e48eae8-2d78-5a7c-883c-80291baa8d8b"
+  },
+  {
+    "concept_id": "mc:cauchy-sequence",
+    "field": "statement",
+    "node_id": "mg:cb7b30c8-900e-509a-bd74-6e50c2ad835c",
+    "polarity": "affirmed",
+    "quote": "柯西列",
+    "range": [
+      2,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6e0379ea-c945-51d0-84a1-f3fadcc21de8"
+  },
+  {
+    "concept_id": "mc:algebraic-field",
+    "field": "name",
+    "node_id": "mg:f75cf048-95c9-514a-b305-51b72319a6ff",
+    "polarity": "affirmed",
+    "quote": "分式域",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9b8c712f-6e07-52dd-9c19-f299aae6ab4b"
+  },
+  {
+    "concept_id": "mc:ring",
+    "field": "name",
+    "node_id": "mg:f75cf048-95c9-514a-b305-51b72319a6ff",
+    "polarity": "affirmed",
+    "quote": "环的",
+    "range": [
+      1,
+      3
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f9e88c1e-6b0a-55c5-8d14-893b43f2c32d"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "statement",
+    "node_id": "mg:9dbecd84-5277-5059-a00c-a22ca8daf158",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      35,
+      39
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cfdad392-8ee8-5946-9d0d-842c82c35a0f"
+  },
+  {
+    "concept_id": "mc:ring",
+    "field": "statement",
+    "node_id": "mg:db498633-47d9-5e08-83ad-685960b79e49",
+    "polarity": "affirmed",
+    "quote": "含幺环",
+    "range": [
+      0,
+      3
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fc24aebc-ba7a-5d2b-b21c-d7c27502e878"
+  },
+  {
+    "concept_id": "mc:ring",
+    "field": "name",
+    "node_id": "mg:860a4437-0fef-5a16-bccb-a8bde0069cc7",
+    "polarity": "affirmed",
+    "quote": "商环",
+    "range": [
+      6,
+      8
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1c549546-ca33-58ce-b9bb-1769ecae9b41"
+  },
+  {
+    "concept_id": "mc:algebraic-field",
+    "field": "name",
+    "node_id": "mg:4aa7dc5f-7335-5a83-9500-5492089b0a7b",
+    "polarity": "affirmed",
+    "quote": "分裂域",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1312ced9-dc73-58f5-abd5-ac2340006804"
+  },
+  {
+    "concept_id": "mc:ring",
+    "field": "statement",
+    "node_id": "mg:f7a23d45-2c91-52cb-8a46-c5c7aa3c4952",
+    "polarity": "affirmed",
+    "quote": "环同态",
+    "range": [
+      11,
+      14
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fb5958b1-719c-54ea-b776-416f56a7a8ea"
+  },
+  {
+    "concept_id": "mc:ring",
+    "field": "name",
+    "node_id": "mg:59da9592-4134-5dfd-b6ef-b16edd9666c9",
+    "polarity": "affirmed",
+    "quote": "商环",
+    "range": [
+      6,
+      8
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1a5e8514-1146-5ba1-a046-2de70087e1f5"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:daba3126-41a3-522b-85a0-b54941ac4932",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a43332f8-34c7-5118-a10a-dd0476d2ed18"
+  },
+  {
+    "concept_id": "mc:sigma-algebra",
+    "field": "name",
+    "node_id": "mg:daba3126-41a3-522b-85a0-b54941ac4932",
+    "polarity": "affirmed",
+    "quote": "σ-代数",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:da5904d7-6079-5876-9253-ff42e0531b40"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:f83cd7ff-c5d9-5610-b63d-8d765cacd247",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:76603b9c-7af7-5584-abdf-2f882ef60412"
+  },
+  {
+    "concept_id": "mc:sigma-algebra",
+    "field": "name",
+    "node_id": "mg:f83cd7ff-c5d9-5610-b63d-8d765cacd247",
+    "polarity": "affirmed",
+    "quote": "σ-代数",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:78565463-e228-5f4c-a891-b7493ea6a90a"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:f8454619-88cd-52b4-b6ae-0ce6ae6933c5",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b7a8b050-738a-51af-aea1-165b224a7849"
+  },
+  {
+    "concept_id": "mc:sigma-algebra",
+    "field": "name",
+    "node_id": "mg:f8454619-88cd-52b4-b6ae-0ce6ae6933c5",
+    "polarity": "affirmed",
+    "quote": "σ-代数",
+    "range": [
+      5,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0d31fe5c-13c5-533c-9740-3692c1efdd85"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "name",
+    "node_id": "mg:2ffe8392-cab2-55b3-9ea9-e36c32facb4c",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:563a83cc-a6f8-5e61-8cce-0b91e48ca64a"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:6c394c48-3aac-508d-8da8-f3e550ff38f6",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:96d4d192-f5d1-5d8e-aaf4-2ceee4a40dba"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:a7f9318b-1152-5566-b13c-f94d26f73504",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:906d0eda-d265-530e-bab5-e22ecc784806"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3544ebf1-5156-585a-9832-f1ae7ae228db"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ca72b622-ac63-5907-8855-277142392e0f"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:a5f8528b-5e8b-553b-9f06-dcfe55831bdc",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2c589dd1-f6af-551d-8196-370f58760cc9"
+  },
+  {
+    "concept_id": "mc:null-set",
+    "field": "name",
+    "node_id": "mg:a5f8528b-5e8b-553b-9f06-dcfe55831bdc",
+    "polarity": "affirmed",
+    "quote": "零测集",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:06b0b683-0f90-529d-8f3a-97937b18929b"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:ebcd5796-eb4b-5370-b2cb-a1e7fdbf092a",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0a721005-a2cb-5f29-969c-d3630ce537fc"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "name",
+    "node_id": "mg:ebcd5796-eb4b-5370-b2cb-a1e7fdbf092a",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6bcce250-46c5-5f90-a01f-f085ae68708e"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "statement",
+    "node_id": "mg:ebcd5796-eb4b-5370-b2cb-a1e7fdbf092a",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      28,
+      32
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6fb63656-5796-54bd-909e-695657e345f5"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "name",
+    "node_id": "mg:c2e1443a-b8ea-5768-ba45-d4acf6f2d24d",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6e887114-6e5b-5178-9c4f-ff11e5d9a88f"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:ea0980e5-33ec-5eac-bab2-bdb3c0dec230",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fde8664e-49c7-5617-a59a-70518e7d5248"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "name",
+    "node_id": "mg:cf7094f3-c069-5548-9a9a-00e0850489be",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      6,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c0669532-eef0-58eb-b233-92e4b07a7623"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "name",
+    "node_id": "mg:cf7094f3-c069-5548-9a9a-00e0850489be",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1d4a3506-11dd-5074-a187-66880d7ce689"
+  },
+  {
+    "concept_id": "mc:lebesgue-integrability",
+    "field": "name",
+    "node_id": "mg:5ab22744-8766-5ad8-9d40-eae83ff603e8",
+    "polarity": "affirmed",
+    "quote": "Lebesgue可积",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:edef2ff6-0e2a-5832-b732-58e365e5fb8b"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "name",
+    "node_id": "mg:8f409463-134c-53ae-ac62-24a2eaa50afb",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8919b98a-44db-54ca-8c96-0871aa1407d0"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:cfc60c0d-f5b5-5187-a291-67d957c8efee",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      21,
+      25
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0a7f1933-019e-5a43-ab2a-d9fb27878f27"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "statement",
+    "node_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      9,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:53df568c-7e53-5055-aba9-d6e217ef9c7b"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7a178bce-43fb-53a8-89fa-8bd7e5d63064"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:911b4d8a-8127-5f57-a2c7-cc3115337846"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      17,
+      19
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:05bb8ef4-7771-5659-a0fa-76a63f50354b"
+  },
+  {
+    "concept_id": "mc:dominated-convergence",
+    "field": "name",
+    "node_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+    "polarity": "affirmed",
+    "quote": "控制收敛",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3c2ec802-008c-5e47-8946-8440380fc6dd"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:e154f1ac-60e0-522a-be0b-1932f2e66e9e",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      47,
+      51
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b6f0c2db-606f-550b-805e-937c45c7912e"
+  },
+  {
+    "concept_id": "mc:lebesgue-integrability",
+    "field": "statement",
+    "node_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+    "polarity": "affirmed",
+    "quote": "Lebesgue可积",
+    "range": [
+      20,
+      30
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8e1e9e44-0b94-5c1b-962f-642631ec4808"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:8b0c056f-0adc-514b-8317-5b7412d706a1",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      28,
+      32
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:22ab882d-bf9c-576a-91d0-528f14717a87"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:fc24a5a7-e747-586a-aca3-011198a673a6",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:74e5f5e5-c72f-5b4f-a608-d2594900c276"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:c5218c06-bc0d-5b2c-acd6-0ba3f7cefe2f",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:162cd467-b541-5e76-b942-d290dff69950"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:3e6470b6-b9d0-5ad8-a5a1-95c70ba0312e",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f6db8ef8-9865-5467-8ab3-b9831169ee3d"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:df90dc6a-40ff-5f44-b78e-36d9a4638ad4",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:31fe12fb-9788-51b6-8df7-c09fec941bfd"
+  },
+  {
+    "concept_id": "mc:dominated-convergence",
+    "field": "name",
+    "node_id": "mg:df90dc6a-40ff-5f44-b78e-36d9a4638ad4",
+    "polarity": "affirmed",
+    "quote": "控制收敛",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:adefec6e-0b23-5e25-b616-d255b0701a5d"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:3fd05530-15ea-5755-9a30-8fe9de2df409",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      39,
+      43
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0a37b0a8-8c0c-5455-b99d-6b00067bb866"
+  },
+  {
+    "concept_id": "mc:dominated-convergence",
+    "field": "statement",
+    "node_id": "mg:3fd05530-15ea-5755-9a30-8fe9de2df409",
+    "polarity": "affirmed",
+    "quote": "控制收敛",
+    "range": [
+      60,
+      64
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a4b3dd62-c755-59cb-91e8-622ba62950bc"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:8a4e6c42-1400-5747-b644-46f5441eee2b",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      14,
+      18
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5441711f-05dd-516a-9808-9aafd3414e74"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:4ffcb812-6a0f-56d8-82e2-ae0896ddb40b",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      4,
+      7
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9f6256e4-4683-58a8-8394-31d903196940"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:68a50611-c8c9-50de-9a17-eaef5165f89b",
+    "polarity": "affirmed",
+    "quote": "全纯",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:acc67ef5-36f7-5098-9081-8629cacb4d65"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "hypotheses/0",
+    "node_id": "mg:1ff0499c-0677-5fcc-af4d-127f43ff045a",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      7,
+      10
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6881c458-0c7a-583c-9aba-257d00ed32d2"
+  },
+  {
+    "concept_id": "mc:cauchy-riemann",
+    "field": "name",
+    "node_id": "mg:1ff0499c-0677-5fcc-af4d-127f43ff045a",
+    "polarity": "affirmed",
+    "quote": "Cauchy–Riemann",
+    "range": [
+      0,
+      14
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b68fc256-ee94-5956-9284-343c668ed4a2"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "statement",
+    "node_id": "mg:7a0611f7-e753-5313-9b2e-6e60f4c5f975",
+    "polarity": "affirmed",
+    "quote": "线性映射",
+    "range": [
+      45,
+      49
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0abc4934-14ab-57d9-9d21-4562a80fc925"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:7a0611f7-e753-5313-9b2e-6e60f4c5f975",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      11,
+      14
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:13a3fa44-c3ac-58d6-b115-e7960309182a"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:8a745b9e-8939-576e-998f-2ee457ba9c52",
+    "polarity": "affirmed",
+    "quote": "全纯",
+    "range": [
+      9,
+      11
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9893aedd-c149-586d-a1ad-cb048b49f2d8"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:8d151d13-ed47-5fec-a0ce-36c210557524",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      9,
+      12
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb582d39-f24e-5ac2-af8b-0a92402474ec"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:9000054a-d509-50d7-bbd8-30ab5eb670f0",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      2,
+      5
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c7bada79-23e5-5208-ac5e-acd5c20aa369"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:e2d3abee-b7c7-5305-9b86-cb8bf727b9fd",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      0,
+      3
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e704472b-e318-54e8-98a0-82b8c959ca8e"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:833dd8f4-7953-51ca-bd4a-74a788458c8b",
+    "polarity": "affirmed",
+    "quote": "全纯",
+    "range": [
+      0,
+      2
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a5e874fa-0c88-50ca-940f-13c76612682b"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:567a3b88-877b-5bb5-a1d0-90d08ec37744",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      11,
+      14
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f58a34a6-fd84-5af2-992e-be71cb514e4b"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:b123e4a9-5ca3-55a8-8aae-9363f6c9d4f2",
+    "polarity": "affirmed",
+    "quote": "全纯",
+    "range": [
+      9,
+      11
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a76b448f-e18b-5f16-8dcf-845aef41683e"
+  },
+  {
+    "concept_id": "mc:holomorphic",
+    "field": "name",
+    "node_id": "mg:a8435c28-81ee-5270-9931-b643e85e45f4",
+    "polarity": "affirmed",
+    "quote": "复可微",
+    "range": [
+      9,
+      12
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:99904dbb-a925-571e-b758-5aaf0714726b"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "statement",
+    "node_id": "mg:d08b817c-788c-5891-9554-c197daa3b907",
+    "polarity": "affirmed",
+    "quote": "向量空间",
+    "range": [
+      5,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0e42290b-5318-5c03-b0eb-d4b295592ace"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:d08b817c-788c-5891-9554-c197daa3b907",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:482afe65-2e14-55b6-a5e0-dc7ae8f8f29a"
+  },
+  {
+    "concept_id": "mc:normed-space",
+    "field": "statement",
+    "node_id": "mg:e879f173-8ea6-58ec-942b-f7faf0a3d3b5",
+    "polarity": "affirmed",
+    "quote": "赋范空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c4d50ffe-11b1-5de6-8acc-cf45dd703eda"
+  },
+  {
+    "concept_id": "mc:quotient-vector-space",
+    "field": "name",
+    "node_id": "mg:e879f173-8ea6-58ec-942b-f7faf0a3d3b5",
+    "polarity": "affirmed",
+    "quote": "商范数",
+    "range": [
+      0,
+      3
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2a71348b-8e08-5131-8974-948dec7b1f81"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:e879f173-8ea6-58ec-942b-f7faf0a3d3b5",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      1,
+      3
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:727f33c6-8d50-590c-83b8-af8570621116"
+  },
+  {
+    "concept_id": "mc:banach-space",
+    "field": "name",
+    "node_id": "mg:91aad914-7fbe-5bc9-aa38-bdc11c79f5ea",
+    "polarity": "affirmed",
+    "quote": "Banach空间",
+    "range": [
+      0,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3b4001c3-0f4a-5152-aaec-590ccfc88bff"
+  },
+  {
+    "concept_id": "mc:quotient-vector-space",
+    "field": "statement",
+    "node_id": "mg:91aad914-7fbe-5bc9-aa38-bdc11c79f5ea",
+    "polarity": "affirmed",
+    "quote": "商范数",
+    "range": [
+      22,
+      25
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:307ad8e2-6170-5f90-b0fc-b29c1ab499e7"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:91aad914-7fbe-5bc9-aa38-bdc11c79f5ea",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      23,
+      25
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:876124e4-4ca6-5acc-9c44-423e839683ef"
+  },
+  {
+    "concept_id": "mc:banach-space",
+    "field": "name",
+    "node_id": "mg:8102f3f9-ea98-554d-aa2c-f122cfea089f",
+    "polarity": "affirmed",
+    "quote": "Banach空间",
+    "range": [
+      4,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:76882ecf-862c-5f4a-b32c-f65d6ad14ad4"
+  },
+  {
+    "concept_id": "mc:algebraic-field",
+    "field": "hypotheses/0",
+    "node_id": "mg:8102f3f9-ea98-554d-aa2c-f122cfea089f",
+    "polarity": "affirmed",
+    "quote": "标量域",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:687317fe-84bc-5e98-8fa4-1e70e8efdaa1"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:8102f3f9-ea98-554d-aa2c-f122cfea089f",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      25,
+      27
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:25a89362-8cc5-5228-b01a-c7d0c75b7907"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "statement",
+    "node_id": "mg:9bcc6c66-769e-5016-bf12-7c2d570b86f0",
+    "polarity": "affirmed",
+    "quote": "线性算子",
+    "range": [
+      56,
+      60
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0f19c847-5ed0-5470-bbda-bbc51840baf3"
+  },
+  {
+    "concept_id": "mc:bounded-linear-map",
+    "field": "statement",
+    "node_id": "mg:9bcc6c66-769e-5016-bf12-7c2d570b86f0",
+    "polarity": "affirmed",
+    "quote": "有界线性算子",
+    "range": [
+      54,
+      60
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fe6d00cf-0882-53ec-a481-31d7f77eb092"
+  },
+  {
+    "concept_id": "mc:normed-space",
+    "field": "name",
+    "node_id": "mg:9bcc6c66-769e-5016-bf12-7c2d570b86f0",
+    "polarity": "affirmed",
+    "quote": "赋范空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cd0db1ec-4969-5849-ac39-44ae31834460"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "statement",
+    "node_id": "mg:9bcc6c66-769e-5016-bf12-7c2d570b86f0",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      22,
+      24
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:86395df6-7b54-5a2a-b3d2-3a8eb4d6f929"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:9bcc6c66-769e-5016-bf12-7c2d570b86f0",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      61,
+      63
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b97da1ec-5ecd-554c-bac1-9b4ab4cd727d"
+  },
+  {
+    "concept_id": "mc:orthogonal-projection",
+    "field": "statement",
+    "node_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+    "polarity": "affirmed",
+    "quote": "正交投影",
+    "range": [
+      69,
+      73
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:de42cdad-2f13-5001-8304-f9d836886eff"
+  },
+  {
+    "concept_id": "mc:metric-projection",
+    "field": "name",
+    "node_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+    "polarity": "affirmed",
+    "quote": "闭凸集的最佳逼近",
+    "range": [
+      7,
+      15
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b4cf47c2-5508-521f-b12a-9bc3a1a02191"
+  },
+  {
+    "concept_id": "mc:convex-set",
+    "field": "name",
+    "node_id": "mg:e0541ece-891d-5ede-87a9-c009137f0639",
+    "polarity": "affirmed",
+    "quote": "凸集",
+    "range": [
+      8,
+      10
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:469b3995-ba38-5a5c-afc1-293d9a8e6f9e"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "name",
+    "node_id": "mg:13089381-2ed1-51ba-84ee-41f8ad9b0d02",
+    "polarity": "affirmed",
+    "quote": "正交补",
+    "range": [
+      14,
+      17
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5d1514a4-0293-5a60-946e-706f63fff5a3"
+  },
+  {
+    "concept_id": "mc:hilbert-space",
+    "field": "statement",
+    "node_id": "mg:13089381-2ed1-51ba-84ee-41f8ad9b0d02",
+    "polarity": "affirmed",
+    "quote": "Hilbert空间",
+    "range": [
+      1,
+      10
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5d278bad-b978-5272-8be2-bba4d404aeea"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      22,
+      24
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fb2596c2-1c33-5bf4-b433-d3392eaff1bf"
+  },
+  {
+    "concept_id": "mc:hilbert-space",
+    "field": "name",
+    "node_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+    "polarity": "affirmed",
+    "quote": "Hilbert空间",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:634dc4ec-d137-54e5-986e-b8e2da0562d2"
+  },
+  {
+    "concept_id": "mc:hilbert-space",
+    "field": "name",
+    "node_id": "mg:7abc577e-0488-5b84-9070-e126ceb04ec7",
+    "polarity": "affirmed",
+    "quote": "Hilbert空间",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3355babb-5830-53d5-8c0e-8776738ebb05"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "statement",
+    "node_id": "mg:7abc577e-0488-5b84-9070-e126ceb04ec7",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      45,
+      48
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cb6b269a-c74b-5e76-b55c-e3203e4eef73"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "name",
+    "node_id": "mg:4d81a19e-3c19-5b1f-9209-7860d7e9b963",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:48cfaed3-88d5-5fe2-8440-0d311bc4ffad"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "hypotheses/0",
+    "node_id": "mg:4d81a19e-3c19-5b1f-9209-7860d7e9b963",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:67a45b0d-fdb6-5343-8aea-9c91a0754163"
+  },
+  {
+    "concept_id": "mc:injectivity",
+    "field": "statement",
+    "node_id": "mg:4d81a19e-3c19-5b1f-9209-7860d7e9b963",
+    "polarity": "affirmed",
+    "quote": "单射",
+    "range": [
+      17,
+      19
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2df88827-3a55-507d-8e55-9e9546cfea97"
+  },
+  {
+    "concept_id": "mc:norm-convergence",
+    "field": "name",
+    "node_id": "mg:6bddb697-8bea-51ec-a471-3fc7e1fd62f0",
+    "polarity": "affirmed",
+    "quote": "范数收敛",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fad3f889-32b9-5ccd-af70-314b04fb7e4e"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:6bddb697-8bea-51ec-a471-3fc7e1fd62f0",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      8,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5a19ddc9-dae8-5df5-8b6e-d2dc643cf412"
+  },
+  {
+    "concept_id": "mc:linear-map",
+    "field": "name",
+    "node_id": "mg:2b88493b-2787-5c04-aad7-3889a08014a1",
+    "polarity": "affirmed",
+    "quote": "线性算子",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:218d2c50-f354-5f83-937b-09b736ae8cf5"
+  },
+  {
+    "concept_id": "mc:banach-space",
+    "field": "name",
+    "node_id": "mg:f0870106-cd04-5f0b-adf2-d9758db4588a",
+    "polarity": "affirmed",
+    "quote": "Banach空间",
+    "range": [
+      0,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3beba48f-3420-5f15-8bc1-b9cf8119677f"
+  },
+  {
+    "concept_id": "mc:cauchy-sequence",
+    "field": "statement",
+    "node_id": "mg:f0870106-cd04-5f0b-adf2-d9758db4588a",
+    "polarity": "affirmed",
+    "quote": "Cauchy列",
+    "range": [
+      3,
+      10
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:bda9b0e9-da4d-523e-8e36-4a9447bf02a6"
+  },
+  {
+    "concept_id": "mc:banach-space",
+    "field": "name",
+    "node_id": "mg:ad8eb0c1-68ac-5c55-b535-5261485e3580",
+    "polarity": "affirmed",
+    "quote": "Banach空间",
+    "range": [
+      4,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:abb1468c-cdc1-537c-80ee-d8006ce438fa"
+  },
+  {
+    "concept_id": "mc:algebraic-field",
+    "field": "hypotheses/0",
+    "node_id": "mg:ad8eb0c1-68ac-5c55-b535-5261485e3580",
+    "polarity": "affirmed",
+    "quote": "标量域",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d81158be-2349-59ad-8567-87bc57da28a7"
+  },
+  {
+    "concept_id": "mc:normed-space",
+    "field": "name",
+    "node_id": "mg:839035d0-d1be-5b4f-983e-d22572b5dff8",
+    "polarity": "affirmed",
+    "quote": "赋范空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:233edb5b-17a6-5960-b1b4-2d2f141a5ee6"
+  },
+  {
+    "concept_id": "mc:cauchy-sequence",
+    "field": "statement",
+    "node_id": "mg:839035d0-d1be-5b4f-983e-d22572b5dff8",
+    "polarity": "affirmed",
+    "quote": "Cauchy列",
+    "range": [
+      1,
+      8
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:aa1b255e-9e78-51df-ab4d-7612d84546e6"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:839035d0-d1be-5b4f-983e-d22572b5dff8",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      19,
+      21
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f93d4bad-8220-5c90-a7ec-a04cf92fd902"
+  },
+  {
+    "concept_id": "mc:metric-projection",
+    "field": "name",
+    "node_id": "mg:337cee99-8ca4-5569-bf52-3e092e86b40b",
+    "polarity": "affirmed",
+    "quote": "闭凸集的最佳逼近",
+    "range": [
+      7,
+      15
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:87985900-0ec3-53c0-9dd1-671b3f0200e9"
+  },
+  {
+    "concept_id": "mc:convex-set",
+    "field": "name",
+    "node_id": "mg:337cee99-8ca4-5569-bf52-3e092e86b40b",
+    "polarity": "affirmed",
+    "quote": "凸集",
+    "range": [
+      8,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:166428f6-67dc-5b74-a583-59ca3e5874c2"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "name",
+    "node_id": "mg:97651eff-2947-597e-9b1a-e0adf11dd069",
+    "polarity": "affirmed",
+    "quote": "正交补",
+    "range": [
+      14,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a2bc11ac-a089-5b54-bfb3-20751cd7e46e"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "hypotheses/0",
+    "node_id": "mg:d93022a1-f905-5447-8940-fd7312d7a0b2",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      22,
+      24
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9ccb54ce-af59-5c6c-9e74-f2231ff2288d"
+  },
+  {
+    "concept_id": "mc:hilbert-space",
+    "field": "name",
+    "node_id": "mg:d93022a1-f905-5447-8940-fd7312d7a0b2",
+    "polarity": "affirmed",
+    "quote": "Hilbert空间",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7da79bc3-2456-52d5-9a3d-523ff02f6539"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:d93022a1-f905-5447-8940-fd7312d7a0b2",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      46,
+      48
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:33ba09e5-2b06-556d-b416-b99ffd686ee7"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "statement",
+    "node_id": "mg:6d040c75-cdf3-5b75-abe9-d3698b1932a4",
+    "polarity": "affirmed",
+    "quote": "正交补",
+    "range": [
+      22,
+      25
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb47b301-a4c1-5d9f-aa05-183922515a94"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:75f40aed-e26f-5475-a3ef-0dde68f05c6a",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      65,
+      67
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:14090530-5570-53c9-8ba5-43c458b95465"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:3b1a54f7-9804-578f-bce3-b9a4b88a8beb",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d4c6c565-5f3e-5df6-898f-7b044454fe9a"
+  },
+  {
+    "concept_id": "mc:uniform-continuity",
+    "field": "statement",
+    "node_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+    "polarity": "affirmed",
+    "quote": "一致连续",
+    "range": [
+      13,
+      17
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8729b7b3-2acd-5c5b-81eb-0da7e29b25fc"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      34,
+      38
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2c3ae77d-a7d5-5e0a-801f-e502962338fa"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:adf302c8-c7cf-530c-92a7-fec3db155f29"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      3,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4310d691-b7b4-54b6-9055-b08d229f7289"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:27f14744-1729-5dd5-bf79-cd6807f6083a",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      2,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:534986c9-e798-5b08-a900-6f2d56c8f05d"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:27f14744-1729-5dd5-bf79-cd6807f6083a",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a847a07a-0d0f-59f7-96b0-13e65902cc86"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:259a3439-d1bc-5616-a2a0-4999e9435a31",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      7,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4cfadb33-fa96-5966-86ae-c7a29ab48fd4"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:259a3439-d1bc-5616-a2a0-4999e9435a31",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:df089491-bc72-56b8-be22-1e08ce25890e"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:e494d85e-41ef-559a-b890-f90fb1ed9f2f",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      2,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:044c076a-f762-5915-8891-5b052589e4c6"
+  },
+  {
+    "concept_id": "mc:fourier-series",
+    "field": "statement",
+    "node_id": "mg:e494d85e-41ef-559a-b890-f90fb1ed9f2f",
+    "polarity": "affirmed",
+    "quote": "Fourier系数",
+    "range": [
+      29,
+      38
+    ],
+    "review": "unresolved",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:dfc3d1f8-3e41-59fd-b272-f3bdda441633"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:e3094b20-42b4-5145-8a8f-0e938c9a7993",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      58,
+      60
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4a19a4bb-b9cf-5dc7-bd2b-34fef9f9f83a"
+  },
+  {
+    "concept_id": "mc:frequency-method",
+    "field": "name",
+    "node_id": "mg:e3094b20-42b4-5145-8a8f-0e938c9a7993",
+    "polarity": "affirmed",
+    "quote": "Fourier微分乘法对偶",
+    "range": [
+      11,
+      24
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:74c24256-f5a9-5275-91dc-de44c696a7fa"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:e3094b20-42b4-5145-8a8f-0e938c9a7993",
+    "polarity": "affirmed",
+    "quote": "Schwartz函数",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e3168d84-2a59-5d6a-97ad-49a3407aa7df"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:e471ea97-213a-5544-a6ed-7ea9786f88fa",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      19,
+      23
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:775fe46c-1f8b-5db0-8116-c04fc6905393"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:e471ea97-213a-5544-a6ed-7ea9786f88fa",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f9ac7011-f947-5997-bd10-2abed404e540"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:e471ea97-213a-5544-a6ed-7ea9786f88fa",
+    "polarity": "affirmed",
+    "quote": "Fourier反演",
+    "range": [
+      8,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:790d8250-155c-59b7-8e58-52c4a3cf8e7a"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:4ae62b82-c416-5ae4-8a65-14c843126955",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      8,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a3b70b23-2444-505e-a09a-4b771f6abb28"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:4ae62b82-c416-5ae4-8a65-14c843126955",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      12,
+      21
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0cba008e-82c2-523a-8daf-3218f195a95c"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "statement",
+    "node_id": "mg:eaad98cc-a68b-533c-b9b5-f11bdfccac3f",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:433d2ea1-8bf1-51c2-961e-640bfc73baae"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:eaad98cc-a68b-533c-b9b5-f11bdfccac3f",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4e37b883-27b5-5889-9136-47008ffec54d"
+  },
+  {
+    "concept_id": "mc:fourier-series",
+    "field": "name",
+    "node_id": "mg:eaad98cc-a68b-533c-b9b5-f11bdfccac3f",
+    "polarity": "affirmed",
+    "quote": "Fourier系数",
+    "range": [
+      0,
+      9
+    ],
+    "review": "unresolved",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ac217d78-d398-5db4-8179-0a08edbd01d5"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742",
+    "polarity": "affirmed",
+    "quote": "Lp",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:100fe95c-906e-5ebb-90ab-813599adc02e"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742",
+    "polarity": "affirmed",
+    "quote": "Schwartz函数",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7a48caa3-fcc7-51b1-991c-3023b216c56d"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "name",
+    "node_id": "mg:c1ca0e38-8ac7-5b76-b9ea-81461ee27742",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cb720813-99b9-579b-8c32-2e08657fa5ee"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      10,
+      14
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3ca5b585-19c1-51bb-aeaf-ac8bc0d52d8f"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      13,
+      15
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:62ca559a-c8e2-5399-a4a6-cdd93d332ae6"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "statement",
+    "node_id": "mg:12948c60-1c62-5c67-9b0b-f40ec9ec066a",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      81,
+      83
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:95c435b1-fe63-576f-92f5-ea92ca48e85e"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:90a6118e-deed-524f-92a8-abd2c1e794ed",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e7bd2668-a4ef-5fdc-bf91-23999b766980"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:90a6118e-deed-524f-92a8-abd2c1e794ed",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      43,
+      45
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3cf7dd96-144b-51b3-99f4-3d1977b0b9bd"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:a1939b0c-e83e-51bd-acfe-2d00f30d8643",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      18,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f1382fe2-882b-5895-bd57-7f060e81ae85"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:54b6520d-6a2a-5215-aa20-532b614c37cc",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      13,
+      15
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:92699da8-ead9-56b8-be22-d541a1e1208c"
+  },
+  {
+    "concept_id": "mc:fourier-series",
+    "field": "statement",
+    "node_id": "mg:54b6520d-6a2a-5215-aa20-532b614c37cc",
+    "polarity": "affirmed",
+    "quote": "Fourier正交部分和",
+    "range": [
+      0,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:acc371b3-1e7d-5ccd-8683-90c19c60cf8e"
+  },
+  {
+    "concept_id": "mc:uniform-convergence",
+    "field": "statement",
+    "node_id": "mg:54b6520d-6a2a-5215-aa20-532b614c37cc",
+    "polarity": "affirmed",
+    "quote": "一致收敛",
+    "range": [
+      55,
+      59
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1f6042ff-0dd1-5e94-85bd-d621b7706512"
+  },
+  {
+    "concept_id": "mc:null-set",
+    "field": "statement",
+    "node_id": "mg:54b6520d-6a2a-5215-aa20-532b614c37cc",
+    "polarity": "affirmed",
+    "quote": "零测集",
+    "range": [
+      104,
+      107
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:95a0b40e-e6a7-565b-a05b-9f53088c6986"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:54b6520d-6a2a-5215-aa20-532b614c37cc",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      94,
+      96
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cd26083c-53fb-5e99-bb58-71cc7482ef1f"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:b9e39a4a-705f-591a-8054-1e938d8ca435",
+    "polarity": "affirmed",
+    "quote": "Schwartz空间",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:018cb75c-6a60-534c-98b1-0da8bab647c0"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:b9e39a4a-705f-591a-8054-1e938d8ca435",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      47,
+      49
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e69a6dd8-44ab-5783-b2c3-59c99047ef2d"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:68ce0282-c2ab-50e0-a989-556c24379142",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:bccf3424-8c39-5c0e-a521-c2d4b0d9cdb9"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:68ce0282-c2ab-50e0-a989-556c24379142",
+    "polarity": "affirmed",
+    "quote": "Schwartz空间",
+    "range": [
+      10,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5c266d34-9183-5e76-957f-b7d53b01564a"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      48,
+      52
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a82dc770-f716-5330-aa76-4ebd2046a211"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a",
+    "polarity": "affirmed",
+    "quote": "Lp",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:db2603da-a975-5a2a-ae1e-7fdb0f72435d"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a",
+    "polarity": "affirmed",
+    "quote": "局部可积",
+    "range": [
+      25,
+      29
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb6176e7-b135-5afc-825b-2c68d74fa031"
+  },
+  {
+    "concept_id": "mc:holder",
+    "field": "hypotheses/0",
+    "node_id": "mg:5d61293e-ad9b-5d7e-bf48-00d7d5c34b9a",
+    "polarity": "affirmed",
+    "quote": "Hölder",
+    "range": [
+      0,
+      6
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:32c5ddb1-b297-5549-b852-e585f204e793"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:a505d172-bd6f-5323-b6ff-47021158424d",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      5,
+      14
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:541fd8f1-c017-5618-8f94-3faea6cc1303"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:f5f5d740-f264-522e-85b5-cef4323343bd",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      11,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f884cdaf-98ea-5d2f-b84d-7b65885e4079"
+  },
+  {
+    "concept_id": "mc:convolution",
+    "field": "name",
+    "node_id": "mg:4adc5d2d-24da-57ea-864b-6b88db64d117",
+    "polarity": "affirmed",
+    "quote": "分布卷积",
+    "range": [
+      7,
+      11
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:caa5fd54-fad9-5466-b6a2-b4ec14d7faf6"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "statement",
+    "node_id": "mg:d55d317c-1262-53ea-9221-41834e7c5593",
+    "polarity": "affirmed",
+    "quote": "紧支撑光滑",
+    "range": [
+      55,
+      60
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4e9a05c4-256d-52e2-9ebe-88ca0ae8e208"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:dea5d1ba-65c0-5b39-9306-a9b7cac8e3e3",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:011de214-23fd-50fb-9698-8a77ff3bd1d2"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:dea5d1ba-65c0-5b39-9306-a9b7cac8e3e3",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      3,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6268e998-3b25-5949-8bfa-f0d52681b665"
+  },
+  {
+    "concept_id": "mc:dominated-convergence",
+    "field": "statement",
+    "node_id": "mg:dea5d1ba-65c0-5b39-9306-a9b7cac8e3e3",
+    "polarity": "affirmed",
+    "quote": "控制收敛",
+    "range": [
+      33,
+      37
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4c75c637-3bd4-5191-8032-b73a8fc3bc17"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:5d05bb61-7b6a-51e2-9afe-8ed5cf048c45",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      2,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:65078c35-92ac-5cee-bf10-6eac446369a4"
+  },
+  {
+    "concept_id": "mc:lebesgue-integrability",
+    "field": "statement",
+    "node_id": "mg:5d05bb61-7b6a-51e2-9afe-8ed5cf048c45",
+    "polarity": "affirmed",
+    "quote": "绝对可积",
+    "range": [
+      22,
+      26
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c4db1180-be93-50df-9cc2-0d1db2b85c0f"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:5d05bb61-7b6a-51e2-9afe-8ed5cf048c45",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7634eaae-b370-54df-bce0-18d33eaa70aa"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:e2018854-532e-5757-90fc-adf055826212",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9623b37c-b4bf-59d9-afca-92cb606f2b04"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:d84857cc-ba46-56f1-91d7-728062d60127",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      9,
+      11
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ac681875-e5be-5242-b419-21033ad0eedf"
+  },
+  {
+    "concept_id": "mc:lebesgue-integrability",
+    "field": "statement",
+    "node_id": "mg:f337dd12-bc5e-54e0-b0a9-06b65f77ddc4",
+    "polarity": "affirmed",
+    "quote": "绝对可积",
+    "range": [
+      18,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a3bc8897-5e50-5ee9-a3cb-97332ca71bad"
+  },
+  {
+    "concept_id": "mc:frequency-method",
+    "field": "name",
+    "node_id": "mg:f337dd12-bc5e-54e0-b0a9-06b65f77ddc4",
+    "polarity": "affirmed",
+    "quote": "Fourier微分乘法对偶",
+    "range": [
+      11,
+      24
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:89e91eb0-eabd-5d17-af00-3c1acee1fcc1"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:f337dd12-bc5e-54e0-b0a9-06b65f77ddc4",
+    "polarity": "affirmed",
+    "quote": "Schwartz函数",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ffcc9969-5013-5cbb-ac9e-a216727af336"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:f33dc7d9-b436-5816-8a2e-08b72614cbc3",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:dd6aef1d-c637-5258-9785-3d546746c3dc"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:f33dc7d9-b436-5816-8a2e-08b72614cbc3",
+    "polarity": "affirmed",
+    "quote": "Fourier反演",
+    "range": [
+      8,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4d5e9c21-bcce-58fb-bc9a-c9e5e363e219"
+  },
+  {
+    "concept_id": "mc:dominated-convergence",
+    "field": "statement",
+    "node_id": "mg:f33dc7d9-b436-5816-8a2e-08b72614cbc3",
+    "polarity": "affirmed",
+    "quote": "控制收敛",
+    "range": [
+      49,
+      53
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0a955b83-dbfa-53e6-b589-de17eb6345b7"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:543373ef-c8ee-567c-bb16-725b6641bf8a",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      8,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3c50f9e3-41ba-5656-8ffc-e03d347f2231"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:543373ef-c8ee-567c-bb16-725b6641bf8a",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      12,
+      21
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7810cda0-e847-57cb-adc6-25787716a1d9"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:7fc1f2e5-476a-5109-9282-11bbd6a39b43",
+    "polarity": "affirmed",
+    "quote": "Lp",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2af080e7-2688-56c5-bd62-9033776891eb"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:7fc1f2e5-476a-5109-9282-11bbd6a39b43",
+    "polarity": "affirmed",
+    "quote": "Schwartz函数",
+    "range": [
+      0,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6163a96b-ded6-5654-b8f8-8a1029be7796"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "name",
+    "node_id": "mg:7fc1f2e5-476a-5109-9282-11bbd6a39b43",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:200a336b-c84b-53f9-97a0-8ef5d02fff94"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "statement",
+    "node_id": "mg:d7d78ff1-ea0b-5fda-894c-11cced966aba",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      13,
+      15
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:875802d3-be90-577c-9ebd-01b579b51d2a"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:d7d78ff1-ea0b-5fda-894c-11cced966aba",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      10,
+      14
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9f1d6e4e-904c-54ba-9be2-687960e5a5f5"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:d7d78ff1-ea0b-5fda-894c-11cced966aba",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      13,
+      15
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e4c2682b-00d4-50db-b129-6a3923fffbda"
+  },
+  {
+    "concept_id": "mc:dense-subset",
+    "field": "statement",
+    "node_id": "mg:d7d78ff1-ea0b-5fda-894c-11cced966aba",
+    "polarity": "affirmed",
+    "quote": "稠密",
+    "range": [
+      22,
+      24
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a0fb39a2-ed6d-5d58-9b04-0832badd456e"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:83083f97-8c85-5712-9a2e-e0b097e422fb",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2920d66e-3a66-56b8-85e4-ac45767e0174"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:3cd1d49f-2ce7-55a3-888a-e3c178886478",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      23,
+      25
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:aedbc83d-dece-5118-811a-587ae73e26f2"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:3cd1d49f-2ce7-55a3-888a-e3c178886478",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      0,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2b5efe2d-fa71-55d1-99a1-8c1760569845"
+  },
+  {
+    "concept_id": "mc:schwartz-space",
+    "field": "name",
+    "node_id": "mg:3cd1d49f-2ce7-55a3-888a-e3c178886478",
+    "polarity": "affirmed",
+    "quote": "Schwartz空间",
+    "range": [
+      10,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3ef32635-6bbe-5987-8b29-8909c1a51e41"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:3cd1d49f-2ce7-55a3-888a-e3c178886478",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      13,
+      15
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:69121986-68cc-515a-a7f1-11ff3c875d1d"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:38b420bf-3db5-58be-8a2a-c7da68a9624a",
+    "polarity": "affirmed",
+    "quote": "Lp",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2fd352eb-57a8-5138-9668-81d52f24b86b"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:38b420bf-3db5-58be-8a2a-c7da68a9624a",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      9,
+      11
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:307d7489-7693-507a-88e2-27affc6b48ad"
+  },
+  {
+    "concept_id": "mc:holder",
+    "field": "hypotheses/0",
+    "node_id": "mg:38b420bf-3db5-58be-8a2a-c7da68a9624a",
+    "polarity": "affirmed",
+    "quote": "Hölder",
+    "range": [
+      0,
+      6
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:514476aa-da62-5b37-b13e-1a852fa4ef3a"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:26f801fc-8e80-578f-944c-a81cfd316ce1",
+    "polarity": "affirmed",
+    "quote": "Fourier变换",
+    "range": [
+      11,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:32469fb9-332b-5d2e-abec-d66e71764047"
+  },
+  {
+    "concept_id": "mc:distributional-derivative",
+    "field": "statement",
+    "node_id": "mg:bcac5446-592e-5eca-96d0-516c077891bc",
+    "polarity": "affirmed",
+    "quote": "分布导数",
+    "range": [
+      4,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9ff6247b-5b18-59f1-95e3-3b44e8061cea"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:17540903-15de-5c25-8f1d-2a47bf7e7f11",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      1,
+      4
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d4c1f474-7a94-5152-bddf-f74a355c4146"
+  },
+  {
+    "concept_id": "mc:smooth-manifold",
+    "field": "statement",
+    "node_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c",
+    "polarity": "affirmed",
+    "quote": "光滑图册",
+    "range": [
+      59,
+      63
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8c6f8ec2-109a-5156-b88d-5d044cb6b615"
+  },
+  {
+    "concept_id": "mc:smooth-manifold",
+    "field": "name",
+    "node_id": "mg:865a8c1c-d98f-5c96-878b-dc3c9faa74e6",
+    "polarity": "affirmed",
+    "quote": "光滑流形",
+    "range": [
+      0,
+      4
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9a1f6d2e-8230-5701-a24f-706ff4f62d67"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:865a8c1c-d98f-5c96-878b-dc3c9faa74e6",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      1,
+      4
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9b766aa1-f2e1-54f7-85e6-c65320d6d181"
+  },
+  {
+    "concept_id": "mc:smooth-manifold",
+    "field": "name",
+    "node_id": "mg:183931fd-ad1c-5e6f-93ba-28e126613382",
+    "polarity": "affirmed",
+    "quote": "光滑流形",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6dae2a62-7b07-5d3b-94f5-1175d3a69cd3"
+  },
+  {
+    "concept_id": "mc:injectivity",
+    "field": "statement",
+    "node_id": "mg:63a6db0b-e4a7-53fe-9584-d8c497ad86c8",
+    "polarity": "affirmed",
+    "quote": "单射",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ca6ec649-615c-58d1-ba42-e75718d095ed"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:a16474a7-85f6-518b-8e60-d0de0039fc9e",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      8,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b3fcee78-d49a-566c-a63e-ead06b0fa1b8"
+  },
+  {
+    "concept_id": "mc:sigma-algebra",
+    "field": "hypotheses/0",
+    "node_id": "mg:315a6acc-ff4e-55f3-bd62-fb51a3678edb",
+    "polarity": "affirmed",
+    "quote": "σ代数",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2e986a93-ba9a-5fa7-9ab4-8a3c60d66aa3"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:8f3e1fd2-8430-5644-926f-718b16471c85",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:75a9601b-ec0f-511d-a7d7-3d5f29e6ea59"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "name",
+    "node_id": "mg:d9d28703-696e-5169-a84d-3683b9aa8f00",
+    "polarity": "affirmed",
+    "quote": "几乎必然",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7de0c8c7-7336-5eb3-8455-9efc9335939a"
+  },
+  {
+    "concept_id": "mc:sigma-algebra",
+    "field": "statement",
+    "node_id": "mg:00f080a3-bd5f-5573-8789-8c1f65eb08fe",
+    "polarity": "affirmed",
+    "quote": "σ代数",
+    "range": [
+      9,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:496120f0-4859-531e-87d0-66ef949aa27e"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "name",
+    "node_id": "mg:00f080a3-bd5f-5573-8789-8c1f65eb08fe",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ebfa27a9-3a45-583a-b827-c9ece73ca174"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "statement",
+    "node_id": "mg:b6671bcf-c0c8-5e5f-a8aa-68b3c560c6f3",
+    "polarity": "affirmed",
+    "quote": "可测映射",
+    "range": [
+      20,
+      24
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f7a1b016-db08-5aa1-a5c6-ac7a064fed5d"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "statement",
+    "node_id": "mg:acd0f200-6030-5953-807d-ded6d7f56c09",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      30,
+      34
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:cf1d3d39-1d5d-592b-a3cf-1c0949c93846"
+  },
+  {
+    "concept_id": "mc:cdf",
+    "field": "name",
+    "node_id": "mg:4960e1f1-67c5-5e27-a5b2-f7bcefc7a941",
+    "polarity": "affirmed",
+    "quote": "累积分布函数",
+    "range": [
+      0,
+      6
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a8816911-910b-54bc-97de-734681b90567"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:ccfea109-4d07-5f88-acc7-991183a49c49",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      16,
+      20
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ecbacab2-1ca5-5042-a05f-c6685e02045d"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:55147832-b10d-5d83-8451-0850dde059c5",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      84,
+      88
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eed19b35-7a9f-5015-8fec-220b761e4ea0"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:55147832-b10d-5d83-8451-0850dde059c5",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:16f08c0f-1c36-5fa8-af54-adab55a25683"
+  },
+  {
+    "concept_id": "mc:cdf",
+    "field": "name",
+    "node_id": "mg:55147832-b10d-5d83-8451-0850dde059c5",
+    "polarity": "affirmed",
+    "quote": "分布函数",
+    "range": [
+      10,
+      14
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b0b1137a-b189-57b4-ab5c-58558402ed0d"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:f10e031b-dbfb-52c8-8c7b-057e5317549e",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      92,
+      96
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f57f497b-6a2c-58e4-9272-4a7c8b3e496e"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "name",
+    "node_id": "mg:f10e031b-dbfb-52c8-8c7b-057e5317549e",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b6fb2bf2-d789-54bf-9855-684d85b37e1b"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:b5872970-eb93-5aa5-9aee-db0a248d2dbc",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2f26a4f5-6cfa-5014-a1cf-9702c337013c"
+  },
+  {
+    "concept_id": "mc:probability-space",
+    "field": "name",
+    "node_id": "mg:40b49806-0d19-51e6-8f7f-3a7192edd1d0",
+    "polarity": "affirmed",
+    "quote": "概率空间",
+    "range": [
+      3,
+      7
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:737b1ab2-1fec-5e1a-9b3a-1f81d11629bc"
+  },
+  {
+    "concept_id": "mc:cdf",
+    "field": "name",
+    "node_id": "mg:add9adc4-b0ca-5cbe-bb7d-6ca2a7404f31",
+    "polarity": "affirmed",
+    "quote": "累积分布函数",
+    "range": [
+      0,
+      6
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:03d295d8-1d80-592c-9ee3-6d944c311730"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "name",
+    "node_id": "mg:a8b375ca-8080-5fc2-8ff3-651c49fdf027",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0cc09efe-fb9e-52e7-9870-79b58d215987"
+  },
+  {
+    "concept_id": "mc:graph-connectivity",
+    "field": "name",
+    "node_id": "mg:4a86a3ad-53a9-5435-a5f7-a0fe2acc21a7",
+    "polarity": "affirmed",
+    "quote": "连通分量",
+    "range": [
+      0,
+      4
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:40002b52-e6a6-5240-9a87-8d3120a0ff3f"
+  },
+  {
+    "concept_id": "mc:group",
+    "field": "statement",
+    "node_id": "mg:66dc8ed2-6467-54cb-b55c-7bfc1cd6fd83",
+    "polarity": "affirmed",
+    "quote": "子群",
+    "range": [
+      16,
+      18
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:15a1712f-3996-5ebf-8e22-6c933d95b3b8"
+  },
+  {
+    "concept_id": "mc:group",
+    "field": "statement",
+    "node_id": "mg:3b323d59-3ba8-59cd-8366-d8d3a1d405d4",
+    "polarity": "affirmed",
+    "quote": "子群",
+    "range": [
+      28,
+      30
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d8be654b-926c-5418-8223-7c3713579e88"
+  },
+  {
+    "concept_id": "mc:logical-compactness",
+    "field": "name",
+    "node_id": "mg:29915848-a925-5c6a-b4b9-2b0da8deb545",
+    "polarity": "affirmed",
+    "quote": "一阶紧致性",
+    "range": [
+      2,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:161bc230-2418-5c0b-9d34-141d478d07cd"
+  },
+  {
+    "concept_id": "mc:measurable-map",
+    "field": "hypotheses/0",
+    "node_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+    "polarity": "affirmed",
+    "quote": "可测函数",
+    "range": [
+      18,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d06f535e-ae48-5d18-bd5e-21140544b98d"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      28,
+      32
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3c369a8f-3b58-52c9-a73f-f9a787a1c275"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d461ad48-76b2-5714-9366-af2a48cd098f"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "name",
+    "node_id": "mg:902c958f-1f48-5c42-99aa-80ea925fba21",
+    "polarity": "affirmed",
+    "quote": "正交性",
+    "range": [
+      20,
+      23
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:01123d4f-4b16-543b-b915-2dc661d81c41"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:c1f5973e-4f5b-5562-93ea-492e1ff593bb",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      20,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fa1710be-29a4-5978-80c2-d943766ce3a8"
+  },
+  {
+    "concept_id": "mc:holder",
+    "field": "name",
+    "node_id": "mg:c1f5973e-4f5b-5562-93ea-492e1ff593bb",
+    "polarity": "affirmed",
+    "quote": "holder",
+    "range": [
+      5,
+      11
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ab01d2c0-0a49-54bb-89de-9fac670b8b43"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "name",
+    "node_id": "mg:50554420-2262-5e2a-ab4f-817ac8d13619",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      16,
+      18
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a73ab892-53d6-5497-99fa-558b76c39988"
+  },
+  {
+    "concept_id": "mc:holder",
+    "field": "name",
+    "node_id": "mg:50554420-2262-5e2a-ab4f-817ac8d13619",
+    "polarity": "affirmed",
+    "quote": "holder",
+    "range": [
+      5,
+      11
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d8650feb-344a-594e-8677-f742e565cf88"
+  },
+  {
+    "concept_id": "mc:holder",
+    "field": "statement",
+    "node_id": "mg:b26fee1e-02c2-55f4-a359-9761aa8773fc",
+    "polarity": "affirmed",
+    "quote": "holder",
+    "range": [
+      54,
+      60
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c12777a6-3551-539d-9bf6-3df5a168dffa"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:081807a2-c1da-5684-b4b3-97bd7010b561"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "name",
+    "node_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+    "polarity": "affirmed",
+    "quote": "测试函数空间",
+    "range": [
+      4,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a3ec2e33-bff5-559f-9410-39ed57372130"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f72b66a5-376a-5064-a189-c48e0f295063"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      7,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4cd5c144-2f78-53fd-8488-c04ece1a3be7"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+    "polarity": "affirmed",
+    "quote": "L¹_loc",
+    "range": [
+      48,
+      54
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f1620bbb-5da5-5f3e-92e7-200c518ec205"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "statement",
+    "node_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+    "polarity": "affirmed",
+    "quote": "C_c^∞",
+    "range": [
+      6,
+      11
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:97ef958b-f2e1-58f8-8ece-2fc583dea7e9"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:69b6e269-b597-56ca-990a-20af05815b65"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      2,
+      4
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c46837f4-aa88-5356-b7d5-ea9e15eb820b"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+    "polarity": "affirmed",
+    "quote": "L¹_loc",
+    "range": [
+      2,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c51b45a2-6329-587c-a552-1e83201289f5"
+  },
+  {
+    "concept_id": "mc:regular-distribution",
+    "field": "name",
+    "node_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+    "polarity": "affirmed",
+    "quote": "正则分布",
+    "range": [
+      4,
+      8
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ef106c1f-5d5c-5942-9616-5b328b4c533f"
+  },
+  {
+    "concept_id": "mc:injectivity",
+    "field": "statement",
+    "node_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+    "polarity": "affirmed",
+    "quote": "单射",
+    "range": [
+      38,
+      40
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b6570561-b380-5041-9115-66057620abc3"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2db75475-358f-5b46-9fd0-4953ac943841"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      4,
+      6
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0fea1415-bccd-54d3-90f8-e67938b9133a"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "name",
+    "node_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+    "polarity": "affirmed",
+    "quote": "局部可积",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6482496e-a644-5aaa-b2c3-e688148a7117"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "name",
+    "node_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+    "polarity": "affirmed",
+    "quote": "弱偏导数",
+    "range": [
+      5,
+      9
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9cb9fb3e-e5cb-5521-ac6e-499add9d5d2e"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "statement",
+    "node_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+    "polarity": "affirmed",
+    "quote": "C_c^∞",
+    "range": [
+      21,
+      26
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b8f9dbba-37bb-5969-a1a5-5e147dc8b9ac"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      9,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6ebd2174-6675-5db6-bcf7-d50756102d3f"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      84,
+      86
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ada6b13d-0e4d-552c-9814-dfe3d9f52758"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+    "polarity": "affirmed",
+    "quote": "L¹_loc",
+    "range": [
+      84,
+      90
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:aecab588-dfa2-5a9c-8861-a26a3cd0d6f7"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "name",
+    "node_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+    "polarity": "affirmed",
+    "quote": "弱导数",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:161ce0cc-d165-58d6-a669-c9e40895a852"
+  },
+  {
+    "concept_id": "mc:distributional-derivative",
+    "field": "statement",
+    "node_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+    "polarity": "affirmed",
+    "quote": "分布导数",
+    "range": [
+      71,
+      75
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:8f54f7a8-8d3d-528f-8a11-3dde26fb4380"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:64b2899d-1e99-5136-bda0-c8ccbbcd5862"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "statement",
+    "node_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+    "polarity": "affirmed",
+    "quote": "弱导数",
+    "range": [
+      5,
+      8
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:83a1a5e1-b3f7-5f03-8839-ed52c18025c6"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "hypotheses/1",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "紧集",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:09f0de38-ca8f-5aa3-b2ed-61608ecc69d5"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:92707897-25c6-5ce1-8aac-3360700d6abb"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "Lᵖ",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:016f2ff4-4049-5d5f-91d8-1bbedc886626"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "statement",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "弱偏导",
+    "range": [
+      19,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:b011a85b-f2f5-50a2-bd44-02f0dad1e3ad"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "name",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "Sobolev 空间",
+    "range": [
+      3,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:97d213b5-93db-5844-9977-f8e80a57b774"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      71,
+      73
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1cb8f071-7231-57d7-8085-4c1049e2efe3"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fe576d4c-4e8c-53ec-b7d7-2982b099bcd0"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "Lᵖ",
+    "range": [
+      5,
+      7
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:13385c09-a335-5078-ac55-15ad24ef4297"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "name",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "弱梯度",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4b205a60-d56e-5ec7-8a6e-a54667d98610"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "statement",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "W¹ᵖ",
+    "range": [
+      6,
+      9
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:2bcd491a-3bf8-536b-88cb-432f9d253377"
+  },
+  {
+    "concept_id": "mc:norm-convergence",
+    "field": "hypotheses/1",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "范数收敛",
+    "range": [
+      11,
+      15
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:71d65b6f-985a-5b5f-9647-f01fe7729be9"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "hypotheses/1",
+    "node_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7bf28514-52a0-5eaf-9d0f-67256b916e0c"
+  },
+  {
+    "concept_id": "mc:banach-space",
+    "field": "statement",
+    "node_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+    "polarity": "affirmed",
+    "quote": "Banach 空间",
+    "range": [
+      31,
+      40
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3ea79a82-d470-5157-837f-58758dd613ff"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7e1a168e-48bf-565c-8221-87635bcfd0de"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "name",
+    "node_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+    "polarity": "affirmed",
+    "quote": "W¹ᵖ",
+    "range": [
+      0,
+      3
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:36ec3573-d2e1-51cb-b371-020312d9048d"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      27,
+      29
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:7076d14e-7a32-591a-a64e-51ea843bec15"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "statement",
+    "node_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      21,
+      23
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:32546a36-cc5c-51d3-9387-66019d732653"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c26240d6-c4ae-5e04-8224-909a867538c2"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "name",
+    "node_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+    "polarity": "affirmed",
+    "quote": "H¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3bfd3286-645a-5bbb-ac2e-37426b85248a"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      57,
+      59
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:1aed41ee-b9ae-55b1-999a-98c4d8ed573f"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "statement",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "内积",
+    "range": [
+      42,
+      44
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:03c9448d-7816-59f4-96b0-94254108f0b2"
+  },
+  {
+    "concept_id": "mc:hilbert-space",
+    "field": "statement",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "Hilbert 空间",
+    "range": [
+      46,
+      56
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:3bc8dc06-b903-58c6-accb-3bc2d3654128"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "hypotheses/0",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "a.e.",
+    "range": [
+      29,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e93d950a-325f-5593-9691-07df224c8b06"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "statement",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "H¹",
+    "range": [
+      20,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9d0ade69-db1d-5805-af66-afe56dd22fcf"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "statement",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "C_c^∞",
+    "range": [
+      9,
+      14
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:76032206-a5aa-5c8d-a8db-6367a23f96fa"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      23,
+      25
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:f43bca78-e1c6-538b-ae90-013314de78e9"
+  },
+  {
+    "concept_id": "mc:metric-projection",
+    "field": "name",
+    "node_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+    "polarity": "affirmed",
+    "quote": "闭凸投影",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:56504b61-3d32-56f9-aa74-abc07feef618"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0bf1e54a-5283-5f44-81d2-a873ac240606"
+  },
+  {
+    "concept_id": "mc:convex-set",
+    "field": "hypotheses/0",
+    "node_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+    "polarity": "affirmed",
+    "quote": "凸集",
+    "range": [
+      14,
+      16
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:0c8c99c8-885a-5eea-beed-b7156d5c4476"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "name",
+    "node_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:eb87ba56-b4fc-5ab5-88a8-5173a1d6c8c8"
+  },
+  {
+    "concept_id": "mc:convex-set",
+    "field": "name",
+    "node_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20",
+    "polarity": "affirmed",
+    "quote": "凸集",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:04eb2554-d000-5fde-bfda-77b70b968237"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      0,
+      3
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c199e723-84bb-5044-ba46-ec65469f4b90"
+  },
+  {
+    "concept_id": "mc:convex-set",
+    "field": "statement",
+    "node_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+    "polarity": "affirmed",
+    "quote": "凸集",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:248c4ff7-444d-58d2-bfd9-089177382e8a"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:9975c5d5-9237-58a7-964a-67b5b942762e"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:34b90777-8551-511f-9865-81e2ee84bdd0"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      30,
+      32
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:a04351a7-7ac8-571d-9e20-57f98cae4384"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+    "polarity": "affirmed",
+    "quote": "局部可积",
+    "range": [
+      20,
+      24
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:315b9d0e-1e4b-591e-9a49-794697b092d3"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "statement",
+    "node_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      6,
+      10
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:828b2c16-24d3-5550-9808-f13471c61a5b"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      17,
+      19
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:abdff534-03b1-5566-8875-a280a360c246"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+    "polarity": "affirmed",
+    "quote": "局部可积",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:5811acb1-5c2a-5688-b7b4-4454f5ac3e7a"
+  },
+  {
+    "concept_id": "mc:almost-everywhere",
+    "field": "name",
+    "node_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+    "polarity": "affirmed",
+    "quote": "几乎处处",
+    "range": [
+      18,
+      22
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:26dcf980-95ad-5b42-921f-3027432347db"
+  },
+  {
+    "concept_id": "mc:locally-integrable",
+    "field": "statement",
+    "node_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+    "polarity": "affirmed",
+    "quote": "局部可积",
+    "range": [
+      0,
+      4
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:ed393594-fbcd-52e6-a106-19bc1fe2df32"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "name",
+    "node_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:c7ea3131-9452-554f-bb8f-511db6a2b269"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      11,
+      13
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:35d6dad4-94b8-5dd6-983e-db93e431575d"
+  },
+  {
+    "concept_id": "mc:norm",
+    "field": "statement",
+    "node_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+    "polarity": "affirmed",
+    "quote": "范数",
+    "range": [
+      14,
+      16
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:13a51878-764a-553e-b4cb-f4279892f629"
+  },
+  {
+    "concept_id": "mc:measure-space",
+    "field": "name",
+    "node_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+    "polarity": "affirmed",
+    "quote": "测度空间",
+    "range": [
+      2,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d27bbab5-47e1-5f5e-8804-dc63550286ef"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      0,
+      2
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:163cae34-8964-5c14-99fe-93e6a705085d"
+  },
+  {
+    "concept_id": "mc:norm-convergence",
+    "field": "statement",
+    "node_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+    "polarity": "affirmed",
+    "quote": "L¹ 收敛",
+    "range": [
+      0,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:94b31068-bf76-59e5-92b3-b60f0f1bb049"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "hypotheses/0",
+    "node_id": "mg:561970db-6640-5644-88d0-9196e605f25e",
+    "polarity": "affirmed",
+    "quote": "L¹",
+    "range": [
+      4,
+      6
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:e669b4fd-e527-5bd4-a1d6-e0f679251a47"
+  },
+  {
+    "concept_id": "mc:norm-convergence",
+    "field": "statement",
+    "node_id": "mg:561970db-6640-5644-88d0-9196e605f25e",
+    "polarity": "affirmed",
+    "quote": "L¹ 收敛",
+    "range": [
+      38,
+      43
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:d16c9e82-d1a8-5c81-a2cd-da03ef30ab7f"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "name",
+    "node_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+    "polarity": "affirmed",
+    "quote": "L²",
+    "range": [
+      3,
+      5
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:4e183c33-64d2-5c85-9d01-350255a9a897"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "statement",
+    "node_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+    "polarity": "affirmed",
+    "quote": "弱梯度",
+    "range": [
+      35,
+      38
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:435b2815-137f-508c-bd33-353e77b8f085"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "name",
+    "node_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+    "polarity": "affirmed",
+    "quote": "H¹",
+    "range": [
+      12,
+      14
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:32cd0f4b-449f-5364-85a4-510119da36a4"
+  },
+  {
+    "concept_id": "mc:test-function",
+    "field": "hypotheses/0",
+    "node_id": "mg:2211d253-75d4-5f3a-95e8-f6fbc0df01e5",
+    "polarity": "affirmed",
+    "quote": "紧支撑光滑",
+    "range": [
+      7,
+      12
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:266fcda8-79f0-5371-b6db-45578024d188"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "statement",
+    "node_id": "mg:4dc835fa-348e-5942-aa18-da366bd58286",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      31,
+      33
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:6ee5aa95-600f-5282-9136-f8d36add87fe"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:2fd1a186-9af4-5ba1-96cf-bfdf3001a976",
+    "polarity": "affirmed",
+    "quote": "紧致性",
+    "range": [
+      5,
+      8
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:be72c245-eb99-51d9-8d6c-8030f62758da"
+  },
+  {
+    "concept_id": "mc:compactness",
+    "field": "name",
+    "node_id": "mg:408b9b37-6222-56be-9ae4-250da716c3a0",
+    "polarity": "affirmed",
+    "quote": "紧致",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:057a87c5-9aed-5c13-b5a0-6f89558993f3"
+  },
+  {
+    "concept_id": "mc:smooth-manifold",
+    "field": "hypotheses/0",
+    "node_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+    "polarity": "affirmed",
+    "quote": "光滑流形",
+    "range": [
+      11,
+      15
+    ],
+    "review": "low_unsampled",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:fd9d63b3-4c58-5ed5-a236-325866cef296"
+  },
+  {
+    "concept_id": "mc:finite-dimension",
+    "field": "hypotheses/0",
+    "node_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+    "polarity": "affirmed",
+    "quote": "有限维",
+    "range": [
+      3,
+      6
+    ],
+    "review": "reject",
+    "role": "role_unresolved",
+    "scope": "仅限该节点原有陈述与假设",
+    "source_matches": true,
+    "witness_id": "mw:82e8ddc0-4fa1-5f6d-81b1-73490d754178"
+  },
+  {
+    "concept_id": "mc:lebesgue-integrability",
+    "field": "statement",
+    "node_id": "mg:a1939b0c-e83e-51bd-acfe-2d00f30d8643",
+    "polarity": "explicit_absence",
+    "quote": "非L¹",
+    "range": [
+      21,
+      24
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "只对本条显式反例 f(x)=(1+|x|)^−3/4 的实轴全局绝对可积性，不推广至任意 L² 函数",
+    "source_matches": true,
+    "witness_id": "mw:2a351c39-2599-5861-93ee-4d60ae24a701"
+  },
+  {
+    "concept_id": "mc:continuity",
+    "field": "statement",
+    "node_id": "mg:22850c78-51ab-568d-9794-137d37f6dd85",
+    "polarity": "affirmed",
+    "quote": "连续",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "实轴 L¹ Fourier 变换的一致连续结论中同一谓词的上位连续性",
+    "source_matches": true,
+    "witness_id": "mw:635e2eb4-7af0-542e-ac87-eed237c5d9b4"
+  },
+  {
+    "concept_id": "mc:affine-plane",
+    "field": "name",
+    "node_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+    "polarity": "affirmed",
+    "quote": "实仿射平面",
+    "range": [
+      0,
+      5
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "二维、实域、任意点无固有原点",
+    "source_matches": true,
+    "witness_id": "mw:43e77903-da10-581d-b139-23394c26828e"
+  },
+  {
+    "concept_id": "mc:vector-space",
+    "field": "statement",
+    "node_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+    "polarity": "affirmed",
+    "quote": "二维向量空间",
+    "range": [
+      2,
+      8
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "实域二维",
+    "source_matches": true,
+    "witness_id": "mw:4de4bd7b-7190-53c9-b17b-ebc7aaf5c388"
+  },
+  {
+    "concept_id": "mc:basis",
+    "field": "statement",
+    "node_id": "mg:7382b89f-e121-55cb-9228-71fcdf3a67b0",
+    "polarity": "affirmed",
+    "quote": "一组基",
+    "range": [
+      88,
+      91
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "基属于位移空间，不是点集",
+    "source_matches": true,
+    "witness_id": "mw:89feda9d-5a76-5929-9b29-78ef4288faa9"
+  },
+  {
+    "concept_id": "mc:affine-plane",
+    "field": "statement",
+    "node_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+    "polarity": "affirmed",
+    "quote": "实仿射平面",
+    "range": [
+      1,
+      6
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "二维实仿射平面的既定平移作用",
+    "source_matches": true,
+    "witness_id": "mw:8b37bb57-94d8-5cc8-98d7-255753fffd7f"
+  },
+  {
+    "concept_id": "mc:plane-similarity",
+    "field": "name",
+    "node_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+    "polarity": "affirmed",
+    "quote": "相似",
+    "range": [
+      15,
+      17
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "统一正比例系数",
+    "source_matches": true,
+    "witness_id": "mw:59db3740-d42d-5394-9844-a5d607864ee8"
+  },
+  {
+    "concept_id": "mc:inner-product",
+    "field": "statement",
+    "node_id": "mg:1134291e-e826-5ddc-9fd9-b84deb3bd42c",
+    "polarity": "affirmed",
+    "quote": "正定实内积",
+    "range": [
+      23,
+      28
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "实位移空间，正定",
+    "source_matches": true,
+    "witness_id": "mw:245c9ff5-d923-5c62-b583-31ea5e3504e9"
+  },
+  {
+    "concept_id": "mc:cartesian-line",
+    "field": "statement",
+    "node_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+    "polarity": "affirmed",
+    "quote": "ax+by+c=0",
+    "range": [
+      27,
+      36
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "正交规范坐标；非零法向",
+    "source_matches": true,
+    "witness_id": "mw:1e1e78ab-c38c-5587-95d7-d30e14ccdf40"
+  },
+  {
+    "concept_id": "mc:affine-plane",
+    "field": "statement",
+    "node_id": "mg:321626b2-e347-50b7-88f5-a4d582bffc6c",
+    "polarity": "affirmed",
+    "quote": "实欧氏平面",
+    "range": [
+      1,
+      6
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "既定实欧氏平面",
+    "source_matches": true,
+    "witness_id": "mw:144bd998-4cf3-59ac-aa9b-ef1a4bfdfa45"
+  },
+  {
+    "concept_id": "mc:projective-plane",
+    "field": "name",
+    "node_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+    "polarity": "affirmed",
+    "quote": "实射影平面",
+    "range": [
+      0,
+      5
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "实射影平面和选定 Z≠0 仿射图",
+    "source_matches": true,
+    "witness_id": "mw:d0c1f15f-4435-5f05-81fd-a4395c09655c"
+  },
+  {
+    "concept_id": "mc:cartesian-line",
+    "field": "statement",
+    "node_id": "mg:b36aff9b-f907-530e-88ac-f319263030f8",
+    "polarity": "affirmed",
+    "quote": "ax+by+c=0",
+    "range": [
+      185,
+      194
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "非零仿射法向，图为 Z≠0",
+    "source_matches": true,
+    "witness_id": "mw:b96c251d-b4f3-51df-9be3-5481fabdc876"
+  },
+  {
+    "concept_id": "mc:projective-plane",
+    "field": "name",
+    "node_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+    "polarity": "affirmed",
+    "quote": "实射影平面",
+    "range": [
+      0,
+      5
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "胞腔同调使用对应拓扑结构",
+    "source_matches": true,
+    "witness_id": "mw:d8d4651b-1f8e-53a6-8fdc-f699ae1af831"
+  },
+  {
+    "concept_id": "mc:sobolev-space",
+    "field": "name",
+    "node_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+    "polarity": "affirmed",
+    "quote": "H¹",
+    "range": [
+      4,
+      6
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "一维实轴、p=2、非齐次 H¹",
+    "source_matches": true,
+    "witness_id": "mw:489b33ec-e918-5235-9022-76d06ac0ec44"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+    "polarity": "affirmed",
+    "quote": "Fourier",
+    "range": [
+      9,
+      16
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "HA-CONV 非酉角频率",
+    "source_matches": true,
+    "witness_id": "mw:ca99be5b-cfdf-55c3-86c9-9f7ded14b912"
+  },
+  {
+    "concept_id": "mc:frequency-method",
+    "field": "statement",
+    "node_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+    "polarity": "affirmed",
+    "quote": "\\xi\\widehat u\\in L^2",
+    "range": [
+      93,
+      113
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "实直线 H¹，p=2",
+    "source_matches": true,
+    "witness_id": "mw:5cc4fed8-eea8-5264-97db-0808559aeee3"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+    "polarity": "affirmed",
+    "quote": "L^2(\\mathbb R)",
+    "range": [
+      43,
+      57
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "实直线 Lebesgue 测度",
+    "source_matches": true,
+    "witness_id": "mw:971ad32a-ffaf-506a-822a-6c45f8431fba"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "statement",
+    "node_id": "mg:6e71e63a-65c5-5da8-b2e8-319db7dbda32",
+    "polarity": "affirmed",
+    "quote": "成立时弱导数满足",
+    "range": [
+      116,
+      124
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "成立时按几乎处处相等",
+    "source_matches": true,
+    "witness_id": "mw:b9f3c676-5762-550b-8cab-f78f66841414"
+  },
+  {
+    "concept_id": "mc:heat-equation",
+    "field": "name",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "热方程",
+    "range": [
+      3,
+      6
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "扩散系数 1，实轴，无源",
+    "source_matches": true,
+    "witness_id": "mw:b2f719c5-e556-559a-874d-64e6f6436d30"
+  },
+  {
+    "concept_id": "mc:fourier-transform",
+    "field": "name",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "Fourier",
+    "range": [
+      8,
+      15
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "连续频率、S 至 L² 的延拓",
+    "source_matches": true,
+    "witness_id": "mw:37bed739-dc0d-5f35-ac04-ec2d81c09ba3"
+  },
+  {
+    "concept_id": "mc:frequency-method",
+    "field": "proofs/0/text",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "时间差商乘子",
+    "range": [
+      491,
+      497
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "正时间，L² 算子强导数",
+    "source_matches": true,
+    "witness_id": "mw:6668ccee-4533-5502-8108-05b6bdbdad98"
+  },
+  {
+    "concept_id": "mc:weak-derivative",
+    "field": "statement",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "弱空间导数",
+    "range": [
+      198,
+      203
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "t>0，L²",
+    "source_matches": true,
+    "witness_id": "mw:1ebeaddb-3ffb-56fe-8449-22790931a1ac"
+  },
+  {
+    "concept_id": "mc:l2-energy-method",
+    "field": "proofs/0/text",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "该能量证明",
+    "range": [
+      1778,
+      1783
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "指定空间分布方程与强时间微分",
+    "source_matches": true,
+    "witness_id": "mw:d29f8c07-487c-5f0b-8b92-f4f89a87bffb"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:add3cf30-8581-5d4a-aa07-60cf743e7e97",
+    "polarity": "affirmed",
+    "quote": "L^2(\\mathbb R)",
+    "range": [
+      9,
+      23
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "实轴初值按 L² 等价类",
+    "source_matches": true,
+    "witness_id": "mw:aa0fb4d8-5c28-5e34-8668-517826425612"
+  },
+  {
+    "concept_id": "mc:wave-equation",
+    "field": "name",
+    "node_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+    "polarity": "affirmed",
+    "quote": "波动方程",
+    "range": [
+      5,
+      9
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "常波速 c>0，全实轴",
+    "source_matches": true,
+    "witness_id": "mw:7cacd909-1190-56ef-9a87-4adf752fa40e"
+  },
+  {
+    "concept_id": "mc:characteristic-coordinates",
+    "field": "proofs/0/text",
+    "node_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+    "polarity": "affirmed",
+    "quote": "另一族特征",
+    "range": [
+      386,
+      391
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "初始位移 C²、速度 C¹，经典解",
+    "source_matches": true,
+    "witness_id": "mw:68a0105b-5578-5970-b18e-0b17d9073737"
+  },
+  {
+    "concept_id": "mc:heat-equation",
+    "field": "name",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "polarity": "affirmed",
+    "quote": "热方程",
+    "range": [
+      15,
+      18
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "L、κ>0，无源有限区间",
+    "source_matches": true,
+    "witness_id": "mw:b96bc3ec-b015-5b3a-ab56-a8ddab37f20a"
+  },
+  {
+    "concept_id": "mc:pde-separation",
+    "field": "name",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "polarity": "affirmed",
+    "quote": "乘积分离",
+    "range": [
+      19,
+      23
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "X、T 非恒零，不要求处处非零",
+    "source_matches": true,
+    "witness_id": "mw:77361e2c-715b-52f1-b3f0-0b1f9cfc1321"
+  },
+  {
+    "concept_id": "mc:fourier-series",
+    "field": "proofs/0/text",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "polarity": "affirmed",
+    "quote": "Fourier 指数系完备性",
+    "range": [
+      842,
+      856
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "L² 范数级数，无需逐点",
+    "source_matches": true,
+    "witness_id": "mw:c8dd4c86-a7d7-5ab4-bd73-012706a649d2"
+  },
+  {
+    "concept_id": "mc:hilbert-basis",
+    "field": "statement",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "polarity": "affirmed",
+    "quote": "完备标准正交系",
+    "range": [
+      320,
+      327
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "有限区间，Lebesgue L²",
+    "source_matches": true,
+    "witness_id": "mw:aa612217-63b8-5468-b660-d32c825a806b"
+  },
+  {
+    "concept_id": "mc:orthogonality",
+    "field": "statement",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "polarity": "affirmed",
+    "quote": "标准正交系",
+    "range": [
+      322,
+      327
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "标准化含 √(2/L)",
+    "source_matches": true,
+    "witness_id": "mw:af7013e7-97bf-5bce-97f5-19f0e71fa147"
+  },
+  {
+    "concept_id": "mc:heat-equation",
+    "field": "name",
+    "node_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+    "polarity": "affirmed",
+    "quote": "热方程",
+    "range": [
+      17,
+      20
+    ],
+    "review": "accept",
+    "role": "core_object",
+    "scope": "L、κ>0，有限开区间，无源",
+    "source_matches": true,
+    "witness_id": "mw:c9d03266-ecf4-5dd2-8fb5-d05a3a1d53cf"
+  },
+  {
+    "concept_id": "mc:lp-space",
+    "field": "statement",
+    "node_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+    "polarity": "affirmed",
+    "quote": "L^2(0,L)",
+    "range": [
+      24,
+      32
+    ],
+    "review": "accept",
+    "role": "assumption",
+    "scope": "未要求初值有点值或端点兼容",
+    "source_matches": true,
+    "witness_id": "mw:3353a320-535b-53d8-a460-3112de9ade52"
+  },
+  {
+    "concept_id": "mc:l2-energy-method",
+    "field": "proofs/0/text",
+    "node_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+    "polarity": "affirmed",
+    "quote": "能量 \\(E(t)",
+    "range": [
+      1129,
+      1138
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "正时间闭条带上的连续代表及导数，零边界",
+    "source_matches": true,
+    "witness_id": "mw:4c396066-6ac9-5e7a-8385-59f929bec965"
+  },
+  {
+    "concept_id": "mc:uniform-convergence",
+    "field": "statement",
+    "node_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+    "polarity": "affirmed",
+    "quote": "一致收敛",
+    "range": [
+      293,
+      297
+    ],
+    "review": "accept",
+    "role": "conclusion",
+    "scope": "仅远离 t=0 的闭条带",
+    "source_matches": true,
+    "witness_id": "mw:5f2a4782-421c-5979-bfd2-bde9163c2ee5"
+  },
+  {
+    "concept_id": "mc:hilbert-basis",
+    "field": "proofs/0/text",
+    "node_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+    "polarity": "affirmed",
+    "quote": "完备标准正交系",
+    "range": [
+      73,
+      80
+    ],
+    "review": "accept",
+    "role": "proof_tool",
+    "scope": "有限区间 Lebesgue L²，与有限维代数基的有限组合表示区分。",
+    "source_matches": true,
+    "witness_id": "mw:34d83cdc-8836-5d54-93b9-52da7ed2ec17"
+  }
+]

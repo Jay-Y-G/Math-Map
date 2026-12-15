@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "forall-identity",
+  "source_node_alias": "FL-QUANTIFIER",
+  "target_statement": [
+    "forall",
+    "x",
+    [
+      "imp",
+      [
+        "pred",
+        "P",
+        [
+          [
+            "var",
+            "x"
+          ]
+        ]
+      ],
+      [
+        "pred",
+        "P",
+        [
+          [
+            "var",
+            "x"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "logic_system": "classical-fol-nd-fl-subset",
+  "signature": {
+    "constants": [
+      "k"
+    ],
+    "functions": {},
+    "relations": {
+      "P": 1
+    }
+  },
+  "assumptions": {},
+  "derivation": [
+    {
+      "step_id": "h",
+      "rule": "assume",
+      "conclusion": [
+        "pred",
+        "P",
+        [
+          [
+            "const",
+            "k"
+          ]
+        ]
+      ],
+      "premises": [],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "implication",
+      "rule": "impI",
+      "conclusion": [
+        "imp",
+        [
+          "pred",
+          "P",
+          [
+            [
+              "const",
+              "k"
+            ]
+          ]
+        ],
+        [
+          "pred",
+          "P",
+          [
+            [
+              "const",
+              "k"
+            ]
+          ]
+        ]
+      ],
+      "premises": [
+        "h"
+      ],
+      "scope": [],
+      "discharged_assumptions": [
+        "h"
+      ],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "out",
+      "rule": "forallI",
+      "conclusion": [
+        "forall",
+        "x",
+        [
+          "imp",
+          [
+            "pred",
+            "P",
+            [
+              [
+                "var",
+                "x"
+              ]
+            ]
+          ],
+          [
+            "pred",
+            "P",
+            [
+              [
+                "var",
+                "x"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "premises": [
+        "implication"
+      ],
+      "scope": [],
+      "discharged_assumptions": [],
+      "variable_conditions": {
+        "parameter": "k"
+      },
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    }
+  ],
+  "root_step": "out",
+  "checker_version": "1.0.0",
+  "verification_scope": "指定形式判断的实例证书；知识节点的规则模式及一般性结论维持原审核等级。",
+  "written_route": "先撤销 P(k)，再用不在外部前提与结论中的参数 k 全称化。",
+  "source_node_id": "mg:9dbea423-2f0a-5eca-9c7d-5dfc028f3ac6"
+}

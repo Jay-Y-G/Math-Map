@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "c8713ee831c547fa08afec0e96aaff7f3a7a92d8e351fff29ce478f0c4b77beb",
+  "routes": {
+    "TF215:VB-THOM-GENERAL": {
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "content_hash": "7fe17bdbee110463a4eb0b9a5a60753dbe4109dd9b0938002fd434b5a35431c3",
+      "steps": {
+        "TF215:VB-THOM-GENERAL:local": {
+          "text": "[local] 取定向平凡化开覆盖，从属选择可数良好覆盖 U₁,U₂,…。每个交集仍落在一个定向平凡化里，且由小强凸球定理光滑可缩。定向纤维正生成元由 VB-FIBER 给出；局部缩并由 VB-LOCAL 识别相对上同调和正类。正向过渡映射的行列式为正，故在公共纤维上匹配。W_j=U₁∪…∪U_j 具有给定的有限平凡化良好覆盖，由 VB-THOM-FINITE 得唯一 Thom 类 u_j 及同构。旧有限证明通过相对 Mayer–Vietoris，右乘闭类与连接按 VB-MV 的约定交换；当前不在无限阶段直接套有限归纳。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TO2211:VB-THOM-GENERAL": {
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "content_hash": "a7723f315a4353da7dd0a92855fe65d2893811666878f147c70ac55c9e2c8090",
+      "steps": {
+        "TO2211:VB-THOM-GENERAL:adapt": {
+          "text": "[adapt] 主证明 [local] 首先对给定的纤维定向调用 VB-ORIENTATION。任取光滑局部标架，它相对给定定向的符号局部常值。缩小邻域使符号恒定，负号时反转第一标架向量，得到正向平凡化 τᵢ:E|_{Vᵢ}→Vᵢ×ℝʳ。记 τ_{i,x}:E_x→ℝʳ 为其纤维坐标。在重叠的任一点 x，两套标架同向，故过渡 g_{ji}(x)=τ_{j,x}∘τ_{i,x}⁻¹ 属于 GL⁺(r,ℝ)。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TO2211:VB-THOM-GENERAL:sign": {
+          "text": "[sign] 在补零纤维对上比较。令 F=(ℝʳ,ℝʳ∖{0})，η∈Hʳ(F;ℤ) 为标准方向的正生成元。每个 g=g_{ji}(x) 都是 F 的自同构，因为它固定零点且把非零向量送到非零向量。由 VB-FIBER 的 [oriented]，g*η=sgn(det g)η。正行列式给 +1。由拉回的复合公式，τ_{j,x}*η=τ_{i,x}*(g*η)=τ_{i,x}*η，故两套坐标在共同纤维 (E_x,E_x∖{0_x}) 上指定同一正类。该作用涵盖 r=1，此时反射交换去零直线的两个分支，在约化零次上同调上取负。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 206
+        },
+        "TO2211:VB-THOM-GENERAL:finite-overlap": {
+          "text": "[finite-overlap] 应用 TF-GOOD 的小强凸正规球定理，取从属这族正向平凡化的可数良好覆盖 U₁,U₂,…。各 Ui 继承包含它的一个正向平凡化，并以投影到 F 拉回 η 得到局部类。非空有限交 I 可缩且仍在这些平凡化的定义域内。由 VB-LOCAL，在其中任一坐标内收缩 I 到 x∈I，保持纤维坐标不变，得到总空间补零对与该纤维对的同伦等价。纤维限制因而是同构，逐纤维相等推出各局部类在 I 上相等。各有限阶段 W_j=U₁∪…∪U_j 沿用 VB-THOM-FINITE，后续拼接沿用 TF215 的普通相对上链塔。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 472
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2c9516c2-b351-5e18-9755-d5d23914ac8e",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "TF215:VB-THOM-GENERAL",
+      "step_id": "TF215:VB-THOM-GENERAL:local",
+      "step_text_hash": "51237870ef279dbd75d2912d1381907e10b0edcd4f6f43a1e9e2c091c1e603e4",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:bundle",
+        "vb:thom",
+        "tf:convex"
+      ],
+      "review_id": "TO2211:relation:mg:2c9516c2-b351-5e18-9755-d5d23914ac8e",
+      "verification_level": "written_use_checked",
+      "actual_use": "[local] 取定向平凡化开覆盖，从属选择可数良好覆盖 U₁,U₂,…。每个交集仍落在一个定向平凡化里，且由小强凸球定理光滑可缩。定向纤维正生成元由 VB-FIBER 给出；局部缩并由 VB-LOCAL 识别相对上同调和正类。正向过渡映射的行列式为正，故在公共纤维上匹配。W_j=U₁∪…∪U_j 具有给定的有限平凡化良好覆盖，由 VB-THOM-FINITE 得唯一 Thom 类 u_j 及同构。旧有限证明通过相对 Mayer–Vietoris，右乘闭类与连接按 VB-MV 的约定交换；当前不在无限阶段直接套有限归纳。",
+      "target_application_scope": [
+        "TF215:VB-THOM-GENERAL 的 [local]。沿用给定定向、有限秩 r≥1 和普通整数奇异上同调。",
+        "TF-GOOD 依托小强凸正规球定理取得从属良好覆盖及其非空有限交的光滑可缩性。"
+      ],
+      "source_material": {
+        "alias": "VB-ORIENTATION",
+        "statement": "纤维定向为局部恒定相容的选择，即任一局部标架相对所选定向的符号是局部常值。可定向等价于能选一套过渡值落入 GL⁺(r,ℝ) 的平凡化。",
+        "hypotheses": [
+          "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+        ],
+        "revision": 1,
+        "route_id": "VB:vb-orientation",
+        "step_id": "VB:vb-orientation:adapt",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "offset": 0,
+        "route_text_sha256": "794f853dfb8ff081c9754de52408837707cad8210aa489a15a8579c2f5303480",
+        "step_text_hash": "4016d18c1ea0b0e23725dd4f5b44b6a5408afd3828fa55b6c8c7d8d72c4be704"
+      },
+      "fiber_material": {
+        "alias": "VB-FIBER",
+        "statement": "H^k(ℝʳ,ℝʳ∖{0};ℤ) 在 k=r 时为 ℤ，其余为零。选择纤维取向后，正类在同向圆盘的相对基本链上取值 +1；线性同构在生成元上乘 det 的符号。",
+        "hypotheses": [
+          "r≥1；标准整数系数与已选择的纤维取向。"
+        ],
+        "revision": 1,
+        "route_id": "VB:vb-fiber",
+        "step_id": "VB:vb-fiber:oriented",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "offset": 139,
+        "route_text_sha256": "9a6597f03ceeda4834afe7093497edd2bd0f6caa8cc5412f164aabf3d05af503",
+        "step_text_hash": "50049f0e6af779c34357f2586adef59682d26e4df184415e5059ce9afa0e8f2c"
+      },
+      "supplemental_proof_step": {
+        "route_id": "TO2211:VB-THOM-GENERAL",
+        "step_id": "TO2211:VB-THOM-GENERAL:adapt",
+        "path": [
+          "proofs",
+          2,
+          "text"
+        ],
+        "offset": 0,
+        "route_text_sha256": "a7723f315a4353da7dd0a92855fe65d2893811666878f147c70ac55c9e2c8090",
+        "step_text_hash": "5b4ea115154b51822f4b948e811e50327f07449600e19752c1268194eefaee71"
+      },
+      "historical_proof_step": {
+        "route_id": "VB:vb-thom-general",
+        "step_id": "VB:vb-thom-general:input",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "offset": 0,
+        "route_text_sha256": "e1bb9640f9b18ba50700f4cc97210df11fdc7402708426c1df88800bcae055d9",
+        "step_text_hash": "6fd2feca6d5d949be992c4115827ce01573d04f8e182073f41be8cc51db644ec"
+      }
+    }
+  ],
+  "legacy_proof_links": {}
+}

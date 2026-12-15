@@ -1,0 +1,914 @@
+[
+  {
+    "caution": "偏序→全序是加条件，不是每个偏序为全序",
+    "conditions": [
+      "固定集合论及文中所列对象"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "V14-SET-order",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "ca74acb5b62a0f722ac6ef2e6be4a36144ca4744f6bdf9bbe316c095b49a2612",
+      "quote": "非严格偏序≤是自反、反对称、传递的二元关系；全序另要求任意两元素可比较。良序是每个非空子集均有最小元的全序。全序不自动良序，良序化任意集合涉及AC。",
+      "range": [
+        0,
+        74
+      ]
+    },
+    "family": "order",
+    "id": "v301:V14-SET-order:order",
+    "node_id": "mg:afe035a0-6a66-56e2-83c3-ea7ead54de3e",
+    "objects": "二元关系≤；偏序/全序/良序",
+    "polarity": "conditional_or_definitional",
+    "role": "定义与加强条件",
+    "scope": "偏序允许不可比；全序须两两可比；良序另要求非空子集有最小元",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "局部有限不推出主理想有限",
+    "conditions": [
+      "非严格偏序；区间x≤y；区分局部有限和下方有限"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "CB-LOCALPOSET",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "072b83c683fbce7bd9f924d6c51b5b04e818ef43d55b42b6cc4e577ea55abf54",
+      "quote": "沿用旧偏序≤，区间[x,y]={z:x≤z≤y}。每个区间有限称局部有限；有限偏序必如此。链任意两点可比较，反链任意不同点不可比较。局部有限不保证主理想{z:z≤y}有限，如(Z,≤)。",
+      "range": [
+        0,
+        93
+      ]
+    },
+    "family": "order",
+    "id": "v301:CB-LOCALPOSET:order",
+    "node_id": "mg:8b76052c-7a6e-5987-8a3d-dabf4fa96759",
+    "objects": "局部有限偏序P、区间、链和反链",
+    "polarity": "conditional_or_definitional",
+    "role": "对象关系",
+    "scope": "区间有限；链内两两可比，反链两两不可比",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不同于逐点连续",
+    "conditions": [
+      "f:E→ℝ；δ可依赖ε但不能依赖x,y"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-D9D3FD7543",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "c59dc2d3d9dcea0e590767fe3c2ed9c2899f04525d1a7139955267ca189fcb3c",
+      "quote": "一致连续要求在整个定义域用同一个δ控制任意两点的函数值差。",
+      "range": [
+        0,
+        29
+      ]
+    },
+    "family": "continuity",
+    "id": "v301:K-D9D3FD7543:continuity",
+    "node_id": "mg:d9d3fd75-43f5-50af-9b05-fbb349552bd8",
+    "objects": "函数定义域、统一δ",
+    "polarity": "conditional_or_definitional",
+    "role": "对象属性",
+    "scope": "全定义域同一δ",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "逆命题不成立",
+    "conditions": [
+      "有限导数"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-47DD445C05",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "a0575223ddc09437d884cfa693a17c34001db789f8746fe02a4e45c721ca6f63",
+      "quote": "在内点可导的实函数必在该点连续。",
+      "range": [
+        0,
+        16
+      ]
+    },
+    "family": "continuity",
+    "id": "v301:K-47DD445C05:continuity",
+    "node_id": "mg:47dd445c-0592-501c-bb57-033f5f59b179",
+    "objects": "实函数内点",
+    "polarity": "conditional_or_definitional",
+    "role": "结论",
+    "scope": "有限导数；可导推出该点连续",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不能以方向导数存在代替",
+    "conditions": [
+      "U⊆Rⁿ 开，f:U→R^m，a∈U"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-509037D808",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "da227e75704fd0155ef1ecd126dd1d5c6d239c7bfa1312b8c43af4e35cba8549",
+      "quote": "f 在 a Fréchet 可微指存在线性 L 使 f(a+h)=f(a)+Lh+o(‖h‖)；L 唯一，记 Df(a)，标准基矩阵为 Jacobian。",
+      "range": [
+        0,
+        77
+      ]
+    },
+    "family": "differentiability",
+    "id": "v301:K-509037D808:differentiability",
+    "node_id": "mg:509037d8-0889-561c-9d8a-ce7c879f9879",
+    "objects": "f,a,L",
+    "polarity": "conditional_or_definitional",
+    "role": "定义",
+    "scope": "Fréchet可微的线性逼近；L唯一",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不是全局近似误差界",
+    "conditions": [
+      "U⊆Rⁿ 开，f:U→R^m，a∈U"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-509037D808",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "da227e75704fd0155ef1ecd126dd1d5c6d239c7bfa1312b8c43af4e35cba8549",
+      "quote": "f 在 a Fréchet 可微指存在线性 L 使 f(a+h)=f(a)+Lh+o(‖h‖)；L 唯一，记 Df(a)，标准基矩阵为 Jacobian。",
+      "range": [
+        0,
+        77
+      ]
+    },
+    "family": "approximation",
+    "id": "v301:K-509037D808:approximation",
+    "node_id": "mg:509037d8-0889-561c-9d8a-ce7c879f9879",
+    "objects": "f(a+h),线性Lh",
+    "polarity": "conditional_or_definitional",
+    "role": "局部过程",
+    "scope": "余项o(‖h‖)",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "商与像不是同一稳定对象",
+    "conditions": [
+      "T:V→W 线性"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-4A53BB639C",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "f66d724c88129e548bbca4fe7fdd9aae3c48203c69985f1df7bc6408b609b7ed",
+      "quote": "v+ker T↦T(v) 给出 V/ker T≅im T；有限维时 dim(V/U)=dim V−dim U。",
+      "range": [
+        0,
+        55
+      ]
+    },
+    "family": "equivalence",
+    "id": "v301:K-4A53BB639C:equivalence",
+    "node_id": "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+    "objects": "V/ker T,im T",
+    "polarity": "conditional_or_definitional",
+    "role": "同构",
+    "scope": "T线性；维数公式另有限维",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "保持原商对象与像的区别",
+    "conditions": [
+      "T:V→W 线性"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-4A53BB639C",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "f66d724c88129e548bbca4fe7fdd9aae3c48203c69985f1df7bc6408b609b7ed",
+      "quote": "v+ker T↦T(v) 给出 V/ker T≅im T；有限维时 dim(V/U)=dim V−dim U。",
+      "range": [
+        0,
+        55
+      ]
+    },
+    "family": "quotient",
+    "id": "v301:K-4A53BB639C:quotient",
+    "node_id": "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+    "objects": "V,ker T,V/ker T",
+    "polarity": "conditional_or_definitional",
+    "role": "构造",
+    "scope": "线性映射的核为子空间",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不推广到任意非闭无限维子空间",
+    "conditions": [
+      "U 为内积空间 V 的有限维子空间"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-652A6FA381",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "b6ed4ca25d8e6ad4b6d00110b9f64bd1001f255d7958220f0e0d1e903c1d3d78",
+      "quote": "V=U⊕U⊥；P_Ux=Σ⟨x,e_j⟩e_j 为唯一最近点，且 P_U²=P_U，ker P_U=U⊥。",
+      "range": [
+        0,
+        53
+      ]
+    },
+    "family": "decomposition",
+    "id": "v301:K-652A6FA381:decomposition",
+    "node_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "objects": "V,U,U⊥",
+    "polarity": "conditional_or_definitional",
+    "role": "直和",
+    "scope": "U为有限维子空间",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "距离来自内积范数，不是地理距离",
+    "conditions": [
+      "U 为内积空间 V 的有限维子空间"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-652A6FA381",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "b6ed4ca25d8e6ad4b6d00110b9f64bd1001f255d7958220f0e0d1e903c1d3d78",
+      "quote": "V=U⊕U⊥；P_Ux=Σ⟨x,e_j⟩e_j 为唯一最近点，且 P_U²=P_U，ker P_U=U⊥。",
+      "range": [
+        0,
+        53
+      ]
+    },
+    "family": "optimization",
+    "id": "v301:K-652A6FA381:optimization",
+    "node_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "objects": "x,P_Ux",
+    "polarity": "conditional_or_definitional",
+    "role": "唯一最近点",
+    "scope": "内积空间，U有限维",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不与拓扑连续对偶混同",
+    "conditions": [
+      "V 为 F 向量空间"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-41AC48DE39",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "9e8e03608b851d5b78adea8da7cc6f8240704949f9a61e2488d265b5d3cb15be",
+      "quote": "V*=Hom_F(V,F)。若 B=(b_i) 为有限基，定义 b^i(b_j)=δ_ij，则 (b^i) 为 V* 的基且 dim V*=dim V。",
+      "range": [
+        0,
+        76
+      ]
+    },
+    "family": "duality",
+    "id": "v301:K-41AC48DE39:duality",
+    "node_id": "mg:41ac48de-3976-5c73-be8d-be5eae3ac300",
+    "objects": "V,V*与双基",
+    "polarity": "conditional_or_definitional",
+    "role": "构造",
+    "scope": "对偶基和维数等式用有限基",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不同于矩阵物理面积",
+    "conditions": [
+      "T:V→W 线性"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-BD1BBAC5DE",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "d5df4b2d8cf3b8cf9a84397266115295d0ef65bdd3f54dd803134381ebd421e0",
+      "quote": "ker T={v:T(v)=0}，im T=T(V)，均为子空间；rank T=dim im T，nullity T=dim ker T。",
+      "range": [
+        0,
+        69
+      ]
+    },
+    "family": "dimension",
+    "id": "v301:K-BD1BBAC5DE:dimension",
+    "node_id": "mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424",
+    "objects": "ker T,im T,rank,nullity",
+    "polarity": "conditional_or_definitional",
+    "role": "定义",
+    "scope": "线性映射；维数分别取核与像",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "无附加拓扑",
+    "conditions": [
+      "群不默认交换；加法记号只在阿贝尔结构中使用。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-3D3FA10AF5",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "ab0c5821393e0eb6f92f92c2b837d058b6b9db0cb7140221b3e313c630c0a33d",
+      "quote": "∏_i G_i按坐标逐项运算成为群，单位元和逆元也逐坐标定义；本条为代数直积，不附加拓扑。",
+      "range": [
+        0,
+        45
+      ]
+    },
+    "family": "product",
+    "id": "v301:K-3D3FA10AF5:product",
+    "node_id": "mg:3d3fa10a-f53b-5b5b-bc26-3dcabe5bed94",
+    "objects": "群族G_i",
+    "polarity": "conditional_or_definitional",
+    "role": "直积构造",
+    "scope": "坐标运算；代数直积",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "一般子群不保证商群运算良定义",
+    "conditions": [
+      "映射保持指定运算；商群要求正规子群。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-52479B0AAA",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "2a932e022f32c808024956e212a00f41c5f48e18b505258d520ddd653db2e9cc",
+      "quote": "N正规时，陪集集G/N可定义(gN)(hN)=ghN，与代表元选择无关；投影G→G/N为满群同态。",
+      "range": [
+        0,
+        49
+      ]
+    },
+    "family": "quotient",
+    "id": "v301:K-52479B0AAA:quotient",
+    "node_id": "mg:52479b0a-aa1a-5b86-9321-2eeae4a41936",
+    "objects": "G,N,G/N",
+    "polarity": "conditional_or_definitional",
+    "role": "商构造",
+    "scope": "N正规",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "类内等价不等于元素身份",
+    "conditions": [
+      "固定集合论及文中所列对象"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "V14-SET-equiv",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "cefd9a0456cdc7cf5d3980cdf7689912c100ca68e4a75b905be18ee2ab79b6ae",
+      "quote": "R⊆A×A若自反、对称、传递，则为等价关系；[a]R={x∈A:xRa}，A/R={[a]R:a∈A}。商集可用分离与幂集构造，不默认代表元选择函数存在。",
+      "range": [
+        0,
+        77
+      ]
+    },
+    "family": "equivalence",
+    "id": "v301:V14-SET-equiv:equivalence",
+    "node_id": "mg:84997152-d324-5e00-979f-94dd20658bdc",
+    "objects": "R⊆A×A",
+    "polarity": "conditional_or_definitional",
+    "role": "等价关系",
+    "scope": "自反、对称、传递",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不默认选择代表元函数",
+    "conditions": [
+      "固定集合论及文中所列对象"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "V14-SET-equiv",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "cefd9a0456cdc7cf5d3980cdf7689912c100ca68e4a75b905be18ee2ab79b6ae",
+      "quote": "R⊆A×A若自反、对称、传递，则为等价关系；[a]R={x∈A:xRa}，A/R={[a]R:a∈A}。商集可用分离与幂集构造，不默认代表元选择函数存在。",
+      "range": [
+        0,
+        77
+      ]
+    },
+    "family": "quotient",
+    "id": "v301:V14-SET-equiv:quotient",
+    "node_id": "mg:84997152-d324-5e00-979f-94dd20658bdc",
+    "objects": "A/R",
+    "polarity": "conditional_or_definitional",
+    "role": "商集构造",
+    "scope": "R为等价关系",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不隐含Hausdorff或度量",
+    "conditions": [
+      "紧致默认开覆盖紧致；序列刻画需另外指定度量背景。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-62976A0270",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "8d3e438f57e077279ab6977d3e50d0acf5d30331595f0a10dbb8e85e089c59a4",
+      "quote": "空间X紧致指其每个开覆盖均有有限子覆盖；子集紧致指其子空间紧致。本库“紧致”不隐含Hausdorff。",
+      "range": [
+        0,
+        51
+      ]
+    },
+    "family": "topological_compactness",
+    "id": "v301:K-62976A0270:topological_compactness",
+    "node_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983",
+    "objects": "拓扑空间X",
+    "polarity": "conditional_or_definitional",
+    "role": "定义",
+    "scope": "每个开覆盖有有限子覆盖",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不是逻辑完备性",
+    "conditions": [
+      "K 非空紧 Hausdorff；标量完备"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-CFD316AE65",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "f095462292c57c624c1d05fdc79663277441fa30f08dc33927826f0dd1c1aa5c",
+      "quote": "非空紧 Hausdorff 空间 K 上，‖f‖∞=sup_K|f| 使 C(K,ℝ/ℂ) 成 Banach 空间。",
+      "range": [
+        0,
+        58
+      ]
+    },
+    "family": "completeness",
+    "id": "v301:K-CFD316AE65:completeness",
+    "node_id": "mg:cfd316ae-6584-5279-8255-f7966fc17d50",
+    "objects": "C(K),一致范数",
+    "polarity": "conditional_or_definitional",
+    "role": "结论",
+    "scope": "非空紧Hausdorff空间K",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不推广有限支集到L∞",
+    "conditions": [
+      "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-1D51822004",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "79f0f90d671e561e896d394cea1bdfe5b7584eb77a55691c3dcb70e5bede7503",
+      "quote": "对1≤p<∞，有限测度支集的可测简单函数在L^p中稠密。L^∞中的一般简单逼近可用一致台阶逼近，但不要求其支集有限测度。",
+      "range": [
+        0,
+        60
+      ]
+    },
+    "family": "density",
+    "id": "v301:K-1D51822004:density",
+    "node_id": "mg:1d518220-04a0-5187-9dd5-a817b0ddb277",
+    "objects": "可测简单函数,L^p",
+    "polarity": "conditional_or_definitional",
+    "role": "结论",
+    "scope": "1≤p<∞，有限测度支集；L∞另论",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "L²收敛不等于逐点或一致",
+    "conditions": [
+      "复L²按几乎处处相等取等价类；按|k|排序部分和"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-F79E20DF77",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "6431772f2a134e76511ef0de7d8a7dbef934ff1042e82420a9333e0a82eeffd1",
+      "quote": "e_k(x)=exp(ikx)，k∈ℤ，在 L²([−π,π],dx/(2π)) 中组成完备标准正交系；其对称部分和在L²范数中收敛。",
+      "range": [
+        0,
+        67
+      ]
+    },
+    "family": "limit",
+    "id": "v301:K-F79E20DF77:limit",
+    "node_id": "mg:f79e20df-776d-52be-9b7b-5acfb43710de",
+    "objects": "三角系统部分和",
+    "polarity": "conditional_or_definitional",
+    "role": "结论",
+    "scope": "L²([−π,π],dx/(2π))",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不能默认任意正交列完备",
+    "conditions": [
+      "H 为 Hilbert 空间，(e_j)_{j≥1} 为标准正交列"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-89E99928C7",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "fa7bec44b05dccd9e767fa26b1152874f955b633714eaa1f67a6db152976d149",
+      "quote": "对每个有限 N，P_Nx=Σ_{j≤N}⟨x,e_j⟩e_j，且 Σ_{j≤N}abs(⟨x,e_j⟩)²≤‖x‖²。若该族完备（有限线性组合在 H 中稠密），则 P_Nx→x 且 Parseval 等式成立。",
+      "range": [
+        0,
+        105
+      ]
+    },
+    "family": "decomposition",
+    "id": "v301:K-89E99928C7:decomposition",
+    "node_id": "mg:89e99928-c767-58d3-ad52-ab4e18eda620",
+    "objects": "H、正交列、P_N",
+    "polarity": "conditional_or_definitional",
+    "role": "投影过程",
+    "scope": "有限N；收敛与Parseval需完备正交列",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不意味着所有函数周期",
+    "conditions": [
+      "f∈L¹([−π,π])；实值版本"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-A90FED3F27",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "4e54325bfc013d309c0ff4f32a0fe879f4799993e8e267f96a61d28f4fddeb8f",
+      "quote": "2π周期可积函数的实Fourier系数按一个周期上的正交配对定义。",
+      "range": [
+        0,
+        33
+      ]
+    },
+    "family": "periodicity",
+    "id": "v301:K-A90FED3F27:periodicity",
+    "node_id": "mg:a90fed3f-27e3-5914-9bb1-2c71ef1e3550",
+    "objects": "2π周期可积函数",
+    "polarity": "conditional_or_definitional",
+    "role": "前提",
+    "scope": "一个周期正交配对",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "σ有限不推出有限",
+    "conditions": [
+      "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-6C394C483A",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "15d7f5e186d974f08479ac80f3bfad56b2407e107bdb0d2d351246aa81df997f",
+      "quote": "μ(X)<∞称有限测度；X为可数个有限测度可测集之并时称σ有限。σ有限不意味着全空间测度有限。",
+      "range": [
+        0,
+        47
+      ]
+    },
+    "family": "finite_discrete",
+    "id": "v301:K-6C394C483A:finite_discrete",
+    "node_id": "mg:6c394c48-3aac-508d-8da8-f3e550ff38f6",
+    "objects": "测度空间X",
+    "polarity": "conditional_or_definitional",
+    "role": "定义",
+    "scope": "有限测度与σ有限测度不同",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "测度非距离",
+    "conditions": [
+      "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-6C394C483A",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "15d7f5e186d974f08479ac80f3bfad56b2407e107bdb0d2d351246aa81df997f",
+      "quote": "μ(X)<∞称有限测度；X为可数个有限测度可测集之并时称σ有限。σ有限不意味着全空间测度有限。",
+      "range": [
+        0,
+        47
+      ]
+    },
+    "family": "measure_metric",
+    "id": "v301:K-6C394C483A:measure_metric",
+    "node_id": "mg:6c394c48-3aac-508d-8da8-f3e550ff38f6",
+    "objects": "μ(X)",
+    "polarity": "conditional_or_definitional",
+    "role": "测度属性",
+    "scope": "μ为测度",
+    "statement_status": "source_checked_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "删除前提可能失败",
+    "conditions": [
+      "非空；完备；T:X→X；统一q<1"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-813703B06F",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "d0079ddf9160d94951ae9fabf59918701850ce5759d686b843d4abfb50640f53",
+      "quote": "非空完备度量空间X上的自映射T若满足 d(Tx,Ty)≤q d(x,y)、0≤q<1，则有唯一不动点；任意迭代x_{n+1}=Tx_n收敛于它。",
+      "range": [
+        0,
+        72
+      ]
+    },
+    "family": "existence_uniqueness",
+    "id": "v301:K-813703B06F:existence_uniqueness",
+    "node_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+    "objects": "T:X→X",
+    "polarity": "conditional_or_definitional",
+    "role": "存在且唯一不动点",
+    "scope": "非空完备度量空间、自映射、0≤q<1",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "并非任意迭代收敛",
+    "conditions": [
+      "非空；完备；T:X→X；统一q<1"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-813703B06F",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "d0079ddf9160d94951ae9fabf59918701850ce5759d686b843d4abfb50640f53",
+      "quote": "非空完备度量空间X上的自映射T若满足 d(Tx,Ty)≤q d(x,y)、0≤q<1，则有唯一不动点；任意迭代x_{n+1}=Tx_n收敛于它。",
+      "range": [
+        0,
+        72
+      ]
+    },
+    "family": "recursion",
+    "id": "v301:K-813703B06F:recursion",
+    "node_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+    "objects": "x_{n+1}=Tx_n",
+    "polarity": "conditional_or_definitional",
+    "role": "迭代",
+    "scope": "压缩映射条件同原命题",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不是全局极小",
+    "conditions": [
+      "a为内点驻点；C²；Hessian正定"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-24F4578AD4",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "35223b109b2de8a07eedee120d1e63a11a200c5643d5b78c654312644d2faf40",
+      "quote": "若f在开邻域C²且Df(a)=0、H_f(a)正定，则a是严格局部极小值点。",
+      "range": [
+        0,
+        38
+      ]
+    },
+    "family": "optimization",
+    "id": "v301:K-24F4578AD4:optimization",
+    "node_id": "mg:24f4578a-d4e0-52eb-a83c-22b26d12c0ea",
+    "objects": "f,a,H_f(a)",
+    "polarity": "conditional_or_definitional",
+    "role": "严格局部极小",
+    "scope": "开邻域C²，Df(a)=0，H正定",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "正则性前提不表示奇异点实际存在",
+    "conditions": [
+      "f:U⊆Rⁿ→Rⁿ 为 C¹，det Df(a)≠0"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-3162013EEC",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "2aa96c43260ac90af687849ea9af8283f21bce6de1c2a7548d36c5502ba71aa6",
+      "quote": "逆函数定理给 a 附近 C¹ 局部逆，并有 D(f⁻¹)(f(a))=(Df(a))⁻¹。隐函数版本 F(x,y)=0 要求关于 y 的方阵 D_yF 可逆。",
+      "range": [
+        0,
+        79
+      ]
+    },
+    "family": "singularity",
+    "id": "v301:K-3162013EEC:singularity",
+    "node_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+    "objects": "Df(a),D_yF",
+    "polarity": "conditional_or_definitional",
+    "role": "regularity_boundary_not_occurrence",
+    "scope": "原逆函数定理的Df可逆条件；隐函数定理须另取方程F、光滑性及D_yF可逆等自身条件，不共享假设",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不可移植到一般非线性系统",
+    "conditions": [
+      "A 为实复 n 阶矩阵；连续系统 x′=Ax"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-D611608E64",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "5bd0eb8f6f2161c729204ac9a0681914abff0819fd1882b6e4097cf46bccb4b3",
+      "quote": "若所有特征值实部<0，则所有解指数衰减；若存在正实部特征值则不稳定；实部全≤0 且实部0的 Jordan 块全为1阶时 e^{tA} 在 t≥0 有界。",
+      "range": [
+        0,
+        76
+      ]
+    },
+    "family": "stability",
+    "id": "v301:K-D611608E64:stability",
+    "node_id": "mg:d611608e-6404-5273-b717-719ba73470c4",
+    "objects": "线性系统谱与Jordan块",
+    "polarity": "conditional_or_definitional",
+    "role": "条件结论",
+    "scope": "连续时间线性系统、特征值实部与块大小",
+    "statement_status": "reviewed_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不是一般空间粘合",
+    "conditions": [
+      "保留边ID含自环/重边；无边时非空图输出零长迹"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "GT-HIERHOLZER",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "83cb208937a6f6a6f43f810836d32a91928c8229c698b82f61eec557b7a5dc63",
+      "quote": "输入非零度顶点连通且全度偶的无向多重图，从有边点走未用边直到回起点；若仍有未用边，在当前闭迹有未用关联边处再建闭迹并插入。输出闭Euler迹。两奇点时先加一条临时边连两点，做闭迹后删临时边得到开迹。",
+      "range": [
+        0,
+        99
+      ]
+    },
+    "family": "gluing",
+    "id": "v301:GT-HIERHOLZER:gluing",
+    "node_id": "mg:84717edb-74af-5242-87fe-0a667591772a",
+    "objects": "无向多重图、闭迹",
+    "polarity": "conditional_or_definitional",
+    "role": "拼接过程",
+    "scope": "非零度顶点连通，全度偶；两奇点另处理",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不声称一般满射",
+    "conditions": [
+      "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "DR-PERIOD",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "f74917932a55cee8d19548e03148f56393ae93de407a30ec522bed8b274532a1",
+      "quote": "闭一形式的积分在端点固定的光滑同伦下不变；恰当形式在闭路上的周期为零。由此 H¹_dR(M) 映到光滑闭路同伦群的实加法特征，并因目标交换而经其阿贝尔化分解。此条不声称一般满射，也不自动识别连续基本群。",
+      "range": [
+        0,
+        101
+      ]
+    },
+    "family": "invariance",
+    "id": "v301:DR-PERIOD:invariance",
+    "node_id": "mg:86966763-c33f-5815-ba83-258f09463ddc",
+    "objects": "闭一形式、端点固定光滑同伦",
+    "polarity": "conditional_or_definitional",
+    "role": "积分不变量",
+    "scope": "闭形式与光滑同伦",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "乘积解不等于任意解；叠加另证",
+    "conditions": [
+      "有限区间 (0,L)，常数 L>0、κ>0，无源齐次 Dirichlet 边界。",
+      "乘积解的因子 X∈C²([0,L])，T∈C¹((0,∞))，两因子都非恒零，可取实或复值。",
+      "完备性采用 Lebesgue L²，第一变量线性；允许实函数视为复空间的实子空间。"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "COV-HEATMODES",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "0674c87208a2a769eafa2bbc483fd1f1af117cd77bbe0f7a603fe28815d982a9",
+      "quote": "设 \\(L,\\kappa>0\\)，在 \\((0,L)\\) 考察 \\(u_t=\\kappa u_{xx}\\)、\\(u(0,t)=u(L,t)=0\\)。每个非零的经典乘积解 \\(u=XT\\) 满足 \\(-X''=\\lambda X,\\ X(0)=X(L)=0,\\ T'=-\\kappa\\lambda T\\)。空间本征值恰为 \\(\\lambda_n=(n\\pi/L)^2\\)，\\(n\\ge1\\)，可选标准本征函数 \\(e_n(x)=\\sqrt{2/L}\\sin(n\\pi x/L)\\)，时间因子是常数乘 \\(e^{-\\kappa\\lambda_n t}\\)。\\((e_n)_{n\\ge1}\\) 在 \\(L^2(0,L;\\mathbb C)\\) 是完备标准正交系。",
+      "range": [
+        0,
+        328
+      ]
+    },
+    "family": "decomposition",
+    "id": "v301:COV-HEATMODES:decomposition",
+    "node_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+    "objects": "u=XT，正弦模态",
+    "polarity": "conditional_or_definitional",
+    "role": "乘积分离",
+    "scope": "有限区间齐次Dirichlet热方程",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不与开覆盖紧致混同",
+    "conditions": [
+      "任意集合大小一阶签名；非空语义；本路线的元理论用ZFC"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "MT-GENERAL-COMPACT",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "8773b4df13eed24431bf36b695f5dfeec86264240ab986157e4d88eca6f58369",
+      "quote": "任意L句子集Γ的每个有限子集有模型，则Γ有模型。更一般地，句法一致的句子理论可用集合大小的Henkin项模型构造模型。",
+      "range": [
+        0,
+        59
+      ]
+    },
+    "family": "generalization",
+    "id": "v301:MT-GENERAL-COMPACT:generalization",
+    "node_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+    "objects": "集合大小一阶语言",
+    "polarity": "conditional_or_definitional",
+    "role": "推广",
+    "scope": "句子集有限可满足",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不把普通任意偏序当良序",
+    "conditions": [
+      "ZF；良序集合A及可定义性质P，可带集合参数"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "ST-TRANSIND",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "3e2a80a25863c2caa11ef96aa6de3392f67fc4b5d68978ba06c3b3c57ea21548",
+      "quote": "若每个a∈A满足(∀b<a P(b))⇒P(a)，则∀a∈A P(a)。对任意序数均成立可推出可定义类On上的归纳模式。",
+      "range": [
+        0,
+        60
+      ]
+    },
+    "family": "proof_method",
+    "id": "v301:ST-TRANSIND:proof_method",
+    "node_id": "mg:873768a2-68e2-5930-95bd-ae294b3558ad",
+    "objects": "良序A、性质P",
+    "polarity": "conditional_or_definitional",
+    "role": "归纳",
+    "scope": "每点由所有前驱推出性质",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  },
+  {
+    "caution": "不混用演绎系统或ZFC与逻辑规则",
+    "conditions": [
+      "经典一阶逻辑；标准集合论元理论"
+    ],
+    "direction": "see exact assertion; no inferred graph edge",
+    "display_id": "K-5E472E9E75",
+    "evidence": {
+      "field": "statement",
+      "field_sha256": "2dd4085880088d7d0c24687a720dea585419800170a41f77a58bab8e10f6ed0e",
+      "quote": "本入口组织经典一阶逻辑（带等号、非空论域）。主线选自然演绎：语言与语法、语义、形式推导、可靠性及完备性是不同层次；ZFC属于非逻辑理论，不是逻辑推理规则。Hilbert系统与相继式演算作为可替代系统，不混用公理清单。",
+      "range": [
+        0,
+        108
+      ]
+    },
+    "family": "organization",
+    "id": "v301:K-5E472E9E75:organization",
+    "node_id": "mg:5e472e9e-7507-51da-a633-70754a0fec08",
+    "objects": "语法、语义、推导、可靠性与完备性",
+    "polarity": "conditional_or_definitional",
+    "role": "元层分类",
+    "scope": "经典一阶逻辑、非空论域",
+    "statement_status": "source_supported_statement",
+    "status": "developer_curated_pending_external"
+  }
+]

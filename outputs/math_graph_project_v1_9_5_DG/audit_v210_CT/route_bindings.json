@@ -1,0 +1,943 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "e13b233acc72b977a83d4d206922da4889b71fc4211d9e5d4eb3963a8166a300",
+  "routes": {
+    "CT210:K-365D60A31F": {
+      "target_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7",
+      "content_hash": "2e522dde096099125470300dd9e97e670e9d26e61c14a0f52cdf99b943e9c372",
+      "steps": {
+        "CT210:K-365D60A31F:KERNEL": {
+          "text": "[KERNEL] 设 φ:G→H 为任意群同态。由 φ(e_G)=φ(e_G)^2 得 φ(e_G)=e_H；由 φ(x)φ(x⁻¹)=e_H 得 φ(x⁻¹)=φ(x)⁻¹。核定义为 φ⁻¹({e_H})。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-365D60A31F:IFF": {
+          "text": "[IFF] 若 φ 单射，则核中 x 与 e_G 有相同像，故 x=e_G，且 e_G 确在核中。反向若核平凡且 φ(x)=φ(y)，则 φ(y⁻¹x)=φ(y)⁻¹φ(x)=e_H，故 y⁻¹x=e_G，x=y。无有限性条件；证明未使用商群或任何预设的正规子群。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 106
+        }
+      }
+    },
+    "CT210:K-20231DDA96": {
+      "target_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "content_hash": "238b2411dcfa0de4f0b36e808d7ef72be9b28782468d3f4f0654ffa612c6e852",
+      "steps": {
+        "CT210:K-20231DDA96:BOUND": {
+          "text": "[BOUND] 设 X,Y 为同一标量域 ℝ 或 ℂ 上的赋范空间，dim X=n<∞，Y 不限维且无需完备。n=0 时 T=0。n>0 时选基 e₁,…,eₙ，x=Σaᵢeᵢ；用有限维范数等价于 X 的原范数和坐标最大范数，得 max|aᵢ|≤C‖x‖。线性及三角不等式给 ‖Tx‖≤Σ|aᵢ|‖Teᵢ‖≤C(Σ‖Teᵢ‖)‖x‖。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-20231DDA96:CONT": {
+          "text": "[CONT] 将估计用于 x−x′，得全局 Lipschitz 连续。所引用的范数等价在 CORE200 路线中通过欧氏球紧致性建立，未调用一般线性映射的连续性。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 169
+        }
+      }
+    },
+    "CT210:K-631F025B1A": {
+      "target_id": "mg:631f025b-1ab5-568d-b42a-dc32d4c437c6",
+      "content_hash": "48796048f645ee25c0c8f9ce63ad028053a5341869d2bace535a841607032b2f",
+      "steps": {
+        "CT210:K-631F025B1A:SPECIAL": {
+          "text": "[SPECIAL] 设 V,W 为有限维实或复赋范空间。将有限维定义域有界性定理用于 V→W，即得有界与连续；该定理对值域维数无要求。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-631F025B1A:COMPLETE": {
+          "text": "[COMPLETE] 零维 V 只有零点。否则选基，写 Cauchy 列 x_j=Σaᵢⱼeᵢ。范数等价给 maxᵢ|aᵢⱼ−aᵢₖ|≤C‖x_j−x_k‖，故每个坐标 Cauchy，由 ℝ 或 ℂ 完备得极限 aᵢ。反向估计 ‖Σ(aᵢⱼ−aᵢ)eᵢ‖≤Σ|aᵢⱼ−aᵢ|‖eᵢ‖→0，故 V 完备。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 69
+        }
+      }
+    },
+    "CT210:K-3636A3AE6D": {
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "content_hash": "caeff9b0f8042b675e88ec4a069e885ae2dda88b238096b3b613e87723d7419d",
+      "steps": {
+        "CT210:K-3636A3AE6D:REMAINDERS": {
+          "text": "[REMAINDERS] 设 a 在开集 U⊂ℝⁿ，f:U→ℝᵐ 在 a Fréchet 可微；g 在 b=f(a) 的开邻域 V 中定义且在 b Fréchet 可微。按定义写 f(a+h)=b+Ah+r(h)，g(b+k)=g(b)+Bk+s(k)，其中 A=Df(a)、B=Dg(b)，r(h)=o(‖h‖)、s(k)=o(‖k‖)，令 r(0)=s(0)=0。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-3636A3AE6D:INNER": {
+          "text": "[INNER] 有限维定义域的线性映射有界性给 ‖Ah‖≤C‖h‖，故 k=Ah+r(h) 满足 ‖k‖≤(C+1)‖h‖（充分小 h），从而 b+k 落在 V。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 186
+        },
+        "CT210:K-3636A3AE6D:OUTER": {
+          "text": "[OUTER] 有限维到有限维线性映射有界性给 ‖Br(h)‖≤C′‖r(h)‖=o(‖h‖)。对 k≠0，‖s(k)‖/‖h‖≤(C+1)‖s(k)‖/‖k‖→0；k=0 时余项为零。因此复合余项 Br(h)+s(k)=o(‖h‖)，而主部为 B∘A。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 269
+        },
+        "CT210:K-3636A3AE6D:MATRIX": {
+          "text": "[MATRIX] 列坐标下，由线性映射复合的矩阵规则得 J(g∘f)(a)=Jg(b)Jf(a)，维数为 (ℓ×m)(m×n)。在原点置零、别处为 xy/(x²+y²) 的函数，两轴上为零但沿 y=x 恒为 1/2；偏导存在不足以给出 Fréchet 可微。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 398
+        }
+      }
+    },
+    "CT210:DG-CHAIN": {
+      "target_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "content_hash": "f71e06c9911c2d2db143c674ed138ee86a0e31547b8b0305522a8aca6ae10368",
+      "steps": {
+        "CT210:DG-CHAIN:CHARTS": {
+          "text": "[CHARTS] 给 p、F(p)、G(F(p)) 选图 φ、ψ、χ。缩小邻域使坐标复合有定义。切映射的坐标矩阵分别是 D(ψFφ⁻¹)、D(χGψ⁻¹)，各自在相应点取值。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:DG-CHAIN:EUCLID": {
+          "text": "[EUCLID] 由于 (χGψ⁻¹)∘(ψFφ⁻¹)=χGFφ⁻¹，欧氏链式法则给复合的导数矩阵等于上述两个矩阵按外函数在左的次序相乘。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 89
+        },
+        "CT210:DG-CHAIN:INTRINSIC": {
+          "text": "[INTRINSIC] 亦可直接从内在定义检验：对 v∈T_pM 与 G(F(p)) 处任意光滑函数芽 u，(dG·dF v)(u)=v((u∘G)∘F)=v(u∘(G∘F))。故映射相等，与坐标选择无关；换中间图时坐标变换的导数与逆变换的导数相消。由 v(u∘id)=v(u)，恒等映射的微分为恒等。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 160
+        }
+      }
+    },
+    "CT210:K-869DC715EA": {
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "content_hash": "0b7a5611407a56f95e8e33b0de0987884bc3828cc045de75439e438ce968b366",
+      "steps": {
+        "CT210:K-869DC715EA:IMAGE": {
+          "text": "[IMAGE] 设 K 非空紧、f:K→ℝ 连续。连续像紧定理给 S=f(K) 紧；任一覆盖 S 的开覆盖的逆像覆盖 K，故存在有限子覆盖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-869DC715EA:EXTREMA": {
+          "text": "[EXTREMA] 由 ℝ 中 Heine–Borel 的紧⇒闭且有界方向，S 有界且闭。实数完备性给 s=sup S、t=inf S；每个 ε>0 下 S 分别与 (s−ε,s+ε)、(t−ε,t+ε) 相交，故 s,t∈S。由像定义存在 x_max,x_min∈K 取得二值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "CT210:K-18CE894EA3": {
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "content_hash": "a846d958ef58f5232cbcd8b818b2efb58f5fb01caea0168f0e5a8a06cb05598e",
+      "steps": {
+        "CT210:K-18CE894EA3:EXTREMUM": {
+          "text": "[EXTREMUM] 设 a<b，f 在 [a,b] 连续且在 (a,b) 可导，f(a)=f(b)=c。[a,b] 闭有界，因 Heine–Borel 紧；最值定理给最大值和最小值。若 f 恒定，取中点。否则存在 x 使 f(x)>c 或 f(x)<c，相应的最大或最小值必在内点 ξ 取得。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-18CE894EA3:FERMAT": {
+          "text": "[FERMAT] 内点 ξ 可导，Fermat 驻点定理（左右差商符号相反而同趋一个数）给 f′(ξ)=0。连续性必须包括端点：f(0)=f(1)=0、f(x)=x (0<x<1) 反驳省略此条件的版本。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 149
+        }
+      }
+    },
+    "CT210:K-85A9AD935C": {
+      "target_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "content_hash": "0a55024a006926fc585ea4e5c644417a167f4e19ef98c61e2946917c8d78e893",
+      "steps": {
+        "CT210:K-85A9AD935C:ROLLE": {
+          "text": "[ROLLE] 设 a<b，f 在 [a,b] 连续、(a,b) 可导。令 m=(f(b)−f(a))/(b−a)，F(x)=f(x)−m(x−a)。F 继承连续性、可导性，且 F(a)=F(b)=f(a)。Rolle 给 ξ∈(a,b) 使 F′(ξ)=0；由导数的差商线性性 F′=f′−m，故 f′(ξ)=m。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CT210:K-F7AEAD2245": {
+      "target_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "content_hash": "4a00942dbc9d9f4dbdfb0ea6b4753e19f82419cbcf93f6a1adf2cdeda1748d75",
+      "steps": {
+        "CT210:K-F7AEAD2245:SUMS": {
+          "text": "[SUMS] 设 a<b，f:[a,b]→ℝ 有界，|f|≤M。按 Darboux 定义，L(P)、U(P) 是各小区间下确界、上确界乘长度之和。加细时每个子区间的下确界只升、上确界只降，故 L 升、U 降；取共同加细得任意 P,Q 有 L(P)≤U(Q)。于是 I₋=sup L≤I₊=inf U。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-F7AEAD2245:NECESSITY": {
+          "text": "[NECESSITY] 若带标记 Riemann 和对所有足够细的分割及所有标记一致趋 I，给 ε>0，选一个充分细 P，使两组标记所得之和各距 I 小于 ε/4。各区间可独立选近似其上、下确界的点，使相应和距 U(P)、L(P) 各小于 ε/4（例如函数值误差统一小于 ε/[4(b−a)]）。于是 U(P)−L(P)<ε。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 152
+        },
+        "CT210:K-F7AEAD2245:SUFFICIENCY": {
+          "text": "[SUFFICIENCY] 若任意 ε>0 可取 P 使 U(P)−L(P)<ε/2，则 I₋=I₊=I。对任意带标记 Q，将其与 P 合并，未被切割的 Q 小区间保留标记，被切割区间任取新标记。新和在 [L(P),U(P)] 内；原和与新和之差绝对值≤2M r mesh(Q)，r 是 P 的内分点数（每个受影响 Q 区间的长度至多 mesh(Q)）。令网格充分小使此误差<ε/2，便得到所有标记统一趋 I。r=0 或 M=0 时改标误差为零。a=b 时积分、上下和皆按约定为零。这里的 Darboux 判据与导数介值定理无关。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 317
+        }
+      }
+    },
+    "CT210:K-0A7DE30C94": {
+      "target_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "content_hash": "7835d6408f2e272102228fd27f9a618db6c4c14e46440669e7246f91c8b1ee09",
+      "steps": {
+        "CT210:K-0A7DE30C94:LINEAR_ORDER": {
+          "text": "[LINEAR_ORDER] 设 f,g 为同一有限闭区间上的 Riemann 可积实函数，α,β∈ℝ。每个带标记和满足 S(αf+βg)=αS(f)+βS(g)；对全部足够细分割统一取极限（误差≤|α|err_f+|β|err_g），得线性及组合的可积性。若 f≤g，每个带标记和有 S(f)≤S(g)，故积分保序。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-0A7DE30C94:INTERVAL": {
+          "text": "[INTERVAL] 对 a<c<b，将任意小 Darboux 差的分割加上 c。两段的上下和差非负且总和是全段差，故两个限制均由 Darboux 判据可积。取网格趋零且包含 c 的带标记分割，其和严格分成两段，取极限得区间可加。反之两段可积时各选小差分割，合并的总差也任意小，故全段可积。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 161
+        },
+        "CT210:K-0A7DE30C94:ABS": {
+          "text": "[ABS] 由 ||u|−|v||≤|u−v|，每个子区间 |f| 的振幅不超过 f 的振幅，Darboux 判据给 |f| 可积。应用保序到 −|f|≤f≤|f|，得 |∫ₐᵇ f|≤∫ₐᵇ|f|（a≤b）。由 ∫ₐᵃ=0、∫ᵦᵃ=−∫ₐᵇ 定义有向积分；排序三个端点再移项即得一般端点次序的区间可加，有向三角估计的右侧用无向区间积分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 308
+        }
+      }
+    },
+    "CT210:K-5AA397FB2F": {
+      "target_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+      "content_hash": "8983638948f0b7e35acc2ccd22cab3691f32e5c0dcc511220efb112e631b2b0b",
+      "steps": {
+        "CT210:K-5AA397FB2F:INCREMENTS": {
+          "text": "[INCREMENTS] 设 (X,Σ,μ) 为测度空间，Eₙ∈Σ、Eₙ⊆Eₙ₊₁。令 B₁=E₁、Bₙ=Eₙ\\Eₙ₋₁ (n≥2)。Bₙ 可测、两两不交，前 n 个之并是 Eₙ，总并是 ⋃Eₙ。由可列可加性（有限并可补空集）得 μ(Eₙ)=Σ_{j≤n}μ(Bⱼ)，且 μ(⋃Eₙ)=Σ_{j≥1}μ(Bⱼ)。非负级数就是部分和在 [0,+∞] 的极限。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-5AA397FB2F:BOUNDARY": {
+          "text": "[BOUNDARY] 允许任意 Eₙ 甚至所有 Eₙ 测度无穷。从上连续时，若某个 E_N 测度有限，在 E_N 内对 E_N\\Eₙ 从下连续后可作有限减法。无该条件时计数测度下 Eₙ={n,n+1,…} 递减至空集，但每个 μ(Eₙ)=∞。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 180
+        }
+      }
+    },
+    "CT210:MT-REPRESENT": {
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "content_hash": "06c8a6d1f3c8f2f1d4c2c0b08d46a9d2736e8150d5c0fcb4c45ef4eda45793dd",
+      "steps": {
+        "CT210:MT-REPRESENT:Q-NUMERALS": {
+          "text": "[Q-NUMERALS] 在经典一阶带等号语言 {0,S,+,×} 中令 n̄=Sⁿ0。定义 u≤v 为 ∃z(z+u=v)，u<v 为 ∃z(Sz+u=v)。用 Q 的后继非零和单射可反证不同数词相等；用右参数的加乘递推公理有限次展开可证明任意固定数词加乘等式。对任意固定 n，由 Q 的前驱公理反复 n+1 次分情况得任意 w 为 0,…,n̄ 之一或 w=Sⁿ⁺¹t。在后一情形 z+w=Sⁿ⁺¹(z+t) 不可能等于 n̄（抵消 n 次再用后继非零），而 S t+n̄=Sⁿ⁺¹t 证明 n̄<w。对 w=j̄ 的情形，z+j̄=Sʲz、Sz+j̄=Sʲ⁺¹z，故 ≤、< 对固定数词可逐个判定，并得 w≤n̄ 恰等价于前 n+1 个等式的析取；w<n̄ 恰等价于前 n 个（尾部 w=Sⁿ⁺¹t 时同样不可能，递推 z+w 中以 Sz 代 z）。也因此 Q 证明对每个固定 n 的 w≤n̄ ∨ n̄<w。这里均为按给定 n 构造的有限证明。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:MT-REPRESENT:CLOSED-TRUTH": {
+          "text": "[CLOSED-TRUTH] 称由原子等式、上述缩写的序原子、布尔运算及项界量词组成的公式为有界公式（序原子展开后可有无界存在量词）。闭有界公式或其否定由 Q 逐例证明：在外部对公式构造归纳，固定数词赋值后计算闭项；有界量词的界化成固定数词，用上一段的有限析取将量词等价换成有限合取或析取（空合取真、空析取假），逐项应用归纳。此处未把该元归纳当作 Q 内部模式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 428
+        },
+        "CT210:MT-REPRESENT:BETA": {
+          "text": "[BETA] 定义 β(a,c,i,r) 为 r<1+(i+1)c ∧ ∃q≤a (a=q·[1+(i+1)c]+r)，1=S0。对标准有限序列 r₀,…,rₙ，选 c 为 (n+1)! 的正倍数且大于所有 rᵢ，令 mᵢ=1+(i+1)c。若素数 p 同时整除 mᵢ,mⱼ，则不整除 c、但整除 j−i，因 j−i 整除 (n+1)! 又有 p|c，矛盾。用整数中国剩余定理选 a≥0 使 a≡rᵢ (mod mᵢ)；标准除法给唯一余数 rᵢ，商非负且≤a。每条闭 β 实例由 CLOSED-TRUTH 验证。CRT 与标准整数除法均用在元理论，未假定 Q 对非标准编码证明统一除法或余数唯一。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 611
+        },
+        "CT210:MT-REPRESENT:GRAPH": {
+          "text": "[GRAPH] 对原始递归定义树作元归纳，构造有界核 D_f(x⃗,y,b)，蕴含 y≤b，在标准模型中 ∃b D_f 恰定义图。零、后继、投影分别用 y=0、y=Sx、y=xⱼ 并加 y≤b。复合 h=g(f₁,…,fₘ) 时，以 ∃yᵢ,bᵢ,w≤b 连接所有 D_fᵢ(x⃗,yᵢ,bᵢ) 及 D_g(y⃗,y,w)，并加 y≤b；正确性由各标准图，存在性取所有输出和证据界的最大值。若 h(x⃗,0)=f(x⃗)，h(x⃗,i+1)=g(x⃗,i,h(x⃗,i))，用 y≤b 及 ∃a,c≤b，要求 β(a,c,k,y)、∃r,w≤b[β(a,c,0,r)∧D_f(x⃗,r,w)]，以及 ∀i<k ∃r,s,w≤b[β(a,c,i,r)∧β(a,c,Si,s)∧D_g(x⃗,i,r,s,w)]。标准模型内，余数唯一和通常有限归纳给每一步正确；反向对真实计算列表编码，取大于等于 a,c 及有限多个输出和各子证据界的 b 即满足，k=0 时步条件空真。b 不必让子证据单调，因为保留各自证据。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 911
+        },
+        "CT210:MT-REPRESENT:UNIQUENESS": {
+          "text": "[UNIQUENESS] 选 F_f(x⃗,y)=∃b[D_f(x⃗,y,b) ∧ ∀c<b ¬∃v≤c D_f(x⃗,v,c)]。固定标准输入 n⃗ 与输出 m，在标准模型选最小有效界 b₀。CLOSED-TRUTH 给 Q 中 b₀ 对 m 的完整闭证书，以及 m̄≤b̄₀。若任一 b 见证 F，Q 用 Q-NUMERALS 将其分成 b≤b̄₀ 或 b̄₀<b；后者以 c=b̄₀、v=m̄ 违反最小性。前者枚举 b 的有限个数词值，D 中 y≤b 又枚举 y。对于每个 ȳ≠m̄ 的闭 D 实例，标准图正确性使其为假，CLOSED-TRUTH 使 Q 逐一否定；故 Q 证明 F(n̄⃗,y)⇒y=m̄。反向由 b₀ 的证书和等号替换得 y=m̄⇒F(n̄⃗,y)，再全称化。整个论证仅对固定标准输入组构造证明。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1365
+        },
+        "CT210:MT-REPRESENT:RELATIONS": {
+          "text": "[RELATIONS] 原始递归关系取其原始递归特征函数，约定真取 1、假取 0；令 ρ(x⃗)=F_χ(x⃗,1)。正确真例由输出 1 的证书，假例由固定输出唯一性和 Q⊢0≠1，分别得到 Q⊢ρ 与 Q⊢¬ρ。所得是每组标准数词对应的 Q 推导；公式统一，逐例证明可以随输入变化，不得据此推出 Q⊢∀x⃗∃y F_f(x⃗,y)。本文给出书面元数学证明，未运行形式证书检查器。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 1729
+        }
+      }
+    },
+    "MT:continuity-above:route1": {
+      "target_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+      "content_hash": "28a3a001d6599a341a56b4038c15f8a36aaff43b8dfaa2841035da523a7eb5a6",
+      "steps": {
+        "MT:continuity-above:route1:continuity-below": {
+          "text": "递增并用从下连续性，再从有限量μ(A₁)中相减",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 8
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:37fd5ca7-178d-52d5-9b35-67244cf83ef2",
+      "source_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104",
+      "target_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7",
+      "strict_eligible": true,
+      "target_statement_hash": "458b8edddd84657cfd1c39168e647d4e6c472aaf574db40e98776c01e43b768b",
+      "source_version_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104@42fc5f30977e2530e94f463b48b0d09167ce56caf6dd200a2a574afb98fc839f",
+      "route_id": "CT210:K-365D60A31F",
+      "step_id": "CT210:K-365D60A31F:KERNEL",
+      "step_text_hash": "65964a121ba03d9e280cdf2db71b250361f526f1ca55f3eb55859db761247cc0",
+      "conditions": [
+        "映射保持指定运算；商群要求正规子群。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-algebra-groups",
+        "v13:sharifi-algebra-actions"
+      ],
+      "review_id": "CT210:relation:K-7B9052CDEC->K-365D60A31F",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 φ:G→H 为任意群同态。由 φ(e_G)=φ(e_G)^2 得 φ(e_G)=e_H；由 φ(x)φ(x⁻¹)=e_H 得 φ(x⁻¹)=φ(x)⁻¹。核定义为 φ⁻¹({e_H})。"
+    },
+    {
+      "relation_id": "mg:eb3fd6e8-4b93-5fbb-88fe-a31f0d5b70de",
+      "source_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "target_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "strict_eligible": true,
+      "target_statement_hash": "577b1ea4411aae225ab0a755fe07810220cdcf82dc49a5404e7bfcafbb8290d9",
+      "source_version_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93@d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "route_id": "CT210:K-20231DDA96",
+      "step_id": "CT210:K-20231DDA96:BOUND",
+      "step_text_hash": "9c9fa8b57e709b23433b4370bffbbdafc57a2baf6141a416ca185d663d7cd030",
+      "conditions": [
+        "实／复赋范空间；仅定义域要求有限维"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "core:analysis"
+      ],
+      "review_id": "CT210:relation:K-507603A381->K-20231DDA96",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 X,Y 为同一标量域 ℝ 或 ℂ 上的赋范空间，dim X=n<∞，Y 不限维且无需完备。n=0 时 T=0。n>0 时选基 e₁,…,eₙ，x=Σaᵢeᵢ；用有限维范数等价于 X 的原范数和坐标最大范数，得 max|aᵢ|≤C‖x‖。线性及三角不等式给 ‖Tx‖≤Σ|aᵢ|‖Teᵢ‖≤C(Σ‖Teᵢ‖)‖x‖。"
+    },
+    {
+      "relation_id": "mg:77f4f178-d97e-5e6a-994c-b6a1aab1262f",
+      "source_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "target_id": "mg:631f025b-1ab5-568d-b42a-dc32d4c437c6",
+      "strict_eligible": true,
+      "target_statement_hash": "9a3cd3a0e8955d233d41594025a95bc18b06cd66d6cac3d0677d036ebaceec03",
+      "source_version_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93@577b1ea4411aae225ab0a755fe07810220cdcf82dc49a5404e7bfcafbb8290d9",
+      "route_id": "CT210:K-631F025B1A",
+      "step_id": "CT210:K-631F025B1A:SPECIAL",
+      "step_text_hash": "f2acb46b380a64b3a7dbbc9489960d1f2aee1d521893cf78cedd0309bd7d1e0e",
+      "conditions": [
+        "V,W 为有限维 R/C 赋范空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:analysis",
+        "ref:own"
+      ],
+      "review_id": "CT210:relation:K-20231DDA96->K-631F025B1A",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 V,W 为有限维实或复赋范空间。将有限维定义域有界性定理用于 V→W，即得有界与连续；该定理对值域维数无要求。"
+    },
+    {
+      "relation_id": "mg:c32d355c-e51f-5f21-b5ac-7714e5426afc",
+      "source_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93",
+      "target_id": "mg:631f025b-1ab5-568d-b42a-dc32d4c437c6",
+      "strict_eligible": true,
+      "target_statement_hash": "9a3cd3a0e8955d233d41594025a95bc18b06cd66d6cac3d0677d036ebaceec03",
+      "source_version_id": "mg:507603a3-8197-595f-beb9-2bb19a633c93@d8087867d24c5a1b0c1d6203e3518aaa9a2e182b54e2dcd7b558b5e95954e293",
+      "route_id": "CT210:K-631F025B1A",
+      "step_id": "CT210:K-631F025B1A:COMPLETE",
+      "step_text_hash": "aa7de6f443ea086cc764034932208a2939ee950bd3ceea103e8817e87bc5f4ce",
+      "conditions": [
+        "V,W 为有限维 R/C 赋范空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:analysis",
+        "ref:own"
+      ],
+      "review_id": "CT210:relation:K-507603A381->K-631F025B1A",
+      "verification_level": "written_use_checked",
+      "actual_use": "零维 V 只有零点。否则选基，写 Cauchy 列 x_j=Σaᵢⱼeᵢ。范数等价给 maxᵢ|aᵢⱼ−aᵢₖ|≤C‖x_j−x_k‖，故每个坐标 Cauchy，由 ℝ 或 ℂ 完备得极限 aᵢ。反向估计 ‖Σ(aᵢⱼ−aᵢ)eᵢ‖≤Σ|aᵢⱼ−aᵢ|‖eᵢ‖→0，故 V 完备。"
+    },
+    {
+      "relation_id": "mg:47e2c9f5-3fd4-59a0-844f-75b8401b92f7",
+      "source_id": "mg:509037d8-0889-561c-9d8a-ce7c879f9879",
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "strict_eligible": true,
+      "target_statement_hash": "9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "source_version_id": "mg:509037d8-0889-561c-9d8a-ce7c879f9879@696ed37928dee933df012d2c2d9ac28f6d2ca033fe1ace7d27717cda6a832ea8",
+      "route_id": "CT210:K-3636A3AE6D",
+      "step_id": "CT210:K-3636A3AE6D:REMAINDERS",
+      "step_text_hash": "2de03c30ccb34ec295bed800af9004c5b921aa0e8aad3708f7360404fce360ac",
+      "conditions": [
+        "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CT210:relation:K-509037D808->K-3636A3AE6D",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 a 在开集 U⊂ℝⁿ，f:U→ℝᵐ 在 a Fréchet 可微；g 在 b=f(a) 的开邻域 V 中定义且在 b Fréchet 可微。按定义写 f(a+h)=b+Ah+r(h)，g(b+k)=g(b)+Bk+s(k)，其中 A=Df(a)、B=Dg(b)，r(h)=o(‖h‖)、s(k)=o(‖k‖)，令 r(0)=s(0)=0。"
+    },
+    {
+      "relation_id": "mg:3dfcf36d-f92d-5fea-9d68-14ec8f574c2b",
+      "source_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93",
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "strict_eligible": true,
+      "target_statement_hash": "9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "source_version_id": "mg:20231dda-96cd-52a8-bc1b-ed267707ff93@577b1ea4411aae225ab0a755fe07810220cdcf82dc49a5404e7bfcafbb8290d9",
+      "route_id": "CT210:K-3636A3AE6D",
+      "step_id": "CT210:K-3636A3AE6D:INNER",
+      "step_text_hash": "f7514ffd47ce271991605d89248117b6697dbd559db2e6d842d92f4ce3bc4113",
+      "conditions": [
+        "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:matrix",
+        "ref:own",
+        "core:analysis"
+      ],
+      "review_id": "CT210:relation:K-20231DDA96->K-3636A3AE6D",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限维定义域的线性映射有界性给 ‖Ah‖≤C‖h‖，故 k=Ah+r(h) 满足 ‖k‖≤(C+1)‖h‖（充分小 h），从而 b+k 落在 V。"
+    },
+    {
+      "relation_id": "mg:5b2b001d-a2c5-5329-b020-356cf68d99d6",
+      "source_id": "mg:631f025b-1ab5-568d-b42a-dc32d4c437c6",
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "strict_eligible": true,
+      "target_statement_hash": "9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "source_version_id": "mg:631f025b-1ab5-568d-b42a-dc32d4c437c6@9a3cd3a0e8955d233d41594025a95bc18b06cd66d6cac3d0677d036ebaceec03",
+      "route_id": "CT210:K-3636A3AE6D",
+      "step_id": "CT210:K-3636A3AE6D:OUTER",
+      "step_text_hash": "b36ed8239511109e385795c1031e6271c6781592ab71cccc716dcca7569097a3",
+      "conditions": [
+        "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:matrix",
+        "core:analysis"
+      ],
+      "review_id": "CT210:relation:K-631F025B1A->K-3636A3AE6D",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限维到有限维线性映射有界性给 ‖Br(h)‖≤C′‖r(h)‖=o(‖h‖)。对 k≠0，‖s(k)‖/‖h‖≤(C+1)‖s(k)‖/‖k‖→0；k=0 时余项为零。因此复合余项 Br(h)+s(k)=o(‖h‖)，而主部为 B∘A。"
+    },
+    {
+      "relation_id": "mg:d02321f5-7532-5834-ba6c-c3c74a7eca85",
+      "source_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7",
+      "target_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "strict_eligible": true,
+      "target_statement_hash": "9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "source_version_id": "mg:30c68a4a-b5dc-5ef1-a78d-e44f1c2f38a7@0eeea40bd90713de2c215f58e3a3f11b73b6d35214770266040a8daceb50fab9",
+      "route_id": "CT210:K-3636A3AE6D",
+      "step_id": "CT210:K-3636A3AE6D:MATRIX",
+      "step_text_hash": "2f01a8e288a74509ce6a1e9be81cee750aa132e4860b9ed297133aea581d3b57",
+      "conditions": [
+        "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "core:matrix"
+      ],
+      "review_id": "CT210:relation:K-30C68A4AB5->K-3636A3AE6D",
+      "verification_level": "written_use_checked",
+      "actual_use": "列坐标下，由线性映射复合的矩阵规则得 J(g∘f)(a)=Jg(b)Jf(a)，维数为 (ℓ×m)(m×n)。在原点置零、别处为 xy/(x²+y²) 的函数，两轴上为零但沿 y=x 恒为 1/2；偏导存在不足以给出 Fréchet 可微。"
+    },
+    {
+      "relation_id": "mg:39f797e3-6331-5d89-a5db-f2888983cb00",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "strict_eligible": true,
+      "target_statement_hash": "4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "route_id": "CT210:DG-CHAIN",
+      "step_id": "CT210:DG-CHAIN:CHARTS",
+      "step_text_hash": "e1f11cf9c6c593864b710d260ca41368577f384d1ce0884b7cd3ea958f5d6ead",
+      "conditions": [
+        "复合可定义的光滑映射"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity"
+      ],
+      "review_id": "CT210:relation:DG-DIFFERENTIAL->DG-CHAIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 p、F(p)、G(F(p)) 选图 φ、ψ、χ。缩小邻域使坐标复合有定义。切映射的坐标矩阵分别是 D(ψFφ⁻¹)、D(χGψ⁻¹)，各自在相应点取值。"
+    },
+    {
+      "relation_id": "mg:b493b079-012e-5495-9774-fe4f846294fa",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "strict_eligible": true,
+      "target_statement_hash": "4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "CT210:DG-CHAIN",
+      "step_id": "CT210:DG-CHAIN:EUCLID",
+      "step_text_hash": "08e990a75c3e4b40eb45748d956b2f432c3d9dbdcc0f228f773f9bed4c5c3dce",
+      "conditions": [
+        "复合可定义的光滑映射"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "core:matrix"
+      ],
+      "review_id": "CT210:relation:K-3636A3AE6D->DG-CHAIN",
+      "verification_level": "written_use_checked",
+      "actual_use": "由于 (χGψ⁻¹)∘(ψFφ⁻¹)=χGFφ⁻¹，欧氏链式法则给复合的导数矩阵等于上述两个矩阵按外函数在左的次序相乘。"
+    },
+    {
+      "relation_id": "mg:989aee38-02cc-565b-b9ac-02c4d5e83eb6",
+      "source_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "strict_eligible": true,
+      "target_statement_hash": "97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "source_version_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b@8cd5f7cb5d5e930a8a6f1a962f645af3050e4eece9537db21af0c170593efe77",
+      "route_id": "CT210:K-869DC715EA",
+      "step_id": "CT210:K-869DC715EA:IMAGE",
+      "step_text_hash": "223ac6043e1a0a90dc1671ac63ef5cf1074aeb4e62ab107af3b655f62ab1635b",
+      "conditions": [
+        "非空紧K；f:K→ℝ连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:extreme",
+        "v13:sharifi-top3",
+        "v13:lebl-metric"
+      ],
+      "review_id": "CT210:relation:K-1E57F8FC79->K-869DC715EA",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 K 非空紧、f:K→ℝ 连续。连续像紧定理给 S=f(K) 紧；任一覆盖 S 的开覆盖的逆像覆盖 K，故存在有限子覆盖。"
+    },
+    {
+      "relation_id": "mg:59b36ce7-0d28-5a29-bd6b-7721ead1b79f",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "strict_eligible": true,
+      "target_statement_hash": "97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CT210:K-869DC715EA",
+      "step_id": "CT210:K-869DC715EA:EXTREMA",
+      "step_text_hash": "a6dd13ea0032142019b0b336785ae862b93f3ae9a45246cf42f533e71a209d73",
+      "conditions": [
+        "非空紧K；f:K→ℝ连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:extreme",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "CT210:relation:K-4AAE22F72C->K-869DC715EA",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 ℝ 中 Heine–Borel 的紧⇒闭且有界方向，S 有界且闭。实数完备性给 s=sup S、t=inf S；每个 ε>0 下 S 分别与 (s−ε,s+ε)、(t−ε,t+ε) 相交，故 s,t∈S。由像定义存在 x_max,x_min∈K 取得二值。"
+    },
+    {
+      "relation_id": "mg:1c5ef456-371e-5e77-87fc-a0f284230f61",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "strict_eligible": true,
+      "target_statement_hash": "77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CT210:K-18CE894EA3",
+      "step_id": "CT210:K-18CE894EA3:EXTREMUM",
+      "step_text_hash": "8139c006a7fdcaa1b18ef98e5b1cb67e22d23e84c7cfec2d26cf37a4e1430ff2",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "CT210:relation:K-4AAE22F72C->K-18CE894EA3",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 a<b，f 在 [a,b] 连续且在 (a,b) 可导，f(a)=f(b)=c。[a,b] 闭有界，因 Heine–Borel 紧；最值定理给最大值和最小值。若 f 恒定，取中点。否则存在 x 使 f(x)>c 或 f(x)<c，相应的最大或最小值必在内点 ξ 取得。"
+    },
+    {
+      "relation_id": "mg:8efa9069-e35b-5ae4-9eb8-be313610a9d5",
+      "source_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "strict_eligible": true,
+      "target_statement_hash": "77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "source_version_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7@97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "route_id": "CT210:K-18CE894EA3",
+      "step_id": "CT210:K-18CE894EA3:EXTREMUM",
+      "step_text_hash": "8139c006a7fdcaa1b18ef98e5b1cb67e22d23e84c7cfec2d26cf37a4e1430ff2",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt",
+        "web:funlim",
+        "web:extreme"
+      ],
+      "review_id": "CT210:relation:K-869DC715EA->K-18CE894EA3",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 a<b，f 在 [a,b] 连续且在 (a,b) 可导，f(a)=f(b)=c。[a,b] 闭有界，因 Heine–Borel 紧；最值定理给最大值和最小值。若 f 恒定，取中点。否则存在 x 使 f(x)>c 或 f(x)<c，相应的最大或最小值必在内点 ξ 取得。"
+    },
+    {
+      "relation_id": "mg:b06deb6b-5e7d-55ff-bb55-adc1adb96b5a",
+      "source_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e",
+      "target_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "strict_eligible": true,
+      "target_statement_hash": "77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "source_version_id": "mg:43615047-034b-562f-921a-ebda8b20cd5e@156a0c4d7b3d7ab708e6c0ccdf9769f533aab7a0027e86e8431f155748e901cd",
+      "route_id": "CT210:K-18CE894EA3",
+      "step_id": "CT210:K-18CE894EA3:FERMAT",
+      "step_text_hash": "a19cc1fc41400f6eb4e16be19e04960cf248a0cca49e72d0f0d2a34ce8d5665e",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt"
+      ],
+      "review_id": "CT210:relation:K-4361504703->K-18CE894EA3",
+      "verification_level": "written_use_checked",
+      "actual_use": "内点 ξ 可导，Fermat 驻点定理（左右差商符号相反而同趋一个数）给 f′(ξ)=0。连续性必须包括端点：f(0)=f(1)=0、f(x)=x (0<x<1) 反驳省略此条件的版本。"
+    },
+    {
+      "relation_id": "mg:24982fc0-77a2-51b2-a7c7-28a2ef8dc502",
+      "source_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44",
+      "target_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "strict_eligible": true,
+      "target_statement_hash": "48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "source_version_id": "mg:18ce894e-a352-5fc8-8de7-e34aed193f44@77ccfd97f02ee46bf5ec65285ff677734a583d4eb7e2882ad666178f94583a9a",
+      "route_id": "CT210:K-85A9AD935C",
+      "step_id": "CT210:K-85A9AD935C:ROLLE",
+      "step_text_hash": "0a55024a006926fc585ea4e5c644417a167f4e19ef98c61e2946917c8d78e893",
+      "conditions": [
+        "a<b"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "web:mvt"
+      ],
+      "review_id": "CT210:relation:K-18CE894EA3->K-85A9AD935C",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 a<b，f 在 [a,b] 连续、(a,b) 可导。令 m=(f(b)−f(a))/(b−a)，F(x)=f(x)−m(x−a)。F 继承连续性、可导性，且 F(a)=F(b)=f(a)。Rolle 给 ξ∈(a,b) 使 F′(ξ)=0；由导数的差商线性性 F′=f′−m，故 f′(ξ)=m。"
+    },
+    {
+      "relation_id": "mg:cf4ddbc7-48b2-5be4-9158-7a1d6a094a44",
+      "source_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2",
+      "target_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "strict_eligible": true,
+      "target_statement_hash": "93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "source_version_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2@91bb207cfbec4448928531ed5170bb0ea9451a2419eb480ccd584a3afe7eb625",
+      "route_id": "CT210:K-F7AEAD2245",
+      "step_id": "CT210:K-F7AEAD2245:SUMS",
+      "step_text_hash": "45252380234f3ab21bbee7b41262eab6aa49a8d5fcdc82b8a1c5d61b6e3d00ba",
+      "conditions": [
+        "有限闭区间；有界实函数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral"
+      ],
+      "review_id": "CT210:relation:K-B8A632F646->K-F7AEAD2245",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 a<b，f:[a,b]→ℝ 有界，|f|≤M。按 Darboux 定义，L(P)、U(P) 是各小区间下确界、上确界乘长度之和。加细时每个子区间的下确界只升、上确界只降，故 L 升、U 降；取共同加细得任意 P,Q 有 L(P)≤U(Q)。于是 I₋=sup L≤I₊=inf U。"
+    },
+    {
+      "relation_id": "mg:ea77cd2d-4286-5d0d-9828-ccd56f8b30e6",
+      "source_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e",
+      "target_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "strict_eligible": true,
+      "target_statement_hash": "93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "source_version_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e@2f348af00baeefdcf80d915dc47355ff5b2c51e4ff09daeab3f3ed414aad0365",
+      "route_id": "CT210:K-F7AEAD2245",
+      "step_id": "CT210:K-F7AEAD2245:NECESSITY",
+      "step_text_hash": "83a7459bf1b487bcd491a352688deac5e3bca5064b3256b87f1d0f48e873f62c",
+      "conditions": [
+        "有限闭区间；有界实函数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral"
+      ],
+      "review_id": "CT210:relation:K-A6A4852093->K-F7AEAD2245",
+      "verification_level": "written_use_checked",
+      "actual_use": "若带标记 Riemann 和对所有足够细的分割及所有标记一致趋 I，给 ε>0，选一个充分细 P，使两组标记所得之和各距 I 小于 ε/4。各区间可独立选近似其上、下确界的点，使相应和距 U(P)、L(P) 各小于 ε/4（例如函数值误差统一小于 ε/[4(b−a)]）。于是 U(P)−L(P)<ε。"
+    },
+    {
+      "relation_id": "mg:4ed915a1-3432-5597-a425-a6b0137e5c84",
+      "source_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e",
+      "target_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "strict_eligible": true,
+      "target_statement_hash": "1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "source_version_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e@2f348af00baeefdcf80d915dc47355ff5b2c51e4ff09daeab3f3ed414aad0365",
+      "route_id": "CT210:K-0A7DE30C94",
+      "step_id": "CT210:K-0A7DE30C94:LINEAR_ORDER",
+      "step_text_hash": "6102cde19e6b8b438ef4aac631e017c80dbec890754faaae3dca6325863e2bfc",
+      "conditions": [
+        "所用函数在相应有限区间Riemann可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral",
+        "web:intprop"
+      ],
+      "review_id": "CT210:relation:K-A6A4852093->K-0A7DE30C94",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f,g 为同一有限闭区间上的 Riemann 可积实函数，α,β∈ℝ。每个带标记和满足 S(αf+βg)=αS(f)+βS(g)；对全部足够细分割统一取极限（误差≤|α|err_f+|β|err_g），得线性及组合的可积性。若 f≤g，每个带标记和有 S(f)≤S(g)，故积分保序。"
+    },
+    {
+      "relation_id": "mg:d94a9ee2-1e0a-5cc6-b0cb-fef093248022",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:0a7de30c-94a1-5496-a98c-9d54e4310f93",
+      "strict_eligible": true,
+      "target_statement_hash": "1cc8f616e17c72e33179b892880669e6461973a8d22f7ec7409b5e9c90f2cfd6",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "CT210:K-0A7DE30C94",
+      "step_id": "CT210:K-0A7DE30C94:INTERVAL",
+      "step_text_hash": "0837dc865ebfff79250f63890d8fd4713aef0ae461e468504c1d6726b3c8ac11",
+      "conditions": [
+        "所用函数在相应有限区间Riemann可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral",
+        "web:intprop"
+      ],
+      "review_id": "CT210:relation:K-F7AEAD2245->K-0A7DE30C94",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 a<c<b，将任意小 Darboux 差的分割加上 c。两段的上下和差非负且总和是全段差，故两个限制均由 Darboux 判据可积。取网格趋零且包含 c 的带标记分割，其和严格分成两段，取极限得区间可加。反之两段可积时各选小差分割，合并的总差也任意小，故全段可积。"
+    },
+    {
+      "relation_id": "mg:35b26075-09ac-5f57-ae91-474062bb679e",
+      "source_id": "mg:2ffe8392-cab2-55b3-9ea9-e36c32facb4c",
+      "target_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+      "strict_eligible": true,
+      "target_statement_hash": "3141ff7061ebf2091ce06da636e827a6e58b92dcdf3e889765d41a0a5db1855a",
+      "source_version_id": "mg:2ffe8392-cab2-55b3-9ea9-e36c32facb4c@dd4200ac9c963eba78d7163e76c7b46a8659ad91307a5861cd95801582b68705",
+      "route_id": "CT210:K-5AA397FB2F",
+      "step_id": "CT210:K-5AA397FB2F:INCREMENTS",
+      "step_text_hash": "5095e1d04f83305b8ee1b2262771f96e3c787fdf91a70eb6588ecd55416060a6",
+      "conditions": [
+        "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "CT210:relation:K-2FFE8392CA->K-5AA397FB2F",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 (X,Σ,μ) 为测度空间，Eₙ∈Σ、Eₙ⊆Eₙ₊₁。令 B₁=E₁、Bₙ=Eₙ\\Eₙ₋₁ (n≥2)。Bₙ 可测、两两不交，前 n 个之并是 Eₙ，总并是 ⋃Eₙ。由可列可加性（有限并可补空集）得 μ(Eₙ)=Σ_{j≤n}μ(Bⱼ)，且 μ(⋃Eₙ)=Σ_{j≥1}μ(Bⱼ)。非负级数就是部分和在 [0,+∞] 的极限。"
+    },
+    {
+      "relation_id": "mg:73d8951f-d8cc-5281-978c-dcbd671179ed",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "strict_eligible": true,
+      "target_statement_hash": "11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "route_id": "CT210:MT-REPRESENT",
+      "step_id": "CT210:MT-REPRESENT:Q-NUMERALS",
+      "step_text_hash": "561a72b74f0ea9fc1f2d94b72ca11e6e788e69567ccad348e1660cfe7197ef87",
+      "conditions": [
+        "标准自然数上原始递归关系或函数；固定标准Q语言与数词"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v18mt:represent",
+        "ct:goldfarb",
+        "ct:schwarz",
+        "v18mt:arithmetic",
+        "core:logic"
+      ],
+      "review_id": "CT210:relation:MT-Q->MT-REPRESENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在经典一阶带等号语言 {0,S,+,×} 中令 n̄=Sⁿ0。定义 u≤v 为 ∃z(z+u=v)，u<v 为 ∃z(Sz+u=v)。用 Q 的后继非零和单射可反证不同数词相等；用右参数的加乘递推公理有限次展开可证明任意固定数词加乘等式。对任意固定 n，由 Q 的前驱公理反复 n+1 次分情况得任意 w 为 0,…,n̄ 之一或 w=Sⁿ⁺¹t。在后一情形 z+w=Sⁿ⁺¹(z+t) 不可能等于 n̄（抵消 n 次再用后继非零），而 S t+n̄=Sⁿ⁺¹t 证明 n̄<w。对 w=j̄ 的情形，z+j̄=Sʲz、Sz+j̄=Sʲ⁺¹z，故 ≤、< 对固定数词可逐个判定，并得 w≤n̄ 恰等价于前 n+1 个等式的析取；w<n̄ 恰等价于前 n 个（尾部 w=Sⁿ⁺¹t 时同样不可能，递推 z+w 中以 Sz 代 z）。也因此 Q 证明对每个固定 n 的 w≤n̄ ∨ n̄<w。这里均为按给定 n 构造的有限证明。"
+    },
+    {
+      "relation_id": "mg:e84cff24-95a8-5140-a831-d8847fcc7c31",
+      "source_id": "mg:8283efc6-4199-5131-b19d-b4994ddc808c",
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "strict_eligible": true,
+      "target_statement_hash": "11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "source_version_id": "mg:8283efc6-4199-5131-b19d-b4994ddc808c@5e32c182541f415ed3880c4eccd11299c8fcd75ae0efb98de949418b5e4a5946",
+      "route_id": "CT210:MT-REPRESENT",
+      "step_id": "CT210:MT-REPRESENT:BETA",
+      "step_text_hash": "310caa0f997a0531a90df5ddf3ecdd32021eb8672336114ad287e43c4205625c",
+      "conditions": [
+        "标准自然数上原始递归关系或函数；固定标准Q语言与数词"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v18mt:represent",
+        "ct:goldfarb",
+        "ct:schwarz",
+        "v17nt:crt"
+      ],
+      "review_id": "CT210:relation:NT-CRT->MT-REPRESENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "定义 β(a,c,i,r) 为 r<1+(i+1)c ∧ ∃q≤a (a=q·[1+(i+1)c]+r)，1=S0。对标准有限序列 r₀,…,rₙ，选 c 为 (n+1)! 的正倍数且大于所有 rᵢ，令 mᵢ=1+(i+1)c。若素数 p 同时整除 mᵢ,mⱼ，则不整除 c、但整除 j−i，因 j−i 整除 (n+1)! 又有 p|c，矛盾。用整数中国剩余定理选 a≥0 使 a≡rᵢ (mod mᵢ)；标准除法给唯一余数 rᵢ，商非负且≤a。每条闭 β 实例由 CLOSED-TRUTH 验证。CRT 与标准整数除法均用在元理论，未假定 Q 对非标准编码证明统一除法或余数唯一。"
+    },
+    {
+      "relation_id": "mg:56b9656c-e80a-59ea-820b-91d17ba134d6",
+      "source_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "strict_eligible": true,
+      "target_statement_hash": "11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "source_version_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0@b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "route_id": "CT210:MT-REPRESENT",
+      "step_id": "CT210:MT-REPRESENT:GRAPH",
+      "step_text_hash": "7ddbd9c1ad53bf62e225dc4150d081fcf4eff3dd71ad44e987b9f6437472294b",
+      "conditions": [
+        "标准自然数上原始递归关系或函数；固定标准Q语言与数词"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v18mt:represent",
+        "ct:goldfarb",
+        "ct:schwarz",
+        "v18mt:recursive"
+      ],
+      "review_id": "CT210:relation:MT-PR->MT-REPRESENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "对原始递归定义树作元归纳，构造有界核 D_f(x⃗,y,b)，蕴含 y≤b，在标准模型中 ∃b D_f 恰定义图。零、后继、投影分别用 y=0、y=Sx、y=xⱼ 并加 y≤b。复合 h=g(f₁,…,fₘ) 时，以 ∃yᵢ,bᵢ,w≤b 连接所有 D_fᵢ(x⃗,yᵢ,bᵢ) 及 D_g(y⃗,y,w)，并加 y≤b；正确性由各标准图，存在性取所有输出和证据界的最大值。若 h(x⃗,0)=f(x⃗)，h(x⃗,i+1)=g(x⃗,i,h(x⃗,i))，用 y≤b 及 ∃a,c≤b，要求 β(a,c,k,y)、∃r,w≤b[β(a,c,0,r)∧D_f(x⃗,r,w)]，以及 ∀i<k ∃r,s,w≤b[β(a,c,i,r)∧β(a,c,Si,s)∧D_g(x⃗,i,r,s,w)]。标准模型内，余数唯一和通常有限归纳给每一步正确；反向对真实计算列表编码，取大于等于 a,c 及有限多个输出和各子证据界的 b 即满足，k=0 时步条件空真。b 不必让子证据单调，因为保留各自证据。"
+    },
+    {
+      "relation_id": "mg:cc99c8b3-990c-533a-9d11-3e14ea271e9f",
+      "source_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+      "target_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+      "strict_eligible": true,
+      "target_statement_hash": "36e254e79cfc5c65cf7f650fe51923e03faea52215a158a93d808fae687285a8",
+      "source_version_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2@3141ff7061ebf2091ce06da636e827a6e58b92dcdf3e889765d41a0a5db1855a",
+      "route_id": "MT:continuity-above:route1",
+      "step_id": "MT:continuity-above:route1:continuity-below",
+      "step_text_hash": "ae090a4e59ff2c16914f4bb34cbc34739cf7ce88ec97a3d8318997eb57cd8e4e",
+      "conditions": [
+        "(X,Σ,μ)为测度空间，μ非负、可数可加；不默认有限或完备。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "CT210:relation:continuity-above-existing",
+      "verification_level": "written_use_checked",
+      "actual_use": "在有限测度的 A₁ 内对 A₁ 减去 Aₙ 的递增列使用从下连续性；再用有限测度相减得到从上连续性。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "52b67b8ee57a80bd15a91b43763d5b5b226255090252a11ecc9d1659103e5890",
+  "routes": {
+    "MI222:MI-YOUNG": {
+      "target_id": "mg:0ca1b898-7a58-59ed-b7e5-470c1395b9e4",
+      "content_hash": "ec78fbca994297e9548434c715996d41e100765f0477d489cde95e0ae26453c7",
+      "steps": {
+        "MI222:MI-YOUNG:minimum": {
+          "text": "[minimum] 固定 b>0，在 a>0 对 a^p/p−ab 求导得到 a^{p−1}−b，严格从负变正于 a=b^{1/(p−1)}。由导数符号（或严格凸性）可知其唯一全局最小值为 −b^q/q，因为 q=p/(p−1)。故不等式成立且等号恰在 a^p=b^q。若 b=0，右边 a^p/p≥0 且仅 a=0 取等；若 a=0,b>0 严格。端点留给本质界。本标量结果与卷积 Young 区分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MI222:K-65B0313DD2": {
+      "target_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "content_hash": "f50e4761b2f251ac9a071650dea31a33a2bc85c1f37706061d2917a15da10f97",
+      "steps": {
+        "MI222:K-65B0313DD2:zero": {
+          "text": "[zero] 对 p<∞，若 ∫|f|^p=0，则每个阈值集 {|f|>1/n} 的测度为零（积分下界为 n^{−p} 倍集合测度），故 f a.e. 为零。p=∞ 同理用本质界的性质：有限本质上确界 M，通过对 M+1/n 的例外零集取可数并，得到 |f|≤M a.e.。任一因子零范数即积 a.e. 为零。代表元可以在零集上取有限值；所有乘积按等价类解释。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MI222:K-65B0313DD2:finite": {
+          "text": "[finite] 令 1<p,q<∞，A=‖f‖ₚ、B=‖g‖_q 均正且有限，F=|f|/A、G=|g|/B。因 ∫F^p=∫G^q=1，逐点用 MI-YOUNG 给 FG≤F^p/p+G^q/q，由非负积分的可加和保序得 ∫FG≤1/p+1/q=1。乘回 AB 给结论及 fg∈L¹。右端有限，积分为零的 Young 差 a.e. 消失当且仅当 F^p=G^q a.e.，给此分支的等号条件。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 182
+        },
+        "MI222:K-65B0313DD2:endpoints": {
+          "text": "[endpoints] p=1,q=∞ 时在同一余零测集上 |fg|≤‖g‖∞|f|，积分即可；p=∞,q=1 交换因子。若两范数正，前一情形等号当且仅当 |g|=‖g‖∞ 在 {|f|>0} 上 a.e. 成立。每个分支只用同一测度空间，不要求 σ 有限或总测度有限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 382
+        },
+        "MI222:K-65B0313DD2:phase": {
+          "text": "[phase] 实／复都先对绝对值推导。若 z=∫fg≠0，令 ω=z/|z|，则 |z|=∫Re(ω̄fg)≤∫|fg|，取等恰要求 ω̄fg≥0 a.e.。若 z=0，复积分三角界取等恰要求 fg=0 a.e.。因此 |∫fg| 达到范数乘积时还要检查共同相位，不能只比模的幂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 519
+        }
+      }
+    },
+    "MI222:K-FBC486EC06": {
+      "target_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd",
+      "content_hash": "fc542bc783a657dfad2680b805359e678360365491724f700f1f01f772027087",
+      "steps": {
+        "MI222:K-FBC486EC06:endpoints": {
+          "text": "[endpoints] p=1 时积分 |f+g|≤|f|+|g|，用非负积分有限可加性即可，明确 f+g∈L¹。p=∞ 时在两因子的界都适用的余零测集上 |f+g|≤‖f‖∞+‖g‖∞。此界无需点态取得。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MI222:K-FBC486EC06:membership": {
+          "text": "[membership] 对 1<p<∞，t↦t^p 在 (0,∞) 二阶导数非负，由 OC-SECOND 凸；连续延拓到 0 后仍凸。中点 Jensen 给 |f+g|^p≤2^{p−1}(|f|^p+|g|^p)，右端可积，故 f+g∈Lᵖ。这一步先于三角不等式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 105
+        },
+        "MI222:K-FBC486EC06:estimate": {
+          "text": "[estimate] 写 q=p/(p−1)，h=|f+g|^{p−1}。因为 (p−1)q=p，h∈L^q，且 ‖h‖_q=‖f+g‖ₚ^{p−1}。从 ∫|f+g|^p≤∫|f|h+∫|g|h 分别应用 Hölder，得至多 (‖f‖ₚ+‖g‖ₚ)‖f+g‖ₚ^{p−1}。若后一个范数为零已完成；否则约因子。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 241
+        },
+        "MI222:K-FBC486EC06:norm": {
+          "text": "[norm] 非负性与绝对齐次来自积分或本质界；a.e. 相等不改范数，零范数由阈值集判据等价 a.e. 零。和、数乘保持等价，故商后正定，以上三角界给范数。函数本身在零集上的差别被忽略。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 400
+        }
+      }
+    },
+    "MI222:K-7C1CB97DB0": {
+      "target_id": "mg:7c1cb97d-b019-5f93-bcbf-b9d6fc270176",
+      "content_hash": "f58801a1254d8f374d2b7178199a3e3f8d54873d81e852fbe5b2a38191bb5eff",
+      "steps": {
+        "MI222:K-7C1CB97DB0:finite": {
+          "text": "[finite] 令 0<μ(X)<∞，q<∞ 时对 |f|^p 与 1 用 Hölder，共轭指数 r=q/p>1、r′=q/(q−p)。得 ∫|f|^p≤(∫|f|^q)^{p/q}μ(X)^{1−p/q}，取 p 次根。若 q=∞，a.e. 有 |f|≤‖f‖∞，积分后取根。μ(X)=0 时两范数均 0，指数 1/p−1/q>0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MI222:K-7C1CB97DB0:counterexample": {
+          "text": "[counterexample] 在 (1,∞) 的 Lebesgue 空间，f=x^{−1/p} 有 ∫₁ᴿ|f|^p=log R→∞。若 p<q<∞，∫₁ᴿ|f|^q=(1−R^{1−q/p})/(q/p−1)→p/(q−p)<∞。若 q=∞，非零常 1 有界但 p 次积分无限。这是包含关系失败，不只是常数失效。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 171
+        }
+      }
+    },
+    "MI222:K-1D51822004": {
+      "target_id": "mg:1d518220-04a0-5187-9dd5-a817b0ddb277",
+      "content_hash": "c9edec599ed9db5fcf7e6c5f500c79055d1f60d642691eed097fb4ea35775af6",
+      "steps": {
+        "MI222:K-1D51822004:cutoff": {
+          "text": "[cutoff] 有限 p 下取 E_n={|f|≥1/n}，由 ∫|f|^p 有限，μ(E_n)≤n^p∫|f|^p。不需要预先穷竭全空间。把 f 在 E_n 外置零，对实部和虚部各自作幅度在 n 截断、网格 2^{−n} 向零舍入。s_n 是有限值可测函数，非零集合在有限测度的 E_n 内（测度意义支集）。各分量符号保持且其幅度≤原分量，因此 |f−s_n|≤|f|。s_n→f a.e.，控制收敛施于 |f−s_n|^p 给 Lᵖ 收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MI222:K-1D51822004:essential": {
+          "text": "[essential] p=∞ 时修改一个零集以取有限有界代表，对实、虚部作有界网格近似，误差逐点至多 √2·2^{−n}，故本质范数趋零。无限测度空间的常 1 距任何有限测度非零集合支撑的简单函数至少 1，因此此处只用一般简单函数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 225
+        }
+      }
+    },
+    "MI222:K-D4F8FDD8F0": {
+      "target_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "content_hash": "4bc159d8d0b3edf2defe6d8cd95a1dc7eccde3c31ccc99e689819f492a2bb9d5",
+      "steps": {
+        "MI222:K-D4F8FDD8F0:pairing": {
+          "text": "[pairing] 选择同空间的 f,g∈L²。Hölder 取 p=q=2 用于 f 和 ḡ；ḡ 与 g 模同，保证 f ḡ∈L¹，并且 |∫f ḡ|≤‖f‖₂‖g‖₂。任一代表元换在零集外相同，故配对定义于商。积分线性给第一变量线性，取共轭给共轭对称，第二变量于是共轭线性。⟨f,f⟩=∫|f|²，零当且仅当 f=0 a.e.，故诱导所给 L² 范数。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MI222:K-D4F8FDD8F0:complete": {
+          "text": "[complete] 用 Riesz–Fischer 完备性的 p=2 分支于上述诱导范数，得 Hilbert；内积及 Cauchy–Schwarz 本身不要求先用完备性。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 184
+        }
+      }
+    },
+    "MI222:PR-CS": {
+      "target_id": "mg:28b9510d-e6f7-5b0b-be18-bb32911fb56e",
+      "content_hash": "446a7eabdb4c9d65109ebbe8517d4bd0257a5b37a3ab98f2836a9373e850cdd7",
+      "steps": {
+        "MI222:PR-CS:probability": {
+          "text": "[probability] 同一个概率空间的实 X,Y∈L²，实际使用 L² 内积的 Cauchy–Schwarz，因实值可将共轭省略。若 Y=0 a.s. 直接取等且两向量线性相关；否则 0≤E[(X−tY)²] 在 t=E(XY)/E(Y²) 处给差平方，取等恰 X=tY a.s.。对中心化 X−EX、Y−EY 使用同式，仅在两方差都正时除以标准差乘积。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:revision:K-A2B07F4675": {
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "content_hash": "8262a4eeed9432869df85500e8fdb9ebf72b99708bf156519cb817f53298848c",
+      "steps": {
+        "PDE202:revision:K-A2B07F4675:finite-p": {
+          "text": "[finite-p] 给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:faecc2b2-9c1e-5363-afd4-2417ed8485b2",
+      "source_id": "mg:0ca1b898-7a58-59ed-b7e5-470c1395b9e4",
+      "target_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "strict_eligible": true,
+      "target_statement_hash": "5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "source_version_id": "mg:0ca1b898-7a58-59ed-b7e5-470c1395b9e4@8ae2aad5dfb5c0acde3c88dfbe7ff3e8f4247e8d0c67444c83616fa32dbb9595",
+      "route_id": "MI222:K-65B0313DD2",
+      "step_id": "MI222:K-65B0313DD2:finite",
+      "step_text_hash": "0a0363c320f37ce5058c1a5694833c6ba5b65306a9c35530e478320983532db2",
+      "conditions": [
+        "同一测度空间；共轭指数，包含1与∞端点。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "mi:mit"
+      ],
+      "review_id": "MI222:relation:MI-YOUNG->K-65B0313DD2",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 1<p,q<∞，A=‖f‖ₚ、B=‖g‖_q 均正且有限，F=|f|/A、G=|g|/B。因 ∫F^p=∫G^q=1，逐点用 MI-YOUNG 给 FG≤F^p/p+G^q/q，由非负积分的可加和保序得 ∫FG≤1/p+1/q=1。乘回 AB 给结论及 fg∈L¹。右端有限，积分为零的 Young 差 a.e. 消失当且仅当 F^p=G^q a.e.，给此分支的等号条件。"
+    },
+    {
+      "relation_id": "mg:a816bba1-505a-56ad-a372-9a7fe721c2f3",
+      "source_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "target_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd",
+      "strict_eligible": true,
+      "target_statement_hash": "7218ec6cebd94580fa8f6a5dd94c86d2ff86e2bac1cd56cbb39aabf74cc51ee5",
+      "source_version_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358@842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "route_id": "MI222:K-FBC486EC06",
+      "step_id": "MI222:K-FBC486EC06:membership",
+      "step_text_hash": "8f01749379ea9c45e2501a91cf5872753d6dbfb703ae044449618f69f153930d",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "oc:functions"
+      ],
+      "review_id": "MI222:relation:OC-SECOND->K-FBC486EC06",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 1<p<∞，t↦t^p 在 (0,∞) 二阶导数非负，由 OC-SECOND 凸；连续延拓到 0 后仍凸。中点 Jensen 给 |f+g|^p≤2^{p−1}(|f|^p+|g|^p)，右端可积，故 f+g∈Lᵖ。这一步先于三角不等式。"
+    },
+    {
+      "relation_id": "mg:e9cb1072-6e78-5d81-9b98-7d31424c71d3",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd",
+      "strict_eligible": true,
+      "target_statement_hash": "7218ec6cebd94580fa8f6a5dd94c86d2ff86e2bac1cd56cbb39aabf74cc51ee5",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "route_id": "MI222:K-FBC486EC06",
+      "step_id": "MI222:K-FBC486EC06:estimate",
+      "step_text_hash": "ac6ac1b18861367e0a64f795a2648db0332054dd791c3763864f35977747f625",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MI222:relation:K-65B0313DD2->K-FBC486EC06",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 q=p/(p−1)，h=|f+g|^{p−1}。因为 (p−1)q=p，h∈L^q，且 ‖h‖_q=‖f+g‖ₚ^{p−1}。从 ∫|f+g|^p≤∫|f|h+∫|g|h 分别应用 Hölder，得至多 (‖f‖ₚ+‖g‖ₚ)‖f+g‖ₚ^{p−1}。若后一个范数为零已完成；否则约因子。"
+    },
+    {
+      "relation_id": "mg:9c4d50b7-3b19-5ab7-b23f-b16c45750121",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:7c1cb97d-b019-5f93-bcbf-b9d6fc270176",
+      "strict_eligible": true,
+      "target_statement_hash": "d1adf24b3d17f6515cf6c53c2298bc2e91af98559d1b52953dcc1dd2a65c6c37",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "route_id": "MI222:K-7C1CB97DB0",
+      "step_id": "MI222:K-7C1CB97DB0:finite",
+      "step_text_hash": "025f9a6bcb3e7224a83b2f209088eb371a8bbc05f9ec5c127cb3ebb832599d9c",
+      "conditions": [
+        "μ(X)<∞，1≤p<q≤∞。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MI222:relation:K-65B0313DD2->K-7C1CB97DB0",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 0<μ(X)<∞，q<∞ 时对 |f|^p 与 1 用 Hölder，共轭指数 r=q/p>1、r′=q/(q−p)。得 ∫|f|^p≤(∫|f|^q)^{p/q}μ(X)^{1−p/q}，取 p 次根。若 q=∞，a.e. 有 |f|≤‖f‖∞，积分后取根。μ(X)=0 时两范数均 0，指数 1/p−1/q>0。"
+    },
+    {
+      "relation_id": "mg:62ac3844-7ae0-550d-9e47-32a3a0e20e3a",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:1d518220-04a0-5187-9dd5-a817b0ddb277",
+      "strict_eligible": true,
+      "target_statement_hash": "ae588d6efc95362061feb3bc20ee2d533ea1d2d28912936a02da757ce8a9691b",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "MI222:K-1D51822004",
+      "step_id": "MI222:K-1D51822004:cutoff",
+      "step_text_hash": "3bdf7f36c1ad64c4d74e3c11f1f17dee40d3348d484081f6d5b17980aa85f584",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MI222:relation:K-DF39A3B5FF->K-1D51822004",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限 p 下取 E_n={|f|≥1/n}，由 ∫|f|^p 有限，μ(E_n)≤n^p∫|f|^p。不需要预先穷竭全空间。把 f 在 E_n 外置零，对实部和虚部各自作幅度在 n 截断、网格 2^{−n} 向零舍入。s_n 是有限值可测函数，非零集合在有限测度的 E_n 内（测度意义支集）。各分量符号保持且其幅度≤原分量，因此 |f−s_n|≤|f|。s_n→f a.e.，控制收敛施于 |f−s_n|^p 给 Lᵖ 收敛。"
+    },
+    {
+      "relation_id": "mg:13d34b0e-5df0-5525-82ac-29d180fbf7fd",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "strict_eligible": true,
+      "target_statement_hash": "0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "route_id": "MI222:K-D4F8FDD8F0",
+      "step_id": "MI222:K-D4F8FDD8F0:pairing",
+      "step_text_hash": "e0623d1db711ffdc0fdb4f8ea5bf02817b9750f9f97bd36e7a182584b54dd7ac",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MI222:relation:K-65B0313DD2->K-D4F8FDD8F0",
+      "verification_level": "written_use_checked",
+      "actual_use": "选择同空间的 f,g∈L²。Hölder 取 p=q=2 用于 f 和 ḡ；ḡ 与 g 模同，保证 f ḡ∈L¹，并且 |∫f ḡ|≤‖f‖₂‖g‖₂。任一代表元换在零集外相同，故配对定义于商。积分线性给第一变量线性，取共轭给共轭对称，第二变量于是共轭线性。⟨f,f⟩=∫|f|²，零当且仅当 f=0 a.e.，故诱导所给 L² 范数。"
+    },
+    {
+      "relation_id": "mg:505474ae-4c79-56b0-a23b-761d10bfa79f",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "strict_eligible": true,
+      "target_statement_hash": "0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "MI222:K-D4F8FDD8F0",
+      "step_id": "MI222:K-D4F8FDD8F0:complete",
+      "step_text_hash": "6440748e3be972c15a27d04d8f58ca6c188b99aa2e0a9b59e57a42cfc4644056",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "analysis201:measure",
+        "pde:measure"
+      ],
+      "review_id": "MI222:relation:K-A2B07F4675->K-D4F8FDD8F0",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 Riesz–Fischer 完备性的 p=2 分支于上述诱导范数，得 Hilbert；内积及 Cauchy–Schwarz 本身不要求先用完备性。"
+    },
+    {
+      "relation_id": "mg:f7a1864c-d80d-5ec4-847c-357f848e13ac",
+      "source_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "target_id": "mg:28b9510d-e6f7-5b0b-be18-bb32911fb56e",
+      "strict_eligible": true,
+      "target_statement_hash": "7d04ea7128b951c4d6ed7c0606d80bfab534b810a4fc523acfef059fb3292ce3",
+      "source_version_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0@0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "route_id": "MI222:PR-CS",
+      "step_id": "MI222:PR-CS:probability",
+      "step_text_hash": "446a7eabdb4c9d65109ebbe8517d4bd0257a5b37a3ab98f2836a9373e850cdd7",
+      "conditions": [
+        "实L²；相关系数需两个正标准差"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16p:durrett",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MI222:relation:K-D4F8FDD8F0->PR-CS",
+      "verification_level": "written_use_checked",
+      "actual_use": "同一个概率空间的实 X,Y∈L²，实际使用 L² 内积的 Cauchy–Schwarz，因实值可将共轭省略。若 Y=0 a.s. 直接取等且两向量线性相关；否则 0≤E[(X−tY)²] 在 t=E(XY)/E(Y²) 处给差平方，取等恰 X=tY a.s.。对中心化 X−EX、Y−EY 使用同式，仅在两方差都正时除以标准差乘积。"
+    },
+    {
+      "relation_id": "mg:3571f882-baa6-5917-84f3-6c766e63415e",
+      "source_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd",
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "strict_eligible": true,
+      "target_statement_hash": "8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "source_version_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd@7218ec6cebd94580fa8f6a5dd94c86d2ff86e2bac1cd56cbb39aabf74cc51ee5",
+      "route_id": "PDE202:revision:K-A2B07F4675",
+      "step_id": "PDE202:revision:K-A2B07F4675:finite-p",
+      "step_text_hash": "3059ba1d7864f9ce97b697e21527f183e1b087a34e89a13856844051c2df9b9a",
+      "conditions": [
+        "函数先按几乎处处相等取商；p≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "analysis201:measure",
+        "pde:measure"
+      ],
+      "review_id": "MI222:relation:K-FBC486EC06->K-A2B07F4675",
+      "verification_level": "written_use_checked",
+      "actual_use": "[finite-p] 给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。"
+    },
+    {
+      "relation_id": "mg:cc4dae11-da23-5710-bbed-738f56260eb7",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "strict_eligible": true,
+      "target_statement_hash": "8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "PDE202:revision:K-A2B07F4675",
+      "step_id": "PDE202:revision:K-A2B07F4675:finite-p",
+      "step_text_hash": "3059ba1d7864f9ce97b697e21527f183e1b087a34e89a13856844051c2df9b9a",
+      "conditions": [
+        "函数先按几乎处处相等取商；p≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-4",
+        "analysis201:measure",
+        "v13:hunter-measure-7",
+        "pde:measure"
+      ],
+      "review_id": "MI222:relation:K-B8DD37D89F->K-A2B07F4675",
+      "verification_level": "written_use_checked",
+      "actual_use": "[finite-p] 给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

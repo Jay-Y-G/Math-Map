@@ -1,0 +1,2262 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "fd2bfa54f22a62a35561d454bb122a54afc9a1cb8254237649bc07463518590d",
+  "routes": {
+    "TOP:top-path-ops": {
+      "target_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579",
+      "content_hash": "7cafd1ea3eac93a39d371fecfec956534fde84ba9b33c625a4f2946743baaac5",
+      "steps": {
+        "TOP:top-path-ops:paste": {
+          "text": "[paste] 由道路连续性和线性重参数，两段各自连续。两闭半区间覆盖 I，拼接点值相同；任意闭集的原像是两个相对闭原像的并，因而连续。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-path-laws": {
+      "target_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "content_hash": "a3a62a4e118340bcbdba607eabb4e87f5d7c193cb919ce27ad275f03717f5c55",
+      "steps": {
+        "TOP:top-path-laws:classes": {
+          "text": "[classes] 常值同伦给反身性，倒转同伦时间给对称性，沿同伦时间用闭集拼接给传递性。两条路径同伦在路径中点按相同中间端点拼接，故连接良定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-pi1": {
+      "target_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "content_hash": "3f1f568948ef677fcb1c98353dbd6bd6c55093ce21aa769151738de0e9c112c4",
+      "steps": {
+        "TOP:top-pi1:group": {
+          "text": "[group] 路径同伦是等价关系；连接闭路仍是闭路，代表元无关；结合、左右单位、左右逆都由路径同伦律逐项给出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-functor": {
+      "target_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "content_hash": "76dc1c41026459c3eab5be896e1f35d23dec23f08334b0a20c02e7b01b8e06cc",
+      "steps": {
+        "TOP:top-functor:induced": {
+          "text": "[induced] 后复合 f 把相对端点同伦送到相对端点同伦，且逐点保持连接公式。用基本群乘法即得同态；恒等与复合由函数复合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-functor:homotopy": {
+          "text": "[homotopy] 带基点同伦 K 与 α 复合得到 (s,t)↦K(α(s),t)，其两端始终为 y₀。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 66
+        }
+      }
+    },
+    "TOP:top-base": {
+      "target_id": "mg:d530ab20-8109-555b-bf5c-910268932344",
+      "content_hash": "42cf5809a1a263c418b05b561ca3e47dbdef2a8253265b399bc62c96ddc4f4d5",
+      "steps": {
+        "TOP:top-base:conjugate": {
+          "text": "[conjugate] 连接的结合与 u⋆ū 的消去说明 C_u 保持乘法，C_ū 是逆。插入 u⋆ū 得第二路径公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-base:square": {
+          "text": "[square] 把同伦限制到 (s,t)↦H(α(s),t)。其方形边界给 fα⋆u 与 u⋆gα 的相对端点同伦：两条从左下到右上角的边路在参数方形中线性插值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 62
+        }
+      }
+    },
+    "TOP:top-invariant": {
+      "target_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "content_hash": "187068cf0ff1ff138b30b886958c1e1eca21aa72c050f26575332c0a47414e76",
+      "steps": {
+        "TOP:top-invariant:based": {
+          "text": "[based] 带基点时，函子性和带基点同伦不变给双侧逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-invariant:free": {
+          "text": "[free] 取同伦逆 g。由 gf≃id，复合 g_* f_* 是沿基点轨迹的同构，因此 f_* 单射。对 g 以 f(x) 为基点，用 fg≃id 同理得 g_* 单射；而 g_* f_* 满射使 g_* 满射。于是 g_* 可逆，f_* 也为同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 31
+        }
+      }
+    },
+    "TOP:top-product": {
+      "target_id": "mg:c07a231d-5ac2-5974-b624-abb9d928f2e1",
+      "content_hash": "7f80b1edd0a898924f213ff1dbffe335f1fb2ef9f964f7d2de831a05252d232c",
+      "steps": {
+        "TOP:top-product:coordinates": {
+          "text": "[coordinates] 用积拓扑连续性判据，任意闭路的坐标连续，任意一对闭路组合连续；同理，一对相对端点同伦组合仍是相对端点同伦。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-product:groups": {
+          "text": "[groups] 连接逐坐标进行，两个映射在同伦类上互逆且保持乘法。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 69
+        }
+      }
+    },
+    "TOP:top-simply": {
+      "target_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "content_hash": "b3e69f182bbdf4f150a41d9b88ecdeeca933c6ab4a96fb6209a79c66cb193b80",
+      "steps": {
+        "TOP:top-simply:point": {
+          "text": "[point] 收缩同伦把每一点沿轨迹连到收缩点，并给到点的同伦等价；基本群同伦不变使其同构于点的平凡群。凸情形取线性收缩。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-lift": {
+      "target_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "content_hash": "33357cf1b9c43fdf04404e525cfde966508408b49ff71fea0f1da36218de8e5e",
+      "steps": {
+        "TOP:top-lift:mesh": {
+          "text": "[mesh] 均匀覆盖邻域拉回得 I 的开覆盖。由紧致度量区间的 Lebesgue 数取有限闭子区间，使每段落入一个均匀覆盖邻域。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-h-lift": {
+      "target_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "content_hash": "211e03157dc9872a56ec56e9f048985346f7c9f7e626fe50be23ae82a8295cdd",
+      "steps": {
+        "TOP:top-h-lift:grid": {
+          "text": "[grid] 从均匀覆盖邻域的拉回开覆盖取 Lebesgue 数，选细网格让每个闭小方形的像在某一邻域内。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-h-lift:extend": {
+          "text": "[extend] 自底向上、每行自左向右。新方形的已赋值部分至少有底边，可能加左边。其并连通且像在同一 p⁻¹(U) 中，故在唯一一层，逆同胚延拓全方形；在共享边相符。有限闭集拼接给连续性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 55
+        },
+        "TOP:top-h-lift:ends": {
+          "text": "[ends] 已有提升的同点唯一性应用于连通方形。两竖边分别提升常值路径，故由路径提升唯一性保持原端点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 152
+        }
+      }
+    },
+    "TOP:top-cover-inj": {
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "content_hash": "1dcf425376c3ada7061b92d88502b30de5c4b95139d9c9ba406f58f2b7545eeb",
+      "steps": {
+        "TOP:top-cover-inj:kernel": {
+          "text": "[kernel] 若 pγ 与常值同伦，用 γ 作底边提升该同伦；两端固定，顶边提升常值因而恒定，故 [γ] 平凡。使用诱导同态的平凡核判据。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-cover-inj:image": {
+          "text": "[image] 闭提升自身是 E 中闭路；若类由 E 的闭路投影代表，则端点固定提升把闭合性传到其他代表元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 73
+        }
+      }
+    },
+    "TOP:top-deck": {
+      "target_id": "mg:269e3d43-ad93-5101-acf9-87e247a7aa10",
+      "content_hash": "9ec672aa0369567b6d2f8fc65417e43565dd136cb4af473a4497799f73b77c25",
+      "steps": {
+        "TOP:top-deck:unique": {
+          "text": "[unique] 两个变换都是 p 的提升；在一点相等则由连通定义域上的提升唯一性相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-local-not-cover": {
+      "target_id": "mg:ed1d2398-b881-550c-b348-da17d7941b3f",
+      "content_hash": "8af1eb5405f04c858c7361227820b21bb5717e57a5c8881bf50f7265bf432d68",
+      "steps": {
+        "TOP:top-local-not-cover:fibers": {
+          "text": "[fibers] 局部可限制到短弧坐标；计数随 1 变化，违反覆盖定义的均匀层。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-earring": {
+      "target_id": "mg:5951e72b-7d0d-5b41-a110-80d80c3667c1",
+      "content_hash": "db5e847ab8b3e4bbe7d2cdecacae430138ce6da7a7a8676b4a7755b14c4c6f96",
+      "steps": {
+        "TOP:top-earring:retract": {
+          "text": "[retract] 收缩其他圆到原点给到第 n 圆的连续收缩映射：远离原点各固定圆弧局部孤立；在原点，像要么原点要么与输入相同。该圆的生成闭路经收缩映射仍非平凡。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-earring:obstruction": {
+          "text": "[obstruction] 若有单连通覆盖，取原点的均匀覆盖邻域。邻域中的任一基点闭路可在一个层内闭提升，继而在总空间可缩，投影后在 X 中可缩，与小圆矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 83
+        }
+      }
+    },
+    "TOP:top-exp-cover": {
+      "target_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260",
+      "content_hash": "fd9c11fa84c82373813bf83a392b930fb189181ad72aee6691f73473fefb0808",
+      "steps": {
+        "TOP:top-exp-cover:arcs": {
+          "text": "[arcs] 每点取一段长度小于 1 的开区间 J，p 在其上是到短开弧的同胚，逆为该弧连续辐角除以 2π。p(s)=p(t) 当且仅当 s−t∈ℤ，各平移区间正是均匀覆盖层。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-wind": {
+      "target_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "content_hash": "597e1764f404ce81ef74538f6a6b2cd3186e878b9bb9a2f39a5f6b0a3c7b9f74",
+      "steps": {
+        "TOP:top-wind:integer": {
+          "text": "[integer] 由指数覆盖的纤维是整数，路径提升从 0 起且唯一，终点为整数。换起点即把全路径平移相应整数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-wind:invariant": {
+          "text": "[invariant] 提升端点保持的同伦，顶部终值与底部相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 58
+        },
+        "TOP:top-wind:sum": {
+          "text": "[sum] 若首闭路提升到 m，第二段使用原从 0 起的提升加 m。整数平移不改投影，拼接是唯一提升，终点 m+n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 92
+        }
+      }
+    },
+    "TOP:top-circle": {
+      "target_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "content_hash": "b0fe42a1ad95dbaa3e694bff8fcabf52a6f3e95c811666f37564db1142970441",
+      "steps": {
+        "TOP:top-circle:map": {
+          "text": "[map] 绕数在相对端点同伦下不变且可加，故在基本群上为同态。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-circle:universal": {
+          "text": "[universal] 指数映射是覆盖，实直线凸而可缩，故为单连通覆盖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 151
+        }
+      }
+    },
+    "TOP:top-wind-integral": {
+      "target_id": "mg:eb45707c-5c49-5722-a6cb-e12d06616d30",
+      "content_hash": "8473721bd5275797fb0d189aa0314c649596750fce13fb7086ed3adf4ab80e44",
+      "steps": {
+        "TOP:top-wind-integral:angles": {
+          "text": "[angles] 在短弧上，提升是光滑局部辐角加常整数。对分片 C¹ 单位圆路径，γ′/γ=2πi γ̃′，逐段积分望远镜得到端点差。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-wind-integral:radial": {
+          "text": "[radial] 对 γ−a=ρe^{2πiγ̃}，对数导数多出 ρ′/ρ；其逐段积分为 log ρ 的总增量，闭路时为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 69
+        }
+      }
+    },
+    "TOP:top-svk": {
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "content_hash": "592a5236fc38dd1bf9c2825fd4ff2d44372c405d36a4ca1b42100ad5371610b7",
+      "steps": {
+        "TOP:top-svk:quotient": {
+          "text": "[quotient] 两包含诱导同态相容于交集。由自由积通用性质得到到 π₁(X) 的同态，再由商群性质通过 Q（题中商）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-svk:word": {
+          "text": "[word] 对闭路 γ 的拉回开覆盖使用 Lebesgue 数，分割为各落在 U 或 V 的闭段。对分点选 x₀ 到它的路径 λ：若相邻标签相异选在 W 中，否则选在共同标签集，首尾选常值。第 i 段给词因子 [λ_{i−1}⋆γ_i⋆λ̄_i]。乘起来投到原闭路类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 64
+        },
+        "TOP:top-svk:boundary": {
+          "text": "[boundary] 把底边的水平路径逐行推到上方：在每小方格中，以左边接上边替代下边接右边，即由面关系写 bottom⋆right=left⋆top。连续相乘消去中间竖边；左右外边是常值（其运输可统一为常值）。所以顶底词相同。得到 π₁(X)→Q 的良定义映射，按并置分割保持乘法；单色闭路映回其原因子，故与 Q→π₁(X) 双侧互逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 495
+        }
+      }
+    },
+    "TOP:top-bouquet": {
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "content_hash": "6ff805e27ecf50e91704c7ed32084638348a0181372ce63827110ff2004d314a",
+      "steps": {
+        "TOP:top-bouquet:opens": {
+          "text": "[opens] 将楔和拆为前 r−1 个圆的子楔与末圆。每块加入另一块中各圆在楔点附近的小开弧，给两个开集。交集是所有小弧的楔，沿弧线性收缩。每个开集以同样收缩去掉附加弧，形变收缩回其原块。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-bouquet:free": {
+          "text": "[free] 交集基本群平凡，van Kampen 给自由积。由圆周计算及自由积通用性质归纳得 F_r。F₂ 中两个不同字母的词 ab、ba 已约简且不同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 97
+        }
+      }
+    },
+    "TOP:top-torus": {
+      "target_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54",
+      "content_hash": "630e63b9f7dcc3d377806afdf299fd62f42405ff388acd4674fcd0cce0b11b1b",
+      "steps": {
+        "TOP:top-torus:coordinates": {
+          "text": "[coordinates] 应用积空间基本群公式，两个因子用圆周基本群计算。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-torus:contrast": {
+          "text": "[contrast] 积中两个坐标方向同态地独立、乘法按坐标交换；楔和保留两个自由字母的次序。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 40
+        }
+      }
+    },
+    "TOP:top-sphere": {
+      "target_id": "mg:0210dcb8-aa36-5ee3-9fd0-084d0e0a8bc5",
+      "content_hash": "67e277d0ca520089989e0e6040796cf15f7af17517f55aac24b2919deef386e4",
+      "steps": {
+        "TOP:top-sphere:svk": {
+          "text": "[svk] 去掉北极、去掉南极的开集各同胚于 ℝ² 而可缩；交集是去两极的道路连通圆柱。van Kampen 给平凡群。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-sphere:circle": {
+          "text": "[circle] S¹ 道路连通但其基本群为 ℤ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 235
+        }
+      }
+    },
+    "TOP:top-realize": {
+      "target_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "content_hash": "c69d6b2c87af6f998a5507a364db108b340f8a2afe5ba5b1ebed119f36066252",
+      "steps": {
+        "TOP:top-realize:quotient": {
+          "text": "[quotient] 选定各边的参考方向仅用于参数坐标。按商拓扑判据，边上的连续映射在顶点相符时给整个实现上的连续映射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-tree": {
+      "target_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "content_hash": "c5b52184e97a97f371b7fab9ec441b27071efef03462961dd0c22084a34daa27",
+      "steps": {
+        "TOP:top-tree:spanning": {
+          "text": "[spanning] 把原图去环并把每组平行边替为一条简单边，连通性不变。用旧简单图生成树定理，逐边选回原图代表。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-tree:leaf": {
+          "text": "[leaf] 非单顶点树的最长简单路径两端为叶，故可删不等于根的一叶。把叶边的坐标从附着点到叶取 [0,1]，令 z↦(1−t)z，其他树保持固定。边上连续且顶点相容。有限次重复到根。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 59
+        }
+      }
+    },
+    "TOP:top-collapse": {
+      "target_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "content_hash": "64e7820d945a44ca4fc6742ef446b0cd30c3e03c3c03fa29a9492380b3b50dd6",
+      "steps": {
+        "TOP:top-collapse:extend": {
+          "text": "[extend] 将根固定的树收缩延到 |G|×I：在每条非树边的参数方形上，底边是原嵌入、两侧为端点在树中的收缩轨迹。把整个方形收回底边和两侧的并，再复合已给的映射。收回可由从 (1/2,2) 向方形作射线取远端交点实现；三条边逐点固定。所有公共端点相符，有限粘合给 H。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-collapse:inverse": {
+          "text": "[inverse] H_1 在树上取根，经商分解为 g，且 gq=H_1≃id。qH_t 在树上始终常值，连续下降到商的同伦，给 qg≃id。下降连续性可用 q×id_I 为商：有限图紧致 Hausdorff，树闭，塌缩商紧致 Hausdorff，因此 q×id_I 是紧致到 Hausdorff 的闭满射。两条同伦都固定基点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 139
+        }
+      }
+    },
+    "TOP:top-graph-pi1": {
+      "target_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "content_hash": "9e4c26825047b6a301689ba98d4300e65fe570562efda006ac41ca3b6b81c237",
+      "steps": {
+        "TOP:top-graph-pi1:collapse": {
+          "text": "[collapse] 生成树有 |V|−1 条边。塌缩得到 |E|−|V|+1 圆的楔和，并给带基点同伦等价。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TOP:top-graph-pi1:basis": {
+          "text": "[basis] 用基本群同伦不变和楔和计算。树路径在商中变为常值，指定每条非树边所得闭路像为对应圆的生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 57
+        }
+      }
+    },
+    "TOP:top-words": {
+      "target_id": "mg:ec700dac-dccf-5c6d-ba65-9cf402fcd0c7",
+      "content_hash": "b662814fadb04b0e1f548053cd9c19305482b0253435cfff76d32b83e5ca0163",
+      "steps": {
+        "TOP:top-words:words": {
+          "text": "[words] 路径反向同伦律消去任意立即回退；塌缩映射与楔和计算将闭合游走送到字母词。不同游走可能给同一类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-cases": {
+      "target_id": "mg:a62ba6a7-8d6d-50d2-a359-7ccadfbccd81",
+      "content_hash": "40ceaee335cc744f042d0827993064880cfc7af7787a3335fe429f5d8e6176c0",
+      "steps": {
+        "TOP:top-cases:counts": {
+          "text": "[counts] 各输入连通；将顶点、边个数代入自由秩公式。θ 图的三对边均可组成圈，但自由基只有两条。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TOP:top-svk-boundary": {
+      "target_id": "mg:c12915d0-012a-5b15-8418-22cbe4a1a89e",
+      "content_hash": "1f6f30dc9abb1b39b1d4149b948bbbaca8a19730468ff34f512c0083a703f3a5",
+      "steps": {
+        "TOP:top-svk-boundary:arcs": {
+          "text": "[arcs] 去一点的圆周同胚于开区间；交集分两条弧；两开集诱导的群均平凡而圆周基本群非平凡。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:c621de9b-ee67-5f1e-bcb4-d894fbf2a85c",
+      "source_id": "mg:a90dfdc8-db42-5d41-8c3b-9cb9ba937ab3",
+      "target_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579",
+      "strict_eligible": true,
+      "target_statement_hash": "8546723dc388d33374f04a2b2a552b888f4e375616dd868ce66ebfae6c628673",
+      "source_version_id": "mg:a90dfdc8-db42-5d41-8c3b-9cb9ba937ab3@2afdb55575c8ed4bf266973e82ed216b050ced217868d55ea6321000e9b8433a",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-path-ops",
+      "step_id": "TOP:top-path-ops:paste",
+      "step_text_hash": "7cafd1ea3eac93a39d371fecfec956534fde84ba9b33c625a4f2946743baaac5",
+      "conditions": [
+        "α(1)=β(0)；乘积书写顺序从左向右行走。"
+      ],
+      "evidence_refs": [
+        "top:paths"
+      ],
+      "review_id": "V191-TOP-K-A90DFDC8DB→TOP-PATH-OPS:paste",
+      "verification_level": "written_use_checked",
+      "actual_use": "由道路连续性和线性重参数，两段各自连续。两闭半区间覆盖 I，拼接点值相同；任意闭集的原像是两个相对闭原像的并，因而连续。"
+    },
+    {
+      "relation_id": "mg:3b9dd04b-5014-5439-8e55-528981792bc7",
+      "source_id": "mg:618d1570-5d23-5733-a993-7459539e05e6",
+      "target_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "strict_eligible": true,
+      "target_statement_hash": "cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "source_version_id": "mg:618d1570-5d23-5733-a993-7459539e05e6@a36cefc47eae8dd402cef679c3babf3146365555254c98ffdd9460eef8317bfe",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-path-laws",
+      "step_id": "TOP:top-path-laws:classes",
+      "step_text_hash": "c91abf02af3392649e46f55331f4de6c6aa87c035a42a2b9fb79e5ef7b05b82a",
+      "conditions": [
+        "一般拓扑空间；逐点的路径连接通常不满足结合律；以下所有同伦固定外端点。"
+      ],
+      "evidence_refs": [
+        "top:paths"
+      ],
+      "review_id": "V191-TOP-TOP-HOMOTOPY→TOP-PATH-LAWS:classes",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值同伦给反身性，倒转同伦时间给对称性，沿同伦时间用闭集拼接给传递性。两条路径同伦在路径中点按相同中间端点拼接，故连接良定义。"
+    },
+    {
+      "relation_id": "mg:a978bbd0-1c11-51ca-8d60-61bfc0722909",
+      "source_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579",
+      "target_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "strict_eligible": true,
+      "target_statement_hash": "cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "source_version_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579@8546723dc388d33374f04a2b2a552b888f4e375616dd868ce66ebfae6c628673",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-path-laws",
+      "step_id": "TOP:top-path-laws:classes",
+      "step_text_hash": "c91abf02af3392649e46f55331f4de6c6aa87c035a42a2b9fb79e5ef7b05b82a",
+      "conditions": [
+        "一般拓扑空间；逐点的路径连接通常不满足结合律；以下所有同伦固定外端点。"
+      ],
+      "evidence_refs": [
+        "top:paths"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-OPS→TOP-PATH-LAWS:classes",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值同伦给反身性，倒转同伦时间给对称性，沿同伦时间用闭集拼接给传递性。两条路径同伦在路径中点按相同中间端点拼接，故连接良定义。"
+    },
+    {
+      "relation_id": "mg:70481150-1aa5-5cf9-ba73-d51a2b25729f",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "strict_eligible": true,
+      "target_statement_hash": "781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-pi1",
+      "step_id": "TOP:top-pi1:group",
+      "step_text_hash": "3f1f568948ef677fcb1c98353dbd6bd6c55093ce21aa769151738de0e9c112c4",
+      "conditions": [
+        "一般带基点拓扑空间。全部闭路落在 x₀ 的道路分支。"
+      ],
+      "evidence_refs": [
+        "top:paths"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-LAWS→TOP-PI1:group",
+      "verification_level": "written_use_checked",
+      "actual_use": "路径同伦是等价关系；连接闭路仍是闭路，代表元无关；结合、左右单位、左右逆都由路径同伦律逐项给出。"
+    },
+    {
+      "relation_id": "mg:6bd5d299-9c5e-5355-984d-b0e9482267c6",
+      "source_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "target_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "strict_eligible": true,
+      "target_statement_hash": "4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "source_version_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e@781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-functor",
+      "step_id": "TOP:top-functor:induced",
+      "step_text_hash": "d1bc4a831a5e793591ac8a8b87f9a2b738509f04c6874981a6c87d2f61e5ce7e",
+      "conditions": [
+        "带基点对象、连续带基点态射；带基点同伦的全过程固定基点像。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-PI1→TOP-FUNCTOR:induced",
+      "verification_level": "written_use_checked",
+      "actual_use": "后复合 f 把相对端点同伦送到相对端点同伦，且逐点保持连接公式。用基本群乘法即得同态；恒等与复合由函数复合。"
+    },
+    {
+      "relation_id": "mg:edd31644-00af-5dec-b4b7-627a0e738b57",
+      "source_id": "mg:618d1570-5d23-5733-a993-7459539e05e6",
+      "target_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "strict_eligible": true,
+      "target_statement_hash": "4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "source_version_id": "mg:618d1570-5d23-5733-a993-7459539e05e6@a36cefc47eae8dd402cef679c3babf3146365555254c98ffdd9460eef8317bfe",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-functor",
+      "step_id": "TOP:top-functor:homotopy",
+      "step_text_hash": "15c6a1366780be595b9fe343c08bb175aade9f36f8507aa82a85ecfdce5abb41",
+      "conditions": [
+        "带基点对象、连续带基点态射；带基点同伦的全过程固定基点像。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-HOMOTOPY→TOP-FUNCTOR:homotopy",
+      "verification_level": "written_use_checked",
+      "actual_use": "带基点同伦 K 与 α 复合得到 (s,t)↦K(α(s),t)，其两端始终为 y₀。"
+    },
+    {
+      "relation_id": "mg:df788852-ed4d-5dec-ba91-e0271581d3e9",
+      "source_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "target_id": "mg:d530ab20-8109-555b-bf5c-910268932344",
+      "strict_eligible": true,
+      "target_statement_hash": "79e0b9bc78529383d7140c43c94ed6344ef5463f31b856ee5c185e9601b019ff",
+      "source_version_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e@781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-base",
+      "step_id": "TOP:top-base:conjugate",
+      "step_text_hash": "9fb0285105dae1d8c3ae933f860a0317f7b0b35d780e2bdf828c5a56d2a9c7e6",
+      "conditions": [
+        "连接顺序沿用 TOP-PATH-OPS；任取同一道路分支内两点才能用此公式。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-PI1→TOP-BASE:conjugate",
+      "verification_level": "written_use_checked",
+      "actual_use": "连接的结合与 u⋆ū 的消去说明 C_u 保持乘法，C_ū 是逆。插入 u⋆ū 得第二路径公式。"
+    },
+    {
+      "relation_id": "mg:defd4439-c2d7-5633-b636-a9cd0a0d9e8b",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:d530ab20-8109-555b-bf5c-910268932344",
+      "strict_eligible": true,
+      "target_statement_hash": "79e0b9bc78529383d7140c43c94ed6344ef5463f31b856ee5c185e9601b019ff",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-base",
+      "step_id": "TOP:top-base:conjugate",
+      "step_text_hash": "9fb0285105dae1d8c3ae933f860a0317f7b0b35d780e2bdf828c5a56d2a9c7e6",
+      "conditions": [
+        "连接顺序沿用 TOP-PATH-OPS；任取同一道路分支内两点才能用此公式。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-LAWS→TOP-BASE:conjugate",
+      "verification_level": "written_use_checked",
+      "actual_use": "连接的结合与 u⋆ū 的消去说明 C_u 保持乘法，C_ū 是逆。插入 u⋆ū 得第二路径公式。"
+    },
+    {
+      "relation_id": "mg:ea2add2c-9b40-57eb-8b27-986f082e48ed",
+      "source_id": "mg:618d1570-5d23-5733-a993-7459539e05e6",
+      "target_id": "mg:d530ab20-8109-555b-bf5c-910268932344",
+      "strict_eligible": true,
+      "target_statement_hash": "79e0b9bc78529383d7140c43c94ed6344ef5463f31b856ee5c185e9601b019ff",
+      "source_version_id": "mg:618d1570-5d23-5733-a993-7459539e05e6@a36cefc47eae8dd402cef679c3babf3146365555254c98ffdd9460eef8317bfe",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-base",
+      "step_id": "TOP:top-base:square",
+      "step_text_hash": "dd3aaeed8e31881bf5be46e7007b3649dedab1bd6154777bbb7f5a01af2546f1",
+      "conditions": [
+        "连接顺序沿用 TOP-PATH-OPS；任取同一道路分支内两点才能用此公式。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-HOMOTOPY→TOP-BASE:square",
+      "verification_level": "written_use_checked",
+      "actual_use": "把同伦限制到 (s,t)↦H(α(s),t)。其方形边界给 fα⋆u 与 u⋆gα 的相对端点同伦：两条从左下到右上角的边路在参数方形中线性插值。"
+    },
+    {
+      "relation_id": "mg:1a39ad8f-f2f9-5779-b7f4-2286fc64d71c",
+      "source_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "target_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "strict_eligible": true,
+      "target_statement_hash": "63d7133d4e897fd875f2399757d59c603a07c4706d3c8b341d3660d943b19f0d",
+      "source_version_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37@4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-invariant",
+      "step_id": "TOP:top-invariant:based",
+      "step_text_hash": "5d37c5b518aee9b5cf86bafc98a08e77febc2849fda30478b42cbf1eff268300",
+      "conditions": [
+        "无基点版本在所指定的基点及其像上陈述。非道路连通空间不能任意换分支。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-FUNCTOR→TOP-INVARIANT:based",
+      "verification_level": "written_use_checked",
+      "actual_use": "带基点时，函子性和带基点同伦不变给双侧逆。"
+    },
+    {
+      "relation_id": "mg:054e14a0-35db-56a5-b545-4fa1f0db9e4f",
+      "source_id": "mg:d530ab20-8109-555b-bf5c-910268932344",
+      "target_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "strict_eligible": true,
+      "target_statement_hash": "63d7133d4e897fd875f2399757d59c603a07c4706d3c8b341d3660d943b19f0d",
+      "source_version_id": "mg:d530ab20-8109-555b-bf5c-910268932344@79e0b9bc78529383d7140c43c94ed6344ef5463f31b856ee5c185e9601b019ff",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-invariant",
+      "step_id": "TOP:top-invariant:free",
+      "step_text_hash": "bb94e05b88869f45e9c7418246f70506f41aed5f2289f51bfa41bfa2dcbde9d9",
+      "conditions": [
+        "无基点版本在所指定的基点及其像上陈述。非道路连通空间不能任意换分支。"
+      ],
+      "evidence_refs": [
+        "top:functor"
+      ],
+      "review_id": "V191-TOP-TOP-BASE→TOP-INVARIANT:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "取同伦逆 g。由 gf≃id，复合 g_* f_* 是沿基点轨迹的同构，因此 f_* 单射。对 g 以 f(x) 为基点，用 fg≃id 同理得 g_* 单射；而 g_* f_* 满射使 g_* 满射。于是 g_* 可逆，f_* 也为同构。"
+    },
+    {
+      "relation_id": "mg:203706cd-8188-51f7-b0cf-76f593dfb89c",
+      "source_id": "mg:6edf4fa6-6d3e-54e2-8172-612a2aae3b97",
+      "target_id": "mg:c07a231d-5ac2-5974-b624-abb9d928f2e1",
+      "strict_eligible": true,
+      "target_statement_hash": "47d101c05d3403f213422db737881b42e246373933b6f223fc8b6d292adbb08f",
+      "source_version_id": "mg:6edf4fa6-6d3e-54e2-8172-612a2aae3b97@e4b3b8de99b7789dcaecbcede1f571c81240c144943b7c73541a8b54b7a09904",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-product",
+      "step_id": "TOP:top-product:coordinates",
+      "step_text_hash": "15b3f6ba08ccb0fa556aeb5d892057893e2ba2dbd5a88a6a87657c1bc8e47bcd",
+      "conditions": [
+        "拓扑积，指定基点；无道路连通要求。"
+      ],
+      "evidence_refs": [
+        "top:product"
+      ],
+      "review_id": "V191-TOP-K-6EDF4FA66D→TOP-PRODUCT:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "用积拓扑连续性判据，任意闭路的坐标连续，任意一对闭路组合连续；同理，一对相对端点同伦组合仍是相对端点同伦。"
+    },
+    {
+      "relation_id": "mg:db346f32-6d46-5028-a180-a8d82281360c",
+      "source_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "target_id": "mg:c07a231d-5ac2-5974-b624-abb9d928f2e1",
+      "strict_eligible": true,
+      "target_statement_hash": "47d101c05d3403f213422db737881b42e246373933b6f223fc8b6d292adbb08f",
+      "source_version_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e@781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-product",
+      "step_id": "TOP:top-product:groups",
+      "step_text_hash": "0ef00e265fd4750c8da96e3e0825d9448851e8ac273f5842e69fd856295cc0d8",
+      "conditions": [
+        "拓扑积，指定基点；无道路连通要求。"
+      ],
+      "evidence_refs": [
+        "top:product"
+      ],
+      "review_id": "V191-TOP-TOP-PI1→TOP-PRODUCT:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "连接逐坐标进行，两个映射在同伦类上互逆且保持乘法。"
+    },
+    {
+      "relation_id": "mg:74c4ac44-8a3f-5bd8-87ea-e466f29a00ba",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "strict_eligible": true,
+      "target_statement_hash": "c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-simply",
+      "step_id": "TOP:top-simply:point",
+      "step_text_hash": "b3e69f182bbdf4f150a41d9b88ecdeeca933c6ab4a96fb6209a79c66cb193b80",
+      "conditions": [
+        "凸子集带子空间拓扑；基本群平凡一语若只指某基点，不保证全空间道路连通。"
+      ],
+      "evidence_refs": [
+        "top:homotopy"
+      ],
+      "review_id": "V191-TOP-TOP-TYPE→TOP-SIMPLY:point",
+      "verification_level": "written_use_checked",
+      "actual_use": "收缩同伦把每一点沿轨迹连到收缩点，并给到点的同伦等价；基本群同伦不变使其同构于点的平凡群。凸情形取线性收缩。"
+    },
+    {
+      "relation_id": "mg:6032b2ab-aa1c-5aca-885e-b015ab8d47ac",
+      "source_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "target_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "strict_eligible": true,
+      "target_statement_hash": "c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "source_version_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726@63d7133d4e897fd875f2399757d59c603a07c4706d3c8b341d3660d943b19f0d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-simply",
+      "step_id": "TOP:top-simply:point",
+      "step_text_hash": "b3e69f182bbdf4f150a41d9b88ecdeeca933c6ab4a96fb6209a79c66cb193b80",
+      "conditions": [
+        "凸子集带子空间拓扑；基本群平凡一语若只指某基点，不保证全空间道路连通。"
+      ],
+      "evidence_refs": [
+        "top:homotopy"
+      ],
+      "review_id": "V191-TOP-TOP-INVARIANT→TOP-SIMPLY:point",
+      "verification_level": "written_use_checked",
+      "actual_use": "收缩同伦把每一点沿轨迹连到收缩点，并给到点的同伦等价；基本群同伦不变使其同构于点的平凡群。凸情形取线性收缩。"
+    },
+    {
+      "relation_id": "mg:be265655-da2d-5fdb-a1d4-fe337b1740cf",
+      "source_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc",
+      "target_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "strict_eligible": true,
+      "target_statement_hash": "bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "source_version_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc@78a34e7d4bc2844c766c319f1d00375df031cf00d54bcb447763bb794879f005",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-lift",
+      "step_id": "TOP:top-lift:mesh",
+      "step_text_hash": "dce0e93ff985e4e8e5de344889d931d4306787acecc106f86e72470b1b21ee10",
+      "conditions": [
+        "无需 E 或 X 全局连通。对任意连通定义域，两个已有提升若一点相同则处处相同。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-COVER→TOP-LIFT:mesh",
+      "verification_level": "written_use_checked",
+      "actual_use": "均匀覆盖邻域拉回得 I 的开覆盖。由紧致度量区间的 Lebesgue 数取有限闭子区间，使每段落入一个均匀覆盖邻域。"
+    },
+    {
+      "relation_id": "mg:6bf31465-11e8-5db5-a654-c9a5c9c8f7b5",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "strict_eligible": true,
+      "target_statement_hash": "bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-lift",
+      "step_id": "TOP:top-lift:mesh",
+      "step_text_hash": "dce0e93ff985e4e8e5de344889d931d4306787acecc106f86e72470b1b21ee10",
+      "conditions": [
+        "无需 E 或 X 全局连通。对任意连通定义域，两个已有提升若一点相同则处处相同。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-MESH→TOP-LIFT:mesh",
+      "verification_level": "written_use_checked",
+      "actual_use": "均匀覆盖邻域拉回得 I 的开覆盖。由紧致度量区间的 Lebesgue 数取有限闭子区间，使每段落入一个均匀覆盖邻域。"
+    },
+    {
+      "relation_id": "mg:92889b68-004e-50e0-ae8b-d00c4c13ff5e",
+      "source_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc",
+      "target_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "strict_eligible": true,
+      "target_statement_hash": "66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "source_version_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc@78a34e7d4bc2844c766c319f1d00375df031cf00d54bcb447763bb794879f005",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-h-lift",
+      "step_id": "TOP:top-h-lift:grid",
+      "step_text_hash": "020177720546578d9d30d751fcece273db6d155db475ec7b656525e98782f5e1",
+      "conditions": [
+        "仅证明方形同伦版本。提升唯一性使用方形连通性；固定边为常值路径的提升。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-COVER→TOP-H-LIFT:grid",
+      "verification_level": "written_use_checked",
+      "actual_use": "从均匀覆盖邻域的拉回开覆盖取 Lebesgue 数，选细网格让每个闭小方形的像在某一邻域内。"
+    },
+    {
+      "relation_id": "mg:80c930f6-6ba4-5a84-82be-9f04847be937",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "strict_eligible": true,
+      "target_statement_hash": "66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-h-lift",
+      "step_id": "TOP:top-h-lift:grid",
+      "step_text_hash": "020177720546578d9d30d751fcece273db6d155db475ec7b656525e98782f5e1",
+      "conditions": [
+        "仅证明方形同伦版本。提升唯一性使用方形连通性；固定边为常值路径的提升。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-MESH→TOP-H-LIFT:grid",
+      "verification_level": "written_use_checked",
+      "actual_use": "从均匀覆盖邻域的拉回开覆盖取 Lebesgue 数，选细网格让每个闭小方形的像在某一邻域内。"
+    },
+    {
+      "relation_id": "mg:24aca998-d73e-5ef2-b4f9-47fabe93acab",
+      "source_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "target_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "strict_eligible": true,
+      "target_statement_hash": "66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "source_version_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069@bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-h-lift",
+      "step_id": "TOP:top-h-lift:extend",
+      "step_text_hash": "7f702d14a0406b3a9b8b4e1717cf95d916e767eaa6a002224da127bba64c1a76",
+      "conditions": [
+        "仅证明方形同伦版本。提升唯一性使用方形连通性；固定边为常值路径的提升。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-LIFT→TOP-H-LIFT:extend",
+      "verification_level": "written_use_checked",
+      "actual_use": "自底向上、每行自左向右。新方形的已赋值部分至少有底边，可能加左边。其并连通且像在同一 p⁻¹(U) 中，故在唯一一层，逆同胚延拓全方形；在共享边相符。有限闭集拼接给连续性。"
+    },
+    {
+      "relation_id": "mg:24aca998-d73e-5ef2-b4f9-47fabe93acab",
+      "source_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "target_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "strict_eligible": true,
+      "target_statement_hash": "66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "source_version_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069@bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-h-lift",
+      "step_id": "TOP:top-h-lift:ends",
+      "step_text_hash": "c2856bd0e9427cfa9cb7551bca9da19f8bf08a80cae5b4bcd9956b6e4913358f",
+      "conditions": [
+        "仅证明方形同伦版本。提升唯一性使用方形连通性；固定边为常值路径的提升。"
+      ],
+      "evidence_refs": [
+        "top:lift"
+      ],
+      "review_id": "V191-TOP-TOP-LIFT→TOP-H-LIFT:ends",
+      "verification_level": "written_use_checked",
+      "actual_use": "已有提升的同点唯一性应用于连通方形。两竖边分别提升常值路径，故由路径提升唯一性保持原端点。"
+    },
+    {
+      "relation_id": "mg:44e37808-de0b-5961-9eff-02a3ac510bd9",
+      "source_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "strict_eligible": true,
+      "target_statement_hash": "a15f41a97d1fc9062e1953ace68b0064c1a8fc8a2223192554934c3c6e4cf1eb",
+      "source_version_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c@66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cover-inj",
+      "step_id": "TOP:top-cover-inj:kernel",
+      "step_text_hash": "e6e9a2e45188bbe4239ff48e9aa73c6a45043746df829cdd4455cf689daae752",
+      "conditions": [
+        "指定覆盖基点；覆盖总空间不必全局道路连通。闭合判据独立于代表元。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-H-LIFT→TOP-COVER-INJ:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 pγ 与常值同伦，用 γ 作底边提升该同伦；两端固定，顶边提升常值因而恒定，故 [γ] 平凡。使用诱导同态的平凡核判据。"
+    },
+    {
+      "relation_id": "mg:d0d72ab5-9395-598b-a141-d66ccbc91993",
+      "source_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "strict_eligible": true,
+      "target_statement_hash": "a15f41a97d1fc9062e1953ace68b0064c1a8fc8a2223192554934c3c6e4cf1eb",
+      "source_version_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37@4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cover-inj",
+      "step_id": "TOP:top-cover-inj:kernel",
+      "step_text_hash": "e6e9a2e45188bbe4239ff48e9aa73c6a45043746df829cdd4455cf689daae752",
+      "conditions": [
+        "指定覆盖基点；覆盖总空间不必全局道路连通。闭合判据独立于代表元。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-FUNCTOR→TOP-COVER-INJ:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 pγ 与常值同伦，用 γ 作底边提升该同伦；两端固定，顶边提升常值因而恒定，故 [γ] 平凡。使用诱导同态的平凡核判据。"
+    },
+    {
+      "relation_id": "mg:f4bc0c41-3d5e-5b54-856c-8997a1c422cf",
+      "source_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7",
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "strict_eligible": true,
+      "target_statement_hash": "a15f41a97d1fc9062e1953ace68b0064c1a8fc8a2223192554934c3c6e4cf1eb",
+      "source_version_id": "mg:365d60a3-1f73-5e3e-8ca9-7c2081bc61a7@458b8edddd84657cfd1c39168e647d4e6c472aaf574db40e98776c01e43b768b",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cover-inj",
+      "step_id": "TOP:top-cover-inj:kernel",
+      "step_text_hash": "e6e9a2e45188bbe4239ff48e9aa73c6a45043746df829cdd4455cf689daae752",
+      "conditions": [
+        "指定覆盖基点；覆盖总空间不必全局道路连通。闭合判据独立于代表元。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-K-365D60A31F→TOP-COVER-INJ:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 pγ 与常值同伦，用 γ 作底边提升该同伦；两端固定，顶边提升常值因而恒定，故 [γ] 平凡。使用诱导同态的平凡核判据。"
+    },
+    {
+      "relation_id": "mg:98a27d00-57a2-5c2d-97a6-d80eafad68de",
+      "source_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "strict_eligible": true,
+      "target_statement_hash": "a15f41a97d1fc9062e1953ace68b0064c1a8fc8a2223192554934c3c6e4cf1eb",
+      "source_version_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069@bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cover-inj",
+      "step_id": "TOP:top-cover-inj:image",
+      "step_text_hash": "9fcdbd53efb1173458751500ca0001c58625e3777a7c1133b9d4b70d860f8c8e",
+      "conditions": [
+        "指定覆盖基点；覆盖总空间不必全局道路连通。闭合判据独立于代表元。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-LIFT→TOP-COVER-INJ:image",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭提升自身是 E 中闭路；若类由 E 的闭路投影代表，则端点固定提升把闭合性传到其他代表元。"
+    },
+    {
+      "relation_id": "mg:44e37808-de0b-5961-9eff-02a3ac510bd9",
+      "source_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "target_id": "mg:efc2cf79-3bdf-5f42-a8da-6e1d24b090eb",
+      "strict_eligible": true,
+      "target_statement_hash": "a15f41a97d1fc9062e1953ace68b0064c1a8fc8a2223192554934c3c6e4cf1eb",
+      "source_version_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c@66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cover-inj",
+      "step_id": "TOP:top-cover-inj:image",
+      "step_text_hash": "9fcdbd53efb1173458751500ca0001c58625e3777a7c1133b9d4b70d860f8c8e",
+      "conditions": [
+        "指定覆盖基点；覆盖总空间不必全局道路连通。闭合判据独立于代表元。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-H-LIFT→TOP-COVER-INJ:image",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭提升自身是 E 中闭路；若类由 E 的闭路投影代表，则端点固定提升把闭合性传到其他代表元。"
+    },
+    {
+      "relation_id": "mg:c2ba925f-7c11-590b-b945-dd8126c99d54",
+      "source_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "target_id": "mg:269e3d43-ad93-5101-acf9-87e247a7aa10",
+      "strict_eligible": true,
+      "target_statement_hash": "e5102a041a49f270c8df6af6e8b2fd073037e69ba58ee35065fc20fe8e423d51",
+      "source_version_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069@bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-deck",
+      "step_id": "TOP:top-deck:unique",
+      "step_text_hash": "4516ffeeba8c1baf92f9543bc016e986fdfdb143db6ae5c8047d3c98864e3825",
+      "conditions": [
+        "唯一性针对已有 Deck 变换；任意纤维置换不保证可延拓。一般正规覆盖分类另见 Hatcher §1.3。"
+      ],
+      "evidence_refs": [
+        "top:deck"
+      ],
+      "review_id": "V191-TOP-TOP-LIFT→TOP-DECK:unique",
+      "verification_level": "written_use_checked",
+      "actual_use": "两个变换都是 p 的提升；在一点相等则由连通定义域上的提升唯一性相等。"
+    },
+    {
+      "relation_id": "mg:4dd1e277-f6cd-586a-88bd-aeae42220925",
+      "source_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc",
+      "target_id": "mg:ed1d2398-b881-550c-b348-da17d7941b3f",
+      "strict_eligible": true,
+      "target_statement_hash": "6b0c7356adf46e6ff5abe379d7d0dbb8f0749ae9ee3c52a01b7cc9067ff9b215",
+      "source_version_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc@78a34e7d4bc2844c766c319f1d00375df031cf00d54bcb447763bb794879f005",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-local-not-cover",
+      "step_id": "TOP:top-local-not-cover:fibers",
+      "step_text_hash": "8af1eb5405f04c858c7361227820b21bb5717e57a5c8881bf50f7265bf432d68",
+      "conditions": [
+        "区间及圆周取通常拓扑；均匀覆盖邻域的纤维基数相同。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-COVER→TOP-LOCAL-NOT-COVER:fibers",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部可限制到短弧坐标；计数随 1 变化，违反覆盖定义的均匀层。"
+    },
+    {
+      "relation_id": "mg:da40db09-dc3d-525f-9d8e-ced4ef439202",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:5951e72b-7d0d-5b41-a110-80d80c3667c1",
+      "strict_eligible": true,
+      "target_statement_hash": "ab6dfe0a16863a994796d2e661732ab7b1cb999c0e799a7d9e784d8741ffaf51",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-earring",
+      "step_id": "TOP:top-earring:retract",
+      "step_text_hash": "5d772a207e801d52bae7fee267fc96410fb7410ee4443014e2d2869591858b67",
+      "conditions": [
+        "取子空间拓扑。这里的普遍覆盖指道路连通且单连通的覆盖。"
+      ],
+      "evidence_refs": [
+        "top:classify"
+      ],
+      "review_id": "V191-TOP-TOP-CIRCLE→TOP-EARRING:retract",
+      "verification_level": "written_use_checked",
+      "actual_use": "收缩其他圆到原点给到第 n 圆的连续收缩映射：远离原点各固定圆弧局部孤立；在原点，像要么原点要么与输入相同。该圆的生成闭路经收缩映射仍非平凡。"
+    },
+    {
+      "relation_id": "mg:3399ac32-a5e5-5a31-be75-8c0df7e7b5e7",
+      "source_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "target_id": "mg:5951e72b-7d0d-5b41-a110-80d80c3667c1",
+      "strict_eligible": true,
+      "target_statement_hash": "ab6dfe0a16863a994796d2e661732ab7b1cb999c0e799a7d9e784d8741ffaf51",
+      "source_version_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37@4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-earring",
+      "step_id": "TOP:top-earring:retract",
+      "step_text_hash": "5d772a207e801d52bae7fee267fc96410fb7410ee4443014e2d2869591858b67",
+      "conditions": [
+        "取子空间拓扑。这里的普遍覆盖指道路连通且单连通的覆盖。"
+      ],
+      "evidence_refs": [
+        "top:classify"
+      ],
+      "review_id": "V191-TOP-TOP-FUNCTOR→TOP-EARRING:retract",
+      "verification_level": "written_use_checked",
+      "actual_use": "收缩其他圆到原点给到第 n 圆的连续收缩映射：远离原点各固定圆弧局部孤立；在原点，像要么原点要么与输入相同。该圆的生成闭路经收缩映射仍非平凡。"
+    },
+    {
+      "relation_id": "mg:c53edefa-8069-5b56-ba8e-ce0a4763f9f3",
+      "source_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc",
+      "target_id": "mg:5951e72b-7d0d-5b41-a110-80d80c3667c1",
+      "strict_eligible": true,
+      "target_statement_hash": "ab6dfe0a16863a994796d2e661732ab7b1cb999c0e799a7d9e784d8741ffaf51",
+      "source_version_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc@78a34e7d4bc2844c766c319f1d00375df031cf00d54bcb447763bb794879f005",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-earring",
+      "step_id": "TOP:top-earring:obstruction",
+      "step_text_hash": "af516140dfb102283c94a1b6f8505b7c23918aec851af56785c12cc646dc569c",
+      "conditions": [
+        "取子空间拓扑。这里的普遍覆盖指道路连通且单连通的覆盖。"
+      ],
+      "evidence_refs": [
+        "top:classify"
+      ],
+      "review_id": "V191-TOP-TOP-COVER→TOP-EARRING:obstruction",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有单连通覆盖，取原点的均匀覆盖邻域。邻域中的任一基点闭路可在一个层内闭提升，继而在总空间可缩，投影后在 X 中可缩，与小圆矛盾。"
+    },
+    {
+      "relation_id": "mg:11c6a5a4-6025-5fb9-83fb-4476beed698a",
+      "source_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "target_id": "mg:5951e72b-7d0d-5b41-a110-80d80c3667c1",
+      "strict_eligible": true,
+      "target_statement_hash": "ab6dfe0a16863a994796d2e661732ab7b1cb999c0e799a7d9e784d8741ffaf51",
+      "source_version_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a@c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-earring",
+      "step_id": "TOP:top-earring:obstruction",
+      "step_text_hash": "af516140dfb102283c94a1b6f8505b7c23918aec851af56785c12cc646dc569c",
+      "conditions": [
+        "取子空间拓扑。这里的普遍覆盖指道路连通且单连通的覆盖。"
+      ],
+      "evidence_refs": [
+        "top:classify"
+      ],
+      "review_id": "V191-TOP-TOP-SIMPLY→TOP-EARRING:obstruction",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有单连通覆盖，取原点的均匀覆盖邻域。邻域中的任一基点闭路可在一个层内闭提升，继而在总空间可缩，投影后在 X 中可缩，与小圆矛盾。"
+    },
+    {
+      "relation_id": "mg:1dee17b2-af90-5901-9980-63bf72c653d2",
+      "source_id": "mg:447b5510-d3ed-5b3b-ac5c-e40e3603f761",
+      "target_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260",
+      "strict_eligible": true,
+      "target_statement_hash": "49150a19bba35c402129cf69d757127b66c41b9e150a625c99cf3000a4890134",
+      "source_version_id": "mg:447b5510-d3ed-5b3b-ac5c-e40e3603f761@15ec7e86cbdc5c5b3663c5d89e73675ff90f4e3bef9d5eb2052902aa29fd1d97",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-exp-cover",
+      "step_id": "TOP:top-exp-cover:arcs",
+      "step_text_hash": "fd9c11fa84c82373813bf83a392b930fb189181ad72aee6691f73473fefb0808",
+      "conditions": [
+        "S¹ 为复平面单位圆，短开弧取小于一周的角区间。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-K-447B5510D3→TOP-EXP-COVER:arcs",
+      "verification_level": "written_use_checked",
+      "actual_use": "每点取一段长度小于 1 的开区间 J，p 在其上是到短开弧的同胚，逆为该弧连续辐角除以 2π。p(s)=p(t) 当且仅当 s−t∈ℤ，各平移区间正是均匀覆盖层。"
+    },
+    {
+      "relation_id": "mg:8dbc03cb-d343-5485-a9bb-5a3fba27fb24",
+      "source_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc",
+      "target_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260",
+      "strict_eligible": true,
+      "target_statement_hash": "49150a19bba35c402129cf69d757127b66c41b9e150a625c99cf3000a4890134",
+      "source_version_id": "mg:b49c2960-7fb9-568a-b790-f0763867fbbc@78a34e7d4bc2844c766c319f1d00375df031cf00d54bcb447763bb794879f005",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-exp-cover",
+      "step_id": "TOP:top-exp-cover:arcs",
+      "step_text_hash": "fd9c11fa84c82373813bf83a392b930fb189181ad72aee6691f73473fefb0808",
+      "conditions": [
+        "S¹ 为复平面单位圆，短开弧取小于一周的角区间。"
+      ],
+      "evidence_refs": [
+        "top:cover"
+      ],
+      "review_id": "V191-TOP-TOP-COVER→TOP-EXP-COVER:arcs",
+      "verification_level": "written_use_checked",
+      "actual_use": "每点取一段长度小于 1 的开区间 J，p 在其上是到短开弧的同胚，逆为该弧连续辐角除以 2π。p(s)=p(t) 当且仅当 s−t∈ℤ，各平移区间正是均匀覆盖层。"
+    },
+    {
+      "relation_id": "mg:b700f4a0-88df-519a-9c29-bbc0ab609aba",
+      "source_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260",
+      "target_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "strict_eligible": true,
+      "target_statement_hash": "971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "source_version_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260@49150a19bba35c402129cf69d757127b66c41b9e150a625c99cf3000a4890134",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind",
+      "step_id": "TOP:top-wind:integer",
+      "step_text_hash": "d573085a4d80e7de8189a33cb01a5180bcd100e1b9f14b99473a0f37d2693bb5",
+      "conditions": [
+        "逆时针为正。也可任取整数起始提升，绕数仍为终点减起点。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-EXP-COVER→TOP-WIND:integer",
+      "verification_level": "written_use_checked",
+      "actual_use": "由指数覆盖的纤维是整数，路径提升从 0 起且唯一，终点为整数。换起点即把全路径平移相应整数。"
+    },
+    {
+      "relation_id": "mg:269dce7a-9ea4-5155-ac75-4a2cadd60484",
+      "source_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069",
+      "target_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "strict_eligible": true,
+      "target_statement_hash": "971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "source_version_id": "mg:061340ae-b119-50bd-989e-ac9cadb31069@bde994d9a5f6fbef4dbb4fc7ee2f1a3cb61ff69a90c3033a979b6155c8ea8693",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind",
+      "step_id": "TOP:top-wind:integer",
+      "step_text_hash": "d573085a4d80e7de8189a33cb01a5180bcd100e1b9f14b99473a0f37d2693bb5",
+      "conditions": [
+        "逆时针为正。也可任取整数起始提升，绕数仍为终点减起点。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-LIFT→TOP-WIND:integer",
+      "verification_level": "written_use_checked",
+      "actual_use": "由指数覆盖的纤维是整数，路径提升从 0 起且唯一，终点为整数。换起点即把全路径平移相应整数。"
+    },
+    {
+      "relation_id": "mg:ce36ba6e-5a65-54c5-a965-383be2750f78",
+      "source_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c",
+      "target_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "strict_eligible": true,
+      "target_statement_hash": "971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "source_version_id": "mg:b9a217ca-a53d-5e73-a039-9f55d1cdc19c@66923a78c14d8f203a1d67041bd6250c3fd7d78417d374c35c74e9690396d8ad",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind",
+      "step_id": "TOP:top-wind:invariant",
+      "step_text_hash": "e4fe44dde9ff78d50aaa4b4bc724cae536ba5638994c081987c233c300eb7188",
+      "conditions": [
+        "逆时针为正。也可任取整数起始提升，绕数仍为终点减起点。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-H-LIFT→TOP-WIND:invariant",
+      "verification_level": "written_use_checked",
+      "actual_use": "提升端点保持的同伦，顶部终值与底部相等。"
+    },
+    {
+      "relation_id": "mg:f97f6efa-8d14-5e42-bea3-c602ac7abab8",
+      "source_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579",
+      "target_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "strict_eligible": true,
+      "target_statement_hash": "971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "source_version_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579@8546723dc388d33374f04a2b2a552b888f4e375616dd868ce66ebfae6c628673",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind",
+      "step_id": "TOP:top-wind:sum",
+      "step_text_hash": "ab20c4e03795e3d88870a373f95d0fa837b6e9c0c51e725934bc2ec4c2e219bb",
+      "conditions": [
+        "逆时针为正。也可任取整数起始提升，绕数仍为终点减起点。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-OPS→TOP-WIND:sum",
+      "verification_level": "written_use_checked",
+      "actual_use": "若首闭路提升到 m，第二段使用原从 0 起的提升加 m。整数平移不改投影，拼接是唯一提升，终点 m+n。"
+    },
+    {
+      "relation_id": "mg:0d40cc17-357c-5ee4-98bd-826d4f65748c",
+      "source_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "target_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "strict_eligible": true,
+      "target_statement_hash": "1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "source_version_id": "mg:225b4de3-6803-51da-b939-198b335eba58@971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-circle",
+      "step_id": "TOP:top-circle:map",
+      "step_text_hash": "31e04e614ece3788a279effb2c3f97c2e1e85ae3f0e1d062a886b17baeaf5d92",
+      "conditions": [
+        "所有连续基点闭路均适用，不需要可微。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-WIND→TOP-CIRCLE:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "绕数在相对端点同伦下不变且可加，故在基本群上为同态。"
+    },
+    {
+      "relation_id": "mg:c4af26b6-bf60-5c75-b352-d243abbce1ae",
+      "source_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "target_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "strict_eligible": true,
+      "target_statement_hash": "1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "source_version_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e@781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-circle",
+      "step_id": "TOP:top-circle:map",
+      "step_text_hash": "31e04e614ece3788a279effb2c3f97c2e1e85ae3f0e1d062a886b17baeaf5d92",
+      "conditions": [
+        "所有连续基点闭路均适用，不需要可微。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-PI1→TOP-CIRCLE:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "绕数在相对端点同伦下不变且可加，故在基本群上为同态。"
+    },
+    {
+      "relation_id": "mg:81ff753a-4c94-55e6-801e-a947c3034141",
+      "source_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260",
+      "target_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "strict_eligible": true,
+      "target_statement_hash": "1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "source_version_id": "mg:84ca49f8-230b-5a70-aa81-a2fb6afa0260@49150a19bba35c402129cf69d757127b66c41b9e150a625c99cf3000a4890134",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-circle",
+      "step_id": "TOP:top-circle:universal",
+      "step_text_hash": "324fda92277f297071a4cbf7699cad1cd602d2ec29affc0e9de9cf580488748d",
+      "conditions": [
+        "所有连续基点闭路均适用，不需要可微。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-EXP-COVER→TOP-CIRCLE:universal",
+      "verification_level": "written_use_checked",
+      "actual_use": "指数映射是覆盖，实直线凸而可缩，故为单连通覆盖。"
+    },
+    {
+      "relation_id": "mg:267bd60b-d232-5237-b7ce-0b72dc530c69",
+      "source_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "target_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "strict_eligible": true,
+      "target_statement_hash": "1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "source_version_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a@c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-circle",
+      "step_id": "TOP:top-circle:universal",
+      "step_text_hash": "324fda92277f297071a4cbf7699cad1cd602d2ec29affc0e9de9cf580488748d",
+      "conditions": [
+        "所有连续基点闭路均适用，不需要可微。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-SIMPLY→TOP-CIRCLE:universal",
+      "verification_level": "written_use_checked",
+      "actual_use": "指数映射是覆盖，实直线凸而可缩，故为单连通覆盖。"
+    },
+    {
+      "relation_id": "mg:5506e284-2088-5095-adcd-6a7f6fc2e68c",
+      "source_id": "mg:225b4de3-6803-51da-b939-198b335eba58",
+      "target_id": "mg:eb45707c-5c49-5722-a6cb-e12d06616d30",
+      "strict_eligible": true,
+      "target_statement_hash": "192c041f5bb231fef28238f0773f0314abaad148d9caebb66100b9aa71b78dec",
+      "source_version_id": "mg:225b4de3-6803-51da-b939-198b335eba58@971c6fcc2fd43e18e8aa3139fc1c3ba62df9c34ace1ff2759f9f9c5b82ad9f3a",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind-integral",
+      "step_id": "TOP:top-wind-integral:angles",
+      "step_text_hash": "672a059cf96067bff7a28fa9bdc1d9e26115e8efeffc5a039c58f73dfd6d2870",
+      "conditions": [
+        "通常复路径积分要求分片 C¹；连续闭路只使用提升定义。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-TOP-WIND→TOP-WIND-INTEGRAL:angles",
+      "verification_level": "written_use_checked",
+      "actual_use": "在短弧上，提升是光滑局部辐角加常整数。对分片 C¹ 单位圆路径，γ′/γ=2πi γ̃′，逐段积分望远镜得到端点差。"
+    },
+    {
+      "relation_id": "mg:f1f693de-b323-5f35-a67a-3a7a3179c755",
+      "source_id": "mg:9ebc1898-b9f1-5ef9-80ed-e246ef9f4c63",
+      "target_id": "mg:eb45707c-5c49-5722-a6cb-e12d06616d30",
+      "strict_eligible": true,
+      "target_statement_hash": "192c041f5bb231fef28238f0773f0314abaad148d9caebb66100b9aa71b78dec",
+      "source_version_id": "mg:9ebc1898-b9f1-5ef9-80ed-e246ef9f4c63@50cf700a2df129749099259c7e8259b7311a8c5d6ea9b53248fd77025246796c",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-wind-integral",
+      "step_id": "TOP:top-wind-integral:radial",
+      "step_text_hash": "52f0ff93497b0b875f0c14cde2862b2b37053874015db64c2dcfe8c410fe4bee",
+      "conditions": [
+        "通常复路径积分要求分片 C¹；连续闭路只使用提升定义。"
+      ],
+      "evidence_refs": [
+        "top:circle"
+      ],
+      "review_id": "V191-TOP-K-9EBC1898B9→TOP-WIND-INTEGRAL:radial",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 γ−a=ρe^{2πiγ̃}，对数导数多出 ρ′/ρ；其逐段积分为 log ρ 的总增量，闭路时为零。"
+    },
+    {
+      "relation_id": "mg:eedf193f-8a01-561d-8bc3-db26eb53645a",
+      "source_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "strict_eligible": true,
+      "target_statement_hash": "165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "source_version_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37@4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk",
+      "step_id": "TOP:top-svk:quotient",
+      "step_text_hash": "f4e422ed41e88b2c46b7630f5d926e312c6276b351c308640f7b71804b19820a",
+      "conditions": [
+        "两开集版；道路连通的交集允许在变换标签的顶点选公共基点连接路径。交集映射不要求单射。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-FUNCTOR→TOP-SVK:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "两包含诱导同态相容于交集。由自由积通用性质得到到 π₁(X) 的同态，再由商群性质通过 Q（题中商）。"
+    },
+    {
+      "relation_id": "mg:42c17e27-5249-5ff8-94d1-7368ed7882e6",
+      "source_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6",
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "strict_eligible": true,
+      "target_statement_hash": "165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "source_version_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6@094e74683a4ff3b91180e130589ad17b1df102f7aaab6c319ba9bac6367999f9",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk",
+      "step_id": "TOP:top-svk:quotient",
+      "step_text_hash": "f4e422ed41e88b2c46b7630f5d926e312c6276b351c308640f7b71804b19820a",
+      "conditions": [
+        "两开集版；道路连通的交集允许在变换标签的顶点选公共基点连接路径。交集映射不要求单射。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-FREE→TOP-SVK:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "两包含诱导同态相容于交集。由自由积通用性质得到到 π₁(X) 的同态，再由商群性质通过 Q（题中商）。"
+    },
+    {
+      "relation_id": "mg:2556dee6-1340-5265-8450-49b0e8d9ae4c",
+      "source_id": "mg:52479b0a-aa1a-5b86-9321-2eeae4a41936",
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "strict_eligible": true,
+      "target_statement_hash": "165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "source_version_id": "mg:52479b0a-aa1a-5b86-9321-2eeae4a41936@449aee59291a61b0f3a334c1a21555019fce301163f22bc3a1cbc783e23edde6",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk",
+      "step_id": "TOP:top-svk:quotient",
+      "step_text_hash": "f4e422ed41e88b2c46b7630f5d926e312c6276b351c308640f7b71804b19820a",
+      "conditions": [
+        "两开集版；道路连通的交集允许在变换标签的顶点选公共基点连接路径。交集映射不要求单射。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-K-52479B0AAA→TOP-SVK:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "两包含诱导同态相容于交集。由自由积通用性质得到到 π₁(X) 的同态，再由商群性质通过 Q（题中商）。"
+    },
+    {
+      "relation_id": "mg:03a8da6a-4d53-5a68-a0ec-461ede2a3d26",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "strict_eligible": true,
+      "target_statement_hash": "165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk",
+      "step_id": "TOP:top-svk:word",
+      "step_text_hash": "05b4814c45fbe80dbe3a693aea3aa7a933d22ab302b08e3e4360ca1805c6d461",
+      "conditions": [
+        "两开集版；道路连通的交集允许在变换标签的顶点选公共基点连接路径。交集映射不要求单射。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-MESH→TOP-SVK:word",
+      "verification_level": "written_use_checked",
+      "actual_use": "对闭路 γ 的拉回开覆盖使用 Lebesgue 数，分割为各落在 U 或 V 的闭段。对分点选 x₀ 到它的路径 λ：若相邻标签相异选在 W 中，否则选在共同标签集，首尾选常值。第 i 段给词因子 [λ_{i−1}⋆γ_i⋆λ̄_i]。乘起来投到原闭路类。"
+    },
+    {
+      "relation_id": "mg:d7286252-daeb-5aa2-a9dd-1a41c5c1aa82",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "strict_eligible": true,
+      "target_statement_hash": "165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk",
+      "step_id": "TOP:top-svk:boundary",
+      "step_text_hash": "686404762a7a3c1fe23d9a1da071b097f941f8df623d8d5d9b75a6ed8ce7936d",
+      "conditions": [
+        "两开集版；道路连通的交集允许在变换标签的顶点选公共基点连接路径。交集映射不要求单射。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-LAWS→TOP-SVK:boundary",
+      "verification_level": "written_use_checked",
+      "actual_use": "把底边的水平路径逐行推到上方：在每小方格中，以左边接上边替代下边接右边，即由面关系写 bottom⋆right=left⋆top。连续相乘消去中间竖边；左右外边是常值（其运输可统一为常值）。所以顶底词相同。得到 π₁(X)→Q 的良定义映射，按并置分割保持乘法；单色闭路映回其原因子，故与 Q→π₁(X) 双侧互逆。"
+    },
+    {
+      "relation_id": "mg:1461f308-c731-5cb5-b39f-c6d0f1818bba",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:opens",
+      "step_text_hash": "1d6f549effb353f532d9decd760f1e87e2d3f073c5a5489e37119aac6b15dba4",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-TYPE→TOP-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "将楔和拆为前 r−1 个圆的子楔与末圆。每块加入另一块中各圆在楔点附近的小开弧，给两个开集。交集是所有小弧的楔，沿弧线性收缩。每个开集以同样收缩去掉附加弧，形变收缩回其原块。"
+    },
+    {
+      "relation_id": "mg:0d47850c-0df3-5e21-bea6-bdcc4628498a",
+      "source_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726@63d7133d4e897fd875f2399757d59c603a07c4706d3c8b341d3660d943b19f0d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:opens",
+      "step_text_hash": "1d6f549effb353f532d9decd760f1e87e2d3f073c5a5489e37119aac6b15dba4",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-INVARIANT→TOP-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "将楔和拆为前 r−1 个圆的子楔与末圆。每块加入另一块中各圆在楔点附近的小开弧，给两个开集。交集是所有小弧的楔，沿弧线性收缩。每个开集以同样收缩去掉附加弧，形变收缩回其原块。"
+    },
+    {
+      "relation_id": "mg:5f1d6e83-03c7-56ef-80f7-a737db998431",
+      "source_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a@c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:opens",
+      "step_text_hash": "1d6f549effb353f532d9decd760f1e87e2d3f073c5a5489e37119aac6b15dba4",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-SIMPLY→TOP-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "将楔和拆为前 r−1 个圆的子楔与末圆。每块加入另一块中各圆在楔点附近的小开弧，给两个开集。交集是所有小弧的楔，沿弧线性收缩。每个开集以同样收缩去掉附加弧，形变收缩回其原块。"
+    },
+    {
+      "relation_id": "mg:b746e092-9df9-5cc2-88e1-1c1ea2866e38",
+      "source_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e@165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:free",
+      "step_text_hash": "6b8d4a062f64df8e43367b81a9c24957a2c2b4733dc55d4072535b8ad728989f",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-SVK→TOP-BOUQUET:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集基本群平凡，van Kampen 给自由积。由圆周计算及自由积通用性质归纳得 F_r。F₂ 中两个不同字母的词 ab、ba 已约简且不同。"
+    },
+    {
+      "relation_id": "mg:bb8b7a80-fc4f-510c-a5c6-be7f859ef9a0",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:free",
+      "step_text_hash": "6b8d4a062f64df8e43367b81a9c24957a2c2b4733dc55d4072535b8ad728989f",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-CIRCLE→TOP-BOUQUET:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集基本群平凡，van Kampen 给自由积。由圆周计算及自由积通用性质归纳得 F_r。F₂ 中两个不同字母的词 ab、ba 已约简且不同。"
+    },
+    {
+      "relation_id": "mg:506832b0-381b-5bba-8d6b-4107a2c28aee",
+      "source_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6",
+      "target_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "strict_eligible": true,
+      "target_statement_hash": "53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "source_version_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6@094e74683a4ff3b91180e130589ad17b1df102f7aaab6c319ba9bac6367999f9",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-bouquet",
+      "step_id": "TOP:top-bouquet:free",
+      "step_text_hash": "6b8d4a062f64df8e43367b81a9c24957a2c2b4733dc55d4072535b8ad728989f",
+      "conditions": [
+        "有限个圆，r=0 视为点，楔点取各圆基点。"
+      ],
+      "evidence_refs": [
+        "top:wedge"
+      ],
+      "review_id": "V191-TOP-TOP-FREE→TOP-BOUQUET:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集基本群平凡，van Kampen 给自由积。由圆周计算及自由积通用性质归纳得 F_r。F₂ 中两个不同字母的词 ab、ba 已约简且不同。"
+    },
+    {
+      "relation_id": "mg:424eea1d-c1aa-5208-b46e-af1d06b878d0",
+      "source_id": "mg:c07a231d-5ac2-5974-b624-abb9d928f2e1",
+      "target_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54",
+      "strict_eligible": true,
+      "target_statement_hash": "3f736a5d5037079da7d673f3a1f5cb004ef91bf5d2c3ca5430358073cb1c4eaf",
+      "source_version_id": "mg:c07a231d-5ac2-5974-b624-abb9d928f2e1@47d101c05d3403f213422db737881b42e246373933b6f223fc8b6d292adbb08f",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-torus",
+      "step_id": "TOP:top-torus:coordinates",
+      "step_text_hash": "ceaa90c04e7e1bb37d6e79c5e93e56e1244eefb58c05308be3df9492d6e55b25",
+      "conditions": [
+        "基点 (1,1)；环面使用积空间模型，未使用额外胞腔关系。"
+      ],
+      "evidence_refs": [
+        "top:product"
+      ],
+      "review_id": "V191-TOP-TOP-PRODUCT→TOP-TORUS:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "应用积空间基本群公式，两个因子用圆周基本群计算。"
+    },
+    {
+      "relation_id": "mg:cf52869b-28c9-554e-8f6b-b2e956754692",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54",
+      "strict_eligible": true,
+      "target_statement_hash": "3f736a5d5037079da7d673f3a1f5cb004ef91bf5d2c3ca5430358073cb1c4eaf",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-torus",
+      "step_id": "TOP:top-torus:coordinates",
+      "step_text_hash": "ceaa90c04e7e1bb37d6e79c5e93e56e1244eefb58c05308be3df9492d6e55b25",
+      "conditions": [
+        "基点 (1,1)；环面使用积空间模型，未使用额外胞腔关系。"
+      ],
+      "evidence_refs": [
+        "top:product"
+      ],
+      "review_id": "V191-TOP-TOP-CIRCLE→TOP-TORUS:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "应用积空间基本群公式，两个因子用圆周基本群计算。"
+    },
+    {
+      "relation_id": "mg:dbe858a5-923f-56ea-a88f-0eb895b554c7",
+      "source_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "target_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54",
+      "strict_eligible": true,
+      "target_statement_hash": "3f736a5d5037079da7d673f3a1f5cb004ef91bf5d2c3ca5430358073cb1c4eaf",
+      "source_version_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e@53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-torus",
+      "step_id": "TOP:top-torus:contrast",
+      "step_text_hash": "53eb72a6c0f067fce5ade23ff2e5ab0e8aaeaa496684519c37da9f7d2f83ee81",
+      "conditions": [
+        "基点 (1,1)；环面使用积空间模型，未使用额外胞腔关系。"
+      ],
+      "evidence_refs": [
+        "top:product"
+      ],
+      "review_id": "V191-TOP-TOP-BOUQUET→TOP-TORUS:contrast",
+      "verification_level": "written_use_checked",
+      "actual_use": "积中两个坐标方向同态地独立、乘法按坐标交换；楔和保留两个自由字母的次序。"
+    },
+    {
+      "relation_id": "mg:016dfe49-94c5-5ef6-a45b-8bf0e36767fc",
+      "source_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "target_id": "mg:0210dcb8-aa36-5ee3-9fd0-084d0e0a8bc5",
+      "strict_eligible": true,
+      "target_statement_hash": "9f853ec96d088fe45b78471f960b12b8dad3a506c801d7d0af1796a8fc92fb5b",
+      "source_version_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a@c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-sphere",
+      "step_id": "TOP:top-sphere:svk",
+      "step_text_hash": "c00e8d90362bec86dbfc6d2afbff59bbee7618e0ec24cd0d149082548bbec794",
+      "conditions": [
+        "球面及球取标准拓扑。不可缩性用三维闭球的 Brouwer 不动点定理。"
+      ],
+      "evidence_refs": [
+        "top:brouwer"
+      ],
+      "review_id": "V191-TOP-TOP-SIMPLY→TOP-SPHERE:svk",
+      "verification_level": "written_use_checked",
+      "actual_use": "去掉北极、去掉南极的开集各同胚于 ℝ² 而可缩；交集是去两极的道路连通圆柱。van Kampen 给平凡群。"
+    },
+    {
+      "relation_id": "mg:88144006-ada3-5ec8-a851-6ce758dc4c65",
+      "source_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e",
+      "target_id": "mg:0210dcb8-aa36-5ee3-9fd0-084d0e0a8bc5",
+      "strict_eligible": true,
+      "target_statement_hash": "9f853ec96d088fe45b78471f960b12b8dad3a506c801d7d0af1796a8fc92fb5b",
+      "source_version_id": "mg:05061348-a202-5ee2-b1b8-db15310abf7e@165cdcc034c14a0ba956a089bf5b6c07a2eaa91eb9e10079635d26398510813e",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-sphere",
+      "step_id": "TOP:top-sphere:svk",
+      "step_text_hash": "c00e8d90362bec86dbfc6d2afbff59bbee7618e0ec24cd0d149082548bbec794",
+      "conditions": [
+        "球面及球取标准拓扑。不可缩性用三维闭球的 Brouwer 不动点定理。"
+      ],
+      "evidence_refs": [
+        "top:brouwer"
+      ],
+      "review_id": "V191-TOP-TOP-SVK→TOP-SPHERE:svk",
+      "verification_level": "written_use_checked",
+      "actual_use": "去掉北极、去掉南极的开集各同胚于 ℝ² 而可缩；交集是去两极的道路连通圆柱。van Kampen 给平凡群。"
+    },
+    {
+      "relation_id": "mg:da4676ed-7b21-5a64-82da-28c247ffb138",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:0210dcb8-aa36-5ee3-9fd0-084d0e0a8bc5",
+      "strict_eligible": true,
+      "target_statement_hash": "9f853ec96d088fe45b78471f960b12b8dad3a506c801d7d0af1796a8fc92fb5b",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-sphere",
+      "step_id": "TOP:top-sphere:circle",
+      "step_text_hash": "2f835220989b3e8dcc4099cf01843c0a175e29a82a5461e9ec2d2c740803358a",
+      "conditions": [
+        "球面及球取标准拓扑。不可缩性用三维闭球的 Brouwer 不动点定理。"
+      ],
+      "evidence_refs": [
+        "top:brouwer"
+      ],
+      "review_id": "V191-TOP-TOP-CIRCLE→TOP-SPHERE:circle",
+      "verification_level": "written_use_checked",
+      "actual_use": "S¹ 道路连通但其基本群为 ℤ。"
+    },
+    {
+      "relation_id": "mg:e0d21b53-a4bc-5fee-926a-44d551bee37d",
+      "source_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "target_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "strict_eligible": true,
+      "target_statement_hash": "6be1a59ceda76ee44dc699ff933ebd97140a32ab43c9ca84c36ba22a5670636c",
+      "source_version_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e@92c961a2b8a1d8cf943f3ca4fe78f4c7e2667d173148fb08d3a1fb88ac53ed23",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-realize",
+      "step_id": "TOP:top-realize:quotient",
+      "step_text_hash": "c69d6b2c87af6f998a5507a364db108b340f8a2afe5ba5b1ebed119f36066252",
+      "conditions": [
+        "图允许重边、自环，但顶点、边均有限；一维指维数至多一，允许零维。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-K-E084BDE359→TOP-REALIZE:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "选定各边的参考方向仅用于参数坐标。按商拓扑判据，边上的连续映射在顶点相符时给整个实现上的连续映射。"
+    },
+    {
+      "relation_id": "mg:631cdf35-96ca-5c92-bd00-19902a56a6a9",
+      "source_id": "mg:94515b71-e1dc-552f-853c-180ee1df5eab",
+      "target_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "strict_eligible": true,
+      "target_statement_hash": "d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "source_version_id": "mg:94515b71-e1dc-552f-853c-180ee1df5eab@1a608ba7e8c845d9444d0a6a8a0f7d2a001c3a9af1ed29484650e8d39106221a",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-tree",
+      "step_id": "TOP:top-tree:spanning",
+      "step_text_hash": "2ae843002232eb48502979ff9246fc23d4b19c6acc612d7a228287411bfdde9d",
+      "conditions": [
+        "允许原图有自环或重边；生成树不含自环与组合圈。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-GT-SPANNING→TOP-TREE:spanning",
+      "verification_level": "written_use_checked",
+      "actual_use": "把原图去环并把每组平行边替为一条简单边，连通性不变。用旧简单图生成树定理，逐边选回原图代表。"
+    },
+    {
+      "relation_id": "mg:2ce406c3-ad90-5271-ab40-6dca1b4fcf38",
+      "source_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "target_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "strict_eligible": true,
+      "target_statement_hash": "d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "source_version_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db@6be1a59ceda76ee44dc699ff933ebd97140a32ab43c9ca84c36ba22a5670636c",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-tree",
+      "step_id": "TOP:top-tree:leaf",
+      "step_text_hash": "7c08cc3dcf30ed3a7c7e1c2e3690744ee01601aa581ada31ac606e33665b0d90",
+      "conditions": [
+        "允许原图有自环或重边；生成树不含自环与组合圈。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-REALIZE→TOP-TREE:leaf",
+      "verification_level": "written_use_checked",
+      "actual_use": "非单顶点树的最长简单路径两端为叶，故可删不等于根的一叶。把叶边的坐标从附着点到叶取 [0,1]，令 z↦(1−t)z，其他树保持固定。边上连续且顶点相容。有限次重复到根。"
+    },
+    {
+      "relation_id": "mg:38ddc685-7674-5dad-9cf1-447f543a80b4",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "strict_eligible": true,
+      "target_statement_hash": "d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-tree",
+      "step_id": "TOP:top-tree:leaf",
+      "step_text_hash": "7c08cc3dcf30ed3a7c7e1c2e3690744ee01601aa581ada31ac606e33665b0d90",
+      "conditions": [
+        "允许原图有自环或重边；生成树不含自环与组合圈。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-TYPE→TOP-TREE:leaf",
+      "verification_level": "written_use_checked",
+      "actual_use": "非单顶点树的最长简单路径两端为叶，故可删不等于根的一叶。把叶边的坐标从附着点到叶取 [0,1]，令 z↦(1−t)z，其他树保持固定。边上连续且顶点相容。有限次重复到根。"
+    },
+    {
+      "relation_id": "mg:1229da98-5934-588b-8320-3d5539f80aad",
+      "source_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "target_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "strict_eligible": true,
+      "target_statement_hash": "95eb834f083cd82f84e33e44dfad069afd41e0a498fc806d63d565ceacad480b",
+      "source_version_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b@d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-collapse",
+      "step_id": "TOP:top-collapse:extend",
+      "step_text_hash": "22c3dd743bad0205d8add8e2ac9a0eef001a4dc96e31f2480614b3e61a1bae4e",
+      "conditions": [
+        "带基点选树中任意根，按通常商拓扑。对一般可缩子空间取商需要额外条件。"
+      ],
+      "evidence_refs": [
+        "top:collapse"
+      ],
+      "review_id": "V191-TOP-TOP-TREE→TOP-COLLAPSE:extend",
+      "verification_level": "written_use_checked",
+      "actual_use": "将根固定的树收缩延到 |G|×I：在每条非树边的参数方形上，底边是原嵌入、两侧为端点在树中的收缩轨迹。把整个方形收回底边和两侧的并，再复合已给的映射。收回可由从 (1/2,2) 向方形作射线取远端交点实现；三条边逐点固定。所有公共端点相符，有限粘合给 H。"
+    },
+    {
+      "relation_id": "mg:f391492d-0db9-57ac-89f3-c6476122c089",
+      "source_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "target_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "strict_eligible": true,
+      "target_statement_hash": "95eb834f083cd82f84e33e44dfad069afd41e0a498fc806d63d565ceacad480b",
+      "source_version_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db@6be1a59ceda76ee44dc699ff933ebd97140a32ab43c9ca84c36ba22a5670636c",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-collapse",
+      "step_id": "TOP:top-collapse:extend",
+      "step_text_hash": "22c3dd743bad0205d8add8e2ac9a0eef001a4dc96e31f2480614b3e61a1bae4e",
+      "conditions": [
+        "带基点选树中任意根，按通常商拓扑。对一般可缩子空间取商需要额外条件。"
+      ],
+      "evidence_refs": [
+        "top:collapse"
+      ],
+      "review_id": "V191-TOP-TOP-REALIZE→TOP-COLLAPSE:extend",
+      "verification_level": "written_use_checked",
+      "actual_use": "将根固定的树收缩延到 |G|×I：在每条非树边的参数方形上，底边是原嵌入、两侧为端点在树中的收缩轨迹。把整个方形收回底边和两侧的并，再复合已给的映射。收回可由从 (1/2,2) 向方形作射线取远端交点实现；三条边逐点固定。所有公共端点相符，有限粘合给 H。"
+    },
+    {
+      "relation_id": "mg:7c94b5e6-2bc0-5f12-9137-98273cbfccc7",
+      "source_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "target_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "strict_eligible": true,
+      "target_statement_hash": "95eb834f083cd82f84e33e44dfad069afd41e0a498fc806d63d565ceacad480b",
+      "source_version_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e@92c961a2b8a1d8cf943f3ca4fe78f4c7e2667d173148fb08d3a1fb88ac53ed23",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-collapse",
+      "step_id": "TOP:top-collapse:inverse",
+      "step_text_hash": "08ab3e98d74f55dd2c092d24d0dd4359d3d211664570c41490efc0b55387235d",
+      "conditions": [
+        "带基点选树中任意根，按通常商拓扑。对一般可缩子空间取商需要额外条件。"
+      ],
+      "evidence_refs": [
+        "top:collapse"
+      ],
+      "review_id": "V191-TOP-K-E084BDE359→TOP-COLLAPSE:inverse",
+      "verification_level": "written_use_checked",
+      "actual_use": "H_1 在树上取根，经商分解为 g，且 gq=H_1≃id。qH_t 在树上始终常值，连续下降到商的同伦，给 qg≃id。下降连续性可用 q×id_I 为商：有限图紧致 Hausdorff，树闭，塌缩商紧致 Hausdorff，因此 q×id_I 是紧致到 Hausdorff 的闭满射。两条同伦都固定基点。"
+    },
+    {
+      "relation_id": "mg:e5aa66b8-d8f4-5c1c-8ad9-39b29618e58b",
+      "source_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "target_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "strict_eligible": true,
+      "target_statement_hash": "7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "source_version_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b@d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-graph-pi1",
+      "step_id": "TOP:top-graph-pi1:collapse",
+      "step_text_hash": "090c265205069eca449bc6873334267d0808cb2d1ec5964fe2566d3d0f501c1c",
+      "conditions": [
+        "重边、自环各单独计边。非连通图需逐个道路分支计算，不能套全图公式。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-TREE→TOP-GRAPH-PI1:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "生成树有 |V|−1 条边。塌缩得到 |E|−|V|+1 圆的楔和，并给带基点同伦等价。"
+    },
+    {
+      "relation_id": "mg:e39025fb-c80c-5abd-a539-4ac9a69ab175",
+      "source_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "target_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "strict_eligible": true,
+      "target_statement_hash": "7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "source_version_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54@95eb834f083cd82f84e33e44dfad069afd41e0a498fc806d63d565ceacad480b",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-graph-pi1",
+      "step_id": "TOP:top-graph-pi1:collapse",
+      "step_text_hash": "090c265205069eca449bc6873334267d0808cb2d1ec5964fe2566d3d0f501c1c",
+      "conditions": [
+        "重边、自环各单独计边。非连通图需逐个道路分支计算，不能套全图公式。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-COLLAPSE→TOP-GRAPH-PI1:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "生成树有 |V|−1 条边。塌缩得到 |E|−|V|+1 圆的楔和，并给带基点同伦等价。"
+    },
+    {
+      "relation_id": "mg:37decd51-f94a-59e4-b13a-503c5fd9f9cf",
+      "source_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726",
+      "target_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "strict_eligible": true,
+      "target_statement_hash": "7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "source_version_id": "mg:37afe534-9eb5-50d2-b6a2-d91b56815726@63d7133d4e897fd875f2399757d59c603a07c4706d3c8b341d3660d943b19f0d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-graph-pi1",
+      "step_id": "TOP:top-graph-pi1:basis",
+      "step_text_hash": "c1bf51e12f986dde719217c0afc7950804b848939dc82a2f3e8735b8c1ff8dfa",
+      "conditions": [
+        "重边、自环各单独计边。非连通图需逐个道路分支计算，不能套全图公式。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-INVARIANT→TOP-GRAPH-PI1:basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "用基本群同伦不变和楔和计算。树路径在商中变为常值，指定每条非树边所得闭路像为对应圆的生成元。"
+    },
+    {
+      "relation_id": "mg:49c9cd75-e150-55a9-89d9-e2e6f5da1314",
+      "source_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "target_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "strict_eligible": true,
+      "target_statement_hash": "7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "source_version_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e@53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-graph-pi1",
+      "step_id": "TOP:top-graph-pi1:basis",
+      "step_text_hash": "c1bf51e12f986dde719217c0afc7950804b848939dc82a2f3e8735b8c1ff8dfa",
+      "conditions": [
+        "重边、自环各单独计边。非连通图需逐个道路分支计算，不能套全图公式。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-BOUQUET→TOP-GRAPH-PI1:basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "用基本群同伦不变和楔和计算。树路径在商中变为常值，指定每条非树边所得闭路像为对应圆的生成元。"
+    },
+    {
+      "relation_id": "mg:21e2c011-37de-5d98-8298-07738bee8767",
+      "source_id": "mg:a5eb7dcf-5e5a-51a3-9001-389faf634e67",
+      "target_id": "mg:ec700dac-dccf-5c6d-ba65-9cf402fcd0c7",
+      "strict_eligible": true,
+      "target_statement_hash": "389049bcfbd416e88585bfd65599bd5390695ce0d09441d43bcab372baa9dc17",
+      "source_version_id": "mg:a5eb7dcf-5e5a-51a3-9001-389faf634e67@d5f73e7c60bf4f8ec697e25bb381de3746ccddbe01fd2878bdd5ab0927209def",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-words",
+      "step_id": "TOP:top-words:words",
+      "step_text_hash": "08cb9faeddbd412306bda16ca2841bf385cb015910ae078d90db09da91856d9e",
+      "conditions": [
+        "先固定根、生成树及非树边方向。自由群 F_r 与域 𝔽₂ 不共用数学身份。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-GT-WALK→TOP-WORDS:words",
+      "verification_level": "written_use_checked",
+      "actual_use": "路径反向同伦律消去任意立即回退；塌缩映射与楔和计算将闭合游走送到字母词。不同游走可能给同一类。"
+    },
+    {
+      "relation_id": "mg:6bcacee8-ca81-5aa6-98f6-bcb84756dd49",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:ec700dac-dccf-5c6d-ba65-9cf402fcd0c7",
+      "strict_eligible": true,
+      "target_statement_hash": "389049bcfbd416e88585bfd65599bd5390695ce0d09441d43bcab372baa9dc17",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-words",
+      "step_id": "TOP:top-words:words",
+      "step_text_hash": "08cb9faeddbd412306bda16ca2841bf385cb015910ae078d90db09da91856d9e",
+      "conditions": [
+        "先固定根、生成树及非树边方向。自由群 F_r 与域 𝔽₂ 不共用数学身份。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-PATH-LAWS→TOP-WORDS:words",
+      "verification_level": "written_use_checked",
+      "actual_use": "路径反向同伦律消去任意立即回退；塌缩映射与楔和计算将闭合游走送到字母词。不同游走可能给同一类。"
+    },
+    {
+      "relation_id": "mg:5ea818b1-b907-5688-a6aa-4b9515a0707d",
+      "source_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "target_id": "mg:ec700dac-dccf-5c6d-ba65-9cf402fcd0c7",
+      "strict_eligible": true,
+      "target_statement_hash": "389049bcfbd416e88585bfd65599bd5390695ce0d09441d43bcab372baa9dc17",
+      "source_version_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890@7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-words",
+      "step_id": "TOP:top-words:words",
+      "step_text_hash": "08cb9faeddbd412306bda16ca2841bf385cb015910ae078d90db09da91856d9e",
+      "conditions": [
+        "先固定根、生成树及非树边方向。自由群 F_r 与域 𝔽₂ 不共用数学身份。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-GRAPH-PI1→TOP-WORDS:words",
+      "verification_level": "written_use_checked",
+      "actual_use": "路径反向同伦律消去任意立即回退；塌缩映射与楔和计算将闭合游走送到字母词。不同游走可能给同一类。"
+    },
+    {
+      "relation_id": "mg:ff054226-ec51-5e98-b885-1be76a19b066",
+      "source_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "target_id": "mg:a62ba6a7-8d6d-50d2-a359-7ccadfbccd81",
+      "strict_eligible": true,
+      "target_statement_hash": "0d3669f53579052004ba7b9353c2c0695b87d103a83b9cbe14ad0104c5a03f56",
+      "source_version_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890@7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-cases",
+      "step_id": "TOP:top-cases:counts",
+      "step_text_hash": "40ceaee335cc744f042d0827993064880cfc7af7787a3335fe429f5d8e6176c0",
+      "conditions": [
+        "固定边编号用于识别平行边和自环；两个 F₂ 指两生成元自由群。"
+      ],
+      "evidence_refs": [
+        "top:graph"
+      ],
+      "review_id": "V191-TOP-TOP-GRAPH-PI1→TOP-CASES:counts",
+      "verification_level": "written_use_checked",
+      "actual_use": "各输入连通；将顶点、边个数代入自由秩公式。θ 图的三对边均可组成圈，但自由基只有两条。"
+    },
+    {
+      "relation_id": "mg:05ebcb38-ef4f-57fe-b1bb-984b82cdef0e",
+      "source_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a",
+      "target_id": "mg:c12915d0-012a-5b15-8418-22cbe4a1a89e",
+      "strict_eligible": true,
+      "target_statement_hash": "64030e3fe96bd9de2cf7b800725805067f0b03a2cf5ee325b9cd03f6daf8695a",
+      "source_version_id": "mg:a0501ff7-4628-53f7-97bf-eb3d6a4c791a@c142f946df7cd9a6d16e533dae54f2cc4b8ccf0f3c13b4609ce7a9c70d714e7d",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk-boundary",
+      "step_id": "TOP:top-svk-boundary:arcs",
+      "step_text_hash": "1f6f30dc9abb1b39b1d4149b948bbbaca8a19730468ff34f512c0083a703f3a5",
+      "conditions": [
+        "圆周通常拓扑；这里只反驳本批两开集基本群版本无条件套用。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-SIMPLY→TOP-SVK-BOUNDARY:arcs",
+      "verification_level": "written_use_checked",
+      "actual_use": "去一点的圆周同胚于开区间；交集分两条弧；两开集诱导的群均平凡而圆周基本群非平凡。"
+    },
+    {
+      "relation_id": "mg:7f0d4d50-33e6-5b53-a58e-7e9f6ddf4c51",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:c12915d0-012a-5b15-8418-22cbe4a1a89e",
+      "strict_eligible": true,
+      "target_statement_hash": "64030e3fe96bd9de2cf7b800725805067f0b03a2cf5ee325b9cd03f6daf8695a",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "TOP:top-svk-boundary",
+      "step_id": "TOP:top-svk-boundary:arcs",
+      "step_text_hash": "1f6f30dc9abb1b39b1d4149b948bbbaca8a19730468ff34f512c0083a703f3a5",
+      "conditions": [
+        "圆周通常拓扑；这里只反驳本批两开集基本群版本无条件套用。"
+      ],
+      "evidence_refs": [
+        "top:svk"
+      ],
+      "review_id": "V191-TOP-TOP-CIRCLE→TOP-SVK-BOUNDARY:arcs",
+      "verification_level": "written_use_checked",
+      "actual_use": "去一点的圆周同胚于开区间；交集分两条弧；两开集诱导的群均平凡而圆周基本群非平凡。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

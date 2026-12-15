@@ -1,0 +1,3339 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "aa56af101e41d35c512b2d482e12086bdd2e4a337641755afe874a79d61e3e75",
+  "routes": {
+    "CELL:cell-pushout": {
+      "target_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "content_hash": "cbdcee12302f744c4a9d7fbacce1481f066e1ed429d895a50bb1f2cc1a2f02d6",
+      "steps": {
+        "CELL:cell-pushout:quotient": {
+          "text": "[quotient] 边界点以 φ 的值粘合。两部分的映射相容时在等价类上常值，商拓扑给连续性和唯一性。开球内点不被识别，其相对开子集在原并中开且饱和，故到开胞腔是同胚。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-cw": {
+      "target_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3",
+      "content_hash": "14583f0ff4eb39e3d5c3bf4b16c7cb976a2323438dd1485caa2166ed9ccf40d6",
+      "steps": {
+        "CELL:cell-cw:model": {
+          "text": "[model] 每个维度由推出构造。特征映射的内部同胚不能延伸为闭球同胚的一般断言；例如 [0,1] 的两个端点可附到同一顶点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-collar": {
+      "target_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "content_hash": "d902552930ac44b2a154c9b94a787ce9b07dc4e229bd1c4f2f48eb55cf579814",
+      "steps": {
+        "CELL:cell-collar:radial": {
+          "text": "[radial] 在各附加球上取半径 r，令 η(r) 连续且在 r≤1/4 为 0、r≥1/2 为 1。把 r 改为 r+tη(r)(1−r)，固定球面；在 A 上恒等。整个同伦在原球和 A 的有限紧并上连续并在粘合处相容。参数乘积仍是商映射，因为它是紧空间到 Hausdorff 空间的连续满射。N 由弱拓扑开，半径始终不减，t=1 时 N 内所有点在 A。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-triple": {
+      "target_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188",
+      "content_hash": "f9e958b247de0315d8ecc3508dec47d0e1023e422a11a5965e9f60e20565e856",
+      "steps": {
+        "CELL:cell-triple:quotients": {
+          "text": "[quotients] 包含的奇异单形基给子复形的嵌套。对两个逐度商再取商，核恰是 C(N)/C(A)，因而短正合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-triple:exact": {
+          "text": "[exact] 应用短正合链复形的长正合列；若两侧相邻 H(N,A) 均为零，中心箭头既单又满。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 60
+        }
+      }
+    },
+    "CELL:cell-good": {
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "content_hash": "fe7bb67d3aced73c672c40bdb50d7a69cefc4c671038f0fe2fac9d287b899457",
+      "steps": {
+        "CELL:cell-good:descend": {
+          "text": "[descend] X/A 紧 Hausdorff。q×id_I 是紧到 Hausdorff 的满射因而商映射；限制到饱和开集 N×I 仍为商。N 的同伦固定 A，下降使 N/A 强形变收缩到 *。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-good:triples": {
+          "text": "[triples] 由同伦不变性和空间对长正合列，H_*(N,A)=H_*(N/A,*)=0。对两边分别用三元组，得到 H_*(X,A)≅H_*(X,N) 以及 H_*(X/A,*)≅H_*(X/A,N/A)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 101
+        },
+        "CELL:cell-good:excision": {
+          "text": "[excision] 因 A 闭且在 N 内点，* 闭且在 N/A 内点，对上述两对分别切除 A 和 *。切除后的空间对经 q 同胚，包含与 q 的方块交换，所以中心 q_* 同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 208
+        },
+        "CELL:cell-good:reduced": {
+          "text": "[reduced] 对带点空间 Y，正度 H_k(Y,*) 与 H_k(Y) 自然同构，因 H_0(*)→H_0(Y) 是分支基元的包含；在零度它的余核经减去基点分支的总和识别为增广核。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 301
+        }
+      }
+    },
+    "CELL:cell-ball": {
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "content_hash": "63bdf16ee9e0e2660384da05e7a6c63d1416147565ccc8375f349fd352928538",
+      "steps": {
+        "CELL:cell-ball:sphere": {
+          "text": "[sphere] S⁰ 两点，由增广得约化 H₀=ℤ。对 m≥1，去掉两极分别得到两个可缩开集，交集形变收缩到 S^{m−1}。MV 给 k≥2 的升维同构；k=1 时 H₁ 是交集 H₀ 上带符号的求和核，即约化 H₀。S^m 道路连通，约化 H₀=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-ball:relative": {
+          "text": "[relative] 闭球凸可缩，空间对序列给正度到低一度球面约化同调的同构；n=1 的生成元边界为终点减起点。H₀(Dⁿ,S^{n−1}) 为零，因为包含在 H₀ 上满射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 130
+        }
+      }
+    },
+    "CELL:cell-wedge": {
+      "target_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "content_hash": "65dd5e3a38515c29656861703cb6cc7b4c7dd9c4a5b9c0e2a0eed37f3fa6c9e7",
+      "steps": {
+        "CELL:cell-wedge:cover": {
+          "text": "[cover] 将最后一球与此前的楔分为两部分，各添另一部分楔点处的可缩球形邻域，形成两个开集。各开集形变收缩回原部分，交集为这些小球的楔且可缩。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-wedge:direct": {
+          "text": "[direct] 交集的 H₀ 以 1↦(1,−1) 单射，正度为零；MV 给正度上包含和为同构。归纳后，塌缩其余球的映射复合各包含为恒等或常值，故为对应坐标投影。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 75
+        }
+      }
+    },
+    "CELL:cell-skeleton": {
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "content_hash": "498e4dd43b0b724f45892cc82f908077ec5024ee21f266d237cd5c2964342033",
+      "steps": {
+        "CELL:cell-skeleton:zero": {
+          "text": "[zero] n=0 时离散空间的奇异单形全落在各点，逐度链直和并逐点计算。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-skeleton:quotient": {
+          "text": "[quotient] n≥1 且存在胞腔时有非空前骨架。其闭性和强形变收缩邻域给良好空间对。把前骨架压成一点后每个球的整个球面都成一点，有限推出给球面楔和的商拓扑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 40
+        },
+        "CELL:cell-skeleton:generators": {
+          "text": "[generators] 单球的商 Dⁿ/S^{n−1}≅S^n，同样满足良好对条件；自然的商比较把相对球生成元送到定向球面生成元。整个骨架商里特征映射变为对应楔因子的包含，按直和公式得到各胞腔基。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 124
+        }
+      }
+    },
+    "CELL:cell-differential": {
+      "target_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "content_hash": "341393eaa9b418f53d82636145c8cdaf9b6aadbc84e9e36c3a51e8aac3dba4c1",
+      "steps": {
+        "CELL:cell-differential:define": {
+          "text": "[define] 骨架对相对群给定向胞腔链基。把各自长正合列中的 δ 和 j 拼起来定义 d。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-differential:square": {
+          "text": "[square] 在 (X^{n−1},X^{n−2}) 的序列中 δ_{n−1}j_{n−1}=0，故 d_{n−1}d_n=j_{n−2}(δ_{n−1}j_{n−1})δ_n=0。n=1 时 d₀=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 49
+        }
+      }
+    },
+    "CELL:cell-natural": {
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "content_hash": "19600f6e751c00be7cfa8dc0fe1cecc2dea8b340534c694a5146ca0d2f4b4e6f",
+      "steps": {
+        "CELL:cell-natural:diagram": {
+          "text": "[diagram] 胞腔性给每一骨架对之间的映射。j 在相对链上是自然的商投影，δ 对交换图自然，两方块复合给胞腔链交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-natural:composition": {
+          "text": "[composition] 各度复合来自奇异链上后复合及同调函子性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 63
+        }
+      }
+    },
+    "CELL:cell-degree": {
+      "target_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "content_hash": "aafec11ffbc7714bc86933491fbfa70f98eacd29df73cf6ce05d3aa1e40bd66d",
+      "steps": {
+        "CELL:cell-degree:scalar": {
+          "text": "[scalar] 两群由球面计算为 ℤ，诱导同态即乘整数；函子性和同伦不变性给相乘与同伦不变。常值经过点，点的约化群为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-formula": {
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "content_hash": "a2a38f8c5faae27833144d5f0215145768e0cf39aa34ee47bc51c21532e881ea",
+      "steps": {
+        "CELL:cell-formula:lift": {
+          "text": "[lift] 特征映射 (Dⁿ,S^{n−1})→(Xⁿ,X^{n−1}) 送相对球定向类到 e_α。连接同态的自然性使 δ_n(e_α) 成为附着映射在定向球面生成元上的像。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-formula:coordinates": {
+          "text": "[coordinates] j_{n−1} 经良好对商比较就是先压前骨架。其 β 坐标由到指定球面的投影读取，复合便是 q_β∘φ_α。由度数定义得公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 90
+        },
+        "CELL:cell-formula:edges": {
+          "text": "[edges] n=1 时相对区间定向类的连接像是终点减起点，j₀ 恒等。翻转某胞腔定向是基向量乘 −1，因此相邻矩阵的一行和一列相应反号，链同构保持同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 169
+        }
+      }
+    },
+    "CELL:cell-vanish": {
+      "target_id": "mg:fe73ff61-5290-5619-beb8-0073fc61e624",
+      "content_hash": "c36f6e01a03b5c5b18485bde0179eedd7383c09d62916390d8e9061f1315e608",
+      "steps": {
+        "CELL:cell-vanish:les": {
+          "text": "[les] 在骨架对长正合列中，相对项只有 m 度可非零。夹住包含同态的两项均零时得同构，右项为零时得满射。k>m 时从空骨架递推消失。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-compare": {
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "content_hash": "a61d56ccea7338e15cb1f522a655b5de99c4164aba5012e4b9012965190721b6",
+      "steps": {
+        "CELL:cell-compare:cycles": {
+          "text": "[cycles] 骨架消失给 H_n(X^{n−1})=0，故 j_n:H_n(Xⁿ)→C_n 单射，像是 kerδ_n。又 j_{n−1} 单射，因而 ker d_n=kerδ_n（n=0 时 δ₀=0）。所以胞腔周期由唯一 H_n(Xⁿ) 类代表。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-compare:boundaries": {
+          "text": "[boundaries] im d_{n+1}=j_n(im δ_{n+1})。对 (X^{n+1},Xⁿ) 用长正合列，相对 H_n 为零，H_n(Xⁿ)→H_n(X^{n+1}) 满射，核恰为 imδ_{n+1}。于是周期模胞腔边界双射到 H_n(X^{n+1})。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 128
+        },
+        "CELL:cell-compare:stability": {
+          "text": "[stability] 更高维的逐步包含在 n 度均同构，由稳定范围得到 H_n(X^{n+1})≅H_n(X)。该同构由上述映射和商诱导，相关 j、δ 与胞腔映射交换，故自然。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 265
+        }
+      }
+    },
+    "CELL:cell-compact": {
+      "target_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a",
+      "content_hash": "1d493045349ec167d368a7af45693ba7e5f8673d5d667d2d8ae64c5ad9705a2b",
+      "steps": {
+        "CELL:cell-compact:discrete": {
+          "text": "[discrete] 若紧 K 遇到无限胞腔，从互异开胞腔取可数个点形成 S⊂K。闭包有限使每个闭胞腔只含其中有限点。对 S 的任意子集，特征球原像是有限个闭点的原像之并，闭；弱拓扑给它在 X 中闭。S 因此在 K 中闭且离散，和紧致矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-compact:subcomplex": {
+          "text": "[subcomplex] 从 K 遇到的有限胞腔补入各自闭包遇到的胞腔，递归补入。不同胞腔出现在闭包中时维数严格下降，每层只增加有限胞腔，故停止。有限条单形像的并紧，应用前述结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "CELL:cell-infinite": {
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "content_hash": "92e60dbdac437df63c1b2d400800528c8a7fa1b6f1fd8a6d32a6b5dc4ac1c618",
+      "steps": {
+        "CELL:cell-infinite:relative": {
+          "text": "[relative] 骨架对的任一相对周期及其边界支持有限；若类变成相对边界，填充链与落在子空间的修正链也支持有限。故相对同调由有限子复形骨架对的有向并计算。包含下定向胞腔基兼容，给直和，不允许无限支撑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-infinite:absolute": {
+          "text": "[absolute] 胞腔周期、胞腔边界见证同样有限。奇异周期与填充链由紧支撑引理缩到有限子复形；用有限比较与包含的自然性得到良定义映射。任意奇异类在某有限阶段给原像；若像为零，在包含填充链的较大有限阶段已为零，故单射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 104
+        }
+      }
+    },
+    "CELL:cell-smith": {
+      "target_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "content_hash": "905702d5e9ac9e281705fcb4e7a068a4e3b95b66c8b625a45f0ff2a7e6b84133",
+      "steps": {
+        "CELL:cell-smith:kernel": {
+          "text": "[kernel] Q 是整数可逆变基。对角上 r 个非零元素在 ℤ 中无零因子，故核为末坐标。复合为零确保每列的边界落在核中。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-smith:quotient": {
+          "text": "[quotient] 在同一个核坐标中写上边界。对 K 应用整数 Smith 余核公式；胞腔—奇异比较给拓扑解释。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 65
+        }
+      }
+    },
+    "CELL:cell-pathchains": {
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "content_hash": "24d9e5ab0859d4d8d9d5d3fa86e9825f55c82465b3fe3374b3da495d82d09f8f",
+      "steps": {
+        "CELL:cell-pathchains:triangle": {
+          "text": "[triangle] 取 Δ² 的仿射映射到 I，在顶点 0、1、2 处取 0、1/2、1，再与 α⋆β 复合。边 01、12、02 分别为 α、β、拼接，交错边界给 α+β−拼接。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-pathchains:reverse": {
+          "text": "[reverse] 常值 1 单形是同点常值 2 单形的边界。把相对端点同伦代入棱柱公式，P∂ 的两项为常值 1 单形，故两路径相差边界。α⋆ᾱ 相对端点同伦于常值，结合拼接得反向为负。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 93
+        }
+      }
+    },
+    "CELL:cell-word": {
+      "target_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "content_hash": "a4749b787d72b41eee77d5383329792c990f8477ce92e559efea4c994ca426d1",
+      "steps": {
+        "CELL:cell-word:project": {
+          "text": "[project] 把除了 β 的边压到基点，附着闭路按拼接、反向在奇异同调中相加。目标的正向圆是 H₁ 的定向生成元，故得到指数和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-sphere": {
+      "target_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "content_hash": "076e33bbaf9396fa450eb8f8e0f9d19f6ba522fb31764b1f1922ed29065b370e",
+      "steps": {
+        "CELL:cell-sphere:compute": {
+          "text": "[compute] 压球面得 n 球面，边界要么没有目标胞腔，要么 n=1 用同顶点的端点差。比较给奇异同调，与先前不借胞腔法的球面计算吻合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:cell-torus": {
+      "target_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "content_hash": "d6e87892a018a7f8e1e82a7b246d64d6475c87fb08113119e6705cbb0fd43f17",
+      "steps": {
+        "CELL:cell-torus:model": {
+          "text": "[model] 方形商等于 I/∂I × I/∂I，边界词依次读取底、右、顶、左。四顶点均相同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-torus:compute": {
+          "text": "[compute] 用有符号指数和得 D₂=0，端点公式给 D₁=0；在比较下所得胞腔群即相应奇异同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 50
+        }
+      }
+    },
+    "CELL:cell-rp2": {
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "content_hash": "b52b2414541c2cdc6fcfca05bb00839286067a67ef383e2d8f221558ec5de5a0",
+      "steps": {
+        "CELL:cell-rp2:model": {
+          "text": "[model] 射影球面取对径商，以闭半球代表每条直线，仅在赤道保留对径识别，故为所述闭盘商。映射 [z]↦z² 是从紧致对径商到圆的连续双射，因而同胚。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-rp2:degree": {
+          "text": "[degree] z↦z² 的标准闭路是两次正向圆周。拆为两段，用路径拼接的链恒等式得到两倍生成元，故度数 +2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 79
+        },
+        "CELL:cell-rp2:groups": {
+          "text": "[groups] 度数公式给乘 2，单顶点 D₁=0；其余核给 ℤ/2，核为零，应用胞腔比较。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 138
+        }
+      }
+    },
+    "CELL:cell-klein": {
+      "target_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "content_hash": "2fe957bbfc66db046479055cd1b8631b62e2a0497782a13ccf5b5022171be5f7",
+      "steps": {
+        "CELL:cell-klein:model": {
+          "text": "[model] 先做上下识别得到圆柱，再通过反射识别两个端圆，给反射的映射环面。依次读底、右、顶、左；左边向下经识别对应 b 正向。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-klein:groups": {
+          "text": "[groups] 指数和给 (0,2)ᵀ。其整数核为零、余核分解为自由生成元 a 与二阶 b。胞腔比较给奇异同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 68
+        }
+      }
+    },
+    "CELL:cell-graph": {
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "content_hash": "7fc7df512f4bef4abbb83c2f03d1b76126258712042b46b62479286200d7cae0",
+      "steps": {
+        "CELL:cell-graph:identification": {
+          "text": "[identification] 图的边区间仅以端点附着，正是一次胞腔推出。按各顶点、定向边的对应，端点差公式逐列复现同一个矩阵。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-graph:agree": {
+          "text": "[agree] 旧组合 Smith 计算和奇异比较已经给分量与圈秩；新比较给同样的群与边生成元方向。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 67
+        }
+      }
+    },
+    "CELL:cell-euler": {
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "content_hash": "44e4d9ae9ce89caf85ba320f3ae5c03d8982a70310b9d36e603bbbbba0fef6c0",
+      "steps": {
+        "CELL:cell-euler:rank": {
+          "text": "[rank] 在 Smith 算法中，下边界的秩为 rank B_{n−1}，核基长度是 c_n−rank B_{n−1}；上边界在核中再减 rank B_n，得到等式。交错求和使相邻边界项相消。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-euler:examples": {
+          "text": "[examples] 球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 100
+        }
+      }
+    },
+    "CELL:cell-abel": {
+      "target_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "content_hash": "b8d27d3743a342ab82356e2d337fb4618526af60878c0ee11b7b28250d5c9c68",
+      "steps": {
+        "CELL:cell-abel:quotient": {
+          "text": "[quotient] 共轭将交换子变为共轭后元素的交换子，故正规。商中交换子消失，所有元素交换。到阿贝尔群的同态杀死所有交换子，故按陪集良定义并唯一分解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:cell-abel:free": {
+          "text": "[free] 由自由群通用性质给指数和映射到 ℤ^r，它在阿贝尔化上分解。反向把整数标准基送到对应字母的商类并线性延拓；两复合在生成元上恒等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 79
+        }
+      }
+    },
+    "CELL:cell-hurewicz-check": {
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "content_hash": "e2699bb027069a8c75b4e22fe11eeefffa4af00ff9e03dbb6c5150f9613204d1",
+      "steps": {
+        "CELL:cell-hurewicz-check:apply": {
+          "text": "[apply] 分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CELL:sh-hurewicz-v2": {
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "content_hash": "b740360a559503570ed45f9c7f441c0d3e323278257fff86404c81416fe2999a",
+      "steps": {
+        "CELL:sh-hurewicz-v2:loops": {
+          "text": "[loops] 闭路 γ 作为奇异 1 单形，其边界是终点减起点，故为周期。相对端点同伦、拼接和反向的链关系分别给代表独立、加法与取负，故 h:π₁→H₁ 是同态。目标阿贝尔，唯一经 h̄:π₁_ab→H₁ 分解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CELL:sh-hurewicz-v2:transport": {
+          "text": "[transport] 对每点 x 选从 x₀ 到 x 的路径 p_x，取 p_{x₀} 常值。对从 a 到 b 的奇异边 σ，令 F(σ) 为闭路 p_a⋆σ⋆p̄_b 在 π₁_ab 的类；奇异链有限支撑，按整数系数唯一延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 109
+        },
+        "CELL:sh-hurewicz-v2:triangles": {
+          "text": "[triangles] 对奇异 2 单形 τ，边 01⋆12 与 02 在 Δ² 中端点固定同伦：沿两条参数化路径逐点凸组合，再复合 τ。拼接运输闭路时 p̄_1⋆p_1 相消，故 F(01)+F(12)=F(02)。因此 F 杀死交错边界，下传 k:H₁→π₁_ab。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 226
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:17082a12-f771-5c9a-ad70-f76da9cf7cf3",
+      "source_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "target_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "strict_eligible": true,
+      "target_statement_hash": "1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "source_version_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e@92c961a2b8a1d8cf943f3ca4fe78f4c7e2667d173148fb08d3a1fb88ac53ed23",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pushout",
+      "step_id": "CELL:cell-pushout:quotient",
+      "step_text_hash": "cbdcee12302f744c4a9d7fbacce1481f066e1ed429d895a50bb1f2cc1a2f02d6",
+      "conditions": [
+        "n≥1；连续的相容映射从两部分下降到推出空间。0 胞腔直接形成离散顶点集。"
+      ],
+      "evidence_refs": [
+        "cell:cw"
+      ],
+      "review_id": "V193-CELL-K-E084BDE359→CELL-PUSHOUT:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "边界点以 φ 的值粘合。两部分的映射相容时在等价类上常值，商拓扑给连续性和唯一性。开球内点不被识别，其相对开子集在原并中开且饱和，故到开胞腔是同胚。"
+    },
+    {
+      "relation_id": "mg:076df1ab-2a8f-57c4-8c41-5c71eab242c4",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3",
+      "strict_eligible": true,
+      "target_statement_hash": "d7f99a4efbca005e717ade58b8de43d82d62357df494217978f48b6ab1ea16ad",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-cw",
+      "step_id": "CELL:cell-cw:model",
+      "step_text_hash": "14583f0ff4eb39e3d5c3bf4b16c7cb976a2323438dd1485caa2166ed9ccf40d6",
+      "conditions": [
+        "把 X^{−1} 记作空集。开胞腔是球内部的像；闭胞腔是特征映射的像，Hausdorff 性和内部稠密使它等于开胞腔闭包。闭球参数化可在边界识别不同点。"
+      ],
+      "evidence_refs": [
+        "cell:cw"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-CW:model",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个维度由推出构造。特征映射的内部同胚不能延伸为闭球同胚的一般断言；例如 [0,1] 的两个端点可附到同一顶点。"
+    },
+    {
+      "relation_id": "mg:d20b02bb-fcf0-5e85-81d2-114f7a35cd51",
+      "source_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3",
+      "target_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "strict_eligible": true,
+      "target_statement_hash": "0bae0af42726d8915931c0ded857dc158a3bd29f50176ae742a9b8c56dc7ef5b",
+      "source_version_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3@d7f99a4efbca005e717ade58b8de43d82d62357df494217978f48b6ab1ea16ad",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-collar",
+      "step_id": "CELL:cell-collar:radial",
+      "step_text_hash": "d902552930ac44b2a154c9b94a787ce9b07dc4e229bd1c4f2f48eb55cf579814",
+      "conditions": [
+        "取 n≥1。有限 CW 骨架是有限多个紧闭球像的并，在 Hausdorff X 中紧而闭。"
+      ],
+      "evidence_refs": [
+        "cell:cw"
+      ],
+      "review_id": "V193-CELL-CELL-CW→CELL-COLLAR:radial",
+      "verification_level": "written_use_checked",
+      "actual_use": "在各附加球上取半径 r，令 η(r) 连续且在 r≤1/4 为 0、r≥1/2 为 1。把 r 改为 r+tη(r)(1−r)，固定球面；在 A 上恒等。整个同伦在原球和 A 的有限紧并上连续并在粘合处相容。参数乘积仍是商映射，因为它是紧空间到 Hausdorff 空间的连续满射。N 由弱拓扑开，半径始终不减，t=1 时 N 内所有点在 A。"
+    },
+    {
+      "relation_id": "mg:67faae1d-6002-5a09-b959-7b8b93ca0e36",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "strict_eligible": true,
+      "target_statement_hash": "0bae0af42726d8915931c0ded857dc158a3bd29f50176ae742a9b8c56dc7ef5b",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-collar",
+      "step_id": "CELL:cell-collar:radial",
+      "step_text_hash": "d902552930ac44b2a154c9b94a787ce9b07dc4e229bd1c4f2f48eb55cf579814",
+      "conditions": [
+        "取 n≥1。有限 CW 骨架是有限多个紧闭球像的并，在 Hausdorff X 中紧而闭。"
+      ],
+      "evidence_refs": [
+        "cell:cw"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-COLLAR:radial",
+      "verification_level": "written_use_checked",
+      "actual_use": "在各附加球上取半径 r，令 η(r) 连续且在 r≤1/4 为 0、r≥1/2 为 1。把 r 改为 r+tη(r)(1−r)，固定球面；在 A 上恒等。整个同伦在原球和 A 的有限紧并上连续并在粘合处相容。参数乘积仍是商映射，因为它是紧空间到 Hausdorff 空间的连续满射。N 由弱拓扑开，半径始终不减，t=1 时 N 内所有点在 A。"
+    },
+    {
+      "relation_id": "mg:23768d12-9a34-5f26-9e4b-88567b24c6ba",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "strict_eligible": true,
+      "target_statement_hash": "0bae0af42726d8915931c0ded857dc158a3bd29f50176ae742a9b8c56dc7ef5b",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-collar",
+      "step_id": "CELL:cell-collar:radial",
+      "step_text_hash": "d902552930ac44b2a154c9b94a787ce9b07dc4e229bd1c4f2f48eb55cf579814",
+      "conditions": [
+        "取 n≥1。有限 CW 骨架是有限多个紧闭球像的并，在 Hausdorff X 中紧而闭。"
+      ],
+      "evidence_refs": [
+        "cell:cw"
+      ],
+      "review_id": "V193-CELL-TOP-TYPE→CELL-COLLAR:radial",
+      "verification_level": "written_use_checked",
+      "actual_use": "在各附加球上取半径 r，令 η(r) 连续且在 r≤1/4 为 0、r≥1/2 为 1。把 r 改为 r+tη(r)(1−r)，固定球面；在 A 上恒等。整个同伦在原球和 A 的有限紧并上连续并在粘合处相容。参数乘积仍是商映射，因为它是紧空间到 Hausdorff 空间的连续满射。N 由弱拓扑开，半径始终不减，t=1 时 N 内所有点在 A。"
+    },
+    {
+      "relation_id": "mg:a002e2ab-0482-582e-8238-221251138d51",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188",
+      "strict_eligible": true,
+      "target_statement_hash": "58f89511665aa31f7c18169b6f52028c634b430a4bf5e15de8a6b1a0d87f987b",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-triple",
+      "step_id": "CELL:cell-triple:quotients",
+      "step_text_hash": "0ab5890dca4687d8a6d293d9e43dbcd2f874cf8e21bc6b42ef0e5157919a92de",
+      "conditions": [
+        "子空间拓扑；不假设闭或开。若 H_*(N,A)=0，则 H_*(X,A)→H_*(X,N) 同构。"
+      ],
+      "evidence_refs": [
+        "cell:triple"
+      ],
+      "review_id": "V193-CELL-SH-RELATIVE→CELL-TRIPLE:quotients",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含的奇异单形基给子复形的嵌套。对两个逐度商再取商，核恰是 C(N)/C(A)，因而短正合。"
+    },
+    {
+      "relation_id": "mg:4e56de3e-5f3a-50cf-8c73-7c413e318d73",
+      "source_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508",
+      "target_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188",
+      "strict_eligible": true,
+      "target_statement_hash": "58f89511665aa31f7c18169b6f52028c634b430a4bf5e15de8a6b1a0d87f987b",
+      "source_version_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508@7abb72bb242e34aaee6a2313dca6e9abea1c698b109acfe7fa371925682a8c87",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-triple",
+      "step_id": "CELL:cell-triple:quotients",
+      "step_text_hash": "0ab5890dca4687d8a6d293d9e43dbcd2f874cf8e21bc6b42ef0e5157919a92de",
+      "conditions": [
+        "子空间拓扑；不假设闭或开。若 H_*(N,A)=0，则 H_*(X,A)→H_*(X,N) 同构。"
+      ],
+      "evidence_refs": [
+        "cell:triple"
+      ],
+      "review_id": "V193-CELL-SH-SHORT→CELL-TRIPLE:quotients",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含的奇异单形基给子复形的嵌套。对两个逐度商再取商，核恰是 C(N)/C(A)，因而短正合。"
+    },
+    {
+      "relation_id": "mg:af852a2e-3877-5bda-8cb4-627103cdea2d",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188",
+      "strict_eligible": true,
+      "target_statement_hash": "58f89511665aa31f7c18169b6f52028c634b430a4bf5e15de8a6b1a0d87f987b",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-triple",
+      "step_id": "CELL:cell-triple:exact",
+      "step_text_hash": "504d4ed10c977ae8f1a1b7d8771774890491af0874d405ab0826db703d6d35f9",
+      "conditions": [
+        "子空间拓扑；不假设闭或开。若 H_*(N,A)=0，则 H_*(X,A)→H_*(X,N) 同构。"
+      ],
+      "evidence_refs": [
+        "cell:triple"
+      ],
+      "review_id": "V193-CELL-SH-LES→CELL-TRIPLE:exact",
+      "verification_level": "written_use_checked",
+      "actual_use": "应用短正合链复形的长正合列；若两侧相邻 H(N,A) 均为零，中心箭头既单又满。"
+    },
+    {
+      "relation_id": "mg:48668af4-a495-5583-a550-74649ec7f54b",
+      "source_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:e084bde3-5965-54fc-a7d9-156df618b94e@92c961a2b8a1d8cf943f3ca4fe78f4c7e2667d173148fb08d3a1fb88ac53ed23",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:descend",
+      "step_text_hash": "29f3717cf114c3a25b3365419ff347de2d187e117a8551ed87fc0c1d5fc7fb21",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-K-E084BDE359→CELL-GOOD:descend",
+      "verification_level": "written_use_checked",
+      "actual_use": "X/A 紧 Hausdorff。q×id_I 是紧到 Hausdorff 的满射因而商映射；限制到饱和开集 N×I 仍为商。N 的同伦固定 A，下降使 N/A 强形变收缩到 *。"
+    },
+    {
+      "relation_id": "mg:8c256402-bb21-5d0d-9c3f-a5e80a2a89f1",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:descend",
+      "step_text_hash": "29f3717cf114c3a25b3365419ff347de2d187e117a8551ed87fc0c1d5fc7fb21",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-TOP-TYPE→CELL-GOOD:descend",
+      "verification_level": "written_use_checked",
+      "actual_use": "X/A 紧 Hausdorff。q×id_I 是紧到 Hausdorff 的满射因而商映射；限制到饱和开集 N×I 仍为商。N 的同伦固定 A，下降使 N/A 强形变收缩到 *。"
+    },
+    {
+      "relation_id": "mg:7060ece8-fcb5-507a-a7e8-cc328049f9c2",
+      "source_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:a3b1e33f-18b6-57c4-a769-4b2e5ba11188@58f89511665aa31f7c18169b6f52028c634b430a4bf5e15de8a6b1a0d87f987b",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:triples",
+      "step_text_hash": "fdfafc5c7333699a3f9ca27de660f269cf2733c066788f4f89c1edd7ed74b3f3",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-CELL-TRIPLE→CELL-GOOD:triples",
+      "verification_level": "written_use_checked",
+      "actual_use": "由同伦不变性和空间对长正合列，H_*(N,A)=H_*(N/A,*)=0。对两边分别用三元组，得到 H_*(X,A)≅H_*(X,N) 以及 H_*(X/A,*)≅H_*(X/A,N/A)。"
+    },
+    {
+      "relation_id": "mg:c4b4596e-8d08-5069-ac4d-4706c2b5185a",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:triples",
+      "step_text_hash": "fdfafc5c7333699a3f9ca27de660f269cf2733c066788f4f89c1edd7ed74b3f3",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-SH-INVAR→CELL-GOOD:triples",
+      "verification_level": "written_use_checked",
+      "actual_use": "由同伦不变性和空间对长正合列，H_*(N,A)=H_*(N/A,*)=0。对两边分别用三元组，得到 H_*(X,A)≅H_*(X,N) 以及 H_*(X/A,*)≅H_*(X/A,N/A)。"
+    },
+    {
+      "relation_id": "mg:7e58f370-017b-59cf-88f9-55185429cbee",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:triples",
+      "step_text_hash": "fdfafc5c7333699a3f9ca27de660f269cf2733c066788f4f89c1edd7ed74b3f3",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-SH-PAIR-LES→CELL-GOOD:triples",
+      "verification_level": "written_use_checked",
+      "actual_use": "由同伦不变性和空间对长正合列，H_*(N,A)=H_*(N/A,*)=0。对两边分别用三元组，得到 H_*(X,A)≅H_*(X,N) 以及 H_*(X/A,*)≅H_*(X/A,N/A)。"
+    },
+    {
+      "relation_id": "mg:53b1322e-450a-5efc-91de-0273fe8fedf9",
+      "source_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:63c21230-02d0-5117-a906-354c8604d651@cb8a2765a8cf058830236e6efdadcb703f854eb2b34c752e4b6cb72d713252ad",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:excision",
+      "step_text_hash": "34265318ffd011c7a293d82a4d7973820d4b9e2324afe29bf1b8a6d60c392da4",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-SH-EXCISION→CELL-GOOD:excision",
+      "verification_level": "written_use_checked",
+      "actual_use": "因 A 闭且在 N 内点，* 闭且在 N/A 内点，对上述两对分别切除 A 和 *。切除后的空间对经 q 同胚，包含与 q 的方块交换，所以中心 q_* 同构。"
+    },
+    {
+      "relation_id": "mg:d334add9-295e-5b59-932a-f33d5c9f93df",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:reduced",
+      "step_text_hash": "6d466c0dcd8beb42086ce275583d69876ab57b47dcf70c8f5c6f2b677c31d227",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-SH-H0→CELL-GOOD:reduced",
+      "verification_level": "written_use_checked",
+      "actual_use": "对带点空间 Y，正度 H_k(Y,*) 与 H_k(Y) 自然同构，因 H_0(*)→H_0(Y) 是分支基元的包含；在零度它的余核经减去基点分支的总和识别为增广核。"
+    },
+    {
+      "relation_id": "mg:e3ab7257-19f3-5bfe-b96c-eebc57cb3c07",
+      "source_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "target_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "strict_eligible": true,
+      "target_statement_hash": "339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "source_version_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251@828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-good",
+      "step_id": "CELL:cell-good:reduced",
+      "step_text_hash": "6d466c0dcd8beb42086ce275583d69876ab57b47dcf70c8f5c6f2b677c31d227",
+      "conditions": [
+        "本批证明使用紧 Hausdorff 版本，足以用于有限骨架。任意空间对不能直接应用。"
+      ],
+      "evidence_refs": [
+        "cell:good"
+      ],
+      "review_id": "V193-CELL-SH-REDUCED→CELL-GOOD:reduced",
+      "verification_level": "written_use_checked",
+      "actual_use": "对带点空间 Y，正度 H_k(Y,*) 与 H_k(Y) 自然同构，因 H_0(*)→H_0(Y) 是分支基元的包含；在零度它的余核经减去基点分支的总和识别为增广核。"
+    },
+    {
+      "relation_id": "mg:4860636e-2cd0-50f5-8de6-805c8dabcd46",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:sphere",
+      "step_text_hash": "0c8ded3c6f38012851899ffc6183b0aca135f05fbeb4f7582a791617db717b3d",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-H0→CELL-BALL:sphere",
+      "verification_level": "written_use_checked",
+      "actual_use": "S⁰ 两点，由增广得约化 H₀=ℤ。对 m≥1，去掉两极分别得到两个可缩开集，交集形变收缩到 S^{m−1}。MV 给 k≥2 的升维同构；k=1 时 H₁ 是交集 H₀ 上带符号的求和核，即约化 H₀。S^m 道路连通，约化 H₀=0。"
+    },
+    {
+      "relation_id": "mg:e57606bf-747f-5288-9692-797c869bc86a",
+      "source_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251@828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:sphere",
+      "step_text_hash": "0c8ded3c6f38012851899ffc6183b0aca135f05fbeb4f7582a791617db717b3d",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-REDUCED→CELL-BALL:sphere",
+      "verification_level": "written_use_checked",
+      "actual_use": "S⁰ 两点，由增广得约化 H₀=ℤ。对 m≥1，去掉两极分别得到两个可缩开集，交集形变收缩到 S^{m−1}。MV 给 k≥2 的升维同构；k=1 时 H₁ 是交集 H₀ 上带符号的求和核，即约化 H₀。S^m 道路连通，约化 H₀=0。"
+    },
+    {
+      "relation_id": "mg:13c83d82-e01b-5687-abe6-fc4f64b88640",
+      "source_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98@32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:sphere",
+      "step_text_hash": "0c8ded3c6f38012851899ffc6183b0aca135f05fbeb4f7582a791617db717b3d",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-MV→CELL-BALL:sphere",
+      "verification_level": "written_use_checked",
+      "actual_use": "S⁰ 两点，由增广得约化 H₀=ℤ。对 m≥1，去掉两极分别得到两个可缩开集，交集形变收缩到 S^{m−1}。MV 给 k≥2 的升维同构；k=1 时 H₁ 是交集 H₀ 上带符号的求和核，即约化 H₀。S^m 道路连通，约化 H₀=0。"
+    },
+    {
+      "relation_id": "mg:4cef2573-bbc0-5df0-a946-39fa2f9e3280",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:sphere",
+      "step_text_hash": "0c8ded3c6f38012851899ffc6183b0aca135f05fbeb4f7582a791617db717b3d",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-INVAR→CELL-BALL:sphere",
+      "verification_level": "written_use_checked",
+      "actual_use": "S⁰ 两点，由增广得约化 H₀=ℤ。对 m≥1，去掉两极分别得到两个可缩开集，交集形变收缩到 S^{m−1}。MV 给 k≥2 的升维同构；k=1 时 H₁ 是交集 H₀ 上带符号的求和核，即约化 H₀。S^m 道路连通，约化 H₀=0。"
+    },
+    {
+      "relation_id": "mg:5a65fec3-566f-5dc3-a8cb-7979899b27a0",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:relative",
+      "step_text_hash": "a8115eb5815526b3f32b4a74775f0dc687219dad57452a032f70969cdd12c2f2",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-PAIR-LES→CELL-BALL:relative",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭球凸可缩，空间对序列给正度到低一度球面约化同调的同构；n=1 的生成元边界为终点减起点。H₀(Dⁿ,S^{n−1}) 为零，因为包含在 H₀ 上满射。"
+    },
+    {
+      "relation_id": "mg:a59fec29-240f-583e-bf61-6e207d924a06",
+      "source_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "target_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "strict_eligible": true,
+      "target_statement_hash": "985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "source_version_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64@655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-ball",
+      "step_id": "CELL:cell-ball:relative",
+      "step_text_hash": "a8115eb5815526b3f32b4a74775f0dc687219dad57452a032f70969cdd12c2f2",
+      "conditions": [
+        "整数系数；S⁰ 的约化生成元取两点差。方向指选取相对同调生成元的符号。"
+      ],
+      "evidence_refs": [
+        "cell:spheres"
+      ],
+      "review_id": "V193-CELL-SH-INTERVAL-PAIR→CELL-BALL:relative",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭球凸可缩，空间对序列给正度到低一度球面约化同调的同构；n=1 的生成元边界为终点减起点。H₀(Dⁿ,S^{n−1}) 为零，因为包含在 H₀ 上满射。"
+    },
+    {
+      "relation_id": "mg:f4c1c93d-72c8-5530-bd2a-cfb8bf2c5d82",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "strict_eligible": true,
+      "target_statement_hash": "8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-wedge",
+      "step_id": "CELL:cell-wedge:cover",
+      "step_text_hash": "5c0e7271d801ca3a3031e9573f3c6dbd3ee7801d639fcd116e7c05c320491ea7",
+      "conditions": [
+        "空楔和视为点；有限性保证楔点附近由各因子的邻域并构成开集。"
+      ],
+      "evidence_refs": [
+        "cell:wedge"
+      ],
+      "review_id": "V193-CELL-TOP-TYPE→CELL-WEDGE:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "将最后一球与此前的楔分为两部分，各添另一部分楔点处的可缩球形邻域，形成两个开集。各开集形变收缩回原部分，交集为这些小球的楔且可缩。"
+    },
+    {
+      "relation_id": "mg:62347987-4fc1-5c29-b08c-02fae5257faf",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "strict_eligible": true,
+      "target_statement_hash": "8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-wedge",
+      "step_id": "CELL:cell-wedge:cover",
+      "step_text_hash": "5c0e7271d801ca3a3031e9573f3c6dbd3ee7801d639fcd116e7c05c320491ea7",
+      "conditions": [
+        "空楔和视为点；有限性保证楔点附近由各因子的邻域并构成开集。"
+      ],
+      "evidence_refs": [
+        "cell:wedge"
+      ],
+      "review_id": "V193-CELL-SH-INVAR→CELL-WEDGE:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "将最后一球与此前的楔分为两部分，各添另一部分楔点处的可缩球形邻域，形成两个开集。各开集形变收缩回原部分，交集为这些小球的楔且可缩。"
+    },
+    {
+      "relation_id": "mg:5c3bf83f-c919-517f-b57f-38349b14f304",
+      "source_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "target_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "strict_eligible": true,
+      "target_statement_hash": "8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "source_version_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98@32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-wedge",
+      "step_id": "CELL:cell-wedge:direct",
+      "step_text_hash": "655c04608e9e1e97c35fde18d7e6b29b8320333a08483a5d7fd5fb7007ca2371",
+      "conditions": [
+        "空楔和视为点；有限性保证楔点附近由各因子的邻域并构成开集。"
+      ],
+      "evidence_refs": [
+        "cell:wedge"
+      ],
+      "review_id": "V193-CELL-SH-MV→CELL-WEDGE:direct",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集的 H₀ 以 1↦(1,−1) 单射，正度为零；MV 给正度上包含和为同构。归纳后，塌缩其余球的映射复合各包含为恒等或常值，故为对应坐标投影。"
+    },
+    {
+      "relation_id": "mg:fe0e5da6-e49f-5865-aa93-c6adb55c1c41",
+      "source_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "target_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "strict_eligible": true,
+      "target_statement_hash": "8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "source_version_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e@985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-wedge",
+      "step_id": "CELL:cell-wedge:direct",
+      "step_text_hash": "655c04608e9e1e97c35fde18d7e6b29b8320333a08483a5d7fd5fb7007ca2371",
+      "conditions": [
+        "空楔和视为点；有限性保证楔点附近由各因子的邻域并构成开集。"
+      ],
+      "evidence_refs": [
+        "cell:wedge"
+      ],
+      "review_id": "V193-CELL-CELL-BALL→CELL-WEDGE:direct",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集的 H₀ 以 1↦(1,−1) 单射，正度为零；MV 给正度上包含和为同构。归纳后，塌缩其余球的映射复合各包含为恒等或常值，故为对应坐标投影。"
+    },
+    {
+      "relation_id": "mg:25c89ee0-6634-5139-815a-dcbb3060d3f7",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:zero",
+      "step_text_hash": "a780859ba1176dab76ea86538ca0676a33d8865474b4e59a8c4fcc250bf060ef",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-SH-POINT→CELL-SKELETON:zero",
+      "verification_level": "written_use_checked",
+      "actual_use": "n=0 时离散空间的奇异单形全落在各点，逐度链直和并逐点计算。"
+    },
+    {
+      "relation_id": "mg:c7368659-467b-508d-9416-8dc18ce4fd0d",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:zero",
+      "step_text_hash": "a780859ba1176dab76ea86538ca0676a33d8865474b4e59a8c4fcc250bf060ef",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-SH-H0→CELL-SKELETON:zero",
+      "verification_level": "written_use_checked",
+      "actual_use": "n=0 时离散空间的奇异单形全落在各点，逐度链直和并逐点计算。"
+    },
+    {
+      "relation_id": "mg:4edefe7c-8077-572d-9018-82153667fe00",
+      "source_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0@0bae0af42726d8915931c0ded857dc158a3bd29f50176ae742a9b8c56dc7ef5b",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:quotient",
+      "step_text_hash": "73c9c8ff8f62f3bccc1432448a84bed81cf8ff58d9303356bf575192d12451e4",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-COLLAR→CELL-SKELETON:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "n≥1 且存在胞腔时有非空前骨架。其闭性和强形变收缩邻域给良好空间对。把前骨架压成一点后每个球的整个球面都成一点，有限推出给球面楔和的商拓扑。"
+    },
+    {
+      "relation_id": "mg:167870bb-43cd-5d6a-abc6-a0c0ed668bf3",
+      "source_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d@339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:quotient",
+      "step_text_hash": "73c9c8ff8f62f3bccc1432448a84bed81cf8ff58d9303356bf575192d12451e4",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-GOOD→CELL-SKELETON:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "n≥1 且存在胞腔时有非空前骨架。其闭性和强形变收缩邻域给良好空间对。把前骨架压成一点后每个球的整个球面都成一点，有限推出给球面楔和的商拓扑。"
+    },
+    {
+      "relation_id": "mg:1b4fb146-5011-5fa7-a59c-0376c693095d",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:quotient",
+      "step_text_hash": "73c9c8ff8f62f3bccc1432448a84bed81cf8ff58d9303356bf575192d12451e4",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-SKELETON:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "n≥1 且存在胞腔时有非空前骨架。其闭性和强形变收缩邻域给良好空间对。把前骨架压成一点后每个球的整个球面都成一点，有限推出给球面楔和的商拓扑。"
+    },
+    {
+      "relation_id": "mg:e20285fe-afa1-5c4b-b292-49b861b7ba68",
+      "source_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e@985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:generators",
+      "step_text_hash": "2b74d3fe40b3cecf7bb5cf180918182e7f3726ff24f2ef7d049b48795379e78c",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-BALL→CELL-SKELETON:generators",
+      "verification_level": "written_use_checked",
+      "actual_use": "单球的商 Dⁿ/S^{n−1}≅S^n，同样满足良好对条件；自然的商比较把相对球生成元送到定向球面生成元。整个骨架商里特征映射变为对应楔因子的包含，按直和公式得到各胞腔基。"
+    },
+    {
+      "relation_id": "mg:44d59636-1f31-5067-ad92-c37bf6c9a62c",
+      "source_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "target_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "strict_eligible": true,
+      "target_statement_hash": "cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "source_version_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff@8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-skeleton",
+      "step_id": "CELL:cell-skeleton:generators",
+      "step_text_hash": "2b74d3fe40b3cecf7bb5cf180918182e7f3726ff24f2ef7d049b48795379e78c",
+      "conditions": [
+        "n=0 时 X^{−1}=∅；正维骨架若没有胞腔，相对群为零。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-WEDGE→CELL-SKELETON:generators",
+      "verification_level": "written_use_checked",
+      "actual_use": "单球的商 Dⁿ/S^{n−1}≅S^n，同样满足良好对条件；自然的商比较把相对球生成元送到定向球面生成元。整个骨架商里特征映射变为对应楔因子的包含，按直和公式得到各胞腔基。"
+    },
+    {
+      "relation_id": "mg:adb43d27-5ab1-5cfb-8e4b-efad9e72e997",
+      "source_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "target_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "strict_eligible": true,
+      "target_statement_hash": "5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "source_version_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33@cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-differential",
+      "step_id": "CELL:cell-differential:define",
+      "step_text_hash": "0ac18565d82b52dbd5360c7ff217f746391566216fa0e7d204f7e9b5e43ad1ab",
+      "conditions": [
+        "X 有限 CW；未增广整数同调。C_n^cell 是相对同调群，未指定到奇异链群的逐度链同构。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-SKELETON→CELL-DIFFERENTIAL:define",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架对相对群给定向胞腔链基。把各自长正合列中的 δ 和 j 拼起来定义 d。"
+    },
+    {
+      "relation_id": "mg:7f1d1fa3-6910-5c7e-858e-3898b7d3cf5d",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "strict_eligible": true,
+      "target_statement_hash": "5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-differential",
+      "step_id": "CELL:cell-differential:define",
+      "step_text_hash": "0ac18565d82b52dbd5360c7ff217f746391566216fa0e7d204f7e9b5e43ad1ab",
+      "conditions": [
+        "X 有限 CW；未增广整数同调。C_n^cell 是相对同调群，未指定到奇异链群的逐度链同构。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-PAIR-LES→CELL-DIFFERENTIAL:define",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架对相对群给定向胞腔链基。把各自长正合列中的 δ 和 j 拼起来定义 d。"
+    },
+    {
+      "relation_id": "mg:7713dda2-960b-516e-8235-fd15b810f3eb",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "strict_eligible": true,
+      "target_statement_hash": "5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-differential",
+      "step_id": "CELL:cell-differential:square",
+      "step_text_hash": "f75c51cb4ce04f2d9fd022e201acf43881004ed9ba15ad0c4f2e076982e7f547",
+      "conditions": [
+        "X 有限 CW；未增广整数同调。C_n^cell 是相对同调群，未指定到奇异链群的逐度链同构。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-LES→CELL-DIFFERENTIAL:square",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 (X^{n−1},X^{n−2}) 的序列中 δ_{n−1}j_{n−1}=0，故 d_{n−1}d_n=j_{n−2}(δ_{n−1}j_{n−1})δ_n=0。n=1 时 d₀=0。"
+    },
+    {
+      "relation_id": "mg:3a79203d-f686-5739-826d-e6ac984e88ca",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "strict_eligible": true,
+      "target_statement_hash": "5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-differential",
+      "step_id": "CELL:cell-differential:square",
+      "step_text_hash": "f75c51cb4ce04f2d9fd022e201acf43881004ed9ba15ad0c4f2e076982e7f547",
+      "conditions": [
+        "X 有限 CW；未增广整数同调。C_n^cell 是相对同调群，未指定到奇异链群的逐度链同构。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-COMPLEX→CELL-DIFFERENTIAL:square",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 (X^{n−1},X^{n−2}) 的序列中 δ_{n−1}j_{n−1}=0，故 d_{n−1}d_n=j_{n−2}(δ_{n−1}j_{n−1})δ_n=0。n=1 时 d₀=0。"
+    },
+    {
+      "relation_id": "mg:b9572481-b80d-5e0c-b70f-0cb30601cc45",
+      "source_id": "mg:3c599e9c-2b59-5278-94f4-fb741dbff066",
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "strict_eligible": true,
+      "target_statement_hash": "de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "source_version_id": "mg:3c599e9c-2b59-5278-94f4-fb741dbff066@96e21d9cf9c8329c3b674308df83ed300d443a9e2e8bb020d022c53f616d77aa",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-natural",
+      "step_id": "CELL:cell-natural:diagram",
+      "step_text_hash": "28359332d8af54f44c29ea67c125afefc840ceb2c593cae7f06a026ff99181df",
+      "conditions": [
+        "同一整数系数。下文同调比较的自然性针对这类映射。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-PAIR→CELL-NATURAL:diagram",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔性给每一骨架对之间的映射。j 在相对链上是自然的商投影，δ 对交换图自然，两方块复合给胞腔链交换。"
+    },
+    {
+      "relation_id": "mg:1ed60d60-1c56-5688-95fd-2301ca86d7e5",
+      "source_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "strict_eligible": true,
+      "target_statement_hash": "de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "source_version_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7@5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-natural",
+      "step_id": "CELL:cell-natural:diagram",
+      "step_text_hash": "28359332d8af54f44c29ea67c125afefc840ceb2c593cae7f06a026ff99181df",
+      "conditions": [
+        "同一整数系数。下文同调比较的自然性针对这类映射。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-DIFFERENTIAL→CELL-NATURAL:diagram",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔性给每一骨架对之间的映射。j 在相对链上是自然的商投影，δ 对交换图自然，两方块复合给胞腔链交换。"
+    },
+    {
+      "relation_id": "mg:fd67ce06-bd20-53ae-9272-e34eeb9932cd",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "strict_eligible": true,
+      "target_statement_hash": "de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-natural",
+      "step_id": "CELL:cell-natural:diagram",
+      "step_text_hash": "28359332d8af54f44c29ea67c125afefc840ceb2c593cae7f06a026ff99181df",
+      "conditions": [
+        "同一整数系数。下文同调比较的自然性针对这类映射。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-RELATIVE→CELL-NATURAL:diagram",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔性给每一骨架对之间的映射。j 在相对链上是自然的商投影，δ 对交换图自然，两方块复合给胞腔链交换。"
+    },
+    {
+      "relation_id": "mg:09281bfd-039b-5613-bcf9-8a5dee08e8d6",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "strict_eligible": true,
+      "target_statement_hash": "de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-natural",
+      "step_id": "CELL:cell-natural:diagram",
+      "step_text_hash": "28359332d8af54f44c29ea67c125afefc840ceb2c593cae7f06a026ff99181df",
+      "conditions": [
+        "同一整数系数。下文同调比较的自然性针对这类映射。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-CONNECT→CELL-NATURAL:diagram",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔性给每一骨架对之间的映射。j 在相对链上是自然的商投影，δ 对交换图自然，两方块复合给胞腔链交换。"
+    },
+    {
+      "relation_id": "mg:26d64392-3515-52d9-9ae7-9c349dd4b345",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "strict_eligible": true,
+      "target_statement_hash": "de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-natural",
+      "step_id": "CELL:cell-natural:composition",
+      "step_text_hash": "af2847b8a2837533bee5b47814e067ab699c5dd0f6f5c00f4754d1572f9c2a47",
+      "conditions": [
+        "同一整数系数。下文同调比较的自然性针对这类映射。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-CHAINMAP→CELL-NATURAL:composition",
+      "verification_level": "written_use_checked",
+      "actual_use": "各度复合来自奇异链上后复合及同调函子性。"
+    },
+    {
+      "relation_id": "mg:ce1c8ffd-cc87-55b4-949c-d101d57e5f92",
+      "source_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "target_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "strict_eligible": true,
+      "target_statement_hash": "f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "source_version_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e@985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-degree",
+      "step_id": "CELL:cell-degree:scalar",
+      "step_text_hash": "aafec11ffbc7714bc86933491fbfa70f98eacd29df73cf6ce05d3aa1e40bd66d",
+      "conditions": [
+        "m≥1；改变源或目标方向一次使符号翻转。m=0 的胞腔边界用端点差单独处理。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-BALL→CELL-DEGREE:scalar",
+      "verification_level": "written_use_checked",
+      "actual_use": "两群由球面计算为 ℤ，诱导同态即乘整数；函子性和同伦不变性给相乘与同伦不变。常值经过点，点的约化群为零。"
+    },
+    {
+      "relation_id": "mg:a9a8239c-39bf-5e18-8d73-1af44f093780",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "strict_eligible": true,
+      "target_statement_hash": "f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-degree",
+      "step_id": "CELL:cell-degree:scalar",
+      "step_text_hash": "aafec11ffbc7714bc86933491fbfa70f98eacd29df73cf6ce05d3aa1e40bd66d",
+      "conditions": [
+        "m≥1；改变源或目标方向一次使符号翻转。m=0 的胞腔边界用端点差单独处理。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-FUNCTOR→CELL-DEGREE:scalar",
+      "verification_level": "written_use_checked",
+      "actual_use": "两群由球面计算为 ℤ，诱导同态即乘整数；函子性和同伦不变性给相乘与同伦不变。常值经过点，点的约化群为零。"
+    },
+    {
+      "relation_id": "mg:a7d8d429-ae2b-5a44-8845-a732afeb226f",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "strict_eligible": true,
+      "target_statement_hash": "f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-degree",
+      "step_id": "CELL:cell-degree:scalar",
+      "step_text_hash": "aafec11ffbc7714bc86933491fbfa70f98eacd29df73cf6ce05d3aa1e40bd66d",
+      "conditions": [
+        "m≥1；改变源或目标方向一次使符号翻转。m=0 的胞腔边界用端点差单独处理。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-INVAR→CELL-DEGREE:scalar",
+      "verification_level": "written_use_checked",
+      "actual_use": "两群由球面计算为 ℤ，诱导同态即乘整数；函子性和同伦不变性给相乘与同伦不变。常值经过点，点的约化群为零。"
+    },
+    {
+      "relation_id": "mg:aea0d0b2-3be0-5703-b431-9ea49ecb86d7",
+      "source_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "target_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "strict_eligible": true,
+      "target_statement_hash": "f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "source_version_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251@828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-degree",
+      "step_id": "CELL:cell-degree:scalar",
+      "step_text_hash": "aafec11ffbc7714bc86933491fbfa70f98eacd29df73cf6ce05d3aa1e40bd66d",
+      "conditions": [
+        "m≥1；改变源或目标方向一次使符号翻转。m=0 的胞腔边界用端点差单独处理。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-REDUCED→CELL-DEGREE:scalar",
+      "verification_level": "written_use_checked",
+      "actual_use": "两群由球面计算为 ℤ，诱导同态即乘整数；函子性和同伦不变性给相乘与同伦不变。常值经过点，点的约化群为零。"
+    },
+    {
+      "relation_id": "mg:260b6acb-349a-56d6-94e0-2e300a75d728",
+      "source_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33@cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:lift",
+      "step_text_hash": "a5a8797b408d3212e835333c216b1f4f410b14a0b0060ddcb0106bb2fa6e7291",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-SKELETON→CELL-FORMULA:lift",
+      "verification_level": "written_use_checked",
+      "actual_use": "特征映射 (Dⁿ,S^{n−1})→(Xⁿ,X^{n−1}) 送相对球定向类到 e_α。连接同态的自然性使 δ_n(e_α) 成为附着映射在定向球面生成元上的像。"
+    },
+    {
+      "relation_id": "mg:11dc9ac2-0c6c-5c98-a35d-fce82ffd6b58",
+      "source_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e@985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:lift",
+      "step_text_hash": "a5a8797b408d3212e835333c216b1f4f410b14a0b0060ddcb0106bb2fa6e7291",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-BALL→CELL-FORMULA:lift",
+      "verification_level": "written_use_checked",
+      "actual_use": "特征映射 (Dⁿ,S^{n−1})→(Xⁿ,X^{n−1}) 送相对球定向类到 e_α。连接同态的自然性使 δ_n(e_α) 成为附着映射在定向球面生成元上的像。"
+    },
+    {
+      "relation_id": "mg:271b8d36-d5e1-56d4-9c35-05ac87a6c9ee",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:lift",
+      "step_text_hash": "a5a8797b408d3212e835333c216b1f4f410b14a0b0060ddcb0106bb2fa6e7291",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-CONNECT→CELL-FORMULA:lift",
+      "verification_level": "written_use_checked",
+      "actual_use": "特征映射 (Dⁿ,S^{n−1})→(Xⁿ,X^{n−1}) 送相对球定向类到 e_α。连接同态的自然性使 δ_n(e_α) 成为附着映射在定向球面生成元上的像。"
+    },
+    {
+      "relation_id": "mg:7a56293b-ca26-5d5f-9745-b7b86513f4c5",
+      "source_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7@5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:coordinates",
+      "step_text_hash": "9d23192f352cd9aa03680013dd94897c9e2e2d9d2b925ebfbe0256ee5d7ca07d",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-DIFFERENTIAL→CELL-FORMULA:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "j_{n−1} 经良好对商比较就是先压前骨架。其 β 坐标由到指定球面的投影读取，复合便是 q_β∘φ_α。由度数定义得公式。"
+    },
+    {
+      "relation_id": "mg:ce91f3ca-c807-5fe8-94c1-106e917b22bc",
+      "source_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d@339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:coordinates",
+      "step_text_hash": "9d23192f352cd9aa03680013dd94897c9e2e2d9d2b925ebfbe0256ee5d7ca07d",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-GOOD→CELL-FORMULA:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "j_{n−1} 经良好对商比较就是先压前骨架。其 β 坐标由到指定球面的投影读取，复合便是 q_β∘φ_α。由度数定义得公式。"
+    },
+    {
+      "relation_id": "mg:3f305cca-b603-5071-98b8-adbb96fdd8c4",
+      "source_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:f39c97b4-69b0-5851-b57f-cd9e4516f3ff@8fd27e8d4833196c90df0bb9054fa305734ad050c343b7c75d790ee5a5a977f3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:coordinates",
+      "step_text_hash": "9d23192f352cd9aa03680013dd94897c9e2e2d9d2b925ebfbe0256ee5d7ca07d",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-WEDGE→CELL-FORMULA:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "j_{n−1} 经良好对商比较就是先压前骨架。其 β 坐标由到指定球面的投影读取，复合便是 q_β∘φ_α。由度数定义得公式。"
+    },
+    {
+      "relation_id": "mg:a262c698-030e-53c9-8a26-84a02be5f328",
+      "source_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9@f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:coordinates",
+      "step_text_hash": "9d23192f352cd9aa03680013dd94897c9e2e2d9d2b925ebfbe0256ee5d7ca07d",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-DEGREE→CELL-FORMULA:coordinates",
+      "verification_level": "written_use_checked",
+      "actual_use": "j_{n−1} 经良好对商比较就是先压前骨架。其 β 坐标由到指定球面的投影读取，复合便是 q_β∘φ_α。由度数定义得公式。"
+    },
+    {
+      "relation_id": "mg:bc58f3a7-b48a-56b7-a787-f65714ea8a5a",
+      "source_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64@655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:edges",
+      "step_text_hash": "5d453ae5dff7b5b120112653542aea2abf8b6b20afa93591f0b3a4d1d28062d1",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-INTERVAL-PAIR→CELL-FORMULA:edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "n=1 时相对区间定向类的连接像是终点减起点，j₀ 恒等。翻转某胞腔定向是基向量乘 −1，因此相邻矩阵的一行和一列相应反号，链同构保持同调。"
+    },
+    {
+      "relation_id": "mg:8558f8e1-6d94-52c0-97ae-0cab1d523ab0",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "strict_eligible": true,
+      "target_statement_hash": "51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-formula",
+      "step_id": "CELL:cell-formula:edges",
+      "step_text_hash": "5d453ae5dff7b5b120112653542aea2abf8b6b20afa93591f0b3a4d1d28062d1",
+      "conditions": [
+        "有限 CW、各胞腔指定方向。先取骨架商，再用楔和坐标投影，故 q_β 存在并连续。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-CHAINMAP→CELL-FORMULA:edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "n=1 时相对区间定向类的连接像是终点减起点，j₀ 恒等。翻转某胞腔定向是基向量乘 −1，因此相邻矩阵的一行和一列相应反号，链同构保持同调。"
+    },
+    {
+      "relation_id": "mg:04bc3f88-ec79-5dfe-a0db-9e20022c08e9",
+      "source_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "target_id": "mg:fe73ff61-5290-5619-beb8-0073fc61e624",
+      "strict_eligible": true,
+      "target_statement_hash": "7ba5e81039ff7f5347be00c963916d6bd4d091e79e9b5206911dbe543dd6a86e",
+      "source_version_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33@cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-vanish",
+      "step_id": "CELL:cell-vanish:les",
+      "step_text_hash": "c36f6e01a03b5c5b18485bde0179eedd7383c09d62916390d8e9061f1315e608",
+      "conditions": [
+        "从 X^{−1}=∅ 起用非约化整数同调。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-CELL-SKELETON→CELL-VANISH:les",
+      "verification_level": "written_use_checked",
+      "actual_use": "在骨架对长正合列中，相对项只有 m 度可非零。夹住包含同态的两项均零时得同构，右项为零时得满射。k>m 时从空骨架递推消失。"
+    },
+    {
+      "relation_id": "mg:9f439f80-01b7-5110-a4e3-455cc103c69e",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:fe73ff61-5290-5619-beb8-0073fc61e624",
+      "strict_eligible": true,
+      "target_statement_hash": "7ba5e81039ff7f5347be00c963916d6bd4d091e79e9b5206911dbe543dd6a86e",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-vanish",
+      "step_id": "CELL:cell-vanish:les",
+      "step_text_hash": "c36f6e01a03b5c5b18485bde0179eedd7383c09d62916390d8e9061f1315e608",
+      "conditions": [
+        "从 X^{−1}=∅ 起用非约化整数同调。"
+      ],
+      "evidence_refs": [
+        "cell:skeleta"
+      ],
+      "review_id": "V193-CELL-SH-PAIR-LES→CELL-VANISH:les",
+      "verification_level": "written_use_checked",
+      "actual_use": "在骨架对长正合列中，相对项只有 m 度可非零。夹住包含同态的两项均零时得同构，右项为零时得满射。k>m 时从空骨架递推消失。"
+    },
+    {
+      "relation_id": "mg:4c3114e2-a143-5c77-a02a-d8a358a02148",
+      "source_id": "mg:fe73ff61-5290-5619-beb8-0073fc61e624",
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "strict_eligible": true,
+      "target_statement_hash": "2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "source_version_id": "mg:fe73ff61-5290-5619-beb8-0073fc61e624@7ba5e81039ff7f5347be00c963916d6bd4d091e79e9b5206911dbe543dd6a86e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compare",
+      "step_id": "CELL:cell-compare:cycles",
+      "step_text_hash": "a99c0523b7053a6ff828e97640a7381b3654fabace17fe1973f77571863bb968",
+      "conditions": [
+        "有限胞腔；n≥0。对 n=0 取负度链群为零。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-VANISH→CELL-COMPARE:cycles",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架消失给 H_n(X^{n−1})=0，故 j_n:H_n(Xⁿ)→C_n 单射，像是 kerδ_n。又 j_{n−1} 单射，因而 ker d_n=kerδ_n（n=0 时 δ₀=0）。所以胞腔周期由唯一 H_n(Xⁿ) 类代表。"
+    },
+    {
+      "relation_id": "mg:eb1bcc5f-efb9-5de4-ae44-835279f0b722",
+      "source_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "strict_eligible": true,
+      "target_statement_hash": "2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "source_version_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7@5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compare",
+      "step_id": "CELL:cell-compare:cycles",
+      "step_text_hash": "a99c0523b7053a6ff828e97640a7381b3654fabace17fe1973f77571863bb968",
+      "conditions": [
+        "有限胞腔；n≥0。对 n=0 取负度链群为零。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-DIFFERENTIAL→CELL-COMPARE:cycles",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架消失给 H_n(X^{n−1})=0，故 j_n:H_n(Xⁿ)→C_n 单射，像是 kerδ_n。又 j_{n−1} 单射，因而 ker d_n=kerδ_n（n=0 时 δ₀=0）。所以胞腔周期由唯一 H_n(Xⁿ) 类代表。"
+    },
+    {
+      "relation_id": "mg:28516c9e-fd2e-5e78-8923-c1556d074935",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "strict_eligible": true,
+      "target_statement_hash": "2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compare",
+      "step_id": "CELL:cell-compare:cycles",
+      "step_text_hash": "a99c0523b7053a6ff828e97640a7381b3654fabace17fe1973f77571863bb968",
+      "conditions": [
+        "有限胞腔；n≥0。对 n=0 取负度链群为零。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-SH-PAIR-LES→CELL-COMPARE:cycles",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架消失给 H_n(X^{n−1})=0，故 j_n:H_n(Xⁿ)→C_n 单射，像是 kerδ_n。又 j_{n−1} 单射，因而 ker d_n=kerδ_n（n=0 时 δ₀=0）。所以胞腔周期由唯一 H_n(Xⁿ) 类代表。"
+    },
+    {
+      "relation_id": "mg:a9a1c32b-6c58-566d-8683-6cf802260c79",
+      "source_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "strict_eligible": true,
+      "target_statement_hash": "2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "source_version_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33@cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compare",
+      "step_id": "CELL:cell-compare:boundaries",
+      "step_text_hash": "1ca0c3756568fcc7ed20bc6f87dad0eab694b1f1d7ed28d43a211951dca7ec63",
+      "conditions": [
+        "有限胞腔；n≥0。对 n=0 取负度链群为零。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-SKELETON→CELL-COMPARE:boundaries",
+      "verification_level": "written_use_checked",
+      "actual_use": "im d_{n+1}=j_n(im δ_{n+1})。对 (X^{n+1},Xⁿ) 用长正合列，相对 H_n 为零，H_n(Xⁿ)→H_n(X^{n+1}) 满射，核恰为 imδ_{n+1}。于是周期模胞腔边界双射到 H_n(X^{n+1})。"
+    },
+    {
+      "relation_id": "mg:2f5063fc-0c95-560d-b88c-191b90f18a70",
+      "source_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b",
+      "target_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "strict_eligible": true,
+      "target_statement_hash": "2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "source_version_id": "mg:5fb3f80f-3055-5ac9-a9aa-88c2e426218b@de5df1bd3162f3358e23ef21ec43b644dba4a2c52d5601c7681d814f9acefedb",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compare",
+      "step_id": "CELL:cell-compare:stability",
+      "step_text_hash": "138644ce7e1492baca426cee51264a884bafad81db5a1b007b48aaaa8d20e58b",
+      "conditions": [
+        "有限胞腔；n≥0。对 n=0 取负度链群为零。"
+      ],
+      "evidence_refs": [
+        "cell:cell"
+      ],
+      "review_id": "V193-CELL-CELL-NATURAL→CELL-COMPARE:stability",
+      "verification_level": "written_use_checked",
+      "actual_use": "更高维的逐步包含在 n 度均同构，由稳定范围得到 H_n(X^{n+1})≅H_n(X)。该同构由上述映射和商诱导，相关 j、δ 与胞腔映射交换，故自然。"
+    },
+    {
+      "relation_id": "mg:b4b7d28b-d33c-53d8-ba1f-4361f51267ed",
+      "source_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3",
+      "target_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b1e982c13501f44ef74abd6a5383cb8ce447e00e954b42601703d7eda3115",
+      "source_version_id": "mg:0e0e650b-6563-5cfe-872d-915457dd10a3@d7f99a4efbca005e717ade58b8de43d82d62357df494217978f48b6ab1ea16ad",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compact",
+      "step_id": "CELL:cell-compact:discrete",
+      "step_text_hash": "a775d5e4b28e69b51bd3e046e7819a81f44e92d3376832d6447a6a37eff47c59",
+      "conditions": [
+        "必须使用闭包有限、弱拓扑与 Hausdorff；任意空间的任意胞腔式划分不适用。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-CW→CELL-COMPACT:discrete",
+      "verification_level": "written_use_checked",
+      "actual_use": "若紧 K 遇到无限胞腔，从互异开胞腔取可数个点形成 S⊂K。闭包有限使每个闭胞腔只含其中有限点。对 S 的任意子集，特征球原像是有限个闭点的原像之并，闭；弱拓扑给它在 X 中闭。S 因此在 K 中闭且离散，和紧致矛盾。"
+    },
+    {
+      "relation_id": "mg:1255a860-a5b8-5b71-9ee4-f9d5da7c77a1",
+      "source_id": "mg:3c599e9c-2b59-5278-94f4-fb741dbff066",
+      "target_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b1e982c13501f44ef74abd6a5383cb8ce447e00e954b42601703d7eda3115",
+      "source_version_id": "mg:3c599e9c-2b59-5278-94f4-fb741dbff066@96e21d9cf9c8329c3b674308df83ed300d443a9e2e8bb020d022c53f616d77aa",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compact",
+      "step_id": "CELL:cell-compact:subcomplex",
+      "step_text_hash": "e5f41d91a32dc68dd696eec425d1fd58359585679542f49ed449a8f4c99b313f",
+      "conditions": [
+        "必须使用闭包有限、弱拓扑与 Hausdorff；任意空间的任意胞腔式划分不适用。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-PAIR→CELL-COMPACT:subcomplex",
+      "verification_level": "written_use_checked",
+      "actual_use": "从 K 遇到的有限胞腔补入各自闭包遇到的胞腔，递归补入。不同胞腔出现在闭包中时维数严格下降，每层只增加有限胞腔，故停止。有限条单形像的并紧，应用前述结论。"
+    },
+    {
+      "relation_id": "mg:235ebf59-2a8a-5cf2-906b-994bcfec3237",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a",
+      "strict_eligible": true,
+      "target_statement_hash": "8e9b1e982c13501f44ef74abd6a5383cb8ce447e00e954b42601703d7eda3115",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-compact",
+      "step_id": "CELL:cell-compact:subcomplex",
+      "step_text_hash": "e5f41d91a32dc68dd696eec425d1fd58359585679542f49ed449a8f4c99b313f",
+      "conditions": [
+        "必须使用闭包有限、弱拓扑与 Hausdorff；任意空间的任意胞腔式划分不适用。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-SH-FREE-CHAIN→CELL-COMPACT:subcomplex",
+      "verification_level": "written_use_checked",
+      "actual_use": "从 K 遇到的有限胞腔补入各自闭包遇到的胞腔，递归补入。不同胞腔出现在闭包中时维数严格下降，每层只增加有限胞腔，故停止。有限条单形像的并紧，应用前述结论。"
+    },
+    {
+      "relation_id": "mg:34a92df9-98de-52b3-a2f8-654d7905c407",
+      "source_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a",
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "strict_eligible": true,
+      "target_statement_hash": "9b0e43feb52cada4160a2759fe5dd2b302cb68922c0ac2655c18bf0353b77a55",
+      "source_version_id": "mg:178656ba-1387-54ce-87fe-8d9e010d645a@8e9b1e982c13501f44ef74abd6a5383cb8ce447e00e954b42601703d7eda3115",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-infinite",
+      "step_id": "CELL:cell-infinite:relative",
+      "step_text_hash": "83a5ca42a9af4ef656403d924df82db861c194c3fdf9406605111c0f650e9851",
+      "conditions": [
+        "适用已明确闭包有限与弱拓扑的 CW 空间；本节点不把无限链写成无限矩阵的无约束乘积。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-COMPACT→CELL-INFINITE:relative",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架对的任一相对周期及其边界支持有限；若类变成相对边界，填充链与落在子空间的修正链也支持有限。故相对同调由有限子复形骨架对的有向并计算。包含下定向胞腔基兼容，给直和，不允许无限支撑。"
+    },
+    {
+      "relation_id": "mg:cfd4f9ea-e2de-5355-b064-82b2d9ff9ac7",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "strict_eligible": true,
+      "target_statement_hash": "9b0e43feb52cada4160a2759fe5dd2b302cb68922c0ac2655c18bf0353b77a55",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-infinite",
+      "step_id": "CELL:cell-infinite:relative",
+      "step_text_hash": "83a5ca42a9af4ef656403d924df82db861c194c3fdf9406605111c0f650e9851",
+      "conditions": [
+        "适用已明确闭包有限与弱拓扑的 CW 空间；本节点不把无限链写成无限矩阵的无约束乘积。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-SH-RELATIVE→CELL-INFINITE:relative",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架对的任一相对周期及其边界支持有限；若类变成相对边界，填充链与落在子空间的修正链也支持有限。故相对同调由有限子复形骨架对的有向并计算。包含下定向胞腔基兼容，给直和，不允许无限支撑。"
+    },
+    {
+      "relation_id": "mg:090ceb8c-ecf8-5fc9-a192-e9fb4109af3b",
+      "source_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33",
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "strict_eligible": true,
+      "target_statement_hash": "9b0e43feb52cada4160a2759fe5dd2b302cb68922c0ac2655c18bf0353b77a55",
+      "source_version_id": "mg:0ac6f620-13a6-5359-b647-0a8911859d33@cbee499e855e4bfea4a673139f64a844c5af063292444f415df36ff0b497bce1",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-infinite",
+      "step_id": "CELL:cell-infinite:relative",
+      "step_text_hash": "83a5ca42a9af4ef656403d924df82db861c194c3fdf9406605111c0f650e9851",
+      "conditions": [
+        "适用已明确闭包有限与弱拓扑的 CW 空间；本节点不把无限链写成无限矩阵的无约束乘积。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-SKELETON→CELL-INFINITE:relative",
+      "verification_level": "written_use_checked",
+      "actual_use": "骨架对的任一相对周期及其边界支持有限；若类变成相对边界，填充链与落在子空间的修正链也支持有限。故相对同调由有限子复形骨架对的有向并计算。包含下定向胞腔基兼容，给直和，不允许无限支撑。"
+    },
+    {
+      "relation_id": "mg:8fc13b8a-2d8d-54c3-a629-c77e2b036480",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "strict_eligible": true,
+      "target_statement_hash": "9b0e43feb52cada4160a2759fe5dd2b302cb68922c0ac2655c18bf0353b77a55",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-infinite",
+      "step_id": "CELL:cell-infinite:absolute",
+      "step_text_hash": "19918b7603d0d0b139bd86346d9db4937c37749b780172267a1d28c382e497fc",
+      "conditions": [
+        "适用已明确闭包有限与弱拓扑的 CW 空间；本节点不把无限链写成无限矩阵的无约束乘积。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-COMPARE→CELL-INFINITE:absolute",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔周期、胞腔边界见证同样有限。奇异周期与填充链由紧支撑引理缩到有限子复形；用有限比较与包含的自然性得到良定义映射。任意奇异类在某有限阶段给原像；若像为零，在包含填充链的较大有限阶段已为零，故单射。"
+    },
+    {
+      "relation_id": "mg:02b5fc91-faba-5c6a-aabf-f390d4c626bd",
+      "source_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "target_id": "mg:67dd94fe-9051-5e0c-8fd4-28b21b7c0193",
+      "strict_eligible": true,
+      "target_statement_hash": "9b0e43feb52cada4160a2759fe5dd2b302cb68922c0ac2655c18bf0353b77a55",
+      "source_version_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7@5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-infinite",
+      "step_id": "CELL:cell-infinite:absolute",
+      "step_text_hash": "19918b7603d0d0b139bd86346d9db4937c37749b780172267a1d28c382e497fc",
+      "conditions": [
+        "适用已明确闭包有限与弱拓扑的 CW 空间；本节点不把无限链写成无限矩阵的无约束乘积。"
+      ],
+      "evidence_refs": [
+        "cell:compact"
+      ],
+      "review_id": "V193-CELL-CELL-DIFFERENTIAL→CELL-INFINITE:absolute",
+      "verification_level": "written_use_checked",
+      "actual_use": "胞腔周期、胞腔边界见证同样有限。奇异周期与填充链由紧支撑引理缩到有限子复形；用有限比较与包含的自然性得到良定义映射。任意奇异类在某有限阶段给原像；若像为零，在包含填充链的较大有限阶段已为零，故单射。"
+    },
+    {
+      "relation_id": "mg:ecf5b904-f40f-5a4b-a5bd-99daeb184bb8",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "strict_eligible": true,
+      "target_statement_hash": "a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-smith",
+      "step_id": "CELL:cell-smith:kernel",
+      "step_text_hash": "ecdf82cbb55f21eea2c79537d1c746a54fb97333738d1d557cfdbe8ff1bbfd5b",
+      "conditions": [
+        "固定定向胞腔基；一般有限自由整数链复形也可用同一代数算法，未指定 CW 实现。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V193-CELL-PID-SMITH→CELL-SMITH:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "Q 是整数可逆变基。对角上 r 个非零元素在 ℤ 中无零因子，故核为末坐标。复合为零确保每列的边界落在核中。"
+    },
+    {
+      "relation_id": "mg:5a8fa081-fd4c-52b4-9aa6-8267f59ec245",
+      "source_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7",
+      "target_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "strict_eligible": true,
+      "target_statement_hash": "a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "source_version_id": "mg:ab098b64-eefb-5670-a325-7635e9ea59f7@5f19ec6f97ed95b045104f7b31dc5522e0310f4c9454c546ec1d568b981c0d1e",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-smith",
+      "step_id": "CELL:cell-smith:kernel",
+      "step_text_hash": "ecdf82cbb55f21eea2c79537d1c746a54fb97333738d1d557cfdbe8ff1bbfd5b",
+      "conditions": [
+        "固定定向胞腔基；一般有限自由整数链复形也可用同一代数算法，未指定 CW 实现。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V193-CELL-CELL-DIFFERENTIAL→CELL-SMITH:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "Q 是整数可逆变基。对角上 r 个非零元素在 ℤ 中无零因子，故核为末坐标。复合为零确保每列的边界落在核中。"
+    },
+    {
+      "relation_id": "mg:faf7e52c-beb1-587d-b979-9472049363b8",
+      "source_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "target_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "strict_eligible": true,
+      "target_statement_hash": "a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "source_version_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4@a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-smith",
+      "step_id": "CELL:cell-smith:quotient",
+      "step_text_hash": "2c615b15d2d559cd7c12d5a5d319a771203fa7adab40b24e2c01b5df6b14f971",
+      "conditions": [
+        "固定定向胞腔基；一般有限自由整数链复形也可用同一代数算法，未指定 CW 实现。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V193-CELL-PID-INTEGER→CELL-SMITH:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "在同一个核坐标中写上边界。对 K 应用整数 Smith 余核公式；胞腔—奇异比较给拓扑解释。"
+    },
+    {
+      "relation_id": "mg:4e7ee7d8-ab9a-5524-af28-9d947e0991c9",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "strict_eligible": true,
+      "target_statement_hash": "a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-smith",
+      "step_id": "CELL:cell-smith:quotient",
+      "step_text_hash": "2c615b15d2d559cd7c12d5a5d319a771203fa7adab40b24e2c01b5df6b14f971",
+      "conditions": [
+        "固定定向胞腔基；一般有限自由整数链复形也可用同一代数算法，未指定 CW 实现。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V193-CELL-CELL-COMPARE→CELL-SMITH:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "在同一个核坐标中写上边界。对 K 应用整数 Smith 余核公式；胞腔—奇异比较给拓扑解释。"
+    },
+    {
+      "relation_id": "mg:a507f134-c596-58c8-b920-15cbd28e84a0",
+      "source_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579",
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "strict_eligible": true,
+      "target_statement_hash": "aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "source_version_id": "mg:fda5bef2-f14f-5d6f-afb3-daaabd173579@8546723dc388d33374f04a2b2a552b888f4e375616dd868ce66ebfae6c628673",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pathchains",
+      "step_id": "CELL:cell-pathchains:triangle",
+      "step_text_hash": "7dc779d4a7f9c0187a66023993bb0b83e89ad653999117ec889a5113068b3cd3",
+      "conditions": [
+        "所有路径作未归一化的奇异 1 单形；拼接先走左因子。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-PATH-OPS→CELL-PATHCHAINS:triangle",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Δ² 的仿射映射到 I，在顶点 0、1、2 处取 0、1/2、1，再与 α⋆β 复合。边 01、12、02 分别为 α、β、拼接，交错边界给 α+β−拼接。"
+    },
+    {
+      "relation_id": "mg:64b04ad1-4cd7-561c-8b5d-d810f2aef3ac",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "strict_eligible": true,
+      "target_statement_hash": "aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pathchains",
+      "step_id": "CELL:cell-pathchains:triangle",
+      "step_text_hash": "7dc779d4a7f9c0187a66023993bb0b83e89ad653999117ec889a5113068b3cd3",
+      "conditions": [
+        "所有路径作未归一化的奇异 1 单形；拼接先走左因子。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-D2→CELL-PATHCHAINS:triangle",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 Δ² 的仿射映射到 I，在顶点 0、1、2 处取 0、1/2、1，再与 α⋆β 复合。边 01、12、02 分别为 α、β、拼接，交错边界给 α+β−拼接。"
+    },
+    {
+      "relation_id": "mg:94891a84-ff42-5238-ab88-1c4b9d4c794e",
+      "source_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "strict_eligible": true,
+      "target_statement_hash": "aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "source_version_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09@c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pathchains",
+      "step_id": "CELL:cell-pathchains:reverse",
+      "step_text_hash": "36e1c2bda99899452f8d137c732b87083154367d6d1c2dc5c45c3e0426e4be6c",
+      "conditions": [
+        "所有路径作未归一化的奇异 1 单形；拼接先走左因子。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-PRISM→CELL-PATHCHAINS:reverse",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值 1 单形是同点常值 2 单形的边界。把相对端点同伦代入棱柱公式，P∂ 的两项为常值 1 单形，故两路径相差边界。α⋆ᾱ 相对端点同伦于常值，结合拼接得反向为负。"
+    },
+    {
+      "relation_id": "mg:b1df206c-aac5-51ac-91a3-ed114df21c96",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "strict_eligible": true,
+      "target_statement_hash": "aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pathchains",
+      "step_id": "CELL:cell-pathchains:reverse",
+      "step_text_hash": "36e1c2bda99899452f8d137c732b87083154367d6d1c2dc5c45c3e0426e4be6c",
+      "conditions": [
+        "所有路径作未归一化的奇异 1 单形；拼接先走左因子。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-POINT→CELL-PATHCHAINS:reverse",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值 1 单形是同点常值 2 单形的边界。把相对端点同伦代入棱柱公式，P∂ 的两项为常值 1 单形，故两路径相差边界。α⋆ᾱ 相对端点同伦于常值，结合拼接得反向为负。"
+    },
+    {
+      "relation_id": "mg:5449eff1-49e2-581c-906d-870d57d76fdb",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "strict_eligible": true,
+      "target_statement_hash": "aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-pathchains",
+      "step_id": "CELL:cell-pathchains:reverse",
+      "step_text_hash": "36e1c2bda99899452f8d137c732b87083154367d6d1c2dc5c45c3e0426e4be6c",
+      "conditions": [
+        "所有路径作未归一化的奇异 1 单形；拼接先走左因子。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-PATH-LAWS→CELL-PATHCHAINS:reverse",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值 1 单形是同点常值 2 单形的边界。把相对端点同伦代入棱柱公式，P∂ 的两项为常值 1 单形，故两路径相差边界。α⋆ᾱ 相对端点同伦于常值，结合拼接得反向为负。"
+    },
+    {
+      "relation_id": "mg:38b86195-4c49-59ee-9bbd-b6383d07df83",
+      "source_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "target_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "strict_eligible": true,
+      "target_statement_hash": "2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "source_version_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564@aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-word",
+      "step_id": "CELL:cell-word:project",
+      "step_text_hash": "a4749b787d72b41eee77d5383329792c990f8477ce92e559efea4c994ca426d1",
+      "conditions": [
+        "逐段按边方向线性参数化，逆字母反向；其他边在 q_β 下变为常值。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-PATHCHAINS→CELL-WORD:project",
+      "verification_level": "written_use_checked",
+      "actual_use": "把除了 β 的边压到基点，附着闭路按拼接、反向在奇异同调中相加。目标的正向圆是 H₁ 的定向生成元，故得到指数和。"
+    },
+    {
+      "relation_id": "mg:72f5a9a2-fcae-51ed-92ee-da5080b0241c",
+      "source_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "target_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "strict_eligible": true,
+      "target_statement_hash": "2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "source_version_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4@573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-word",
+      "step_id": "CELL:cell-word:project",
+      "step_text_hash": "a4749b787d72b41eee77d5383329792c990f8477ce92e559efea4c994ca426d1",
+      "conditions": [
+        "逐段按边方向线性参数化，逆字母反向；其他边在 q_β 下变为常值。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-CIRCLE→CELL-WORD:project",
+      "verification_level": "written_use_checked",
+      "actual_use": "把除了 β 的边压到基点，附着闭路按拼接、反向在奇异同调中相加。目标的正向圆是 H₁ 的定向生成元，故得到指数和。"
+    },
+    {
+      "relation_id": "mg:d7fc1dcf-c53d-5ed0-bfd4-6c4c7ceccc3f",
+      "source_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "target_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "strict_eligible": true,
+      "target_statement_hash": "2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "source_version_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5@51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-word",
+      "step_id": "CELL:cell-word:project",
+      "step_text_hash": "a4749b787d72b41eee77d5383329792c990f8477ce92e559efea4c994ca426d1",
+      "conditions": [
+        "逐段按边方向线性参数化，逆字母反向；其他边在 q_β 下变为常值。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-FORMULA→CELL-WORD:project",
+      "verification_level": "written_use_checked",
+      "actual_use": "把除了 β 的边压到基点，附着闭路按拼接、反向在奇异同调中相加。目标的正向圆是 H₁ 的定向生成元，故得到指数和。"
+    },
+    {
+      "relation_id": "mg:02332aa8-8ac2-596f-a2be-12210cc1622e",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "strict_eligible": true,
+      "target_statement_hash": "47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-sphere",
+      "step_id": "CELL:cell-sphere:compute",
+      "step_text_hash": "076e33bbaf9396fa450eb8f8e0f9d19f6ba522fb31764b1f1922ed29065b370e",
+      "conditions": [
+        "n=1 时两端是同一顶点，边界差为零。n>1 时没有相邻正维胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-SPHERE:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "压球面得 n 球面，边界要么没有目标胞腔，要么 n=1 用同顶点的端点差。比较给奇异同调，与先前不借胞腔法的球面计算吻合。"
+    },
+    {
+      "relation_id": "mg:ab295f64-b879-543d-88e5-186c9676ec8c",
+      "source_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "target_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "strict_eligible": true,
+      "target_statement_hash": "47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "source_version_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5@51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-sphere",
+      "step_id": "CELL:cell-sphere:compute",
+      "step_text_hash": "076e33bbaf9396fa450eb8f8e0f9d19f6ba522fb31764b1f1922ed29065b370e",
+      "conditions": [
+        "n=1 时两端是同一顶点，边界差为零。n>1 时没有相邻正维胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-FORMULA→CELL-SPHERE:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "压球面得 n 球面，边界要么没有目标胞腔，要么 n=1 用同顶点的端点差。比较给奇异同调，与先前不借胞腔法的球面计算吻合。"
+    },
+    {
+      "relation_id": "mg:d1d47c1f-52c9-5472-8d3f-4f5fc1695b21",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "strict_eligible": true,
+      "target_statement_hash": "47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-sphere",
+      "step_id": "CELL:cell-sphere:compute",
+      "step_text_hash": "076e33bbaf9396fa450eb8f8e0f9d19f6ba522fb31764b1f1922ed29065b370e",
+      "conditions": [
+        "n=1 时两端是同一顶点，边界差为零。n>1 时没有相邻正维胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-COMPARE→CELL-SPHERE:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "压球面得 n 球面，边界要么没有目标胞腔，要么 n=1 用同顶点的端点差。比较给奇异同调，与先前不借胞腔法的球面计算吻合。"
+    },
+    {
+      "relation_id": "mg:11a9514f-9188-5252-b4ac-4e992809ed71",
+      "source_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e",
+      "target_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "strict_eligible": true,
+      "target_statement_hash": "47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "source_version_id": "mg:a04e6f3c-d941-569f-a7df-a94c8e89b92e@985ec34b635431089ee70666a4ec762520f5511d087b494dde5d11b792d09229",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-sphere",
+      "step_id": "CELL:cell-sphere:compute",
+      "step_text_hash": "076e33bbaf9396fa450eb8f8e0f9d19f6ba522fb31764b1f1922ed29065b370e",
+      "conditions": [
+        "n=1 时两端是同一顶点，边界差为零。n>1 时没有相邻正维胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-BALL→CELL-SPHERE:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "压球面得 n 球面，边界要么没有目标胞腔，要么 n=1 用同顶点的端点差。比较给奇异同调，与先前不借胞腔法的球面计算吻合。"
+    },
+    {
+      "relation_id": "mg:36a4b5b0-a2b2-5c45-bdd7-16bb8cfe8e2b",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "strict_eligible": true,
+      "target_statement_hash": "113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-torus",
+      "step_id": "CELL:cell-torus:model",
+      "step_text_hash": "69c52e5a3a8166bd09fc8f431639ea8e6175cb5a1b72698cac545efd8e8eb914",
+      "conditions": [
+        "整系数；闭正方形与闭圆盘同胚，选择其边界正向遍历。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-TORUS:model",
+      "verification_level": "written_use_checked",
+      "actual_use": "方形商等于 I/∂I × I/∂I，边界词依次读取底、右、顶、左。四顶点均相同。"
+    },
+    {
+      "relation_id": "mg:fe07c325-8aa9-5251-be87-c7e4307d9b04",
+      "source_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "target_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "strict_eligible": true,
+      "target_statement_hash": "113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "source_version_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd@2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-torus",
+      "step_id": "CELL:cell-torus:compute",
+      "step_text_hash": "fc39bacf94df5da8f63006add62dbb5894b0e041edc82cb3c6b1dd229bf34360",
+      "conditions": [
+        "整系数；闭正方形与闭圆盘同胚，选择其边界正向遍历。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-WORD→CELL-TORUS:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "用有符号指数和得 D₂=0，端点公式给 D₁=0；在比较下所得胞腔群即相应奇异同调。"
+    },
+    {
+      "relation_id": "mg:54074d28-59dc-5b06-b4e6-422193175505",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "strict_eligible": true,
+      "target_statement_hash": "113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-torus",
+      "step_id": "CELL:cell-torus:compute",
+      "step_text_hash": "fc39bacf94df5da8f63006add62dbb5894b0e041edc82cb3c6b1dd229bf34360",
+      "conditions": [
+        "整系数；闭正方形与闭圆盘同胚，选择其边界正向遍历。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-COMPARE→CELL-TORUS:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "用有符号指数和得 D₂=0，端点公式给 D₁=0；在比较下所得胞腔群即相应奇异同调。"
+    },
+    {
+      "relation_id": "mg:d6076916-4c4a-5cbb-938c-3fa59f8936fd",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:model",
+      "step_text_hash": "14273f9e651b3845ec8c4c9551636d8e737b40b3c11a1b41984f7a2887e6bdf6",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-RP2:model",
+      "verification_level": "written_use_checked",
+      "actual_use": "射影球面取对径商，以闭半球代表每条直线，仅在赤道保留对径识别，故为所述闭盘商。映射 [z]↦z² 是从紧致对径商到圆的连续双射，因而同胚。"
+    },
+    {
+      "relation_id": "mg:03f5d048-15aa-5562-9c29-5103c819a274",
+      "source_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:6743c52c-147f-5842-b11a-c145f0dad5d9@f5e008f8095cdeb26c08c0b266c130616b6e80c3873450cc0d94b5a5a8462256",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:degree",
+      "step_text_hash": "4bdb97e3ccf3551bb2034d7c34f47ce08193e4386a055751c313fba7c67a77f5",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-DEGREE→CELL-RP2:degree",
+      "verification_level": "written_use_checked",
+      "actual_use": "z↦z² 的标准闭路是两次正向圆周。拆为两段，用路径拼接的链恒等式得到两倍生成元，故度数 +2。"
+    },
+    {
+      "relation_id": "mg:68838b5f-dec0-5167-802d-5983ce904f17",
+      "source_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564@aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:degree",
+      "step_text_hash": "4bdb97e3ccf3551bb2034d7c34f47ce08193e4386a055751c313fba7c67a77f5",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-PATHCHAINS→CELL-RP2:degree",
+      "verification_level": "written_use_checked",
+      "actual_use": "z↦z² 的标准闭路是两次正向圆周。拆为两段，用路径拼接的链恒等式得到两倍生成元，故度数 +2。"
+    },
+    {
+      "relation_id": "mg:ba5a663c-168c-527c-83bf-1510be8ccc61",
+      "source_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4@573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:degree",
+      "step_text_hash": "4bdb97e3ccf3551bb2034d7c34f47ce08193e4386a055751c313fba7c67a77f5",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-SH-CIRCLE→CELL-RP2:degree",
+      "verification_level": "written_use_checked",
+      "actual_use": "z↦z² 的标准闭路是两次正向圆周。拆为两段，用路径拼接的链恒等式得到两倍生成元，故度数 +2。"
+    },
+    {
+      "relation_id": "mg:375cd34d-8767-5e43-a028-50edfc8e6366",
+      "source_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5@51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:groups",
+      "step_text_hash": "facf483b908d98e0c9d477e5a97d57435402f30637a8cd34e71d032209777030",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-FORMULA→CELL-RP2:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "度数公式给乘 2，单顶点 D₁=0；其余核给 ℤ/2，核为零，应用胞腔比较。"
+    },
+    {
+      "relation_id": "mg:91bab5d6-9d96-5267-944a-7a6d30f17222",
+      "source_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "target_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "strict_eligible": true,
+      "target_statement_hash": "938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "source_version_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1@a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-rp2",
+      "step_id": "CELL:cell-rp2:groups",
+      "step_text_hash": "facf483b908d98e0c9d477e5a97d57435402f30637a8cd34e71d032209777030",
+      "conditions": [
+        "以复平面单位圆为边界并选择正向方向。坐标翻转仅改变符号。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-SMITH→CELL-RP2:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "度数公式给乘 2，单顶点 D₁=0；其余核给 ℤ/2，核为零，应用胞腔比较。"
+    },
+    {
+      "relation_id": "mg:6a9f0558-f0da-5e37-b648-0eb5b695f55e",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "strict_eligible": true,
+      "target_statement_hash": "cb0bbeb83497f73c3116bc411f8346fd22c1e7aa5c27ee97c110dfaec9c323e0",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-klein",
+      "step_id": "CELL:cell-klein:model",
+      "step_text_hash": "d0e85c3eca75fc7a37344cc40dd832c3338f11502ece824342e10e0c0c299fa7",
+      "conditions": [
+        "同一种边标记中，Klein 瓶 b 出现同号两次，环面 b 出现异号。挠群在整数同调中可见。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-KLEIN:model",
+      "verification_level": "written_use_checked",
+      "actual_use": "先做上下识别得到圆柱，再通过反射识别两个端圆，给反射的映射环面。依次读底、右、顶、左；左边向下经识别对应 b 正向。"
+    },
+    {
+      "relation_id": "mg:b7f0f829-2251-5178-a1a3-20f51fefcbe7",
+      "source_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "target_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "strict_eligible": true,
+      "target_statement_hash": "cb0bbeb83497f73c3116bc411f8346fd22c1e7aa5c27ee97c110dfaec9c323e0",
+      "source_version_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd@2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-klein",
+      "step_id": "CELL:cell-klein:groups",
+      "step_text_hash": "600f1dfc4dc617ad87d0f081f87465a9b5b6dc0474aec758556cc29338fe2aba",
+      "conditions": [
+        "同一种边标记中，Klein 瓶 b 出现同号两次，环面 b 出现异号。挠群在整数同调中可见。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-WORD→CELL-KLEIN:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "指数和给 (0,2)ᵀ。其整数核为零、余核分解为自由生成元 a 与二阶 b。胞腔比较给奇异同调。"
+    },
+    {
+      "relation_id": "mg:c87e9c19-ad96-5926-8393-3e4dfe3ad0b4",
+      "source_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "target_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "strict_eligible": true,
+      "target_statement_hash": "cb0bbeb83497f73c3116bc411f8346fd22c1e7aa5c27ee97c110dfaec9c323e0",
+      "source_version_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1@a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-klein",
+      "step_id": "CELL:cell-klein:groups",
+      "step_text_hash": "600f1dfc4dc617ad87d0f081f87465a9b5b6dc0474aec758556cc29338fe2aba",
+      "conditions": [
+        "同一种边标记中，Klein 瓶 b 出现同号两次，环面 b 出现异号。挠群在整数同调中可见。"
+      ],
+      "evidence_refs": [
+        "cell:examples"
+      ],
+      "review_id": "V193-CELL-CELL-SMITH→CELL-KLEIN:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "指数和给 (0,2)ᵀ。其整数核为零、余核分解为自由生成元 a 与二阶 b。胞腔比较给奇异同调。"
+    },
+    {
+      "relation_id": "mg:f09c8d66-49f4-5282-935c-6764485c4e0e",
+      "source_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db@6be1a59ceda76ee44dc699ff933ebd97140a32ab43c9ca84c36ba22a5670636c",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:identification",
+      "step_text_hash": "849823eb5ce9f52fae24061c868a8cad70b02a6830cdcf10923dd9a0c71ce387",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-TOP-REALIZE→CELL-GRAPH:identification",
+      "verification_level": "written_use_checked",
+      "actual_use": "图的边区间仅以端点附着，正是一次胞腔推出。按各顶点、定向边的对应，端点差公式逐列复现同一个矩阵。"
+    },
+    {
+      "relation_id": "mg:e9611ea5-af8f-5c2f-b316-d7998b3b5603",
+      "source_id": "mg:605bcb49-326e-5e2e-801f-456f72858613",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:605bcb49-326e-5e2e-801f-456f72858613@1d13e92db08a573b8cc1187edc8b018c23aeab9674ef1407e7cee4de9088e0a0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:identification",
+      "step_text_hash": "849823eb5ce9f52fae24061c868a8cad70b02a6830cdcf10923dd9a0c71ce387",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-PUSHOUT→CELL-GRAPH:identification",
+      "verification_level": "written_use_checked",
+      "actual_use": "图的边区间仅以端点附着，正是一次胞腔推出。按各顶点、定向边的对应，端点差公式逐列复现同一个矩阵。"
+    },
+    {
+      "relation_id": "mg:faeb4493-ad26-51b4-a271-89dcc7ae9f9d",
+      "source_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:f1ad1248-314e-56a2-aff7-7c31f6bb38a5@51b619e1192c3a0fc699a9128808d2a725cea4729b6a363240fb3b9787104369",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:identification",
+      "step_text_hash": "849823eb5ce9f52fae24061c868a8cad70b02a6830cdcf10923dd9a0c71ce387",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-FORMULA→CELL-GRAPH:identification",
+      "verification_level": "written_use_checked",
+      "actual_use": "图的边区间仅以端点附着，正是一次胞腔推出。按各顶点、定向边的对应，端点差公式逐列复现同一个矩阵。"
+    },
+    {
+      "relation_id": "mg:6efc7c72-fb9f-5dc4-9203-f1c071f1051e",
+      "source_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f@62374a8d84a5b9ea5db849a5d645b62a627048e947ecfefe54d567855cf2a92a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:identification",
+      "step_text_hash": "849823eb5ce9f52fae24061c868a8cad70b02a6830cdcf10923dd9a0c71ce387",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-GRAPH-CHAIN→CELL-GRAPH:identification",
+      "verification_level": "written_use_checked",
+      "actual_use": "图的边区间仅以端点附着，正是一次胞腔推出。按各顶点、定向边的对应，端点差公式逐列复现同一个矩阵。"
+    },
+    {
+      "relation_id": "mg:b6e4b1f8-83e4-51a4-b4e0-783ea0d53b3d",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:agree",
+      "step_text_hash": "bfbcf60f1fbabb506331813e79e3caaee29ab2a8653a2e0cad3830b209e5b5ce",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-CELL-COMPARE→CELL-GRAPH:agree",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧组合 Smith 计算和奇异比较已经给分量与圈秩；新比较给同样的群与边生成元方向。"
+    },
+    {
+      "relation_id": "mg:0970df4a-5204-558d-925b-b4a7150ecaaa",
+      "source_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac@92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:agree",
+      "step_text_hash": "bfbcf60f1fbabb506331813e79e3caaee29ab2a8653a2e0cad3830b209e5b5ce",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-GRAPH-SMITH→CELL-GRAPH:agree",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧组合 Smith 计算和奇异比较已经给分量与圈秩；新比较给同样的群与边生成元方向。"
+    },
+    {
+      "relation_id": "mg:c6b6bd33-7a12-579a-b9a5-46b4821bed7e",
+      "source_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "target_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "strict_eligible": true,
+      "target_statement_hash": "dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "source_version_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f@2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-graph",
+      "step_id": "CELL:cell-graph:agree",
+      "step_text_hash": "bfbcf60f1fbabb506331813e79e3caaee29ab2a8653a2e0cad3830b209e5b5ce",
+      "conditions": [
+        "允许孤立顶点、平行边和自环；一维无二胞腔。"
+      ],
+      "evidence_refs": [
+        "cell:degree"
+      ],
+      "review_id": "V193-CELL-SH-GRAPH-COMPARE→CELL-GRAPH:agree",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧组合 Smith 计算和奇异比较已经给分量与圈秩；新比较给同样的群与边生成元方向。"
+    },
+    {
+      "relation_id": "mg:a0f24d7f-a102-54be-adac-a68d639b599c",
+      "source_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1@a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:rank",
+      "step_text_hash": "028baf4099f330267e5e0110c780d09b098589284da23c2468aff7d2c3cafcab",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-SMITH→CELL-EULER:rank",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 Smith 算法中，下边界的秩为 rank B_{n−1}，核基长度是 c_n−rank B_{n−1}；上边界在核中再减 rank B_n，得到等式。交错求和使相邻边界项相消。"
+    },
+    {
+      "relation_id": "mg:3ab8df5b-0b64-50cd-a89d-ded8a2a9a7aa",
+      "source_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400@47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:examples",
+      "step_text_hash": "0c77d5cc974796c110d551188caa94a99217a060c6a8ba49970da81e24ef138d",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-SPHERE→CELL-EULER:examples",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。"
+    },
+    {
+      "relation_id": "mg:c3dd800c-5293-50b2-9ffe-b14b053ca218",
+      "source_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc@113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:examples",
+      "step_text_hash": "0c77d5cc974796c110d551188caa94a99217a060c6a8ba49970da81e24ef138d",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-TORUS→CELL-EULER:examples",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。"
+    },
+    {
+      "relation_id": "mg:251e9479-5445-5689-af52-04c71cd87b73",
+      "source_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41@938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:examples",
+      "step_text_hash": "0c77d5cc974796c110d551188caa94a99217a060c6a8ba49970da81e24ef138d",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-RP2→CELL-EULER:examples",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。"
+    },
+    {
+      "relation_id": "mg:a63fce53-818a-5e48-ab7f-ab4e37ab38ea",
+      "source_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:adb96a9f-8759-5994-a578-f37b50472944@cb0bbeb83497f73c3116bc411f8346fd22c1e7aa5c27ee97c110dfaec9c323e0",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:examples",
+      "step_text_hash": "0c77d5cc974796c110d551188caa94a99217a060c6a8ba49970da81e24ef138d",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-KLEIN→CELL-EULER:examples",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。"
+    },
+    {
+      "relation_id": "mg:8dd724e4-11ef-50f7-b1a1-d31ae49660e0",
+      "source_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4",
+      "target_id": "mg:1ea334d7-1571-5809-9201-c637e271fe11",
+      "strict_eligible": true,
+      "target_statement_hash": "3e38d0518584567f36e7e873b56ed75ef21993e142e1ecbbd34f83f8f708266b",
+      "source_version_id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4@dfecfff6f5dee9424709353489d2428b3409f42a98962299aa2bc7b310554ed9",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-euler",
+      "step_id": "CELL:cell-euler:examples",
+      "step_text_hash": "0c77d5cc974796c110d551188caa94a99217a060c6a8ba49970da81e24ef138d",
+      "conditions": [
+        "有限 CW；用有限交错和。两个有限胞腔结构的胞腔计数交错和均由同一奇异同调确定。"
+      ],
+      "evidence_refs": [
+        "cell:euler"
+      ],
+      "review_id": "V193-CELL-CELL-GRAPH→CELL-EULER:examples",
+      "verification_level": "written_use_checked",
+      "actual_use": "球面、环面、射影平面、Klein 瓶按上述整数群的自由秩代入。图按关联矩阵或胞腔数代入，树有 |E|=|V|−1，一点 r 环给 1−r。"
+    },
+    {
+      "relation_id": "mg:04944ea2-7128-5050-b720-bd18b2c052de",
+      "source_id": "mg:52479b0a-aa1a-5b86-9321-2eeae4a41936",
+      "target_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "strict_eligible": true,
+      "target_statement_hash": "6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "source_version_id": "mg:52479b0a-aa1a-5b86-9321-2eeae4a41936@449aee59291a61b0f3a334c1a21555019fce301163f22bc3a1cbc783e23edde6",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-abel",
+      "step_id": "CELL:cell-abel:quotient",
+      "step_text_hash": "1f76768f16f5d36219e25bbc57d4ee0af79061624b659b34bdf4959f68bda09f",
+      "conditions": [
+        "G 任意群。自由群 F_r 的阿贝尔化由字母指数和识别为 ℤ^r。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-K-52479B0AAA→CELL-ABEL:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "共轭将交换子变为共轭后元素的交换子，故正规。商中交换子消失，所有元素交换。到阿贝尔群的同态杀死所有交换子，故按陪集良定义并唯一分解。"
+    },
+    {
+      "relation_id": "mg:78a6dca7-df78-567d-8dce-0844df8e9401",
+      "source_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104",
+      "target_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "strict_eligible": true,
+      "target_statement_hash": "6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "source_version_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104@42fc5f30977e2530e94f463b48b0d09167ce56caf6dd200a2a574afb98fc839f",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-abel",
+      "step_id": "CELL:cell-abel:quotient",
+      "step_text_hash": "1f76768f16f5d36219e25bbc57d4ee0af79061624b659b34bdf4959f68bda09f",
+      "conditions": [
+        "G 任意群。自由群 F_r 的阿贝尔化由字母指数和识别为 ℤ^r。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-K-7B9052CDEC→CELL-ABEL:quotient",
+      "verification_level": "written_use_checked",
+      "actual_use": "共轭将交换子变为共轭后元素的交换子，故正规。商中交换子消失，所有元素交换。到阿贝尔群的同态杀死所有交换子，故按陪集良定义并唯一分解。"
+    },
+    {
+      "relation_id": "mg:6d1b89da-eb7e-5b36-89c6-c97946fce1a8",
+      "source_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6",
+      "target_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "strict_eligible": true,
+      "target_statement_hash": "6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "source_version_id": "mg:3f40b5ea-3063-587c-96ad-717cdaa03bb6@094e74683a4ff3b91180e130589ad17b1df102f7aaab6c319ba9bac6367999f9",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-abel",
+      "step_id": "CELL:cell-abel:free",
+      "step_text_hash": "3f24b220b5787918076dccee2948167b442b481e839dea3948dccee6924393e4",
+      "conditions": [
+        "G 任意群。自由群 F_r 的阿贝尔化由字母指数和识别为 ℤ^r。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-FREE→CELL-ABEL:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "由自由群通用性质给指数和映射到 ℤ^r，它在阿贝尔化上分解。反向把整数标准基送到对应字母的商类并线性延拓；两复合在生成元上恒等。"
+    },
+    {
+      "relation_id": "mg:a6120e4f-2c9e-5ee9-8a61-68b741820030",
+      "source_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9@65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-HUREWICZ→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:2787ca1e-2f53-59fc-ab85-2a03a5f4fb94",
+      "source_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94@6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-CELL-ABEL→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:a7e21e2b-f0c0-5ea2-b087-51421d84877a",
+      "source_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be@1567e49643e0f96b7bfba8db2463ed6272d92b85bcdde0ac59ee1171e88bdbc3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-CIRCLE→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:2ece768b-d956-598c-936a-e6d2551fc1c3",
+      "source_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e@53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-BOUQUET→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:bd8606fc-2822-562b-9bb2-e94850f26353",
+      "source_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54@3f736a5d5037079da7d673f3a1f5cb004ef91bf5d2c3ca5430358073cb1c4eaf",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-TORUS→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:1c4bd86b-295f-5b62-86fb-ddb71521e8ca",
+      "source_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+      "target_id": "mg:8133c538-a760-55dd-ad0e-81fb1073f8af",
+      "strict_eligible": true,
+      "target_statement_hash": "5a3fe4e36690ee23a1600b31c2630a68549d7d74cf9c6bc96645959eec3831d3",
+      "source_version_id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890@7b602f8a9ecf6e139e10b04615a91af17027dc28b11430f57c2e73791b2f6eb3",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:cell-hurewicz-check",
+      "step_id": "CELL:cell-hurewicz-check:apply",
+      "step_text_hash": "48c8ddb76049012e5e8b6c68f8cf379bf18f8f1133bbe77219f23a5bd72cb0eb",
+      "conditions": [
+        "这些是同一个定理在指定道路连通空间上的应用，同时与独立胞腔计算一致。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-GRAPH-PI1→CELL-HUREWICZ-CHECK:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "分别取圆周、楔和、环面和图的旧基本群，通过阿贝尔化得到所述群。两字母的交换子在 F₂ 中非平凡，在 H₁ 中消失。"
+    },
+    {
+      "relation_id": "mg:44c4a191-f66f-54d5-b23b-b1d403adee09",
+      "source_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:8cf05bf2-185f-5fbc-99aa-5f2da8aec10e@781fe6c498bb0b17dbfb60f2566b4ef61f1fb0ad5d6621e3369a15300c4d2a86",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:loops",
+      "step_text_hash": "5693bf301e45b9e44f05c5f9a9d37d2b80f58c6889d5aaa090a0b1c7b35ea7be",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-PI1→SH-HUREWICZ:loops",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭路 γ 作为奇异 1 单形，其边界是终点减起点，故为周期。相对端点同伦、拼接和反向的链关系分别给代表独立、加法与取负，故 h:π₁→H₁ 是同态。目标阿贝尔，唯一经 h̄:π₁_ab→H₁ 分解。"
+    },
+    {
+      "relation_id": "mg:32ec0448-f4c6-5b46-a203-c82b3de10d27",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:loops",
+      "step_text_hash": "5693bf301e45b9e44f05c5f9a9d37d2b80f58c6889d5aaa090a0b1c7b35ea7be",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-D2→SH-HUREWICZ:loops",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭路 γ 作为奇异 1 单形，其边界是终点减起点，故为周期。相对端点同伦、拼接和反向的链关系分别给代表独立、加法与取负，故 h:π₁→H₁ 是同态。目标阿贝尔，唯一经 h̄:π₁_ab→H₁ 分解。"
+    },
+    {
+      "relation_id": "mg:3465d228-c6af-515a-bfd7-341da49b807f",
+      "source_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:1df83293-1f10-540e-a66c-f5af74c71564@aef8d501eaaabdf078629da6cbe88fa513cd1fd054e020018b4a74d43b72e790",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:loops",
+      "step_text_hash": "5693bf301e45b9e44f05c5f9a9d37d2b80f58c6889d5aaa090a0b1c7b35ea7be",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-CELL-PATHCHAINS→SH-HUREWICZ:loops",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭路 γ 作为奇异 1 单形，其边界是终点减起点，故为周期。相对端点同伦、拼接和反向的链关系分别给代表独立、加法与取负，故 h:π₁→H₁ 是同态。目标阿贝尔，唯一经 h̄:π₁_ab→H₁ 分解。"
+    },
+    {
+      "relation_id": "mg:3c02210e-9217-5792-922f-76ee23c85688",
+      "source_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94@6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:loops",
+      "step_text_hash": "5693bf301e45b9e44f05c5f9a9d37d2b80f58c6889d5aaa090a0b1c7b35ea7be",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-CELL-ABEL→SH-HUREWICZ:loops",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭路 γ 作为奇异 1 单形，其边界是终点减起点，故为周期。相对端点同伦、拼接和反向的链关系分别给代表独立、加法与取负，故 h:π₁→H₁ 是同态。目标阿贝尔，唯一经 h̄:π₁_ab→H₁ 分解。"
+    },
+    {
+      "relation_id": "mg:5b1858d6-82e8-5c30-bf1e-6332b15e0192",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:transport",
+      "step_text_hash": "fc187df31c37bac6874b4d61aa72edef90378b7a5fe6939b285f26e178272e67",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-FREE-CHAIN→SH-HUREWICZ:transport",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每点 x 选从 x₀ 到 x 的路径 p_x，取 p_{x₀} 常值。对从 a 到 b 的奇异边 σ，令 F(σ) 为闭路 p_a⋆σ⋆p̄_b 在 π₁_ab 的类；奇异链有限支撑，按整数系数唯一延拓。"
+    },
+    {
+      "relation_id": "mg:b949aeaa-7bf1-5e13-ab41-b12a81767597",
+      "source_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:b8f39f96-382a-5435-aedf-e767b626e75b@cc7875aecb992fae194ddb76ba888894f6bd60dd754e76d538e5f53bd7720b34",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:triangles",
+      "step_text_hash": "d541b221197f8229849b8961d0f11ab2a3aee8239ff417bac6bf7e8b6563629b",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-TOP-PATH-LAWS→SH-HUREWICZ:triangles",
+      "verification_level": "written_use_checked",
+      "actual_use": "对奇异 2 单形 τ，边 01⋆12 与 02 在 Δ² 中端点固定同伦：沿两条参数化路径逐点凸组合，再复合 τ。拼接运输闭路时 p̄_1⋆p_1 相消，故 F(01)+F(12)=F(02)。因此 F 杀死交错边界，下传 k:H₁→π₁_ab。"
+    },
+    {
+      "relation_id": "mg:2a3f588e-ff96-5055-b72d-d6a8ac2c6e69",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "strict_eligible": true,
+      "target_statement_hash": "65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "CELL:sh-hurewicz-v2",
+      "step_id": "CELL:sh-hurewicz-v2:triangles",
+      "step_text_hash": "d541b221197f8229849b8961d0f11ab2a3aee8239ff417bac6bf7e8b6563629b",
+      "conditions": [
+        "整数奇异同调；X 道路连通并指定 x₀。无 CW 或局部连通要求。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V193-CELL-SH-WELL→SH-HUREWICZ:triangles",
+      "verification_level": "written_use_checked",
+      "actual_use": "对奇异 2 单形 τ，边 01⋆12 与 02 在 Δ² 中端点固定同伦：沿两条参数化路径逐点凸组合，再复合 τ。拼接运输闭路时 p̄_1⋆p_1 相消，故 F(01)+F(12)=F(02)。因此 F 杀死交错边界，下传 k:H₁→π₁_ab。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

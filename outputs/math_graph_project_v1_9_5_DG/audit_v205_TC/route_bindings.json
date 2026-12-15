@@ -1,0 +1,1935 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "f8546953acb8658d280172632674c5c566bbf1876b43a8badeae433c29d6a67e",
+  "routes": {
+    "TC205:revision:CUP-COEFFICIENTS": {
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "content_hash": "2d2931b4fafcf10173184cfdad799ff56b9c3ed0620168f1590837a9705442bf",
+      "steps": {
+        "TC205:revision:CUP-COEFFICIENTS:integers": {
+          "text": "[integers] 旧 RP² 系数对照中的整数项现在由胞腔边界与 UCT 验证：H₂=0，H₁=Z/2，H²(Z) 全由 Ext¹(Z/2,Z) 给出；H²(R)=0。模 2 生成元平方沿旧杯积计算保留，UCT 只给加法群。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:revision:DC-SMOOTH-COMPARE": {
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "content_hash": "4dd6292d150ace70026e73276b16b81a7e158cd116f0e95be3af0c2672bcbfba",
+      "steps": {
+        "TC205:revision:DC-SMOOTH-COMPARE:local": {
+          "text": "[local] 取一个光滑良好覆盖。非空交集同胚于欧氏空间且可用光滑收缩。对光滑链以该收缩代入棱柱公式，棱柱各仿射单形及复合均邻域光滑，故给链同伦到点；普通连续链用同伦不变性，亦由同一棱柱公式。两边点空间的链一致，因此局部包含是同调同构。空交集均为零。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 65
+        },
+        "TC205:revision:DC-SMOOTH-COMPARE:global": {
+          "text": "[global] 对两类链分别用开覆盖 Čech 双链增广。固定 p 的竖直比较是所有交集的局部同构取直和，直和的同调按分量计算，故逐列准同构。总化后仍准同构，两侧增广及小链包含亦准同构。交换图给全局包含 i 的整数同调同构。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 193
+        },
+        "TC205:revision:DC-SMOOTH-COMPARE:relative": {
+          "text": "[relative] 令 Q=C_sing/C_sm。因为光滑单形是一部分自由基，Q 每度自由；同调长正合给 Q 无同调。其周期群自由，故对每度 d:Q_{n+1}→Z_n(Q) 选截面 s_n。按 Q_n=Z_n⊕s_{n−1}Z_{n−1}，置 h(z+s_{n−1}w)=s_n z，则 dh+hd=id。选逐度商投影 π 的截面 ℓ（按非光滑单形的基）。令 H=ℓhπ，故 πH=hπ、H i=0。id−dH−Hd 的商投影为零，于是得到到光滑子链的链映射 r，满足 ri=id、ir 与 id 链同伦且同伦在光滑子链上为零。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 308
+        },
+        "TC205:revision:DC-SMOOTH-COMPARE:scope": {
+          "text": "[scope] 若有限连续链 c 的边界已经光滑，则 ∂r(c)=∂c 且 c−ir(c)=∂Hc，因为 H∂c=0。若多个单形共享一个面，r 在该面的链值按同一个生成元取得，保证链边界相容。r(σ) 可是多个光滑单形的整系数和，不主张它是逐点固定指定边界的单个光滑近似。i 随光滑映射自然；普通链允许连续后复合，连续 f 不自动保持光滑单形。r 的选择不主张自然。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 577
+        }
+      }
+    },
+    "TC205:revision:DC-GENERAL": {
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "content_hash": "802888cc6cf830bc129212de0b557dbec13df22a1bbbcfcf9c5accb07f57e1c4",
+      "steps": {
+        "TC205:revision:DC-GENERAL:forms": {
+          "text": "[forms] 对 M 取光滑良好覆盖。其光滑从属分片单位给出形式 Čech 总复形的增广准同构。沿用无限行的局部有限收缩，不对覆盖个数做归纳。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 63
+        },
+        "TC205:revision:DC-GENERAL:smooth-cochains": {
+          "text": "[smooth-cochains] 对每个交集取光滑奇异实上链，其 Čech 行是小链水平增广的 Hom 对偶，具有按单形的收缩。故光滑小上链映到总复形为准同构。全光滑上链限制到小上链也是准同构：小链包含给整同调同构，UCT 的自然短正合列比较给对偶上同调同构（同样可在实链上用向量空间对偶）。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 137
+        },
+        "TC205:revision:DC-GENERAL:comparison": {
+          "text": "[comparison] 逐交集的单形积分与限制交换，且由 Stokes 与竖直微分交换，因此给总上链映射。非空有限交集光滑可缩，局部积分比较是同构；产品列逐分量取闭元与原像，其上同调是各交集上同调的积。逐列比较给总化准同构。两个增广与同一个积分映射交换，故全局 I* 是到光滑奇异上同调的同构。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 286
+        },
+        "TC205:revision:DC-GENERAL:naturality": {
+          "text": "[naturality] 再取普通／光滑限制 i* 的逆，得 D=(i*)⁻¹I*。光滑映射的拉回与单形积分、限制交换，因此得到与良好覆盖选择无关的自然同构。普通奇异上同调仍对连续映射反变；从该同构可运输连续映射的作用，但不把连续映射直接当作形式的光滑拉回。既有有限覆盖路线继续有效。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 436
+        }
+      }
+    },
+    "TC205:TC-COCHAINS": {
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "content_hash": "dfe9d8a879a207160dafa078bb19ae12e95538d385d1eb0a005791e53eb83978",
+      "steps": {
+        "TC205:TC-COCHAINS:dual": {
+          "text": "[dual] 自由链群给上链的任意基值描述。因 ∂_n∂_{n+1}=0，连续两次预复合边界为零。连续 f 以 f_# 给预复合 f^*，由链映射恒等式与 δ 交换，故上同调反变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-SUBFREE": {
+      "target_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0",
+      "content_hash": "7d4d350a3cab8c55c1490f42b5ef7cdea3df9c8efbfc74158ca4477599cc1c7e",
+      "steps": {
+        "TC205:TC-SUBFREE:flag": {
+          "text": "[flag] 在 ZFC 中良序化 F 的一组基为 (e_α)_{α<κ}，取 F_α=⊕_{β<α}Ze_β 及 B_α=B∩F_α。第 α 坐标把 B_{α+1}/B_α 嵌入 Z。若像为 dZ≠0，选一个坐标为 d>0 的 b_α，任一 B_{α+1} 元减去合适倍数的 b_α 就落到 B_α，且交为零；像为零则无新生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-EXT": {
+      "target_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab",
+      "content_hash": "cc6043d31582593c266589a23b0aa77d2b8b6e0fe51356adebce30060d5c0597",
+      "steps": {
+        "TC205:TC-EXT:free": {
+          "text": "[free] 以 B 的底集为自由基，按基元映到其标记给满射。核由子群自由定理自由。自由群具有投射提升性，因为可以逐基选择像的原像再延拓为同态。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-HOM-LES": {
+      "target_id": "mg:dd66993b-b9bc-52e1-86de-294f858d64a8",
+      "content_hash": "6c559751096146e438834a057547c239c8b2cc481caf669dfdd39351d4dd727e",
+      "steps": {
+        "TC205:TC-HOM-LES:resolutions": {
+          "text": "[resolutions] 取两端自由分解。将 F″→B″ 沿 B→B″ 提升；F=F′⊕F″ 以两张映射的和映入 B，满射（先匹配商再减回子群）。其核 R 投影到 R″，满射因为 R″ 的提升落在 B′ 可由 F′ 抵消。投影的核为 R′。因此得到逐度短正合的分解列，在 F 度明显分裂，在 R 度因 R″ 自由而分裂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-HOM-LES:connecting": {
+          "text": "[connecting] 对分解列施 Hom(−,A)，逐度正合且方向反转。两项上链复形的 H⁰ 为 Hom(B,A)，因为在 R 上为零的映射下降到商；H¹ 为 Ext¹。连接同态取度零闭元，提升到中间 Hom，取上边界，再由左侧注入提回；换提升只差上边界，正合性由重标度的链复形长正合定理。高次为零。第二变量短正合时，固定自由分解，Hom(F,−)、Hom(R,−) 逐度正合（逐基提升），同样得到协变序列。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 163
+        }
+      }
+    },
+    "TC205:TC-EXT-CYCLIC": {
+      "target_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916",
+      "content_hash": "efe5e35a7045bb184ec516f8b782210f60140b00220fcacb00f571e47d6ad1b9",
+      "steps": {
+        "TC205:TC-EXT-CYCLIC:presentations": {
+          "text": "[presentations] 自由 B 取恒等满射，核为零。对 Z/m 取 0→Z→Z→Z/m→0，第一箭头乘 m；Hom(Z,A) 按 1 的像与 A 对应，预复合乘 m 就是 A 上乘 m，余核为 A/mA。对有限直和将分解直和再取 Hom，所得有限积等于直和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-UCT": {
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "content_hash": "7884314441aaef3fca20692b1226bbf4f2a7de0cf126b724efd5fd1ae319e575",
+      "steps": {
+        "TC205:TC-UCT:splittings": {
+          "text": "[splittings] 记 Z_j=ker∂_j，B_j=im∂_{j+1}。它们作为自由 C_j 的子群均自由。短正合 0→Z_j→C_j→B_{j−1}→0 由提升 B 的基可分裂。另有自由分解 0→B_{n−1}→Z_{n−1}→H_{n−1}→0。奇异链是按全部单形的自由群，故无需有限 CW 假设。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-UCT:evaluate": {
+          "text": "[evaluate] 闭上链 φ 在 B_n 上为零，限制到 Z_n 因而下降为 H_n→A。任何上边界 ψ∂_n 在 Z_n 上为零。给定 f:H_n→A，把它与 Z_n→H_n 及选定投影 C_n→Z_n 复合得到闭上链，故评价满射。固定此投影，构造是群同态，给评价的分裂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 157
+        },
+        "TC205:TC-UCT:natural": {
+          "text": "[natural] 链映射 u:C→D 诱导 Z、B、H 的同态，并给出自由分解的交换图。对闭上链预复合 u，限制评价与 H_n(u) 一致；h∂_D u=h u|_B∂_C，恰与 Ext 预复合一致。连续映射通过奇异链映射得到自然性。系数同态以后复合也与各箭头交换。以上自然箭头未选投影。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 485
+        }
+      }
+    },
+    "TC205:TC-TORSION": {
+      "target_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "content_hash": "3e3ab074cd4e634fbd985f78bd1a2d579dee43afc0bfa23d760a4e5284afcfb9",
+      "steps": {
+        "TC205:TC-TORSION:invariants": {
+          "text": "[invariants] 按 PID 结构把同调群写为自由项与有限循环项。任何 Z/m→Z 或 →R 的同态为零，因为目标无挠。对 Z/m 用 Ext=A/mA，取 Z 给 Z/m，取 R 给零；自由项的 Ext 为零。UCT 左项有限、右项自由，左项恰为全部挠。挠类在 Z→R 的系数变换下消失，实维数只计 Betti 数。循环分解用于计算群类型，不指定从挠群到 Ext 的规范同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-CELL-CALC": {
+      "target_id": "mg:cb351ba0-d5ed-5719-a2dd-002eaa481762",
+      "content_hash": "122d45d22c9818873769ff97fe97b16d56991906ed82b8d8a9a036178612457f",
+      "steps": {
+        "TC205:TC-CELL-CALC:integral": {
+          "text": "[integral] 先对 D_n 取 Smith 形并在相应整数核基中表达 D_{n+1}，再对后者求 Smith 形。由胞腔—奇异同调同构得到同一整同调，然后用挠推论确定上同调类型。若直接转置，乘积次序反转给 δ²=0；胞腔自由链也满足 UCT，计算得相同群类型。矩阵转置并不把两种链复形逐度等同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-SPACES": {
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "content_hash": "b7b894708435fe288158ddbcf7e143bd257c04ef8d7e14e2a2666bd4d9c20b06",
+      "steps": {
+        "TC205:TC-SPACES:free": {
+          "text": "[free] 圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-SPACES:rp2": {
+          "text": "[rp2] RP² 的 D₂=[2] 由边界对径识别得到，D₁=0。H₂=0，H₁=Z/2，因此 H² 的 Hom(H₂,Z)=0，整个 Z/2 来自 Ext¹(H₁,Z)。H¹ 的 Hom(Z/2,Z) 与 Ext¹(Z,Z) 均为零。对 F₂ 系数，H¹=Hom(Z/2,F₂)=F₂，H²=Ext¹(Z/2,F₂)=F₂；其非零平方须另用杯积计算。对 R 系数二阶 Ext 为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        },
+        "TC205:TC-SPACES:klein": {
+          "text": "[klein] 从方形左下角沿底、右、顶、左逆时针走。底边定向右为 a，右边定向上为 b；上下识别保持水平参数，顶边向左读 a⁻¹；左右识别反向，左边向下读 b，故附着词 aba⁻¹b，D₂=(0,2)ᵀ。反转选定胞腔方向只改变相应行或列的符号。D₁=0，故 H₁=Z⊕Z/2，H₂=0；H¹=Z，H²=Z/2，实化后二阶为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 353
+        }
+      }
+    },
+    "TC205:TC-RELATIVE": {
+      "target_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "content_hash": "b4083b7881fd0f98beb0a777ec182179c59158bc7a47d1f6b885af7e24b52755",
+      "steps": {
+        "TC205:TC-RELATIVE:free-quotient": {
+          "text": "[free-quotient] A 内单形的像给 X 的一部分基，故相对链按其余单形自由生成。相对 Hom 等于在子链上为零的普通上链；限制 C^*(X;G)→C^*(A;G) 逐度满射，因为可对其余基元赋零。该选取只用于逐度满射，不主张与 δ 交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-RELATIVE:les": {
+          "text": "[les] 逐度短正合得到长正合：给 A 上闭上链，任取上链提升到 X，取 δ 后限制为零，于是成为相对上链。连接类与提升选择无关，正合性由上链重新标号成链的长正合定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 128
+        },
+        "TC205:TC-RELATIVE:uct": {
+          "text": "[uct] 相对整数链自由，直接应用 UCT。保持子空间的映射给相对链映射，故评价及 Ext 注入自然。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 215
+        }
+      }
+    },
+    "TC205:TC-NO-NAT-SPLIT": {
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "content_hash": "c9b718a4d375a0fce5196d5f76f90f04b13ed915da461619fcc341c00d1e2779",
+      "steps": {
+        "TC205:TC-NO-NAT-SPLIT:quotient": {
+          "text": "[quotient] RP¹ 是 RP² 的有限 CW 骨架，闭且是某开邻域的强形变收缩，属良好对。压掉骨架只剩二胞腔的盘边界被压掉，商为 S²。商比较给 (RP²,RP¹)→(S²,*) 的相对同调同构，相对 UCT 的自然短正合与短五引理给相对上同调同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-NO-NAT-SPLIT:obstruction": {
+          "text": "[obstruction] 相对 LES 中 H²(RP²,RP¹)→H²(RP²) 满射，因为 H²(RP¹)=0（RP¹ 为圆）。H²(S²,*)→H²(S²) 是同构。由自然交换图 q^* 满射到 Z/2。若自然分裂，S² 的 Ext 左项为零，分裂就是评价同构的逆；RP² 的 Hom 项为零，自然性会迫使 q^* 为零，矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        }
+      }
+    },
+    "TC205:TC-TOTAL": {
+      "target_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "content_hash": "4c283485a9f7b17b45255fd45f6abb5fc9e29990b3ba711ad147b877f6306bc2",
+      "steps": {
+        "TC205:TC-TOTAL:rows": {
+          "text": "[rows] 增广行正合时，对一个总链周期，先处理最大 q 分量：其水平边界为零（无更高 q 竖直贡献），由该行正合取水平原像，减去其总边界，只会新增较低 q 分量，逐步消除。总上链同理从最小 q 开始，因为竖直上边界只提高 q。每个总度的 p≥−1、q≥0，故对角线有限，消除有限终止。锥无同调等价于增广准同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 177
+        }
+      }
+    },
+    "TC205:TC-CECH-CHAINS": {
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "content_hash": "188183fc1dc49cea75da4e58d28e40e35289bef5c4cc7ed7b17af51d4627053f",
+      "steps": {
+        "TC205:TC-CECH-CHAINS:simplex": {
+          "text": "[simplex] 对固定 q，按 M 中同一个小单形 σ 分解水平行。其出现的列标签是非空集合 J_σ={i:im σ⊂U_i} 的有限递增子集，交错边界与增广是该满单形的增广链。取一指标 j∈J_σ，插入到标签序列最前，再按排序取符号，若重复则取零；增广度将 σ 送至 j 栏。删除新插入项给恒等，其余删除与反序复合成对抵消，故为行收缩。公共面作为同一映射使用同一全局生成元，不依赖它从哪个交集出现。各水平链有限支撑，收缩良定义。取 Hom 到任意系数群仍有对偶收缩，直和变直积。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-CECH-CHAINS:small": {
+          "text": "[small] 对任一有限链，逐单形拉回开覆盖，Lebesgue 数和重心细分直径下降保证足够细分后各像在某一个开集内。支持保持同伦使细分前后同调相同，若小周期在全链中为边界，细分其有限填充链并用小链内的同伦改回原周期，故小链给同构。光滑情形所用仿射复合仍邻域可延拓，细分及其支持保持同伦限制到光滑链。此处无覆盖有限性假设。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 244
+        },
+        "TC205:TC-CECH-CHAINS:total": {
+          "text": "[total] 水平行正合由上面的收缩给出，总化的增广映射由双复形引理成为准同构。交集边界与普通或光滑的单形边界交换，故总化符号适用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 408
+        }
+      }
+    },
+    "TC205:TC-REL-SMOOTH": {
+      "target_id": "mg:a5060d7d-2d1d-5631-afc6-ebf4a15fc4e0",
+      "content_hash": "7684122123d1a54900ae6597aa3d911344d4e218ff7892b821b1e7916c16c8e4",
+      "steps": {
+        "TC205:TC-REL-SMOOTH:extend": {
+          "text": "[extend] 在仿射包 Σt_i=1 上，用 t↦(max(t_i,0)/Σmax(t_j,0)) 连续缩到 Δ，复合 f 的坐标图得到连续延拓。逐分量以非负紧支撑核光滑化；导数移到光滑核，因在 Δ 的某紧邻域上一致连续，误差受该邻域上的连续模控制，故在 Δ 一致趋零。紧像在凸开坐标域内部，误差充分小时，光滑坐标值也留在该域。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "TC205:TC-FORMS-ROWS": {
+      "target_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf",
+      "content_hash": "9356eae405564e06ab6bb1b7124fb9cdb8c50dddb4a7c54d1f9eb388ecaf0789",
+      "steps": {
+        "TC205:TC-FORMS-ROWS:contract": {
+          "text": "[contract] 用交错指标，重复指标项为零。每项乘 ρ_j 后在交集之外延零，因其支撑在 U_j 内，局部光滑。局部有限保证求和良定义；在 p=0 时目标为全局形式。计算 hδc 时删首指标给 (Σρ_j)c=c；删其余各指标的项与 δhc 符号相反，逐项抵消。增广度的 hδ 也是恒等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "TC205:TC-FORMS-ROWS:total": {
+          "text": "[total] 外微分与限制交换；无需行收缩与外微分交换。应用增广行正合的总化引理，Ω^*(M)→Tot(Čech Ω^*) 为准同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 149
+        }
+      }
+    },
+    "TC205:definition:TC-COCHAINS": {
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "content_hash": "d5e5b7d9ac2de15bd5f616d3c54c6280483a65e7b5a6d595b027a1d04e412b25",
+      "steps": {
+        "TC205:definition:TC-COCHAINS:SH-COMPLEX": {
+          "text": "对空间 X 和阿贝尔群 A，令 C^n(X;A)=Hom_Z(C_n(X;Z),A)，δ^n φ=φ∘∂_{n+1}，H^n=ker δ^n/im δ^{n−1}。每个单形可任意赋值，链仍是有限支撑。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2c6bb7e2-4531-59ab-b730-7b4869fae6f7",
+      "source_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "target_id": "mg:ff6c9961-e35e-5e89-ba18-2f2ce575b3d8",
+      "strict_eligible": true,
+      "target_statement_hash": "4135966d566aab8bc2dacbb53dc6658452f580067d3d32e286c0b65e658c7a4f",
+      "source_version_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5@c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "route_id": "TC205:revision:CUP-COEFFICIENTS",
+      "step_id": "TC205:revision:CUP-COEFFICIENTS:integers",
+      "step_text_hash": "2d2931b4fafcf10173184cfdad799ff56b9c3ed0620168f1590837a9705442bf",
+      "conditions": [
+        "按陈述分别取整数、实数及 𝔽₂；引用整数链的上同调普遍系数短正合列。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cup"
+      ],
+      "review_id": "TC205:mg:2c6bb7e2-4531-59ab-b730-7b4869fae6f7",
+      "verification_level": "written_use_checked",
+      "actual_use": "旧 RP² 系数对照中的整数项现在由胞腔边界与 UCT 验证：H₂=0，H₁=Z/2，H²(Z) 全由 Ext¹(Z/2,Z) 给出；H²(R)=0。模 2 生成元平方沿旧杯积计算保留，UCT 只给加法群。"
+    },
+    {
+      "relation_id": "mg:d74c4326-8f67-5a8c-a115-81795131ef87",
+      "source_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811@6c36ae04ffaaaf73fc4313b338d546e888b520088c7a599a1b8e72bbc0a813e1",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:local",
+      "step_text_hash": "39d06b2e2bce694aec31d32539e3bb9825a6470084b1848cd75604b132529b0a",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:d74c4326-8f67-5a8c-a115-81795131ef87",
+      "verification_level": "written_use_checked",
+      "actual_use": "取一个光滑良好覆盖。非空交集同胚于欧氏空间且可用光滑收缩。对光滑链以该收缩代入棱柱公式，棱柱各仿射单形及复合均邻域光滑，故给链同伦到点；普通连续链用同伦不变性，亦由同一棱柱公式。两边点空间的链一致，因此局部包含是同调同构。空交集均为零。"
+    },
+    {
+      "relation_id": "mg:2ba83044-3447-5240-855c-e8662cb28f14",
+      "source_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09@c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:local",
+      "step_text_hash": "39d06b2e2bce694aec31d32539e3bb9825a6470084b1848cd75604b132529b0a",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:2ba83044-3447-5240-855c-e8662cb28f14",
+      "verification_level": "written_use_checked",
+      "actual_use": "取一个光滑良好覆盖。非空交集同胚于欧氏空间且可用光滑收缩。对光滑链以该收缩代入棱柱公式，棱柱各仿射单形及复合均邻域光滑，故给链同伦到点；普通连续链用同伦不变性，亦由同一棱柱公式。两边点空间的链一致，因此局部包含是同调同构。空交集均为零。"
+    },
+    {
+      "relation_id": "mg:87b7691d-5b5b-57ee-a243-059aa81f878e",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:local",
+      "step_text_hash": "39d06b2e2bce694aec31d32539e3bb9825a6470084b1848cd75604b132529b0a",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:87b7691d-5b5b-57ee-a243-059aa81f878e",
+      "verification_level": "written_use_checked",
+      "actual_use": "取一个光滑良好覆盖。非空交集同胚于欧氏空间且可用光滑收缩。对光滑链以该收缩代入棱柱公式，棱柱各仿射单形及复合均邻域光滑，故给链同伦到点；普通连续链用同伦不变性，亦由同一棱柱公式。两边点空间的链一致，因此局部包含是同调同构。空交集均为零。"
+    },
+    {
+      "relation_id": "mg:15ccf07e-2ef5-5cde-891d-9338d40f488b",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:local",
+      "step_text_hash": "39d06b2e2bce694aec31d32539e3bb9825a6470084b1848cd75604b132529b0a",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:15ccf07e-2ef5-5cde-891d-9338d40f488b",
+      "verification_level": "written_use_checked",
+      "actual_use": "取一个光滑良好覆盖。非空交集同胚于欧氏空间且可用光滑收缩。对光滑链以该收缩代入棱柱公式，棱柱各仿射单形及复合均邻域光滑，故给链同伦到点；普通连续链用同伦不变性，亦由同一棱柱公式。两边点空间的链一致，因此局部包含是同调同构。空交集均为零。"
+    },
+    {
+      "relation_id": "mg:52251273-e210-5284-804c-b03a03cdfcdb",
+      "source_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34@196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:global",
+      "step_text_hash": "6e22523f252ad4eab3273ddbc949447a47ca9b8dd227e60f7c2e5dd23e752571",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:52251273-e210-5284-804c-b03a03cdfcdb",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两类链分别用开覆盖 Čech 双链增广。固定 p 的竖直比较是所有交集的局部同构取直和，直和的同调按分量计算，故逐列准同构。总化后仍准同构，两侧增广及小链包含亦准同构。交换图给全局包含 i 的整数同调同构。"
+    },
+    {
+      "relation_id": "mg:c0668d61-e3c6-5bb7-be2b-1f5063fe75e9",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:global",
+      "step_text_hash": "6e22523f252ad4eab3273ddbc949447a47ca9b8dd227e60f7c2e5dd23e752571",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:c0668d61-e3c6-5bb7-be2b-1f5063fe75e9",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两类链分别用开覆盖 Čech 双链增广。固定 p 的竖直比较是所有交集的局部同构取直和，直和的同调按分量计算，故逐列准同构。总化后仍准同构，两侧增广及小链包含亦准同构。交换图给全局包含 i 的整数同调同构。"
+    },
+    {
+      "relation_id": "mg:95d077e4-53c7-5230-b0d8-39b387c5e0f3",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:relative",
+      "step_text_hash": "09ec4b5e265ed1c94e19c9423c32a78649620e61724d591bb19c0ea0807324da",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:95d077e4-53c7-5230-b0d8-39b387c5e0f3",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 Q=C_sing/C_sm。因为光滑单形是一部分自由基，Q 每度自由；同调长正合给 Q 无同调。其周期群自由，故对每度 d:Q_{n+1}→Z_n(Q) 选截面 s_n。按 Q_n=Z_n⊕s_{n−1}Z_{n−1}，置 h(z+s_{n−1}w)=s_n z，则 dh+hd=id。选逐度商投影 π 的截面 ℓ（按非光滑单形的基）。令 H=ℓhπ，故 πH=hπ、H i=0。id−dH−Hd 的商投影为零，于是得到到光滑子链的链映射 r，满足 ri=id、ir 与 id 链同伦且同伦在光滑子链上为零。"
+    },
+    {
+      "relation_id": "mg:576d4389-c19d-5112-a8a1-255898c04ca0",
+      "source_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0@76f3024ea560b6740692d3c5b531f4bcbf522b94111d137fb527c1a694fc0f33",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:relative",
+      "step_text_hash": "09ec4b5e265ed1c94e19c9423c32a78649620e61724d591bb19c0ea0807324da",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:576d4389-c19d-5112-a8a1-255898c04ca0",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 Q=C_sing/C_sm。因为光滑单形是一部分自由基，Q 每度自由；同调长正合给 Q 无同调。其周期群自由，故对每度 d:Q_{n+1}→Z_n(Q) 选截面 s_n。按 Q_n=Z_n⊕s_{n−1}Z_{n−1}，置 h(z+s_{n−1}w)=s_n z，则 dh+hd=id。选逐度商投影 π 的截面 ℓ（按非光滑单形的基）。令 H=ℓhπ，故 πH=hπ、H i=0。id−dH−Hd 的商投影为零，于是得到到光滑子链的链映射 r，满足 ri=id、ir 与 id 链同伦且同伦在光滑子链上为零。"
+    },
+    {
+      "relation_id": "mg:028cca2b-c654-5fa3-9369-b1d758afbe1e",
+      "source_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "target_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "strict_eligible": true,
+      "target_statement_hash": "87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "source_version_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217@4b98eea7eecfd57b6bbeb5140d1c669e1bc934e1108647756d8fcb523246cfff",
+      "route_id": "TC205:revision:DC-SMOOTH-COMPARE",
+      "step_id": "TC205:revision:DC-SMOOTH-COMPARE:scope",
+      "step_text_hash": "16dff4a2216306e72ea417c959ed1d4f6560d877796f621f4332465e0092a66d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:028cca2b-c654-5fa3-9369-b1d758afbe1e",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有限连续链 c 的边界已经光滑，则 ∂r(c)=∂c 且 c−ir(c)=∂Hc，因为 H∂c=0。若多个单形共享一个面，r 在该面的链值按同一个生成元取得，保证链边界相容。r(σ) 可是多个光滑单形的整系数和，不主张它是逐点固定指定边界的单个光滑近似。i 随光滑映射自然；普通链允许连续后复合，连续 f 不自动保持光滑单形。r 的选择不主张自然。"
+    },
+    {
+      "relation_id": "mg:c22ae6c6-4697-5e84-99f7-01c903124a9b",
+      "source_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811@6c36ae04ffaaaf73fc4313b338d546e888b520088c7a599a1b8e72bbc0a813e1",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:forms",
+      "step_text_hash": "96ca6dbc94be782f2f909993ccba73d44c34cb4c6f7b1a9d5e9c33d7a55c611f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:c22ae6c6-4697-5e84-99f7-01c903124a9b",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 M 取光滑良好覆盖。其光滑从属分片单位给出形式 Čech 总复形的增广准同构。沿用无限行的局部有限收缩，不对覆盖个数做归纳。"
+    },
+    {
+      "relation_id": "mg:bc2f3464-3697-5753-91f5-b202f28102cf",
+      "source_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf@6c94cbb21d94fd437b459cb886030aadbaa843df5a78602336ce582f5b048456",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:forms",
+      "step_text_hash": "96ca6dbc94be782f2f909993ccba73d44c34cb4c6f7b1a9d5e9c33d7a55c611f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:bc2f3464-3697-5753-91f5-b202f28102cf",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 M 取光滑良好覆盖。其光滑从属分片单位给出形式 Čech 总复形的增广准同构。沿用无限行的局部有限收缩，不对覆盖个数做归纳。"
+    },
+    {
+      "relation_id": "mg:6990fd66-5afd-5abd-829f-095cedbe8955",
+      "source_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34@196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:smooth-cochains",
+      "step_text_hash": "d23ffe2844caef4db64b0e191a27c92e386bba1e19ec34f59fa7ab41c0943025",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:6990fd66-5afd-5abd-829f-095cedbe8955",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个交集取光滑奇异实上链，其 Čech 行是小链水平增广的 Hom 对偶，具有按单形的收缩。故光滑小上链映到总复形为准同构。全光滑上链限制到小上链也是准同构：小链包含给整同调同构，UCT 的自然短正合列比较给对偶上同调同构（同样可在实链上用向量空间对偶）。"
+    },
+    {
+      "relation_id": "mg:c6e1a1d1-f58d-5982-9aae-8587d395f29c",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:smooth-cochains",
+      "step_text_hash": "d23ffe2844caef4db64b0e191a27c92e386bba1e19ec34f59fa7ab41c0943025",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:c6e1a1d1-f58d-5982-9aae-8587d395f29c",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个交集取光滑奇异实上链，其 Čech 行是小链水平增广的 Hom 对偶，具有按单形的收缩。故光滑小上链映到总复形为准同构。全光滑上链限制到小上链也是准同构：小链包含给整同调同构，UCT 的自然短正合列比较给对偶上同调同构（同样可在实链上用向量空间对偶）。"
+    },
+    {
+      "relation_id": "mg:e2753557-6c91-5028-9e4d-21d4b5f1c53a",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:smooth-cochains",
+      "step_text_hash": "d23ffe2844caef4db64b0e191a27c92e386bba1e19ec34f59fa7ab41c0943025",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:e2753557-6c91-5028-9e4d-21d4b5f1c53a",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个交集取光滑奇异实上链，其 Čech 行是小链水平增广的 Hom 对偶，具有按单形的收缩。故光滑小上链映到总复形为准同构。全光滑上链限制到小上链也是准同构：小链包含给整同调同构，UCT 的自然短正合列比较给对偶上同调同构（同样可在实链上用向量空间对偶）。"
+    },
+    {
+      "relation_id": "mg:54101956-cd10-5bc8-9258-ec319030f66a",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:comparison",
+      "step_text_hash": "4c810001eea34f2a93ad6cea472fd50b0b758968737670afb3ec614de6fcfb22",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:54101956-cd10-5bc8-9258-ec319030f66a",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐交集的单形积分与限制交换，且由 Stokes 与竖直微分交换，因此给总上链映射。非空有限交集光滑可缩，局部积分比较是同构；产品列逐分量取闭元与原像，其上同调是各交集上同调的积。逐列比较给总化准同构。两个增广与同一个积分映射交换，故全局 I* 是到光滑奇异上同调的同构。"
+    },
+    {
+      "relation_id": "mg:f4130951-0f64-5157-b5c3-943a26b52a72",
+      "source_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:cc864c89-4099-5ff8-9145-271d94bab6da@4b84c6ed208c110574ddc1d6f99824d2dae52375e37db18e7f0252a073f52020",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:comparison",
+      "step_text_hash": "4c810001eea34f2a93ad6cea472fd50b0b758968737670afb3ec614de6fcfb22",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:f4130951-0f64-5157-b5c3-943a26b52a72",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐交集的单形积分与限制交换，且由 Stokes 与竖直微分交换，因此给总上链映射。非空有限交集光滑可缩，局部积分比较是同构；产品列逐分量取闭元与原像，其上同调是各交集上同调的积。逐列比较给总化准同构。两个增广与同一个积分映射交换，故全局 I* 是到光滑奇异上同调的同构。"
+    },
+    {
+      "relation_id": "mg:19d41c65-0ef0-50fb-aaf5-44a9d171f1c3",
+      "source_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:db34c0e8-c7d2-5d35-970b-2724032148cd@1df7d3c355929f4c1dfec23e0f474798028bc5e7610d16fecb1777f4767cd91c",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:naturality",
+      "step_text_hash": "56edac68fc5fa32f77559c408686ad73166db25e78320c7cd14e45898a53e2cf",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:19d41c65-0ef0-50fb-aaf5-44a9d171f1c3",
+      "verification_level": "written_use_checked",
+      "actual_use": "再取普通／光滑限制 i* 的逆，得 D=(i*)⁻¹I*。光滑映射的拉回与单形积分、限制交换，因此得到与良好覆盖选择无关的自然同构。普通奇异上同调仍对连续映射反变；从该同构可运输连续映射的作用，但不把连续映射直接当作形式的光滑拉回。既有有限覆盖路线继续有效。"
+    },
+    {
+      "relation_id": "mg:c965a126-6096-50b9-a361-148e2b16fd7d",
+      "source_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf",
+      "target_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "strict_eligible": true,
+      "target_statement_hash": "f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "source_version_id": "mg:83c55940-0e13-5cd3-8f6e-d8bce117a2bf@84bf1a612de18f5ebfdadb36c4f71dc7dc1f4620e375951ebd9b768c8030bdbb",
+      "route_id": "TC205:revision:DC-GENERAL",
+      "step_id": "TC205:revision:DC-GENERAL:naturality",
+      "step_text_hash": "56edac68fc5fa32f77559c408686ad73166db25e78320c7cd14e45898a53e2cf",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；形式和上链取实系数，普通奇异链默认整数系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:c965a126-6096-50b9-a361-148e2b16fd7d",
+      "verification_level": "written_use_checked",
+      "actual_use": "再取普通／光滑限制 i* 的逆，得 D=(i*)⁻¹I*。光滑映射的拉回与单形积分、限制交换，因此得到与良好覆盖选择无关的自然同构。普通奇异上同调仍对连续映射反变；从该同构可运输连续映射的作用，但不把连续映射直接当作形式的光滑拉回。既有有限覆盖路线继续有效。"
+    },
+    {
+      "relation_id": "mg:6ae9519e-fe40-5855-8fb2-f6608bc1b30e",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "strict_eligible": true,
+      "target_statement_hash": "841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "route_id": "TC205:TC-COCHAINS",
+      "step_id": "TC205:TC-COCHAINS:dual",
+      "step_text_hash": "dfe9d8a879a207160dafa078bb19ae12e95538d385d1eb0a005791e53eb83978",
+      "conditions": [
+        "任意拓扑空间；通常非约化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:6ae9519e-fe40-5855-8fb2-f6608bc1b30e",
+      "verification_level": "written_use_checked",
+      "actual_use": "自由链群给上链的任意基值描述。因 ∂_n∂_{n+1}=0，连续两次预复合边界为零。连续 f 以 f_# 给预复合 f^*，由链映射恒等式与 δ 交换，故上同调反变。"
+    },
+    {
+      "relation_id": "mg:83a1901f-f913-595a-bdac-4ab2c0a4c704",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "strict_eligible": true,
+      "target_statement_hash": "841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "route_id": "TC205:TC-COCHAINS",
+      "step_id": "TC205:TC-COCHAINS:dual",
+      "step_text_hash": "dfe9d8a879a207160dafa078bb19ae12e95538d385d1eb0a005791e53eb83978",
+      "conditions": [
+        "任意拓扑空间；通常非约化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:83a1901f-f913-595a-bdac-4ab2c0a4c704",
+      "verification_level": "written_use_checked",
+      "actual_use": "自由链群给上链的任意基值描述。因 ∂_n∂_{n+1}=0，连续两次预复合边界为零。连续 f 以 f_# 给预复合 f^*，由链映射恒等式与 δ 交换，故上同调反变。"
+    },
+    {
+      "relation_id": "mg:614ec73c-e7cb-5675-bf77-e2c8e97d2c8e",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "strict_eligible": true,
+      "target_statement_hash": "841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "route_id": "TC205:TC-COCHAINS",
+      "step_id": "TC205:TC-COCHAINS:dual",
+      "step_text_hash": "dfe9d8a879a207160dafa078bb19ae12e95538d385d1eb0a005791e53eb83978",
+      "conditions": [
+        "任意拓扑空间；通常非约化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:614ec73c-e7cb-5675-bf77-e2c8e97d2c8e",
+      "verification_level": "written_use_checked",
+      "actual_use": "自由链群给上链的任意基值描述。因 ∂_n∂_{n+1}=0，连续两次预复合边界为零。连续 f 以 f_# 给预复合 f^*，由链映射恒等式与 δ 交换，故上同调反变。"
+    },
+    {
+      "relation_id": "mg:e3906aaf-61cb-5b5a-a0cb-eac07df760c3",
+      "source_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb",
+      "target_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0",
+      "strict_eligible": true,
+      "target_statement_hash": "76f3024ea560b6740692d3c5b531f4bcbf522b94111d137fb527c1a694fc0f33",
+      "source_version_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb@2f7fe6260e3b20be42288016fec9b9cc1372a023441b5bfcca2590caf39e0041",
+      "route_id": "TC205:TC-SUBFREE",
+      "step_id": "TC205:TC-SUBFREE:flag",
+      "step_text_hash": "872ea8371126782022054d6d8ab2e236409b7bfce7a62330adb6fdc3af247f98",
+      "conditions": [
+        "任意集合大小的基；使用 ZFC 的良序原理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:e3906aaf-61cb-5b5a-a0cb-eac07df760c3",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 ZFC 中良序化 F 的一组基为 (e_α)_{α<κ}，取 F_α=⊕_{β<α}Ze_β 及 B_α=B∩F_α。第 α 坐标把 B_{α+1}/B_α 嵌入 Z。若像为 dZ≠0，选一个坐标为 d>0 的 b_α，任一 B_{α+1} 元减去合适倍数的 b_α 就落到 B_α，且交为零；像为零则无新生成元。"
+    },
+    {
+      "relation_id": "mg:bcfc21bc-7141-55b5-89dd-cc8fa7efa306",
+      "source_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0",
+      "target_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab",
+      "strict_eligible": true,
+      "target_statement_hash": "a2b10bd0b26969116e3c9f553fda6e4bfc924e98aedcfe75828e196c02d22eec",
+      "source_version_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0@76f3024ea560b6740692d3c5b531f4bcbf522b94111d137fb527c1a694fc0f33",
+      "route_id": "TC205:TC-EXT",
+      "step_id": "TC205:TC-EXT:free",
+      "step_text_hash": "b63c834b1d59ce7e53068ac87bdd5b7dfba52fb3dce57d8ac1a990d86b6a8c9c",
+      "conditions": [
+        "阿贝尔群范畴；Hom 表示 Z 线性同态。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:bcfc21bc-7141-55b5-89dd-cc8fa7efa306",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 B 的底集为自由基，按基元映到其标记给满射。核由子群自由定理自由。自由群具有投射提升性，因为可以逐基选择像的原像再延拓为同态。"
+    },
+    {
+      "relation_id": "mg:aed534e8-b550-5ed8-929a-d498fc4d9141",
+      "source_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab",
+      "target_id": "mg:dd66993b-b9bc-52e1-86de-294f858d64a8",
+      "strict_eligible": true,
+      "target_statement_hash": "41e4c60d780ba664a470049c47870d222b9197be870ff32104b9c10827a73201",
+      "source_version_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab@a2b10bd0b26969116e3c9f553fda6e4bfc924e98aedcfe75828e196c02d22eec",
+      "route_id": "TC205:TC-HOM-LES",
+      "step_id": "TC205:TC-HOM-LES:resolutions",
+      "step_text_hash": "8e40dea87eb8b7e5166e560022a32d75a7bc1ddb7b381c437c3cc5e0e3b0ad80",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:aed534e8-b550-5ed8-929a-d498fc4d9141",
+      "verification_level": "written_use_checked",
+      "actual_use": "取两端自由分解。将 F″→B″ 沿 B→B″ 提升；F=F′⊕F″ 以两张映射的和映入 B，满射（先匹配商再减回子群）。其核 R 投影到 R″，满射因为 R″ 的提升落在 B′ 可由 F′ 抵消。投影的核为 R′。因此得到逐度短正合的分解列，在 F 度明显分裂，在 R 度因 R″ 自由而分裂。"
+    },
+    {
+      "relation_id": "mg:86ec6da6-b741-5c80-80b4-be59272c4826",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:dd66993b-b9bc-52e1-86de-294f858d64a8",
+      "strict_eligible": true,
+      "target_statement_hash": "41e4c60d780ba664a470049c47870d222b9197be870ff32104b9c10827a73201",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "route_id": "TC205:TC-HOM-LES",
+      "step_id": "TC205:TC-HOM-LES:connecting",
+      "step_text_hash": "3c9dfbc69e61068e19ec565adf853d008c2a7386a8ecb8a204ea19848f8ea67e",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:86ec6da6-b741-5c80-80b4-be59272c4826",
+      "verification_level": "written_use_checked",
+      "actual_use": "对分解列施 Hom(−,A)，逐度正合且方向反转。两项上链复形的 H⁰ 为 Hom(B,A)，因为在 R 上为零的映射下降到商；H¹ 为 Ext¹。连接同态取度零闭元，提升到中间 Hom，取上边界，再由左侧注入提回；换提升只差上边界，正合性由重标度的链复形长正合定理。高次为零。第二变量短正合时，固定自由分解，Hom(F,−)、Hom(R,−) 逐度正合（逐基提升），同样得到协变序列。"
+    },
+    {
+      "relation_id": "mg:7c93b43b-9627-5abd-b711-58562c570fc3",
+      "source_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab",
+      "target_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916",
+      "strict_eligible": true,
+      "target_statement_hash": "3fd58088874d96e0db0f8dc56c6b8f7a7277a9eae6cbf06e4640e90ca7267c36",
+      "source_version_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab@a2b10bd0b26969116e3c9f553fda6e4bfc924e98aedcfe75828e196c02d22eec",
+      "route_id": "TC205:TC-EXT-CYCLIC",
+      "step_id": "TC205:TC-EXT-CYCLIC:presentations",
+      "step_text_hash": "efe5e35a7045bb184ec516f8b782210f60140b00220fcacb00f571e47d6ad1b9",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:7c93b43b-9627-5abd-b711-58562c570fc3",
+      "verification_level": "written_use_checked",
+      "actual_use": "自由 B 取恒等满射，核为零。对 Z/m 取 0→Z→Z→Z/m→0，第一箭头乘 m；Hom(Z,A) 按 1 的像与 A 对应，预复合乘 m 就是 A 上乘 m，余核为 A/mA。对有限直和将分解直和再取 Hom，所得有限积等于直和。"
+    },
+    {
+      "relation_id": "mg:4f0cd010-ecea-5684-af7f-e99f1a4d6370",
+      "source_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:540bc524-4bbd-5f99-819c-083fd95eb3d0@76f3024ea560b6740692d3c5b531f4bcbf522b94111d137fb527c1a694fc0f33",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:splittings",
+      "step_text_hash": "77cafc045ab9e98739bedad2764639864def4c385d516a7eebe462a5491f4201",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:4f0cd010-ecea-5684-af7f-e99f1a4d6370",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Z_j=ker∂_j，B_j=im∂_{j+1}。它们作为自由 C_j 的子群均自由。短正合 0→Z_j→C_j→B_{j−1}→0 由提升 B 的基可分裂。另有自由分解 0→B_{n−1}→Z_{n−1}→H_{n−1}→0。奇异链是按全部单形的自由群，故无需有限 CW 假设。"
+    },
+    {
+      "relation_id": "mg:11bf3289-2e8d-5d23-89b1-52c655a3b7d0",
+      "source_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:c3558107-5a9f-5072-9d6a-3595bb5a20ab@a2b10bd0b26969116e3c9f553fda6e4bfc924e98aedcfe75828e196c02d22eec",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:splittings",
+      "step_text_hash": "77cafc045ab9e98739bedad2764639864def4c385d516a7eebe462a5491f4201",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:11bf3289-2e8d-5d23-89b1-52c655a3b7d0",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Z_j=ker∂_j，B_j=im∂_{j+1}。它们作为自由 C_j 的子群均自由。短正合 0→Z_j→C_j→B_{j−1}→0 由提升 B 的基可分裂。另有自由分解 0→B_{n−1}→Z_{n−1}→H_{n−1}→0。奇异链是按全部单形的自由群，故无需有限 CW 假设。"
+    },
+    {
+      "relation_id": "mg:787c7b0a-bb2b-5b58-abc1-00f62b8fe19e",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:splittings",
+      "step_text_hash": "77cafc045ab9e98739bedad2764639864def4c385d516a7eebe462a5491f4201",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:787c7b0a-bb2b-5b58-abc1-00f62b8fe19e",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Z_j=ker∂_j，B_j=im∂_{j+1}。它们作为自由 C_j 的子群均自由。短正合 0→Z_j→C_j→B_{j−1}→0 由提升 B 的基可分裂。另有自由分解 0→B_{n−1}→Z_{n−1}→H_{n−1}→0。奇异链是按全部单形的自由群，故无需有限 CW 假设。"
+    },
+    {
+      "relation_id": "mg:5d88a17e-0b86-5875-84b1-b471ec1777b6",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:evaluate",
+      "step_text_hash": "ad3f5e7dd384283763d64955da2b3b6051bb346c67bd6e30a65d543c080a9a30",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:5d88a17e-0b86-5875-84b1-b471ec1777b6",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭上链 φ 在 B_n 上为零，限制到 Z_n 因而下降为 H_n→A。任何上边界 ψ∂_n 在 Z_n 上为零。给定 f:H_n→A，把它与 Z_n→H_n 及选定投影 C_n→Z_n 复合得到闭上链，故评价满射。固定此投影，构造是群同态，给评价的分裂。"
+    },
+    {
+      "relation_id": "mg:2014bb63-c506-5e2e-8de9-d36b2103751e",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:natural",
+      "step_text_hash": "edd733930e5f9104517519762960c69bd8f7ff9777ce957313a0f9a2ca626766",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:2014bb63-c506-5e2e-8de9-d36b2103751e",
+      "verification_level": "written_use_checked",
+      "actual_use": "链映射 u:C→D 诱导 Z、B、H 的同态，并给出自由分解的交换图。对闭上链预复合 u，限制评价与 H_n(u) 一致；h∂_D u=h u|_B∂_C，恰与 Ext 预复合一致。连续映射通过奇异链映射得到自然性。系数同态以后复合也与各箭头交换。以上自然箭头未选投影。"
+    },
+    {
+      "relation_id": "mg:c1c013a9-136c-558b-ab91-bc259d9f72a9",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "strict_eligible": true,
+      "target_statement_hash": "1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "route_id": "TC205:TC-UCT",
+      "step_id": "TC205:TC-UCT:natural",
+      "step_text_hash": "edd733930e5f9104517519762960c69bd8f7ff9777ce957313a0f9a2ca626766",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "n≥0。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:c1c013a9-136c-558b-ab91-bc259d9f72a9",
+      "verification_level": "written_use_checked",
+      "actual_use": "链映射 u:C→D 诱导 Z、B、H 的同态，并给出自由分解的交换图。对闭上链预复合 u，限制评价与 H_n(u) 一致；h∂_D u=h u|_B∂_C，恰与 Ext 预复合一致。连续映射通过奇异链映射得到自然性。系数同态以后复合也与各箭头交换。以上自然箭头未选投影。"
+    },
+    {
+      "relation_id": "mg:c84a68c6-41ed-5a6f-b913-f4c76497cd7c",
+      "source_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "target_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "strict_eligible": true,
+      "target_statement_hash": "280ba9fe2bd8eabee502659b17aa9344ad6bab26d3bddd7dba7520223a3d4c1f",
+      "source_version_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4@a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "route_id": "TC205:TC-TORSION",
+      "step_id": "TC205:TC-TORSION:invariants",
+      "step_text_hash": "3e3ab074cd4e634fbd985f78bd1a2d579dee43afc0bfa23d760a4e5284afcfb9",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "这里整数同调有限生成；实化与 de Rham 的同构另需流形比较。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:c84a68c6-41ed-5a6f-b913-f4c76497cd7c",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 PID 结构把同调群写为自由项与有限循环项。任何 Z/m→Z 或 →R 的同态为零，因为目标无挠。对 Z/m 用 Ext=A/mA，取 Z 给 Z/m，取 R 给零；自由项的 Ext 为零。UCT 左项有限、右项自由，左项恰为全部挠。挠类在 Z→R 的系数变换下消失，实维数只计 Betti 数。循环分解用于计算群类型，不指定从挠群到 Ext 的规范同构。"
+    },
+    {
+      "relation_id": "mg:bb17bf84-8381-5c83-8ef8-ff597ddb2701",
+      "source_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916",
+      "target_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "strict_eligible": true,
+      "target_statement_hash": "280ba9fe2bd8eabee502659b17aa9344ad6bab26d3bddd7dba7520223a3d4c1f",
+      "source_version_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916@3fd58088874d96e0db0f8dc56c6b8f7a7277a9eae6cbf06e4640e90ca7267c36",
+      "route_id": "TC205:TC-TORSION",
+      "step_id": "TC205:TC-TORSION:invariants",
+      "step_text_hash": "3e3ab074cd4e634fbd985f78bd1a2d579dee43afc0bfa23d760a4e5284afcfb9",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "这里整数同调有限生成；实化与 de Rham 的同构另需流形比较。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:bb17bf84-8381-5c83-8ef8-ff597ddb2701",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 PID 结构把同调群写为自由项与有限循环项。任何 Z/m→Z 或 →R 的同态为零，因为目标无挠。对 Z/m 用 Ext=A/mA，取 Z 给 Z/m，取 R 给零；自由项的 Ext 为零。UCT 左项有限、右项自由，左项恰为全部挠。挠类在 Z→R 的系数变换下消失，实维数只计 Betti 数。循环分解用于计算群类型，不指定从挠群到 Ext 的规范同构。"
+    },
+    {
+      "relation_id": "mg:7d0417b5-31f9-5dfe-86ae-97cab346bf9e",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "strict_eligible": true,
+      "target_statement_hash": "280ba9fe2bd8eabee502659b17aa9344ad6bab26d3bddd7dba7520223a3d4c1f",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "TC205:TC-TORSION",
+      "step_id": "TC205:TC-TORSION:invariants",
+      "step_text_hash": "3e3ab074cd4e634fbd985f78bd1a2d579dee43afc0bfa23d760a4e5284afcfb9",
+      "conditions": [
+        "C_* 是自由阿贝尔群的非负度链复形，A 为任意阿贝尔群。未增广，负度项为零。",
+        "这里整数同调有限生成；实化与 de Rham 的同构另需流形比较。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:7d0417b5-31f9-5dfe-86ae-97cab346bf9e",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 PID 结构把同调群写为自由项与有限循环项。任何 Z/m→Z 或 →R 的同态为零，因为目标无挠。对 Z/m 用 Ext=A/mA，取 Z 给 Z/m，取 R 给零；自由项的 Ext 为零。UCT 左项有限、右项自由，左项恰为全部挠。挠类在 Z→R 的系数变换下消失，实维数只计 Betti 数。循环分解用于计算群类型，不指定从挠群到 Ext 的规范同构。"
+    },
+    {
+      "relation_id": "mg:2b06e3e2-47c1-5556-ba7b-ee1805e3634e",
+      "source_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1",
+      "target_id": "mg:cb351ba0-d5ed-5719-a2dd-002eaa481762",
+      "strict_eligible": true,
+      "target_statement_hash": "d3815ff122e6ab6f1a74b426950991acae57d3e6c450d495cb63a02ed19ba53e",
+      "source_version_id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1@a7ef2c1c0d733034fd41f4874d334f35ef9bf0cdf3da68b36d54aff128bceb88",
+      "route_id": "TC205:TC-CELL-CALC",
+      "step_id": "TC205:TC-CELL-CALC:integral",
+      "step_text_hash": "122d45d22c9818873769ff97fe97b16d56991906ed82b8d8a9a036178612457f",
+      "conditions": [
+        "有限 CW 与定向胞腔基。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:2b06e3e2-47c1-5556-ba7b-ee1805e3634e",
+      "verification_level": "written_use_checked",
+      "actual_use": "先对 D_n 取 Smith 形并在相应整数核基中表达 D_{n+1}，再对后者求 Smith 形。由胞腔—奇异同调同构得到同一整同调，然后用挠推论确定上同调类型。若直接转置，乘积次序反转给 δ²=0；胞腔自由链也满足 UCT，计算得相同群类型。矩阵转置并不把两种链复形逐度等同。"
+    },
+    {
+      "relation_id": "mg:e8c355ba-a613-5953-8e0d-6516f99826d7",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:cb351ba0-d5ed-5719-a2dd-002eaa481762",
+      "strict_eligible": true,
+      "target_statement_hash": "d3815ff122e6ab6f1a74b426950991acae57d3e6c450d495cb63a02ed19ba53e",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "route_id": "TC205:TC-CELL-CALC",
+      "step_id": "TC205:TC-CELL-CALC:integral",
+      "step_text_hash": "122d45d22c9818873769ff97fe97b16d56991906ed82b8d8a9a036178612457f",
+      "conditions": [
+        "有限 CW 与定向胞腔基。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:e8c355ba-a613-5953-8e0d-6516f99826d7",
+      "verification_level": "written_use_checked",
+      "actual_use": "先对 D_n 取 Smith 形并在相应整数核基中表达 D_{n+1}，再对后者求 Smith 形。由胞腔—奇异同调同构得到同一整同调，然后用挠推论确定上同调类型。若直接转置，乘积次序反转给 δ²=0；胞腔自由链也满足 UCT，计算得相同群类型。矩阵转置并不把两种链复形逐度等同。"
+    },
+    {
+      "relation_id": "mg:2ffe8901-a457-56cd-8115-3c18a639fa41",
+      "source_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "target_id": "mg:cb351ba0-d5ed-5719-a2dd-002eaa481762",
+      "strict_eligible": true,
+      "target_statement_hash": "d3815ff122e6ab6f1a74b426950991acae57d3e6c450d495cb63a02ed19ba53e",
+      "source_version_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7@280ba9fe2bd8eabee502659b17aa9344ad6bab26d3bddd7dba7520223a3d4c1f",
+      "route_id": "TC205:TC-CELL-CALC",
+      "step_id": "TC205:TC-CELL-CALC:integral",
+      "step_text_hash": "122d45d22c9818873769ff97fe97b16d56991906ed82b8d8a9a036178612457f",
+      "conditions": [
+        "有限 CW 与定向胞腔基。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:2ffe8901-a457-56cd-8115-3c18a639fa41",
+      "verification_level": "written_use_checked",
+      "actual_use": "先对 D_n 取 Smith 形并在相应整数核基中表达 D_{n+1}，再对后者求 Smith 形。由胞腔—奇异同调同构得到同一整同调，然后用挠推论确定上同调类型。若直接转置，乘积次序反转给 δ²=0；胞腔自由链也满足 UCT，计算得相同群类型。矩阵转置并不把两种链复形逐度等同。"
+    },
+    {
+      "relation_id": "mg:ec00a031-da82-5818-90cc-37df77e23856",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:cb351ba0-d5ed-5719-a2dd-002eaa481762",
+      "strict_eligible": true,
+      "target_statement_hash": "d3815ff122e6ab6f1a74b426950991acae57d3e6c450d495cb63a02ed19ba53e",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "TC205:TC-CELL-CALC",
+      "step_id": "TC205:TC-CELL-CALC:integral",
+      "step_text_hash": "122d45d22c9818873769ff97fe97b16d56991906ed82b8d8a9a036178612457f",
+      "conditions": [
+        "有限 CW 与定向胞腔基。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:ec00a031-da82-5818-90cc-37df77e23856",
+      "verification_level": "written_use_checked",
+      "actual_use": "先对 D_n 取 Smith 形并在相应整数核基中表达 D_{n+1}，再对后者求 Smith 形。由胞腔—奇异同调同构得到同一整同调，然后用挠推论确定上同调类型。若直接转置，乘积次序反转给 δ²=0；胞腔自由链也满足 UCT，计算得相同群类型。矩阵转置并不把两种链复形逐度等同。"
+    },
+    {
+      "relation_id": "mg:d5a7f1fe-9a7e-52d8-8c42-887b5179474f",
+      "source_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4@573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:d5a7f1fe-9a7e-52d8-8c42-887b5179474f",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:7ce676f9-4bfd-57db-b0e2-0eda88099274",
+      "source_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400@47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:7ce676f9-4bfd-57db-b0e2-0eda88099274",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:14659b46-946e-50a9-abeb-88412844449f",
+      "source_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc@113bf11cfc182c49b8bbb938a5e35315c1ffe1ad80b29388d325d0e667954e83",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:14659b46-946e-50a9-abeb-88412844449f",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:403d2eec-0659-569d-bd9c-4a8bdf540be1",
+      "source_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:1c0a2384-b8ec-5432-861c-c0365878c2e7@280ba9fe2bd8eabee502659b17aa9344ad6bab26d3bddd7dba7520223a3d4c1f",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:403d2eec-0659-569d-bd9c-4a8bdf540be1",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:bbdb9d82-69bd-5451-972a-7c08bae3fe35",
+      "source_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:fcca8752-6493-5b87-8cfa-04ba80f4a98c@9d365ac1c4d0adb0ec82cf9c8b91f9e334e5e58ac0789b3c52e53c0f9e664356",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:bbdb9d82-69bd-5451-972a-7c08bae3fe35",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:5a18a4a3-5239-5c96-91f1-8b7a597cc73a",
+      "source_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d@4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:free",
+      "step_text_hash": "3b7ad9a0fd09296c40d6285bb0a3ad943dc5fa5d1064dc465928a10c53f0ef99",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:5a18a4a3-5239-5c96-91f1-8b7a597cc73a",
+      "verification_level": "written_use_checked",
+      "actual_use": "圆周、二维球面、环面分别复用整数同调；各度同调无挠，Ext 项为零，评价给整数上同调基。球面正向生成元评价 1；反转基本类时对偶生成元变号。环面沿两坐标圈的整数对偶经实化，评价仍为 1 和 0，故对应已有归一化实一阶类。它们的杯积经实化对正向基本类评价为 1，整数杯积也评价 1，给顶维正向生成元。"
+    },
+    {
+      "relation_id": "mg:06575c6a-8367-55cc-acc7-5bdaf00e4d6d",
+      "source_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41@938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:rp2",
+      "step_text_hash": "fa06afc59228e9cb3dcce9fe68951622af5569e08c63194c139412fc3d5260df",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:06575c6a-8367-55cc-acc7-5bdaf00e4d6d",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 D₂=[2] 由边界对径识别得到，D₁=0。H₂=0，H₁=Z/2，因此 H² 的 Hom(H₂,Z)=0，整个 Z/2 来自 Ext¹(H₁,Z)。H¹ 的 Hom(Z/2,Z) 与 Ext¹(Z,Z) 均为零。对 F₂ 系数，H¹=Hom(Z/2,F₂)=F₂，H²=Ext¹(Z/2,F₂)=F₂；其非零平方须另用杯积计算。对 R 系数二阶 Ext 为零。"
+    },
+    {
+      "relation_id": "mg:10a60fce-e7a7-50ad-831e-ff85f6a49cb2",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:rp2",
+      "step_text_hash": "fa06afc59228e9cb3dcce9fe68951622af5569e08c63194c139412fc3d5260df",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:10a60fce-e7a7-50ad-831e-ff85f6a49cb2",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 D₂=[2] 由边界对径识别得到，D₁=0。H₂=0，H₁=Z/2，因此 H² 的 Hom(H₂,Z)=0，整个 Z/2 来自 Ext¹(H₁,Z)。H¹ 的 Hom(Z/2,Z) 与 Ext¹(Z,Z) 均为零。对 F₂ 系数，H¹=Hom(Z/2,F₂)=F₂，H²=Ext¹(Z/2,F₂)=F₂；其非零平方须另用杯积计算。对 R 系数二阶 Ext 为零。"
+    },
+    {
+      "relation_id": "mg:4c4a5aeb-e2e2-5487-9ecb-ebe4b4a3e5f4",
+      "source_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:d1af7767-0b3e-5675-81af-28fa2c82a916@3fd58088874d96e0db0f8dc56c6b8f7a7277a9eae6cbf06e4640e90ca7267c36",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:rp2",
+      "step_text_hash": "fa06afc59228e9cb3dcce9fe68951622af5569e08c63194c139412fc3d5260df",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:4c4a5aeb-e2e2-5487-9ecb-ebe4b4a3e5f4",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP² 的 D₂=[2] 由边界对径识别得到，D₁=0。H₂=0，H₁=Z/2，因此 H² 的 Hom(H₂,Z)=0，整个 Z/2 来自 Ext¹(H₁,Z)。H¹ 的 Hom(Z/2,Z) 与 Ext¹(Z,Z) 均为零。对 F₂ 系数，H¹=Hom(Z/2,F₂)=F₂，H²=Ext¹(Z/2,F₂)=F₂；其非零平方须另用杯积计算。对 R 系数二阶 Ext 为零。"
+    },
+    {
+      "relation_id": "mg:3009b771-ef2d-5d76-9c5e-97556cc0a978",
+      "source_id": "mg:adb96a9f-8759-5994-a578-f37b50472944",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:adb96a9f-8759-5994-a578-f37b50472944@cb0bbeb83497f73c3116bc411f8346fd22c1e7aa5c27ee97c110dfaec9c323e0",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:klein",
+      "step_text_hash": "29e0aca5156bf8b8b015a564543926badf3f5e6e2362ce3b54bef63917a6a553",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:3009b771-ef2d-5d76-9c5e-97556cc0a978",
+      "verification_level": "written_use_checked",
+      "actual_use": "从方形左下角沿底、右、顶、左逆时针走。底边定向右为 a，右边定向上为 b；上下识别保持水平参数，顶边向左读 a⁻¹；左右识别反向，左边向下读 b，故附着词 aba⁻¹b，D₂=(0,2)ᵀ。反转选定胞腔方向只改变相应行或列的符号。D₁=0，故 H₁=Z⊕Z/2，H₂=0；H¹=Z，H²=Z/2，实化后二阶为零。"
+    },
+    {
+      "relation_id": "mg:8c74b3cc-ade6-5935-aee3-bcb9384ba812",
+      "source_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd",
+      "target_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "strict_eligible": true,
+      "target_statement_hash": "c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "source_version_id": "mg:7fcabd11-acd8-5e09-b718-8628e79734bd@2cc52ae0ff8e79d1f2441d57dd1b86a58531995c4c93706057b1fe549946488d",
+      "route_id": "TC205:TC-SPACES",
+      "step_id": "TC205:TC-SPACES:klein",
+      "step_text_hash": "29e0aca5156bf8b8b015a564543926badf3f5e6e2362ce3b54bef63917a6a553",
+      "conditions": [
+        "各空间取标准有限 CW。K 表示 Klein 瓶。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:8c74b3cc-ade6-5935-aee3-bcb9384ba812",
+      "verification_level": "written_use_checked",
+      "actual_use": "从方形左下角沿底、右、顶、左逆时针走。底边定向右为 a，右边定向上为 b；上下识别保持水平参数，顶边向左读 a⁻¹；左右识别反向，左边向下读 b，故附着词 aba⁻¹b，D₂=(0,2)ᵀ。反转选定胞腔方向只改变相应行或列的符号。D₁=0，故 H₁=Z⊕Z/2，H₂=0；H¹=Z，H²=Z/2，实化后二阶为零。"
+    },
+    {
+      "relation_id": "mg:86691c63-94a6-59b8-91b1-ded873a6125a",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "strict_eligible": true,
+      "target_statement_hash": "5265150de57499f34d3623215b35a52aa74fb021d83ea357ba6f67d9e2382489",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "route_id": "TC205:TC-RELATIVE",
+      "step_id": "TC205:TC-RELATIVE:free-quotient",
+      "step_text_hash": "5c9c835d3ca26adeeef6fd9c8768370ff87f9452eed790497ebca1cc9246e8b7",
+      "conditions": [
+        "A 为任意子空间；用非约化相对奇异链。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:86691c63-94a6-59b8-91b1-ded873a6125a",
+      "verification_level": "written_use_checked",
+      "actual_use": "A 内单形的像给 X 的一部分基，故相对链按其余单形自由生成。相对 Hom 等于在子链上为零的普通上链；限制 C^*(X;G)→C^*(A;G) 逐度满射，因为可对其余基元赋零。该选取只用于逐度满射，不主张与 δ 交换。"
+    },
+    {
+      "relation_id": "mg:de2c311d-83c6-594c-b6a1-ee0526f67294",
+      "source_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "target_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "strict_eligible": true,
+      "target_statement_hash": "5265150de57499f34d3623215b35a52aa74fb021d83ea357ba6f67d9e2382489",
+      "source_version_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24@841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "route_id": "TC205:TC-RELATIVE",
+      "step_id": "TC205:TC-RELATIVE:free-quotient",
+      "step_text_hash": "5c9c835d3ca26adeeef6fd9c8768370ff87f9452eed790497ebca1cc9246e8b7",
+      "conditions": [
+        "A 为任意子空间；用非约化相对奇异链。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:de2c311d-83c6-594c-b6a1-ee0526f67294",
+      "verification_level": "written_use_checked",
+      "actual_use": "A 内单形的像给 X 的一部分基，故相对链按其余单形自由生成。相对 Hom 等于在子链上为零的普通上链；限制 C^*(X;G)→C^*(A;G) 逐度满射，因为可对其余基元赋零。该选取只用于逐度满射，不主张与 δ 交换。"
+    },
+    {
+      "relation_id": "mg:ab7d52f9-1db7-5528-b964-35ac7b162896",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "strict_eligible": true,
+      "target_statement_hash": "5265150de57499f34d3623215b35a52aa74fb021d83ea357ba6f67d9e2382489",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "route_id": "TC205:TC-RELATIVE",
+      "step_id": "TC205:TC-RELATIVE:les",
+      "step_text_hash": "7b7597e58e9ca647bfc7415f9fb936f18c36c8246e10caf0cb2430f20892c101",
+      "conditions": [
+        "A 为任意子空间；用非约化相对奇异链。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:ab7d52f9-1db7-5528-b964-35ac7b162896",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐度短正合得到长正合：给 A 上闭上链，任取上链提升到 X，取 δ 后限制为零，于是成为相对上链。连接类与提升选择无关，正合性由上链重新标号成链的长正合定理。"
+    },
+    {
+      "relation_id": "mg:5f54c198-3a1d-5b71-adf9-5f875f966b46",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "strict_eligible": true,
+      "target_statement_hash": "5265150de57499f34d3623215b35a52aa74fb021d83ea357ba6f67d9e2382489",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "TC205:TC-RELATIVE",
+      "step_id": "TC205:TC-RELATIVE:uct",
+      "step_text_hash": "cdb21273e9664dc8986c03352df038885ec137da169e50f873368bf00071551a",
+      "conditions": [
+        "A 为任意子空间；用非约化相对奇异链。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cells"
+      ],
+      "review_id": "TC205:mg:5f54c198-3a1d-5b71-adf9-5f875f966b46",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对整数链自由，直接应用 UCT。保持子空间的映射给相对链映射，故评价及 Ext 注入自然。"
+    },
+    {
+      "relation_id": "mg:844a0cca-f696-528c-a3ef-26c99b329e9e",
+      "source_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41@938210ad49c5f8c71dc48659b2fe3082b428b4a360b63dc26b7a13c4079e1092",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:quotient",
+      "step_text_hash": "45c99ba0d132a716772acfbf33b293d6fa5fa88dafb2a5e4f8b799b087354049",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:844a0cca-f696-528c-a3ef-26c99b329e9e",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP¹ 是 RP² 的有限 CW 骨架，闭且是某开邻域的强形变收缩，属良好对。压掉骨架只剩二胞腔的盘边界被压掉，商为 S²。商比较给 (RP²,RP¹)→(S²,*) 的相对同调同构，相对 UCT 的自然短正合与短五引理给相对上同调同构。"
+    },
+    {
+      "relation_id": "mg:cf6731d8-d189-5b41-bfef-01a915baedf2",
+      "source_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:452d29c0-1c38-5602-bfac-e80aa65f95b0@0bae0af42726d8915931c0ded857dc158a3bd29f50176ae742a9b8c56dc7ef5b",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:quotient",
+      "step_text_hash": "45c99ba0d132a716772acfbf33b293d6fa5fa88dafb2a5e4f8b799b087354049",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:cf6731d8-d189-5b41-bfef-01a915baedf2",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP¹ 是 RP² 的有限 CW 骨架，闭且是某开邻域的强形变收缩，属良好对。压掉骨架只剩二胞腔的盘边界被压掉，商为 S²。商比较给 (RP²,RP¹)→(S²,*) 的相对同调同构，相对 UCT 的自然短正合与短五引理给相对上同调同构。"
+    },
+    {
+      "relation_id": "mg:aab64777-2da9-5b9d-afb1-22e0b9934a5c",
+      "source_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:77815089-7676-5112-b0c7-cc9f17636e9d@339a81f7af9a6c591f5ca2aec6f5e09b264dba5020c5679c11c86671dde732ec",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:quotient",
+      "step_text_hash": "45c99ba0d132a716772acfbf33b293d6fa5fa88dafb2a5e4f8b799b087354049",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:aab64777-2da9-5b9d-afb1-22e0b9934a5c",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP¹ 是 RP² 的有限 CW 骨架，闭且是某开邻域的强形变收缩，属良好对。压掉骨架只剩二胞腔的盘边界被压掉，商为 S²。商比较给 (RP²,RP¹)→(S²,*) 的相对同调同构，相对 UCT 的自然短正合与短五引理给相对上同调同构。"
+    },
+    {
+      "relation_id": "mg:9a5726bc-03b7-5f1e-ab8f-fb6d231f80e5",
+      "source_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:1a731991-ad30-5fa5-9d26-13800dedbcdb@5265150de57499f34d3623215b35a52aa74fb021d83ea357ba6f67d9e2382489",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:quotient",
+      "step_text_hash": "45c99ba0d132a716772acfbf33b293d6fa5fa88dafb2a5e4f8b799b087354049",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:9a5726bc-03b7-5f1e-ab8f-fb6d231f80e5",
+      "verification_level": "written_use_checked",
+      "actual_use": "RP¹ 是 RP² 的有限 CW 骨架，闭且是某开邻域的强形变收缩，属良好对。压掉骨架只剩二胞腔的盘边界被压掉，商为 S²。商比较给 (RP²,RP¹)→(S²,*) 的相对同调同构，相对 UCT 的自然短正合与短五引理给相对上同调同构。"
+    },
+    {
+      "relation_id": "mg:45f8396d-85e9-573d-a3fc-790d6b53a7ee",
+      "source_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5@c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:obstruction",
+      "step_text_hash": "a8d1b91328c8b83d14dc236c41107ae5302d94d3db4bdd50bd0b4aca77e8bd37",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:45f8396d-85e9-573d-a3fc-790d6b53a7ee",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对 LES 中 H²(RP²,RP¹)→H²(RP²) 满射，因为 H²(RP¹)=0（RP¹ 为圆）。H²(S²,*)→H²(S²) 是同构。由自然交换图 q^* 满射到 Z/2。若自然分裂，S² 的 Ext 左项为零，分裂就是评价同构的逆；RP² 的 Hom 项为零，自然性会迫使 q^* 为零，矛盾。"
+    },
+    {
+      "relation_id": "mg:4fd5bba3-785e-5aaa-b700-376cd49f3f1d",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:a6975f7d-e351-5546-ae5e-44ceeae56000",
+      "strict_eligible": true,
+      "target_statement_hash": "4f5ab9c57fa369ab86068eaf772a7af82692ea36e306db30140265f48530d3ef",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "route_id": "TC205:TC-NO-NAT-SPLIT",
+      "step_id": "TC205:TC-NO-NAT-SPLIT:obstruction",
+      "step_text_hash": "a8d1b91328c8b83d14dc236c41107ae5302d94d3db4bdd50bd0b4aca77e8bd37",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:4fd5bba3-785e-5aaa-b700-376cd49f3f1d",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对 LES 中 H²(RP²,RP¹)→H²(RP²) 满射，因为 H²(RP¹)=0（RP¹ 为圆）。H²(S²,*)→H²(S²) 是同构。由自然交换图 q^* 满射到 Z/2。若自然分裂，S² 的 Ext 左项为零，分裂就是评价同构的逆；RP² 的 Hom 项为零，自然性会迫使 q^* 为零，矛盾。"
+    },
+    {
+      "relation_id": "mg:edcda6d7-62db-5527-b345-5a0b3980844c",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "strict_eligible": true,
+      "target_statement_hash": "a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "route_id": "TC205:TC-TOTAL",
+      "step_id": "TC205:TC-TOTAL:rows",
+      "step_text_hash": "0ca45f93b6d2230034d7c66f0ab050de0b6c95a82216c1c2e29338a1f8bf1c36",
+      "conditions": [
+        "链的 h,v 降度，上链的 h,v 升度；非增广双指标均 ≥0。每个双分量可为任意群的和或积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:edcda6d7-62db-5527-b345-5a0b3980844c",
+      "verification_level": "written_use_checked",
+      "actual_use": "增广行正合时，对一个总链周期，先处理最大 q 分量：其水平边界为零（无更高 q 竖直贡献），由该行正合取水平原像，减去其总边界，只会新增较低 q 分量，逐步消除。总上链同理从最小 q 开始，因为竖直上边界只提高 q。每个总度的 p≥−1、q≥0，故对角线有限，消除有限终止。锥无同调等价于增广准同构。"
+    },
+    {
+      "relation_id": "mg:91123384-9a1b-536a-9f55-c9b94893e145",
+      "source_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880",
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "strict_eligible": true,
+      "target_statement_hash": "196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "source_version_id": "mg:fe086c92-19f6-5a80-b551-99d87d1ff880@b0fd9d0337e89cb00b9d2c1150f3c0751e0b52c768439607d1351a2f8c0277c0",
+      "route_id": "TC205:TC-CECH-CHAINS",
+      "step_id": "TC205:TC-CECH-CHAINS:simplex",
+      "step_text_hash": "98e877bf933f67fe11c9c527f810a5d7f6d3b07dd558aab35a3916ca357ac122",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "开覆盖可无限。连续链的相同小链论证本身可用于一般拓扑空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:91123384-9a1b-536a-9f55-c9b94893e145",
+      "verification_level": "written_use_checked",
+      "actual_use": "对固定 q，按 M 中同一个小单形 σ 分解水平行。其出现的列标签是非空集合 J_σ={i:im σ⊂U_i} 的有限递增子集，交错边界与增广是该满单形的增广链。取一指标 j∈J_σ，插入到标签序列最前，再按排序取符号，若重复则取零；增广度将 σ 送至 j 栏。删除新插入项给恒等，其余删除与反序复合成对抵消，故为行收缩。公共面作为同一映射使用同一全局生成元，不依赖它从哪个交集出现。各水平链有限支撑，收缩良定义。取 Hom 到任意系数群仍有对偶收缩，直和变直积。"
+    },
+    {
+      "relation_id": "mg:f7ccee82-a089-568e-956d-44ca8b4c6615",
+      "source_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "strict_eligible": true,
+      "target_statement_hash": "196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "source_version_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0@ffb19fa74a29075baae6f5d9d9f852301e1606f2380d0b480c612855267ea206",
+      "route_id": "TC205:TC-CECH-CHAINS",
+      "step_id": "TC205:TC-CECH-CHAINS:small",
+      "step_text_hash": "daa95dddef2c334b4f57c5d24b71c868d05f972658409e3a7afbaffd1b0f22ed",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "开覆盖可无限。连续链的相同小链论证本身可用于一般拓扑空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:f7ccee82-a089-568e-956d-44ca8b4c6615",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一有限链，逐单形拉回开覆盖，Lebesgue 数和重心细分直径下降保证足够细分后各像在某一个开集内。支持保持同伦使细分前后同调相同，若小周期在全链中为边界，细分其有限填充链并用小链内的同伦改回原周期，故小链给同构。光滑情形所用仿射复合仍邻域可延拓，细分及其支持保持同伦限制到光滑链。此处无覆盖有限性假设。"
+    },
+    {
+      "relation_id": "mg:82dea99c-a292-5ea1-b77f-716daa6a29f2",
+      "source_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "strict_eligible": true,
+      "target_statement_hash": "196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "source_version_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8@d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "route_id": "TC205:TC-CECH-CHAINS",
+      "step_id": "TC205:TC-CECH-CHAINS:small",
+      "step_text_hash": "daa95dddef2c334b4f57c5d24b71c868d05f972658409e3a7afbaffd1b0f22ed",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "开覆盖可无限。连续链的相同小链论证本身可用于一般拓扑空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:82dea99c-a292-5ea1-b77f-716daa6a29f2",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一有限链，逐单形拉回开覆盖，Lebesgue 数和重心细分直径下降保证足够细分后各像在某一个开集内。支持保持同伦使细分前后同调相同，若小周期在全链中为边界，细分其有限填充链并用小链内的同伦改回原周期，故小链给同构。光滑情形所用仿射复合仍邻域可延拓，细分及其支持保持同伦限制到光滑链。此处无覆盖有限性假设。"
+    },
+    {
+      "relation_id": "mg:4a5c2de0-9455-5895-b71d-210d341c7b62",
+      "source_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92",
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "strict_eligible": true,
+      "target_statement_hash": "196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "source_version_id": "mg:133220c5-df47-58ed-a8c2-e52fca111c92@db340f7cfff6b2749f0437f7959dbac344fe106f82da4db6a4fb1cae9a998fa5",
+      "route_id": "TC205:TC-CECH-CHAINS",
+      "step_id": "TC205:TC-CECH-CHAINS:small",
+      "step_text_hash": "daa95dddef2c334b4f57c5d24b71c868d05f972658409e3a7afbaffd1b0f22ed",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "开覆盖可无限。连续链的相同小链论证本身可用于一般拓扑空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:4a5c2de0-9455-5895-b71d-210d341c7b62",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一有限链，逐单形拉回开覆盖，Lebesgue 数和重心细分直径下降保证足够细分后各像在某一个开集内。支持保持同伦使细分前后同调相同，若小周期在全链中为边界，细分其有限填充链并用小链内的同伦改回原周期，故小链给同构。光滑情形所用仿射复合仍邻域可延拓，细分及其支持保持同伦限制到光滑链。此处无覆盖有限性假设。"
+    },
+    {
+      "relation_id": "mg:1796c1f9-9676-5d32-b75e-d31bf017c8fe",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "strict_eligible": true,
+      "target_statement_hash": "196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "TC205:TC-CECH-CHAINS",
+      "step_id": "TC205:TC-CECH-CHAINS:total",
+      "step_text_hash": "90c0da48e8611619a44877c92fca953f683e00c4b0af38fe9117fb85084776d9",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "开覆盖可无限。连续链的相同小链论证本身可用于一般拓扑空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:1796c1f9-9676-5d32-b75e-d31bf017c8fe",
+      "verification_level": "written_use_checked",
+      "actual_use": "水平行正合由上面的收缩给出，总化的增广映射由双复形引理成为准同构。交集边界与普通或光滑的单形边界交换，故总化符号适用。"
+    },
+    {
+      "relation_id": "mg:148596c0-6301-5e2b-9c36-c10993424b62",
+      "source_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "target_id": "mg:a5060d7d-2d1d-5631-afc6-ebf4a15fc4e0",
+      "strict_eligible": true,
+      "target_statement_hash": "8d77b20630609949b7e78c524c142a238b275893096e1502100e2e04584da304",
+      "source_version_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc@683b7b573894d43d944a2d661297cdac551bd405aaef0a2ac6d0e1c1e21be12e",
+      "route_id": "TC205:TC-REL-SMOOTH",
+      "step_id": "TC205:TC-REL-SMOOTH:extend",
+      "step_text_hash": "5c55ec38d5f2e1c07c28636d9ad2f7ecdf5728a506c71c828d0205f0e0f42f7f",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "单个凸坐标图；闭集附近已有一份联合的光滑延拓。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:smooth"
+      ],
+      "review_id": "TC205:mg:148596c0-6301-5e2b-9c36-c10993424b62",
+      "verification_level": "written_use_checked",
+      "actual_use": "在仿射包 Σt_i=1 上，用 t↦(max(t_i,0)/Σmax(t_j,0)) 连续缩到 Δ，复合 f 的坐标图得到连续延拓。逐分量以非负紧支撑核光滑化；导数移到光滑核，因在 Δ 的某紧邻域上一致连续，误差受该邻域上的连续模控制，故在 Δ 一致趋零。紧像在凸开坐标域内部，误差充分小时，光滑坐标值也留在该域。"
+    },
+    {
+      "relation_id": "mg:d50b708e-0e70-51c3-a840-f96a5d1e29bb",
+      "source_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f",
+      "target_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf",
+      "strict_eligible": true,
+      "target_statement_hash": "6c94cbb21d94fd437b459cb886030aadbaa843df5a78602336ce582f5b048456",
+      "source_version_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f@8ceda5d591e5f990b7621681a4005950dfc13d2d41408d038a7cee271c7cb592",
+      "route_id": "TC205:TC-FORMS-ROWS",
+      "step_id": "TC205:TC-FORMS-ROWS:contract",
+      "step_text_hash": "5536a385d837625be0984412795d025ac3e8d78e122205892246e4d93b2df12a",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "使用积形成上链，覆盖可以无限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:d50b708e-0e70-51c3-a840-f96a5d1e29bb",
+      "verification_level": "written_use_checked",
+      "actual_use": "用交错指标，重复指标项为零。每项乘 ρ_j 后在交集之外延零，因其支撑在 U_j 内，局部光滑。局部有限保证求和良定义；在 p=0 时目标为全局形式。计算 hδc 时删首指标给 (Σρ_j)c=c；删其余各指标的项与 δhc 符号相反，逐项抵消。增广度的 hδ 也是恒等。"
+    },
+    {
+      "relation_id": "mg:5bd3656d-4da0-501c-bdb1-c3e36af3f11a",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf",
+      "strict_eligible": true,
+      "target_statement_hash": "6c94cbb21d94fd437b459cb886030aadbaa843df5a78602336ce582f5b048456",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "TC205:TC-FORMS-ROWS",
+      "step_id": "TC205:TC-FORMS-ROWS:total",
+      "step_text_hash": "6539bfb402555e2c53e32f33ef68036fbc69302e66f932180c12de81d07bfc27",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数光滑无边界流形。",
+        "使用积形成上链，覆盖可以无限。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "tc:cech"
+      ],
+      "review_id": "TC205:mg:5bd3656d-4da0-501c-bdb1-c3e36af3f11a",
+      "verification_level": "written_use_checked",
+      "actual_use": "外微分与限制交换；无需行收缩与外微分交换。应用增广行正合的总化引理，Ω^*(M)→Tot(Čech Ω^*) 为准同构。"
+    },
+    {
+      "relation_id": "mg:2e0989fc-2b49-5c95-aae0-db15c4c1e586",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "strict_eligible": true,
+      "target_statement_hash": "841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "route_id": "TC205:definition:TC-COCHAINS",
+      "step_id": "TC205:definition:TC-COCHAINS:SH-COMPLEX",
+      "step_text_hash": "d5e5b7d9ac2de15bd5f616d3c54c6280483a65e7b5a6d595b027a1d04e412b25",
+      "conditions": [
+        "任意拓扑空间；通常非约化。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "tc:uct"
+      ],
+      "review_id": "TC205:mg:2e0989fc-2b49-5c95-aae0-db15c4c1e586",
+      "verification_level": "definition_checked",
+      "actual_use": "以整数降次链复形为上链对偶的定义域。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

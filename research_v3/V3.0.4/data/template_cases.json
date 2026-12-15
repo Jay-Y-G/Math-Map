@@ -1,0 +1,185 @@
+[
+  {
+    "cross_rule_comparison": false,
+    "evidence": "Enumerate all four subsets; inclusion computed from set contents, not keyword.",
+    "example": "powerset",
+    "physical": {},
+    "scope": "P({a,b}) inclusion, finite teaching example",
+    "status": "candidate_checked_input",
+    "template": "order_dag"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "Enumerate all four subsets; inclusion computed from set contents, not keyword.",
+    "example": "powerset",
+    "physical": {},
+    "scope": "P({a,b}) inclusion, finite teaching example",
+    "status": "candidate_checked_input",
+    "template": "order_nested"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "Intersection {b} nonempty, neither contains other.",
+    "example": "nonlaminar",
+    "physical": {},
+    "scope": "finite subsets of {a,b,c}",
+    "status": "candidate_checked_input",
+    "template": "order_dag"
+  },
+  {
+    "example": "nonlaminar",
+    "reason": "nonlaminar family",
+    "requested_template": "order_nested",
+    "status": "fallback",
+    "template": "neutral_text"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "Direct subset comparisons.",
+    "example": "nested",
+    "physical": {},
+    "scope": "finite chain of subsets",
+    "status": "candidate_checked_input",
+    "template": "order_nested"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "Direct subset comparisons.",
+    "example": "nested",
+    "physical": {},
+    "scope": "finite chain of subsets",
+    "status": "candidate_checked_input",
+    "template": "order_dag"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "x=p+q; dot(p,q)=0; source mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "example": "projection",
+    "physical": {},
+    "scope": "R² Euclidean inner product, U=x-axis",
+    "status": "candidate_checked_input",
+    "template": "decomposition_vectors"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "x=p+q; dot(p,q)=0; source mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+    "example": "projection",
+    "physical": {},
+    "scope": "R² Euclidean inner product, U=x-axis",
+    "status": "candidate_checked_input",
+    "template": "decomposition_rooms"
+  },
+  {
+    "example": "oblique",
+    "reason": "nonorthogonal sample",
+    "requested_template": "decomposition_vectors",
+    "status": "fallback",
+    "template": "neutral_text"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "dot(p,q)=2; nonorthogonal negative.",
+    "example": "oblique",
+    "physical": {},
+    "scope": "R² nonorthogonal decomposition",
+    "status": "candidate_checked_input",
+    "template": "decomposition_rooms"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "x≥0: x²; x<0: −x²; f′=2|x|, derivative at zero of f′ fails.",
+    "example": "smooth",
+    "physical": {},
+    "scope": "f(x)=x|x|, x∈[-1,1], real coordinate; global C1 not C2",
+    "status": "candidate_checked_input",
+    "template": "continuity_profile"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "x≥0: x²; x<0: −x²; f′=2|x|, derivative at zero of f′ fails.",
+    "example": "smooth",
+    "physical": {},
+    "scope": "f(x)=x|x|, x∈[-1,1], real coordinate; global C1 not C2",
+    "status": "candidate_checked_input",
+    "template": "continuity_atlas"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": {
+      "display_id": "K-4A53BB639C",
+      "field": "statement",
+      "field_sha256": "f66d724c88129e548bbca4fe7fdd9aae3c48203c69985f1df7bc6408b609b7ed",
+      "hypotheses": [
+        "T:V→W 线性"
+      ],
+      "node_id": "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+      "quote": "v+ker T↦T(v) 给出 V/ker T≅im T；有限维时 dim(V/U)=dim V−dim U。",
+      "range": [
+        0,
+        55
+      ],
+      "scope": {
+        "hypotheses_text": "T:V→W 线性",
+        "policy": "仅此节点的明确前提有效；不从学科标签推定有限维、标量域或完备性"
+      }
+    },
+    "example": "equiv",
+    "physical": {},
+    "scope": "linear T:V→W, V/ker T ≅ im T; not identity",
+    "status": "candidate_checked_input",
+    "template": "equivalence_paired"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": {
+      "display_id": "K-4A53BB639C",
+      "field": "statement",
+      "field_sha256": "f66d724c88129e548bbca4fe7fdd9aae3c48203c69985f1df7bc6408b609b7ed",
+      "hypotheses": [
+        "T:V→W 线性"
+      ],
+      "node_id": "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+      "quote": "v+ker T↦T(v) 给出 V/ker T≅im T；有限维时 dim(V/U)=dim V−dim U。",
+      "range": [
+        0,
+        55
+      ],
+      "scope": {
+        "hypotheses_text": "T:V→W 线性",
+        "policy": "仅此节点的明确前提有效；不从学科标签推定有限维、标量域或完备性"
+      }
+    },
+    "example": "equiv",
+    "physical": {},
+    "scope": "linear T:V→W, V/ker T ≅ im T; not identity",
+    "status": "candidate_checked_input",
+    "template": "equivalence_passage"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "u=e^(−t)sin x+.5e^(−4t)sin2x solves heat equation and zero endpoints; finite modes only.",
+    "example": "fourier",
+    "physical": {},
+    "scope": "L=π, κ=1, t=.2, initial sin x+.5sin2x, homogeneous Dirichlet",
+    "status": "candidate_checked_input",
+    "template": "fourier_modal_profile"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "u=e^(−t)sin x+.5e^(−4t)sin2x solves heat equation and zero endpoints; finite modes only.",
+    "example": "fourier",
+    "physical": {},
+    "scope": "L=π, κ=1, t=.2, initial sin x+.5sin2x, homogeneous Dirichlet",
+    "status": "candidate_checked_input",
+    "template": "decomposition_rooms"
+  },
+  {
+    "cross_rule_comparison": false,
+    "evidence": "neutral source text display; no extra assertion",
+    "example": "neutral",
+    "physical": {},
+    "scope": "no mathematical claim beyond source text",
+    "status": "candidate_checked_input",
+    "template": "neutral_text"
+  }
+]

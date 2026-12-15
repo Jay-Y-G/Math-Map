@@ -1,0 +1,38 @@
+{
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "bindings": 2284,
+  "developer_exposed_regression": {
+    "FN": 3,
+    "FP": 2,
+    "TN": 4,
+    "TP": 3
+  },
+  "directions": {
+    "both_under_conditions": 12,
+    "not_asserted": 2773,
+    "source_to_target": 3391
+  },
+  "equivalence_count": 12,
+  "external_exposed_regression": {
+    "TN": 7,
+    "TP": 7
+  },
+  "implemented_pattern_families": 16,
+  "located": 2216,
+  "new_manual_dispositions": 14,
+  "note": "patterns only nominate candidates; external report examples were seen before design. No independent holdout or automatic confirmed labels.",
+  "old_instances": 35,
+  "scan_pair_counts": {
+    "abstain_no_supported_pattern": 39876,
+    "abstain_role_or_polarity": 47,
+    "candidate_needs_review": 1325,
+    "unknown_missing_statement": 96
+  },
+  "scanned_nodes": 2584,
+  "strict": 3391,
+  "template_cases": {
+    "candidate_checked_input": 15,
+    "fallback": 2
+  },
+  "unlocated": 1175
+}

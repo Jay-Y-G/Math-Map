@@ -1,0 +1,1093 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "82768c01cc714e3b52598aac5c2bd3aea57b304d52439c8e1092ead8229f4571",
+  "routes": {
+    "IM228:K-3162013EEC": {
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "content_hash": "e4f427bbb9d344c7dfa9b6d6e21621e8697d549c1c00ae0029c928147a3d1c27",
+      "steps": {
+        "IM228:K-3162013EEC:normalize": {
+          "text": "[normalize] 设 U⊂ℝⁿ 开、f∈C¹(U,ℝⁿ)、a∈U，令 A=Df(a) 可逆。向量取欧氏范数，矩阵取从属算子范数 ‖B‖=sup_{‖v‖≤1}‖Bv‖；缩放向量得 ‖Bv‖≤‖B‖‖v‖，连续两次作用得 ‖BC‖≤‖B‖‖C‖。令 T_y(x)=x−A⁻¹(f(x)−y)。直接对增量作线性近似，得 DT_y(x)=I−A⁻¹Df(x)，与 y 无关；由 A⁻¹ 单射，T_y(x)=x 当且仅当 f(x)=y。因 Df 连续且在 a 的值为 A，选 0<q<1（例如 1/2），再选 r>0 使闭球 B̄_r(a)⊂U 且在球上 ‖I−A⁻¹Df(x)‖≤q。实际选球时先取含 a 的导数估计开邻域，再取完全包含在其中的闭球。这是全闭球的统一控制，不是只用 DT_y(a)=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IM228:K-3162013EEC:segment": {
+          "text": "[segment] 若 x,z∈B̄_r(a)，则 γ(t)=z+t(x−z), 0≤t≤1，因球凸而始终在球内。多元链式法则给 (T_y∘γ)′(t)=DT_y(γ(t))(x−z)。在 [0,1] 对各实坐标用 Newton–Leibniz，得 T_y(x)−T_y(z)=∫₀¹ DT_y(γ(t))(x−z)dt。向量积分是逐坐标实积分；对各带标记 Riemann 和用范数三角不等式后取极限，即 ‖∫g‖≤∫‖g‖。因此 ‖T_y(x)−T_y(z)‖≤q‖x−z‖，同一 q 适用于所有 y。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 353
+        },
+        "IM228:K-3162013EEC:complete-ball": {
+          "text": "[complete-ball] ℝⁿ 的欧氏柯西列逐坐标柯西，因为任何坐标差的绝对值不大于向量差的范数。实数柯西准则给每一坐标的极限；从有限个坐标差平方和趋零，向量收敛于这些极限组成的点，所以欧氏空间完备。由反三角不等式 x↦‖x−a‖ 连续，B̄_r(a)={x:‖x−a‖≤r} 是闭集；完备空间的闭子空间判据给球完备。球含 a 因而非空。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 607
+        },
+        "IM228:K-3162013EEC:fixed-point": {
+          "text": "[fixed-point] 令 f(a) 的目标开球 V₀ 半径为 (1−q)r/‖A⁻¹‖（n≥1；n=0 时定理为空坐标空间上的恒等）。若 y∈V₀，则 ‖A⁻¹(y−f(a))‖<(1−q)r。因为 T_y(a)−a=A⁻¹(y−f(a))，每个闭球点 x 都满足 ‖T_y(x)−a‖≤q‖x−a‖+‖A⁻¹(y−f(a))‖<r。这样 T_y 确实是该非空完备闭球的自映射，且有 [segment] 的统一收缩常数。Banach 压缩映射定理给闭球内唯一不动点 g(y)；上述严格估计使它实际位于开球，并且 f(g(y))=y。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 781
+        },
+        "IM228:K-3162013EEC:derivative": {
+          "text": "[derivative] 给 y∈V₀，记 x=g(y)，并令 y+h∈V₀、k=g(y+h)−g(y)。由 [open-inverse] 有 ‖k‖≤C‖h‖；h≠0 时 k≠0。f 在开域的 Fréchet 可微性给 h=Df(x)k+r(k) 且 ‖r(k)‖/‖k‖→0。由 [invert-derivative-matrices] 可整理为 k−Df(x)⁻¹h=−Df(x)⁻¹r(k)，右边范数除以 ‖h‖ 后至多 C²‖r(k)‖/‖k‖，随 h→0 趋零。故 g 在 y 可微，Dg(y)=Df(g(y))⁻¹。没有预设 g 可微再对恒等式求导。上一步的逆矩阵连续性与 g 的连续性给 Dg 连续，所以 g 为 C¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 1748
+        }
+      }
+    },
+    "IM228:DG-CURVES": {
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "content_hash": "01ef7d0e3a4e93156ddfb6a1813e5dce05c8401d19850657782c6eebcfe14c97",
+      "steps": {
+        "IM228:DG-CURVES:germs": {
+          "text": "[germs] 按 DG-TANGENT，T_pM 是光滑函数芽代数 C∞_p(M) 到 ℝ 的线性点导子空间。芽 [f]_p 是定义于 p 邻域的光滑函数按在某个更小邻域上一致取等价类；加法、乘法、标量乘法可到共同邻域执行。在下文，f(p) 表示芽的值，局部坐标 x^i 也只作为芽出现。所用的是点导子的定义，坐标展开将在本证明中推导。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IM228:DG-CURVES:coordinate-change": {
+          "text": "[coordinate-change] 取内点图 φ:U→Ω（Ω⊂ℝⁿ 开），记 u₀=φ(p)、a_φ=(φ∘γ)′(0)，x^i=第 i 坐标∘φ。将 f∘γ 写成 (f∘φ⁻¹)∘(φ∘γ)，欧氏多元链式法则给 v_γ([f]_p)=Σ_i a_φ^i ∂_i(f∘φ⁻¹)(u₀)。若换到重叠图 ψ，过渡映射 ψ∘φ⁻¹ 光滑，链式法则给 a_ψ=D(ψ∘φ⁻¹)(u₀)a_φ；反向过渡的 Jacobian 与之互逆，因为两复合为恒等。由取 [x^i]_p 可读出 a_φ 每一分量，所以按所有函数芽导数相等定义的曲线等价，正好等于在任一图的坐标速度相等。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 442
+        },
+        "IM228:DG-CURVES:hadamard": {
+          "text": "[hadamard] 取任一函数芽 f 的代表，缩小坐标域到以 u₀ 为中心、闭包仍落在代表定义域的开球，记 F=f∘φ⁻¹。对球内 u，沿 s↦u₀+s(u−u₀)、0≤s≤1 的线段用 Newton–Leibniz，得到 F(u)−F(u₀)=Σ_i (u_i−u₀_i)H_i(u)，其中 H_i(u)=∫₀¹∂_iF(u₀+s(u−u₀))ds，H_i(u₀)=∂_iF(u₀)。这是一阶分解的实际等式，不将小 o 余项直接送入任意导子。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 727
+        },
+        "IM228:DG-CURVES:smooth-integral": {
+          "text": "[smooth-integral] H_i 确是光滑函数：固定球内一点，取其充分小闭邻域；s∈[0,1] 与该闭邻域的乘积为紧致度量空间。令 q(s,u)=∂_iF(u₀+s(u−u₀))。每个仅对 u 求的偏导在这个积集上连续，故一致连续。沿 u 的一个坐标，以 Newton–Leibniz 写差商为对该坐标偏导在短段的平均，这个平均随增量趋零一致于 s∈[0,1] 地趋向该偏导。积分误差至多其一致误差乘区间长度 1，故可逐次把每阶 u 的偏导移到积分号内；同样的一致连续性给所得积分的连续性。任意有限阶都可这样处理，因此 H_i∈C∞。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 952
+        }
+      }
+    },
+    "IM228:DG-LOCALINVERSE": {
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "content_hash": "97f44707f20ad517c78679d7063bfd00a43afded58ac7939e5f5d89cc733c93c",
+      "steps": {
+        "IM228:DG-LOCALINVERSE:chart-domain": {
+          "text": "[chart-domain] 令 q=F(p)。若 n=0，单点是开的，限制到 {p}→{q} 直接得到微分同胚。以下 n≥1，先取 p、q 处图 φ:P→ℝⁿ、ψ:Q→ℝⁿ。F 光滑因而连续，P∩F⁻¹(Q) 是含 p 的开集。在这块开集限制 φ 后，Q 内可写 F̃=ψ∘F∘φ⁻¹。用无边界图的开像和光滑映射坐标定义，F̃ 定义于 ℝⁿ 的开集且为 C∞；其值落在开集 ψ(Q)。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IM228:DG-LOCALINVERSE:intrinsic-jacobian": {
+          "text": "[intrinsic-jacobian] 以 x^i 为源坐标芽、y^j 为目标坐标芽。DG-TANGENT 的导子坐标基将 p 处导子 v 识别为列向量 (v(x^i))_i；目标处同理。DG-DIFFERENTIAL 的拉回定义给 (dF_p v)(y^j)=v(y^j∘F)=Σ_i v(x^i)∂_iF̃^j(φ(p))，故该坐标矩阵正是 D F̃(φ(p))。等价地，由流形切映射链式法则，它是 dψ_q∘dF_p∘d(φ⁻¹)_{φ(p)}；两侧坐标微分可逆，因为图和逆图光滑且其两方向复合为恒等。故 D F̃(φ(p)) 与 dF_p 同时可逆，不需以曲线速度构造切映射。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 195
+        },
+        "IM228:DG-LOCALINVERSE:euclidean-inverse": {
+          "text": "[euclidean-inverse] 由 D F̃(φ(p)) 可逆，调用同批 K-3162013EEC 的欧氏逆函数路线。由 [fixed-point]、[open-inverse]、[derivative] 的步骤，在开邻域 W∋φ(p)、Z∋ψ(q) 取得 F̃|_W:W→Z 的 C¹ 逆 H；所有 z∈Z 有 DH(z)=[D F̃(H(z))]⁻¹，且对应的 D F̃ 可逆。这里使用的是已有的可微性证明，不是先假定 H 可微再求其导数。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 490
+        },
+        "IM228:DG-LOCALINVERSE:smooth-pullback": {
+          "text": "[smooth-pullback] 由欧氏路线 [smooth-inverse] 中已证的 GL_n(ℝ) 求逆光滑性与导数公式补足 C∞。若 H 已为 C^k（k≥1），D F̃ 为 C∞，按有限阶复合链式及乘积法则，D F̃∘H 与其矩阵逆为 C^k；具体地，一阶链式给各导数是因子的有限和积，再逐次对这些因子求导，所得至 k 阶皆连续。故 DH 为 C^k，H 为 C^{k+1}；从 C¹ 起归纳得 H 为 C∞。令 U₀=φ⁻¹(W)、V₀=ψ⁻¹(Z)，两者在流形中开。F|_{U₀} 双射到 V₀，逆为 φ⁻¹∘H∘ψ，双向逐项复合验证互逆；其坐标表达为 H，换图只前后复合光滑过渡，故是 C∞ 微分同胚。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 718
+        }
+      }
+    },
+    "IM228:IM-BOUNDARY-VELOCITY": {
+      "target_id": "mg:d7cd0164-c67d-5f5f-8a50-6de672e53fcd",
+      "content_hash": "4e8749c406c60acd7dd1ead9c8f201b7fe409e82459a91baabcc42cb74c3849d",
+      "steps": {
+        "IM228:IM-BOUNDARY-VELOCITY:nonzero-derivation": {
+          "text": "[nonzero-derivation] 令 D([f]_0)=f′_+(0)。它等于任一欧氏光滑延拓在 0 的导数：延拓在足够小正半轴上相同，右差商一致。差商的和与乘积法则给线性和 Leibniz；对坐标芽 x 有 D([x]_0)=1，所以 D≠0。对延拓沿从 0 到 x 的闭段用 Newton–Leibniz，得到 f(x)=f(0)+xh(x)，其中 h(x)=∫₀¹f̃′(sx)ds 为光滑延拓函数（延拓是欧氏开域上的光滑函数，可完全照内点一阶分解的 [smooth-integral] 处理紧乘积上的差商），且 h(0)=f′_+(0)。任意导子 E 因此满足 E([f]_0)=f′_+(0)E([x]_0)，故是 D 的实倍数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 137
+        }
+      }
+    },
+    "IM228:IM-MANIFOLD-INVERSE": {
+      "target_id": "mg:9a66bd9d-3775-5ce3-ab40-bf87439710b9",
+      "content_hash": "201826f44c67cea6eb4ed61bb7498ca3f1239b0d685b7071009a535f4adfc25b",
+      "steps": {
+        "IM228:IM-MANIFOLD-INVERSE:circle": {
+          "text": "[circle] 任取 z₀∈S¹，以 z₀e^{iθ} 为源角坐标、z₀²e^{iα} 为目标角坐标，取 0<δ<π/2、|θ|<δ、|α|<2δ。两弧均有唯一小角度，平方恰将 θ 送到 2θ，导数为 2，局部逆 α↦α/2 光滑。对所选目标弧，另一支逆在 −z₀ 的对应弧；若 z²=w² 则 z=w 或 z=−w，这两个互不相交的源弧正好覆盖该目标弧的全部原像。任一目标点 e^{iβ} 均有原像 e^{iβ/2}，故这组目标弧覆盖整个圆周，映射为二重覆盖而非全局单射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:efb1e841-e9f2-5601-9a25-c70722aabd62",
+      "source_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:8f60f016-0caf-5fc8-8161-6032b06e0e08@bb6ab5eb3066a1925ee1caa811c9e6f90bf54bbe0c859336c147de3ceae31049",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:normalize",
+      "step_text_hash": "cc6dcea29133d4cb23e353949b046151b7170197e8c0a666e04bb1baf74d6028",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "ref:own"
+      ],
+      "review_id": "IM228:relation:K-8F60F0160C->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[normalize] 设 U⊂ℝⁿ 开、f∈C¹(U,ℝⁿ)、a∈U，令 A=Df(a) 可逆。向量取欧氏范数，矩阵取从属算子范数 ‖B‖=sup_{‖v‖≤1}‖Bv‖；缩放向量得 ‖Bv‖≤‖B‖‖v‖，连续两次作用得 ‖BC‖≤‖B‖‖C‖。令 T_y(x)=x−A⁻¹(f(x)−y)。直接对增量作线性近似，得 DT_y(x)=I−A⁻¹Df(x)，与 y 无关；由 A⁻¹ 单射，T_y(x)=x 当且仅当 f(x)=y。因 Df 连续且在 a 的值为 A，选 0<q<1（例如 1/2），再选 r>0 使闭球 B̄_r(a)⊂U 且在球上 ‖I−A⁻¹Df(x)‖≤q。实际选球时先取含 a 的导数估计开邻域，再取完全包含在其中的闭球。这是全闭球的统一控制，不是只用 DT_y(a)=0。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-8F60F0160C",
+        "statement": "线性 T:X→Y 有界指存在 C≥0 使 ‖Tx‖≤C‖x‖。算子范数 ‖T‖=sup_{‖x‖≤1}‖Tx‖；用闭单位球可兼容 X={0}。",
+        "hypotheses": [
+          "实／复赋范空间 X,Y"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:6a5b2bb1-8b5f-5b8e-b6f5-00acf217d8a2",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:segment",
+      "step_text_hash": "45b266bd30c586cc4ecc7fee810576b3d4cdfad6b03381fc031e602b4602115f",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "core:matrix"
+      ],
+      "review_id": "IM228:relation:K-3636A3AE6D->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[segment] 若 x,z∈B̄_r(a)，则 γ(t)=z+t(x−z), 0≤t≤1，因球凸而始终在球内。多元链式法则给 (T_y∘γ)′(t)=DT_y(γ(t))(x−z)。在 [0,1] 对各实坐标用 Newton–Leibniz，得 T_y(x)−T_y(z)=∫₀¹ DT_y(γ(t))(x−z)dt。向量积分是逐坐标实积分；对各带标记 Riemann 和用范数三角不等式后取极限，即 ‖∫g‖≤∫‖g‖。因此 ‖T_y(x)−T_y(z)‖≤q‖x−z‖，同一 q 适用于所有 y。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-3636A3AE6D",
+        "statement": "D(g∘f)(a)=Dg(f(a))∘Df(a)，所以 Jacobian 相乘。",
+        "hypotheses": [
+          "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-3636A3AE6D",
+        "path": [
+          "proofs",
+          2,
+          "text"
+        ],
+        "route_text_sha256": "caeff9b0f8042b675e88ec4a069e885ae2dda88b238096b3b613e87723d7419d"
+      }
+    },
+    {
+      "relation_id": "mg:e3112fa7-8e52-5e90-9e79-324c616a998e",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:segment",
+      "step_text_hash": "45b266bd30c586cc4ecc7fee810576b3d4cdfad6b03381fc031e602b4602115f",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "IM228:relation:K-DC647BF845->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[segment] 若 x,z∈B̄_r(a)，则 γ(t)=z+t(x−z), 0≤t≤1，因球凸而始终在球内。多元链式法则给 (T_y∘γ)′(t)=DT_y(γ(t))(x−z)。在 [0,1] 对各实坐标用 Newton–Leibniz，得 T_y(x)−T_y(z)=∫₀¹ DT_y(γ(t))(x−z)dt。向量积分是逐坐标实积分；对各带标记 Riemann 和用范数三角不等式后取极限，即 ‖∫g‖≤∫‖g‖。因此 ‖T_y(x)−T_y(z)‖≤q‖x−z‖，同一 q 适用于所有 y。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-DC647BF845",
+        "statement": "若F∈C¹([a,b])，则 ∫_a^b F′(x)dx=F(b)−F(a)。",
+        "hypotheses": [
+          "a<b有限；F在闭区间为C¹"
+        ],
+        "revision": 2,
+        "route_id": "ANALYSIS201:K-DC647BF845",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "a0dd228f78f716196911e0f9fd9ecd5be4315bb001ef3a24f101319794177f2f"
+      }
+    },
+    {
+      "relation_id": "mg:d68e1865-132e-5b81-936c-b396a4a23352",
+      "source_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:a9c3b93c-0745-5229-8fa0-016df3928939@987ded808702197ee3a4b1d37c7a903667662950fe81b4d499d81d0fd5e12226",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:complete-ball",
+      "step_text_hash": "eb1d23ff257aa147dd627565f28f14223fae01daa228e61321231d1275027680",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "ref:own",
+        "fc225:sequences"
+      ],
+      "review_id": "IM228:relation:K-A9C3B93C07->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[complete-ball] ℝⁿ 的欧氏柯西列逐坐标柯西，因为任何坐标差的绝对值不大于向量差的范数。实数柯西准则给每一坐标的极限；从有限个坐标差平方和趋零，向量收敛于这些极限组成的点，所以欧氏空间完备。由反三角不等式 x↦‖x−a‖ 连续，B̄_r(a)={x:‖x−a‖≤r} 是闭集；完备空间的闭子空间判据给球完备。球含 a 因而非空。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-A9C3B93C07",
+        "statement": "实数列收敛于实数当且仅当它是柯西列。",
+        "hypotheses": [
+          "实数完备性；通常绝对值度量"
+        ],
+        "revision": 2,
+        "route_id": "FC225:K-A9C3B93C07",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "b1f5430ba236ae151b4c5b43db57bd6b23dcbffc5d094ba679864a1377ad74e6"
+      }
+    },
+    {
+      "relation_id": "mg:15192291-5d01-5991-9780-4929af1fa0f4",
+      "source_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:8806b7c4-5e6b-5052-b27e-dde4a5cc99b9@de2dc13ab34a88ce9e038898969c7b9daf2a07300a404e65f9a05bb86d7898de",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:complete-ball",
+      "step_text_hash": "eb1d23ff257aa147dd627565f28f14223fae01daa228e61321231d1275027680",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "v13:wilkins-complete",
+        "v13:lebl-metric"
+      ],
+      "review_id": "IM228:relation:K-8806B7C45E->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[complete-ball] ℝⁿ 的欧氏柯西列逐坐标柯西，因为任何坐标差的绝对值不大于向量差的范数。实数柯西准则给每一坐标的极限；从有限个坐标差平方和趋零，向量收敛于这些极限组成的点，所以欧氏空间完备。由反三角不等式 x↦‖x−a‖ 连续，B̄_r(a)={x:‖x−a‖≤r} 是闭集；完备空间的闭子空间判据给球完备。球含 a 因而非空。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-8806B7C45E",
+        "statement": "在完备度量空间X中，A带子空间度量完备当且仅当A在X中闭。完备子空间在任意度量环境中都闭。",
+        "hypotheses": [
+          "指定具体度量；完备性不只是拓扑性质。"
+        ],
+        "revision": 2,
+        "route_id": "BC223:K-8806B7C45E",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "c022f8d80e99e60d78db103339b5fd1602d779e42200a22b7f4d2de7ca7cec88"
+      }
+    },
+    {
+      "relation_id": "mg:9d1dcfc1-0dca-55f5-a9ca-39834667edeb",
+      "source_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd@aada9964b7bb6e29d97ff03530cb337308d3dd257d181e2ee38f85d9b1675c6f",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:fixed-point",
+      "step_text_hash": "882fc8bae834415190d8dbb1c7fb587f1617a5f1b2af13d64e2cdf2579616393",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "ref:lebl-contraction"
+      ],
+      "review_id": "IM228:relation:K-813703B06F->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[fixed-point] 令 f(a) 的目标开球 V₀ 半径为 (1−q)r/‖A⁻¹‖（n≥1；n=0 时定理为空坐标空间上的恒等）。若 y∈V₀，则 ‖A⁻¹(y−f(a))‖<(1−q)r。因为 T_y(a)−a=A⁻¹(y−f(a))，每个闭球点 x 都满足 ‖T_y(x)−a‖≤q‖x−a‖+‖A⁻¹(y−f(a))‖<r。这样 T_y 确实是该非空完备闭球的自映射，且有 [segment] 的统一收缩常数。Banach 压缩映射定理给闭球内唯一不动点 g(y)；上述严格估计使它实际位于开球，并且 f(g(y))=y。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-813703B06F",
+        "statement": "非空完备度量空间X上的自映射T若满足 d(Tx,Ty)≤q d(x,y)、0≤q<1，则有唯一不动点；任意迭代x_{n+1}=Tx_n收敛于它。",
+        "hypotheses": [
+          "非空；完备；T:X→X；统一q<1"
+        ],
+        "revision": 2,
+        "route_id": "BC223:K-813703B06F",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "66e779db92c62ed25b5122ebda5db38a274c288fbbde67b014e4a75bb8b022ed"
+      }
+    },
+    {
+      "relation_id": "mg:168e83e5-f14a-53e7-a2c1-33d45120b521",
+      "source_id": "mg:fd554e58-3902-55d9-bdbe-c9e1379ff35c",
+      "target_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "strict_eligible": true,
+      "target_statement_hash": "8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "source_version_id": "mg:fd554e58-3902-55d9-bdbe-c9e1379ff35c@bd3a07c91ab2e6101e6fad71451b25413c8c701cb9d7d54e7d0a886269286ac1",
+      "route_id": "IM228:K-3162013EEC",
+      "step_id": "IM228:K-3162013EEC:derivative",
+      "step_text_hash": "3113043e8fd1cb9b430c4a53782038b20679c9da4eec1439ad06ddacf8e66a3e",
+      "conditions": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lebl-inverse",
+        "im228:toronto-implicit",
+        "web:multider"
+      ],
+      "review_id": "IM228:relation:K-FD554E5839->K-3162013EEC",
+      "verification_level": "written_use_checked",
+      "actual_use": "[derivative] 给 y∈V₀，记 x=g(y)，并令 y+h∈V₀、k=g(y+h)−g(y)。由 [open-inverse] 有 ‖k‖≤C‖h‖；h≠0 时 k≠0。f 在开域的 Fréchet 可微性给 h=Df(x)k+r(k) 且 ‖r(k)‖/‖k‖→0。由 [invert-derivative-matrices] 可整理为 k−Df(x)⁻¹h=−Df(x)⁻¹r(k)，右边范数除以 ‖h‖ 后至多 C²‖r(k)‖/‖k‖，随 h→0 趋零。故 g 在 y 可微，Dg(y)=Df(g(y))⁻¹。没有预设 g 可微再对恒等式求导。上一步的逆矩阵连续性与 g 的连续性给 Dg 连续，所以 g 为 C¹。",
+      "target_application_scope": [
+        "逆函数部分：实有限维；U⊂ℝⁿ 为开集，f:U→ℝⁿ 为 C¹，a∈U 且 Df(a) 作为线性映射可逆。结论仅在缩小的开放邻域间；f 为 Cᵏ（含 C∞）时局部逆同类。",
+        "参数隐函数部分：U⊂ℝᵐ⁺ⁿ 为开集，F:U→ℝⁿ 为 C¹，(a,b)∈U、F(a,b)=0，且仅待定变量的方阵 D_yF(a,b) 可逆。零集的唯一图像只在指定局部乘积邻域内。"
+      ],
+      "source_material": {
+        "alias": "K-FD554E5839",
+        "statement": "全微分的标准版本即有限维Fréchet线性近似；线性主部唯一。",
+        "hypotheses": [
+          "开域U⊆ℝn，f:U→ℝm"
+        ],
+        "revision": 2,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:cde07e99-76ae-5a1d-a515-9cf668f58b08",
+      "source_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "strict_eligible": true,
+      "target_statement_hash": "3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "source_version_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f@0878bfaf209de648fe79405001e5721bfc90cbc6cdcd1b39c65fd6fc2db9d1f7",
+      "route_id": "IM228:DG-CURVES",
+      "step_id": "IM228:DG-CURVES:germs",
+      "step_text_hash": "bca04ff54d01642a6b59b9a0c6dc5d09398bce482c39395660f4dd3029fb2c01",
+      "conditions": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "im228:karshon-tangent",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:derivation"
+      ],
+      "review_id": "IM228:relation:DG-TANGENT->DG-CURVES",
+      "verification_level": "written_use_checked",
+      "actual_use": "[germs] 按 DG-TANGENT，T_pM 是光滑函数芽代数 C∞_p(M) 到 ℝ 的线性点导子空间。芽 [f]_p 是定义于 p 邻域的光滑函数按在某个更小邻域上一致取等价类；加法、乘法、标量乘法可到共同邻域执行。在下文，f(p) 表示芽的值，局部坐标 x^i 也只作为芽出现。所用的是点导子的定义，坐标展开将在本证明中推导。",
+      "target_application_scope": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "source_material": {
+        "alias": "DG-TANGENT",
+        "statement": "T_pM由光滑函数芽代数C∞_p(M)到ℝ的线性导子v组成，满足v(fg)=f(p)v(g)+g(p)v(f)。坐标中v=Σvⁱ∂/∂xⁱ|p，维数n；无需嵌入。边界点用光滑延拓函数芽同样有n维切空间。",
+        "hypotheses": [
+          "实光滑n流形；芽定义避免全局代表问题"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:942b4e6e-6ffd-5098-8390-2ad8f2d92bc1",
+      "source_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c",
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "strict_eligible": true,
+      "target_statement_hash": "3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "source_version_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c@24f663b0fc504fe0b75d9730e5c8bb1b79ddf3aa846c11fd861aa7c718d96d50",
+      "route_id": "IM228:DG-CURVES",
+      "step_id": "IM228:DG-CURVES:coordinate-change",
+      "step_text_hash": "8c45d35f018d51da4205e60c1d491316b53b5ee75882ea1cfd70d82ff94d9f69",
+      "conditions": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "im228:karshon-tangent",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:atlas"
+      ],
+      "review_id": "IM228:relation:DG-ATLAS->DG-CURVES",
+      "verification_level": "written_use_checked",
+      "actual_use": "[coordinate-change] 取内点图 φ:U→Ω（Ω⊂ℝⁿ 开），记 u₀=φ(p)、a_φ=(φ∘γ)′(0)，x^i=第 i 坐标∘φ。将 f∘γ 写成 (f∘φ⁻¹)∘(φ∘γ)，欧氏多元链式法则给 v_γ([f]_p)=Σ_i a_φ^i ∂_i(f∘φ⁻¹)(u₀)。若换到重叠图 ψ，过渡映射 ψ∘φ⁻¹ 光滑，链式法则给 a_ψ=D(ψ∘φ⁻¹)(u₀)a_φ；反向过渡的 Jacobian 与之互逆，因为两复合为恒等。由取 [x^i]_p 可读出 a_φ 每一分量，所以按所有函数芽导数相等定义的曲线等价，正好等于在任一图的坐标速度相等。",
+      "target_application_scope": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "source_material": {
+        "alias": "DG-ATLAS",
+        "statement": "坐标图(U,φ)为局部同胚到ℝⁿ开集；图册覆盖M。重叠上的ψ∘φ⁻¹须为C∞微分同胚；一个图册的全部相容图组成唯一最大光滑图册。",
+        "hypotheses": [
+          "在固定拓扑流形上；过渡映射定义于重叠像开集"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:911d61d2-13d2-50c8-b7b6-25160bad8cc4",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "strict_eligible": true,
+      "target_statement_hash": "3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "IM228:DG-CURVES",
+      "step_id": "IM228:DG-CURVES:coordinate-change",
+      "step_text_hash": "8c45d35f018d51da4205e60c1d491316b53b5ee75882ea1cfd70d82ff94d9f69",
+      "conditions": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "im228:karshon-tangent",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "core:matrix"
+      ],
+      "review_id": "IM228:relation:K-3636A3AE6D->DG-CURVES",
+      "verification_level": "written_use_checked",
+      "actual_use": "[coordinate-change] 取内点图 φ:U→Ω（Ω⊂ℝⁿ 开），记 u₀=φ(p)、a_φ=(φ∘γ)′(0)，x^i=第 i 坐标∘φ。将 f∘γ 写成 (f∘φ⁻¹)∘(φ∘γ)，欧氏多元链式法则给 v_γ([f]_p)=Σ_i a_φ^i ∂_i(f∘φ⁻¹)(u₀)。若换到重叠图 ψ，过渡映射 ψ∘φ⁻¹ 光滑，链式法则给 a_ψ=D(ψ∘φ⁻¹)(u₀)a_φ；反向过渡的 Jacobian 与之互逆，因为两复合为恒等。由取 [x^i]_p 可读出 a_φ 每一分量，所以按所有函数芽导数相等定义的曲线等价，正好等于在任一图的坐标速度相等。",
+      "target_application_scope": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "source_material": {
+        "alias": "K-3636A3AE6D",
+        "statement": "D(g∘f)(a)=Dg(f(a))∘Df(a)，所以 Jacobian 相乘。",
+        "hypotheses": [
+          "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-3636A3AE6D",
+        "path": [
+          "proofs",
+          2,
+          "text"
+        ],
+        "route_text_sha256": "caeff9b0f8042b675e88ec4a069e885ae2dda88b238096b3b613e87723d7419d"
+      }
+    },
+    {
+      "relation_id": "mg:35eb95e0-4ca0-5811-9045-fd95f6b2e265",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "strict_eligible": true,
+      "target_statement_hash": "3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "IM228:DG-CURVES",
+      "step_id": "IM228:DG-CURVES:hadamard",
+      "step_text_hash": "038f466df83bef732035692a38ed75c4704b42d959a2bb45dc987eb5672fce75",
+      "conditions": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "im228:karshon-tangent",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "IM228:relation:K-DC647BF845->DG-CURVES",
+      "verification_level": "written_use_checked",
+      "actual_use": "[hadamard] 取任一函数芽 f 的代表，缩小坐标域到以 u₀ 为中心、闭包仍落在代表定义域的开球，记 F=f∘φ⁻¹。对球内 u，沿 s↦u₀+s(u−u₀)、0≤s≤1 的线段用 Newton–Leibniz，得到 F(u)−F(u₀)=Σ_i (u_i−u₀_i)H_i(u)，其中 H_i(u)=∫₀¹∂_iF(u₀+s(u−u₀))ds，H_i(u₀)=∂_iF(u₀)。这是一阶分解的实际等式，不将小 o 余项直接送入任意导子。",
+      "target_application_scope": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "source_material": {
+        "alias": "K-DC647BF845",
+        "statement": "若F∈C¹([a,b])，则 ∫_a^b F′(x)dx=F(b)−F(a)。",
+        "hypotheses": [
+          "a<b有限；F在闭区间为C¹"
+        ],
+        "revision": 2,
+        "route_id": "ANALYSIS201:K-DC647BF845",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "a0dd228f78f716196911e0f9fd9ecd5be4315bb001ef3a24f101319794177f2f"
+      }
+    },
+    {
+      "relation_id": "mg:7e552950-9a54-553a-8af7-4a7bb68f8126",
+      "source_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "target_id": "mg:af6247c5-c354-5112-88b2-f148cba22738",
+      "strict_eligible": true,
+      "target_statement_hash": "3c808a89ed1417bf12ab2212bc1611322d8fbbd7e14b2b4324c477a1061df672",
+      "source_version_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425@efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "route_id": "IM228:DG-CURVES",
+      "step_id": "IM228:DG-CURVES:smooth-integral",
+      "step_text_hash": "0294e4df9795c989888da3fd9c869a629fb1d0b040f600ede82d016eb5c2b833",
+      "conditions": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:velocity",
+        "im228:karshon-tangent",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor"
+      ],
+      "review_id": "IM228:relation:K-67330057B4->DG-CURVES",
+      "verification_level": "written_use_checked",
+      "actual_use": "[smooth-integral] H_i 确是光滑函数：固定球内一点，取其充分小闭邻域；s∈[0,1] 与该闭邻域的乘积为紧致度量空间。令 q(s,u)=∂_iF(u₀+s(u−u₀))。每个仅对 u 求的偏导在这个积集上连续，故一致连续。沿 u 的一个坐标，以 Newton–Leibniz 写差商为对该坐标偏导在短段的平均，这个平均随增量趋零一致于 s∈[0,1] 地趋向该偏导。积分误差至多其一致误差乘区间长度 1，故可逐次把每阶 u 的偏导移到积分号内；同样的一致连续性给所得积分的连续性。任意有限阶都可这样处理，因此 H_i∈C∞。",
+      "target_application_scope": [
+        "M 是有限维实光滑流形，Hausdorff、第二可数；p 是内点（允许 M 别处有边界）。",
+        "曲线参数域是包含 0 的双侧开区间；比较光滑函数芽，收缩到曲线落在其代表函数的定义域即可。",
+        "使用 DG-TANGENT 中的芽导子定义；不依赖全局函数延拓、光滑截断或分片单位。边界点的双侧曲线不属于实现所有向量的范围。"
+      ],
+      "source_material": {
+        "alias": "K-67330057B4",
+        "statement": "紧度量空间上的连续映射到度量空间必一致连续。",
+        "hypotheses": [
+          "源空间紧；连续性相对于给定度量"
+        ],
+        "revision": 3,
+        "route_id": "IC224:K-67330057B4",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "beadd3026920bb895defdd8219c492b2ec6dd6baaf6dc9674506d454b547b1c6"
+      }
+    },
+    {
+      "relation_id": "mg:ae8c6b89-ac74-595e-ac7c-f8966878084b",
+      "source_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:9cfe2511-57df-5204-aa09-4b45d8a8618c@24f663b0fc504fe0b75d9730e5c8bb1b79ddf3aa846c11fd861aa7c718d96d50",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:chart-domain",
+      "step_text_hash": "59b6e4adeed001c4c76388973c45b68e3a9a41ddaace6155d05f12f479ad9070",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:atlas"
+      ],
+      "review_id": "IM228:relation:DG-ATLAS->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[chart-domain] 令 q=F(p)。若 n=0，单点是开的，限制到 {p}→{q} 直接得到微分同胚。以下 n≥1，先取 p、q 处图 φ:P→ℝⁿ、ψ:Q→ℝⁿ。F 光滑因而连续，P∩F⁻¹(Q) 是含 p 的开集。在这块开集限制 φ 后，Q 内可写 F̃=ψ∘F∘φ⁻¹。用无边界图的开像和光滑映射坐标定义，F̃ 定义于 ℝⁿ 的开集且为 C∞；其值落在开集 ψ(Q)。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "DG-ATLAS",
+        "statement": "坐标图(U,φ)为局部同胚到ℝⁿ开集；图册覆盖M。重叠上的ψ∘φ⁻¹须为C∞微分同胚；一个图册的全部相容图组成唯一最大光滑图册。",
+        "hypotheses": [
+          "在固定拓扑流形上；过渡映射定义于重叠像开集"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:b1c0fc8f-510e-5683-b6b1-55d490937bdb",
+      "source_id": "mg:b3e9ad67-2170-5fd2-8cb0-4ed9c9b4e844",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:b3e9ad67-2170-5fd2-8cb0-4ed9c9b4e844@5c05df06c161b3051a27009af1a3526bd90e9db4f1ec31bc96dafea5b7d96d44",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:chart-domain",
+      "step_text_hash": "59b6e4adeed001c4c76388973c45b68e3a9a41ddaace6155d05f12f479ad9070",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:atlas"
+      ],
+      "review_id": "IM228:relation:DG-SMOOTHMAP->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[chart-domain] 令 q=F(p)。若 n=0，单点是开的，限制到 {p}→{q} 直接得到微分同胚。以下 n≥1，先取 p、q 处图 φ:P→ℝⁿ、ψ:Q→ℝⁿ。F 光滑因而连续，P∩F⁻¹(Q) 是含 p 的开集。在这块开集限制 φ 后，Q 内可写 F̃=ψ∘F∘φ⁻¹。用无边界图的开像和光滑映射坐标定义，F̃ 定义于 ℝⁿ 的开集且为 C∞；其值落在开集 ψ(Q)。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "DG-SMOOTHMAP",
+        "statement": "F:M→N光滑指每点邻域的坐标表达ψ∘F∘φ⁻¹为C∞，并要求连续以取得目标坐标域；微分同胚为光滑双射且逆光滑。局部微分同胚指每点有开邻域限制为微分同胚。",
+        "hypotheses": [
+          "边界图用光滑延拓定义；微分同胚不等于任意光滑双射"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:f829fb0e-3587-54f6-a5a6-b667e6e262eb",
+      "source_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:1a1cff37-610e-56f5-9c61-5c0819d2f14f@0878bfaf209de648fe79405001e5721bfc90cbc6cdcd1b39c65fd6fc2db9d1f7",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:intrinsic-jacobian",
+      "step_text_hash": "cccf193f75a13a9cc4e212c5b602aa9674d047e8d519541e059973de2bbd7c9f",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:derivation"
+      ],
+      "review_id": "IM228:relation:DG-TANGENT->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[intrinsic-jacobian] 以 x^i 为源坐标芽、y^j 为目标坐标芽。DG-TANGENT 的导子坐标基将 p 处导子 v 识别为列向量 (v(x^i))_i；目标处同理。DG-DIFFERENTIAL 的拉回定义给 (dF_p v)(y^j)=v(y^j∘F)=Σ_i v(x^i)∂_iF̃^j(φ(p))，故该坐标矩阵正是 D F̃(φ(p))。等价地，由流形切映射链式法则，它是 dψ_q∘dF_p∘d(φ⁻¹)_{φ(p)}；两侧坐标微分可逆，因为图和逆图光滑且其两方向复合为恒等。故 D F̃(φ(p)) 与 dF_p 同时可逆，不需以曲线速度构造切映射。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "DG-TANGENT",
+        "statement": "T_pM由光滑函数芽代数C∞_p(M)到ℝ的线性导子v组成，满足v(fg)=f(p)v(g)+g(p)v(f)。坐标中v=Σvⁱ∂/∂xⁱ|p，维数n；无需嵌入。边界点用光滑延拓函数芽同样有n维切空间。",
+        "hypotheses": [
+          "实光滑n流形；芽定义避免全局代表问题"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:e265ae1a-1938-5c52-a383-d6b18e299f9e",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:intrinsic-jacobian",
+      "step_text_hash": "cccf193f75a13a9cc4e212c5b602aa9674d047e8d519541e059973de2bbd7c9f",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:velocity"
+      ],
+      "review_id": "IM228:relation:DG-DIFFERENTIAL->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[intrinsic-jacobian] 以 x^i 为源坐标芽、y^j 为目标坐标芽。DG-TANGENT 的导子坐标基将 p 处导子 v 识别为列向量 (v(x^i))_i；目标处同理。DG-DIFFERENTIAL 的拉回定义给 (dF_p v)(y^j)=v(y^j∘F)=Σ_i v(x^i)∂_iF̃^j(φ(p))，故该坐标矩阵正是 D F̃(φ(p))。等价地，由流形切映射链式法则，它是 dψ_q∘dF_p∘d(φ⁻¹)_{φ(p)}；两侧坐标微分可逆，因为图和逆图光滑且其两方向复合为恒等。故 D F̃(φ(p)) 与 dF_p 同时可逆，不需以曲线速度构造切映射。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "DG-DIFFERENTIAL",
+        "statement": "F:M→N光滑，dF_p(v)(g)=v(g∘F)，是T_pM→T_F(p)N线性映射；坐标矩阵为Jacobian。函数f:M→ℝ的df_p是余切向量。",
+        "hypotheses": [
+          "同一光滑结构；内在映射与矩阵表示不同"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    },
+    {
+      "relation_id": "mg:dfdc2c1e-83b9-5ecb-a4bb-0206bc7a473f",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:intrinsic-jacobian",
+      "step_text_hash": "cccf193f75a13a9cc4e212c5b602aa9674d047e8d519541e059973de2bbd7c9f",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "v15dg:velocity"
+      ],
+      "review_id": "IM228:relation:DG-CHAIN->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[intrinsic-jacobian] 以 x^i 为源坐标芽、y^j 为目标坐标芽。DG-TANGENT 的导子坐标基将 p 处导子 v 识别为列向量 (v(x^i))_i；目标处同理。DG-DIFFERENTIAL 的拉回定义给 (dF_p v)(y^j)=v(y^j∘F)=Σ_i v(x^i)∂_iF̃^j(φ(p))，故该坐标矩阵正是 D F̃(φ(p))。等价地，由流形切映射链式法则，它是 dψ_q∘dF_p∘d(φ⁻¹)_{φ(p)}；两侧坐标微分可逆，因为图和逆图光滑且其两方向复合为恒等。故 D F̃(φ(p)) 与 dF_p 同时可逆，不需以曲线速度构造切映射。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "DG-CHAIN",
+        "statement": "光滑F:M→N、G:N→P满足d(G∘F)_p=dG_F(p)∘dF_p；恒等映射微分是恒等线性映射。",
+        "hypotheses": [
+          "复合可定义的光滑映射"
+        ],
+        "revision": 2,
+        "route_id": "CT210:DG-CHAIN",
+        "path": [
+          "proofs",
+          1,
+          "text"
+        ],
+        "route_text_sha256": "f71e06c9911c2d2db143c674ed138ee86a0e31547b8b0305522a8aca6ae10368"
+      }
+    },
+    {
+      "relation_id": "mg:c8ec0949-1b79-534a-a7f4-48f09523e35f",
+      "source_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:3162013e-ec6c-5742-8a9c-01dfada8e8fa@8ff8c729160f2135584d3825fc1199489bb64b4b240b634895a8a6e769242047",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:euclidean-inverse",
+      "step_text_hash": "66408edcb05efd8a3d1be78177e77b0f614edea378856e977246b0b19b1c8127",
+      "conditions": [
+        "两流形无边界；同维；C∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "im228:lebl-inverse",
+        "im228:toronto-implicit"
+      ],
+      "review_id": "IM228:relation:K-3162013EEC->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[euclidean-inverse] 由 D F̃(φ(p)) 可逆，调用同批 K-3162013EEC 的欧氏逆函数路线。由 [fixed-point]、[open-inverse]、[derivative] 的步骤，在开邻域 W∋φ(p)、Z∋ψ(q) 取得 F̃|_W:W→Z 的 C¹ 逆 H；所有 z∈Z 有 DH(z)=[D F̃(H(z))]⁻¹，且对应的 D F̃ 可逆。这里使用的是已有的可微性证明，不是先假定 H 可微再求其导数。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "K-3162013EEC",
+        "statement": "逆函数定理给 a 附近 C¹ 局部逆，并有 D(f⁻¹)(f(a))=(Df(a))⁻¹。隐函数版本 F(x,y)=0 要求关于 y 的方阵 D_yF 可逆。",
+        "hypotheses": [
+          "f:U⊆Rⁿ→Rⁿ 为 C¹，det Df(a)≠0"
+        ],
+        "revision": 2,
+        "route_id": "IM228:K-3162013EEC",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "e4f427bbb9d344c7dfa9b6d6e21621e8697d549c1c00ae0029c928147a3d1c27"
+      }
+    },
+    {
+      "relation_id": "mg:cfbba755-b3c5-5dfb-ae77-237ac8316fe2",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:c3c9dbca-1908-5aab-9b67-7b89d6f020e6",
+      "strict_eligible": true,
+      "target_statement_hash": "d86022d567af531974d14f0915e1c8e1633ee2d084f95d8d663b80fadb977049",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "IM228:DG-LOCALINVERSE",
+      "step_id": "IM228:DG-LOCALINVERSE:smooth-pullback",
+      "step_text_hash": "3400ac0e9964c314e9efedeac11d31817766bfcf9de0bfbc41b1c1aca002331c",
+      "conditions": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "im228:lee-manifold",
+        "im228:conrad-velocity",
+        "core:matrix"
+      ],
+      "review_id": "IM228:relation:K-3636A3AE6D->DG-LOCALINVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[smooth-pullback] 由欧氏路线 [smooth-inverse] 中已证的 GL_n(ℝ) 求逆光滑性与导数公式补足 C∞。若 H 已为 C^k（k≥1），D F̃ 为 C∞，按有限阶复合链式及乘积法则，D F̃∘H 与其矩阵逆为 C^k；具体地，一阶链式给各导数是因子的有限和积，再逐次对这些因子求导，所得至 k 阶皆连续。故 DH 为 C^k，H 为 C^{k+1}；从 C¹ 起归纳得 H 为 C∞。令 U₀=φ⁻¹(W)、V₀=ψ⁻¹(Z)，两者在流形中开。F|_{U₀} 双射到 V₀，逆为 φ⁻¹∘H∘ψ，双向逐项复合验证互逆；其坐标表达为 H，换图只前后复合光滑过渡，故是 C∞ 微分同胚。",
+      "target_application_scope": [
+        "M、N 是同维有限维实 C∞ 无边界流形，Hausdorff、第二可数；F:M→N 光滑，p∈M，dF_p 是实线性同构。",
+        "在 p 与 F(p) 的开邻域之间得到 C∞ 微分同胚；没有断言全局单射，也没有带边界推广。"
+      ],
+      "source_material": {
+        "alias": "K-3636A3AE6D",
+        "statement": "D(g∘f)(a)=Dg(f(a))∘Df(a)，所以 Jacobian 相乘。",
+        "hypotheses": [
+          "f:U⊆Rⁿ→R^m 在 a 可微，g 在 f(a) 的开邻域可微"
+        ],
+        "revision": 3,
+        "route_id": "CT210:K-3636A3AE6D",
+        "path": [
+          "proofs",
+          2,
+          "text"
+        ],
+        "route_text_sha256": "caeff9b0f8042b675e88ec4a069e885ae2dda88b238096b3b613e87723d7419d"
+      }
+    },
+    {
+      "relation_id": "mg:6c7dce86-f1ce-5b40-8bc6-8ef89cf912fc",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:d7cd0164-c67d-5f5f-8a50-6de672e53fcd",
+      "strict_eligible": true,
+      "target_statement_hash": "296cab810450dcb02332d41c7332957c3ee51e4691f651be5286d811484f513a",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "IM228:IM-BOUNDARY-VELOCITY",
+      "step_id": "IM228:IM-BOUNDARY-VELOCITY:nonzero-derivation",
+      "step_text_hash": "597cc123eb651adfbcb47ad1429fdd05b489aa775a9934f5470efaf141669460",
+      "conditions": [
+        "实半轴的标准带边界光滑结构；双侧曲线始终取值于半轴；函数芽按局部欧氏光滑延拓定义。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lee-manifold",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "IM228:relation:K-DC647BF845->IM-BOUNDARY-VELOCITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "[nonzero-derivation] 令 D([f]_0)=f′_+(0)。它等于任一欧氏光滑延拓在 0 的导数：延拓在足够小正半轴上相同，右差商一致。差商的和与乘积法则给线性和 Leibniz；对坐标芽 x 有 D([x]_0)=1，所以 D≠0。对延拓沿从 0 到 x 的闭段用 Newton–Leibniz，得到 f(x)=f(0)+xh(x)，其中 h(x)=∫₀¹f̃′(sx)ds 为光滑延拓函数（延拓是欧氏开域上的光滑函数，可完全照内点一阶分解的 [smooth-integral] 处理紧乘积上的差商），且 h(0)=f′_+(0)。任意导子 E 因此满足 E([f]_0)=f′_+(0)E([x]_0)，故是 D 的实倍数。",
+      "target_application_scope": [
+        "实半轴的标准带边界光滑结构；双侧曲线始终取值于半轴；函数芽按局部欧氏光滑延拓定义。"
+      ],
+      "source_material": {
+        "alias": "K-DC647BF845",
+        "statement": "若F∈C¹([a,b])，则 ∫_a^b F′(x)dx=F(b)−F(a)。",
+        "hypotheses": [
+          "a<b有限；F在闭区间为C¹"
+        ],
+        "revision": 2,
+        "route_id": "ANALYSIS201:K-DC647BF845",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "a0dd228f78f716196911e0f9fd9ecd5be4315bb001ef3a24f101319794177f2f"
+      }
+    },
+    {
+      "relation_id": "mg:3467570a-e6dd-5eb4-a3d7-9392cd62f8f9",
+      "source_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "target_id": "mg:d7cd0164-c67d-5f5f-8a50-6de672e53fcd",
+      "strict_eligible": true,
+      "target_statement_hash": "296cab810450dcb02332d41c7332957c3ee51e4691f651be5286d811484f513a",
+      "source_version_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425@efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "route_id": "IM228:IM-BOUNDARY-VELOCITY",
+      "step_id": "IM228:IM-BOUNDARY-VELOCITY:nonzero-derivation",
+      "step_text_hash": "597cc123eb651adfbcb47ad1429fdd05b489aa775a9934f5470efaf141669460",
+      "conditions": [
+        "实半轴的标准带边界光滑结构；双侧曲线始终取值于半轴；函数芽按局部欧氏光滑延拓定义。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lee-manifold",
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor"
+      ],
+      "review_id": "IM228:relation:K-67330057B4->IM-BOUNDARY-VELOCITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "[nonzero-derivation] 令 D([f]_0)=f′_+(0)。它等于任一欧氏光滑延拓在 0 的导数：延拓在足够小正半轴上相同，右差商一致。差商的和与乘积法则给线性和 Leibniz；对坐标芽 x 有 D([x]_0)=1，所以 D≠0。对延拓沿从 0 到 x 的闭段用 Newton–Leibniz，得到 f(x)=f(0)+xh(x)，其中 h(x)=∫₀¹f̃′(sx)ds 为光滑延拓函数（延拓是欧氏开域上的光滑函数，可完全照内点一阶分解的 [smooth-integral] 处理紧乘积上的差商），且 h(0)=f′_+(0)。任意导子 E 因此满足 E([f]_0)=f′_+(0)E([x]_0)，故是 D 的实倍数。",
+      "target_application_scope": [
+        "实半轴的标准带边界光滑结构；双侧曲线始终取值于半轴；函数芽按局部欧氏光滑延拓定义。"
+      ],
+      "source_material": {
+        "alias": "K-67330057B4",
+        "statement": "紧度量空间上的连续映射到度量空间必一致连续。",
+        "hypotheses": [
+          "源空间紧；连续性相对于给定度量"
+        ],
+        "revision": 3,
+        "route_id": "IC224:K-67330057B4",
+        "path": [
+          "proofs",
+          0,
+          "text"
+        ],
+        "route_text_sha256": "beadd3026920bb895defdd8219c492b2ec6dd6baaf6dc9674506d454b547b1c6"
+      }
+    },
+    {
+      "relation_id": "mg:bee7debb-a607-539a-9cbd-b1a92b6e4cb4",
+      "source_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3",
+      "target_id": "mg:9a66bd9d-3775-5ce3-ab40-bf87439710b9",
+      "strict_eligible": true,
+      "target_statement_hash": "347c2933ff2037b3ccbf9026b8b33e75c342a5d3f7965e7cab7f2268cc271c5e",
+      "source_version_id": "mg:a88d8fbe-0ed8-57f1-8302-f402fdd32df3@2fc6f8bc836ee7db73d25ada034578aac209d2e3948fabf902b48003309220c6",
+      "route_id": "IM228:IM-MANIFOLD-INVERSE",
+      "step_id": "IM228:IM-MANIFOLD-INVERSE:circle",
+      "step_text_hash": "4655741c631d98ed6ce23708db2188ae43bbaf574bab8eec671f6f92706eabc2",
+      "conditions": [
+        "圆周取标准无边界光滑结构；[0,∞) 取标准带边界结构。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "im228:lee-manifold",
+        "v15dg:velocity"
+      ],
+      "review_id": "IM228:relation:DG-DIFFERENTIAL->IM-MANIFOLD-INVERSE",
+      "verification_level": "written_use_checked",
+      "actual_use": "[circle] 任取 z₀∈S¹，以 z₀e^{iθ} 为源角坐标、z₀²e^{iα} 为目标角坐标，取 0<δ<π/2、|θ|<δ、|α|<2δ。两弧均有唯一小角度，平方恰将 θ 送到 2θ，导数为 2，局部逆 α↦α/2 光滑。对所选目标弧，另一支逆在 −z₀ 的对应弧；若 z²=w² 则 z=w 或 z=−w，这两个互不相交的源弧正好覆盖该目标弧的全部原像。任一目标点 e^{iβ} 均有原像 e^{iβ/2}，故这组目标弧覆盖整个圆周，映射为二重覆盖而非全局单射。",
+      "target_application_scope": [
+        "圆周取标准无边界光滑结构；[0,∞) 取标准带边界结构。"
+      ],
+      "source_material": {
+        "alias": "DG-DIFFERENTIAL",
+        "statement": "F:M→N光滑，dF_p(v)(g)=v(g∘F)，是T_pM→T_F(p)N线性映射；坐标矩阵为Jacobian。函数f:M→ℝ的df_p是余切向量。",
+        "hypotheses": [
+          "同一光滑结构；内在映射与矩阵表示不同"
+        ],
+        "revision": 1,
+        "route_id": null
+      }
+    }
+  ],
+  "legacy_proof_links": {}
+}

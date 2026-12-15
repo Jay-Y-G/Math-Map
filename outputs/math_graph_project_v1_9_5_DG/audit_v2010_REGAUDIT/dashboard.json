@@ -1,0 +1,805 @@
+{
+  "version": "2.0.10-REGAUDIT",
+  "counts": {
+    "nodes": 2460,
+    "relations": 5613,
+    "modules": 280,
+    "strict": 2874,
+    "domains": 17
+  },
+  "authority_sha256": "e13b233acc72b977a83d4d206922da4889b71fc4211d9e5d4eb3963a8166a300",
+  "fixed_before": {
+    "L1": 1,
+    "L2": 24,
+    "L3": 136,
+    "L4": 50
+  },
+  "fixed_after": {
+    "L1": 1,
+    "L2": 22,
+    "L3": 137,
+    "L4": 51
+  },
+  "added": {
+    "L2": 1,
+    "L3": 11,
+    "L4": 57
+  },
+  "all_modules": {
+    "L1": 1,
+    "L2": 23,
+    "L3": 148,
+    "L4": 108
+  },
+  "migrations": {
+    "l1_l2_to_l3": 2,
+    "l3_to_l4": 1,
+    "same_grade_improved_proof": 16,
+    "same_grade_expanded": 2
+  },
+  "proof_before": {
+    "external_reference": 8,
+    "outline": 505,
+    "proof_not_supplied": 348,
+    "reviewed_written": 190,
+    "reviewed_written_with_cited_premise": 11,
+    "source_support_without_proof": 1
+  },
+  "proof_current": {
+    "external_reference": 12,
+    "material_unclassified": 1,
+    "outline": 484,
+    "proof_not_supplied": 341,
+    "reviewed_written": 328,
+    "reviewed_written_with_cited_premise": 30
+  },
+  "strict_before": {
+    "legacy_linked_proof_object": 610,
+    "edge_rationale_only": 289,
+    "target_route_without_edge_step": 381,
+    "verified_step_binding": 989
+  },
+  "strict_current": {
+    "legacy_linked_proof_object": 569,
+    "verified_step_binding": 1647,
+    "edge_rationale_only": 277,
+    "target_route_without_edge_step": 381
+  },
+  "cross_before": 262,
+  "cross_current": 400,
+  "active": 904,
+  "active_by_priority": {
+    "P0": 1,
+    "P1": 94,
+    "P2": 809
+  },
+  "active_by_category": {
+    "未复核严格关系": 1,
+    "历史审计或证明待查": 124,
+    "未完成证明": 3,
+    "外部标准定理": 3,
+    "待复核原始关系": 765,
+    "缺系统主线": 7,
+    "未来扩展": 1
+  },
+  "external": [
+    {
+      "alias": "GT-PLANESEPARATION",
+      "id": "mg:7c9f2254-2698-5dd3-a711-0e1700fcfb08",
+      "strict_downstream": 4
+    },
+    {
+      "alias": "GT-FOUR",
+      "id": "mg:05a643ac-b6db-5732-8728-30b73fbcad9b",
+      "strict_downstream": 0
+    },
+    {
+      "alias": "GB-TRIANGULATION",
+      "id": "mg:de336eec-f941-53db-9877-bdbabc952460",
+      "strict_downstream": 9
+    },
+    {
+      "alias": "DR-PARTITION",
+      "id": "mg:e7ed8b16-d6cb-5ab1-85ff-44e51c5659c5",
+      "strict_downstream": 18
+    },
+    {
+      "alias": "CUP-GENERAL-RING",
+      "id": "mg:f69e24ee-9f75-5948-bac5-2ade88b8404a",
+      "strict_downstream": 0
+    },
+    {
+      "alias": "VB-THOM-GENERAL",
+      "id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_downstream": 7
+    },
+    {
+      "alias": "PDE-TRACE",
+      "id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "strict_downstream": 5
+    },
+    {
+      "alias": "AF-CLOSURE",
+      "id": "mg:02a0869c-f574-51b4-b5e2-1648ac1afc48",
+      "strict_downstream": 7
+    },
+    {
+      "alias": "TC-GOOD-COVER",
+      "id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811",
+      "strict_downstream": 29
+    },
+    {
+      "alias": "TC-PARTITION",
+      "id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f",
+      "strict_downstream": 25
+    },
+    {
+      "alias": "AN-MINKOWSKI",
+      "id": "mg:aa0f3ce9-25e0-5895-8496-c43811bea4ab",
+      "strict_downstream": 1
+    },
+    {
+      "alias": "CW-WHITNEY",
+      "id": "mg:04b882d4-f92f-51b3-87b4-8a2005ff81b5",
+      "strict_downstream": 2
+    }
+  ],
+  "checkpoints": [
+    {
+      "version": "2.0.0-CORE",
+      "scope": "五条核心旧证明与十条 P0 逐项处置",
+      "counts": {
+        "added_nodes": 0,
+        "modified_nodes": 28,
+        "added_relations": 3,
+        "new_strict": 3,
+        "lost_strict": 1,
+        "modules": 0,
+        "old_strict_closures_changed": 272,
+        "amended_proofs": 27
+      }
+    },
+    {
+      "version": "2.0.1-ANALYSIS-CORE",
+      "scope": "FTC、积分收敛、Baire、Hilbert 和紧自伴谱",
+      "counts": {
+        "added_nodes": 0,
+        "modified_nodes": 26,
+        "added_relations": 23,
+        "new_strict": 23,
+        "lost_strict": 0,
+        "modules": 0,
+        "old_strict_closures_changed": 119,
+        "amended_proofs": 26
+      }
+    },
+    {
+      "version": "2.0.2-PDE-WEAK",
+      "scope": "独立 Sobolev 与线性弱解主线，紧自伴谱接口",
+      "counts": {
+        "added_nodes": 25,
+        "modified_nodes": 2,
+        "added_relations": 89,
+        "new_strict": 82,
+        "lost_strict": 0,
+        "modules": 8,
+        "old_strict_closures_changed": 0,
+        "amended_proofs": 2
+      }
+    },
+    {
+      "version": "2.0.3-STOCH-MART",
+      "scope": "离散过程、停时和 L² 收敛",
+      "counts": {
+        "added_nodes": 25,
+        "modified_nodes": 2,
+        "added_relations": 79,
+        "new_strict": 77,
+        "lost_strict": 0,
+        "modules": 8,
+        "old_strict_closures_changed": 6,
+        "amended_proofs": 2
+      }
+    },
+    {
+      "version": "2.0.4-ALG-FUND",
+      "scope": "有限群和有限 Galois",
+      "counts": {
+        "added_nodes": 28,
+        "modified_nodes": 13,
+        "added_relations": 109,
+        "new_strict": 108,
+        "lost_strict": 0,
+        "modules": 8,
+        "old_strict_closures_changed": 15,
+        "amended_proofs": 13
+      }
+    },
+    {
+      "version": "2.0.5-TOPO-COEFF",
+      "scope": "整数 UCT、光滑小链、一般 de Rham 书面路线",
+      "counts": {
+        "added_nodes": 18,
+        "modified_nodes": 3,
+        "added_relations": 76,
+        "new_strict": 71,
+        "lost_strict": 0,
+        "modules": 7,
+        "old_strict_closures_changed": 17,
+        "amended_proofs": 3
+      }
+    },
+    {
+      "version": "2.0.6-NUM-ITER",
+      "scope": "精确 CG/PCG、谱误差与一维离散能量",
+      "counts": {
+        "added_nodes": 22,
+        "modified_nodes": 3,
+        "added_relations": 64,
+        "new_strict": 61,
+        "lost_strict": 0,
+        "modules": 9,
+        "old_strict_closures_changed": 0,
+        "amended_proofs": 3
+      }
+    },
+    {
+      "version": "2.0.7-OPT-CONVEX",
+      "scope": "分离、有限维凸对偶、KKT、LP 网络流",
+      "counts": {
+        "added_nodes": 26,
+        "modified_nodes": 0,
+        "added_relations": 64,
+        "new_strict": 55,
+        "lost_strict": 0,
+        "modules": 9,
+        "old_strict_closures_changed": 0,
+        "amended_proofs": 0
+      }
+    },
+    {
+      "version": "2.0.8-ALG-NUM",
+      "scope": "局部化、整扩张、整数环、理想分解及类群例",
+      "counts": {
+        "added_nodes": 24,
+        "modified_nodes": 23,
+        "added_relations": 73,
+        "new_strict": 70,
+        "lost_strict": 0,
+        "modules": 10,
+        "old_strict_closures_changed": 0,
+        "amended_proofs": 0
+      }
+    },
+    {
+      "version": "2.0.9-CW-ENTRY",
+      "scope": "整数第一类、曲率代表、Euler 比较、Bianchi",
+      "counts": {
+        "added_nodes": 18,
+        "modified_nodes": 0,
+        "added_relations": 57,
+        "new_strict": 56,
+        "lost_strict": 0,
+        "modules": 10,
+        "old_strict_closures_changed": 0,
+        "amended_proofs": 0
+      }
+    }
+  ],
+  "added_modules": [
+    {
+      "id": "PDE:A",
+      "name": "测试函数与弱导数",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "限一阶弱导数及本组局部例"
+    },
+    {
+      "id": "PDE:B",
+      "name": "Sobolev 空间与完备性",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "扩张、一般嵌入另建"
+    },
+    {
+      "id": "PDE:C",
+      "name": "Poincaré 与能量范数",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "去常数版本另建"
+    },
+    {
+      "id": "PDE:D",
+      "name": "Lax–Milgram 与变分构造",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "只到线性强制形式"
+    },
+    {
+      "id": "PDE:E",
+      "name": "Poisson 弱解与边界",
+      "domain": "dom:ode",
+      "coverage_level": "L3",
+      "core_gap": "Lipschitz 迹为外部定理；边界正则性未建"
+    },
+    {
+      "id": "PDE:F",
+      "name": "可测系数椭圆散度型问题",
+      "domain": "dom:ode",
+      "coverage_level": "L3",
+      "core_gap": "非对称、更广边界与正则性缺"
+    },
+    {
+      "id": "PDE:G",
+      "name": "一维弱解与非光滑实例",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "限定两个一维模型"
+    },
+    {
+      "id": "PDE:H",
+      "name": "解算子与紧自伴谱接口",
+      "domain": "dom:ode",
+      "coverage_level": "L4",
+      "core_gap": "非自伴和无界域未纳入"
+    },
+    {
+      "id": "SM:A",
+      "name": "过程、滤过与适应性",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "连续时间正则性另建"
+    },
+    {
+      "id": "SM:B",
+      "name": "条件期望与信息结构",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "一般正则条件分布另建"
+    },
+    {
+      "id": "SM:C",
+      "name": "鞅、差分与可预测变换",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "连续鞅未纳入"
+    },
+    {
+      "id": "SM:D",
+      "name": "平方可积鞅与正交结构",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "不能替代 L¹ 收敛"
+    },
+    {
+      "id": "SM:E",
+      "name": "停时、停时信息与停止过程",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "连续时间另建"
+    },
+    {
+      "id": "SM:F",
+      "name": "可选停止与可选采样",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "不是无条件停时交换"
+    },
+    {
+      "id": "SM:G",
+      "name": "失败条件与反例",
+      "domain": "dom:probability",
+      "coverage_level": "L4",
+      "core_gap": "所列有限类型"
+    },
+    {
+      "id": "SM:H",
+      "name": "Doob 分解、最大不等式与收敛",
+      "domain": "dom:probability",
+      "coverage_level": "L3",
+      "core_gap": "上穿及一般 L¹ 有界收敛缺"
+    },
+    {
+      "id": "AF:A",
+      "name": "群作用、共轭与类方程",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "有限群范围"
+    },
+    {
+      "id": "AF:B",
+      "name": "Cauchy 与 Sylow 定理",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "有限群范围"
+    },
+    {
+      "id": "AF:C",
+      "name": "有限群结构应用",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "一般有限群分类不在范围"
+    },
+    {
+      "id": "AF:D",
+      "name": "单扩张、扩张塔与分裂域",
+      "domain": "dom:algebra",
+      "coverage_level": "L2",
+      "core_gap": "塔式和分裂域主体分列旧 AB:E 与 AF:E/F"
+    },
+    {
+      "id": "AF:E",
+      "name": "可分、正规与 Galois 扩张",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "有限扩张范围"
+    },
+    {
+      "id": "AF:F",
+      "name": "根、嵌入与自同构计数",
+      "domain": "dom:algebra",
+      "coverage_level": "L3",
+      "core_gap": "代数闭包存在性引用外部"
+    },
+    {
+      "id": "AF:G",
+      "name": "固定域与有限 Galois 对应",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "使用已有闭包和嵌入结果"
+    },
+    {
+      "id": "AF:H",
+      "name": "具体扩张与有限域",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "非一般域扩张分类"
+    },
+    {
+      "id": "TC:A",
+      "name": "整数上链与自由分解",
+      "domain": "dom:topology",
+      "coverage_level": "L4",
+      "core_gap": "高阶导出函子未纳入"
+    },
+    {
+      "id": "TC:B",
+      "name": "上同调普遍系数定理",
+      "domain": "dom:topology",
+      "coverage_level": "L4",
+      "core_gap": "不声称自然分裂"
+    },
+    {
+      "id": "TC:C",
+      "name": "整数挠与 Smith 计算",
+      "domain": "dom:topology",
+      "coverage_level": "L4",
+      "core_gap": "有限链计算范围"
+    },
+    {
+      "id": "TC:D",
+      "name": "典型空间的系数对照",
+      "domain": "dom:topology",
+      "coverage_level": "L4",
+      "core_gap": "实例模块"
+    },
+    {
+      "id": "TC:E",
+      "name": "光滑奇异链与相对替换",
+      "domain": "dom:topology",
+      "coverage_level": "L3",
+      "core_gap": "一般角点逐单形相对延拓仍缺"
+    },
+    {
+      "id": "TC:F",
+      "name": "无限覆盖与 de Rham 比较",
+      "domain": "dom:topology",
+      "coverage_level": "L3",
+      "core_gap": "良好覆盖与分片单位技术前提外部"
+    },
+    {
+      "id": "TC:G",
+      "name": "相对上同调与 Thom 接口",
+      "domain": "dom:topology",
+      "coverage_level": "L3",
+      "core_gap": "一般 Thom 存在性尚未补证"
+    },
+    {
+      "id": "NI:A",
+      "name": "正定二次能量",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "有限维无约束 SPD"
+    },
+    {
+      "id": "NI:B",
+      "name": "最速下降与线搜索",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "精确算术"
+    },
+    {
+      "id": "NI:C",
+      "name": "Krylov 子空间与 Galerkin",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "有限维精确范围"
+    },
+    {
+      "id": "NI:D",
+      "name": "精确共轭梯度法",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "浮点 n 步终止不成立"
+    },
+    {
+      "id": "NI:E",
+      "name": "谱条件数与 Chebyshev 界",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "区间界与实际速度分开"
+    },
+    {
+      "id": "NI:F",
+      "name": "固定 SPD 预条件",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "可变预条件未建"
+    },
+    {
+      "id": "NI:G",
+      "name": "真实误差与后向误差",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "需谱与扰动条件"
+    },
+    {
+      "id": "NI:H",
+      "name": "浮点递推与停止判据",
+      "domain": "dom:numerical",
+      "coverage_level": "L3",
+      "core_gap": "一般有限精度收敛未建"
+    },
+    {
+      "id": "NI:I",
+      "name": "Poisson 离散与变分能量",
+      "domain": "dom:numerical",
+      "coverage_level": "L4",
+      "core_gap": "零迹引用，误差理论另建"
+    },
+    {
+      "id": "OC:A",
+      "name": "凸集、凸函数与最优性",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "开域与取到条件分开"
+    },
+    {
+      "id": "OC:B",
+      "name": "投影与分离",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "无限维分离另建"
+    },
+    {
+      "id": "OC:C",
+      "name": "次梯度与 Fenchel 共轭",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "双共轭另建"
+    },
+    {
+      "id": "OC:D",
+      "name": "拉格朗日对偶",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "当前实值原函数范围"
+    },
+    {
+      "id": "OC:E",
+      "name": "Slater 条件与强对偶",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "全空间实值；扩展值域未建"
+    },
+    {
+      "id": "OC:F",
+      "name": "KKT 条件",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "资格条件仅用于所述必要性"
+    },
+    {
+      "id": "OC:G",
+      "name": "凸二次规划",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "限仿射约束"
+    },
+    {
+      "id": "OC:H",
+      "name": "线性规划与网络流",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "最小费用流未建"
+    },
+    {
+      "id": "OC:I",
+      "name": "最小二乘与正则化",
+      "domain": "dom:optimization",
+      "coverage_level": "L4",
+      "core_gap": "不声称统计风险结论"
+    },
+    {
+      "id": "ANT:A",
+      "name": "理想运算与 Noether 条件",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "Hilbert 基与一般维数理论另建"
+    },
+    {
+      "id": "ANT:B",
+      "name": "局部化与局部环",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "平坦性和局部判据未纳入"
+    },
+    {
+      "id": "ANT:C",
+      "name": "整性与整闭",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "整扩张的谱映射性质另建"
+    },
+    {
+      "id": "ANT:D",
+      "name": "数域的迹、范数与判别式",
+      "domain": "dom:number",
+      "coverage_level": "L4",
+      "core_gap": "数域特征零范围"
+    },
+    {
+      "id": "ANT:E",
+      "name": "代数整数与整基",
+      "domain": "dom:number",
+      "coverage_level": "L4",
+      "core_gap": "固定数域基环 Z"
+    },
+    {
+      "id": "ANT:F",
+      "name": "Dedekind 整环与 DVR",
+      "domain": "dom:algebra",
+      "coverage_level": "L4",
+      "core_gap": "高维整闭环不在范围"
+    },
+    {
+      "id": "ANT:G",
+      "name": "二次数域整基",
+      "domain": "dom:number",
+      "coverage_level": "L4",
+      "core_gap": "二次域范围"
+    },
+    {
+      "id": "ANT:H",
+      "name": "元素与理想的分解",
+      "domain": "dom:number",
+      "coverage_level": "L4",
+      "core_gap": "限定 Z[√−5] 例"
+    },
+    {
+      "id": "ANT:I",
+      "name": "理想范数与类群",
+      "domain": "dom:number",
+      "coverage_level": "L3",
+      "core_gap": "Minkowski 几何前提引用"
+    },
+    {
+      "id": "ANT:J",
+      "name": "素数分解与剩余次数",
+      "domain": "dom:number",
+      "coverage_level": "L3",
+      "core_gap": "一般 Dedekind–Kummer 与不同理想未建"
+    },
+    {
+      "id": "CHW:A",
+      "name": "复线丛与 Hermitian 度量",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "分片单位引用，限光滑"
+    },
+    {
+      "id": "CHW:B",
+      "name": "Hermitian 联络与规范变换",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "只含线丛局部相容联络"
+    },
+    {
+      "id": "CHW:C",
+      "name": "整数 Čech 余循环与第一 Chern 类",
+      "domain": "dom:topology",
+      "coverage_level": "L4",
+      "core_gap": "良好细化为引用技术前提"
+    },
+    {
+      "id": "CHW:D",
+      "name": "Chern 曲率代表",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "曲率只检出实像"
+    },
+    {
+      "id": "CHW:E",
+      "name": "联络独立性",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "固定度量的直接证明"
+    },
+    {
+      "id": "CHW:F",
+      "name": "整数 Euler–Chern 比较",
+      "domain": "dom:topology",
+      "coverage_level": "L3",
+      "core_gap": "Whitney 嵌入和一般 Thom 定理为外部前提"
+    },
+    {
+      "id": "CHW:G",
+      "name": "线丛运算的第一 Chern 类",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "第一类范围"
+    },
+    {
+      "id": "CHW:H",
+      "name": "酉曲率与行列式线丛",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "仅第一 Chern 类"
+    },
+    {
+      "id": "CHW:I",
+      "name": "Bianchi 恒等式",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "一般不变多项式只是后续入口"
+    },
+    {
+      "id": "CHW:J",
+      "name": "球面、射影直线与挠类实例",
+      "domain": "dom:geometry",
+      "coverage_level": "L4",
+      "core_gap": "光滑实例，非线丛分类"
+    }
+  ],
+  "domain_names": {
+    "dom:math": "数学",
+    "dom:logic": "数理逻辑",
+    "dom:algebra": "代数学",
+    "dom:linear": "线性代数",
+    "dom:analysis": "数学分析",
+    "dom:functional": "泛函分析",
+    "dom:harmonic": "调和分析",
+    "dom:ode": "微分方程",
+    "dom:topology": "拓扑学",
+    "dom:geometry": "几何学",
+    "dom:number": "数论",
+    "dom:probability": "概率与统计",
+    "dom:combinatorics": "组合数学",
+    "dom:numerical": "数值数学",
+    "dom:measure": "测度论与Lebesgue积分",
+    "dom:complex": "复分析",
+    "dom:optimization": "优化与运筹"
+  },
+  "next": [
+    "核心证据与 MT-E-062",
+    "积分与多元微积分",
+    "测度微分和一致可积",
+    "L¹ 鞅与 Markov",
+    "Sobolev 迹与正则性",
+    "相对链与一般 Thom",
+    "复分析与 ODE",
+    "有限群表示与同调代数",
+    "数论分歧与解析入口",
+    "浮点迭代与数值误差"
+  ]
+}

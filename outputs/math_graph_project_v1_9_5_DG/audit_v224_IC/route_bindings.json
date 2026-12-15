@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "39b2abc052adb7c6440e674533e9d688521ad5b87dace7194dd72511cea3b5c5",
+  "routes": {
+    "IC224:K-2ECA052C93": {
+      "target_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "content_hash": "828b1ec69816a3c633dc25bdd94950c48e4c85c1214a45ae7ff66c28e43d5c4a",
+      "steps": {
+        "IC224:K-2ECA052C93:convention": {
+          "text": "[convention] 令 F=ℝ 或 ℂ，内积第一槽线性，第二槽共轭线性：⟨ax+by,z⟩=a⟨x,z⟩+b⟨y,z⟩，⟨x,ay+bz⟩=ā⟨x,y⟩+b̄⟨x,z⟩。共轭对称给 ⟨y,x⟩=overline(⟨x,y⟩)。正定性给 q(x)=⟨x,x⟩≥0，且 q(x)=0 当且仅当 x=0；实情形共轭为恒等。先记 N(x)=√q(x)，尚未使用任何范数三角不等式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "IC224:K-1E57F8FC79": {
+      "target_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "content_hash": "b29b3375122003e093f7270272153d67f061ac12a346086037f9a95071e54d2b",
+      "steps": {
+        "IC224:K-1E57F8FC79:relative-open": {
+          "text": "[relative-open] 取 f(K) 子空间的任意相对开覆盖 {V_α}。由子空间拓扑，对每个 α 可写 V_α=f(K)∩U_α，其中 U_α 在 Y 中开。由 f 连续，f⁻¹(U_α) 在 X 中开，故 W_α=K∩f⁻¹(U_α) 在 K 中相对开。这正是 f|_K 对 V_α 的原像，不要求 V_α 本身在 Y 中开。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IC224:K-1E57F8FC79:finite-subcover": {
+          "text": "[finite-subcover] 任取 x∈K，其像 f(x) 落在某个 V_α，故 x∈W_α。由 K 的开覆盖紧致性，有限多个 W_α₁,…,W_αₙ 覆盖 K；K=∅ 时可取空子族。若 y∈f(K)，取 x∈K 使 y=f(x)，则 x 落在某个被选 W_αⱼ 内，从而 y∈V_αⱼ。这同一有限下标族给出 f(K) 的有限子覆盖。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 171
+        }
+      }
+    },
+    "IC224:K-67330057B4": {
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "content_hash": "beadd3026920bb895defdd8219c492b2ec6dd6baaf6dc9674506d454b547b1c6",
+      "steps": {
+        "IC224:K-67330057B4:metric-balls": {
+          "text": "[metric-balls] 若 K 为空，结论空真。给 ε>0，连续性使 f⁻¹(B_Y(f(x),ε/2)) 是含 x 的开集；度量开球为邻域基，故可取 r_x>0，使 d(x,y)<2r_x 时 d_Y(f(x),f(y))<ε/2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IC224:K-67330057B4:uniform-radius": {
+          "text": "[uniform-radius] 由紧致性，从 {B_K(x,r_x):x∈K} 中取有限子覆盖，记中心 x_1,…,x_n，令 δ=min_j r_{x_j}>0。若 d(a,b)<δ，选 j 使 d(a,x_j)<r_{x_j}，由三角不等式得 d(b,x_j)<2r_{x_j}。因此 d_Y(f(a),f(b))≤d_Y(f(a),f(x_j))+d_Y(f(x_j),f(b))<ε。δ 与 a,b 无关。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "CT210:K-869DC715EA": {
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "content_hash": "0b7a5611407a56f95e8e33b0de0987884bc3828cc045de75439e438ce968b366",
+      "steps": {
+        "CT210:K-869DC715EA:IMAGE": {
+          "text": "[IMAGE] 设 K 非空紧、f:K→ℝ 连续。连续像紧定理给 S=f(K) 紧；任一覆盖 S 的开覆盖的逆像覆盖 K，故存在有限子覆盖。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CT210:K-869DC715EA:EXTREMA": {
+          "text": "[EXTREMA] 由 ℝ 中 Heine–Borel 的紧⇒闭且有界方向，S 有界且闭。实数完备性给 s=sup S、t=inf S；每个 ε>0 下 S 分别与 (s−ε,s+ε)、(t−ε,t+ε) 相交，故 s,t∈S。由像定义存在 x_max,x_min∈K 取得二值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "ANALYSIS201:FA-RIESZ": {
+      "target_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "content_hash": "13b35672ec8e49368ce786568eac8347dde2dfa9ce65eb9e123462ce39e599da",
+      "steps": {
+        "ANALYSIS201:FA-RIESZ:normalize": {
+          "text": "[normalize] 令 y=overline(f(u))u/‖u‖²，则第二槽的共轭把系数变回 f(u)/‖u‖²，故 f(x)=⟨x,y⟩；实情形共轭无效。若 y,y′ 都表示 f，代入 x=y−y′ 得 ‖y−y′‖²=0。由 Cauchy–Schwarz，‖f‖≤‖y‖；若 y≠0，令 x=y/‖y‖ 给等号，零泛函亦然。由第二槽共轭线性，复情形 y↦f_y 是共轭线性等距对应。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 172
+        }
+      }
+    },
+    "PDE202:PDE-LAXMILGRAM": {
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "content_hash": "076732c2e40974738bee421e11973753e1519ddb2be3c624b4ec3fb7116d3fb5",
+      "steps": {
+        "PDE202:PDE-LAXMILGRAM:range": {
+          "text": "[range] 由 α‖u‖²≤Re⟨Au,u⟩≤‖Au‖‖u‖ 得 ‖Au‖≥α‖u‖。故 A 单射；若 Au_j 收敛则 u_j Cauchy，在完备 H 中收敛到 u，有界性给 Au_j→Au，所以值域闭。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 156
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:9c2524c3-fc23-579b-a740-9e0cd10c051e",
+      "source_id": "mg:0fed823e-868e-59aa-a92e-d2ea8cd62928",
+      "target_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "strict_eligible": true,
+      "target_statement_hash": "922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "source_version_id": "mg:0fed823e-868e-59aa-a92e-d2ea8cd62928@b58e25bf694fa50564a2b9fe9d1b0686a8819f7f9a65c5cd60483c4ff4c7c031",
+      "route_id": "IC224:K-2ECA052C93",
+      "step_id": "IC224:K-2ECA052C93:convention",
+      "step_text_hash": "c654a8f2e6f306f9451d2dd1edf74b3fdea1fd010e9c0105a72fee9c119c21f8",
+      "conditions": [
+        "V 为实复内积空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ic224:inner-product"
+      ],
+      "review_id": "IC224:relation:K-0FED823E86->K-2ECA052C93",
+      "verification_level": "written_use_checked",
+      "actual_use": "[convention] 令 F=ℝ 或 ℂ，内积第一槽线性，第二槽共轭线性：⟨ax+by,z⟩=a⟨x,z⟩+b⟨y,z⟩，⟨x,ay+bz⟩=ā⟨x,y⟩+b̄⟨x,z⟩。共轭对称给 ⟨y,x⟩=overline(⟨x,y⟩)。正定性给 q(x)=⟨x,x⟩≥0，且 q(x)=0 当且仅当 x=0；实情形共轭为恒等。先记 N(x)=√q(x)，尚未使用任何范数三角不等式。"
+    },
+    {
+      "relation_id": "mg:31207ba0-1ea7-59d7-af0b-7688596777cc",
+      "source_id": "mg:fb5a76d6-2a0b-5aa5-b314-023fc708acba",
+      "target_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "strict_eligible": true,
+      "target_statement_hash": "8cd5f7cb5d5e930a8a6f1a962f645af3050e4eece9537db21af0c170593efe77",
+      "source_version_id": "mg:fb5a76d6-2a0b-5aa5-b314-023fc708acba@dafa70a8f64bd950caef3ab4f3217f0eb8d25eef50748973816cd4e4e5f3ae02",
+      "route_id": "IC224:K-1E57F8FC79",
+      "step_id": "IC224:K-1E57F8FC79:relative-open",
+      "step_text_hash": "e5f940a8e50e6e59eb9c050a1d1e3a360e807ee6c91fb924b3be925154296b6e",
+      "conditions": [
+        "X,Y 为拓扑空间；K 子空间开覆盖紧致；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top3",
+        "v13:lebl-metric",
+        "ic224:compact",
+        "v13:sharifi-top1"
+      ],
+      "review_id": "IC224:relation:K-FB5A76D62A->K-1E57F8FC79",
+      "verification_level": "written_use_checked",
+      "actual_use": "[relative-open] 取 f(K) 子空间的任意相对开覆盖 {V_α}。由子空间拓扑，对每个 α 可写 V_α=f(K)∩U_α，其中 U_α 在 Y 中开。由 f 连续，f⁻¹(U_α) 在 X 中开，故 W_α=K∩f⁻¹(U_α) 在 K 中相对开。这正是 f|_K 对 V_α 的原像，不要求 V_α 本身在 Y 中开。"
+    },
+    {
+      "relation_id": "mg:2ef5ce26-b0a6-50e9-9c43-7a700abc1b4d",
+      "source_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b",
+      "target_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "strict_eligible": true,
+      "target_statement_hash": "8cd5f7cb5d5e930a8a6f1a962f645af3050e4eece9537db21af0c170593efe77",
+      "source_version_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b@aec4329c26fdcc98ff92a79fbd6f1589f276dc33ade947db7381dd5c9992be98",
+      "route_id": "IC224:K-1E57F8FC79",
+      "step_id": "IC224:K-1E57F8FC79:relative-open",
+      "step_text_hash": "e5f940a8e50e6e59eb9c050a1d1e3a360e807ee6c91fb924b3be925154296b6e",
+      "conditions": [
+        "X,Y 为拓扑空间；K 子空间开覆盖紧致；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top3",
+        "v13:lebl-metric",
+        "ic224:compact",
+        "v13:sharifi-top2",
+        "v13:wilkins-metric"
+      ],
+      "review_id": "IC224:relation:K-6B37020EA3->K-1E57F8FC79",
+      "verification_level": "written_use_checked",
+      "actual_use": "[relative-open] 取 f(K) 子空间的任意相对开覆盖 {V_α}。由子空间拓扑，对每个 α 可写 V_α=f(K)∩U_α，其中 U_α 在 Y 中开。由 f 连续，f⁻¹(U_α) 在 X 中开，故 W_α=K∩f⁻¹(U_α) 在 K 中相对开。这正是 f|_K 对 V_α 的原像，不要求 V_α 本身在 Y 中开。"
+    },
+    {
+      "relation_id": "mg:2d60af1a-9a4c-5b65-8130-02fd47d249f8",
+      "source_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983",
+      "target_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "strict_eligible": true,
+      "target_statement_hash": "8cd5f7cb5d5e930a8a6f1a962f645af3050e4eece9537db21af0c170593efe77",
+      "source_version_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983@afc613353887ea57e800247b5533df09f537f376297e5228e7722806631110a8",
+      "route_id": "IC224:K-1E57F8FC79",
+      "step_id": "IC224:K-1E57F8FC79:finite-subcover",
+      "step_text_hash": "fd513d2a0465dcce7e3ddce4e323328fc7c3e72cdaa79be59fc343354162a707",
+      "conditions": [
+        "X,Y 为拓扑空间；K 子空间开覆盖紧致；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top3",
+        "v13:lebl-metric",
+        "ic224:compact"
+      ],
+      "review_id": "IC224:relation:K-62976A0270->K-1E57F8FC79",
+      "verification_level": "written_use_checked",
+      "actual_use": "[finite-subcover] 任取 x∈K，其像 f(x) 落在某个 V_α，故 x∈W_α。由 K 的开覆盖紧致性，有限多个 W_α₁,…,W_αₙ 覆盖 K；K=∅ 时可取空子族。若 y∈f(K)，取 x∈K 使 y=f(x)，则 x 落在某个被选 W_αⱼ 内，从而 y∈V_αⱼ。这同一有限下标族给出 f(K) 的有限子覆盖。"
+    },
+    {
+      "relation_id": "mg:35383ab5-6a50-5c02-b153-710486da530d",
+      "source_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b",
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "strict_eligible": true,
+      "target_statement_hash": "efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "source_version_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b@aec4329c26fdcc98ff92a79fbd6f1589f276dc33ade947db7381dd5c9992be98",
+      "route_id": "IC224:K-67330057B4",
+      "step_id": "IC224:K-67330057B4:metric-balls",
+      "step_text_hash": "17e87d57ba118644fb8d15dc3f465d08582f146589163731b7b5e8a16d1ceeca",
+      "conditions": [
+        "紧致度量空间 K；度量目标 Y；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor",
+        "v13:sharifi-top2",
+        "v13:wilkins-metric"
+      ],
+      "review_id": "IC224:relation:K-6B37020EA3->K-67330057B4",
+      "verification_level": "written_use_checked",
+      "actual_use": "[metric-balls] 若 K 为空，结论空真。给 ε>0，连续性使 f⁻¹(B_Y(f(x),ε/2)) 是含 x 的开集；度量开球为邻域基，故可取 r_x>0，使 d(x,y)<2r_x 时 d_Y(f(x),f(y))<ε/2。"
+    },
+    {
+      "relation_id": "mg:4daae56b-ec65-558b-b248-8ffcf0260662",
+      "source_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83",
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "strict_eligible": true,
+      "target_statement_hash": "efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "source_version_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83@4bc414b5a32db57a9cf4ba8bdff72a955406328c1aaefecd7698f91a52959d7b",
+      "route_id": "IC224:K-67330057B4",
+      "step_id": "IC224:K-67330057B4:metric-balls",
+      "step_text_hash": "17e87d57ba118644fb8d15dc3f465d08582f146589163731b7b5e8a16d1ceeca",
+      "conditions": [
+        "紧致度量空间 K；度量目标 Y；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor",
+        "ref:own"
+      ],
+      "review_id": "IC224:relation:K-842B137E20->K-67330057B4",
+      "verification_level": "written_use_checked",
+      "actual_use": "[metric-balls] 若 K 为空，结论空真。给 ε>0，连续性使 f⁻¹(B_Y(f(x),ε/2)) 是含 x 的开集；度量开球为邻域基，故可取 r_x>0，使 d(x,y)<2r_x 时 d_Y(f(x),f(y))<ε/2。"
+    },
+    {
+      "relation_id": "mg:0d44eeeb-b5f1-5d1b-8b93-a992c1c790f6",
+      "source_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983",
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "strict_eligible": true,
+      "target_statement_hash": "efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "source_version_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983@afc613353887ea57e800247b5533df09f537f376297e5228e7722806631110a8",
+      "route_id": "IC224:K-67330057B4",
+      "step_id": "IC224:K-67330057B4:uniform-radius",
+      "step_text_hash": "fad57b3e6a032c7ec788ed67e29252f70a5d5eb0f2f0bbca8bc7a178f089af28",
+      "conditions": [
+        "紧致度量空间 K；度量目标 Y；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor",
+        "v13:sharifi-top3",
+        "v13:lebl-metric"
+      ],
+      "review_id": "IC224:relation:K-62976A0270->K-67330057B4",
+      "verification_level": "written_use_checked",
+      "actual_use": "[uniform-radius] 由紧致性，从 {B_K(x,r_x):x∈K} 中取有限子覆盖，记中心 x_1,…,x_n，令 δ=min_j r_{x_j}>0。若 d(a,b)<δ，选 j 使 d(a,x_j)<r_{x_j}，由三角不等式得 d(b,x_j)<2r_{x_j}。因此 d_Y(f(a),f(b))≤d_Y(f(a),f(x_j))+d_Y(f(x_j),f(b))<ε。δ 与 a,b 无关。"
+    },
+    {
+      "relation_id": "mg:7f2f5d5b-ae56-55ca-b5ae-492467c1ad91",
+      "source_id": "mg:a4470b2c-0680-56aa-b421-3029797d2993",
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "strict_eligible": true,
+      "target_statement_hash": "efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "source_version_id": "mg:a4470b2c-0680-56aa-b421-3029797d2993@e8799d8a531657758f1fdf45daa801463059b5b41b67be45d5f6483d3da7a5b6",
+      "route_id": "IC224:K-67330057B4",
+      "step_id": "IC224:K-67330057B4:uniform-radius",
+      "step_text_hash": "fad57b3e6a032c7ec788ed67e29252f70a5d5eb0f2f0bbca8bc7a178f089af28",
+      "conditions": [
+        "紧致度量空间 K；度量目标 Y；f 连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor",
+        "v13:sharifi-top2",
+        "v13:wilkins-metric"
+      ],
+      "review_id": "IC224:relation:K-A4470B2C06->K-67330057B4",
+      "verification_level": "written_use_checked",
+      "actual_use": "[uniform-radius] 由紧致性，从 {B_K(x,r_x):x∈K} 中取有限子覆盖，记中心 x_1,…,x_n，令 δ=min_j r_{x_j}>0。若 d(a,b)<δ，选 j 使 d(a,x_j)<r_{x_j}，由三角不等式得 d(b,x_j)<2r_{x_j}。因此 d_Y(f(a),f(b))≤d_Y(f(a),f(x_j))+d_Y(f(x_j),f(b))<ε。δ 与 a,b 无关。"
+    },
+    {
+      "relation_id": "mg:989aee38-02cc-565b-b9ac-02c4d5e83eb6",
+      "source_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b",
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "strict_eligible": true,
+      "target_statement_hash": "97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "source_version_id": "mg:1e57f8fc-79ae-53dd-86e2-99d400d20e3b@8cd5f7cb5d5e930a8a6f1a962f645af3050e4eece9537db21af0c170593efe77",
+      "route_id": "CT210:K-869DC715EA",
+      "step_id": "CT210:K-869DC715EA:IMAGE",
+      "step_text_hash": "223ac6043e1a0a90dc1671ac63ef5cf1074aeb4e62ab107af3b655f62ab1635b",
+      "conditions": [
+        "非空紧K；f:K→ℝ连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:extreme",
+        "v13:sharifi-top3",
+        "v13:lebl-metric",
+        "ic224:compact"
+      ],
+      "review_id": "IC224:relation:K-1E57F8FC79->K-869DC715EA",
+      "verification_level": "written_use_checked",
+      "actual_use": "[IMAGE] 设 K 非空紧、f:K→ℝ 连续。连续像紧定理给 S=f(K) 紧；任一覆盖 S 的开覆盖的逆像覆盖 K，故存在有限子覆盖。"
+    },
+    {
+      "relation_id": "mg:59b36ce7-0d28-5a29-bd6b-7721ead1b79f",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:869dc715-ea45-541b-aab0-edc4253a5ec7",
+      "strict_eligible": true,
+      "target_statement_hash": "97d57dfc98e1b6c8feddbef190ed31a3c4f0ded9d549e46468f09d421287cbbe",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CT210:K-869DC715EA",
+      "step_id": "CT210:K-869DC715EA:EXTREMA",
+      "step_text_hash": "a6dd13ea0032142019b0b336785ae862b93f3ae9a45246cf42f533e71a209d73",
+      "conditions": [
+        "非空紧K；f:K→ℝ连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:extreme",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "IC224:relation:K-4AAE22F72C->K-869DC715EA",
+      "verification_level": "written_use_checked",
+      "actual_use": "[EXTREMA] 由 ℝ 中 Heine–Borel 的紧⇒闭且有界方向，S 有界且闭。实数完备性给 s=sup S、t=inf S；每个 ε>0 下 S 分别与 (s−ε,s+ε)、(t−ε,t+ε) 相交，故 s,t∈S。由像定义存在 x_max,x_min∈K 取得二值。"
+    },
+    {
+      "relation_id": "mg:6930f17e-0dab-571f-8cc0-ede390946cf9",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "strict_eligible": true,
+      "target_statement_hash": "2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "ANALYSIS201:FA-RIESZ",
+      "step_id": "ANALYSIS201:FA-RIESZ:normalize",
+      "step_text_hash": "a7c25c6630780dd3932622c683b05b107819e863acac5bc0f743967326a6c366",
+      "conditions": [
+        "H实/复Hilbert；f连续线性；非仅任意内积空间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15fa:hilbert",
+        "v15fa:vienna",
+        "analysis201:hilbert",
+        "ic224:inner-product"
+      ],
+      "review_id": "IC224:relation:K-2ECA052C93->FA-RIESZ",
+      "verification_level": "written_use_checked",
+      "actual_use": "[normalize] 令 y=overline(f(u))u/‖u‖²，则第二槽的共轭把系数变回 f(u)/‖u‖²，故 f(x)=⟨x,y⟩；实情形共轭无效。若 y,y′ 都表示 f，代入 x=y−y′ 得 ‖y−y′‖²=0。由 Cauchy–Schwarz，‖f‖≤‖y‖；若 y≠0，令 x=y/‖y‖ 给等号，零泛函亦然。由第二槽共轭线性，复情形 y↦f_y 是共轭线性等距对应。"
+    },
+    {
+      "relation_id": "mg:3741c675-7a70-5fb2-ae1b-170ba3bfb83c",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "strict_eligible": true,
+      "target_statement_hash": "6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-LAXMILGRAM",
+      "step_id": "PDE202:PDE-LAXMILGRAM:range",
+      "step_text_hash": "1a6d30190fa9520381d069ddb62702b19ea35280def1159acd8155e8ff77be25",
+      "conditions": [
+        "0<α≤M（H 非零时）；无需 a 对称或 Hermitian。",
+        "复数右端按反线性对偶定义。给定线性 ℓ 时取 F(v)=overline(ℓ(v))。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm",
+        "ic224:inner-product"
+      ],
+      "review_id": "IC224:relation:K-2ECA052C93->PDE-LAXMILGRAM",
+      "verification_level": "written_use_checked",
+      "actual_use": "[range] 由 α‖u‖²≤Re⟨Au,u⟩≤‖Au‖‖u‖ 得 ‖Au‖≥α‖u‖。故 A 单射；若 Au_j 收敛则 u_j Cauchy，在完备 H 中收敛到 u，有界性给 Au_j→Au，所以值域闭。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

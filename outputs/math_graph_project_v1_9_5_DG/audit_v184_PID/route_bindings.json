@@ -1,0 +1,1025 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "367dc82eb1461c08821068affd04606db28593cfa70443266ae07debe3f11f7f",
+  "routes": {
+    "PID:pid-subfree": {
+      "target_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "content_hash": "0400ab93d03c06a6d10ef614feebc69c360a8a94791cec95d449d421ebe228c8",
+      "steps": {
+        "PID:pid-subfree:projection": {
+          "text": "[projection] 对n归纳，n=0时只有零模。令π:Rⁿ→R为末坐标投影。若N≤Rⁿ，则π(N)对加法与R数乘封闭，是理想。由PID性令π(N)=(a)。若a=0，直接在Rⁿ⁻¹中用归纳。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:pid-subfree:basis": {
+          "text": "[basis] 核部分是Rⁿ⁻¹的子模，由归纳取至多n−1个基向量，加上u即生成N。投影任何线性关系先得u的系数为0，再由核基线性无关得其余系数为0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 207
+        }
+      }
+    },
+    "PID:pid-smith": {
+      "target_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "content_hash": "6076aa9cf9ae6cd02ed98cad387085f4df58d9af63c502412e7f002cd186ea66",
+      "steps": {
+        "PID:pid-smith:bezout": {
+          "text": "[bezout] 若首列另一元b不被a整除，取g为(a,b)的生成元并由Bézout写g=ua+vb。记a=ga′、b=gb′。用行块[[u,v],[-b′,a′]]把(a,b)ᵀ送到(g,0)ᵀ。其行列式ua′+vb′=1，故逆矩阵由二阶伴随给出。首行同理用转置列块。这里的商是整除给出的环元。因b∉(a)，有(a)⊊(g)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 93
+        },
+        "PID:pid-smith:terminate": {
+          "text": "[terminate] 每次重启使枢轴理想严格变大。PID中升链的并是理想，设其生成元c落在某一级，则该级已等于并，故严格升链有限。两次重启之间只做有限次清理，终会分离a。对余块递归，所有新的行列运算仍保留其各项是a的倍数，故下一个非零枢轴被a整除。递归维度下降，零块结束。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 433
+        },
+        "PID:pid-smith:minors": {
+          "text": "[minors] 取Δ₀(A)=R，Δ_k(A)为全部k阶子式生成的理想，超出尺寸时取0。由环上的Cauchy–Binet，每个(PA)的k阶子式是A的k阶子式的R线性组合，对AQ亦然。分别乘逆矩阵给反向包含，故Δ_k在左右可逆变换下不变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 572
+        }
+      }
+    },
+    "PID:pid-structure": {
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "content_hash": "a1e3894f0707ec73221c15d1599c5786d18febb54f505e2de5b1e18f35ae140b",
+      "steps": {
+        "PID:pid-structure:present": {
+          "text": "[present] 给M的一组有限生成元定义满同态π:Rⁿ→M，其核N是Rⁿ的子模。PID子模自由性给N有限基，故M有有限表示。PID的升链条件也可经有限自由模Noetherian性得到N有限生成。本路线已由子模定理给出更强结论，无需额外假设Noetherian性。一般环上的有限生成模未必有限表示。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:pid-structure:smith": {
+          "text": "[smith] 在N与Rⁿ取基，将包含映射写成矩形矩阵A。左乘和右乘分别改目标坐标及源坐标，不改变余核的同构类。使用Smith对角化得到整除链。由第一同构定理，M≅Rⁿ/N，故对角形的余核给自由坐标与R/(d_i)，单位项商为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 152
+        },
+        "PID:pid-structure:rank": {
+          "text": "[rank] 设T为M的挠子模。每个非零d的循环商都是挠模，自由模无非零挠元，因此该分解中的循环和恰是T，自由商M/T的秩为Frac(R)⊗_R(M/T)的维数。分式扩张把R^r送成Frac(R)^r，故r为内在不变量。自由补模的选择无需唯一。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 269
+        },
+        "PID:pid-structure:graded": {
+          "text": "[graded] 对每个素元p及j≥1，考察内在的R/(p)向量空间p^{j−1}T/p^jT。对循环商R/(d)，写d=p^e u，其中p∤u，借互素理想的中国剩余定理拆成R/(p^e)和R/(u)，忽略单位商。p在R/(u)上可逆，故此部分商为零。R/(p^e)在j≤e时该层由p^{j−1}生成且同构R/(p)，在j>e时为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 393
+        },
+        "PID:pid-structure:recover": {
+          "text": "[recover] 所以各层维数a_{p,j}是满足v_p(d_i)≥j的循环因子数，a_{p,j}−a_{p,j+1}给指数恰为j的数目。若T=0则没有因子。否则s=max_p a_{p,1}，因为d₁是非单位，其某个素因子整除所有d_i。对每个p把正指数升序排列并左补零到s位。按位置乘各素元幂，由PID的UFD性恢复每个d_i至相伴。该论证只读模本身，独立于选用的表示矩阵。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 562
+        }
+      }
+    },
+    "PID:pid-elementary": {
+      "target_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "content_hash": "905c3c71c8c8918e11e5f89f48ef7136210696f26503906f0103bc67443885e2",
+      "steps": {
+        "PID:pid-elementary:split": {
+          "text": "[split] 把结构定理给出的每个非单位d_i在PID的UFD中分解为互素素元幂的乘积。反复用中国剩余定理，把R/(d_i)拆为相应R/(p^e)直和，保留自由部分。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PID:pid-integer": {
+      "target_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "content_hash": "0ee5526747650cd1483424f7008efb56df884abe3fde3aacad7c6804b8bd92a6",
+      "steps": {
+        "PID:pid-integer:smith": {
+          "text": "[smith] 整数带余除法用非零除数的绝对值给Euclidean结构，故ℤ为PID。对A:ℤⁿ→ℤᵐ应用Smith，令PAQ=D并取正的非零对角元d_i。若r为非零项数，ker A=Q ker D，其中ker D由最后n−r个坐标生成；im A=P⁻¹ im D，其中im D由d_i e_i生成。余核≅ℤ^{m−r}⊕⊕_i ℤ/d_iℤ，单位项为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:pid-integer:group": {
+          "text": "[group] 阿贝尔群上用反复相加及取逆定义唯一ℤ模结构，群同态与ℤ线性映射相同，有限生成含义相同。用有限生成PID模结构定理，得到自由秩和正整数不变因子唯一的分类；有限群恰无自由部分。任意非有限生成阿贝尔群不在这个命题范围。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 180
+        },
+        "PID:pid-integer:elementary": {
+          "text": "[elementary] 对不变因子中的素幂使用初等因子转换，得到有限循环素幂群直和。按素数分别排序、左补零后逐列乘回不变因子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 296
+        }
+      }
+    },
+    "PID:pid-module-iso": {
+      "target_id": "mg:a5bc1e07-fc48-544a-ba00-55c8fb3881b0",
+      "content_hash": "af4f0e138accf604883b3cb8398cecc92ecaee4cf3fdc9d18f68cbbf8baf03e3",
+      "steps": {
+        "PID:pid-module-iso:forward": {
+          "text": "[forward] 若F线性同构S满足SA=BS，则对每个k有SA^k=B^kS。按系数相加得Sp(A)=p(B)S，故S是F[t]模同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:pid-module-iso:backward": {
+          "text": "[backward] 若S是F[t]模同构，则用常值多项式得到F线性，用t得到SA=BS。因此B=SAS⁻¹，与A相似。在同一有限维列坐标下这正是通常相似定义，只需重命名逆矩阵。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "PID:pid-ft-torsion": {
+      "target_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "content_hash": "9f2569bb89656f61ac28e834e4d2824e29c75f609712965edfe496f9a7320100",
+      "steps": {
+        "PID:pid-ft-torsion:pid": {
+          "text": "[pid] F[t]对非零除数可按最高次项逐次消去，余数次数小于除数次数；每步允许除以F中的非零首项系数。故次数给Euclidean函数，再用Euclidean整环推出PID。这里的除法只用于F[t]特例。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:pid-ft-torsion:torsion": {
+          "text": "[torsion] 按算子给出的多项式作用，F基借常值系数已生成整个F[t]模，故有限生成。由Cayley–Hamilton有χ_T(T)=0，χ_T首一且非零，因而整个模被非零元湮灭。V=0时χ_T=1。有限维指F维数，非零V的这个挠模不可能是自由F[t]模。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 105
+        }
+      }
+    },
+    "PID:pid-companion": {
+      "target_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4",
+      "content_hash": "121370f72876834577fb9e011139608734b595f141f5a089345791a2b47a5bf6",
+      "steps": {
+        "PID:pid-companion:invariants": {
+          "text": "[invariants] 任何湮灭整个循环模的多项式须湮灭[1]，故属于(d)；反之(d)湮灭全模，所以最小多项式是d。用Cayley–Hamilton，χ_C∈(d)，两者首一且次数均为m，因此χ_C=d。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 160
+        }
+      }
+    },
+    "PID:k-149444e75d": {
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "content_hash": "f559310cf6cb53e8848db6f3830c7464f49561cf7853cd011384362f620cb868",
+      "steps": {
+        "PID:k-149444e75d:module": {
+          "text": "[module] 用有限维算子所得F[t]模的PID背景、有限生成性与挠性。应用有限生成PID模结构定理，挠性迫使自由秩为0；将非单位不变因子取首一代表，得到唯一整除链及对应循环商。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PID:k-149444e75d:blocks": {
+          "text": "[blocks] 在每个F[t]/(d_i)的幂基中，乘t的列坐标为C(d_i)。从模直和同构搬运这些基，得到V的F基。模同构与t作用交换，所以块对角矩阵正是T在该基的矩阵，因而与原矩阵相似。这里使用同一个换基矩阵及其逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 93
+        },
+        "PID:k-149444e75d:unique": {
+          "text": "[unique] 若两个这类标准形相似，交织同构给出对应F[t]模同构。由内在不变因子唯一性及首一归一化，按整除次序列出的块相同。反之相同块可直接搬运基。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 206
+        },
+        "PID:k-149444e75d:invariants": {
+          "text": "[invariants] 每块的特征多项式为d_i，由块对角行列式相乘得χ_T=∏d_i。多项式湮灭整个直和当且仅当湮灭每块，湮灭理想为∩(d_i)=(d_s)，因为d_i∣d_s，所以m_T=d_s。V=0时空积与最小多项式均为1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 285
+        }
+      }
+    },
+    "PID:pid-jordan-bridge": {
+      "target_id": "mg:9b9f5908-62e1-5cbd-85f8-48ec2b1c4a8b",
+      "content_hash": "51081ffe9dacb0c6ada71dc888f1f03cdb1e6e89c231510465cadebf4ddfa7fc",
+      "steps": {
+        "PID:pid-jordan-bridge:split": {
+          "text": "[split] 把F[t]挠模按初等因子拆为F[t]/(p^e)。χ_T湮灭全模，故在每个块上湮灭[1]，从而p^e整除χ_T。若χ_T在F上分裂，每个首一p=t−λ。在该块上令u=t−λ，采用降幂基[u^{e−1}],…,[1]，乘u在超对角给1，乘t于是给J_e(λ)。指数多重集的唯一性给块的唯一性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:051ce711-10b2-5991-8cc6-c028d3d33f56",
+      "source_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28",
+      "target_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "strict_eligible": true,
+      "target_statement_hash": "c54896efb3dea53c8e9f6b931f262d0938ce209202f16f1e7405c81b2409db60",
+      "source_version_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28@7ad40a5041d0c2654ff05bcc114bf2442612d24e7d6f14de9110dd578ed1d802",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-subfree",
+      "step_id": "PID:pid-subfree:projection",
+      "step_text_hash": "0ce759fd5ce952bd779d0aaee0a0b64d2b8ebc7e3778fb037622087c02e1e567",
+      "conditions": [
+        "R为交换含幺PID，n为有限非负整数"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:051ce711-10b2-5991-8cc6-c028d3d33f56-projection",
+      "verification_level": "written_use_checked",
+      "actual_use": "投影理想主化"
+    },
+    {
+      "relation_id": "mg:cd61c4f5-2e54-54fb-ba6b-1ef31443139c",
+      "source_id": "mg:f7845f67-fdf1-5cd5-b670-517f2392fd2b",
+      "target_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "strict_eligible": true,
+      "target_statement_hash": "c54896efb3dea53c8e9f6b931f262d0938ce209202f16f1e7405c81b2409db60",
+      "source_version_id": "mg:f7845f67-fdf1-5cd5-b670-517f2392fd2b@f0f88b828d5b6f7260995f80092cf2b2ce3172ae4ba334702be446619e5e9956",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-subfree",
+      "step_id": "PID:pid-subfree:projection",
+      "step_text_hash": "0ce759fd5ce952bd779d0aaee0a0b64d2b8ebc7e3778fb037622087c02e1e567",
+      "conditions": [
+        "R为交换含幺PID，n为有限非负整数"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:cd61c4f5-2e54-54fb-ba6b-1ef31443139c-projection",
+      "verification_level": "written_use_checked",
+      "actual_use": "子模投影对数乘与加法封闭"
+    },
+    {
+      "relation_id": "mg:358df17b-a071-53ed-9143-70365f3dbad4",
+      "source_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c",
+      "target_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "strict_eligible": true,
+      "target_statement_hash": "c54896efb3dea53c8e9f6b931f262d0938ce209202f16f1e7405c81b2409db60",
+      "source_version_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c@6d6a38559caf6cef3c412c23ef49f51b5721f577d6db35e610c6f8ec2ebae087",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-subfree",
+      "step_id": "PID:pid-subfree:basis",
+      "step_text_hash": "768db986edea6453851a156f4694295acaf51555fd95ccc9000c55c86a02ee4b",
+      "conditions": [
+        "R为交换含幺PID，n为有限非负整数"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:358df17b-a071-53ed-9143-70365f3dbad4-basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "拼成模基"
+    },
+    {
+      "relation_id": "mg:86a6ca02-d422-5193-a706-81aca9f4eff5",
+      "source_id": "mg:62ef85f7-1009-559a-bb34-a77391b46e69",
+      "target_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "strict_eligible": true,
+      "target_statement_hash": "c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "source_version_id": "mg:62ef85f7-1009-559a-bb34-a77391b46e69@097dbe04cc29e4a232008939a624b41145f02e3d70d23408d88daff75a052cfb",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-smith",
+      "step_id": "PID:pid-smith:bezout",
+      "step_text_hash": "0eac0a44f517a800ff858ce6a2f1124e70ecb2de011ac85bf36925e79f863d25",
+      "conditions": [
+        "R为交换含幺PID；m,n有限非负；允许单位项和零尺寸"
+      ],
+      "evidence_refs": [
+        "pid:smith"
+      ],
+      "review_id": "V184-PID-mg:86a6ca02-d422-5193-a706-81aca9f4eff5-bezout",
+      "verification_level": "written_use_checked",
+      "actual_use": "gcd的Bézout系数与可逆二阶块"
+    },
+    {
+      "relation_id": "mg:22de6411-9dae-55a9-8f2c-a1e556ad6544",
+      "source_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28",
+      "target_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "strict_eligible": true,
+      "target_statement_hash": "c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "source_version_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28@7ad40a5041d0c2654ff05bcc114bf2442612d24e7d6f14de9110dd578ed1d802",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-smith",
+      "step_id": "PID:pid-smith:terminate",
+      "step_text_hash": "83aae5925e76ac28b02fe5b5cf32b54017add72f19a66a82604f4ce4cd0eb525",
+      "conditions": [
+        "R为交换含幺PID；m,n有限非负；允许单位项和零尺寸"
+      ],
+      "evidence_refs": [
+        "pid:smith"
+      ],
+      "review_id": "V184-PID-mg:22de6411-9dae-55a9-8f2c-a1e556ad6544-terminate",
+      "verification_level": "written_use_checked",
+      "actual_use": "升链的并为主理想"
+    },
+    {
+      "relation_id": "mg:1d2df2da-6b80-5339-84a2-d6a74d29e41e",
+      "source_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8",
+      "target_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "strict_eligible": true,
+      "target_statement_hash": "c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "source_version_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8@45f498ffa8cb690e3304b98c866b3d37cb641aa012aa062a82c9424cac7d9e74",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-smith",
+      "step_id": "PID:pid-smith:minors",
+      "step_text_hash": "17f52881d0b9400d1e773338c7e64d8b6e3660d2ff74904a2082a86df1401458",
+      "conditions": [
+        "R为交换含幺PID；m,n有限非负；允许单位项和零尺寸"
+      ],
+      "evidence_refs": [
+        "pid:smith"
+      ],
+      "review_id": "V184-PID-mg:1d2df2da-6b80-5339-84a2-d6a74d29e41e-minors",
+      "verification_level": "written_use_checked",
+      "actual_use": "可逆变换下子式理想不变"
+    },
+    {
+      "relation_id": "mg:b763ea8b-db7e-595e-b094-2aef10167488",
+      "source_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764@c54896efb3dea53c8e9f6b931f262d0938ce209202f16f1e7405c81b2409db60",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:present",
+      "step_text_hash": "f0a574c972ac9d166f03e9d770d4f3d6b9112c00a55c04813aecf9e813837951",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:b763ea8b-db7e-595e-b094-2aef10167488-present",
+      "verification_level": "written_use_checked",
+      "actual_use": "核具有有限基"
+    },
+    {
+      "relation_id": "mg:19307358-94b2-5bfa-acbd-021a9d9239f4",
+      "source_id": "mg:c526278d-f2b8-5ed2-b63a-a37eab47782a",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:c526278d-f2b8-5ed2-b63a-a37eab47782a@cfe0748b43ce952d1f562d4657aa422c3511fcf03fbf0b6c47f323c79583296d",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:present",
+      "step_text_hash": "f0a574c972ac9d166f03e9d770d4f3d6b9112c00a55c04813aecf9e813837951",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:19307358-94b2-5bfa-acbd-021a9d9239f4-present",
+      "verification_level": "written_use_checked",
+      "actual_use": "生成元给满射"
+    },
+    {
+      "relation_id": "mg:7732b0a7-d936-5dc2-8336-4da63a651c68",
+      "source_id": "mg:6baf2e7b-9357-57dd-9ab1-ebb480fc359c",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:6baf2e7b-9357-57dd-9ab1-ebb480fc359c@8c79318d99a6dd2731d2192b24df95e65531c5144ed35338a1fb86009702964c",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:smith",
+      "step_text_hash": "877462f9a435cf2c1a1762faf14dcb6d22c05b6bb47921130ef98ced9e916a72",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:7732b0a7-d936-5dc2-8336-4da63a651c68-smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "将包含映射写成矩形矩阵"
+    },
+    {
+      "relation_id": "mg:00a7c770-146f-5d81-a4f0-ab06e72fc545",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:smith",
+      "step_text_hash": "877462f9a435cf2c1a1762faf14dcb6d22c05b6bb47921130ef98ced9e916a72",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:00a7c770-146f-5d81-a4f0-ab06e72fc545-smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "对表示矩阵实施Smith"
+    },
+    {
+      "relation_id": "mg:ec835ae8-ccdb-5520-8e19-7d21ef963198",
+      "source_id": "mg:3dd56141-47bf-54a2-be90-2d1a3ce4c662",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:3dd56141-47bf-54a2-be90-2d1a3ce4c662@b85cc0f8d070a4caba49fe72c3250007681bed44393498ee46b60a71c955a5be",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:smith",
+      "step_text_hash": "877462f9a435cf2c1a1762faf14dcb6d22c05b6bb47921130ef98ced9e916a72",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:ec835ae8-ccdb-5520-8e19-7d21ef963198-smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "满射的第一同构定理"
+    },
+    {
+      "relation_id": "mg:2bd85bc9-87c7-5801-aa57-e2aaa147cb4d",
+      "source_id": "mg:b9b95a2f-52c0-5c91-968e-0d676341b9c0",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:b9b95a2f-52c0-5c91-968e-0d676341b9c0@16f1ce7ff27bc0ac739bb6c6703830c0acb41c6ac1626b96221192ef24ae6dda",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:rank",
+      "step_text_hash": "4c62f5ad8de6764bc075cdd58067711656b4c8e988afae9fc324104e7d3efc37",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:2bd85bc9-87c7-5801-aa57-e2aaa147cb4d-rank",
+      "verification_level": "written_use_checked",
+      "actual_use": "识别挠子模"
+    },
+    {
+      "relation_id": "mg:f61bd92c-6e54-5710-abcc-5a4f43f449a2",
+      "source_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5@6ad81650f7e71fd02a3f712630ee70aee54fac1551f465108b134dee4161f560",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:graded",
+      "step_text_hash": "6d3f9fa5f7b4109d11afc2a1badbd1d98f0578e7ec395ba540e09a8fb800fcd5",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:f61bd92c-6e54-5710-abcc-5a4f43f449a2-graded",
+      "verification_level": "written_use_checked",
+      "actual_use": "分离p幂循环因子"
+    },
+    {
+      "relation_id": "mg:c0f8091f-7979-5b76-bf29-270f0c1d4286",
+      "source_id": "mg:34bdf4ba-52fa-5c98-9480-2e2e5c234115",
+      "target_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "strict_eligible": true,
+      "target_statement_hash": "d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "source_version_id": "mg:34bdf4ba-52fa-5c98-9480-2e2e5c234115@7de1e489e02f5288ba5b5d4cebb84414958dd31ca5534dc3bf24669d0b8fb2d8",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-structure",
+      "step_id": "PID:pid-structure:recover",
+      "step_text_hash": "8259ab1f65b4774d10045196aa78ab87e994ac751987e37a968daafe605d8aca",
+      "conditions": [
+        "R为交换含幺PID；M有限生成；允许r或s为0"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:c0f8091f-7979-5b76-bf29-270f0c1d4286-recover",
+      "verification_level": "written_use_checked",
+      "actual_use": "由素元指数恢复不变因子"
+    },
+    {
+      "relation_id": "mg:12ecb920-32ba-5cba-84d6-396fa1f0ef46",
+      "source_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "target_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "strict_eligible": true,
+      "target_statement_hash": "af583cabe4d6a83a8843ee4acd171ef9bac1300a18a8085eeb6fac44f680bc8a",
+      "source_version_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9@d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-elementary",
+      "step_id": "PID:pid-elementary:split",
+      "step_text_hash": "e3155e62a4cfc731fd13fff0fcafd142689d08d7d5e4176064ff2c81b79c08c6",
+      "conditions": [
+        "R为交换含幺PID；有限生成模；相伴素元视为同一类"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:12ecb920-32ba-5cba-84d6-396fa1f0ef46-split",
+      "verification_level": "written_use_checked",
+      "actual_use": "取得内在的不变因子"
+    },
+    {
+      "relation_id": "mg:1232700f-53b6-5bc7-ba96-ce99f185066d",
+      "source_id": "mg:34bdf4ba-52fa-5c98-9480-2e2e5c234115",
+      "target_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "strict_eligible": true,
+      "target_statement_hash": "af583cabe4d6a83a8843ee4acd171ef9bac1300a18a8085eeb6fac44f680bc8a",
+      "source_version_id": "mg:34bdf4ba-52fa-5c98-9480-2e2e5c234115@7de1e489e02f5288ba5b5d4cebb84414958dd31ca5534dc3bf24669d0b8fb2d8",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-elementary",
+      "step_id": "PID:pid-elementary:split",
+      "step_text_hash": "e3155e62a4cfc731fd13fff0fcafd142689d08d7d5e4176064ff2c81b79c08c6",
+      "conditions": [
+        "R为交换含幺PID；有限生成模；相伴素元视为同一类"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:1232700f-53b6-5bc7-ba96-ce99f185066d-split",
+      "verification_level": "written_use_checked",
+      "actual_use": "将因子作素元幂分解"
+    },
+    {
+      "relation_id": "mg:d3305780-b0eb-5201-a608-d40b7e034876",
+      "source_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5",
+      "target_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "strict_eligible": true,
+      "target_statement_hash": "af583cabe4d6a83a8843ee4acd171ef9bac1300a18a8085eeb6fac44f680bc8a",
+      "source_version_id": "mg:cccdd8e9-22c6-51ff-84ad-dc5c046ed5c5@6ad81650f7e71fd02a3f712630ee70aee54fac1551f465108b134dee4161f560",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-elementary",
+      "step_id": "PID:pid-elementary:split",
+      "step_text_hash": "e3155e62a4cfc731fd13fff0fcafd142689d08d7d5e4176064ff2c81b79c08c6",
+      "conditions": [
+        "R为交换含幺PID；有限生成模；相伴素元视为同一类"
+      ],
+      "evidence_refs": [
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "V184-PID-mg:d3305780-b0eb-5201-a608-d40b7e034876-split",
+      "verification_level": "written_use_checked",
+      "actual_use": "拆分互素幂的循环商"
+    },
+    {
+      "relation_id": "mg:9df76ac9-0199-5af5-a4a7-e5ccfc55927f",
+      "source_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "target_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "strict_eligible": true,
+      "target_statement_hash": "a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "source_version_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042@87e74e99870a920816891b69a980fde362c01f3878c8f0d706b94802d2051417",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-integer",
+      "step_id": "PID:pid-integer:smith",
+      "step_text_hash": "778ebbfad79ca64a08c246dfb87f29007f7d4c4d4d7fdf0b470602b3abaf7140",
+      "conditions": [
+        "整数矩阵任意有限尺寸；群分类要求阿贝尔且有限生成"
+      ],
+      "evidence_refs": [
+        "pid:smith",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:9df76ac9-0199-5af5-a4a7-e5ccfc55927f-smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "由ℤ的Euclidean性取得PID"
+    },
+    {
+      "relation_id": "mg:eb31e1d7-f47c-5567-8b1b-df448cee63b0",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "strict_eligible": true,
+      "target_statement_hash": "a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-integer",
+      "step_id": "PID:pid-integer:smith",
+      "step_text_hash": "778ebbfad79ca64a08c246dfb87f29007f7d4c4d4d7fdf0b470602b3abaf7140",
+      "conditions": [
+        "整数矩阵任意有限尺寸；群分类要求阿贝尔且有限生成"
+      ],
+      "evidence_refs": [
+        "pid:smith",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:eb31e1d7-f47c-5567-8b1b-df448cee63b0-smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "矩形整数映射对角化"
+    },
+    {
+      "relation_id": "mg:8bf71b02-5b79-550a-bf16-af2056a37205",
+      "source_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "target_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "strict_eligible": true,
+      "target_statement_hash": "a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "source_version_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9@d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-integer",
+      "step_id": "PID:pid-integer:group",
+      "step_text_hash": "fdafa42f520d6fb613ba9f904d082339dccc3ef7d94a9376fb961203a73c1739",
+      "conditions": [
+        "整数矩阵任意有限尺寸；群分类要求阿贝尔且有限生成"
+      ],
+      "evidence_refs": [
+        "pid:smith",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:8bf71b02-5b79-550a-bf16-af2056a37205-group",
+      "verification_level": "written_use_checked",
+      "actual_use": "ℤ模特化得到群分类"
+    },
+    {
+      "relation_id": "mg:4c59ba71-4f67-55ff-8a45-b2ccbe2e416c",
+      "source_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "target_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "strict_eligible": true,
+      "target_statement_hash": "a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "source_version_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd@af583cabe4d6a83a8843ee4acd171ef9bac1300a18a8085eeb6fac44f680bc8a",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-integer",
+      "step_id": "PID:pid-integer:elementary",
+      "step_text_hash": "a3ae18795aea1ac50d4dd2fd69ffe6a11538526bb6ff4141c5cf7ec201ef1457",
+      "conditions": [
+        "整数矩阵任意有限尺寸；群分类要求阿贝尔且有限生成"
+      ],
+      "evidence_refs": [
+        "pid:smith",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:4c59ba71-4f67-55ff-8a45-b2ccbe2e416c-elementary",
+      "verification_level": "written_use_checked",
+      "actual_use": "分拆及恢复循环因子"
+    },
+    {
+      "relation_id": "mg:82a29d34-23ee-5fb1-b4c0-d2691f933f90",
+      "source_id": "mg:36512ca0-6a27-5bc6-9ca6-7256832b9144",
+      "target_id": "mg:a5bc1e07-fc48-544a-ba00-55c8fb3881b0",
+      "strict_eligible": true,
+      "target_statement_hash": "bcfc8182db9d9a6c0623909da36f0d4a0dd11f03dead0de4d9207f82a38bcd1f",
+      "source_version_id": "mg:36512ca0-6a27-5bc6-9ca6-7256832b9144@32d162c80bd9f1a00dc2801b96c3a5366231dfc0984592915edd77dff7d6fac7",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-module-iso",
+      "step_id": "PID:pid-module-iso:forward",
+      "step_text_hash": "c9c1a063bcf782145a069f5bcd832d0f0d43cbeb14ad53bd36e41cd331719250",
+      "conditions": [
+        "同一域及有限维列坐标；F[t]作用分别由A、B给出"
+      ],
+      "evidence_refs": [
+        "pid:operators"
+      ],
+      "review_id": "V184-PID-mg:82a29d34-23ee-5fb1-b4c0-d2691f933f90-forward",
+      "verification_level": "written_use_checked",
+      "actual_use": "多项式作用的求值规则"
+    },
+    {
+      "relation_id": "mg:158684e1-c1cc-5420-94ad-75e6bacc7b88",
+      "source_id": "mg:861d8806-4152-5832-821b-7d571ce0882d",
+      "target_id": "mg:a5bc1e07-fc48-544a-ba00-55c8fb3881b0",
+      "strict_eligible": true,
+      "target_statement_hash": "bcfc8182db9d9a6c0623909da36f0d4a0dd11f03dead0de4d9207f82a38bcd1f",
+      "source_version_id": "mg:861d8806-4152-5832-821b-7d571ce0882d@fe9599076e2ee6fc8a68f8646b88b8871cf34d3f7536a3fbdc56989f4cc0dbbd",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-module-iso",
+      "step_id": "PID:pid-module-iso:backward",
+      "step_text_hash": "b2e1c4a0325b4b753667977b774118a83291cc24d343799b340beb96de469b04",
+      "conditions": [
+        "同一域及有限维列坐标；F[t]作用分别由A、B给出"
+      ],
+      "evidence_refs": [
+        "pid:operators"
+      ],
+      "review_id": "V184-PID-mg:158684e1-c1cc-5420-94ad-75e6bacc7b88-backward",
+      "verification_level": "written_use_checked",
+      "actual_use": "模同构保持常值和t的作用"
+    },
+    {
+      "relation_id": "mg:c437a3ee-b7af-5219-9102-f97d9f4e0e56",
+      "source_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "target_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "strict_eligible": true,
+      "target_statement_hash": "76bdf48f1a340f0cce88e73054ae02c82b163408d6ca86735a751ed6902b780d",
+      "source_version_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042@87e74e99870a920816891b69a980fde362c01f3878c8f0d706b94802d2051417",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-ft-torsion",
+      "step_id": "PID:pid-ft-torsion:pid",
+      "step_text_hash": "d59941d2d73315cea82bae8de7dced300cd7870836eead01d73584f0c75afd57",
+      "conditions": [
+        "F为任意域，V有限维，A表示线性自映射T"
+      ],
+      "evidence_refs": [
+        "pid:operators",
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:c437a3ee-b7af-5219-9102-f97d9f4e0e56-pid",
+      "verification_level": "written_use_checked",
+      "actual_use": "多项式环Euclidean故PID"
+    },
+    {
+      "relation_id": "mg:75b5cb95-2f72-54ab-8ece-0c0c252729dc",
+      "source_id": "mg:36512ca0-6a27-5bc6-9ca6-7256832b9144",
+      "target_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "strict_eligible": true,
+      "target_statement_hash": "76bdf48f1a340f0cce88e73054ae02c82b163408d6ca86735a751ed6902b780d",
+      "source_version_id": "mg:36512ca0-6a27-5bc6-9ca6-7256832b9144@32d162c80bd9f1a00dc2801b96c3a5366231dfc0984592915edd77dff7d6fac7",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-ft-torsion",
+      "step_id": "PID:pid-ft-torsion:torsion",
+      "step_text_hash": "6c0d3310b65371c7a78a43af35abafcb328510b61e221267c4c612989af09239",
+      "conditions": [
+        "F为任意域，V有限维，A表示线性自映射T"
+      ],
+      "evidence_refs": [
+        "pid:operators",
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:75b5cb95-2f72-54ab-8ece-0c0c252729dc-torsion",
+      "verification_level": "written_use_checked",
+      "actual_use": "采用算子给出的作用"
+    },
+    {
+      "relation_id": "mg:14195e76-35eb-509b-ad48-c8a4b93eb9e4",
+      "source_id": "mg:cd719032-dbd1-5dbc-868b-2187638f848d",
+      "target_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "strict_eligible": true,
+      "target_statement_hash": "76bdf48f1a340f0cce88e73054ae02c82b163408d6ca86735a751ed6902b780d",
+      "source_version_id": "mg:cd719032-dbd1-5dbc-868b-2187638f848d@6558a835a4fb95ff29c044d1b4038e05aecfc356365c759c56443b2ec5e0449a",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-ft-torsion",
+      "step_id": "PID:pid-ft-torsion:torsion",
+      "step_text_hash": "6c0d3310b65371c7a78a43af35abafcb328510b61e221267c4c612989af09239",
+      "conditions": [
+        "F为任意域，V有限维，A表示线性自映射T"
+      ],
+      "evidence_refs": [
+        "pid:operators",
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:14195e76-35eb-509b-ad48-c8a4b93eb9e4-torsion",
+      "verification_level": "written_use_checked",
+      "actual_use": "χ_T湮灭全模"
+    },
+    {
+      "relation_id": "mg:7450c690-58a5-5c32-b1f9-791be0c65d8f",
+      "source_id": "mg:cd719032-dbd1-5dbc-868b-2187638f848d",
+      "target_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4",
+      "strict_eligible": true,
+      "target_statement_hash": "ec21f58b4f456da5eeb33ce64d71d4462e68bc59f94cb8fdd659292697850972",
+      "source_version_id": "mg:cd719032-dbd1-5dbc-868b-2187638f848d@6558a835a4fb95ff29c044d1b4038e05aecfc356365c759c56443b2ec5e0449a",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-companion",
+      "step_id": "PID:pid-companion:invariants",
+      "step_text_hash": "73ad933f5de576e1e3fa4fe45a5de72598de301b771ec9717fa3fb74ad85606b",
+      "conditions": [
+        "F为域，d首一且次数至少1；按升幂基取列坐标"
+      ],
+      "evidence_refs": [
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:7450c690-58a5-5c32-b1f9-791be0c65d8f-invariants",
+      "verification_level": "written_use_checked",
+      "actual_use": "由最小多项式与Cayley–Hamilton比较特征式"
+    },
+    {
+      "relation_id": "mg:5140fa7b-003f-587c-b78c-e738fe3c1be0",
+      "source_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "strict_eligible": true,
+      "target_statement_hash": "7b2bc189c7b2cc57593d67f3b663ad5fd93f1ff6168fbb80e27022e5a2f9d28c",
+      "source_version_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0@76bdf48f1a340f0cce88e73054ae02c82b163408d6ca86735a751ed6902b780d",
+      "locator_kind": "proof_step",
+      "route_id": "PID:k-149444e75d",
+      "step_id": "PID:k-149444e75d:module",
+      "step_text_hash": "fbca94ec51f0736530cd26ab39af5f9571a240ed71d27450aad7b494a0428be0",
+      "conditions": [
+        "F 任意域；dim V<∞"
+      ],
+      "evidence_refs": [
+        "pid:rational",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:5140fa7b-003f-587c-b78c-e738fe3c1be0-module",
+      "verification_level": "written_use_checked",
+      "actual_use": "核实PID、有限生成与挠性"
+    },
+    {
+      "relation_id": "mg:d1dbfdc8-97b2-5eba-aa6f-b600d365e40a",
+      "source_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "strict_eligible": true,
+      "target_statement_hash": "7b2bc189c7b2cc57593d67f3b663ad5fd93f1ff6168fbb80e27022e5a2f9d28c",
+      "source_version_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9@d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "locator_kind": "proof_step",
+      "route_id": "PID:k-149444e75d",
+      "step_id": "PID:k-149444e75d:module",
+      "step_text_hash": "fbca94ec51f0736530cd26ab39af5f9571a240ed71d27450aad7b494a0428be0",
+      "conditions": [
+        "F 任意域；dim V<∞"
+      ],
+      "evidence_refs": [
+        "pid:rational",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:d1dbfdc8-97b2-5eba-aa6f-b600d365e40a-module",
+      "verification_level": "written_use_checked",
+      "actual_use": "取得唯一整除链"
+    },
+    {
+      "relation_id": "mg:029b22d7-1058-5f90-bff8-1902bbdc1688",
+      "source_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4",
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "strict_eligible": true,
+      "target_statement_hash": "7b2bc189c7b2cc57593d67f3b663ad5fd93f1ff6168fbb80e27022e5a2f9d28c",
+      "source_version_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4@ec21f58b4f456da5eeb33ce64d71d4462e68bc59f94cb8fdd659292697850972",
+      "locator_kind": "proof_step",
+      "route_id": "PID:k-149444e75d",
+      "step_id": "PID:k-149444e75d:blocks",
+      "step_text_hash": "9769ce7da6607ba20c0556a28f988a686d63c217c60af76bfc0de23c8a2e99c1",
+      "conditions": [
+        "F 任意域；dim V<∞"
+      ],
+      "evidence_refs": [
+        "pid:rational",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:029b22d7-1058-5f90-bff8-1902bbdc1688-blocks",
+      "verification_level": "written_use_checked",
+      "actual_use": "循环商转列坐标块"
+    },
+    {
+      "relation_id": "mg:e796dc08-552f-5075-90c4-e314efe79b60",
+      "source_id": "mg:a5bc1e07-fc48-544a-ba00-55c8fb3881b0",
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "strict_eligible": true,
+      "target_statement_hash": "7b2bc189c7b2cc57593d67f3b663ad5fd93f1ff6168fbb80e27022e5a2f9d28c",
+      "source_version_id": "mg:a5bc1e07-fc48-544a-ba00-55c8fb3881b0@bcfc8182db9d9a6c0623909da36f0d4a0dd11f03dead0de4d9207f82a38bcd1f",
+      "locator_kind": "proof_step",
+      "route_id": "PID:k-149444e75d",
+      "step_id": "PID:k-149444e75d:unique",
+      "step_text_hash": "12eea8a6b32aa132ce10878514b8278d74b248221b1be7c53fa0b307186c5266",
+      "conditions": [
+        "F 任意域；dim V<∞"
+      ],
+      "evidence_refs": [
+        "pid:rational",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:e796dc08-552f-5075-90c4-e314efe79b60-unique",
+      "verification_level": "written_use_checked",
+      "actual_use": "由相似转为模同构"
+    },
+    {
+      "relation_id": "mg:029b22d7-1058-5f90-bff8-1902bbdc1688",
+      "source_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4",
+      "target_id": "mg:149444e7-5d1d-5148-a548-6ba743464645",
+      "strict_eligible": true,
+      "target_statement_hash": "7b2bc189c7b2cc57593d67f3b663ad5fd93f1ff6168fbb80e27022e5a2f9d28c",
+      "source_version_id": "mg:0f92b211-c872-54da-a625-fda3599a06a4@ec21f58b4f456da5eeb33ce64d71d4462e68bc59f94cb8fdd659292697850972",
+      "locator_kind": "proof_step",
+      "route_id": "PID:k-149444e75d",
+      "step_id": "PID:k-149444e75d:invariants",
+      "step_text_hash": "8f015afdca9d50d4d28af081706cdfcfc6c94843073e52d56a4af463d6889f83",
+      "conditions": [
+        "F 任意域；dim V<∞"
+      ],
+      "evidence_refs": [
+        "pid:rational",
+        "pid:modules"
+      ],
+      "review_id": "V184-PID-mg:029b22d7-1058-5f90-bff8-1902bbdc1688-invariants",
+      "verification_level": "written_use_checked",
+      "actual_use": "每块的特征式及湮灭理想"
+    },
+    {
+      "relation_id": "mg:02176e44-86ca-55c7-8637-59ad2c6b0d88",
+      "source_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0",
+      "target_id": "mg:9b9f5908-62e1-5cbd-85f8-48ec2b1c4a8b",
+      "strict_eligible": true,
+      "target_statement_hash": "a9dac778e381d03a19d7933124d59de4cfaa20ede6e06cad2fa8c19a6226faf2",
+      "source_version_id": "mg:59db1353-e293-5307-9b57-c79e86141bc0@76bdf48f1a340f0cce88e73054ae02c82b163408d6ca86735a751ed6902b780d",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-jordan-bridge",
+      "step_id": "PID:pid-jordan-bridge:split",
+      "step_text_hash": "02a2f2265c9cc57de9c4bf33b894655f82fd73f5c33320bcf19a23e0a49e446e",
+      "conditions": [
+        "F为任意域，V有限维，采用超对角Jordan块约定"
+      ],
+      "evidence_refs": [
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:02176e44-86ca-55c7-8637-59ad2c6b0d88-split",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限生成挠F[t]模"
+    },
+    {
+      "relation_id": "mg:94aac598-37aa-542c-b21b-c00a88dbf990",
+      "source_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd",
+      "target_id": "mg:9b9f5908-62e1-5cbd-85f8-48ec2b1c4a8b",
+      "strict_eligible": true,
+      "target_statement_hash": "a9dac778e381d03a19d7933124d59de4cfaa20ede6e06cad2fa8c19a6226faf2",
+      "source_version_id": "mg:325a60d6-6c11-517c-95c3-dd360ab236fd@af583cabe4d6a83a8843ee4acd171ef9bac1300a18a8085eeb6fac44f680bc8a",
+      "locator_kind": "proof_step",
+      "route_id": "PID:pid-jordan-bridge",
+      "step_id": "PID:pid-jordan-bridge:split",
+      "step_text_hash": "02a2f2265c9cc57de9c4bf33b894655f82fd73f5c33320bcf19a23e0a49e446e",
+      "conditions": [
+        "F为任意域，V有限维，采用超对角Jordan块约定"
+      ],
+      "evidence_refs": [
+        "pid:rational"
+      ],
+      "review_id": "V184-PID-mg:94aac598-37aa-542c-b21b-c00a88dbf990-split",
+      "verification_level": "written_use_checked",
+      "actual_use": "拆成不可约幂循环模"
+    }
+  ],
+  "legacy_proof_links": {}
+}

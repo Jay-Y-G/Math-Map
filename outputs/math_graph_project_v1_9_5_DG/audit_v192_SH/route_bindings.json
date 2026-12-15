@@ -1,0 +1,2547 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "e49b663d0f09a6d8e5d32256c1b5e0237bc9b66861bea653bc60e031b8a8c7ad",
+  "routes": {
+    "SH:sh-well": {
+      "target_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "content_hash": "420fa736a99aeb54ffe7cd4e56c17c253c19ee75229adb14b711e2bd0951ca17",
+      "steps": {
+        "SH:sh-well:subset": {
+          "text": "[subset] 若 b=∂_{n+1}c，则 ∂_n b=0。核和像均为子模；对 b∈B_n 的平移定义陪集，商模的良定义给结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-chainmap": {
+      "target_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "content_hash": "f24ef4adbaecbbe5317b3d64e5475c4557aff7bdea5633b75d1a081fa21fb852",
+      "steps": {
+        "SH:sh-chainmap:map": {
+          "text": "[map] 交换等式将周期送到周期，将边界 ∂w 送到 ∂'f(w)，故在商上良定义且加性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-chainh": {
+      "target_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "content_hash": "8ffc4019d642409abbe1c817de8552be7f7803ddae56bac98724b6111972c5e7",
+      "steps": {
+        "SH:sh-chainh:cycles": {
+          "text": "[cycles] 对周期 z，P∂z=0，故 g(z)−f(z) 是边界，商类相同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-connect": {
+      "target_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "content_hash": "a9dccc8443253d56c43bcc25239c8dbbea60aa284b668845fb947e1b0c30c4cc",
+      "steps": {
+        "SH:sh-connect:lift": {
+          "text": "[lift] q∂b=∂c=0，故存在唯一 a。又 i∂a=∂²b=0，单射性给 ∂a=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-connect:choices": {
+          "text": "[choices] 若 b 另选 b+i(a')，所得 a 改变量为 ∂a'。若 c 改为 c+∂w，提升 w 为 w̃，可用 b+∂w̃ 提升新代表，∂b 不变。合用两种变化证代表独立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 48
+        }
+      }
+    },
+    "SH:sh-les": {
+      "target_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "content_hash": "14dade33aa87fc98975d6cd5442204ef3637b532eb7d27dc44e0233107c827b8",
+      "steps": {
+        "SH:sh-les:zero": {
+          "text": "[zero] qi=0；B 的周期投到 C 后可取周期提升，δ 为零；iδ[c]=[∂b]=0。故相邻复合均为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-les:B": {
+          "text": "[B] 若 b∈Z_n(B) 且 q(b)=∂c'，提升 c' 为 b'。b−∂b' 在 ker q，写 i(a)；它是周期，i 单射给 a 是周期，故 [b] 在 i_* 的像。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 59
+        }
+      }
+    },
+    "SH:sh-free-chain": {
+      "target_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "content_hash": "5f86721231803776c5de394aef1924e5f4615577e685cd589de288e423853942",
+      "steps": {
+        "SH:sh-free-chain:free": {
+          "text": "[free] 对任意目标阿贝尔群，给定每个生成元的像，有限和唯一线性延拓。各单点系数唯一，符合自由模定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-d2": {
+      "target_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "content_hash": "2848b13b79a4a01fcd54b7d9f6052efadabc5280f4d16c68e6236392166fd1cd",
+      "steps": {
+        "SH:sh-d2:linear": {
+          "text": "[linear] 面包含连续，复合仍是奇异单形；按自由链基唯一延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-d2:homology": {
+          "text": "[homology] 核像包含与商的良定义用一般同调构造。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 426
+        }
+      }
+    },
+    "SH:sh-coeff": {
+      "target_id": "mg:a25e3625-3f75-52db-969a-44b56abda121",
+      "content_hash": "846e031967a513ef6e5a78773d76ad207a7f46044e1a1ad6f14999524296dc5b",
+      "steps": {
+        "SH:sh-coeff:square": {
+          "text": "[square] 链群的系数有限支撑；边界仍是逐面交错和，两项符号相反，故边界平方为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-h0": {
+      "target_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "content_hash": "0d8e6fb9d14670ee279677ca98b166646aee43aea216ad6d6a39907c85429738",
+      "steps": {
+        "SH:sh-h0:weights": {
+          "text": "[weights] C₀ 是点的有限整数和。向每个分支输出该分支系数和。1 单形是道路，其边界为终点减起点；两点同分支，因此此和杀死一切边界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-h0:kernel": {
+          "text": "[kernel] 映射显然满射。若链在每个出现的分支系数和为零，选分支内一点 b，可将该部分改写为有限和 Σa_p(p−b)。取从 b 到 p 的道路，p−b 是其边界。故核恰为 B₀。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 73
+        }
+      }
+    },
+    "SH:sh-point": {
+      "target_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "content_hash": "edd47389435e435b828cd0233df41ca4a9435287833b09c750e57b39b1afa945",
+      "steps": {
+        "SH:sh-point:alternating": {
+          "text": "[alternating] 所有面映到下一度的唯一常值单形。交错和交替给 0 或 1，逐度取核模像即得。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-reduced": {
+      "target_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "content_hash": "f315bc7aae312d0880ddcaf55e48168bc2766432eb0143f1f095d2fd393433f8",
+      "steps": {
+        "SH:sh-reduced:augmentation": {
+          "text": "[augmentation] 一维边界两端系数和为 0，故增广仍是链复形。H₀ 的分支基中，总和把每个基元送到 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-functor": {
+      "target_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "content_hash": "294b50a7ffdc8571fe588344113b7bc9f7208754b8be291a2f890ea3e86f732c",
+      "steps": {
+        "SH:sh-functor:naturality": {
+          "text": "[naturality] f∘σ 连续；复合面包含与后复合 f 的次序由结合律给公式，线性延拓后对所有链成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-functor:quotients": {
+          "text": "[quotients] 链映射诱导同态。恒等和复合在自由基上成立，再下传到同调商。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 57
+        }
+      }
+    },
+    "SH:sh-prism": {
+      "target_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "content_hash": "99a13f1a1b8899c2d8be2ca72ef53739fe75c88969ce0e965900436311f8a293",
+      "steps": {
+        "SH:sh-prism:triangulation": {
+          "text": "[triangulation] 在 Δⁿ×I 中点的参数为 (λ,s)。第 i 单形对应 Σ_{j>i}λ_j≤s≤Σ_{j≥i}λ_j：编号小于 i 的权在底，大于 i 的权在顶，λ_i 分摊到底与顶。区间恰覆盖且内部不交，边界按有序仿射面处理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-prism:internal": {
+          "text": "[internal] 第 i 单形删 t_i（面位置 i+1）与第 i+1 单形删 b_{i+1}（面位置 i+1）得到相同有序面；外系数相反，逐个消去。其余转折位置的删除就是这些配对的另一端。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 126
+        },
+        "SH:sh-prism:caps": {
+          "text": "[caps] 首块删 b₀ 留整个顶面，符号 +；末块删 t_n（位置 n+1），总符号 (−1)^{2n+1}=−，留底面；后复合后分别为 g_#σ、f_#σ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 225
+        }
+      }
+    },
+    "SH:sh-invar": {
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "content_hash": "2d16fd5a2479b7747bc9eb6bdb58b8a7de4e5bb2a6f0c651297d85432e579ec1",
+      "steps": {
+        "SH:sh-invar:chain": {
+          "text": "[chain] 棱柱公式给链同伦，链同伦在周期上只差一个边界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-invar:equiv": {
+          "text": "[equiv] 同伦逆给两个复合同伦于恒等，函子性使对应同态互逆。可缩空间与点同伦等价，再用点的链计算及增广。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 33
+        }
+      }
+    },
+    "SH:sh-relative": {
+      "target_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "content_hash": "3f284df05297668cb42121d42a9392d5c80516994cf235e19cc624e381393973",
+      "steps": {
+        "SH:sh-relative:basis": {
+          "text": "[basis] 包含诱导基单形的单射，其像正是值域在 A 内的单形。所有面仍在 A，故边界在商上良定义并平方为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-relative:pairmap": {
+          "text": "[pairmap] 对 f(A)⊂B，f_# 将分子和子复形送入相应分子和子复形；链交换等式下传到商，继而给同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 59
+        }
+      }
+    },
+    "SH:sh-pair-les": {
+      "target_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "content_hash": "575c5518293516ddb58ffe75f8332287566efbe6fc855bd258260692c6b934e1",
+      "steps": {
+        "SH:sh-pair-les:short": {
+          "text": "[short] 按包含基与商定义，链列逐度单射、满射，核为子复形。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-pair-les:apply": {
+          "text": "[apply] 用一般连接同态取绝对链 c 作提升，∂c 落在子复形。代表独立、同态性及每个位置的正合由一般证明逐项适用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 35
+        }
+      }
+    },
+    "SH:sh-interval-pair": {
+      "target_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "content_hash": "caf2011f9bdb0f24bc469a70899e48cc096d1e37fa5903a9697ff5cac877a84f",
+      "steps": {
+        "SH:sh-interval-pair:compute": {
+          "text": "[compute] I 凸可缩，两个端点是两个道路分支。两端的 H₀ 均映到 I 的同一生成元，故映射为求和。长正合列把 H₁(I,∂I) 同构到其核，H₀(I,∂I) 是余核。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-interval-pair:orientation": {
+          "text": "[orientation] 标准路径的绝对边界为 [1]−[0]，正是核的生成元，故该路径给相对生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 91
+        }
+      }
+    },
+    "SH:sh-subdiv": {
+      "target_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "content_hash": "71e27907e1791cb0304b7cea1325f0758e0ec1108ddeeb4abff67e5c4813a933",
+      "steps": {
+        "SH:sh-subdiv:cone": {
+          "text": "[cone] 用有序仿射单形的锥算子 b*c，把 b 添作首顶点。在增广链中直接删顶点得到 ∂(b*c)=c−b*∂c；锥空面为顶点 b。每度允许退化的仿射单形。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-subdiv:homotopy": {
+          "text": "[homotopy] 度零 T=0。归纳定义 E=τ−Sτ−T∂τ；因 ∂S=S∂ 及低度恒等式，∂E=0。令 Tτ=b_τ*E，锥公式给 ∂Tτ=E。各项均留在 τ 内，且仿射相容，故后复合给所需支持保持同伦。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 205
+        }
+      }
+    },
+    "SH:sh-small": {
+      "target_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "content_hash": "cc0320518aee09c888b6cff0ab0b0b467a698de4249aa6ec76d510b752644e64",
+      "steps": {
+        "SH:sh-small:subcomplex": {
+          "text": "[subcomplex] 小单形的各面仍小；S、T 保持原单形的像，因此保持小链复形。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-small:finite": {
+          "text": "[finite] 对有限链中每个 σ，将内点开覆盖拉回紧致 Δⁿ，取 Lebesgue 数。由重心细分网格直径递减，存在共同 N 使 S^N 后所有项都小。0 单形本来就小。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 45
+        }
+      }
+    },
+    "SH:sh-excision": {
+      "target_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "content_hash": "db0685c860c4980d05a65ab1d9141517d78c2913033157c8680bc428607fb9a7",
+      "steps": {
+        "SH:sh-excision:cover": {
+          "text": "[cover] 令 B=X∖U。因 X∖int_X(B)=cl_X(U)，A、B 的内点覆盖 X。小链复形 D=C(A)+C(B)；由自由基可见 C(A)∩C(B)=C(A∩B)，故 D/C(A) 与 C(B)/C(A∩B) 链同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-excision:relative-surject": {
+          "text": "[relative-surject] S、T 保持 C(A) 及 D。对相对周期 z（∂z∈C(A)）取 N 使 S^N z∈D；z−S^N z=∂T_N z+T_N∂z，第二项在 C(A)，所以同类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 119
+        }
+      }
+    },
+    "SH:sh-excision-fail": {
+      "target_id": "mg:d5e1ec1f-9969-5e30-b3f9-4043bbe3bc5e",
+      "content_hash": "dedd592deb3c4b381e898d7fe2bbc1103ffffa1d3879fc5ba681bb28c09fd7f1",
+      "steps": {
+        "SH:sh-excision-fail:groups": {
+          "text": "[groups] 点和整个区间的 H₀ 均为 ℤ，包含在分支基上为恒等，空间对长正合列给零余核。右侧道路连通，H₀ 为 ℤ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-mv": {
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "content_hash": "e9fec8cf3c11665f617a43298e15ee6c5993a7215afc5171f5d9873b2c5e72b4",
+      "steps": {
+        "SH:sh-mv:short": {
+          "text": "[short] 两链的和为零当且仅当是同一交集链的相反副本，因为共同的单形基是像落在交集的单形。由定义和值满射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-mv:sequence": {
+          "text": "[sequence] 用一般 LES，再以小链包含替换最后的同调项。若 z=u+v 是小周期，则 ∂u=−∂v∈C(W)，所以 δ[z]=[∂u]。自然性来自短正合链列的交换图和连接同态自然性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 58
+        }
+      }
+    },
+    "SH:sh-circle": {
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "content_hash": "dba43ee299c3a7dadd16eb9f621bd500aeeae6fac5b06b33d32a465e5b7c003d",
+      "steps": {
+        "SH:sh-circle:cover": {
+          "text": "[cover] 去掉两个不同点分别得到 U、V，各为可缩开弧，交集为两条可缩开弧。任意奇异单形落在一个道路分支，故交集链复形按分支直和。由可缩性与分支计算，H₀(W)=ℤ²，H₀(U)⊕H₀(V)=ℤ²，其余正度均零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-circle:groups": {
+          "text": "[groups] 交集的两基元在左右两开集分别映入同一基元，因此带符号映射为 (a,b)↦(a+b,−a−b)。MV 给 H₁≅其核、H₀≅其余核；高阶夹在零项之间。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 111
+        },
+        "SH:sh-circle:generator": {
+          "text": "[generator] 取 W 的两个分支各一点，按圆周正向在 U、V 中各走一段而合成一周。其边链和 u+v 的 δ 为两分支基元之差，故是生成元。合成路径与两段链之和同调：用仿射单形 Δ²→I 在顶点取参数 0、分点 s、1，再复合整条路径，边界等于两段之和减整条路径。改变起点的标准正向参数化给同一生成方向，由圆周旋转同伦。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 196
+        }
+      }
+    },
+    "SH:sh-graph-chain": {
+      "target_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "content_hash": "25c63bffae4a020cdbea1cbe875a2e45cb1acb2850ff6ae8529c821e7e38ac28",
+      "steps": {
+        "SH:sh-graph-chain:complex": {
+          "text": "[complex] ∂₀=0 且 C₂=0，满足链复形条件。组合 H₁=ker∂₁，H₀=coker∂₁。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "SH:sh-graph-smith": {
+      "target_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "content_hash": "6be3fb19e9ceaeae8f807fcfae73c5667291adec8ed5acb4148771a24b21cd65",
+      "steps": {
+        "SH:sh-graph-smith:image": {
+          "text": "[image] 每个边界在所属分量顶点系数和为零。反过来分量内从根到任意顶点的定向边链（反向用负号）边界为该点减根。这些差生成分量内系数和为零的整格，故余核正是每分量一份 ℤ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-graph-smith:smith": {
+          "text": "[smith] Smith 形把余核写成自由部分及非零对角元给出的循环商。余核无挠，故正对角元全为 1，个数 |V|−c；同一可逆列变换识别核为剩余列坐标。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 90
+        },
+        "SH:sh-graph-smith:basis": {
+          "text": "[basis] 每个分量选树；给非树边加树中回程得到周期，其非树坐标为对应标准基。任意周期减去这些周期的整数倍后支撑于树；逐删叶证明树上的周期为零，故这些周期是整数基。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 170
+        }
+      }
+    },
+    "SH:sh-bouquet": {
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "content_hash": "cfe94f5847f1982851d02e4e92d8806535e4a45a864eb6a4c1f3837b9a843598",
+      "steps": {
+        "SH:sh-bouquet:opens": {
+          "text": "[opens] 用既有的两开集及可缩交集：前 r−1 圆和末圆各加另一块的小弧，再将附加弧形变收缩。H₀ 的交集映射 1↦(1,−1) 单射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-bouquet:sum": {
+          "text": "[sum] MV 给各正度包含和为同构（n=1 用上述单射）。从点和单圆起归纳，即得各包含圆给相应生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 73
+        }
+      }
+    },
+    "SH:sh-graph-compare": {
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "content_hash": "149bd93363c863550a435395c83f0e4a0104fde9ee1bb9c978537d8352ecd328",
+      "steps": {
+        "SH:sh-graph-compare:map": {
+          "text": "[map] 每条边参数化的奇异边界正是其终点减起点，故定义为链映射。每个组合分量的实现道路连通且各实现分量是开闭的；在 H₀ 基上一一对应。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-graph-compare:collapse": {
+          "text": "[collapse] 按分量塌缩生成树，给到非树边圆周楔和的同伦等价。对非树边周期的奇异像，经商映射后树边项成为常值 1 单形，它是同点常值 2 单形的边界。唯一非树边项成为对应圆的一周。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        },
+        "SH:sh-graph-compare:iso": {
+          "text": "[iso] 因此整数非树周期基送到各圆的奇异同调基，H₁ 为同构。楔和的高阶群为零，与组合链同调一致。全图逐分量直和，因奇异单形道路连通。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 168
+        }
+      }
+    },
+    "SH:sh-torsion": {
+      "target_id": "mg:88ddd050-72e2-5e1f-83b5-8327ec658f71",
+      "content_hash": "dd62b61a9966e86d283c220752b6fa5daf4fa65bea1156187bee55b6a29d04ee",
+      "steps": {
+        "SH:sh-torsion:example": {
+          "text": "[example] 乘 m 的核为零，其像 mℤ；全部 C₁ 是周期，取商即得。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "SH:sh-torsion:general": {
+          "text": "[general] 用 ∂_n 的 Smith 列坐标找到整数核的基。因为 ∂²=0，∂_{n+1} 落入此核；先将其改写到核基，再用第二个 Smith 形计算相应余核及挠因子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 42
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:b92859de-b1f5-5f8e-989c-75ffb7b3d50f",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "strict_eligible": true,
+      "target_statement_hash": "5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-well",
+      "step_id": "SH:sh-well:subset",
+      "step_text_hash": "420fa736a99aeb54ffe7cd4e56c17c253c19ee75229adb14b711e2bd0951ca17",
+      "conditions": [
+        "阿贝尔群或左 R 模链复形；所有群用加法记号。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-SH-COMPLEX→SH-WELL:subset",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 b=∂_{n+1}c，则 ∂_n b=0。核和像均为子模；对 b∈B_n 的平移定义陪集，商模的良定义给结论。"
+    },
+    {
+      "relation_id": "mg:ff632c2f-b37c-5906-bdfc-3f6078ba3344",
+      "source_id": "mg:1b7c36b5-8b8a-5925-9a47-db1aa8957055",
+      "target_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "strict_eligible": true,
+      "target_statement_hash": "5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "source_version_id": "mg:1b7c36b5-8b8a-5925-9a47-db1aa8957055@f425e30ba75f2701330331fe4b57c827322d4d316b29ae0ced97b900b2b55cd2",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-well",
+      "step_id": "SH:sh-well:subset",
+      "step_text_hash": "420fa736a99aeb54ffe7cd4e56c17c253c19ee75229adb14b711e2bd0951ca17",
+      "conditions": [
+        "阿贝尔群或左 R 模链复形；所有群用加法记号。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-K-1B7C36B58B→SH-WELL:subset",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 b=∂_{n+1}c，则 ∂_n b=0。核和像均为子模；对 b∈B_n 的平移定义陪集，商模的良定义给结论。"
+    },
+    {
+      "relation_id": "mg:28fe7b10-081a-5ade-b4b5-0c62edb4c9c0",
+      "source_id": "mg:f1af2f0e-6533-5c88-84aa-56dc9c1d592e",
+      "target_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "strict_eligible": true,
+      "target_statement_hash": "5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "source_version_id": "mg:f1af2f0e-6533-5c88-84aa-56dc9c1d592e@7e13af49da056878500eb43c6e9e6be98a708f80d137a684980334063bcd7be2",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-well",
+      "step_id": "SH:sh-well:subset",
+      "step_text_hash": "420fa736a99aeb54ffe7cd4e56c17c253c19ee75229adb14b711e2bd0951ca17",
+      "conditions": [
+        "阿贝尔群或左 R 模链复形；所有群用加法记号。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-K-F1AF2F0E65→SH-WELL:subset",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 b=∂_{n+1}c，则 ∂_n b=0。核和像均为子模；对 b∈B_n 的平移定义陪集，商模的良定义给结论。"
+    },
+    {
+      "relation_id": "mg:a31cb793-da17-5d94-8f30-acced9edbe6b",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "strict_eligible": true,
+      "target_statement_hash": "6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-chainmap",
+      "step_id": "SH:sh-chainmap:map",
+      "step_text_hash": "777b371d093cd5ca21ac513a576776bebe8d109193b70c3374aceb7453aafcc3",
+      "conditions": [
+        "固定系数环及链复形；单个任意同态通常不构成链映射。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-SH-WELL→SH-CHAINMAP:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "交换等式将周期送到周期，将边界 ∂w 送到 ∂'f(w)，故在商上良定义且加性。"
+    },
+    {
+      "relation_id": "mg:420d00cc-bd40-57f0-89f8-b32999cd8583",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "strict_eligible": true,
+      "target_statement_hash": "4b98eea7eecfd57b6bbeb5140d1c669e1bc934e1108647756d8fcb523246cfff",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-chainh",
+      "step_id": "SH:sh-chainh:cycles",
+      "step_text_hash": "055c1ce33349101a66228c37eafc22a5246b0c0295eacc2379b2dec262bc5489",
+      "conditions": [
+        "所有等式按度解释；同调映射相等不要求链映射相等。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-CHAINMAP→SH-CHAINH:cycles",
+      "verification_level": "written_use_checked",
+      "actual_use": "对周期 z，P∂z=0，故 g(z)−f(z) 是边界，商类相同。"
+    },
+    {
+      "relation_id": "mg:05485ab5-6071-5abf-8fa4-9fd08175e234",
+      "source_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508",
+      "target_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "strict_eligible": true,
+      "target_statement_hash": "7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "source_version_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508@7abb72bb242e34aaee6a2313dca6e9abea1c698b109acfe7fa371925682a8c87",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-connect",
+      "step_id": "SH:sh-connect:lift",
+      "step_text_hash": "1ccb81704bc8f00d91d6bc9f75f4a6dbcccefcf227603f492c3884cc01d9a164",
+      "conditions": [
+        "各度短正合；连接同态用正号约定 i(a)=∂b。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-SHORT→SH-CONNECT:lift",
+      "verification_level": "written_use_checked",
+      "actual_use": "q∂b=∂c=0，故存在唯一 a。又 i∂a=∂²b=0，单射性给 ∂a=0。"
+    },
+    {
+      "relation_id": "mg:72833fd2-8d53-519e-8341-28320643c8bb",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "strict_eligible": true,
+      "target_statement_hash": "7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-connect",
+      "step_id": "SH:sh-connect:lift",
+      "step_text_hash": "1ccb81704bc8f00d91d6bc9f75f4a6dbcccefcf227603f492c3884cc01d9a164",
+      "conditions": [
+        "各度短正合；连接同态用正号约定 i(a)=∂b。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-COMPLEX→SH-CONNECT:lift",
+      "verification_level": "written_use_checked",
+      "actual_use": "q∂b=∂c=0，故存在唯一 a。又 i∂a=∂²b=0，单射性给 ∂a=0。"
+    },
+    {
+      "relation_id": "mg:c0d571e8-8901-5f11-a36a-1de5da398499",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "strict_eligible": true,
+      "target_statement_hash": "7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-connect",
+      "step_id": "SH:sh-connect:choices",
+      "step_text_hash": "5df8f3f5a356b4226b84fff1a3199fec9d49d7f0630e9d26b6f1a087ecafb3b4",
+      "conditions": [
+        "各度短正合；连接同态用正号约定 i(a)=∂b。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-WELL→SH-CONNECT:choices",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 b 另选 b+i(a')，所得 a 改变量为 ∂a'。若 c 改为 c+∂w，提升 w 为 w̃，可用 b+∂w̃ 提升新代表，∂b 不变。合用两种变化证代表独立。"
+    },
+    {
+      "relation_id": "mg:3593e8fb-e887-50ae-92f3-4ab904e23572",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "strict_eligible": true,
+      "target_statement_hash": "856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-les",
+      "step_id": "SH:sh-les:zero",
+      "step_text_hash": "20d1b84f0873bedc5ca5f714ddba4be36f9ee94670afd3c33e4250ab64482782",
+      "conditions": [
+        "连接同态按 SH-CONNECT；n 任意，非负链复形负度为零。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-CONNECT→SH-LES:zero",
+      "verification_level": "written_use_checked",
+      "actual_use": "qi=0；B 的周期投到 C 后可取周期提升，δ 为零；iδ[c]=[∂b]=0。故相邻复合均为零。"
+    },
+    {
+      "relation_id": "mg:2b0509bb-23df-5a5c-ae60-609d4095144a",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "strict_eligible": true,
+      "target_statement_hash": "856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-les",
+      "step_id": "SH:sh-les:zero",
+      "step_text_hash": "20d1b84f0873bedc5ca5f714ddba4be36f9ee94670afd3c33e4250ab64482782",
+      "conditions": [
+        "连接同态按 SH-CONNECT；n 任意，非负链复形负度为零。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-CHAINMAP→SH-LES:zero",
+      "verification_level": "written_use_checked",
+      "actual_use": "qi=0；B 的周期投到 C 后可取周期提升，δ 为零；iδ[c]=[∂b]=0。故相邻复合均为零。"
+    },
+    {
+      "relation_id": "mg:23ca76bf-ec01-5fd2-8895-17286cc76dcd",
+      "source_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508",
+      "target_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "strict_eligible": true,
+      "target_statement_hash": "856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "source_version_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508@7abb72bb242e34aaee6a2313dca6e9abea1c698b109acfe7fa371925682a8c87",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-les",
+      "step_id": "SH:sh-les:B",
+      "step_text_hash": "0683e9af8389a33b391af54388f0ded2629a1b64c10dee0bd6453ded0f33ab85",
+      "conditions": [
+        "连接同态按 SH-CONNECT；n 任意，非负链复形负度为零。"
+      ],
+      "evidence_refs": [
+        "sh:exact"
+      ],
+      "review_id": "V192-SH-SH-SHORT→SH-LES:B",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 b∈Z_n(B) 且 q(b)=∂c'，提升 c' 为 b'。b−∂b' 在 ker q，写 i(a)；它是周期，i 单射给 a 是周期，故 [b] 在 i_* 的像。"
+    },
+    {
+      "relation_id": "mg:b4e85376-7625-52d9-bfce-35ce48db3f73",
+      "source_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af",
+      "target_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "strict_eligible": true,
+      "target_statement_hash": "f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "source_version_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af@54049b23f46bfd17eb85b8d26d098a12298f269786e8860a5095427be51b8eec",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-free-chain",
+      "step_id": "SH:sh-free-chain:free",
+      "step_text_hash": "5f86721231803776c5de394aef1924e5f4615577e685cd589de288e423853942",
+      "conditions": [
+        "任意拓扑空间 X；每条链只能含有限个单形。原自由模节点取 R=ℤ 给出代数入口。"
+      ],
+      "evidence_refs": [
+        "sh:singular"
+      ],
+      "review_id": "V192-SH-SH-SIMPLEX→SH-FREE-CHAIN:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意目标阿贝尔群，给定每个生成元的像，有限和唯一线性延拓。各单点系数唯一，符合自由模定义。"
+    },
+    {
+      "relation_id": "mg:357f7c6f-4fd2-58cf-a334-7ab5d900b2ff",
+      "source_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c",
+      "target_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "strict_eligible": true,
+      "target_statement_hash": "f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "source_version_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c@6d6a38559caf6cef3c412c23ef49f51b5721f577d6db35e610c6f8ec2ebae087",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-free-chain",
+      "step_id": "SH:sh-free-chain:free",
+      "step_text_hash": "5f86721231803776c5de394aef1924e5f4615577e685cd589de288e423853942",
+      "conditions": [
+        "任意拓扑空间 X；每条链只能含有限个单形。原自由模节点取 R=ℤ 给出代数入口。"
+      ],
+      "evidence_refs": [
+        "sh:singular"
+      ],
+      "review_id": "V192-SH-K-83DF5FDD60→SH-FREE-CHAIN:free",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意目标阿贝尔群，给定每个生成元的像，有限和唯一线性延拓。各单点系数唯一，符合自由模定义。"
+    },
+    {
+      "relation_id": "mg:97fe131f-7c32-5cf9-a67c-1b6fc2decb3e",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "strict_eligible": true,
+      "target_statement_hash": "974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-d2",
+      "step_id": "SH:sh-d2:linear",
+      "step_text_hash": "be4d0eeadc726c512f94db841e48d0b9a8123de4a9824326aed295c5cd33fa83",
+      "conditions": [
+        "整数系数；n=1 时直接用 ∂₀=0；不依赖 X 的分离或局部条件。"
+      ],
+      "evidence_refs": [
+        "sh:singular"
+      ],
+      "review_id": "V192-SH-SH-FREE-CHAIN→SH-D2:linear",
+      "verification_level": "written_use_checked",
+      "actual_use": "面包含连续，复合仍是奇异单形；按自由链基唯一延拓。"
+    },
+    {
+      "relation_id": "mg:882006b2-4ab9-5a77-95ee-960bcd479da6",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "strict_eligible": true,
+      "target_statement_hash": "974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-d2",
+      "step_id": "SH:sh-d2:homology",
+      "step_text_hash": "42d9cc65a20ccf6a3f1772b4afb65d18cb36357e8825ce5f4f0bed55e1cc4f0c",
+      "conditions": [
+        "整数系数；n=1 时直接用 ∂₀=0；不依赖 X 的分离或局部条件。"
+      ],
+      "evidence_refs": [
+        "sh:singular"
+      ],
+      "review_id": "V192-SH-SH-WELL→SH-D2:homology",
+      "verification_level": "written_use_checked",
+      "actual_use": "核像包含与商的良定义用一般同调构造。"
+    },
+    {
+      "relation_id": "mg:ea995481-6664-5086-98bb-c47601f32adb",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:a25e3625-3f75-52db-969a-44b56abda121",
+      "strict_eligible": true,
+      "target_statement_hash": "0c475468e69492c169c0609433636f25b8bd253e03715ed63bfaeac6d6f59d09",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-coeff",
+      "step_id": "SH:sh-coeff:square",
+      "step_text_hash": "846e031967a513ef6e5a78773d76ad207a7f46044e1a1ad6f14999524296dc5b",
+      "conditions": [
+        "这里定义链系数。不能仅将整数同调群张量 G 就宣称总能得到相同的系数同调。"
+      ],
+      "evidence_refs": [
+        "sh:coeff"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-COEFF:square",
+      "verification_level": "written_use_checked",
+      "actual_use": "链群的系数有限支撑；边界仍是逐面交错和，两项符号相反，故边界平方为零。"
+    },
+    {
+      "relation_id": "mg:b281bdeb-885b-5a4e-8aec-b90ff1a4411d",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "strict_eligible": true,
+      "target_statement_hash": "8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-h0",
+      "step_id": "SH:sh-h0:weights",
+      "step_text_hash": "7f5b917753ef09c47ec4fcdef15d59492a69b9edd0dc371be439b6b0a1a555a8",
+      "conditions": [
+        "拓扑空间任意；两点差由道路实现，不以一般连通代替道路连通。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-SH-FREE-CHAIN→SH-H0:weights",
+      "verification_level": "written_use_checked",
+      "actual_use": "C₀ 是点的有限整数和。向每个分支输出该分支系数和。1 单形是道路，其边界为终点减起点；两点同分支，因此此和杀死一切边界。"
+    },
+    {
+      "relation_id": "mg:0496adf0-b56d-5fea-9d7e-75bf3ec6f2c2",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "strict_eligible": true,
+      "target_statement_hash": "8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-h0",
+      "step_id": "SH:sh-h0:weights",
+      "step_text_hash": "7f5b917753ef09c47ec4fcdef15d59492a69b9edd0dc371be439b6b0a1a555a8",
+      "conditions": [
+        "拓扑空间任意；两点差由道路实现，不以一般连通代替道路连通。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-H0:weights",
+      "verification_level": "written_use_checked",
+      "actual_use": "C₀ 是点的有限整数和。向每个分支输出该分支系数和。1 单形是道路，其边界为终点减起点；两点同分支，因此此和杀死一切边界。"
+    },
+    {
+      "relation_id": "mg:f279bcd2-07f1-5d62-ae9c-40215f6ce271",
+      "source_id": "mg:a90dfdc8-db42-5d41-8c3b-9cb9ba937ab3",
+      "target_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "strict_eligible": true,
+      "target_statement_hash": "8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "source_version_id": "mg:a90dfdc8-db42-5d41-8c3b-9cb9ba937ab3@2afdb55575c8ed4bf266973e82ed216b050ced217868d55ea6321000e9b8433a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-h0",
+      "step_id": "SH:sh-h0:weights",
+      "step_text_hash": "7f5b917753ef09c47ec4fcdef15d59492a69b9edd0dc371be439b6b0a1a555a8",
+      "conditions": [
+        "拓扑空间任意；两点差由道路实现，不以一般连通代替道路连通。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-K-A90DFDC8DB→SH-H0:weights",
+      "verification_level": "written_use_checked",
+      "actual_use": "C₀ 是点的有限整数和。向每个分支输出该分支系数和。1 单形是道路，其边界为终点减起点；两点同分支，因此此和杀死一切边界。"
+    },
+    {
+      "relation_id": "mg:846bde1b-7ef9-5e14-943f-461d37e7230c",
+      "source_id": "mg:f3c11918-ccf9-5918-beed-09a5f769d4ca",
+      "target_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "strict_eligible": true,
+      "target_statement_hash": "8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "source_version_id": "mg:f3c11918-ccf9-5918-beed-09a5f769d4ca@b0cc8ea6c2fae00d28f9202b73e67002c372ebe642abe982c072336d710133af",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-h0",
+      "step_id": "SH:sh-h0:kernel",
+      "step_text_hash": "6af0981cebeac780a27cacb9606f111fdc0c74b39784a760a094396d0706097d",
+      "conditions": [
+        "拓扑空间任意；两点差由道路实现，不以一般连通代替道路连通。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-K-F3C11918CC→SH-H0:kernel",
+      "verification_level": "written_use_checked",
+      "actual_use": "映射显然满射。若链在每个出现的分支系数和为零，选分支内一点 b，可将该部分改写为有限和 Σa_p(p−b)。取从 b 到 p 的道路，p−b 是其边界。故核恰为 B₀。"
+    },
+    {
+      "relation_id": "mg:0fa4447b-d42c-522f-a170-07a22b76d081",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "strict_eligible": true,
+      "target_statement_hash": "1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-point",
+      "step_id": "SH:sh-point:alternating",
+      "step_text_hash": "edd47389435e435b828cd0233df41ca4a9435287833b09c750e57b39b1afa945",
+      "conditions": [
+        "未归一化奇异链和非约化同调。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-POINT:alternating",
+      "verification_level": "written_use_checked",
+      "actual_use": "所有面映到下一度的唯一常值单形。交错和交替给 0 或 1，逐度取核模像即得。"
+    },
+    {
+      "relation_id": "mg:0dccd1a7-aca5-5d1b-8587-d71ba693043c",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "strict_eligible": true,
+      "target_statement_hash": "828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-reduced",
+      "step_id": "SH:sh-reduced:augmentation",
+      "step_text_hash": "f315bc7aae312d0880ddcaf55e48168bc2766432eb0143f1f095d2fd393433f8",
+      "conditions": [
+        "空空间按本增广约定有约化 H_{−1}=ℤ，非空空间在该度为零。选一点可分裂 H₀→ℤ。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-REDUCED:augmentation",
+      "verification_level": "written_use_checked",
+      "actual_use": "一维边界两端系数和为 0，故增广仍是链复形。H₀ 的分支基中，总和把每个基元送到 1。"
+    },
+    {
+      "relation_id": "mg:22c75837-75aa-5e1a-b9b9-b4bf2fe8142d",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "strict_eligible": true,
+      "target_statement_hash": "828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-reduced",
+      "step_id": "SH:sh-reduced:augmentation",
+      "step_text_hash": "f315bc7aae312d0880ddcaf55e48168bc2766432eb0143f1f095d2fd393433f8",
+      "conditions": [
+        "空空间按本增广约定有约化 H_{−1}=ℤ，非空空间在该度为零。选一点可分裂 H₀→ℤ。"
+      ],
+      "evidence_refs": [
+        "sh:zero"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-REDUCED:augmentation",
+      "verification_level": "written_use_checked",
+      "actual_use": "一维边界两端系数和为 0，故增广仍是链复形。H₀ 的分支基中，总和把每个基元送到 1。"
+    },
+    {
+      "relation_id": "mg:2acb5481-2f8b-58bf-93b3-47c977aace63",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "strict_eligible": true,
+      "target_statement_hash": "ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-functor",
+      "step_id": "SH:sh-functor:naturality",
+      "step_text_hash": "7ce964d292cb0e753229b716c57083ac8506f3ece26cd7e27a831582db3ae355",
+      "conditions": [
+        "通常的非相对奇异同调无需基点。连续映射而非仅集合函数才能保持奇异单形。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-FUNCTOR:naturality",
+      "verification_level": "written_use_checked",
+      "actual_use": "f∘σ 连续；复合面包含与后复合 f 的次序由结合律给公式，线性延拓后对所有链成立。"
+    },
+    {
+      "relation_id": "mg:e2af9acb-d5e3-50a4-9069-f290bc92c0fa",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "strict_eligible": true,
+      "target_statement_hash": "ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-functor",
+      "step_id": "SH:sh-functor:quotients",
+      "step_text_hash": "34a69013f2161d21533587db947e8752202223fc970fff3cc4142791346c5f92",
+      "conditions": [
+        "通常的非相对奇异同调无需基点。连续映射而非仅集合函数才能保持奇异单形。"
+      ],
+      "evidence_refs": [
+        "sh:algebra"
+      ],
+      "review_id": "V192-SH-SH-CHAINMAP→SH-FUNCTOR:quotients",
+      "verification_level": "written_use_checked",
+      "actual_use": "链映射诱导同态。恒等和复合在自由基上成立，再下传到同调商。"
+    },
+    {
+      "relation_id": "mg:add7d7ed-e2db-597f-b12d-a78ad1637859",
+      "source_id": "mg:618d1570-5d23-5733-a993-7459539e05e6",
+      "target_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "strict_eligible": true,
+      "target_statement_hash": "c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "source_version_id": "mg:618d1570-5d23-5733-a993-7459539e05e6@a36cefc47eae8dd402cef679c3babf3146365555254c98ffdd9460eef8317bfe",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-prism",
+      "step_id": "SH:sh-prism:triangulation",
+      "step_text_hash": "02ce86375bc31083181d3176ef4448fd383e2dc1684b1b3d2fd96cfc15bd6075",
+      "conditions": [
+        "n≥0，未增广链；P_{−1}=0；同伦为任意连续映射同伦，不要求带基点。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-TOP-HOMOTOPY→SH-PRISM:triangulation",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 Δⁿ×I 中点的参数为 (λ,s)。第 i 单形对应 Σ_{j>i}λ_j≤s≤Σ_{j≥i}λ_j：编号小于 i 的权在底，大于 i 的权在顶，λ_i 分摊到底与顶。区间恰覆盖且内部不交，边界按有序仿射面处理。"
+    },
+    {
+      "relation_id": "mg:279b5648-4139-5277-bad7-5c3730047e82",
+      "source_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af",
+      "target_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "strict_eligible": true,
+      "target_statement_hash": "c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "source_version_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af@54049b23f46bfd17eb85b8d26d098a12298f269786e8860a5095427be51b8eec",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-prism",
+      "step_id": "SH:sh-prism:triangulation",
+      "step_text_hash": "02ce86375bc31083181d3176ef4448fd383e2dc1684b1b3d2fd96cfc15bd6075",
+      "conditions": [
+        "n≥0，未增广链；P_{−1}=0；同伦为任意连续映射同伦，不要求带基点。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-SIMPLEX→SH-PRISM:triangulation",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 Δⁿ×I 中点的参数为 (λ,s)。第 i 单形对应 Σ_{j>i}λ_j≤s≤Σ_{j≥i}λ_j：编号小于 i 的权在底，大于 i 的权在顶，λ_i 分摊到底与顶。区间恰覆盖且内部不交，边界按有序仿射面处理。"
+    },
+    {
+      "relation_id": "mg:c1834d50-da35-529b-a549-03f0ac0edb1d",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "strict_eligible": true,
+      "target_statement_hash": "c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-prism",
+      "step_id": "SH:sh-prism:internal",
+      "step_text_hash": "e9b789bcc78f686c8c8baf3d4fefe4ee2908ec07f9893a49aec0fe895ae6d2f3",
+      "conditions": [
+        "n≥0，未增广链；P_{−1}=0；同伦为任意连续映射同伦，不要求带基点。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-PRISM:internal",
+      "verification_level": "written_use_checked",
+      "actual_use": "第 i 单形删 t_i（面位置 i+1）与第 i+1 单形删 b_{i+1}（面位置 i+1）得到相同有序面；外系数相反，逐个消去。其余转折位置的删除就是这些配对的另一端。"
+    },
+    {
+      "relation_id": "mg:74d3c47b-79ee-5a78-adea-f3a5e058d147",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "strict_eligible": true,
+      "target_statement_hash": "c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-prism",
+      "step_id": "SH:sh-prism:caps",
+      "step_text_hash": "0afca3a358256e3ef8eeef86de7c54cd5d1080da1afbd1f2de2d3c55ff5e9b4a",
+      "conditions": [
+        "n≥0，未增广链；P_{−1}=0；同伦为任意连续映射同伦，不要求带基点。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-FUNCTOR→SH-PRISM:caps",
+      "verification_level": "written_use_checked",
+      "actual_use": "首块删 b₀ 留整个顶面，符号 +；末块删 t_n（位置 n+1），总符号 (−1)^{2n+1}=−，留底面；后复合后分别为 g_#σ、f_#σ。"
+    },
+    {
+      "relation_id": "mg:1875c02c-46e9-5329-b0c6-db3415615bfb",
+      "source_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:3b4b5c65-a2ea-504d-b081-4bd1b4efea09@c94097424f9a20ca29f37fa55c70590d0108f3b606a465a8c9290095ca4b0931",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:chain",
+      "step_text_hash": "17ba1f4660a394e94e8242e758e565d770f8d3ba3c030dc753d076aff55ea0a4",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-PRISM→SH-INVAR:chain",
+      "verification_level": "written_use_checked",
+      "actual_use": "棱柱公式给链同伦，链同伦在周期上只差一个边界。"
+    },
+    {
+      "relation_id": "mg:8e41c428-b6ed-5d01-b911-b3195b789d71",
+      "source_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217@4b98eea7eecfd57b6bbeb5140d1c669e1bc934e1108647756d8fcb523246cfff",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:chain",
+      "step_text_hash": "17ba1f4660a394e94e8242e758e565d770f8d3ba3c030dc753d076aff55ea0a4",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-CHAINH→SH-INVAR:chain",
+      "verification_level": "written_use_checked",
+      "actual_use": "棱柱公式给链同伦，链同伦在周期上只差一个边界。"
+    },
+    {
+      "relation_id": "mg:cf0822b5-a6f5-5edb-a30e-68fce62bae23",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:equiv",
+      "step_text_hash": "07e119dea27b8dec19ac7044bfae7b439bfce7f02140e25fe1a552ba5a877334",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-FUNCTOR→SH-INVAR:equiv",
+      "verification_level": "written_use_checked",
+      "actual_use": "同伦逆给两个复合同伦于恒等，函子性使对应同态互逆。可缩空间与点同伦等价，再用点的链计算及增广。"
+    },
+    {
+      "relation_id": "mg:9c409b45-515e-5255-ae2f-6f95ccccf89b",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:equiv",
+      "step_text_hash": "07e119dea27b8dec19ac7044bfae7b439bfce7f02140e25fe1a552ba5a877334",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-POINT→SH-INVAR:equiv",
+      "verification_level": "written_use_checked",
+      "actual_use": "同伦逆给两个复合同伦于恒等，函子性使对应同态互逆。可缩空间与点同伦等价，再用点的链计算及增广。"
+    },
+    {
+      "relation_id": "mg:049e4ce4-1cfc-53ce-8906-80a6dca056c9",
+      "source_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:11d6780e-bb4d-598e-993f-f8e16310a251@828b6e1df7fc52c83b893f6a404d7c96d650f393703eb80f65937dfe4cef521a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:equiv",
+      "step_text_hash": "07e119dea27b8dec19ac7044bfae7b439bfce7f02140e25fe1a552ba5a877334",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-SH-REDUCED→SH-INVAR:equiv",
+      "verification_level": "written_use_checked",
+      "actual_use": "同伦逆给两个复合同伦于恒等，函子性使对应同态互逆。可缩空间与点同伦等价，再用点的链计算及增广。"
+    },
+    {
+      "relation_id": "mg:c47b9bb4-633a-5369-a46e-ca16023075ec",
+      "source_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8",
+      "target_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "strict_eligible": true,
+      "target_statement_hash": "5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "source_version_id": "mg:926643f1-38be-5010-8778-3f5edfc13cc8@9fe87b565263957353a1d5f00b31b9d978b519da882b84ccda44231b1af63e51",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-invar",
+      "step_id": "SH:sh-invar:equiv",
+      "step_text_hash": "07e119dea27b8dec19ac7044bfae7b439bfce7f02140e25fe1a552ba5a877334",
+      "conditions": [
+        "整数系数；不需给同伦或同伦等价加基点约束。"
+      ],
+      "evidence_refs": [
+        "sh:prism"
+      ],
+      "review_id": "V192-SH-TOP-TYPE→SH-INVAR:equiv",
+      "verification_level": "written_use_checked",
+      "actual_use": "同伦逆给两个复合同伦于恒等，函子性使对应同态互逆。可缩空间与点同伦等价，再用点的链计算及增广。"
+    },
+    {
+      "relation_id": "mg:d776f715-6c4d-5887-945c-e256a8c12fd7",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "strict_eligible": true,
+      "target_statement_hash": "d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-relative",
+      "step_id": "SH:sh-relative:basis",
+      "step_text_hash": "185e7e44c03c96bf98e54d6bdf62062b18b56655dd819aeb2643a0bae89aaf1c",
+      "conditions": [
+        "任意空间对，不要求 A 闭。相对链群取商和把整个 A 塌成一个点是两个不同构造。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-RELATIVE:basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含诱导基单形的单射，其像正是值域在 A 内的单形。所有面仍在 A，故边界在商上良定义并平方为零。"
+    },
+    {
+      "relation_id": "mg:1ef4f13d-8454-5af7-9240-727e6d358c82",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "strict_eligible": true,
+      "target_statement_hash": "d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-relative",
+      "step_id": "SH:sh-relative:basis",
+      "step_text_hash": "185e7e44c03c96bf98e54d6bdf62062b18b56655dd819aeb2643a0bae89aaf1c",
+      "conditions": [
+        "任意空间对，不要求 A 闭。相对链群取商和把整个 A 塌成一个点是两个不同构造。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-FUNCTOR→SH-RELATIVE:basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "包含诱导基单形的单射，其像正是值域在 A 内的单形。所有面仍在 A，故边界在商上良定义并平方为零。"
+    },
+    {
+      "relation_id": "mg:25895974-8760-5627-b558-274ed38158f8",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "strict_eligible": true,
+      "target_statement_hash": "d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-relative",
+      "step_id": "SH:sh-relative:pairmap",
+      "step_text_hash": "add3f5b98b8379eb65c443fb87dc2e8358ce9414c94052244be7244ca015d0c6",
+      "conditions": [
+        "任意空间对，不要求 A 闭。相对链群取商和把整个 A 塌成一个点是两个不同构造。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-CHAINMAP→SH-RELATIVE:pairmap",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 f(A)⊂B，f_# 将分子和子复形送入相应分子和子复形；链交换等式下传到商，继而给同调。"
+    },
+    {
+      "relation_id": "mg:dcad5420-3416-5b2d-8708-dcbbe913320f",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "strict_eligible": true,
+      "target_statement_hash": "29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-pair-les",
+      "step_id": "SH:sh-pair-les:short",
+      "step_text_hash": "6f6fe68046928888dd9168127eb5f8db261374bae7e8984c1083d688a8bef9f2",
+      "conditions": [
+        "任意空间对；相对周期可在 X 中有非零边界，但其边界必须在 A 内。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-RELATIVE→SH-PAIR-LES:short",
+      "verification_level": "written_use_checked",
+      "actual_use": "按包含基与商定义，链列逐度单射、满射，核为子复形。"
+    },
+    {
+      "relation_id": "mg:931e11ce-1a4f-5676-af82-598819d240ab",
+      "source_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508",
+      "target_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "strict_eligible": true,
+      "target_statement_hash": "29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "source_version_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508@7abb72bb242e34aaee6a2313dca6e9abea1c698b109acfe7fa371925682a8c87",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-pair-les",
+      "step_id": "SH:sh-pair-les:short",
+      "step_text_hash": "6f6fe68046928888dd9168127eb5f8db261374bae7e8984c1083d688a8bef9f2",
+      "conditions": [
+        "任意空间对；相对周期可在 X 中有非零边界，但其边界必须在 A 内。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-SHORT→SH-PAIR-LES:short",
+      "verification_level": "written_use_checked",
+      "actual_use": "按包含基与商定义，链列逐度单射、满射，核为子复形。"
+    },
+    {
+      "relation_id": "mg:df67a779-ddd9-52cf-906b-4467ecbbc40c",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "strict_eligible": true,
+      "target_statement_hash": "29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-pair-les",
+      "step_id": "SH:sh-pair-les:apply",
+      "step_text_hash": "03ab4a76818bf659328d509b78d6b434f0539bb356f5cf833504e97104aa5a06",
+      "conditions": [
+        "任意空间对；相对周期可在 X 中有非零边界，但其边界必须在 A 内。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-CONNECT→SH-PAIR-LES:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "用一般连接同态取绝对链 c 作提升，∂c 落在子复形。代表独立、同态性及每个位置的正合由一般证明逐项适用。"
+    },
+    {
+      "relation_id": "mg:971fcd82-efad-5d32-963e-edc9e37edf21",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "strict_eligible": true,
+      "target_statement_hash": "29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-pair-les",
+      "step_id": "SH:sh-pair-les:apply",
+      "step_text_hash": "03ab4a76818bf659328d509b78d6b434f0539bb356f5cf833504e97104aa5a06",
+      "conditions": [
+        "任意空间对；相对周期可在 X 中有非零边界，但其边界必须在 A 内。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-LES→SH-PAIR-LES:apply",
+      "verification_level": "written_use_checked",
+      "actual_use": "用一般连接同态取绝对链 c 作提升，∂c 落在子复形。代表独立、同态性及每个位置的正合由一般证明逐项适用。"
+    },
+    {
+      "relation_id": "mg:33c65fff-8ef0-55b9-9f12-a22bb0e62b29",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "strict_eligible": true,
+      "target_statement_hash": "655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-interval-pair",
+      "step_id": "SH:sh-interval-pair:compute",
+      "step_text_hash": "02937f3d6b09de9c7a4bd3375a746486e8f5014af10c79a9b15bf737912919ff",
+      "conditions": [
+        "整数奇异同调，∂I={0,1}；绝对 H₁(I)=0。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-INVAR→SH-INTERVAL-PAIR:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "I 凸可缩，两个端点是两个道路分支。两端的 H₀ 均映到 I 的同一生成元，故映射为求和。长正合列把 H₁(I,∂I) 同构到其核，H₀(I,∂I) 是余核。"
+    },
+    {
+      "relation_id": "mg:96dd4b76-9355-55c2-87c2-865263f14155",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "strict_eligible": true,
+      "target_statement_hash": "655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-interval-pair",
+      "step_id": "SH:sh-interval-pair:compute",
+      "step_text_hash": "02937f3d6b09de9c7a4bd3375a746486e8f5014af10c79a9b15bf737912919ff",
+      "conditions": [
+        "整数奇异同调，∂I={0,1}；绝对 H₁(I)=0。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-INTERVAL-PAIR:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "I 凸可缩，两个端点是两个道路分支。两端的 H₀ 均映到 I 的同一生成元，故映射为求和。长正合列把 H₁(I,∂I) 同构到其核，H₀(I,∂I) 是余核。"
+    },
+    {
+      "relation_id": "mg:a977f9d7-4d96-5e65-a77f-54e311ae0ee5",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "strict_eligible": true,
+      "target_statement_hash": "655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-interval-pair",
+      "step_id": "SH:sh-interval-pair:compute",
+      "step_text_hash": "02937f3d6b09de9c7a4bd3375a746486e8f5014af10c79a9b15bf737912919ff",
+      "conditions": [
+        "整数奇异同调，∂I={0,1}；绝对 H₁(I)=0。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-PAIR-LES→SH-INTERVAL-PAIR:compute",
+      "verification_level": "written_use_checked",
+      "actual_use": "I 凸可缩，两个端点是两个道路分支。两端的 H₀ 均映到 I 的同一生成元，故映射为求和。长正合列把 H₁(I,∂I) 同构到其核，H₀(I,∂I) 是余核。"
+    },
+    {
+      "relation_id": "mg:a166d702-74d7-5857-9ab0-642f732d1485",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:6c0c2701-122f-5d54-a8ef-1cc18bb08d64",
+      "strict_eligible": true,
+      "target_statement_hash": "655dbd71e0350ced13693320f6bfd68d3305dc0cbdd67aec328bc32871f4ed3f",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-interval-pair",
+      "step_id": "SH:sh-interval-pair:orientation",
+      "step_text_hash": "1f154715b51340c779b16fe563bc0007081fb8e63a5039bd20ef98385e6be94d",
+      "conditions": [
+        "整数奇异同调，∂I={0,1}；绝对 H₁(I)=0。"
+      ],
+      "evidence_refs": [
+        "sh:relative"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-INTERVAL-PAIR:orientation",
+      "verification_level": "written_use_checked",
+      "actual_use": "标准路径的绝对边界为 [1]−[0]，正是核的生成元，故该路径给相对生成元。"
+    },
+    {
+      "relation_id": "mg:542979df-f57a-51b0-9b8e-4756daeb8d16",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "strict_eligible": true,
+      "target_statement_hash": "ffb19fa74a29075baae6f5d9d9f852301e1606f2380d0b480c612855267ea206",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-subdiv",
+      "step_id": "SH:sh-subdiv:cone",
+      "step_text_hash": "df6f0a22152287c5ef63b2e98c8606a34bfbe5902af1995b252b4ad246f41cbd",
+      "conditions": [
+        "在参数单形中作仿射构造，再后复合 σ。支持保持指每一项的像包含于原单形的像；不要求目标空间有度量。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-SUBDIV:cone",
+      "verification_level": "written_use_checked",
+      "actual_use": "用有序仿射单形的锥算子 b*c，把 b 添作首顶点。在增广链中直接删顶点得到 ∂(b*c)=c−b*∂c；锥空面为顶点 b。每度允许退化的仿射单形。"
+    },
+    {
+      "relation_id": "mg:19932bbf-b9be-54bd-a1e6-f87a8f6ac604",
+      "source_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "target_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "strict_eligible": true,
+      "target_statement_hash": "ffb19fa74a29075baae6f5d9d9f852301e1606f2380d0b480c612855267ea206",
+      "source_version_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217@4b98eea7eecfd57b6bbeb5140d1c669e1bc934e1108647756d8fcb523246cfff",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-subdiv",
+      "step_id": "SH:sh-subdiv:homotopy",
+      "step_text_hash": "6736a4854fe2719020d25cfad7fd9355b7f89560b3d6fb991de6e4b6507ab559",
+      "conditions": [
+        "在参数单形中作仿射构造，再后复合 σ。支持保持指每一项的像包含于原单形的像；不要求目标空间有度量。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-CHAINH→SH-SUBDIV:homotopy",
+      "verification_level": "written_use_checked",
+      "actual_use": "度零 T=0。归纳定义 E=τ−Sτ−T∂τ；因 ∂S=S∂ 及低度恒等式，∂E=0。令 Tτ=b_τ*E，锥公式给 ∂Tτ=E。各项均留在 τ 内，且仿射相容，故后复合给所需支持保持同伦。"
+    },
+    {
+      "relation_id": "mg:cbe52add-e605-56ae-8fb6-ecb437ef5a7d",
+      "source_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "target_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "strict_eligible": true,
+      "target_statement_hash": "d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "source_version_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0@ffb19fa74a29075baae6f5d9d9f852301e1606f2380d0b480c612855267ea206",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-small",
+      "step_id": "SH:sh-small:subcomplex",
+      "step_text_hash": "8bc1928d32d513be32b0ac1a6563c1e491016627b0ce259b52f059284fb74179",
+      "conditions": [
+        "各子空间不必开，要求内点覆盖。此处直接证明同调同构，未构造一个在全部度统一选指数的链同伦逆。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-SUBDIV→SH-SMALL:subcomplex",
+      "verification_level": "written_use_checked",
+      "actual_use": "小单形的各面仍小；S、T 保持原单形的像，因此保持小链复形。"
+    },
+    {
+      "relation_id": "mg:23370011-679c-50c4-a5bf-d7460a7ea949",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "strict_eligible": true,
+      "target_statement_hash": "d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-small",
+      "step_id": "SH:sh-small:finite",
+      "step_text_hash": "6eb4f6e1e62b21da60903197028a32524dd1eeab96cb68b9fc82b2dead478d12",
+      "conditions": [
+        "各子空间不必开，要求内点覆盖。此处直接证明同调同构，未构造一个在全部度统一选指数的链同伦逆。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-TOP-MESH→SH-SMALL:finite",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有限链中每个 σ，将内点开覆盖拉回紧致 Δⁿ，取 Lebesgue 数。由重心细分网格直径递减，存在共同 N 使 S^N 后所有项都小。0 单形本来就小。"
+    },
+    {
+      "relation_id": "mg:cbe52add-e605-56ae-8fb6-ecb437ef5a7d",
+      "source_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0",
+      "target_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "strict_eligible": true,
+      "target_statement_hash": "d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "source_version_id": "mg:09ec8c42-774d-58dc-aa54-714e20b357a0@ffb19fa74a29075baae6f5d9d9f852301e1606f2380d0b480c612855267ea206",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-small",
+      "step_id": "SH:sh-small:finite",
+      "step_text_hash": "6eb4f6e1e62b21da60903197028a32524dd1eeab96cb68b9fc82b2dead478d12",
+      "conditions": [
+        "各子空间不必开，要求内点覆盖。此处直接证明同调同构，未构造一个在全部度统一选指数的链同伦逆。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-SUBDIV→SH-SMALL:finite",
+      "verification_level": "written_use_checked",
+      "actual_use": "对有限链中每个 σ，将内点开覆盖拉回紧致 Δⁿ，取 Lebesgue 数。由重心细分网格直径递减，存在共同 N 使 S^N 后所有项都小。0 单形本来就小。"
+    },
+    {
+      "relation_id": "mg:9f25e8ff-6d73-5c7c-83ab-91506fc4b9ca",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "strict_eligible": true,
+      "target_statement_hash": "cb8a2765a8cf058830236e6efdadcb703f854eb2b34c752e4b6cb72d713252ad",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-excision",
+      "step_id": "SH:sh-excision:cover",
+      "step_text_hash": "66ef728ac149e29ba2757b68b40f1dd437d9e14883a433cc64606e71e7c442f1",
+      "conditions": [
+        "使用 X 中的闭包和内点。这里给小链与相对商的直接证明；不借用一般胞腔或单纯同调比较。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-FREE-CHAIN→SH-EXCISION:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 B=X∖U。因 X∖int_X(B)=cl_X(U)，A、B 的内点覆盖 X。小链复形 D=C(A)+C(B)；由自由基可见 C(A)∩C(B)=C(A∩B)，故 D/C(A) 与 C(B)/C(A∩B) 链同构。"
+    },
+    {
+      "relation_id": "mg:191011a6-ae3d-5df5-9ebf-c4b8722888c9",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "strict_eligible": true,
+      "target_statement_hash": "cb8a2765a8cf058830236e6efdadcb703f854eb2b34c752e4b6cb72d713252ad",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-excision",
+      "step_id": "SH:sh-excision:cover",
+      "step_text_hash": "66ef728ac149e29ba2757b68b40f1dd437d9e14883a433cc64606e71e7c442f1",
+      "conditions": [
+        "使用 X 中的闭包和内点。这里给小链与相对商的直接证明；不借用一般胞腔或单纯同调比较。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-RELATIVE→SH-EXCISION:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 B=X∖U。因 X∖int_X(B)=cl_X(U)，A、B 的内点覆盖 X。小链复形 D=C(A)+C(B)；由自由基可见 C(A)∩C(B)=C(A∩B)，故 D/C(A) 与 C(B)/C(A∩B) 链同构。"
+    },
+    {
+      "relation_id": "mg:fd0e05c8-2fd7-58eb-ae5d-5c434d56d779",
+      "source_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "target_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "strict_eligible": true,
+      "target_statement_hash": "cb8a2765a8cf058830236e6efdadcb703f854eb2b34c752e4b6cb72d713252ad",
+      "source_version_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8@d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-excision",
+      "step_id": "SH:sh-excision:relative-surject",
+      "step_text_hash": "97b30486abca65a2a9f5f226d73b679e241449b7ac5a65cc990a5dbb2c77a4ef",
+      "conditions": [
+        "使用 X 中的闭包和内点。这里给小链与相对商的直接证明；不借用一般胞腔或单纯同调比较。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-SMALL→SH-EXCISION:relative-surject",
+      "verification_level": "written_use_checked",
+      "actual_use": "S、T 保持 C(A) 及 D。对相对周期 z（∂z∈C(A)）取 N 使 S^N z∈D；z−S^N z=∂T_N z+T_N∂z，第二项在 C(A)，所以同类。"
+    },
+    {
+      "relation_id": "mg:9bc912f5-2bd8-5f06-b49b-8faea75f2647",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:d5e1ec1f-9969-5e30-b3f9-4043bbe3bc5e",
+      "strict_eligible": true,
+      "target_statement_hash": "674a991abc696aa78495d487635cdfd86e62ce7120f6c41190dfb04d4cdc0b8b",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-excision-fail",
+      "step_id": "SH:sh-excision-fail:groups",
+      "step_text_hash": "dedd592deb3c4b381e898d7fe2bbc1103ffffa1d3879fc5ba681bb28c09fd7f1",
+      "conditions": [
+        "区间取标准拓扑，用非约化相对同调。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-EXCISION-FAIL:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "点和整个区间的 H₀ 均为 ℤ，包含在分支基上为恒等，空间对长正合列给零余核。右侧道路连通，H₀ 为 ℤ。"
+    },
+    {
+      "relation_id": "mg:fe618691-4028-55e1-8fb0-46b0cc19898f",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:d5e1ec1f-9969-5e30-b3f9-4043bbe3bc5e",
+      "strict_eligible": true,
+      "target_statement_hash": "674a991abc696aa78495d487635cdfd86e62ce7120f6c41190dfb04d4cdc0b8b",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-excision-fail",
+      "step_id": "SH:sh-excision-fail:groups",
+      "step_text_hash": "dedd592deb3c4b381e898d7fe2bbc1103ffffa1d3879fc5ba681bb28c09fd7f1",
+      "conditions": [
+        "区间取标准拓扑，用非约化相对同调。"
+      ],
+      "evidence_refs": [
+        "sh:excision"
+      ],
+      "review_id": "V192-SH-SH-PAIR-LES→SH-EXCISION-FAIL:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "点和整个区间的 H₀ 均为 ℤ，包含在分支基上为恒等，空间对长正合列给零余核。右侧道路连通，H₀ 为 ℤ。"
+    },
+    {
+      "relation_id": "mg:f0b69935-c6b4-56d2-af78-daad57e0d816",
+      "source_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45",
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "strict_eligible": true,
+      "target_statement_hash": "32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "source_version_id": "mg:ffa15b80-e0a2-598a-8173-4ac02c59fe45@f73b7258504805477a6c2edb8c0826c84230c05da9084bdab4a8965306b55e5a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-mv",
+      "step_id": "SH:sh-mv:short",
+      "step_text_hash": "89b6de78a573c1e24c7be53934a7d2fe50cb0c0110b7f9e2814423bcb7c72d79",
+      "conditions": [
+        "两开集不要求道路连通；本批只给整数奇异同调两集版及其自然的包含映射。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-FREE-CHAIN→SH-MV:short",
+      "verification_level": "written_use_checked",
+      "actual_use": "两链的和为零当且仅当是同一交集链的相反副本，因为共同的单形基是像落在交集的单形。由定义和值满射。"
+    },
+    {
+      "relation_id": "mg:f6f1f8dd-90f8-5c67-b454-30d111842183",
+      "source_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508",
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "strict_eligible": true,
+      "target_statement_hash": "32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "source_version_id": "mg:b223152c-494f-50d2-a61e-24e7b4495508@7abb72bb242e34aaee6a2313dca6e9abea1c698b109acfe7fa371925682a8c87",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-mv",
+      "step_id": "SH:sh-mv:short",
+      "step_text_hash": "89b6de78a573c1e24c7be53934a7d2fe50cb0c0110b7f9e2814423bcb7c72d79",
+      "conditions": [
+        "两开集不要求道路连通；本批只给整数奇异同调两集版及其自然的包含映射。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-SHORT→SH-MV:short",
+      "verification_level": "written_use_checked",
+      "actual_use": "两链的和为零当且仅当是同一交集链的相反副本，因为共同的单形基是像落在交集的单形。由定义和值满射。"
+    },
+    {
+      "relation_id": "mg:d9ac58b0-dee2-56e2-b0b9-af5d15250553",
+      "source_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28",
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "strict_eligible": true,
+      "target_statement_hash": "32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "source_version_id": "mg:cda09f5e-18b9-57aa-908b-d7e07ebbac28@856e236b78ea8d9dc3fc49c20c9d079a0a65c7cbc40ed8911a3d6bb1bd8a57d6",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-mv",
+      "step_id": "SH:sh-mv:sequence",
+      "step_text_hash": "7915076fe354a131f7b54e7a4063c5ca79b97de268e409c68a471db6fe0bb911",
+      "conditions": [
+        "两开集不要求道路连通；本批只给整数奇异同调两集版及其自然的包含映射。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-LES→SH-MV:sequence",
+      "verification_level": "written_use_checked",
+      "actual_use": "用一般 LES，再以小链包含替换最后的同调项。若 z=u+v 是小周期，则 ∂u=−∂v∈C(W)，所以 δ[z]=[∂u]。自然性来自短正合链列的交换图和连接同态自然性。"
+    },
+    {
+      "relation_id": "mg:34b90ea3-8a4c-55d1-9229-466e6bf927ec",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "strict_eligible": true,
+      "target_statement_hash": "32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-mv",
+      "step_id": "SH:sh-mv:sequence",
+      "step_text_hash": "7915076fe354a131f7b54e7a4063c5ca79b97de268e409c68a471db6fe0bb911",
+      "conditions": [
+        "两开集不要求道路连通；本批只给整数奇异同调两集版及其自然的包含映射。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-CONNECT→SH-MV:sequence",
+      "verification_level": "written_use_checked",
+      "actual_use": "用一般 LES，再以小链包含替换最后的同调项。若 z=u+v 是小周期，则 ∂u=−∂v∈C(W)，所以 δ[z]=[∂u]。自然性来自短正合链列的交换图和连接同态自然性。"
+    },
+    {
+      "relation_id": "mg:92d87829-5e1b-51ad-ab68-b7b7698fa119",
+      "source_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "target_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "strict_eligible": true,
+      "target_statement_hash": "32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "source_version_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8@d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-mv",
+      "step_id": "SH:sh-mv:sequence",
+      "step_text_hash": "7915076fe354a131f7b54e7a4063c5ca79b97de268e409c68a471db6fe0bb911",
+      "conditions": [
+        "两开集不要求道路连通；本批只给整数奇异同调两集版及其自然的包含映射。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-SMALL→SH-MV:sequence",
+      "verification_level": "written_use_checked",
+      "actual_use": "用一般 LES，再以小链包含替换最后的同调项。若 z=u+v 是小周期，则 ∂u=−∂v∈C(W)，所以 δ[z]=[∂u]。自然性来自短正合链列的交换图和连接同态自然性。"
+    },
+    {
+      "relation_id": "mg:7529f8ad-f350-5ebf-89d1-cb76ac7fb4c8",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:cover",
+      "step_text_hash": "bf6fb6f34a99b72ff2da588f87e091ef6f3218ca87f65e88164312a13a699602",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-INVAR→SH-CIRCLE:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "去掉两个不同点分别得到 U、V，各为可缩开弧，交集为两条可缩开弧。任意奇异单形落在一个道路分支，故交集链复形按分支直和。由可缩性与分支计算，H₀(W)=ℤ²，H₀(U)⊕H₀(V)=ℤ²，其余正度均零。"
+    },
+    {
+      "relation_id": "mg:37c44a89-d4cd-5fb1-b1e5-39fff0e094b5",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:cover",
+      "step_text_hash": "bf6fb6f34a99b72ff2da588f87e091ef6f3218ca87f65e88164312a13a699602",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-CIRCLE:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "去掉两个不同点分别得到 U、V，各为可缩开弧，交集为两条可缩开弧。任意奇异单形落在一个道路分支，故交集链复形按分支直和。由可缩性与分支计算，H₀(W)=ℤ²，H₀(U)⊕H₀(V)=ℤ²，其余正度均零。"
+    },
+    {
+      "relation_id": "mg:1f693f7a-7673-5890-9688-4f8ae77f5027",
+      "source_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:670c93aa-c2cd-5818-9b33-4b7fee4791af@54049b23f46bfd17eb85b8d26d098a12298f269786e8860a5095427be51b8eec",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:cover",
+      "step_text_hash": "bf6fb6f34a99b72ff2da588f87e091ef6f3218ca87f65e88164312a13a699602",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-SIMPLEX→SH-CIRCLE:cover",
+      "verification_level": "written_use_checked",
+      "actual_use": "去掉两个不同点分别得到 U、V，各为可缩开弧，交集为两条可缩开弧。任意奇异单形落在一个道路分支，故交集链复形按分支直和。由可缩性与分支计算，H₀(W)=ℤ²，H₀(U)⊕H₀(V)=ℤ²，其余正度均零。"
+    },
+    {
+      "relation_id": "mg:356d2b67-7805-5e1f-a599-d4faa8b02901",
+      "source_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98@32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:groups",
+      "step_text_hash": "85f0fcd6c57c283dd21ac89652c5bf6308bc76cc446c7994ee02751578d3c0cc",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-MV→SH-CIRCLE:groups",
+      "verification_level": "written_use_checked",
+      "actual_use": "交集的两基元在左右两开集分别映入同一基元，因此带符号映射为 (a,b)↦(a+b,−a−b)。MV 给 H₁≅其核、H₀≅其余核；高阶夹在零项之间。"
+    },
+    {
+      "relation_id": "mg:d7f2c951-dd5f-5061-979c-a31411769069",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:generator",
+      "step_text_hash": "d15c5778ae27803365355f868901b59252f3eac536df06e938715a11d1f0d01c",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-CIRCLE:generator",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 W 的两个分支各一点，按圆周正向在 U、V 中各走一段而合成一周。其边链和 u+v 的 δ 为两分支基元之差，故是生成元。合成路径与两段链之和同调：用仿射单形 Δ²→I 在顶点取参数 0、分点 s、1，再复合整条路径，边界等于两段之和减整条路径。改变起点的标准正向参数化给同一生成方向，由圆周旋转同伦。"
+    },
+    {
+      "relation_id": "mg:7529f8ad-f350-5ebf-89d1-cb76ac7fb4c8",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "strict_eligible": true,
+      "target_statement_hash": "573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-circle",
+      "step_id": "SH:sh-circle:generator",
+      "step_text_hash": "d15c5778ae27803365355f868901b59252f3eac536df06e938715a11d1f0d01c",
+      "conditions": [
+        "用两开弧覆盖及 Mayer–Vietoris；未使用 Hurewicz 或胞腔比较。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-INVAR→SH-CIRCLE:generator",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 W 的两个分支各一点，按圆周正向在 U、V 中各走一段而合成一周。其边链和 u+v 的 δ 为两分支基元之差，故是生成元。合成路径与两段链之和同调：用仿射单形 Δ²→I 在顶点取参数 0、分点 s、1，再复合整条路径，边界等于两段之和减整条路径。改变起点的标准正向参数化给同一生成方向，由圆周旋转同伦。"
+    },
+    {
+      "relation_id": "mg:912a4371-3eb3-5e59-b900-530a4e1fd8f0",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "strict_eligible": true,
+      "target_statement_hash": "62374a8d84a5b9ea5db849a5d645b62a627048e947ecfefe54d567855cf2a92a",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-chain",
+      "step_id": "SH:sh-graph-chain:complex",
+      "step_text_hash": "25c63bffae4a020cdbea1cbe875a2e45cb1acb2850ff6ae8529c821e7e38ac28",
+      "conditions": [
+        "有限无向多重图允许定参考方向。改参考方向只是基向量乘 −1；组合链定义独立于奇异链。"
+      ],
+      "evidence_refs": [
+        "sh:tree"
+      ],
+      "review_id": "V192-SH-SH-WELL→SH-GRAPH-CHAIN:complex",
+      "verification_level": "written_use_checked",
+      "actual_use": "∂₀=0 且 C₂=0，满足链复形条件。组合 H₁=ker∂₁，H₀=coker∂₁。"
+    },
+    {
+      "relation_id": "mg:905186eb-dcd9-5876-af3b-2dc6bee29592",
+      "source_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db",
+      "target_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "strict_eligible": true,
+      "target_statement_hash": "62374a8d84a5b9ea5db849a5d645b62a627048e947ecfefe54d567855cf2a92a",
+      "source_version_id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db@6be1a59ceda76ee44dc699ff933ebd97140a32ab43c9ca84c36ba22a5670636c",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-chain",
+      "step_id": "SH:sh-graph-chain:complex",
+      "step_text_hash": "25c63bffae4a020cdbea1cbe875a2e45cb1acb2850ff6ae8529c821e7e38ac28",
+      "conditions": [
+        "有限无向多重图允许定参考方向。改参考方向只是基向量乘 −1；组合链定义独立于奇异链。"
+      ],
+      "evidence_refs": [
+        "sh:tree"
+      ],
+      "review_id": "V192-SH-TOP-REALIZE→SH-GRAPH-CHAIN:complex",
+      "verification_level": "written_use_checked",
+      "actual_use": "∂₀=0 且 C₂=0，满足链复形条件。组合 H₁=ker∂₁，H₀=coker∂₁。"
+    },
+    {
+      "relation_id": "mg:76491604-9e30-547d-93cb-35b378917710",
+      "source_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "target_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "strict_eligible": true,
+      "target_statement_hash": "92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "source_version_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f@62374a8d84a5b9ea5db849a5d645b62a627048e947ecfefe54d567855cf2a92a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-smith",
+      "step_id": "SH:sh-graph-smith:image",
+      "step_text_hash": "4785962baff82bbb3f3718984667cd662a9ef91a51cd3091dbaf77ddc7699658",
+      "conditions": [
+        "允许空图、孤立顶点、重边、自环。固定方向，无需连通。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-SH-GRAPH-CHAIN→SH-GRAPH-SMITH:image",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个边界在所属分量顶点系数和为零。反过来分量内从根到任意顶点的定向边链（反向用负号）边界为该点减根。这些差生成分量内系数和为零的整格，故余核正是每分量一份 ℤ。"
+    },
+    {
+      "relation_id": "mg:d708c8d7-cae5-5431-8b85-92c3318c9769",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "strict_eligible": true,
+      "target_statement_hash": "92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-smith",
+      "step_id": "SH:sh-graph-smith:smith",
+      "step_text_hash": "f2cf42a3d57f573fd4596395ca8727264579ca3f27c019bd9e41dfd2964681a4",
+      "conditions": [
+        "允许空图、孤立顶点、重边、自环。固定方向，无需连通。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-PID-SMITH→SH-GRAPH-SMITH:smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "Smith 形把余核写成自由部分及非零对角元给出的循环商。余核无挠，故正对角元全为 1，个数 |V|−c；同一可逆列变换识别核为剩余列坐标。"
+    },
+    {
+      "relation_id": "mg:725cab0b-7368-52db-8315-96670b7544f1",
+      "source_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "target_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "strict_eligible": true,
+      "target_statement_hash": "92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "source_version_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4@a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-smith",
+      "step_id": "SH:sh-graph-smith:smith",
+      "step_text_hash": "f2cf42a3d57f573fd4596395ca8727264579ca3f27c019bd9e41dfd2964681a4",
+      "conditions": [
+        "允许空图、孤立顶点、重边、自环。固定方向，无需连通。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-PID-INTEGER→SH-GRAPH-SMITH:smith",
+      "verification_level": "written_use_checked",
+      "actual_use": "Smith 形把余核写成自由部分及非零对角元给出的循环商。余核无挠，故正对角元全为 1，个数 |V|−c；同一可逆列变换识别核为剩余列坐标。"
+    },
+    {
+      "relation_id": "mg:3b3deee4-62de-5ce7-b3d3-86ebc034d005",
+      "source_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b",
+      "target_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "strict_eligible": true,
+      "target_statement_hash": "92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "source_version_id": "mg:aadaebc3-5407-5558-8bd9-34f1eb3a714b@d150f9d215be4a3fc66425aa68e8639e17d2cb1e7d664078dc0ecea6487a75fa",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-smith",
+      "step_id": "SH:sh-graph-smith:basis",
+      "step_text_hash": "0e445aefb0c2e8495c6e51baa5de5f6d5fd49b36c71a2f0ce6eda47bc5977b68",
+      "conditions": [
+        "允许空图、孤立顶点、重边、自环。固定方向，无需连通。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-TOP-TREE→SH-GRAPH-SMITH:basis",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个分量选树；给非树边加树中回程得到周期，其非树坐标为对应标准基。任意周期减去这些周期的整数倍后支撑于树；逐删叶证明树上的周期为零，故这些周期是整数基。"
+    },
+    {
+      "relation_id": "mg:13cbb7f6-3419-5fa0-add4-c4d54a0b0c87",
+      "source_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e@53e4bdbc32d9e940bda0470ded3b5ea97184f8f161ef4db3bed107bed74e1b08",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:opens",
+      "step_text_hash": "aa3a5ac2340d21b6f4dd224fd5a4a510187e11a89bf47e024f2100db7466ce8e",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-TOP-BOUQUET→SH-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "用既有的两开集及可缩交集：前 r−1 圆和末圆各加另一块的小弧，再将附加弧形变收缩。H₀ 的交集映射 1↦(1,−1) 单射。"
+    },
+    {
+      "relation_id": "mg:3c63e9a1-b38c-59af-a081-957dcbfca986",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:opens",
+      "step_text_hash": "aa3a5ac2340d21b6f4dd224fd5a4a510187e11a89bf47e024f2100db7466ce8e",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-INVAR→SH-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "用既有的两开集及可缩交集：前 r−1 圆和末圆各加另一块的小弧，再将附加弧形变收缩。H₀ 的交集映射 1↦(1,−1) 单射。"
+    },
+    {
+      "relation_id": "mg:8aa31751-7d7b-595a-8b61-207aabefb81d",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:opens",
+      "step_text_hash": "aa3a5ac2340d21b6f4dd224fd5a4a510187e11a89bf47e024f2100db7466ce8e",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-BOUQUET:opens",
+      "verification_level": "written_use_checked",
+      "actual_use": "用既有的两开集及可缩交集：前 r−1 圆和末圆各加另一块的小弧，再将附加弧形变收缩。H₀ 的交集映射 1↦(1,−1) 单射。"
+    },
+    {
+      "relation_id": "mg:7871f7b8-6737-51c6-9a91-a699a727b689",
+      "source_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:291124c0-e393-5774-b0fa-7d80e189fc98@32b662dbf3c5e945470ee14d909ccd1a0ae06555be9780c5df00a95df803fcf0",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:sum",
+      "step_text_hash": "d046951aa646c8da5a5253c35fb15bd09916482ba11942a4e5d693af14167523",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-MV→SH-BOUQUET:sum",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 给各正度包含和为同构（n=1 用上述单射）。从点和单圆起归纳，即得各包含圆给相应生成元。"
+    },
+    {
+      "relation_id": "mg:526b86d6-05fd-5e79-a916-902ce71ba53f",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:sum",
+      "step_text_hash": "d046951aa646c8da5a5253c35fb15bd09916482ba11942a4e5d693af14167523",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-POINT→SH-BOUQUET:sum",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 给各正度包含和为同构（n=1 用上述单射）。从点和单圆起归纳，即得各包含圆给相应生成元。"
+    },
+    {
+      "relation_id": "mg:b93a65a4-5646-56d9-ba1b-17811951dd6e",
+      "source_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4",
+      "target_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "strict_eligible": true,
+      "target_statement_hash": "289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "source_version_id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4@573ee755a58c1cb6ea5470a88f6e284a03575ba080360ebd391bc9af9f4369e3",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-bouquet",
+      "step_id": "SH:sh-bouquet:sum",
+      "step_text_hash": "d046951aa646c8da5a5253c35fb15bd09916482ba11942a4e5d693af14167523",
+      "conditions": [
+        "用既有楔和开邻域构造及两开集 Mayer–Vietoris。"
+      ],
+      "evidence_refs": [
+        "sh:mv"
+      ],
+      "review_id": "V192-SH-SH-CIRCLE→SH-BOUQUET:sum",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 给各正度包含和为同构（n=1 用上述单射）。从点和单圆起归纳，即得各包含圆给相应生成元。"
+    },
+    {
+      "relation_id": "mg:1e605ac4-fbc0-5ce5-9936-5c1cf5d98d03",
+      "source_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f@62374a8d84a5b9ea5db849a5d645b62a627048e947ecfefe54d567855cf2a92a",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:map",
+      "step_text_hash": "7c3bec835800e78b511836536020fe4a486a070f7fce9e06fc0d0d8cef7f5427",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-GRAPH-CHAIN→SH-GRAPH-COMPARE:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条边参数化的奇异边界正是其终点减起点，故定义为链映射。每个组合分量的实现道路连通且各实现分量是开闭的；在 H₀ 基上一一对应。"
+    },
+    {
+      "relation_id": "mg:d1151692-744c-5607-9a47-ad2f9fe9c896",
+      "source_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21@974add746cb67b5038d48f2a159cc00b79b0f20a3ded76f9fd86d7d286a7a45b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:map",
+      "step_text_hash": "7c3bec835800e78b511836536020fe4a486a070f7fce9e06fc0d0d8cef7f5427",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-D2→SH-GRAPH-COMPARE:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条边参数化的奇异边界正是其终点减起点，故定义为链映射。每个组合分量的实现道路连通且各实现分量是开闭的；在 H₀ 基上一一对应。"
+    },
+    {
+      "relation_id": "mg:05f4881c-1d1d-537f-8531-61809e46165c",
+      "source_id": "mg:c5181431-c3fd-5525-8197-760e975109e8",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:c5181431-c3fd-5525-8197-760e975109e8@8d9a0dfbed8b88612418d22a47afa686be4cd3f2f24e547a296991cb7687cd85",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:map",
+      "step_text_hash": "7c3bec835800e78b511836536020fe4a486a070f7fce9e06fc0d0d8cef7f5427",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-H0→SH-GRAPH-COMPARE:map",
+      "verification_level": "written_use_checked",
+      "actual_use": "每条边参数化的奇异边界正是其终点减起点，故定义为链映射。每个组合分量的实现道路连通且各实现分量是开闭的；在 H₀ 基上一一对应。"
+    },
+    {
+      "relation_id": "mg:7fb3240b-c6c3-5961-9431-443da2dc3df2",
+      "source_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:6f9989fe-3d55-5190-8529-5f4600a44c54@95eb834f083cd82f84e33e44dfad069afd41e0a498fc806d63d565ceacad480b",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:collapse",
+      "step_text_hash": "2541a6cfeca5ddfdb8f0384ac9512aafcf01d7809d501082349012d01dfc13b6",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-TOP-COLLAPSE→SH-GRAPH-COMPARE:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "按分量塌缩生成树，给到非树边圆周楔和的同伦等价。对非树边周期的奇异像，经商映射后树边项成为常值 1 单形，它是同点常值 2 单形的边界。唯一非树边项成为对应圆的一周。"
+    },
+    {
+      "relation_id": "mg:b91ae7aa-9073-5620-baf7-99f63615884b",
+      "source_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac@92ad7a0351535bebaab84537fc361f548a43cee86edb40d1145ea5121764a9ac",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:collapse",
+      "step_text_hash": "2541a6cfeca5ddfdb8f0384ac9512aafcf01d7809d501082349012d01dfc13b6",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-GRAPH-SMITH→SH-GRAPH-COMPARE:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "按分量塌缩生成树，给到非树边圆周楔和的同伦等价。对非树边周期的奇异像，经商映射后树边项成为常值 1 单形，它是同点常值 2 单形的边界。唯一非树边项成为对应圆的一周。"
+    },
+    {
+      "relation_id": "mg:8bc924bb-2e1e-55b2-93b8-4041ab8da0fe",
+      "source_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:e6493830-755b-5125-b791-5bec2f26dac8@1d1d8cc31d29af7971864ca7a7f3471871eb2e0f896e1bfad4a2b046460ceca7",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:collapse",
+      "step_text_hash": "2541a6cfeca5ddfdb8f0384ac9512aafcf01d7809d501082349012d01dfc13b6",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-POINT→SH-GRAPH-COMPARE:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "按分量塌缩生成树，给到非树边圆周楔和的同伦等价。对非树边周期的奇异像，经商映射后树边项成为常值 1 单形，它是同点常值 2 单形的边界。唯一非树边项成为对应圆的一周。"
+    },
+    {
+      "relation_id": "mg:69de1d89-4db7-5cdd-a227-152636db83f2",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:collapse",
+      "step_text_hash": "2541a6cfeca5ddfdb8f0384ac9512aafcf01d7809d501082349012d01dfc13b6",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-INVAR→SH-GRAPH-COMPARE:collapse",
+      "verification_level": "written_use_checked",
+      "actual_use": "按分量塌缩生成树，给到非树边圆周楔和的同伦等价。对非树边周期的奇异像，经商映射后树边项成为常值 1 单形，它是同点常值 2 单形的边界。唯一非树边项成为对应圆的一周。"
+    },
+    {
+      "relation_id": "mg:18788490-ea53-5667-bfa2-26c31d4fa3ca",
+      "source_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e@289d15e8a229ea6a3fd9fcc1ca5ffc63672ca112dd66e54c958f4eae46467be2",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:iso",
+      "step_text_hash": "0aff7cc13fab7ac4abdda8d73c7fae50e3f0aaa4b6fe0cddb4daf18f9789c4dd",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-BOUQUET→SH-GRAPH-COMPARE:iso",
+      "verification_level": "written_use_checked",
+      "actual_use": "因此整数非树周期基送到各圆的奇异同调基，H₁ 为同构。楔和的高阶群为零，与组合链同调一致。全图逐分量直和，因奇异单形道路连通。"
+    },
+    {
+      "relation_id": "mg:7f606bb8-26c2-56bd-8e5c-21cb96fd1767",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f",
+      "strict_eligible": true,
+      "target_statement_hash": "2d9c71c40138bd019e0aa9afcc529c06f2a9568fe863fa6c94402b319b9b0366",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-graph-compare",
+      "step_id": "SH:sh-graph-compare:iso",
+      "step_text_hash": "0aff7cc13fab7ac4abdda8d73c7fae50e3f0aaa4b6fe0cddb4daf18f9789c4dd",
+      "conditions": [
+        "只证有限无向多重图的区间粘合实现；不援引一般单纯或胞腔比较，也不用 Hurewicz。"
+      ],
+      "evidence_refs": [
+        "sh:compare"
+      ],
+      "review_id": "V192-SH-SH-CHAINMAP→SH-GRAPH-COMPARE:iso",
+      "verification_level": "written_use_checked",
+      "actual_use": "因此整数非树周期基送到各圆的奇异同调基，H₁ 为同构。楔和的高阶群为零，与组合链同调一致。全图逐分量直和，因奇异单形道路连通。"
+    },
+    {
+      "relation_id": "mg:d715b6ab-0fab-5900-b0ad-cb42a4a5537f",
+      "source_id": "mg:a440fa6b-8501-5819-bccc-76538c513961",
+      "target_id": "mg:88ddd050-72e2-5e1f-83b5-8327ec658f71",
+      "strict_eligible": true,
+      "target_statement_hash": "4e39ed0f8ed55b949aa6065bccc58515bda31d3effa4772b421d304a6e9f9374",
+      "source_version_id": "mg:a440fa6b-8501-5819-bccc-76538c513961@5b7bc0b78646e204e9760eef4448ec1547c683922e5111b9afddf24cd6ac5c78",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-torsion",
+      "step_id": "SH:sh-torsion:example",
+      "step_text_hash": "36da1deee04bfe2d76ef7409be279f17d2616dcb13d5d8cfe4b20bf4b34cf6af",
+      "conditions": [
+        "纯代数例。不同边界矩阵若分别独立变基，不能直接用其非零奇异值或不兼容的坐标恢复同调商。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-SH-WELL→SH-TORSION:example",
+      "verification_level": "written_use_checked",
+      "actual_use": "乘 m 的核为零，其像 mℤ；全部 C₁ 是周期，取商即得。"
+    },
+    {
+      "relation_id": "mg:504ddc23-ed82-563f-81c6-76faca7d076d",
+      "source_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78",
+      "target_id": "mg:88ddd050-72e2-5e1f-83b5-8327ec658f71",
+      "strict_eligible": true,
+      "target_statement_hash": "4e39ed0f8ed55b949aa6065bccc58515bda31d3effa4772b421d304a6e9f9374",
+      "source_version_id": "mg:9a0a831d-7acb-50f2-af52-4b7d4497ed78@c44f184ef3bb07e2bbbad897550d6ce912b35cc019797fb5cef49d03af014dec",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-torsion",
+      "step_id": "SH:sh-torsion:general",
+      "step_text_hash": "509aa2117bc14c1045ca19d8918ae63d447141cabfed8332aa3b9c9a57041ffc",
+      "conditions": [
+        "纯代数例。不同边界矩阵若分别独立变基，不能直接用其非零奇异值或不兼容的坐标恢复同调商。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-PID-SMITH→SH-TORSION:general",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 ∂_n 的 Smith 列坐标找到整数核的基。因为 ∂²=0，∂_{n+1} 落入此核；先将其改写到核基，再用第二个 Smith 形计算相应余核及挠因子。"
+    },
+    {
+      "relation_id": "mg:1635f307-ab62-504a-bf0a-aa80f843cf78",
+      "source_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4",
+      "target_id": "mg:88ddd050-72e2-5e1f-83b5-8327ec658f71",
+      "strict_eligible": true,
+      "target_statement_hash": "4e39ed0f8ed55b949aa6065bccc58515bda31d3effa4772b421d304a6e9f9374",
+      "source_version_id": "mg:a074c61d-d620-5e4a-8c10-279063400fb4@a87264f6c5feb6b41c7a2ed1c6702cb7b00f5f2658f93778f3624c7cd22f7304",
+      "locator_kind": "proof_step",
+      "route_id": "SH:sh-torsion",
+      "step_id": "SH:sh-torsion:general",
+      "step_text_hash": "509aa2117bc14c1045ca19d8918ae63d447141cabfed8332aa3b9c9a57041ffc",
+      "conditions": [
+        "纯代数例。不同边界矩阵若分别独立变基，不能直接用其非零奇异值或不兼容的坐标恢复同调商。"
+      ],
+      "evidence_refs": [
+        "sh:smith"
+      ],
+      "review_id": "V192-SH-PID-INTEGER→SH-TORSION:general",
+      "verification_level": "written_use_checked",
+      "actual_use": "用 ∂_n 的 Smith 列坐标找到整数核的基。因为 ∂²=0，∂_{n+1} 落入此核；先将其改写到核基，再用第二个 Smith 形计算相应余核及挠因子。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

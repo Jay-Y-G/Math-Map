@@ -1,0 +1,1057 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "e12eda2c14145d50681f167a617a54df8ce81f27beda3ca800972e3fe46e580c",
+  "routes": {
+    "AR217:AR-REP": {
+      "target_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "content_hash": "0d4a39541f0d087efca420ab0420647ed046c9fb5bd599347bae2e30a802f125",
+      "steps": {
+        "AR217:AR-REP:algebra": {
+          "text": "[algebra] 取基 {e_g}，令 e_ge_h=e_{gh} 并双线性扩张。逐基验证结合性和单位 e_1；e_g 的逆为 e_{g⁻¹}。从群同态线性延拓给含幺左作用，结合律依 ρ(g)ρ(h)=ρ(gh)。反向由模作用取 ρ(g)v=e_gv，单位和逆保证取值于 GL(V)，乘法给群同态；两构造在基上互逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-REP:structure": {
+          "text": "[structure] W 对各 e_g 稳定等价于对其全部线性组合稳定。商上 g[v]=[gv] 因 W 不变而良定义，直和分量作用；线性映射与每个 ρ(g) 交换等价于与整个群代数作用相容，因此同构也一致。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 161
+        }
+      }
+    },
+    "AR217:AR-MASCHKE": {
+      "target_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6",
+      "content_hash": "05848e48b86603074bf5b6dd456c8882943d7e157cc466056378a7d754699555",
+      "steps": {
+        "AR217:AR-MASCHKE:average": {
+          "text": "[average] 由表示—模对应只须处理不变子空间。把到 W 的投影视为 V 上算子 P；有限维基延拓给 P。|G|·1_k 非零故可逆。对 h 将平均式共轭并以 hg 重编号，得 ρ(h)P_Gρ(h⁻¹)=P_G。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-MASCHKE:split": {
+          "text": "[split] 每项像在 W；对 w∈W，ρ(g⁻¹)w∈W，故每项作用为 w。于是像等于 W，P_G²=P_G，核因交换性不变。v=P_Gv+(v−P_Gv) 给直和，交为零。对维数归纳分裂真非零不变子空间，零维用空直和，最终为不可约和。群代数环论半单性的等价命题未据此登记。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 112
+        }
+      }
+    },
+    "AR217:AR-SCHUR": {
+      "target_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad",
+      "content_hash": "6f13a01fc2e2ee936b5e7e75aa8425beb05f849ab7fded4551592b0dc9c326fe",
+      "steps": {
+        "AR217:AR-SCHUR:kernel": {
+          "text": "[kernel] 将交织映射视为 k[G] 模同态。核与像为子模；非零映射的核是真子模故零，像为非零子模故整个目标。逆仍交织，故 End_G(V) 中每个非零元可逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-SCHUR:boundary": {
+          "text": "[boundary] 例如实平面 C₃ 以 120° 旋转作用，无实特征直线而不可约；交换旋转的乘 i 给非实标量自同态。此例及核像证明均无需 Maschke。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 85
+        }
+      }
+    },
+    "AR217:AR-SCALAR": {
+      "target_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1",
+      "content_hash": "4d3e12cefe75a484a50c2ec99e65019b2d51304e7cf86836a07ce4327041a77f",
+      "steps": {
+        "AR217:AR-SCALAR:eigen": {
+          "text": "[eigen] 代数闭域上正维有限矩阵 T 有特征值 λ。T−λI 仍交织且有非零核，若非零便由 Schur 第一部分可逆，矛盾，故 T=λI。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "AR217:AR-UNITARY": {
+      "target_id": "mg:725cdbc2-1c22-5867-b2ec-d74bb498c0d7",
+      "content_hash": "6b597b2c476dac779fe5b8c7e2be6e94542a977e698ad1a2bbdf476b3b6746ab",
+      "steps": {
+        "AR217:AR-UNITARY:form": {
+          "text": "[form] 逐项保留第一线性、第二共轭线性和共轭对称；每个 g 的作用可逆，故非零 v 的范数平方平均严格正。用 gh 重编号得 〈ρ(h)v,ρ(h)w〉_G=〈v,w〉_G。对新内积取正交归一基，保持内积给 U*U=I。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "AR217:AR-CHAR": {
+      "target_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "content_hash": "0fd0380b6a06ce57a8578d67cd2b4475803bb4e485e13ada1e9e13360b09fe6d",
+      "steps": {
+        "AR217:AR-CHAR:trace": {
+          "text": "[trace] 共轭作用矩阵相似，tr(AB)=tr(BA) 逐指标互换求和，故迹为类函数。分块直和迹相加；对张量积基 (v_i⊗w_j) 的对角系数是 A_ii B_jj，求和相乘。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-CHAR:inverse": {
+          "text": "[inverse] 在平均内积的正交归一基中 ρ(g⁻¹)=ρ(g)*，取迹得 χ(g⁻¹)=overline{χ(g)}。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 94
+        }
+      }
+    },
+    "AR217:AR-HOM-CHAR": {
+      "target_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "content_hash": "2226597a669ec55b9410b90ad6a61ab2d363141d162ca72de8dcd549241d29ec",
+      "steps": {
+        "AR217:AR-HOM-CHAR:projection": {
+          "text": "[projection] 在 Hom(W,V) 上令 A_g(T)=ρ_V(g)Tρ_W(g⁻¹)，作用律由两边相乘的相反次序验证。Q=|G|⁻¹ΣA_g 的像恰是不变元：左乘重编号给像不变，每个已不变元被固定。故 Q 是投影，其迹等于秩 dim Hom_G(W,V)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-HOM-CHAR:multiply": {
+          "text": "[multiply] 在矩阵单位 E_ij 上，T↦B T D 的相应对角系数为 B_ii D_jj。于是 tr A_g=χ_V(g)χ_W(g⁻¹)，利用复特征标的逆元共轭公式，平均得所写内积；Hom 源为 W，目标为 V。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 137
+        },
+        "AR217:AR-HOM-CHAR:schur": {
+          "text": "[schur] 不同同构类的不可约表示间 Hom=0；同构时选一个同构，把 Hom 与自同态空间等同，维数一。于是各不可约特征标标准正交。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 252
+        }
+      }
+    },
+    "AR217:AR-REGULAR": {
+      "target_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3",
+      "content_hash": "760f11b4bae5679bfbca3895ce9a060893cfee0995b6f72fa24473b46c8184e4",
+      "steps": {
+        "AR217:AR-REGULAR:multiplicity": {
+          "text": "[multiplicity] Maschke 将 V 分解成不可约直和；特征标可加，和 χ_i 取内积后由标准正交只留下重数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-REGULAR:regular": {
+          "text": "[regular] 左乘 e_g 置换群基。只有 g=1 时有固定基元，故正则特征标在 1 为 |G|，其他为 0。对任一不可约 W 应用已证重数公式得重数 dim W>0，故不会遗漏类型；对正则直和计维得平方和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 65
+        }
+      }
+    },
+    "AR217:AR-BASIS": {
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "content_hash": "d59ef4a1872408126e876d75a14cb3311465ca8fa57ef4782afc2664e8a4f441",
+      "steps": {
+        "AR217:AR-BASIS:center": {
+          "text": "[center] 若类函数 f 与每个 χ_i 正交，取 z=Σ_g f(g)e_{g⁻¹}。共轭重编号证明 z 在中心。由群代数作用及 Schur 标量化，z 在各不可约上作用为标量，其迹是 |G|〈f,χ_i〉=0；正维且复系数，所以标量为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-BASIS:faithful": {
+          "text": "[faithful] 正则表示分解为这些不可约，故左乘 z 为零；作用于单位给 z=0，群基独立使 f=0。有限维正定空间中正交补为零，结合已有正交性即为标准正交基。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 126
+        }
+      }
+    },
+    "AR217:AR-MODULAR": {
+      "target_id": "mg:3db468b7-4acb-5fc3-ae60-290059ff35e4",
+      "content_hash": "e113e17325bba9c785f56c6a8b17492d9b7b5fe7b3928c718c698c672d144846",
+      "steps": {
+        "AR217:AR-MODULAR:jordan": {
+          "text": "[jordan] A=I+N，N²=0、2N=0，故 A²=I 确实定义 C₂ 作用。不变直线 𝔽₂e₁ 上恒等；任意补直线由 v=(a,1) 生成。稳定时 A 必固定它的唯一非零向量，而 Av=(a+1,1)≠v。该表示不完全可约；平凡表示在同一特征仍完全可约。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "AR217:AR-S3": {
+      "target_id": "mg:711a0e37-d717-5aaa-987d-854a93f04444",
+      "content_hash": "2595239b75efadbc429f0ef13a23e7c3dc2dde542de1f054fadc0de92867f7d0",
+      "steps": {
+        "AR217:AR-S3:construct": {
+          "text": "[construct] 以置换作用 σe_i=e_{σ(i)}，标准空间为坐标和为零的平面，整数基 u=e₁−e₃、v=e₂−e₃。换位 (12) 交换 u,v；三循环 (123) 将 u 映到 −u+v、v 映到 −u，迹分别 0、−1。恒等迹 2；平凡与符号两行由 1 及置换行列式。共轭类大小 1、3、2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-S3:check": {
+          "text": "[check] 按 1、3、2 加权再除 6，三行范数平方都为 1 且互相正交。标准空间由 Hom 内积公式有一维 End_G；若可分裂成两个非零分量，则两投影线性独立，故由 Maschke 得其不可约。三维置换空间是常向量直线和坐标和零空间的直和；注意在特征 3 不可直接用此分解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        }
+      }
+    },
+    "AR217:AR-FUNCTORS": {
+      "target_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f",
+      "content_hash": "b448c52f36880056a8369e888d9f9ddb77e968ee4fbbfc56060edf0ad6c45e3b",
+      "steps": {
+        "AR217:AR-FUNCTORS:tensor": {
+          "text": "[tensor] 设 A→B→C→0 正合。C=B/im(A→B)，平衡双线性映射从 C×M 出发，等价于从 B×M 出发并在 im(A→B)×M 消失。张量泛性质使 C⊗M 等于 (B⊗M)/im(A⊗M→B⊗M)，自然给右正合。对 ℤ 上 ×n 的单射张量 ℤ/n (n>1) 后成为零，故不能一般保单。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-FUNCTORS:hom": {
+          "text": "[hom] 预合成逆转第一变量箭头，后合成保留第二变量箭头。映射在子模上消失恰可通过商模因子化；映射被后合成消去恰像在核内。分别给两种左正合性，并未给任意的末项满射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 156
+        },
+        "AR217:AR-FUNCTORS:lift": {
+          "text": "[lift] 投射意为对满射 q:X→Y，任意 P→Y 可提升到 X。自由模逐基选原像线性延拓。直和因子用投影把映射扩到自由模，提升后限制。反向取自由满射 F→P（按 P 的元素取生成基），用提升恒等使其分裂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 241
+        }
+      }
+    },
+    "AR217:AR-RESOLVE": {
+      "target_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "content_hash": "a250d1f86404ec6c69acc470b0f6b27d1926be395cc880cffeb4812e5ad2d25b",
+      "steps": {
+        "AR217:AR-RESOLVE:resolve": {
+          "text": "[resolve] 取以模元素为基的自由模满射到 B，再取自由模满射到核并继续，得到正合的增广自由分解。对 f:B→C，利用 P₀ 的投射性提升到 Q₀；第 i 次，已构造的 f_{i−1}d_P 落入 Q_{i−1} 的增广或边界核，正合使 d_Q 满射到该核，用 P_i 投射性提升 f_i。投射分解也按同一递推比较。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-RESOLVE:homotopy": {
+          "text": "[homotopy] 两提升差 Δ=f−g 在度零落入增广核，取 h₀ 使 d_Q h₀=Δ₀。若低度已构造，则 Δ_i−h_{i−1}d_P 落入 ker d_Q，利用同一投射提升 h_i，得到 Δ=d_Qh+hd_P。两分解沿恒等互比，复合与恒等是同一映射的两提升，故互为链同伦逆。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 163
+        },
+        "AR217:AR-RESOLVE:derived": {
+          "text": "[derived] 张量传递同伦等式，故诱导同调映射相同；对 Hom 预合成，次数反转，写 δφ=φ∘d，得到上链同伦公式，若 φ 闭则 φ(f−g)=(φh)d 为上边界。两分解所得同调与上同调自然同构。组合的提升是复合的一个提升，故第一变量 Tor 协变、Ext 反变；第二变量用张量 1⊗u 及后合成，均协变。未调用两侧分解的平衡性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 308
+        }
+      }
+    },
+    "AR217:AR-PID-CYCLIC": {
+      "target_id": "mg:899e7be8-f970-505c-95a2-23c9baee692d",
+      "content_hash": "df283b73298ce65689c3f0287913c878fa0032e94a8a872f8c1894fcbe6e3fe5",
+      "steps": {
+        "AR217:AR-PID-CYCLIC:cyclic": {
+          "text": "[cyclic] R 为整环且 a≠0，×a 单射，其余核 R/(a)。张量后用 R⊗M≅M，唯一正度微分为 a，H₁ 为核；Hom 后以在 1 的值识别 Hom(R,M)≅M，预合成 ×a 得上链微分 a，H¹ 为余核。单位情形二者为零。按分解比较，上述是导出群而不只是某个复形的核与商。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-PID-CYCLIC:integer": {
+          "text": "[integer] 设 d=gcd(n,m)。在 ℤ/m 内，nx=0 等价于 x 为 m/d 的倍数，故核循环阶 d。n 的像生成的子群等于 d 生成的子群（Bézout），商循环阶 d。整数 Ext¹ 的原有计算保持独立身份。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 147
+        }
+      }
+    },
+    "AR217:AR-PID-FG": {
+      "target_id": "mg:bc926c08-f82f-5700-b99b-9a5267687a09",
+      "content_hash": "64164361e84817a0fa15b39cf211f991a33e927df4c5de83636c2f000164a7e8",
+      "steps": {
+        "AR217:AR-PID-FG:smith": {
+          "text": "[smith] 用结构定理的 Smith 不变因子分解，取自由部分的度零分解与各循环模二项分解的有限直和。直和逐分量正合；张量分配，Hom 对有限直和的乘积等于直和。核与余核逐分量，代入循环计算；自由项正度为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "AR217:AR-UCT-H": {
+      "target_id": "mg:9aa47765-c9a6-50c4-84e1-f99bb49594a1",
+      "content_hash": "3797f2c95c55b2cc02b3cb3d680e1079c579e455d3bafd2b0e6c896c7ed6501d",
+      "steps": {
+        "AR217:AR-UCT-H:split": {
+          "text": "[split] 令 Z_j=ker d_j，B_j=im d_{j+1}。二者是有限自由整数链群的子模，因 PID 子模定理而自由。d_j:C_j→B_{j−1} 可逐基选原像给截面，于是 C_j≅Z_j⊕B_{j−1}。在此坐标中 d_j 从第二分量经 B_{j−1}⊂Z_{j−1} 进入下一度第一分量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "AR217:AR-UCT-H:coefficients": {
+          "text": "[coefficients] 张量后边界只有第一分量 im(B_n⊗M→Z_n⊗M)，其余核由右正合性是 H_n(C)⊗M；循环的第二分量为 ker(B_{n−1}⊗M→Z_{n−1}⊗M)。后者由 0→B_{n−1}→Z_{n−1}→H_{n−1}→0 的自由分解计算为 Tor₁。截面给出所写短正合列的一个分裂。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 156
+        },
+        "AR217:AR-UCT-H:natural": {
+          "text": "[natural] 左箭头来自 Z_n→C_n，右箭头来自 d_n:C_n→B_{n−1} 张量；它们无需选择截面。链映射诱导 Z、B 和二项分解的交换图，由比较定理识别右边的自然映射。取 Hom 的上同调 UCT 则以 Ext¹(H_{n−1},M) 为左项，仍走既有 TC-UCT，不能将位置互换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 316
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:694ba708-8ce7-5312-af38-038ec299f56c",
+      "source_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104",
+      "target_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "strict_eligible": true,
+      "target_statement_hash": "5790e14740fc38d80a150df658e2e85515ef56e74b3a1572e5980c76fec4c9c5",
+      "source_version_id": "mg:7b9052cd-ec6c-5f54-8d35-5089793dd104@42fc5f30977e2530e94f463b48b0d09167ce56caf6dd200a2a574afb98fc839f",
+      "route_id": "AR217:AR-REP",
+      "step_id": "AR217:AR-REP:algebra",
+      "step_text_hash": "92edb2d92aefbc7c305076bdcc036be058e5358f6548235c6573927655fdf01d",
+      "conditions": [
+        "k 任意域；G 有限；V 有限维；不要求忠实"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof",
+        "v13:sharifi-algebra-groups",
+        "v13:sharifi-algebra-actions"
+      ],
+      "review_id": "AR217:relation:K-7B9052CDEC->AR-REP",
+      "verification_level": "written_use_checked",
+      "actual_use": "取基 {e_g}，令 e_ge_h=e_{gh} 并双线性扩张。逐基验证结合性和单位 e_1；e_g 的逆为 e_{g⁻¹}。从群同态线性延拓给含幺左作用，结合律依 ρ(g)ρ(h)=ρ(gh)。反向由模作用取 ρ(g)v=e_gv，单位和逆保证取值于 GL(V)，乘法给群同态；两构造在基上互逆。"
+    },
+    {
+      "relation_id": "mg:a72e7d05-5530-5395-9598-7529754ee3e4",
+      "source_id": "mg:184d948a-9802-5b07-83af-ba1552d4977f",
+      "target_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "strict_eligible": true,
+      "target_statement_hash": "5790e14740fc38d80a150df658e2e85515ef56e74b3a1572e5980c76fec4c9c5",
+      "source_version_id": "mg:184d948a-9802-5b07-83af-ba1552d4977f@5c248f232ed2daffb8a1f4a8c93534b7b8c43cc0c7a45b629e9f823fa9e59602",
+      "route_id": "AR217:AR-REP",
+      "step_id": "AR217:AR-REP:algebra",
+      "step_text_hash": "92edb2d92aefbc7c305076bdcc036be058e5358f6548235c6573927655fdf01d",
+      "conditions": [
+        "k 任意域；G 有限；V 有限维；不要求忠实"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof",
+        "v13:sharifi-algebra-modules"
+      ],
+      "review_id": "AR217:relation:K-184D948A98->AR-REP",
+      "verification_level": "written_use_checked",
+      "actual_use": "取基 {e_g}，令 e_ge_h=e_{gh} 并双线性扩张。逐基验证结合性和单位 e_1；e_g 的逆为 e_{g⁻¹}。从群同态线性延拓给含幺左作用，结合律依 ρ(g)ρ(h)=ρ(gh)。反向由模作用取 ρ(g)v=e_gv，单位和逆保证取值于 GL(V)，乘法给群同态；两构造在基上互逆。"
+    },
+    {
+      "relation_id": "mg:f83c96a9-da73-5b1e-a916-77f242b8f19f",
+      "source_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "target_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6",
+      "strict_eligible": true,
+      "target_statement_hash": "a9a36c5a1ad6f0a78632081d31706a13d78a82af05d24b651e6aafe037668f10",
+      "source_version_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2@5790e14740fc38d80a150df658e2e85515ef56e74b3a1572e5980c76fec4c9c5",
+      "route_id": "AR217:AR-MASCHKE",
+      "step_id": "AR217:AR-MASCHKE:average",
+      "step_text_hash": "ab8c8fc91541656f95d866fc24c95a7bf7687634167465541754b02363e631c0",
+      "conditions": [
+        "G 有限；k 为域；|G|·1_k≠0；V 有限维"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-REP->AR-MASCHKE",
+      "verification_level": "written_use_checked",
+      "actual_use": "由表示—模对应只须处理不变子空间。把到 W 的投影视为 V 上算子 P；有限维基延拓给 P。|G|·1_k 非零故可逆。对 h 将平均式共轭并以 hg 重编号，得 ρ(h)P_Gρ(h⁻¹)=P_G。"
+    },
+    {
+      "relation_id": "mg:1899e660-3053-52b0-869b-dbb29a9ae028",
+      "source_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "target_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad",
+      "strict_eligible": true,
+      "target_statement_hash": "b73d27bd71661405004086fb43c8ba135b42068ea53129ebae9b40c3ca653478",
+      "source_version_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2@5790e14740fc38d80a150df658e2e85515ef56e74b3a1572e5980c76fec4c9c5",
+      "route_id": "AR217:AR-SCHUR",
+      "step_id": "AR217:AR-SCHUR:kernel",
+      "step_text_hash": "b0340558d9771f256e83196285c6f735a86943beafefd375d51e13f67dfc6989",
+      "conditions": [
+        "k 任意域；G 有限；表示非零且有限维；无群阶可逆条件"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-REP->AR-SCHUR",
+      "verification_level": "written_use_checked",
+      "actual_use": "将交织映射视为 k[G] 模同态。核与像为子模；非零映射的核是真子模故零，像为非零子模故整个目标。逆仍交织，故 End_G(V) 中每个非零元可逆。"
+    },
+    {
+      "relation_id": "mg:0ecb7d09-fb7b-5e29-828f-b3619c179ca8",
+      "source_id": "mg:f1af2f0e-6533-5c88-84aa-56dc9c1d592e",
+      "target_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad",
+      "strict_eligible": true,
+      "target_statement_hash": "b73d27bd71661405004086fb43c8ba135b42068ea53129ebae9b40c3ca653478",
+      "source_version_id": "mg:f1af2f0e-6533-5c88-84aa-56dc9c1d592e@7e13af49da056878500eb43c6e9e6be98a708f80d137a684980334063bcd7be2",
+      "route_id": "AR217:AR-SCHUR",
+      "step_id": "AR217:AR-SCHUR:kernel",
+      "step_text_hash": "b0340558d9771f256e83196285c6f735a86943beafefd375d51e13f67dfc6989",
+      "conditions": [
+        "k 任意域；G 有限；表示非零且有限维；无群阶可逆条件"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof",
+        "v13:sharifi-algebra-modules",
+        "core:modules"
+      ],
+      "review_id": "AR217:relation:K-F1AF2F0E65->AR-SCHUR",
+      "verification_level": "written_use_checked",
+      "actual_use": "将交织映射视为 k[G] 模同态。核与像为子模；非零映射的核是真子模故零，像为非零子模故整个目标。逆仍交织，故 End_G(V) 中每个非零元可逆。"
+    },
+    {
+      "relation_id": "mg:ceea13cf-cb05-5c40-a08e-1385cbe7664f",
+      "source_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad",
+      "target_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1",
+      "strict_eligible": true,
+      "target_statement_hash": "c050cc5dfb6a2b7ef5c18ce11b947fb2071285f755a2119ff2ff0c2dc02776ea",
+      "source_version_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad@b73d27bd71661405004086fb43c8ba135b42068ea53129ebae9b40c3ca653478",
+      "route_id": "AR217:AR-SCALAR",
+      "step_id": "AR217:AR-SCALAR:eigen",
+      "step_text_hash": "4d3e12cefe75a484a50c2ec99e65019b2d51304e7cf86836a07ce4327041a77f",
+      "conditions": [
+        "k 代数闭；有限维；无群阶可逆条件"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-SCHUR->AR-SCALAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "代数闭域上正维有限矩阵 T 有特征值 λ。T−λI 仍交织且有非零核，若非零便由 Schur 第一部分可逆，矛盾，故 T=λI。"
+    },
+    {
+      "relation_id": "mg:c2d50348-6702-530d-86c6-0a75a6937858",
+      "source_id": "mg:b8f41fe4-356d-5946-9f60-1a4abca6b3f2",
+      "target_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "strict_eligible": true,
+      "target_statement_hash": "cd500c8fdcfb03d6bf8a2f3dd792a8de8e23ebd75cb13b1eb466ddfcec8fffa6",
+      "source_version_id": "mg:b8f41fe4-356d-5946-9f60-1a4abca6b3f2@a0fff3eb6fe8dbbcfdf9682980f6fd168729606f40804028c224e59fae5e059e",
+      "route_id": "AR217:AR-CHAR",
+      "step_id": "AR217:AR-CHAR:trace",
+      "step_text_hash": "83ca2453bb6b587d15fe9da33c4fdde2efc571e7310ea018ad51cb9d14a070c0",
+      "conditions": [
+        "G 有限；复有限维表示"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:K-B8F41FE435->AR-CHAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "共轭作用矩阵相似，tr(AB)=tr(BA) 逐指标互换求和，故迹为类函数。分块直和迹相加；对张量积基 (v_i⊗w_j) 的对角系数是 A_ii B_jj，求和相乘。"
+    },
+    {
+      "relation_id": "mg:806c1d3f-bc9e-5134-81d3-1608eb7355d8",
+      "source_id": "mg:725cdbc2-1c22-5867-b2ec-d74bb498c0d7",
+      "target_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "strict_eligible": true,
+      "target_statement_hash": "cd500c8fdcfb03d6bf8a2f3dd792a8de8e23ebd75cb13b1eb466ddfcec8fffa6",
+      "source_version_id": "mg:725cdbc2-1c22-5867-b2ec-d74bb498c0d7@a18a0f2cfe8867842d8416ca17f368a88434295c8030ffa910e01ec700ca7397",
+      "route_id": "AR217:AR-CHAR",
+      "step_id": "AR217:AR-CHAR:inverse",
+      "step_text_hash": "d1a95a04b82d513c7d5c2334990f18c2c39071864d5c847522afcac2378d23c2",
+      "conditions": [
+        "G 有限；复有限维表示"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-UNITARY->AR-CHAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "在平均内积的正交归一基中 ρ(g⁻¹)=ρ(g)*，取迹得 χ(g⁻¹)=overline{χ(g)}。"
+    },
+    {
+      "relation_id": "mg:b3e0c161-b4d5-5914-92ce-b49bad686069",
+      "source_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "target_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "strict_eligible": true,
+      "target_statement_hash": "1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "source_version_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338@cd500c8fdcfb03d6bf8a2f3dd792a8de8e23ebd75cb13b1eb466ddfcec8fffa6",
+      "route_id": "AR217:AR-HOM-CHAR",
+      "step_id": "AR217:AR-HOM-CHAR:multiply",
+      "step_text_hash": "c025b4b7392ec598e01a4df70f447656968bc942ad9db29b76f9c2a3eb5b4c28",
+      "conditions": [
+        "G 有限；V、W 为复有限维表示"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-CHAR->AR-HOM-CHAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "在矩阵单位 E_ij 上，T↦B T D 的相应对角系数为 B_ii D_jj。于是 tr A_g=χ_V(g)χ_W(g⁻¹)，利用复特征标的逆元共轭公式，平均得所写内积；Hom 源为 W，目标为 V。"
+    },
+    {
+      "relation_id": "mg:be224b80-a23b-50d9-a7a4-cdaab7e433a6",
+      "source_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad",
+      "target_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "strict_eligible": true,
+      "target_statement_hash": "1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "source_version_id": "mg:63597bda-74ee-55d3-8d76-76cb0ee0d7ad@b73d27bd71661405004086fb43c8ba135b42068ea53129ebae9b40c3ca653478",
+      "route_id": "AR217:AR-HOM-CHAR",
+      "step_id": "AR217:AR-HOM-CHAR:schur",
+      "step_text_hash": "3f76af4627aeceacc826aad7d16e6fc81133de6fb9a072e479d7381197e18bcb",
+      "conditions": [
+        "G 有限；V、W 为复有限维表示"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-SCHUR->AR-HOM-CHAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "不同同构类的不可约表示间 Hom=0；同构时选一个同构，把 Hom 与自同态空间等同，维数一。于是各不可约特征标标准正交。"
+    },
+    {
+      "relation_id": "mg:3b12c548-939a-50b2-838b-5246a641aa5c",
+      "source_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1",
+      "target_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "strict_eligible": true,
+      "target_statement_hash": "1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "source_version_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1@c050cc5dfb6a2b7ef5c18ce11b947fb2071285f755a2119ff2ff0c2dc02776ea",
+      "route_id": "AR217:AR-HOM-CHAR",
+      "step_id": "AR217:AR-HOM-CHAR:schur",
+      "step_text_hash": "3f76af4627aeceacc826aad7d16e6fc81133de6fb9a072e479d7381197e18bcb",
+      "conditions": [
+        "G 有限；V、W 为复有限维表示"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-SCALAR->AR-HOM-CHAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "不同同构类的不可约表示间 Hom=0；同构时选一个同构，把 Hom 与自同态空间等同，维数一。于是各不可约特征标标准正交。"
+    },
+    {
+      "relation_id": "mg:0ca02b5a-196e-584b-be0b-ef1e2e6584a1",
+      "source_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6",
+      "target_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3",
+      "strict_eligible": true,
+      "target_statement_hash": "0eac621b109ff68d13297f132a3560e2960ef73a943dee05152d913e7605e747",
+      "source_version_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6@a9a36c5a1ad6f0a78632081d31706a13d78a82af05d24b651e6aafe037668f10",
+      "route_id": "AR217:AR-REGULAR",
+      "step_id": "AR217:AR-REGULAR:multiplicity",
+      "step_text_hash": "670c5db2db9480b18611d133534c427a6b9e97bdc18216ad53eb1c7e7f8dfb47",
+      "conditions": [
+        "G 有限；复系数；取不可约同构类代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-MASCHKE->AR-REGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "Maschke 将 V 分解成不可约直和；特征标可加，和 χ_i 取内积后由标准正交只留下重数。"
+    },
+    {
+      "relation_id": "mg:fb3b5f87-70bf-5863-9456-bd5ce92846c2",
+      "source_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "target_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3",
+      "strict_eligible": true,
+      "target_statement_hash": "0eac621b109ff68d13297f132a3560e2960ef73a943dee05152d913e7605e747",
+      "source_version_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338@cd500c8fdcfb03d6bf8a2f3dd792a8de8e23ebd75cb13b1eb466ddfcec8fffa6",
+      "route_id": "AR217:AR-REGULAR",
+      "step_id": "AR217:AR-REGULAR:multiplicity",
+      "step_text_hash": "670c5db2db9480b18611d133534c427a6b9e97bdc18216ad53eb1c7e7f8dfb47",
+      "conditions": [
+        "G 有限；复系数；取不可约同构类代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-CHAR->AR-REGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "Maschke 将 V 分解成不可约直和；特征标可加，和 χ_i 取内积后由标准正交只留下重数。"
+    },
+    {
+      "relation_id": "mg:b7cc48cd-6780-58a2-bb57-bfcde15a6568",
+      "source_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "target_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3",
+      "strict_eligible": true,
+      "target_statement_hash": "0eac621b109ff68d13297f132a3560e2960ef73a943dee05152d913e7605e747",
+      "source_version_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a@1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "route_id": "AR217:AR-REGULAR",
+      "step_id": "AR217:AR-REGULAR:multiplicity",
+      "step_text_hash": "670c5db2db9480b18611d133534c427a6b9e97bdc18216ad53eb1c7e7f8dfb47",
+      "conditions": [
+        "G 有限；复系数；取不可约同构类代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-HOM-CHAR->AR-REGULAR",
+      "verification_level": "written_use_checked",
+      "actual_use": "Maschke 将 V 分解成不可约直和；特征标可加，和 χ_i 取内积后由标准正交只留下重数。"
+    },
+    {
+      "relation_id": "mg:fcf40862-c155-5ab4-9b9c-f39a4635ac30",
+      "source_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2",
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "strict_eligible": true,
+      "target_statement_hash": "22d0d95211f5016e9df43ed2b562175ed2f85ce0e430c4cd6b9f1774c65dd3e0",
+      "source_version_id": "mg:f9a87204-2423-54bd-a9f8-b9b2021820f2@5790e14740fc38d80a150df658e2e85515ef56e74b3a1572e5980c76fec4c9c5",
+      "route_id": "AR217:AR-BASIS",
+      "step_id": "AR217:AR-BASIS:center",
+      "step_text_hash": "c74c5e2fd831e46f102ff29fc60f96e0c411da663ffedf77aec5dc4be6273365",
+      "conditions": [
+        "G 有限；复系数；归一化类函数内积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-REP->AR-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若类函数 f 与每个 χ_i 正交，取 z=Σ_g f(g)e_{g⁻¹}。共轭重编号证明 z 在中心。由群代数作用及 Schur 标量化，z 在各不可约上作用为标量，其迹是 |G|〈f,χ_i〉=0；正维且复系数，所以标量为零。"
+    },
+    {
+      "relation_id": "mg:3ab981fb-4d92-509c-8085-0ed04c3abd89",
+      "source_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1",
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "strict_eligible": true,
+      "target_statement_hash": "22d0d95211f5016e9df43ed2b562175ed2f85ce0e430c4cd6b9f1774c65dd3e0",
+      "source_version_id": "mg:dd7cc6d8-dd99-5cd3-b31b-c885c3e031a1@c050cc5dfb6a2b7ef5c18ce11b947fb2071285f755a2119ff2ff0c2dc02776ea",
+      "route_id": "AR217:AR-BASIS",
+      "step_id": "AR217:AR-BASIS:center",
+      "step_text_hash": "c74c5e2fd831e46f102ff29fc60f96e0c411da663ffedf77aec5dc4be6273365",
+      "conditions": [
+        "G 有限；复系数；归一化类函数内积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-SCALAR->AR-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若类函数 f 与每个 χ_i 正交，取 z=Σ_g f(g)e_{g⁻¹}。共轭重编号证明 z 在中心。由群代数作用及 Schur 标量化，z 在各不可约上作用为标量，其迹是 |G|〈f,χ_i〉=0；正维且复系数，所以标量为零。"
+    },
+    {
+      "relation_id": "mg:c2c6585e-baa0-5079-a644-fddfe5430fea",
+      "source_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338",
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "strict_eligible": true,
+      "target_statement_hash": "22d0d95211f5016e9df43ed2b562175ed2f85ce0e430c4cd6b9f1774c65dd3e0",
+      "source_version_id": "mg:63931140-7cf8-5c54-9d09-72b83f46b338@cd500c8fdcfb03d6bf8a2f3dd792a8de8e23ebd75cb13b1eb466ddfcec8fffa6",
+      "route_id": "AR217:AR-BASIS",
+      "step_id": "AR217:AR-BASIS:center",
+      "step_text_hash": "c74c5e2fd831e46f102ff29fc60f96e0c411da663ffedf77aec5dc4be6273365",
+      "conditions": [
+        "G 有限；复系数；归一化类函数内积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-CHAR->AR-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "若类函数 f 与每个 χ_i 正交，取 z=Σ_g f(g)e_{g⁻¹}。共轭重编号证明 z 在中心。由群代数作用及 Schur 标量化，z 在各不可约上作用为标量，其迹是 |G|〈f,χ_i〉=0；正维且复系数，所以标量为零。"
+    },
+    {
+      "relation_id": "mg:9f95860b-4336-5a2d-9a7b-6f69a6ac312d",
+      "source_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3",
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "strict_eligible": true,
+      "target_statement_hash": "22d0d95211f5016e9df43ed2b562175ed2f85ce0e430c4cd6b9f1774c65dd3e0",
+      "source_version_id": "mg:2eedd51c-938e-582f-8fc3-8f8dc127e4f3@0eac621b109ff68d13297f132a3560e2960ef73a943dee05152d913e7605e747",
+      "route_id": "AR217:AR-BASIS",
+      "step_id": "AR217:AR-BASIS:faithful",
+      "step_text_hash": "5425b8ed0d97c1d483b5831f4b6995625dc811c2bfee04382aefe1623733dca2",
+      "conditions": [
+        "G 有限；复系数；归一化类函数内积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-REGULAR->AR-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "正则表示分解为这些不可约，故左乘 z 为零；作用于单位给 z=0，群基独立使 f=0。有限维正定空间中正交补为零，结合已有正交性即为标准正交基。"
+    },
+    {
+      "relation_id": "mg:c7c1ca36-d67b-56d8-a779-89899f896d4a",
+      "source_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "target_id": "mg:61d30d57-f5c1-51a3-acbf-75af45ed1e72",
+      "strict_eligible": true,
+      "target_statement_hash": "22d0d95211f5016e9df43ed2b562175ed2f85ce0e430c4cd6b9f1774c65dd3e0",
+      "source_version_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a@1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "route_id": "AR217:AR-BASIS",
+      "step_id": "AR217:AR-BASIS:faithful",
+      "step_text_hash": "5425b8ed0d97c1d483b5831f4b6995625dc811c2bfee04382aefe1623733dca2",
+      "conditions": [
+        "G 有限；复系数；归一化类函数内积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-HOM-CHAR->AR-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "正则表示分解为这些不可约，故左乘 z 为零；作用于单位给 z=0，群基独立使 f=0。有限维正定空间中正交补为零，结合已有正交性即为标准正交基。"
+    },
+    {
+      "relation_id": "mg:8a205584-de3e-5743-b19f-bd93feba5852",
+      "source_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a",
+      "target_id": "mg:711a0e37-d717-5aaa-987d-854a93f04444",
+      "strict_eligible": true,
+      "target_statement_hash": "06b0b469b9d73c2e598651f777db67d7c3c028f6373f874bbea301f45eb3e794",
+      "source_version_id": "mg:0a192c2c-b333-5001-a52b-91b574b7d93a@1e739c54d0d9f18cf329f92b8c2dac4142df1ddbe54820c0149fd210cd968b35",
+      "route_id": "AR217:AR-S3",
+      "step_id": "AR217:AR-S3:check",
+      "step_text_hash": "809f515c2793a178cd0b972822c243a2bc510d9313e7dc4821a8248593b004da",
+      "conditions": [
+        "置换矩阵在整数格上计算，复化后判定不可约"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-HOM-CHAR->AR-S3",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 1、3、2 加权再除 6，三行范数平方都为 1 且互相正交。标准空间由 Hom 内积公式有一维 End_G；若可分裂成两个非零分量，则两投影线性独立，故由 Maschke 得其不可约。三维置换空间是常向量直线和坐标和零空间的直和；注意在特征 3 不可直接用此分解。"
+    },
+    {
+      "relation_id": "mg:fb4ce4cd-5df4-5d40-9458-18f74965a7a0",
+      "source_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6",
+      "target_id": "mg:711a0e37-d717-5aaa-987d-854a93f04444",
+      "strict_eligible": true,
+      "target_statement_hash": "06b0b469b9d73c2e598651f777db67d7c3c028f6373f874bbea301f45eb3e794",
+      "source_version_id": "mg:1db1e1b6-1a88-5751-9e7d-20a70153e4a6@a9a36c5a1ad6f0a78632081d31706a13d78a82af05d24b651e6aafe037668f10",
+      "route_id": "AR217:AR-S3",
+      "step_id": "AR217:AR-S3:check",
+      "step_text_hash": "809f515c2793a178cd0b972822c243a2bc510d9313e7dc4821a8248593b004da",
+      "conditions": [
+        "置换矩阵在整数格上计算，复化后判定不可约"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:etingof"
+      ],
+      "review_id": "AR217:relation:AR-MASCHKE->AR-S3",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 1、3、2 加权再除 6，三行范数平方都为 1 且互相正交。标准空间由 Hom 内积公式有一维 End_G；若可分裂成两个非零分量，则两投影线性独立，故由 Maschke 得其不可约。三维置换空间是常向量直线和坐标和零空间的直和；注意在特征 3 不可直接用此分解。"
+    },
+    {
+      "relation_id": "mg:fc7a8188-76fe-5849-bac9-2aa7424cc9ec",
+      "source_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c",
+      "target_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f",
+      "strict_eligible": true,
+      "target_statement_hash": "6352cd7a7311ff52a4350961cdc7ef868206958ec06ea436c8b7522768978d31",
+      "source_version_id": "mg:83df5fdd-601b-5b84-be2b-39bd1c85429c@6d6a38559caf6cef3c412c23ef49f51b5721f577d6db35e610c6f8ec2ebae087",
+      "route_id": "AR217:AR-FUNCTORS",
+      "step_id": "AR217:AR-FUNCTORS:lift",
+      "step_text_hash": "8710195a79134e96da0a5797a7844394b8f6079f31b93327a35b3adcc1f27632",
+      "conditions": [
+        "R 交换含幺；使用含幺模；一般自由分解使用通常选择原则"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel",
+        "v13:sharifi-algebra-modules"
+      ],
+      "review_id": "AR217:relation:K-83DF5FDD60->AR-FUNCTORS",
+      "verification_level": "written_use_checked",
+      "actual_use": "投射意为对满射 q:X→Y，任意 P→Y 可提升到 X。自由模逐基选原像线性延拓。直和因子用投影把映射扩到自由模，提升后限制。反向取自由满射 F→P（按 P 的元素取生成基），用提升恒等使其分裂。"
+    },
+    {
+      "relation_id": "mg:05e160f0-d1a4-5e19-8802-86e51637cfd7",
+      "source_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f",
+      "target_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "strict_eligible": true,
+      "target_statement_hash": "c2d0e273342b23f1aa67a63e0b23dfe8c3eda05b55dcc96a3d39eb5dc4172625",
+      "source_version_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f@6352cd7a7311ff52a4350961cdc7ef868206958ec06ea436c8b7522768978d31",
+      "route_id": "AR217:AR-RESOLVE",
+      "step_id": "AR217:AR-RESOLVE:resolve",
+      "step_text_hash": "15f93db5fd738f1f04dc603255030514c646f369d4a27b551b456b800263b16f",
+      "conditions": [
+        "R 交换含幺；非负自由或投射分解；未断言 Tor 两种分解变元的平衡定理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-FUNCTORS->AR-RESOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取以模元素为基的自由模满射到 B，再取自由模满射到核并继续，得到正合的增广自由分解。对 f:B→C，利用 P₀ 的投射性提升到 Q₀；第 i 次，已构造的 f_{i−1}d_P 落入 Q_{i−1} 的增广或边界核，正合使 d_Q 满射到该核，用 P_i 投射性提升 f_i。投射分解也按同一递推比较。"
+    },
+    {
+      "relation_id": "mg:525f2b80-35c4-55fe-a60a-b70242b90a89",
+      "source_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217",
+      "target_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "strict_eligible": true,
+      "target_statement_hash": "c2d0e273342b23f1aa67a63e0b23dfe8c3eda05b55dcc96a3d39eb5dc4172625",
+      "source_version_id": "mg:69110bd8-4741-55f9-a7a5-f5116a33d217@4b98eea7eecfd57b6bbeb5140d1c669e1bc934e1108647756d8fcb523246cfff",
+      "route_id": "AR217:AR-RESOLVE",
+      "step_id": "AR217:AR-RESOLVE:derived",
+      "step_text_hash": "b7179f29f7d047a11509e8d304a94919f5c8ee1454e3fbf1ec4dd4e8a6ad8a78",
+      "conditions": [
+        "R 交换含幺；非负自由或投射分解；未断言 Tor 两种分解变元的平衡定理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel",
+        "sh:prism"
+      ],
+      "review_id": "AR217:relation:SH-CHAINH->AR-RESOLVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "张量传递同伦等式，故诱导同调映射相同；对 Hom 预合成，次数反转，写 δφ=φ∘d，得到上链同伦公式，若 φ 闭则 φ(f−g)=(φh)d 为上边界。两分解所得同调与上同调自然同构。组合的提升是复合的一个提升，故第一变量 Tor 协变、Ext 反变；第二变量用张量 1⊗u 及后合成，均协变。未调用两侧分解的平衡性。"
+    },
+    {
+      "relation_id": "mg:941fc5a5-bcb3-57ee-b62a-29c131789981",
+      "source_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "target_id": "mg:899e7be8-f970-505c-95a2-23c9baee692d",
+      "strict_eligible": true,
+      "target_statement_hash": "9f82fbe391c8d9389311aba9088b32d6323a7e087a86f05f3b61e70bc015a965",
+      "source_version_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4@c2d0e273342b23f1aa67a63e0b23dfe8c3eda05b55dcc96a3d39eb5dc4172625",
+      "route_id": "AR217:AR-PID-CYCLIC",
+      "step_id": "AR217:AR-PID-CYCLIC:cyclic",
+      "step_text_hash": "44b741bcb8a416fb2c5eae71b35de7a13ed5a5f654a4831845ed00974dae341e",
+      "conditions": [
+        "R 为 PID；a≠0（可为单位）；M 任意；整数 n,m≥1"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-RESOLVE->AR-PID-CYCLIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "R 为整环且 a≠0，×a 单射，其余核 R/(a)。张量后用 R⊗M≅M，唯一正度微分为 a，H₁ 为核；Hom 后以在 1 的值识别 Hom(R,M)≅M，预合成 ×a 得上链微分 a，H¹ 为余核。单位情形二者为零。按分解比较，上述是导出群而不只是某个复形的核与商。"
+    },
+    {
+      "relation_id": "mg:edb7763a-c5f7-5392-be58-7eb27d7fbd7e",
+      "source_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9",
+      "target_id": "mg:bc926c08-f82f-5700-b99b-9a5267687a09",
+      "strict_eligible": true,
+      "target_statement_hash": "fb454cc6d41c66b105a102d0a097f488481e13032a986fcccbf2d7c3632e99f2",
+      "source_version_id": "mg:ef82c3ea-5eb8-5159-994a-527f1fdf89b9@d96182d2beb7f95717a2579e1dd768530186d93ce3e997fceb789301079ff81c",
+      "route_id": "AR217:AR-PID-FG",
+      "step_id": "AR217:AR-PID-FG:smith",
+      "step_text_hash": "64164361e84817a0fa15b39cf211f991a33e927df4c5de83636c2f000164a7e8",
+      "conditions": [
+        "R PID；B 有限生成；选定 Smith 分解；不宣称分解自然"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel",
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "AR217:relation:PID-STRUCTURE->AR-PID-FG",
+      "verification_level": "written_use_checked",
+      "actual_use": "用结构定理的 Smith 不变因子分解，取自由部分的度零分解与各循环模二项分解的有限直和。直和逐分量正合；张量分配，Hom 对有限直和的乘积等于直和。核与余核逐分量，代入循环计算；自由项正度为零。"
+    },
+    {
+      "relation_id": "mg:dfc60b92-9a6b-55bf-a331-d08730c0f468",
+      "source_id": "mg:899e7be8-f970-505c-95a2-23c9baee692d",
+      "target_id": "mg:bc926c08-f82f-5700-b99b-9a5267687a09",
+      "strict_eligible": true,
+      "target_statement_hash": "fb454cc6d41c66b105a102d0a097f488481e13032a986fcccbf2d7c3632e99f2",
+      "source_version_id": "mg:899e7be8-f970-505c-95a2-23c9baee692d@9f82fbe391c8d9389311aba9088b32d6323a7e087a86f05f3b61e70bc015a965",
+      "route_id": "AR217:AR-PID-FG",
+      "step_id": "AR217:AR-PID-FG:smith",
+      "step_text_hash": "64164361e84817a0fa15b39cf211f991a33e927df4c5de83636c2f000164a7e8",
+      "conditions": [
+        "R PID；B 有限生成；选定 Smith 分解；不宣称分解自然"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-PID-CYCLIC->AR-PID-FG",
+      "verification_level": "written_use_checked",
+      "actual_use": "用结构定理的 Smith 不变因子分解，取自由部分的度零分解与各循环模二项分解的有限直和。直和逐分量正合；张量分配，Hom 对有限直和的乘积等于直和。核与余核逐分量，代入循环计算；自由项正度为零。"
+    },
+    {
+      "relation_id": "mg:35d56bde-37db-5e7d-8f91-244f213b5a55",
+      "source_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "target_id": "mg:bc926c08-f82f-5700-b99b-9a5267687a09",
+      "strict_eligible": true,
+      "target_statement_hash": "fb454cc6d41c66b105a102d0a097f488481e13032a986fcccbf2d7c3632e99f2",
+      "source_version_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4@c2d0e273342b23f1aa67a63e0b23dfe8c3eda05b55dcc96a3d39eb5dc4172625",
+      "route_id": "AR217:AR-PID-FG",
+      "step_id": "AR217:AR-PID-FG:smith",
+      "step_text_hash": "64164361e84817a0fa15b39cf211f991a33e927df4c5de83636c2f000164a7e8",
+      "conditions": [
+        "R PID；B 有限生成；选定 Smith 分解；不宣称分解自然"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-RESOLVE->AR-PID-FG",
+      "verification_level": "written_use_checked",
+      "actual_use": "用结构定理的 Smith 不变因子分解，取自由部分的度零分解与各循环模二项分解的有限直和。直和逐分量正合；张量分配，Hom 对有限直和的乘积等于直和。核与余核逐分量，代入循环计算；自由项正度为零。"
+    },
+    {
+      "relation_id": "mg:9b54d5a4-1867-5b02-b33c-caa6279eebc4",
+      "source_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764",
+      "target_id": "mg:9aa47765-c9a6-50c4-84e1-f99bb49594a1",
+      "strict_eligible": true,
+      "target_statement_hash": "71c2055b025e6d298cb5993f067f1087cc55c4b1ac25319f99be33f334c107e6",
+      "source_version_id": "mg:df2a287f-b88e-5b6a-a180-bff1246b5764@c54896efb3dea53c8e9f6b931f262d0938ce209202f16f1e7405c81b2409db60",
+      "route_id": "AR217:AR-UCT-H",
+      "step_id": "AR217:AR-UCT-H:split",
+      "step_text_hash": "d93408a15fe3621e2f1d0194c34b32e15584c19e2498e0ff1a0ea27054cdf52a",
+      "conditions": [
+        "C 为非负自由整数链复形，每度有限秩；M 为阿贝尔群；负度为零"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:hatcher",
+        "pid:modules",
+        "pid:conrad"
+      ],
+      "review_id": "AR217:relation:PID-SUBFREE->AR-UCT-H",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 Z_j=ker d_j，B_j=im d_{j+1}。二者是有限自由整数链群的子模，因 PID 子模定理而自由。d_j:C_j→B_{j−1} 可逐基选原像给截面，于是 C_j≅Z_j⊕B_{j−1}。在此坐标中 d_j 从第二分量经 B_{j−1}⊂Z_{j−1} 进入下一度第一分量。"
+    },
+    {
+      "relation_id": "mg:8c114949-c2f6-5fab-bde2-40f2624fbb84",
+      "source_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f",
+      "target_id": "mg:9aa47765-c9a6-50c4-84e1-f99bb49594a1",
+      "strict_eligible": true,
+      "target_statement_hash": "71c2055b025e6d298cb5993f067f1087cc55c4b1ac25319f99be33f334c107e6",
+      "source_version_id": "mg:06eb9533-6412-5de1-b84e-adbbc6196f1f@6352cd7a7311ff52a4350961cdc7ef868206958ec06ea436c8b7522768978d31",
+      "route_id": "AR217:AR-UCT-H",
+      "step_id": "AR217:AR-UCT-H:coefficients",
+      "step_text_hash": "7e49e6c810d08755102ce21049304c6eb1a662809b77cdbc1b0cb570eca0d154",
+      "conditions": [
+        "C 为非负自由整数链复形，每度有限秩；M 为阿贝尔群；负度为零"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:hatcher",
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-FUNCTORS->AR-UCT-H",
+      "verification_level": "written_use_checked",
+      "actual_use": "张量后边界只有第一分量 im(B_n⊗M→Z_n⊗M)，其余核由右正合性是 H_n(C)⊗M；循环的第二分量为 ker(B_{n−1}⊗M→Z_{n−1}⊗M)。后者由 0→B_{n−1}→Z_{n−1}→H_{n−1}→0 的自由分解计算为 Tor₁。截面给出所写短正合列的一个分裂。"
+    },
+    {
+      "relation_id": "mg:581eb2ed-8029-52c2-8357-e43052dd73b7",
+      "source_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4",
+      "target_id": "mg:9aa47765-c9a6-50c4-84e1-f99bb49594a1",
+      "strict_eligible": true,
+      "target_statement_hash": "71c2055b025e6d298cb5993f067f1087cc55c4b1ac25319f99be33f334c107e6",
+      "source_version_id": "mg:e0e689f3-7796-5d0b-b662-7bdc2120c3e4@c2d0e273342b23f1aa67a63e0b23dfe8c3eda05b55dcc96a3d39eb5dc4172625",
+      "route_id": "AR217:AR-UCT-H",
+      "step_id": "AR217:AR-UCT-H:coefficients",
+      "step_text_hash": "7e49e6c810d08755102ce21049304c6eb1a662809b77cdbc1b0cb570eca0d154",
+      "conditions": [
+        "C 为非负自由整数链复形，每度有限秩；M 为阿贝尔群；负度为零"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ar:hatcher",
+        "ar:weibel"
+      ],
+      "review_id": "AR217:relation:AR-RESOLVE->AR-UCT-H",
+      "verification_level": "written_use_checked",
+      "actual_use": "张量后边界只有第一分量 im(B_n⊗M→Z_n⊗M)，其余核由右正合性是 H_n(C)⊗M；循环的第二分量为 ker(B_{n−1}⊗M→Z_{n−1}⊗M)。后者由 0→B_{n−1}→Z_{n−1}→H_{n−1}→0 的自由分解计算为 Tor₁。截面给出所写短正合列的一个分裂。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,1540 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "340a9da6f9a2fe754af78c5e0c5b744a45497f6c8b1664c6963b1084ada4ea86",
+  "routes": {
+    "OC207:OC-EPIGRAPH": {
+      "target_id": "mg:6e4f6c1d-b38b-5d2f-a90a-10a3be6b7902",
+      "content_hash": "07a560386347d6791bf52efda6659035596039de1629da1fd7d84371d7f6176f",
+      "steps": {
+        "OC207:OC-EPIGRAPH:equivalence": {
+          "text": "[equivalence] 凸 f 给 f((1−s)x+sy)≤(1−s)f(x)+sf(y)≤(1−s)u+sv，对上图任意两点成立。反向取两有限点的最低高度 f(x)、f(y)，上图的线段闭性给函数不等式及有效域凸性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-FIRST": {
+      "target_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42",
+      "content_hash": "55bc5f79ef07c892c0b29757f48deb77f71c92ce400675ae512a300bf5bb5d5a",
+      "steps": {
+        "OC207:OC-FIRST:segment": {
+          "text": "[segment] 在 x 到 y 的弦上，用凸性将 [f(x+t(y−x))−f(x)]/t 上界为 f(y)−f(x)，t↓0。方向导数给 ∇f(x)ᵀ(y−x)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-SECOND": {
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "content_hash": "8cdc449dd4b001f7c12a8ade24dea7b8beff9582bfa2ec30521b1e647edfd861",
+      "steps": {
+        "OC207:OC-SECOND:restriction": {
+          "text": "[restriction] 沿 x+th 的二阶导数为 hᵀH_f(x+th)h。凸性给中心二阶差分非负，取极限得必要性。反向任一线段上二阶导非负，故一阶导单调并得到凸性；处处正定给非平凡线段的一阶导严格递增。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-SECOND:strong": {
+          "text": "[strong] 将判别应用于 f−μ‖x‖²/2，Hessian 变为 H_f−μI。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 107
+        }
+      }
+    },
+    "OC207:OC-MINIMUM": {
+      "target_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "content_hash": "ddae2db75c5fcd8dcaa36d2a2058f66d9eb543bfe87d749a12e4635d547d06ff",
+      "steps": {
+        "OC207:OC-MINIMUM:local": {
+          "text": "[local] 若有 f(y)<f(x)，则任意足够小 t>0 给可行弦点且 f((1−t)x+ty)<f(x)，与局部极小矛盾。两个不同极小点的中点在严格凸时值更低。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-MINIMUM:stationary": {
+          "text": "[stationary] 开域允许每个坐标方向的正负微扰，极小点梯度为零；反向由一阶支撑式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 86
+        }
+      }
+    },
+    "OC207:OC-BOUNDARY": {
+      "target_id": "mg:1f755503-43c1-5ab3-a2c0-bd4bb21e86d4",
+      "content_hash": "3091d599df47b4b8047b7369c5430e5d8a2138ee552ced21bcdaa234e4c0b989",
+      "steps": {
+        "OC207:OC-BOUNDARY:examples": {
+          "text": "[examples] 4x³ 严格递增给严格凸，Hessian 在零点为零排除任何 μ>0。绝对值在正半轴仿射。exp x 的二阶导正，x→−∞ 时趋零却始终为正；开区间的 x² 类似。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-PROJECTION": {
+      "target_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+      "content_hash": "69140d8bba2429e841768f11bc9df9e473c49b37c362ea79b1a3fb41040f5717",
+      "steps": {
+        "OC207:OC-PROJECTION:existence": {
+          "text": "[existence] 以任一 y₀∈C 的距离作上界，可在 C∩闭球 B̄(x,‖x−y₀‖) 内取最小。该集非空且闭有界，Heine–Borel 与连续函数的紧集取值性质给存在。若两点均极小，平方距离的中点恒等式减去两点距离平方的 1/4，故两点重合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-RELINT": {
+      "target_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20",
+      "content_hash": "b5ef736e754a898b577c942795baf8cd0657cb04e111b7d3b494e9a17ae2d887",
+      "steps": {
+        "OC207:OC-RELINT:simplex": {
+          "text": "[simplex] 在 C 取张成 aff C 的仿射独立点，单形的重心有严格正重心坐标，故在该仿射空间含相对开球。零维时 C 是单点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-SEPARATION": {
+      "target_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+      "content_hash": "665a0fb7de84e9d6b30ffe36b658b0cc6cde800dba8db140d714428046946e0b",
+      "steps": {
+        "OC207:OC-SEPARATION:point": {
+          "text": "[point] 取法向量 x−p≠0，投影变分式给对 C 的上界，和 x 的差为 ‖x−p‖²。若 x 在闭凸集边界，取外点 x_j→x。投影点 p_j→x，因为 ‖x_j−p_j‖≤‖x_j−x‖。归一化法向量取单位球面上的收敛子列，取极限得支撑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-SEPARATION:outside-interior": {
+          "text": "[outside-interior] 若 p∉凸集 D（可不闭），则 p∉int(cl D)：若有内点，aff D 为全空间，依据相对内部等式会推出 p∈D。对 cl D 用外点或边界支撑，得非零法向量弱分离 p 与 D。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 127
+        }
+      }
+    },
+    "OC207:OC-SUBGRAD": {
+      "target_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c",
+      "content_hash": "995faea79da0e57cb8ba313fe2fdde278c9c8ba3fc8fe4db51fbe494020b9d08",
+      "steps": {
+        "OC207:OC-SUBGRAD:support": {
+          "text": "[support] 把 v 看作经过 (x,f(x)) 的仿射下界斜率，代入 v=0 得全局最优充要条件。域外 f=+∞ 不增加约束。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-SUBGRAD:differentiability": {
+          "text": "[differentiability] 先在 x 的可微开球使用一阶判据。对任意有效 y，取短弦点 x+t(y−x) 落入球内，其局部梯度下界和凸性弦上界合并，约去 t 得 y 的全局支撑式。任一次梯度分别沿 ±h 的短线取极限，得到 vᵀh=∇f(x)ᵀh。开邻域假设保证这些方向都可用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 69
+        }
+      }
+    },
+    "OC207:OC-FENCHEL": {
+      "target_id": "mg:19bc971a-885a-5583-b45a-395037a2a7e5",
+      "content_hash": "3db541227d4d85b83ba2901c37a1299c8267b2bafc9692c0fc4c54945628812e",
+      "steps": {
+        "OC207:OC-FENCHEL:supremum": {
+          "text": "[supremum] 各个固定有效点 z 贡献有限仿射函数。将它们的弦式统一取上确界，得到凸性（不主张这里已证明共轭有效域非空）。取 z=x 得不等式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-FENCHEL:equality": {
+          "text": "[equality] 等号恰指 z=x 达到上确界，即每个有效 z 满足 yᵀz−f(z)≤yᵀx−f(x)。移项为次梯度判据。无须下半连续性或双共轭定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 78
+        }
+      }
+    },
+    "OC207:OC-WEAK": {
+      "target_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4",
+      "content_hash": "3686bce8771b47796ff4030f485fefbae012e6c96a3889d3e59311f7e01d172f",
+      "steps": {
+        "OC207:OC-WEAK:concavity": {
+          "text": "[concavity] L 对乘子是仿射的。对任意两个乘子，逐点的凸组合大于等于各自下确界的加权和，取下确界即得凹性；若某端为 −∞，内部权重的不等式自动成立，端点单独解释。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-SLATER": {
+      "target_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27",
+      "content_hash": "986848d14c269361fdd9351f219eef0c7a7e5d30602185a28dcfb8fa1e1303df",
+      "steps": {
+        "OC207:OC-SLATER:perturbations": {
+          "text": "[perturbations] 在 W=ℝᵐ×im A×ℝ 中置 S={(u,v,t): 存在 x，fᵢ(x)<uᵢ、Ax−b=v、f₀(x)<t}。b∈im A，故每个残差在此空间。混合两个见证 x，凸性和仿射性给 S 凸。给定见证 x，以 A 到 im A 的线性右逆 R 把 x 改为 x+RΔv；连续性与严格裕量使 (u,v,t) 周围仍在 S，因此 S 相对该环境空间是开集。严格可行点给 S 非空。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-SLATER:support": {
+          "text": "[support] (0,0,p*) 不在 S，因为见证将是目标值严格低于下确界的原可行点。用有限维点—凸集弱分离，在 W 取非零 (a,w,γ) 使 aᵀu+wᵀv+γ(t−p*)≥0 对所有 S 成立。各 uᵢ 和 t 可独立无界增加，故 a≥0、γ≥0；v 无符号限制。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 207
+        },
+        "OC207:OC-SLATER:attainment": {
+          "text": "[attainment] 取下确界给 g≥p*，弱对偶给 g≤p*，因此已构造出达到对偶值的乘子。未使用原问题取到。例：最小化 exp x，另设恒成立的 −1≤0，Slater 成立、p*=d*=0，λ=0 达到对偶值但原问题无极小点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 545
+        }
+      }
+    },
+    "OC207:OC-KKT": {
+      "target_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "content_hash": "7a031101f95e659a5b8e19910ce5ea1c788c920b84ae9101733dadc5196f9a2b",
+      "steps": {
+        "OC207:OC-KKT:sufficiency": {
+          "text": "[sufficiency] λ≥0 使 L 关于 x 凸；一阶驻点判据给 x* 全局极小化 L。原始可行与互补松弛使 L(x*,λ,ν)=f₀(x*)=g(λ,ν)，故弱对偶夹住两最优值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-KKT:necessity": {
+          "text": "[necessity] 原最优点使 p* 有限。Slater 给取得 g=p* 的乘子，对任一原最优点有 p*=g≤L(x*)≤f₀(x*)=p*。因此 L 在 x* 取到极小且可微，梯度零。乘子项各非正且和为零，故每项为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 96
+        }
+      }
+    },
+    "OC207:OC-KKT-LIMITS": {
+      "target_id": "mg:6e0c599c-b8ad-57e4-8b3a-35f44c95e6b6",
+      "content_hash": "725571222524644453f1e3ccfe122d6b3cad821291e714e33f57c44eca71176f",
+      "steps": {
+        "OC207:OC-KKT-LIMITS:no-slater": {
+          "text": "[no-slater] 可行集为 {0}，无严格可行点。约束梯度在 0 为零。λ>0 时对 x+λx² 配方得所列 g；λ=0 时 g=−∞。故 d*=0=p*，任何有限 λ 都取不到 0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-CONE": {
+      "target_id": "mg:c7e7cbfd-ef67-51d4-b881-e1c0f40ce41c",
+      "content_hash": "c4b6deaae94ee7c259408ec4307272fc161098e7e8f90a9fc21241a08bd3da94",
+      "steps": {
+        "OC207:OC-CONE:alternative": {
+          "text": "[alternative] 若 q 在锥外，取投影 p，令 h=p−q。投影判据给 hᵀ(c−p)≥0。取 c=0 与 c=2p 得 hᵀp=0，故 hᵀC≥0 且 hᵀq=−‖q−p‖²<0。若 q=Bz，两不等式互斥。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        }
+      }
+    },
+    "OC207:OC-LP-PAIR": {
+      "target_id": "mg:ff503573-25f6-5901-bf49-d1782960649c",
+      "content_hash": "e2e216bb2733a2fb08ce86a66dc59a71fc5e3e6530b0b3a48f2b832fe422fcfe",
+      "steps": {
+        "OC207:OC-LP-PAIR:dual": {
+          "text": "[dual] 将 Ax=b 的乘子写成 yᵀ(b−Ax)，在 x≥0 上取下确界。如果某个 c−Aᵀy 分量负，则沿该坐标趋 −∞；否则 x=0 取下确界 bᵀy。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-LP-STRONG": {
+      "target_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4",
+      "content_hash": "f8bb9769095d88f217ec3db099fc4987b43192599cd38e58cf86a1176b4e419c",
+      "steps": {
+        "OC207:OC-LP-STRONG:primal": {
+          "text": "[primal] 锥由列 (A_j,c_j) 与 (0,1) 生成，是 {(Ax,cᵀx+s):x≥0,s≥0}。原可行近优序列将 (b,p) 放入闭锥。见证 (x,s) 使 cᵀx+s=p，而 cᵀx≥p，故 s=0、原值取到。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-LP-STRONG:dual": {
+          "text": "[dual] 要求 Aᵀy≤c 且 −bᵀy≤−p。写 y=y⁺−y⁻ 并加非负松弛化为非负未知数的等式系统。若无解，Farkas 证书 (z,t) 由松弛列给 z≥0、t≥0，由 y 的正负列给 Az=tb，且 cᵀz−pt<0。t>0 时 z/t 原可行而值低于 p；t=0 时 Az=0、cᵀz<0，把 z 加到任一原可行点形成降到 −∞ 的射线，均矛盾。故对偶可行 y 存在且 bᵀy≥p。弱对偶给等号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        }
+      }
+    },
+    "OC207:OC-QUADRATIC": {
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "content_hash": "c6a7fa4cf8746330d902afd449efb9ec113569f3b67e5ff2f06e22ba7082b60e",
+      "steps": {
+        "OC207:OC-QUADRATIC:unconstrained": {
+          "text": "[unconstrained] 展开二次式得梯度与 Hessian。谱分解给 im Q=(ker Q)⊥。若 b 在核上有非零分量，沿有正 bᵀd 的核向量射线使值趋 −∞；否则取 Qx*=b，差值为 (x−x*)ᵀQ(x−x*)/2，等号恰当差向量在核。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-QUADRATIC:positive": {
+          "text": "[positive] 正定时 q(x)≥λ_min‖x‖²/2−‖b‖‖x‖，趋无穷。故任一非空闭约束集可用紧的非空次水平集求最小；凸约束集与严格凸性给唯一。无约束 SPD 的能量恒等式已在 NI-ENERGY 给出。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 130
+        }
+      }
+    },
+    "OC207:OC-EQ-QP": {
+      "target_id": "mg:de69a598-7db5-5559-9d63-39077ae7c85c",
+      "content_hash": "eb7c0d094a4a68f73abaeb0bbab4e9b8d7110bbedee7700e061a38e151b50910",
+      "steps": {
+        "OC207:OC-EQ-QP:reduce": {
+          "text": "[reduce] 令 x=x₀+Zz，约化 Hessian 为 ZᵀQZ⪰0，线性项为 −Zᵀ(b−Qx₀)。用无约束半正定二次目标判别；若 ker A=0 则可行集为单点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-EQ-QP:invertibility": {
+          "text": "[invertibility] 对块矩阵齐次核中的 (x,ν)，Ax=0 且 Qx=−Aᵀν，所以 xᵀQx=0。由 Q 半正定的谱展开得 Qx=0。若两个给定条件成立，则 x=0、ν=0。反向若 A 不满行秩，可取非零 ν∈ker Aᵀ；若两核交有非零 x，可取 ν=0，均给非平凡齐次核。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 177
+        }
+      }
+    },
+    "OC207:OC-INEQ-QP": {
+      "target_id": "mg:94e0b053-3f4a-50f6-8971-c451c562aebb",
+      "content_hash": "cf44348bce04ad515d42c568612504aa33d43de071ffcf1abfd4455a420cc9b2",
+      "steps": {
+        "OC207:OC-INEQ-QP:attainment": {
+          "text": "[attainment] 按 aff P 的维数归纳（维数零显然）。若近优序列有有界子列，则取极限。否则取 x_j/‖x_j‖→d、‖d‖=1；约束给 Ad=0、Gd≤0，且 d 属于 aff P 的方向空间。将近优值除以 ‖x_j‖² 得 dᵀQd=0，故 Qd=0；用二次项非负并除以 ‖x_j‖ 得 bᵀd≥0。对任意可行点，沿 +d 永远可行且目标变化 −t bᵀd，有限下界给 bᵀd≤0。故沿 d 平移保持目标。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-INEQ-QP:multipliers": {
+          "text": "[multipliers] 给定最优 x*，沿任一可行弦的右导非负，故 x* 也最小化线性目标 (Qx*−b)ᵀx。将自由 x 拆正负部、引入非负松弛，应用 LP 强对偶；两组等式乘子写作 −ν 与 −λ；对偶的两组 x 列给 g+Aᵀν+Gᵀλ=0，松弛列给 −λ≤0，互补松弛给 λᵢ(Gx*−h)ᵢ=0。反向由凸 KKT 充分性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 401
+        }
+      }
+    },
+    "OC207:OC-FLOW-LP": {
+      "target_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5",
+      "content_hash": "9b9600c72705c87e186559fbebb687e977afb0a4e40a01d515fd0f299058531f",
+      "steps": {
+        "OC207:OC-FLOW-LP:model": {
+          "text": "[model] 复用容量网络的合法流定义。关联矩阵每列为 e_u−e_v，故中间坐标为守恒，源坐标为净流值，所有坐标和为零给汇坐标 −F；自环列为零。每条平行或反向原弧都有独立坐标。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-FLOW-LP:dual": {
+          "text": "[dual] 以 pᵀ(Bx−Fd)+zᵀ(c−x) 加到 F 给可行点的上界。在 F 自由、x≥0 上取上确界：F 系数 1−pᵀd 必须为零，每条 x_e 系数 p_u−p_v−z_e 必须非正，所得值为 cᵀz。标准化为 min −F，写 Bx−Fd=0、x+s=c、F=F⁺−F⁻。对偶两组等式乘子分别取 p 与 −z；x 列给 Bᵀp−z≤0，松弛列给 −z≤0，F⁺、F⁻ 列合给 pᵀd=1。标准对偶目标为 −cᵀz。零流可行，F 被源点出弧总容量上界，故两侧取到且等值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 93
+        }
+      }
+    },
+    "OC207:OC-FLOW-CUT": {
+      "target_id": "mg:481adb97-222c-5647-aea5-19a572a6fb72",
+      "content_hash": "71bb6d6f8518a03f5043c08ba17b409abe474ea23d9cc7f2d34683977a25b26b",
+      "steps": {
+        "OC207:OC-FLOW-CUT:indicator": {
+          "text": "[indicator] 对割 S 取 p=1_S，z_{uv}=1 当且仅当 u∈S、v∉S。入割弧的势差为 −1，因而 z=0 合法；成本恰为出割容量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-RIDGE": {
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "content_hash": "f0ff76b21ff4d81df65608d4006fc1e239d44a11e5f7188b09f2e838fb4bebea",
+      "steps": {
+        "OC207:OC-RIDGE:differentials": {
+          "text": "[differentials] 展开增量得梯度 Aᵀ(Ax−b)+λx、Hessian AᵀA+λI。λ=0 的存在性来自对闭子空间 im A 的最小二乘投影，参数集相差 ker A。λ>0 有 xᵀHx=‖Ax‖²+λ‖x‖²≥λ‖x‖²，故 H 可逆且目标 λ-强凸。驻点给唯一解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "OC207:OC-RIDGE:spectrum": {
+          "text": "[spectrum] 谱分解或 SVD 给 AᵀA 的 n 个特征值 σ_i²（宽矩阵或缺秩时补零），加 λI 全部平移。用 SPD 谱条件数公式。若 λ>0 且谱端点不等，比值随 λ 严格下降；缺秩时原正规矩阵奇异，正则化后有限；若所有特征值相同则比值为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 145
+        }
+      }
+    },
+    "OC207:definition:OC-FUNCTION": {
+      "target_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "content_hash": "ff321d5fed346694bda1f80d43148aaeb792fe631a8df71cb0b811a513738418",
+      "steps": {
+        "OC207:definition:OC-FUNCTION:OC-SETS": {
+          "text": "函数 f:ℝⁿ→ℝ∪{+∞} 为真凸函数，指有效域是非空凸集且在域内满足凸性不等式。严格凸要求对不同的有效点与 0<t<1 严格不等。μ-强凸（μ>0）指 f−μ‖·‖²/2 凸，等价于弦值上界减 μt(1−t)‖x−y‖²/2。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:98657878-6ac6-510f-92c1-bb64ae6557f3",
+      "source_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763",
+      "target_id": "mg:6e4f6c1d-b38b-5d2f-a90a-10a3be6b7902",
+      "strict_eligible": true,
+      "target_statement_hash": "441a8b6b138df555d3b1a6f821f0b138e32c49f89a0f024102aa6cd94f1abc0b",
+      "source_version_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763@df400ebbf2c3a9592d06fb6e3da66bbcb0376542794d56c34ce8d72380500521",
+      "route_id": "OC207:OC-EPIGRAPH",
+      "step_id": "OC207:OC-EPIGRAPH:equivalence",
+      "step_text_hash": "07a560386347d6791bf52efda6659035596039de1629da1fd7d84371d7f6176f",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:98657878-6ac6-510f-92c1-bb64ae6557f3",
+      "verification_level": "written_use_checked",
+      "actual_use": "凸 f 给 f((1−s)x+sy)≤(1−s)f(x)+sf(y)≤(1−s)u+sv，对上图任意两点成立。反向取两有限点的最低高度 f(x)、f(y)，上图的线段闭性给函数不等式及有效域凸性。"
+    },
+    {
+      "relation_id": "mg:18894c30-d91f-5dfb-a576-6fdbd7502edf",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:6e4f6c1d-b38b-5d2f-a90a-10a3be6b7902",
+      "strict_eligible": true,
+      "target_statement_hash": "441a8b6b138df555d3b1a6f821f0b138e32c49f89a0f024102aa6cd94f1abc0b",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-EPIGRAPH",
+      "step_id": "OC207:OC-EPIGRAPH:equivalence",
+      "step_text_hash": "07a560386347d6791bf52efda6659035596039de1629da1fd7d84371d7f6176f",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:18894c30-d91f-5dfb-a576-6fdbd7502edf",
+      "verification_level": "written_use_checked",
+      "actual_use": "凸 f 给 f((1−s)x+sy)≤(1−s)f(x)+sf(y)≤(1−s)u+sv，对上图任意两点成立。反向取两有限点的最低高度 f(x)、f(y)，上图的线段闭性给函数不等式及有效域凸性。"
+    },
+    {
+      "relation_id": "mg:cbb7d22e-322c-5123-8552-aa0e75b8c945",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42",
+      "strict_eligible": true,
+      "target_statement_hash": "bcfdcaaa3b81e16dcd78854a96c3a77ec86aacfe70e377b18681183b32bd7bad",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-FIRST",
+      "step_id": "OC207:OC-FIRST:segment",
+      "step_text_hash": "d5b79a89ac96946168c1aac2bf04f5a68891542212110457060a7302512e72d6",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:cbb7d22e-322c-5123-8552-aa0e75b8c945",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 x 到 y 的弦上，用凸性将 [f(x+t(y−x))−f(x)]/t 上界为 f(y)−f(x)，t↓0。方向导数给 ∇f(x)ᵀ(y−x)。"
+    },
+    {
+      "relation_id": "mg:26ed79cb-1291-528f-9d32-16091f3bfaa0",
+      "source_id": "mg:df5c05e0-ddcc-574f-8368-6fc8d9ef8288",
+      "target_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42",
+      "strict_eligible": true,
+      "target_statement_hash": "bcfdcaaa3b81e16dcd78854a96c3a77ec86aacfe70e377b18681183b32bd7bad",
+      "source_version_id": "mg:df5c05e0-ddcc-574f-8368-6fc8d9ef8288@68da7dde6e55c414c3ace755b880851af529449f061d74f6d092972c5c40cb33",
+      "route_id": "OC207:OC-FIRST",
+      "step_id": "OC207:OC-FIRST:segment",
+      "step_text_hash": "d5b79a89ac96946168c1aac2bf04f5a68891542212110457060a7302512e72d6",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:26ed79cb-1291-528f-9d32-16091f3bfaa0",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 x 到 y 的弦上，用凸性将 [f(x+t(y−x))−f(x)]/t 上界为 f(y)−f(x)，t↓0。方向导数给 ∇f(x)ᵀ(y−x)。"
+    },
+    {
+      "relation_id": "mg:a982cd23-bff7-521a-b35c-0336ab838862",
+      "source_id": "mg:bcf03649-bbed-5884-8ef0-8f4c049a0a7c",
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "strict_eligible": true,
+      "target_statement_hash": "842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "source_version_id": "mg:bcf03649-bbed-5884-8ef0-8f4c049a0a7c@6da03c31543fb9a3d4cbaa727c69d0d8c286fa9feb3b7999ef9cec0511834db5",
+      "route_id": "OC207:OC-SECOND",
+      "step_id": "OC207:OC-SECOND:restriction",
+      "step_text_hash": "9ef97196da3c6438a269daeb05d352767c8afaf525ecde49d4782e0e2f829ec1",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:a982cd23-bff7-521a-b35c-0336ab838862",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿 x+th 的二阶导数为 hᵀH_f(x+th)h。凸性给中心二阶差分非负，取极限得必要性。反向任一线段上二阶导非负，故一阶导单调并得到凸性；处处正定给非平凡线段的一阶导严格递增。"
+    },
+    {
+      "relation_id": "mg:92a5b508-813c-5a84-b8eb-22f374089e89",
+      "source_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "strict_eligible": true,
+      "target_statement_hash": "842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "source_version_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee@4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "route_id": "OC207:OC-SECOND",
+      "step_id": "OC207:OC-SECOND:restriction",
+      "step_text_hash": "9ef97196da3c6438a269daeb05d352767c8afaf525ecde49d4782e0e2f829ec1",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:92a5b508-813c-5a84-b8eb-22f374089e89",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿 x+th 的二阶导数为 hᵀH_f(x+th)h。凸性给中心二阶差分非负，取极限得必要性。反向任一线段上二阶导非负，故一阶导单调并得到凸性；处处正定给非平凡线段的一阶导严格递增。"
+    },
+    {
+      "relation_id": "mg:75251ae0-27e4-5dcd-a99f-3d630acf9142",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "strict_eligible": true,
+      "target_statement_hash": "842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-SECOND",
+      "step_id": "OC207:OC-SECOND:strong",
+      "step_text_hash": "590948ae868700c37e0867f3bc9f796b7ff88f701810cc2ac711ce15d8b49013",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:75251ae0-27e4-5dcd-a99f-3d630acf9142",
+      "verification_level": "written_use_checked",
+      "actual_use": "将判别应用于 f−μ‖x‖²/2，Hessian 变为 H_f−μI。"
+    },
+    {
+      "relation_id": "mg:a4d7581c-9fd3-5a23-8675-4f4e41a730ff",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "strict_eligible": true,
+      "target_statement_hash": "a781ca2dc6326a45d44681f07ca25637ee2d4d62950f29d7d7ed68cc924bb02d",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-MINIMUM",
+      "step_id": "OC207:OC-MINIMUM:local",
+      "step_text_hash": "a512978562f4026c6067b28a7f06dbe1e179053e6fa83c369fe7eabfacc20d7b",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:a4d7581c-9fd3-5a23-8675-4f4e41a730ff",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有 f(y)<f(x)，则任意足够小 t>0 给可行弦点且 f((1−t)x+ty)<f(x)，与局部极小矛盾。两个不同极小点的中点在严格凸时值更低。"
+    },
+    {
+      "relation_id": "mg:d43f2a29-5f8a-59c7-a04a-687e9eaad690",
+      "source_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42",
+      "target_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "strict_eligible": true,
+      "target_statement_hash": "a781ca2dc6326a45d44681f07ca25637ee2d4d62950f29d7d7ed68cc924bb02d",
+      "source_version_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42@bcfdcaaa3b81e16dcd78854a96c3a77ec86aacfe70e377b18681183b32bd7bad",
+      "route_id": "OC207:OC-MINIMUM",
+      "step_id": "OC207:OC-MINIMUM:stationary",
+      "step_text_hash": "eb7c6d06de4da350af5a7e953c27594a17ee58888c4df5a8be4d339a8774d1d9",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:d43f2a29-5f8a-59c7-a04a-687e9eaad690",
+      "verification_level": "written_use_checked",
+      "actual_use": "开域允许每个坐标方向的正负微扰，极小点梯度为零；反向由一阶支撑式。"
+    },
+    {
+      "relation_id": "mg:65adbd32-21c9-59de-894b-f15e0bf26a52",
+      "source_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "target_id": "mg:1f755503-43c1-5ab3-a2c0-bd4bb21e86d4",
+      "strict_eligible": true,
+      "target_statement_hash": "3b7147c6f755c6e263a6fb99852b25f54993a7b0a9945b9ae628d6b63d68cfce",
+      "source_version_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358@842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "route_id": "OC207:OC-BOUNDARY",
+      "step_id": "OC207:OC-BOUNDARY:examples",
+      "step_text_hash": "3091d599df47b4b8047b7369c5430e5d8a2138ee552ced21bcdaa234e4c0b989",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:65adbd32-21c9-59de-894b-f15e0bf26a52",
+      "verification_level": "written_use_checked",
+      "actual_use": "4x³ 严格递增给严格凸，Hessian 在零点为零排除任何 μ>0。绝对值在正半轴仿射。exp x 的二阶导正，x→−∞ 时趋零却始终为正；开区间的 x² 类似。"
+    },
+    {
+      "relation_id": "mg:416a4fc7-0242-5eb3-a514-d38bbf7e8e11",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+      "strict_eligible": true,
+      "target_statement_hash": "9f5bf136e3c2a37fa206ee47245e0254ca35a863c67ed1ff988ae0f62216d1c9",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "OC207:OC-PROJECTION",
+      "step_id": "OC207:OC-PROJECTION:existence",
+      "step_text_hash": "f35b702927aad1e7bcf8df9106da35ce6e524668c6118a1dde85ad336e0b4ce8",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:sets"
+      ],
+      "review_id": "OC207:mg:416a4fc7-0242-5eb3-a514-d38bbf7e8e11",
+      "verification_level": "written_use_checked",
+      "actual_use": "以任一 y₀∈C 的距离作上界，可在 C∩闭球 B̄(x,‖x−y₀‖) 内取最小。该集非空且闭有界，Heine–Borel 与连续函数的紧集取值性质给存在。若两点均极小，平方距离的中点恒等式减去两点距离平方的 1/4，故两点重合。"
+    },
+    {
+      "relation_id": "mg:1b387800-51b7-54fb-9dc1-2213f37bf296",
+      "source_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763",
+      "target_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20",
+      "strict_eligible": true,
+      "target_statement_hash": "c47841be36964e49ed866cf255294c7b665afe6e36a01a1c6b2b33ee0c24cb60",
+      "source_version_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763@df400ebbf2c3a9592d06fb6e3da66bbcb0376542794d56c34ce8d72380500521",
+      "route_id": "OC207:OC-RELINT",
+      "step_id": "OC207:OC-RELINT:simplex",
+      "step_text_hash": "3514749243b6b7fc17d1311b052232217b22ea3eb07f1109d64114a09dd3977e",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:sets"
+      ],
+      "review_id": "OC207:mg:1b387800-51b7-54fb-9dc1-2213f37bf296",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 C 取张成 aff C 的仿射独立点，单形的重心有严格正重心坐标，故在该仿射空间含相对开球。零维时 C 是单点。"
+    },
+    {
+      "relation_id": "mg:58969117-8777-5ffd-9a8e-560eccc905a8",
+      "source_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+      "target_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+      "strict_eligible": true,
+      "target_statement_hash": "4b372425871b7329ce8a1ca29c2315e84ef3b18bb88321ef508633b5bae6485c",
+      "source_version_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64@9f5bf136e3c2a37fa206ee47245e0254ca35a863c67ed1ff988ae0f62216d1c9",
+      "route_id": "OC207:OC-SEPARATION",
+      "step_id": "OC207:OC-SEPARATION:point",
+      "step_text_hash": "d9566de0a4e4e56fc88e6a4d3e49771c1f670e3ad71f0be06b968b6eac52dd58",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:sets"
+      ],
+      "review_id": "OC207:mg:58969117-8777-5ffd-9a8e-560eccc905a8",
+      "verification_level": "written_use_checked",
+      "actual_use": "取法向量 x−p≠0，投影变分式给对 C 的上界，和 x 的差为 ‖x−p‖²。若 x 在闭凸集边界，取外点 x_j→x。投影点 p_j→x，因为 ‖x_j−p_j‖≤‖x_j−x‖。归一化法向量取单位球面上的收敛子列，取极限得支撑。"
+    },
+    {
+      "relation_id": "mg:6a2f9a45-8d87-542f-b80c-32705dc54d70",
+      "source_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20",
+      "target_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+      "strict_eligible": true,
+      "target_statement_hash": "4b372425871b7329ce8a1ca29c2315e84ef3b18bb88321ef508633b5bae6485c",
+      "source_version_id": "mg:2a72984b-e6f9-5d45-904c-a891a1ab0a20@c47841be36964e49ed866cf255294c7b665afe6e36a01a1c6b2b33ee0c24cb60",
+      "route_id": "OC207:OC-SEPARATION",
+      "step_id": "OC207:OC-SEPARATION:outside-interior",
+      "step_text_hash": "25576d5fad2058ccd6deba71d3e6cdddd8c7154f8c64ffd4656c24d48e64c7a6",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:sets"
+      ],
+      "review_id": "OC207:mg:6a2f9a45-8d87-542f-b80c-32705dc54d70",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 p∉凸集 D（可不闭），则 p∉int(cl D)：若有内点，aff D 为全空间，依据相对内部等式会推出 p∈D。对 cl D 用外点或边界支撑，得非零法向量弱分离 p 与 D。"
+    },
+    {
+      "relation_id": "mg:69293281-5bea-5352-8571-5beafd3eb0b7",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c",
+      "strict_eligible": true,
+      "target_statement_hash": "f870f557603d5507ace6b2545e95cf9d7caa5f896f832cfbb9a644b3d32a2ba5",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-SUBGRAD",
+      "step_id": "OC207:OC-SUBGRAD:support",
+      "step_text_hash": "d8c2cc5c1555f2921378f39777011c47ffed3dc6cde1bad44c470584c06d9462",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:69293281-5bea-5352-8571-5beafd3eb0b7",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 v 看作经过 (x,f(x)) 的仿射下界斜率，代入 v=0 得全局最优充要条件。域外 f=+∞ 不增加约束。"
+    },
+    {
+      "relation_id": "mg:66db70ad-bdea-5ac3-a998-324319372a77",
+      "source_id": "mg:6e4f6c1d-b38b-5d2f-a90a-10a3be6b7902",
+      "target_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c",
+      "strict_eligible": true,
+      "target_statement_hash": "f870f557603d5507ace6b2545e95cf9d7caa5f896f832cfbb9a644b3d32a2ba5",
+      "source_version_id": "mg:6e4f6c1d-b38b-5d2f-a90a-10a3be6b7902@441a8b6b138df555d3b1a6f821f0b138e32c49f89a0f024102aa6cd94f1abc0b",
+      "route_id": "OC207:OC-SUBGRAD",
+      "step_id": "OC207:OC-SUBGRAD:support",
+      "step_text_hash": "d8c2cc5c1555f2921378f39777011c47ffed3dc6cde1bad44c470584c06d9462",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:66db70ad-bdea-5ac3-a998-324319372a77",
+      "verification_level": "written_use_checked",
+      "actual_use": "把 v 看作经过 (x,f(x)) 的仿射下界斜率，代入 v=0 得全局最优充要条件。域外 f=+∞ 不增加约束。"
+    },
+    {
+      "relation_id": "mg:e13d69b4-2966-5857-bfc2-8985c302cb88",
+      "source_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42",
+      "target_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c",
+      "strict_eligible": true,
+      "target_statement_hash": "f870f557603d5507ace6b2545e95cf9d7caa5f896f832cfbb9a644b3d32a2ba5",
+      "source_version_id": "mg:5792c700-ba2d-5bc0-8295-3eef1e8c6a42@bcfdcaaa3b81e16dcd78854a96c3a77ec86aacfe70e377b18681183b32bd7bad",
+      "route_id": "OC207:OC-SUBGRAD",
+      "step_id": "OC207:OC-SUBGRAD:differentiability",
+      "step_text_hash": "45ffcb118c7250361fadbc186048c26a33fd4c6d88339cc49878a719ff8fe301",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:e13d69b4-2966-5857-bfc2-8985c302cb88",
+      "verification_level": "written_use_checked",
+      "actual_use": "先在 x 的可微开球使用一阶判据。对任意有效 y，取短弦点 x+t(y−x) 落入球内，其局部梯度下界和凸性弦上界合并，约去 t 得 y 的全局支撑式。任一次梯度分别沿 ±h 的短线取极限，得到 vᵀh=∇f(x)ᵀh。开邻域假设保证这些方向都可用。"
+    },
+    {
+      "relation_id": "mg:599d5c75-6358-5ec1-86f5-d4ace1f6b731",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:19bc971a-885a-5583-b45a-395037a2a7e5",
+      "strict_eligible": true,
+      "target_statement_hash": "b38791b4220c3deaa065f82be16a6c59164a9724c5e774111b63a61588e9f079",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-FENCHEL",
+      "step_id": "OC207:OC-FENCHEL:supremum",
+      "step_text_hash": "6718ace02a5c8037bfe5621e331688146bc80233604ada41a7ef3fc73de455fe",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:599d5c75-6358-5ec1-86f5-d4ace1f6b731",
+      "verification_level": "written_use_checked",
+      "actual_use": "各个固定有效点 z 贡献有限仿射函数。将它们的弦式统一取上确界，得到凸性（不主张这里已证明共轭有效域非空）。取 z=x 得不等式。"
+    },
+    {
+      "relation_id": "mg:4a66f26b-e129-5758-b130-b2c1d821638a",
+      "source_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c",
+      "target_id": "mg:19bc971a-885a-5583-b45a-395037a2a7e5",
+      "strict_eligible": true,
+      "target_statement_hash": "b38791b4220c3deaa065f82be16a6c59164a9724c5e774111b63a61588e9f079",
+      "source_version_id": "mg:98411ca9-1370-5231-9b72-892d8b08b30c@f870f557603d5507ace6b2545e95cf9d7caa5f896f832cfbb9a644b3d32a2ba5",
+      "route_id": "OC207:OC-FENCHEL",
+      "step_id": "OC207:OC-FENCHEL:equality",
+      "step_text_hash": "d4dc934e6472203170fd6bf091e91aefc5d850ef7881676488e9cf0a61384d0d",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:4a66f26b-e129-5758-b130-b2c1d821638a",
+      "verification_level": "written_use_checked",
+      "actual_use": "等号恰指 z=x 达到上确界，即每个有效 z 满足 yᵀz−f(z)≤yᵀx−f(x)。移项为次梯度判据。无须下半连续性或双共轭定理。"
+    },
+    {
+      "relation_id": "mg:9db8bcb1-6e77-5d8b-ae34-44538133e56a",
+      "source_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0",
+      "target_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4",
+      "strict_eligible": true,
+      "target_statement_hash": "96dbea9a0004e006d27d56492fcdbd1993fec5fb7f6f53738af3c404404a99ec",
+      "source_version_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0@bc2118a43d616dd9cedc904aa176b9f18a86e7cb472f482798264a2ff8df898b",
+      "route_id": "OC207:OC-WEAK",
+      "step_id": "OC207:OC-WEAK:concavity",
+      "step_text_hash": "6e46a0722981887a531e2f368e4241be1976c2c6abf77a77a7792ed75cb28d14",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:9db8bcb1-6e77-5d8b-ae34-44538133e56a",
+      "verification_level": "written_use_checked",
+      "actual_use": "L 对乘子是仿射的。对任意两个乘子，逐点的凸组合大于等于各自下确界的加权和，取下确界即得凹性；若某端为 −∞，内部权重的不等式自动成立，端点单独解释。"
+    },
+    {
+      "relation_id": "mg:e9090bc0-d92d-56fc-9500-5f1046b06c75",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27",
+      "strict_eligible": true,
+      "target_statement_hash": "7b3885a26eee2fad285b52899eff4dcf56bb23262a89823a1a17765e4fe42e96",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "OC207:OC-SLATER",
+      "step_id": "OC207:OC-SLATER:perturbations",
+      "step_text_hash": "331231f00363c1d3784175c686dbfbbc7a5a36d15613e2a28cb160a85f8b9d2f",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:e9090bc0-d92d-56fc-9500-5f1046b06c75",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 W=ℝᵐ×im A×ℝ 中置 S={(u,v,t): 存在 x，fᵢ(x)<uᵢ、Ax−b=v、f₀(x)<t}。b∈im A，故每个残差在此空间。混合两个见证 x，凸性和仿射性给 S 凸。给定见证 x，以 A 到 im A 的线性右逆 R 把 x 改为 x+RΔv；连续性与严格裕量使 (u,v,t) 周围仍在 S，因此 S 相对该环境空间是开集。严格可行点给 S 非空。"
+    },
+    {
+      "relation_id": "mg:7c375968-7caa-5863-84b7-a2eb76103e38",
+      "source_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d",
+      "target_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27",
+      "strict_eligible": true,
+      "target_statement_hash": "7b3885a26eee2fad285b52899eff4dcf56bb23262a89823a1a17765e4fe42e96",
+      "source_version_id": "mg:eb78739a-036f-5c74-b859-9569b7521e8d@4b372425871b7329ce8a1ca29c2315e84ef3b18bb88321ef508633b5bae6485c",
+      "route_id": "OC207:OC-SLATER",
+      "step_id": "OC207:OC-SLATER:support",
+      "step_text_hash": "82a97a8eb202eb598ff045e2774d01b9d0b4b0b2adcdfc84723e2b358d99d1d6",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:7c375968-7caa-5863-84b7-a2eb76103e38",
+      "verification_level": "written_use_checked",
+      "actual_use": "(0,0,p*) 不在 S，因为见证将是目标值严格低于下确界的原可行点。用有限维点—凸集弱分离，在 W 取非零 (a,w,γ) 使 aᵀu+wᵀv+γ(t−p*)≥0 对所有 S 成立。各 uᵢ 和 t 可独立无界增加，故 a≥0、γ≥0；v 无符号限制。"
+    },
+    {
+      "relation_id": "mg:4154daf0-a6c2-550d-9388-e1ed746891b1",
+      "source_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4",
+      "target_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27",
+      "strict_eligible": true,
+      "target_statement_hash": "7b3885a26eee2fad285b52899eff4dcf56bb23262a89823a1a17765e4fe42e96",
+      "source_version_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4@96dbea9a0004e006d27d56492fcdbd1993fec5fb7f6f53738af3c404404a99ec",
+      "route_id": "OC207:OC-SLATER",
+      "step_id": "OC207:OC-SLATER:attainment",
+      "step_text_hash": "cbafdef5e47260ec768b40b1b05d3e7e361ee4177b0a68fcbd4e212f57536328",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:4154daf0-a6c2-550d-9388-e1ed746891b1",
+      "verification_level": "written_use_checked",
+      "actual_use": "取下确界给 g≥p*，弱对偶给 g≤p*，因此已构造出达到对偶值的乘子。未使用原问题取到。例：最小化 exp x，另设恒成立的 −1≤0，Slater 成立、p*=d*=0，λ=0 达到对偶值但原问题无极小点。"
+    },
+    {
+      "relation_id": "mg:77df0e56-be6e-5cf5-ac6a-bbcce28f6ded",
+      "source_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "target_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "strict_eligible": true,
+      "target_statement_hash": "03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "source_version_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5@a781ca2dc6326a45d44681f07ca25637ee2d4d62950f29d7d7ed68cc924bb02d",
+      "route_id": "OC207:OC-KKT",
+      "step_id": "OC207:OC-KKT:sufficiency",
+      "step_text_hash": "dfdb1dd7b379a2acfccd8d4e1f6976407f17f061e84e7b689fc75e44a1196969",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:77df0e56-be6e-5cf5-ac6a-bbcce28f6ded",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ≥0 使 L 关于 x 凸；一阶驻点判据给 x* 全局极小化 L。原始可行与互补松弛使 L(x*,λ,ν)=f₀(x*)=g(λ,ν)，故弱对偶夹住两最优值。"
+    },
+    {
+      "relation_id": "mg:716ab3c5-6f3b-5867-8167-a9f05a9a9638",
+      "source_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0",
+      "target_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "strict_eligible": true,
+      "target_statement_hash": "03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "source_version_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0@bc2118a43d616dd9cedc904aa176b9f18a86e7cb472f482798264a2ff8df898b",
+      "route_id": "OC207:OC-KKT",
+      "step_id": "OC207:OC-KKT:sufficiency",
+      "step_text_hash": "dfdb1dd7b379a2acfccd8d4e1f6976407f17f061e84e7b689fc75e44a1196969",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:716ab3c5-6f3b-5867-8167-a9f05a9a9638",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ≥0 使 L 关于 x 凸；一阶驻点判据给 x* 全局极小化 L。原始可行与互补松弛使 L(x*,λ,ν)=f₀(x*)=g(λ,ν)，故弱对偶夹住两最优值。"
+    },
+    {
+      "relation_id": "mg:a449a81d-4de4-5d15-9496-2477b29e3a34",
+      "source_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4",
+      "target_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "strict_eligible": true,
+      "target_statement_hash": "03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "source_version_id": "mg:0cde2089-ac2d-5219-abb1-bfb11df834d4@96dbea9a0004e006d27d56492fcdbd1993fec5fb7f6f53738af3c404404a99ec",
+      "route_id": "OC207:OC-KKT",
+      "step_id": "OC207:OC-KKT:sufficiency",
+      "step_text_hash": "dfdb1dd7b379a2acfccd8d4e1f6976407f17f061e84e7b689fc75e44a1196969",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:a449a81d-4de4-5d15-9496-2477b29e3a34",
+      "verification_level": "written_use_checked",
+      "actual_use": "λ≥0 使 L 关于 x 凸；一阶驻点判据给 x* 全局极小化 L。原始可行与互补松弛使 L(x*,λ,ν)=f₀(x*)=g(λ,ν)，故弱对偶夹住两最优值。"
+    },
+    {
+      "relation_id": "mg:92183fa5-f1fb-5900-b371-cb1a7efd56db",
+      "source_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27",
+      "target_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "strict_eligible": true,
+      "target_statement_hash": "03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "source_version_id": "mg:b43f3694-d6e3-5899-bdf8-fb27f6b61f27@7b3885a26eee2fad285b52899eff4dcf56bb23262a89823a1a17765e4fe42e96",
+      "route_id": "OC207:OC-KKT",
+      "step_id": "OC207:OC-KKT:necessity",
+      "step_text_hash": "ed84c878315ee6be83780948b432aed61f1e2eef6d0e8979d523bbfdec3fcfcf",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:dual"
+      ],
+      "review_id": "OC207:mg:92183fa5-f1fb-5900-b371-cb1a7efd56db",
+      "verification_level": "written_use_checked",
+      "actual_use": "原最优点使 p* 有限。Slater 给取得 g=p* 的乘子，对任一原最优点有 p*=g≤L(x*)≤f₀(x*)=p*。因此 L 在 x* 取到极小且可微，梯度零。乘子项各非正且和为零，故每项为零。"
+    },
+    {
+      "relation_id": "mg:0b8eae70-0b11-5eb5-b4c8-8f33e7201b60",
+      "source_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0",
+      "target_id": "mg:6e0c599c-b8ad-57e4-8b3a-35f44c95e6b6",
+      "strict_eligible": true,
+      "target_statement_hash": "4cb992de6304e932e2535ff68f5e9de33d8ba0e6b8c2a933b316abd7bf924947",
+      "source_version_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0@bc2118a43d616dd9cedc904aa176b9f18a86e7cb472f482798264a2ff8df898b",
+      "route_id": "OC207:OC-KKT-LIMITS",
+      "step_id": "OC207:OC-KKT-LIMITS:no-slater",
+      "step_text_hash": "92398baad4a473456a6a7f2310ede0e9a15c7e332a778e9eadf55a226ce3b209",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:mitdual"
+      ],
+      "review_id": "OC207:mg:0b8eae70-0b11-5eb5-b4c8-8f33e7201b60",
+      "verification_level": "written_use_checked",
+      "actual_use": "可行集为 {0}，无严格可行点。约束梯度在 0 为零。λ>0 时对 x+λx² 配方得所列 g；λ=0 时 g=−∞。故 d*=0=p*，任何有限 λ 都取不到 0。"
+    },
+    {
+      "relation_id": "mg:e494133c-44d7-59d3-9817-0d647548127d",
+      "source_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "target_id": "mg:6e0c599c-b8ad-57e4-8b3a-35f44c95e6b6",
+      "strict_eligible": true,
+      "target_statement_hash": "4cb992de6304e932e2535ff68f5e9de33d8ba0e6b8c2a933b316abd7bf924947",
+      "source_version_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03@03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "route_id": "OC207:OC-KKT-LIMITS",
+      "step_id": "OC207:OC-KKT-LIMITS:no-slater",
+      "step_text_hash": "92398baad4a473456a6a7f2310ede0e9a15c7e332a778e9eadf55a226ce3b209",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:mitdual"
+      ],
+      "review_id": "OC207:mg:e494133c-44d7-59d3-9817-0d647548127d",
+      "verification_level": "written_use_checked",
+      "actual_use": "可行集为 {0}，无严格可行点。约束梯度在 0 为零。λ>0 时对 x+λx² 配方得所列 g；λ=0 时 g=−∞。故 d*=0=p*，任何有限 λ 都取不到 0。"
+    },
+    {
+      "relation_id": "mg:74ae9452-f616-50d3-971f-5e28fae967f6",
+      "source_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64",
+      "target_id": "mg:c7e7cbfd-ef67-51d4-b881-e1c0f40ce41c",
+      "strict_eligible": true,
+      "target_statement_hash": "c3baf859194ac7299d340b42ceb9691f92cf2aac5d928d2f3c1533d718d0cc92",
+      "source_version_id": "mg:4137f150-7483-5e95-b12d-7ad0e7da2a64@9f5bf136e3c2a37fa206ee47245e0254ca35a863c67ed1ff988ae0f62216d1c9",
+      "route_id": "OC207:OC-CONE",
+      "step_id": "OC207:OC-CONE:alternative",
+      "step_text_hash": "9bb401be67123f4dae712634bf32fa8afeafc8a750270e13210b0d146025df7b",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:farkas"
+      ],
+      "review_id": "OC207:mg:74ae9452-f616-50d3-971f-5e28fae967f6",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 q 在锥外，取投影 p，令 h=p−q。投影判据给 hᵀ(c−p)≥0。取 c=0 与 c=2p 得 hᵀp=0，故 hᵀC≥0 且 hᵀq=−‖q−p‖²<0。若 q=Bz，两不等式互斥。"
+    },
+    {
+      "relation_id": "mg:8bc025f3-8867-516a-aa00-80b46f617543",
+      "source_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0",
+      "target_id": "mg:ff503573-25f6-5901-bf49-d1782960649c",
+      "strict_eligible": true,
+      "target_statement_hash": "94bd249d331dde1093efdfabac91fa55c8b9d992c6004bf9e1162d0568ef7298",
+      "source_version_id": "mg:702cf9af-8258-5d32-a6a9-0c4adfd248a0@bc2118a43d616dd9cedc904aa176b9f18a86e7cb472f482798264a2ff8df898b",
+      "route_id": "OC207:OC-LP-PAIR",
+      "step_id": "OC207:OC-LP-PAIR:dual",
+      "step_text_hash": "537e0fa7c0f01aa0dda78a6a8d245b3e6e42668f3aa39a3598afcb68661e6c47",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:lp"
+      ],
+      "review_id": "OC207:mg:8bc025f3-8867-516a-aa00-80b46f617543",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 Ax=b 的乘子写成 yᵀ(b−Ax)，在 x≥0 上取下确界。如果某个 c−Aᵀy 分量负，则沿该坐标趋 −∞；否则 x=0 取下确界 bᵀy。"
+    },
+    {
+      "relation_id": "mg:0fce22f3-4c10-5960-a9c0-443a443751a7",
+      "source_id": "mg:c7e7cbfd-ef67-51d4-b881-e1c0f40ce41c",
+      "target_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4",
+      "strict_eligible": true,
+      "target_statement_hash": "ca06616ef61acfafa140ca2062c519ccd8282428c1579c4378d2d48064cb4cbb",
+      "source_version_id": "mg:c7e7cbfd-ef67-51d4-b881-e1c0f40ce41c@c3baf859194ac7299d340b42ceb9691f92cf2aac5d928d2f3c1533d718d0cc92",
+      "route_id": "OC207:OC-LP-STRONG",
+      "step_id": "OC207:OC-LP-STRONG:primal",
+      "step_text_hash": "80feea95d2534361bc39eb0c649e8f20441526fb48b3559df756169810c3ad9e",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:lp"
+      ],
+      "review_id": "OC207:mg:0fce22f3-4c10-5960-a9c0-443a443751a7",
+      "verification_level": "written_use_checked",
+      "actual_use": "锥由列 (A_j,c_j) 与 (0,1) 生成，是 {(Ax,cᵀx+s):x≥0,s≥0}。原可行近优序列将 (b,p) 放入闭锥。见证 (x,s) 使 cᵀx+s=p，而 cᵀx≥p，故 s=0、原值取到。"
+    },
+    {
+      "relation_id": "mg:84815fef-ea1e-5d39-9ba1-19cd59ff7211",
+      "source_id": "mg:ff503573-25f6-5901-bf49-d1782960649c",
+      "target_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4",
+      "strict_eligible": true,
+      "target_statement_hash": "ca06616ef61acfafa140ca2062c519ccd8282428c1579c4378d2d48064cb4cbb",
+      "source_version_id": "mg:ff503573-25f6-5901-bf49-d1782960649c@94bd249d331dde1093efdfabac91fa55c8b9d992c6004bf9e1162d0568ef7298",
+      "route_id": "OC207:OC-LP-STRONG",
+      "step_id": "OC207:OC-LP-STRONG:dual",
+      "step_text_hash": "a9d0966d7270e95e3414132ef11849f2df2fd45a4ae235ec89c94da94277ddbb",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:lp"
+      ],
+      "review_id": "OC207:mg:84815fef-ea1e-5d39-9ba1-19cd59ff7211",
+      "verification_level": "written_use_checked",
+      "actual_use": "要求 Aᵀy≤c 且 −bᵀy≤−p。写 y=y⁺−y⁻ 并加非负松弛化为非负未知数的等式系统。若无解，Farkas 证书 (z,t) 由松弛列给 z≥0、t≥0，由 y 的正负列给 Az=tb，且 cᵀz−pt<0。t>0 时 z/t 原可行而值低于 p；t=0 时 Az=0、cᵀz<0，把 z 加到任一原可行点形成降到 −∞ 的射线，均矛盾。故对偶可行 y 存在且 bᵀy≥p。弱对偶给等号。"
+    },
+    {
+      "relation_id": "mg:e770134d-3f2d-56b7-8390-f3d89be546de",
+      "source_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "strict_eligible": true,
+      "target_statement_hash": "3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "source_version_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358@842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "route_id": "OC207:OC-QUADRATIC",
+      "step_id": "OC207:OC-QUADRATIC:unconstrained",
+      "step_text_hash": "2a0e50f57c5097dad0bfe7173abe1532357398c73ddec988515087609d2e8d18",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:e770134d-3f2d-56b7-8390-f3d89be546de",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开二次式得梯度与 Hessian。谱分解给 im Q=(ker Q)⊥。若 b 在核上有非零分量，沿有正 bᵀd 的核向量射线使值趋 −∞；否则取 Qx*=b，差值为 (x−x*)ᵀQ(x−x*)/2，等号恰当差向量在核。"
+    },
+    {
+      "relation_id": "mg:a5c6d900-3b35-52c2-b8ea-7c3e157ae4ea",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "strict_eligible": true,
+      "target_statement_hash": "3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "OC207:OC-QUADRATIC",
+      "step_id": "OC207:OC-QUADRATIC:unconstrained",
+      "step_text_hash": "2a0e50f57c5097dad0bfe7173abe1532357398c73ddec988515087609d2e8d18",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:a5c6d900-3b35-52c2-b8ea-7c3e157ae4ea",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开二次式得梯度与 Hessian。谱分解给 im Q=(ker Q)⊥。若 b 在核上有非零分量，沿有正 bᵀd 的核向量射线使值趋 −∞；否则取 Qx*=b，差值为 (x−x*)ᵀQ(x−x*)/2，等号恰当差向量在核。"
+    },
+    {
+      "relation_id": "mg:b462f1a2-4ba9-5c9e-bdc9-05a0dec582d0",
+      "source_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9",
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "strict_eligible": true,
+      "target_statement_hash": "3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "source_version_id": "mg:cf5fd915-c8ac-514a-a4d2-0a6302867dd9@bcecb0f1104f2225af943b1eb7fa6b793e871ae7972eba4c37d619cbf881b9ce",
+      "route_id": "OC207:OC-QUADRATIC",
+      "step_id": "OC207:OC-QUADRATIC:positive",
+      "step_text_hash": "77576ff8f90ef3349facaf54dc5f1bfe1c1569e6b0ea0d4207d6c01ca5d47887",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:b462f1a2-4ba9-5c9e-bdc9-05a0dec582d0",
+      "verification_level": "written_use_checked",
+      "actual_use": "正定时 q(x)≥λ_min‖x‖²/2−‖b‖‖x‖，趋无穷。故任一非空闭约束集可用紧的非空次水平集求最小；凸约束集与严格凸性给唯一。无约束 SPD 的能量恒等式已在 NI-ENERGY 给出。"
+    },
+    {
+      "relation_id": "mg:5c487d9d-dc2e-5859-b6a4-474b921bb1dc",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "strict_eligible": true,
+      "target_statement_hash": "3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "OC207:OC-QUADRATIC",
+      "step_id": "OC207:OC-QUADRATIC:positive",
+      "step_text_hash": "77576ff8f90ef3349facaf54dc5f1bfe1c1569e6b0ea0d4207d6c01ca5d47887",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:5c487d9d-dc2e-5859-b6a4-474b921bb1dc",
+      "verification_level": "written_use_checked",
+      "actual_use": "正定时 q(x)≥λ_min‖x‖²/2−‖b‖‖x‖，趋无穷。故任一非空闭约束集可用紧的非空次水平集求最小；凸约束集与严格凸性给唯一。无约束 SPD 的能量恒等式已在 NI-ENERGY 给出。"
+    },
+    {
+      "relation_id": "mg:95e1ed71-1607-5377-9bfc-fd2e8320a376",
+      "source_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "target_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "strict_eligible": true,
+      "target_statement_hash": "3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "source_version_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5@a781ca2dc6326a45d44681f07ca25637ee2d4d62950f29d7d7ed68cc924bb02d",
+      "route_id": "OC207:OC-QUADRATIC",
+      "step_id": "OC207:OC-QUADRATIC:positive",
+      "step_text_hash": "77576ff8f90ef3349facaf54dc5f1bfe1c1569e6b0ea0d4207d6c01ca5d47887",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:95e1ed71-1607-5377-9bfc-fd2e8320a376",
+      "verification_level": "written_use_checked",
+      "actual_use": "正定时 q(x)≥λ_min‖x‖²/2−‖b‖‖x‖，趋无穷。故任一非空闭约束集可用紧的非空次水平集求最小；凸约束集与严格凸性给唯一。无约束 SPD 的能量恒等式已在 NI-ENERGY 给出。"
+    },
+    {
+      "relation_id": "mg:0243b9f3-18d0-58ab-8ea6-3d23a891a7cf",
+      "source_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "target_id": "mg:de69a598-7db5-5559-9d63-39077ae7c85c",
+      "strict_eligible": true,
+      "target_statement_hash": "690b64facc527e11daa45e8237acdfcb1756fd7d99bb54ea2213cf8ce915509b",
+      "source_version_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6@3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "route_id": "OC207:OC-EQ-QP",
+      "step_id": "OC207:OC-EQ-QP:reduce",
+      "step_text_hash": "fcc4ad68645afc28c3c8d6450773aa661760f154c16b80d610ad8a7fb636de72",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:0243b9f3-18d0-58ab-8ea6-3d23a891a7cf",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 x=x₀+Zz，约化 Hessian 为 ZᵀQZ⪰0，线性项为 −Zᵀ(b−Qx₀)。用无约束半正定二次目标判别；若 ker A=0 则可行集为单点。"
+    },
+    {
+      "relation_id": "mg:d465151d-89ee-5f36-a043-9aab4bacc913",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:de69a598-7db5-5559-9d63-39077ae7c85c",
+      "strict_eligible": true,
+      "target_statement_hash": "690b64facc527e11daa45e8237acdfcb1756fd7d99bb54ea2213cf8ce915509b",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "OC207:OC-EQ-QP",
+      "step_id": "OC207:OC-EQ-QP:invertibility",
+      "step_text_hash": "494f687c39189a85b879280369e4f2ba3f867405be122638399f3db7f365642e",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:d465151d-89ee-5f36-a043-9aab4bacc913",
+      "verification_level": "written_use_checked",
+      "actual_use": "对块矩阵齐次核中的 (x,ν)，Ax=0 且 Qx=−Aᵀν，所以 xᵀQx=0。由 Q 半正定的谱展开得 Qx=0。若两个给定条件成立，则 x=0、ν=0。反向若 A 不满行秩，可取非零 ν∈ker Aᵀ；若两核交有非零 x，可取 ν=0，均给非平凡齐次核。"
+    },
+    {
+      "relation_id": "mg:883c5be9-5a22-5243-b3db-687a21077605",
+      "source_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6",
+      "target_id": "mg:94e0b053-3f4a-50f6-8971-c451c562aebb",
+      "strict_eligible": true,
+      "target_statement_hash": "6a9369a955ee08f4142482cab20979a5ac329c98d1a5945a0ed9a977c7f74f04",
+      "source_version_id": "mg:2064ccce-a11a-5d49-8076-467fab9993c6@3310bb369565810fe5d47c5c60ed9bbce332b30ae049e2c3b345b6b7832f68b8",
+      "route_id": "OC207:OC-INEQ-QP",
+      "step_id": "OC207:OC-INEQ-QP:attainment",
+      "step_text_hash": "4dc7f1de0c1bdae562445e8404c0c1d834047a3ccec0ba47a5d7d8ade8107bf3",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:883c5be9-5a22-5243-b3db-687a21077605",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 aff P 的维数归纳（维数零显然）。若近优序列有有界子列，则取极限。否则取 x_j/‖x_j‖→d、‖d‖=1；约束给 Ad=0、Gd≤0，且 d 属于 aff P 的方向空间。将近优值除以 ‖x_j‖² 得 dᵀQd=0，故 Qd=0；用二次项非负并除以 ‖x_j‖ 得 bᵀd≥0。对任意可行点，沿 +d 永远可行且目标变化 −t bᵀd，有限下界给 bᵀd≤0。故沿 d 平移保持目标。"
+    },
+    {
+      "relation_id": "mg:ed9acf8a-cb60-5766-a753-1757f22029ef",
+      "source_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4",
+      "target_id": "mg:94e0b053-3f4a-50f6-8971-c451c562aebb",
+      "strict_eligible": true,
+      "target_statement_hash": "6a9369a955ee08f4142482cab20979a5ac329c98d1a5945a0ed9a977c7f74f04",
+      "source_version_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4@ca06616ef61acfafa140ca2062c519ccd8282428c1579c4378d2d48064cb4cbb",
+      "route_id": "OC207:OC-INEQ-QP",
+      "step_id": "OC207:OC-INEQ-QP:multipliers",
+      "step_text_hash": "24d3fc577219048829ae15691f758cbcd3c7ee52ad18e22a49a4725b40348a7c",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:ed9acf8a-cb60-5766-a753-1757f22029ef",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定最优 x*，沿任一可行弦的右导非负，故 x* 也最小化线性目标 (Qx*−b)ᵀx。将自由 x 拆正负部、引入非负松弛，应用 LP 强对偶；两组等式乘子写作 −ν 与 −λ；对偶的两组 x 列给 g+Aᵀν+Gᵀλ=0，松弛列给 −λ≤0，互补松弛给 λᵢ(Gx*−h)ᵢ=0。反向由凸 KKT 充分性。"
+    },
+    {
+      "relation_id": "mg:189b55f2-4512-595b-9043-b78b744e9f88",
+      "source_id": "mg:ff503573-25f6-5901-bf49-d1782960649c",
+      "target_id": "mg:94e0b053-3f4a-50f6-8971-c451c562aebb",
+      "strict_eligible": true,
+      "target_statement_hash": "6a9369a955ee08f4142482cab20979a5ac329c98d1a5945a0ed9a977c7f74f04",
+      "source_version_id": "mg:ff503573-25f6-5901-bf49-d1782960649c@94bd249d331dde1093efdfabac91fa55c8b9d992c6004bf9e1162d0568ef7298",
+      "route_id": "OC207:OC-INEQ-QP",
+      "step_id": "OC207:OC-INEQ-QP:multipliers",
+      "step_text_hash": "24d3fc577219048829ae15691f758cbcd3c7ee52ad18e22a49a4725b40348a7c",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:189b55f2-4512-595b-9043-b78b744e9f88",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定最优 x*，沿任一可行弦的右导非负，故 x* 也最小化线性目标 (Qx*−b)ᵀx。将自由 x 拆正负部、引入非负松弛，应用 LP 强对偶；两组等式乘子写作 −ν 与 −λ；对偶的两组 x 列给 g+Aᵀν+Gᵀλ=0，松弛列给 −λ≤0，互补松弛给 λᵢ(Gx*−h)ᵢ=0。反向由凸 KKT 充分性。"
+    },
+    {
+      "relation_id": "mg:f0826a29-d544-58a2-bbf5-363adc29e843",
+      "source_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03",
+      "target_id": "mg:94e0b053-3f4a-50f6-8971-c451c562aebb",
+      "strict_eligible": true,
+      "target_statement_hash": "6a9369a955ee08f4142482cab20979a5ac329c98d1a5945a0ed9a977c7f74f04",
+      "source_version_id": "mg:1bad7c20-add3-5865-8e12-ab5bcfb6bc03@03adbeb91b000f2a642d42e516ffbbfa263576da9656ee73e8971b21c2ad356d",
+      "route_id": "OC207:OC-INEQ-QP",
+      "step_id": "OC207:OC-INEQ-QP:multipliers",
+      "step_text_hash": "24d3fc577219048829ae15691f758cbcd3c7ee52ad18e22a49a4725b40348a7c",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:qp"
+      ],
+      "review_id": "OC207:mg:f0826a29-d544-58a2-bbf5-363adc29e843",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定最优 x*，沿任一可行弦的右导非负，故 x* 也最小化线性目标 (Qx*−b)ᵀx。将自由 x 拆正负部、引入非负松弛，应用 LP 强对偶；两组等式乘子写作 −ν 与 −λ；对偶的两组 x 列给 g+Aᵀν+Gᵀλ=0，松弛列给 −λ≤0，互补松弛给 λᵢ(Gx*−h)ᵢ=0。反向由凸 KKT 充分性。"
+    },
+    {
+      "relation_id": "mg:6aadc5e5-c015-5ccf-b3d6-600b39f838ce",
+      "source_id": "mg:e2db84dd-2eb5-5338-aa6d-bf440fa4d509",
+      "target_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5",
+      "strict_eligible": true,
+      "target_statement_hash": "1c9aa23cd8f762102ffc5c081962341110f253ad20a94b91340908774f6dbb09",
+      "source_version_id": "mg:e2db84dd-2eb5-5338-aa6d-bf440fa4d509@dac3ce0cf6f59f5efc0baa3e433be815558a9f9b18e75d288f3b641b785586c2",
+      "route_id": "OC207:OC-FLOW-LP",
+      "step_id": "OC207:OC-FLOW-LP:model",
+      "step_text_hash": "096ceff690328f3058e8c0cd6ec67fed8a68685afb7062f95d986c3f9e569653",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:flow"
+      ],
+      "review_id": "OC207:mg:6aadc5e5-c015-5ccf-b3d6-600b39f838ce",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用容量网络的合法流定义。关联矩阵每列为 e_u−e_v，故中间坐标为守恒，源坐标为净流值，所有坐标和为零给汇坐标 −F；自环列为零。每条平行或反向原弧都有独立坐标。"
+    },
+    {
+      "relation_id": "mg:2788a02d-7c57-58cd-91fe-952469b71568",
+      "source_id": "mg:ff503573-25f6-5901-bf49-d1782960649c",
+      "target_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5",
+      "strict_eligible": true,
+      "target_statement_hash": "1c9aa23cd8f762102ffc5c081962341110f253ad20a94b91340908774f6dbb09",
+      "source_version_id": "mg:ff503573-25f6-5901-bf49-d1782960649c@94bd249d331dde1093efdfabac91fa55c8b9d992c6004bf9e1162d0568ef7298",
+      "route_id": "OC207:OC-FLOW-LP",
+      "step_id": "OC207:OC-FLOW-LP:dual",
+      "step_text_hash": "1dd8e11f885b83afc46893e8c941f47cc79ab8b98dc192f210f5989b1e8195ed",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:flow"
+      ],
+      "review_id": "OC207:mg:2788a02d-7c57-58cd-91fe-952469b71568",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 pᵀ(Bx−Fd)+zᵀ(c−x) 加到 F 给可行点的上界。在 F 自由、x≥0 上取上确界：F 系数 1−pᵀd 必须为零，每条 x_e 系数 p_u−p_v−z_e 必须非正，所得值为 cᵀz。标准化为 min −F，写 Bx−Fd=0、x+s=c、F=F⁺−F⁻。对偶两组等式乘子分别取 p 与 −z；x 列给 Bᵀp−z≤0，松弛列给 −z≤0，F⁺、F⁻ 列合给 pᵀd=1。标准对偶目标为 −cᵀz。零流可行，F 被源点出弧总容量上界，故两侧取到且等值。"
+    },
+    {
+      "relation_id": "mg:d89fd22e-1bde-5117-aef1-345a61691dcd",
+      "source_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4",
+      "target_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5",
+      "strict_eligible": true,
+      "target_statement_hash": "1c9aa23cd8f762102ffc5c081962341110f253ad20a94b91340908774f6dbb09",
+      "source_version_id": "mg:2289d8ef-98c0-5101-baa4-934bb4bbf9a4@ca06616ef61acfafa140ca2062c519ccd8282428c1579c4378d2d48064cb4cbb",
+      "route_id": "OC207:OC-FLOW-LP",
+      "step_id": "OC207:OC-FLOW-LP:dual",
+      "step_text_hash": "1dd8e11f885b83afc46893e8c941f47cc79ab8b98dc192f210f5989b1e8195ed",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:flow"
+      ],
+      "review_id": "OC207:mg:d89fd22e-1bde-5117-aef1-345a61691dcd",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 pᵀ(Bx−Fd)+zᵀ(c−x) 加到 F 给可行点的上界。在 F 自由、x≥0 上取上确界：F 系数 1−pᵀd 必须为零，每条 x_e 系数 p_u−p_v−z_e 必须非正，所得值为 cᵀz。标准化为 min −F，写 Bx−Fd=0、x+s=c、F=F⁺−F⁻。对偶两组等式乘子分别取 p 与 −z；x 列给 Bᵀp−z≤0，松弛列给 −z≤0，F⁺、F⁻ 列合给 pᵀd=1。标准对偶目标为 −cᵀz。零流可行，F 被源点出弧总容量上界，故两侧取到且等值。"
+    },
+    {
+      "relation_id": "mg:6b3abec5-345f-588c-a74a-40f72064ffe1",
+      "source_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5",
+      "target_id": "mg:481adb97-222c-5647-aea5-19a572a6fb72",
+      "strict_eligible": true,
+      "target_statement_hash": "ad3a2a35a1c9c799ec1ea3b9e1203a77112368652d61728397b98c1661457e3c",
+      "source_version_id": "mg:6e13c11a-3edf-53a3-a9f7-ab4815136fa5@1c9aa23cd8f762102ffc5c081962341110f253ad20a94b91340908774f6dbb09",
+      "route_id": "OC207:OC-FLOW-CUT",
+      "step_id": "OC207:OC-FLOW-CUT:indicator",
+      "step_text_hash": "1e7ed6ef9a718c2280afd7067dc8d483b72e559dc04920078e4fd88d584c6573",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:flow"
+      ],
+      "review_id": "OC207:mg:6b3abec5-345f-588c-a74a-40f72064ffe1",
+      "verification_level": "written_use_checked",
+      "actual_use": "对割 S 取 p=1_S，z_{uv}=1 当且仅当 u∈S、v∉S。入割弧的势差为 −1，因而 z=0 合法；成本恰为出割容量。"
+    },
+    {
+      "relation_id": "mg:a3cf89b3-54e7-5d7c-b3cb-32cfc6e88d68",
+      "source_id": "mg:4b30eaf6-f426-5e5b-882a-2bce0c45fe45",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:4b30eaf6-f426-5e5b-882a-2bce0c45fe45@f7016e7826bd828d116aec2397a56729537d62c95612e1121b388be1aac2a416",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:differentials",
+      "step_text_hash": "9c58dd1b35ead6e45951a83475fd863b6773b570d8b7d04347602b257f36db17",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:a3cf89b3-54e7-5d7c-b3cb-32cfc6e88d68",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开增量得梯度 Aᵀ(Ax−b)+λx、Hessian AᵀA+λI。λ=0 的存在性来自对闭子空间 im A 的最小二乘投影，参数集相差 ker A。λ>0 有 xᵀHx=‖Ax‖²+λ‖x‖²≥λ‖x‖²，故 H 可逆且目标 λ-强凸。驻点给唯一解。"
+    },
+    {
+      "relation_id": "mg:0d73d6b5-2857-5972-b18d-85780f79fea0",
+      "source_id": "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5@8c08671cb94a08fc84101c220646d9ceb681fe6c2e186b37452bafea9b2e5c8f",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:differentials",
+      "step_text_hash": "9c58dd1b35ead6e45951a83475fd863b6773b570d8b7d04347602b257f36db17",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:0d73d6b5-2857-5972-b18d-85780f79fea0",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开增量得梯度 Aᵀ(Ax−b)+λx、Hessian AᵀA+λI。λ=0 的存在性来自对闭子空间 im A 的最小二乘投影，参数集相差 ker A。λ>0 有 xᵀHx=‖Ax‖²+λ‖x‖²≥λ‖x‖²，故 H 可逆且目标 λ-强凸。驻点给唯一解。"
+    },
+    {
+      "relation_id": "mg:cb19c5ea-6012-57d6-909e-df65cd5aa0fd",
+      "source_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358@842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:differentials",
+      "step_text_hash": "9c58dd1b35ead6e45951a83475fd863b6773b570d8b7d04347602b257f36db17",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:cb19c5ea-6012-57d6-909e-df65cd5aa0fd",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开增量得梯度 Aᵀ(Ax−b)+λx、Hessian AᵀA+λI。λ=0 的存在性来自对闭子空间 im A 的最小二乘投影，参数集相差 ker A。λ>0 有 xᵀHx=‖Ax‖²+λ‖x‖²≥λ‖x‖²，故 H 可逆且目标 λ-强凸。驻点给唯一解。"
+    },
+    {
+      "relation_id": "mg:cec133f4-780a-5ba5-b77e-a5f6ddf20512",
+      "source_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:1ade49fe-54ed-5928-920b-5ba72ef52fc5@a781ca2dc6326a45d44681f07ca25637ee2d4d62950f29d7d7ed68cc924bb02d",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:differentials",
+      "step_text_hash": "9c58dd1b35ead6e45951a83475fd863b6773b570d8b7d04347602b257f36db17",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:cec133f4-780a-5ba5-b77e-a5f6ddf20512",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开增量得梯度 Aᵀ(Ax−b)+λx、Hessian AᵀA+λI。λ=0 的存在性来自对闭子空间 im A 的最小二乘投影，参数集相差 ker A。λ>0 有 xᵀHx=‖Ax‖²+λ‖x‖²≥λ‖x‖²，故 H 可逆且目标 λ-强凸。驻点给唯一解。"
+    },
+    {
+      "relation_id": "mg:f1d10497-3cb1-52a3-b8d9-57f16b0fee69",
+      "source_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d@fc43a7ffdf8656f9ff541ed9777bfe723188e4ae8fd14792ef0c7ef028637fc1",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:spectrum",
+      "step_text_hash": "018ad43f01b74b838e2c1888dae3eec0ce4087c60be6b7ec5f21d150e5eda1de",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:f1d10497-3cb1-52a3-b8d9-57f16b0fee69",
+      "verification_level": "written_use_checked",
+      "actual_use": "谱分解或 SVD 给 AᵀA 的 n 个特征值 σ_i²（宽矩阵或缺秩时补零），加 λI 全部平移。用 SPD 谱条件数公式。若 λ>0 且谱端点不等，比值随 λ 严格下降；缺秩时原正规矩阵奇异，正则化后有限；若所有特征值相同则比值为 1。"
+    },
+    {
+      "relation_id": "mg:a1441545-735a-5f6f-b24b-fa12a733e5b6",
+      "source_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9",
+      "target_id": "mg:e33476e5-53e1-51ac-829d-ec4662257c40",
+      "strict_eligible": true,
+      "target_statement_hash": "2c6c7d62ab9560d9b1fef9819e24aad0f961957f70ad8ec28e3b9f482ba3975d",
+      "source_version_id": "mg:2adc7c1c-d2a3-5e5e-a9a4-6263348dfae9@e66e73cffe1413e2e7a3f730b4a45bbd83fb61dcb927009521d82b4f5520573a",
+      "route_id": "OC207:OC-RIDGE",
+      "step_id": "OC207:OC-RIDGE:spectrum",
+      "step_text_hash": "018ad43f01b74b838e2c1888dae3eec0ce4087c60be6b7ec5f21d150e5eda1de",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:ridge"
+      ],
+      "review_id": "OC207:mg:a1441545-735a-5f6f-b24b-fa12a733e5b6",
+      "verification_level": "written_use_checked",
+      "actual_use": "谱分解或 SVD 给 AᵀA 的 n 个特征值 σ_i²（宽矩阵或缺秩时补零），加 λI 全部平移。用 SPD 谱条件数公式。若 λ>0 且谱端点不等，比值随 λ 严格下降；缺秩时原正规矩阵奇异，正则化后有限；若所有特征值相同则比值为 1。"
+    },
+    {
+      "relation_id": "mg:453591da-337d-5cd1-b83d-b40c00bc6f8b",
+      "source_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763",
+      "target_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "strict_eligible": true,
+      "target_statement_hash": "904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "source_version_id": "mg:f8ec1f45-7efd-50ce-ba2a-088a87ba5763@df400ebbf2c3a9592d06fb6e3da66bbcb0376542794d56c34ce8d72380500521",
+      "route_id": "OC207:definition:OC-FUNCTION",
+      "step_id": "OC207:definition:OC-FUNCTION:OC-SETS",
+      "step_text_hash": "ff321d5fed346694bda1f80d43148aaeb792fe631a8df71cb0b811a513738418",
+      "conditions": [
+        "有效域必须是凸集；所有弦式只在两端有限时求值。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "oc:functions"
+      ],
+      "review_id": "OC207:mg:453591da-337d-5cd1-b83d-b40c00bc6f8b",
+      "verification_level": "definition_checked",
+      "actual_use": "有效域使用凸集，函数不等式沿凸组合定义。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

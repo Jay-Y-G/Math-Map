@@ -1,0 +1,1366 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "df813df7b23cdf3532c563a9a5f8cd5ac19cfe64e625052c418e279b304b9812",
+  "routes": {
+    "DR:dr-calculus": {
+      "target_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "content_hash": "59882f376631faf3256f131a14c4c1fb45ac4be97f15fdf28977e039d75dde75",
+      "steps": {
+        "DR:dr-calculus:coordinates": {
+          "text": "[coordinates] 将 α=Σa_I dx^I 按旧坐标定义微分。线性逐项成立；d² 的系数为 ∂j∂ia_I，成对对称而 dx^j∧dx^i 反对称，和为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-calculus:product": {
+          "text": "[product] 对 a_I b_J 的系数用乘积法则；把 db_J 越过 p 个 dx 因子产生 (−1)^p，得到 Leibniz。对光滑 F，F*(a_I dy^I)=(a_I∘F)dF^{i1}∧…；微分时 d(dF^i)=0，余项由链式法则正是 F*dα。这个等式特别适用于坐标过渡，故局部算子相容。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 86
+        }
+      }
+    },
+    "DR:dr-cohomology": {
+      "target_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "content_hash": "95981090c43fbedc665081c62321e8ffddb5c0d9f53c9522450d4e4c5b2c9d30",
+      "steps": {
+        "DR:dr-cohomology:quotient": {
+          "text": "[quotient] d 线性使核与像都是子空间，平方零使像在核中。按商空间的陪集加法及数乘定义运算，替换代表元只改变像中元素，所以运算良定义；陪集相等当且仅当差在像中。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-h0": {
+      "target_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "content_hash": "c95bc136e198f1c122e5a7dfaa2638e2b4a4b961c53f0c56c2a1f7df9d134d67",
+      "steps": {
+        "DR:dr-h0:constant": {
+          "text": "[constant] df=0 使每张坐标小球上各偏导零，沿线段用微积分基本定理知 f 局部常数。流形局部道路连通，连通分支是开且道路连通，沿有限坐标链得常数；反之逐分支常数在开分支上光滑且闭。B⁰=0，故结论。超过维数没有交替 k 张量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-homotopy": {
+      "target_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b",
+      "content_hash": "e879b540e5b61749f7ac465ad3c42da5cc5cafdb92396ff86c1bcb04705d0d69",
+      "steps": {
+        "DR:dr-homotopy:decompose": {
+          "text": "[decompose] 局部乘积坐标使形式唯一拆成含 dt 与不含 dt 两项；β 为 k−1 次。直接用 Leibniz 得 d(dt∧β+γ)=dt∧(∂tγ−d_Mβ)+d_Mγ。这个拆分由区间向量场的收缩定义，换 M 坐标时相容。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-poincare": {
+      "target_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f",
+      "content_hash": "68bfac54a316e810103db8454c6838df6e8d093242d2d00a2cec83f1ff93473a",
+      "steps": {
+        "DR:dr-poincare:radial": {
+          "text": "[radial] 取 F(t,x)=c+t(x−c)。其对 t 的导数 x−c，对切向量的导数 tv_i，故抽取 dt 的分量恰为所列 t^{k−1} 式。t=0 时原乘积映射及形式光滑，k≥1 没有负幂；每个 x 附近紧径向路径位于 U，紧性给参数及 x 的共同光滑邻域。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-functor": {
+      "target_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "content_hash": "07205626940e10857cba15489219eccb310a914a8e0822c038995dd9941ac3b4",
+      "steps": {
+        "DR:dr-functor:classes": {
+          "text": "[classes] d 与拉回交换使闭形式拉回仍闭，dη 拉回为 d(f*η)，故在商空间良定义；复合律来自微分的链式法则。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-functor:homotopy": {
+          "text": "[homotopy] 闭 α 的两端拉回之差为 dKα，故同类。若 f,g 的两个复合同伦于恒等，所诱导映射互为逆。本论证仅对光滑同伦，不调用奇异同调结论替代。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 64
+        }
+      }
+    },
+    "DR:dr-mv-complex": {
+      "target_id": "mg:75289932-ea42-5855-a769-7f99e6695ed9",
+      "content_hash": "bdeb092db868b417982769d1eb9ef7d95dc8093984f16b4f82941570dfb07902",
+      "steps": {
+        "DR:dr-mv-complex:glue": {
+          "text": "[glue] 限制零则局部系数全零，j 单射。q(a,b)=0 正好是交上相等，于是光滑系数按图胶合唯一全局形式。限制与 d 的坐标式交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-mv-complex:onto": {
+          "text": "[onto] 对 η∈Ω^k(W)，取 a=ρ_Vη 于 W 并在 U\\V 上延零，b=−ρ_Uη 于 W 并在 V\\U 延零。每个被跨越的覆盖边界附近，相应支撑条件使乘子局部恒零，故光滑。q(a,b)=(ρ_V+ρ_U)η=η。分片选择一般不与 d 交换，但 j,q 交换，所需是复形短正合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "DR:dr-mv": {
+      "target_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "content_hash": "8971c8f03967b11b43c86411032486719cc23005c50b76311b3d62fb08dcfce5",
+      "steps": {
+        "DR:dr-mv:well-defined": {
+          "text": "[well-defined] dc=0 因 j 单射且 jdc=0。换提升 (a,b) 加 jθ 时 c 加 dθ；若 η 换 η+dζ，提升 ζ 为 q(A,B)=ζ 并将提升改为 (a+dA,b+dB)，c 不变。因此 δ 对类良定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-mv:natural": {
+          "text": "[natural] 光滑 f:M′→M 保持标号开覆盖时，(f*a,f*b) 是 f*η 的提升，胶合的微分是 f*c，因此 f*δ=δf*。这也表明 δ 不依赖分片选择。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 413
+        }
+      }
+    },
+    "DR:dr-ring": {
+      "target_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "content_hash": "5a307a4e0e0a613f4d84acf5b0fdfb2d6edbfbe93c8cc393836333e50baee2ef",
+      "steps": {
+        "DR:dr-ring:boundaries": {
+          "text": "[boundaries] Leibniz 使闭外积闭。若 α′=α+dη、β′=β+dζ，差为 d(η∧β+(−1)^pα∧ζ+η∧dζ)，其中 α,β 闭。故类良定义；交换和结合律逐点由交替张量的置换符号得到，1 为单位。不比较奇异 cup product。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-euclid": {
+      "target_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5",
+      "content_hash": "d22d1a4e37de6076f2e24c5cb57d0f3a61057a9f0e80acee1904f16e3d36e750",
+      "steps": {
+        "DR:dr-euclid:compute": {
+          "text": "[compute] Rⁿ 对 0 星形，正次数用积分原函数。H⁰ 用连通性；一般光滑可缩空间用光滑同伦不变性和一点上仅有零次形式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "DR:dr-circle": {
+      "target_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "content_hash": "82e556852c2d647a8005a4498c488d4c7f9f2e08b207df97f4b21368d3687e22",
+      "steps": {
+        "DR:dr-circle:period": {
+          "text": "[period] 分母在 S¹ 不为零，故 α 光滑。拉回 t↦(cos t,sin t) 得 dt，所以积分 2π。二维去原点直接微分得 dα=0，限制圆周也因维数自动闭。若 α=df，则一周积分为 f(终点)−f(起点)=0，矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-circle:complete": {
+          "text": "[complete] 任意圆周一形式拉到 R 写成周期 2π 的 f(t)dt。令 c=(2π)^{-1}∫₀^{2π}f，F(t)=∫₀^t(f(s)−c)ds，则 F 周期且光滑，下降为圆周实函数，原形式减 cα=dF。故周期类映射既单射又满射。零次和高次由一般定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 120
+        }
+      }
+    },
+    "DR:dr-torus": {
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "content_hash": "678b1c959703d0580741d7a859ea4cf78fce1ab6eaf1eedecfd467d9d0d5b7fb",
+      "steps": {
+        "DR:dr-torus:one": {
+          "text": "[one] 写闭一形式 A(x,y)dx+B(x,y)dy，系数双周期且 A_y=B_x。横周期 ∫A dx 的 y 导数为 ∫B_x dx=0，纵周期同理。减去其周期均值 a dx+b dy 后两个周期为零；F(x,y)=∫₀^x A(s,0)ds+∫₀^y B(x,t)dt 满足 F_x=A、F_y=B。其两个平移差由相应零周期给零，所以 F 双周期并下降。dx,dy 的周期 (2π,0),(0,2π) 保证独立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-torus:two": {
+          "text": "[two] 任意二形式 f dx∧dy 自动闭。令 m 为双周期平均值、g=f−m、h(y)=(2π)^{-1}∫g(x,y)dx，h 的总积分零。取 Q(x,y)=∫₀^x(g(s,y)−h(y))ds、P(y)=−∫₀^y h(t)dt；二者光滑双周期，d(Pdx+Qdy)=g dx∧dy。恰当二形式在基本方形积分为零，因为边积分双周期成对抵消。故积分给 H²≅R，dx∧dy 积分非零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 213
+        },
+        "DR:dr-torus:ring": {
+          "text": "[ring] H⁰ 用连通性，超过二维为零。dx∧dx=dy∧dy=0，dy∧dx=−dx∧dy，以上完整群计算加外积非零给所述环结构；没有调用 Künneth。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 412
+        }
+      }
+    },
+    "DR:dr-sphere": {
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "content_hash": "c471ba1f496d8b5fa1e1573ac84c7169ba450594dabf0c00b5990b19cd16f53e",
+      "steps": {
+        "DR:dr-sphere:cover": {
+          "text": "[cover] U=S²\\{北极}、V=S²\\{南极} 由立体投影微分同胚 R²。W≅S¹×R，用经度与 log tan(θ/2) 坐标，将第二坐标线性缩至 0 是光滑收缩到赤道。故 U,V 正次数零，W 的 H⁰,H¹ 均 R。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-sphere:sequence": {
+          "text": "[sequence] MV 的 H⁰(U)⊕H⁰(V)→H⁰(W) 为 (a,b)↦a−b，满射。因此 H¹(S²) 注入零，故为零；随后 0→H¹(W)→H²(S²)→0 给 H²≅R。零次和更高次由一般结论。标准球面面积积分 4πa² 非零，若面积形式恰当，闭曲面 Stokes 将使积分为零，故其类为非零生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        }
+      }
+    },
+    "DR:dr-period": {
+      "target_id": "mg:86966763-c33f-5815-ba83-258f09463ddc",
+      "content_hash": "d1f727f16b730b79bfe6e8262d2c8e8170e93dd88feb9899213899ddce52c540",
+      "steps": {
+        "DR:dr-period:square": {
+          "text": "[square] 把闭 α 拉回端点固定的光滑同伦方形，dF*α=0。按基本定理逐变量积分，方形边界积分为零，两个端点边常值而为零，故两路径积分相等。有限分段光滑情况分割方形，内边抵消。df 的路径积分为端值差，故对类良定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-period:group": {
+          "text": "[group] 拼接积分相加，逆路径反号，常路径零。可用端部停顿的光滑重参数化拼接，积分不变；交换子积分因加法交换而零，所以经光滑闭路群的阿贝尔化。与 TOP-PI1 和 ATX-HUREWICZ-NAT 的一般连续版本之间尚需相对光滑近似及比较，作为接口保留。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 115
+        }
+      }
+    },
+    "DR:dr-curvature": {
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "content_hash": "6174fff511209b188deb0b6de1ae37a628057edcc1889c8f0316cd3c09c9ab32",
+      "steps": {
+        "DR:dr-curvature:local": {
+          "text": "[local] KdA 是全局二形式，二维没有三形式故闭。局部正交标架给 KdA=−dω；旋转时 ω 改变 dψ，局部原函数不能据此自动胶合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "DR:dr-curvature:global": {
+          "text": "[global] 闭曲面 GB-CLOSED 给积分 2πχ；球面的显式积分为 4π。若球面该形式为 dη 且 η 全局，二维闭曲面 Stokes 给积分零，矛盾。因此局部恰当与整体恰当有实质区别。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 73
+        }
+      }
+    },
+    "DR:definition:dr-cohomology": {
+      "target_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "content_hash": "6f2b8431c6794ae37febc0396a03aa6cda56f53a0b27c7d38d0938b7b6a59bd9",
+      "steps": {
+        "DR:definition:dr-cohomology:dg-forms": {
+          "text": "Z^k=ker d 为闭形式，B^k=dΩ^{k-1} 为恰当形式。d²=0 给 B^k⊂Z^k，故 H^k_dR=Z^k/B^k 是实向量空间；两闭形式同类恰当且仅当差为 dη。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2af67ccd-19cf-5328-b1c2-5f8f00d3d8a1",
+      "source_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3",
+      "target_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "strict_eligible": true,
+      "target_statement_hash": "2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "source_version_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3@319ebaa8c2b7fdf6c6de7961ec99d6ecbbb43a1aecc495628427d6edafa09632",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-calculus",
+      "step_id": "DR:dr-calculus:coordinates",
+      "step_text_hash": "f8c017205aae5b50c10b006adda6a0369cb0e29cf27a21ef055b47fddf5be8ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-FORMS→DR-CALCULUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 α=Σa_I dx^I 按旧坐标定义微分。线性逐项成立；d² 的系数为 ∂j∂ia_I，成对对称而 dx^j∧dx^i 反对称，和为零。"
+    },
+    {
+      "relation_id": "mg:3681e6a8-b8ca-5665-bf00-69491e60aba1",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "strict_eligible": true,
+      "target_statement_hash": "2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-calculus",
+      "step_id": "DR:dr-calculus:coordinates",
+      "step_text_hash": "f8c017205aae5b50c10b006adda6a0369cb0e29cf27a21ef055b47fddf5be8ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-D→DR-CALCULUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 α=Σa_I dx^I 按旧坐标定义微分。线性逐项成立；d² 的系数为 ∂j∂ia_I，成对对称而 dx^j∧dx^i 反对称，和为零。"
+    },
+    {
+      "relation_id": "mg:07bb43d6-0e61-5c1d-aef4-f4ba9718c956",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "strict_eligible": true,
+      "target_statement_hash": "2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-calculus",
+      "step_id": "DR:dr-calculus:product",
+      "step_text_hash": "601df005beacd741fd4e86aad416681f6227921e7cb9dd95397b352679edfa50",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-PULLBACK→DR-CALCULUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 a_I b_J 的系数用乘积法则；把 db_J 越过 p 个 dx 因子产生 (−1)^p，得到 Leibniz。对光滑 F，F*(a_I dy^I)=(a_I∘F)dF^{i1}∧…；微分时 d(dF^i)=0，余项由链式法则正是 F*dα。这个等式特别适用于坐标过渡，故局部算子相容。"
+    },
+    {
+      "relation_id": "mg:102ad775-a77b-561d-8b39-f3a6a49ba391",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "strict_eligible": true,
+      "target_statement_hash": "2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-calculus",
+      "step_id": "DR:dr-calculus:product",
+      "step_text_hash": "601df005beacd741fd4e86aad416681f6227921e7cb9dd95397b352679edfa50",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-CHAIN→DR-CALCULUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 a_I b_J 的系数用乘积法则；把 db_J 越过 p 个 dx 因子产生 (−1)^p，得到 Leibniz。对光滑 F，F*(a_I dy^I)=(a_I∘F)dF^{i1}∧…；微分时 d(dF^i)=0，余项由链式法则正是 F*dα。这个等式特别适用于坐标过渡，故局部算子相容。"
+    },
+    {
+      "relation_id": "mg:2abd81f9-b49c-5dc4-acd2-fb2ad51ebe66",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "strict_eligible": true,
+      "target_statement_hash": "081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-cohomology",
+      "step_id": "DR:dr-cohomology:quotient",
+      "step_text_hash": "95981090c43fbedc665081c62321e8ffddb5c0d9f53c9522450d4e4c5b2c9d30",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-COHOMOLOGY",
+      "verification_level": "written_use_checked",
+      "actual_use": "d 线性使核与像都是子空间，平方零使像在核中。按商空间的陪集加法及数乘定义运算，替换代表元只改变像中元素，所以运算良定义；陪集相等当且仅当差在像中。"
+    },
+    {
+      "relation_id": "mg:b0949233-e6b6-5a76-bbbe-e5510a8b35e6",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "strict_eligible": true,
+      "target_statement_hash": "919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-h0",
+      "step_id": "DR:dr-h0:constant",
+      "step_text_hash": "c95bc136e198f1c122e5a7dfaa2638e2b4a4b961c53f0c56c2a1f7df9d134d67",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-H0",
+      "verification_level": "written_use_checked",
+      "actual_use": "df=0 使每张坐标小球上各偏导零，沿线段用微积分基本定理知 f 局部常数。流形局部道路连通，连通分支是开且道路连通，沿有限坐标链得常数；反之逐分支常数在开分支上光滑且闭。B⁰=0，故结论。超过维数没有交替 k 张量。"
+    },
+    {
+      "relation_id": "mg:5855da13-0e12-5612-8498-4943753f100c",
+      "source_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3",
+      "target_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "strict_eligible": true,
+      "target_statement_hash": "919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "source_version_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3@319ebaa8c2b7fdf6c6de7961ec99d6ecbbb43a1aecc495628427d6edafa09632",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-h0",
+      "step_id": "DR:dr-h0:constant",
+      "step_text_hash": "c95bc136e198f1c122e5a7dfaa2638e2b4a4b961c53f0c56c2a1f7df9d134d67",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-FORMS→DR-H0",
+      "verification_level": "written_use_checked",
+      "actual_use": "df=0 使每张坐标小球上各偏导零，沿线段用微积分基本定理知 f 局部常数。流形局部道路连通，连通分支是开且道路连通，沿有限坐标链得常数；反之逐分支常数在开分支上光滑且闭。B⁰=0，故结论。超过维数没有交替 k 张量。"
+    },
+    {
+      "relation_id": "mg:6b9a1fc5-5d0a-5f26-b784-417af9675045",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b",
+      "strict_eligible": true,
+      "target_statement_hash": "eb2d8ec6869fc4a80dfe1e28eae8e0ef1afaff191b8a62c7992cb1af73865d6b",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-homotopy",
+      "step_id": "DR:dr-homotopy:decompose",
+      "step_text_hash": "97f1859dc6510b3c954bf60d17eaf9961fe72742657123cb4039d3aef9bb65b8",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-HOMOTOPY",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部乘积坐标使形式唯一拆成含 dt 与不含 dt 两项；β 为 k−1 次。直接用 Leibniz 得 d(dt∧β+γ)=dt∧(∂tγ−d_Mβ)+d_Mγ。这个拆分由区间向量场的收缩定义，换 M 坐标时相容。"
+    },
+    {
+      "relation_id": "mg:10cf935a-e72e-5ce4-91b8-1cd61146f9d6",
+      "source_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b",
+      "target_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f",
+      "strict_eligible": true,
+      "target_statement_hash": "af2bcc9145ed434c76f11eaad8ffc70c5c6856e7fcc275184af4a4772bf71996",
+      "source_version_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b@eb2d8ec6869fc4a80dfe1e28eae8e0ef1afaff191b8a62c7992cb1af73865d6b",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-poincare",
+      "step_id": "DR:dr-poincare:radial",
+      "step_text_hash": "0f85b5113571a592c5730367201ec8ccbcee814788acb4678676d24d9091ef65",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-HOMOTOPY→DR-POINCARE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 F(t,x)=c+t(x−c)。其对 t 的导数 x−c，对切向量的导数 tv_i，故抽取 dt 的分量恰为所列 t^{k−1} 式。t=0 时原乘积映射及形式光滑，k≥1 没有负幂；每个 x 附近紧径向路径位于 U，紧性给参数及 x 的共同光滑邻域。"
+    },
+    {
+      "relation_id": "mg:280320ec-d1ce-555e-9c06-ac8adb4ee62c",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "strict_eligible": true,
+      "target_statement_hash": "20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-functor",
+      "step_id": "DR:dr-functor:classes",
+      "step_text_hash": "5e46685cb8ba23b567d87bf4b2691a9c176a2ce1ccfcd894804ead9dcb85b978",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-FUNCTOR",
+      "verification_level": "written_use_checked",
+      "actual_use": "d 与拉回交换使闭形式拉回仍闭，dη 拉回为 d(f*η)，故在商空间良定义；复合律来自微分的链式法则。"
+    },
+    {
+      "relation_id": "mg:3add35a8-a66f-5f03-b34b-cc2548bb2051",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "strict_eligible": true,
+      "target_statement_hash": "20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-functor",
+      "step_id": "DR:dr-functor:classes",
+      "step_text_hash": "5e46685cb8ba23b567d87bf4b2691a9c176a2ce1ccfcd894804ead9dcb85b978",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-FUNCTOR",
+      "verification_level": "written_use_checked",
+      "actual_use": "d 与拉回交换使闭形式拉回仍闭，dη 拉回为 d(f*η)，故在商空间良定义；复合律来自微分的链式法则。"
+    },
+    {
+      "relation_id": "mg:59043a9f-593c-5082-b854-31171e9bb079",
+      "source_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b",
+      "target_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "strict_eligible": true,
+      "target_statement_hash": "20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "source_version_id": "mg:a41757e2-abce-5434-9dcd-2cbd9c2da41b@eb2d8ec6869fc4a80dfe1e28eae8e0ef1afaff191b8a62c7992cb1af73865d6b",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-functor",
+      "step_id": "DR:dr-functor:homotopy",
+      "step_text_hash": "8a8fbcf3e2ff0f09a31b2c914d1cd215f0f06c3bb21c18bdcde332e5cccf0e9d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-HOMOTOPY→DR-FUNCTOR",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭 α 的两端拉回之差为 dKα，故同类。若 f,g 的两个复合同伦于恒等，所诱导映射互为逆。本论证仅对光滑同伦，不调用奇异同调结论替代。"
+    },
+    {
+      "relation_id": "mg:544c91f0-81db-50e2-8977-f68829dd301a",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:75289932-ea42-5855-a769-7f99e6695ed9",
+      "strict_eligible": true,
+      "target_statement_hash": "7948a975ba6a83004c93e9ddc8e64ee4b5c0f55c17d0ba18c9b3b769f18f5ba8",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-mv-complex",
+      "step_id": "DR:dr-mv-complex:glue",
+      "step_text_hash": "8cb66be2ee03e8a76d03802ba1d8ec536be9c6f70e9abd3dc704addb3807bfec",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-MV-COMPLEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "限制零则局部系数全零，j 单射。q(a,b)=0 正好是交上相等，于是光滑系数按图胶合唯一全局形式。限制与 d 的坐标式交换。"
+    },
+    {
+      "relation_id": "mg:577da07d-d60a-5a69-be5b-748902a53fa6",
+      "source_id": "mg:e7ed8b16-d6cb-5ab1-85ff-44e51c5659c5",
+      "target_id": "mg:75289932-ea42-5855-a769-7f99e6695ed9",
+      "strict_eligible": true,
+      "target_statement_hash": "7948a975ba6a83004c93e9ddc8e64ee4b5c0f55c17d0ba18c9b3b769f18f5ba8",
+      "source_version_id": "mg:e7ed8b16-d6cb-5ab1-85ff-44e51c5659c5@05d0c0bd459001a22287ba0e649769769277f697155242f1e757fc69fab1d24a",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-mv-complex",
+      "step_id": "DR:dr-mv-complex:onto",
+      "step_text_hash": "72811628200ec6ee2033aed24049e43d7dd5325def6b9bf64061a0f73e1f55be",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-PARTITION→DR-MV-COMPLEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 η∈Ω^k(W)，取 a=ρ_Vη 于 W 并在 U\\V 上延零，b=−ρ_Uη 于 W 并在 V\\U 延零。每个被跨越的覆盖边界附近，相应支撑条件使乘子局部恒零，故光滑。q(a,b)=(ρ_V+ρ_U)η=η。分片选择一般不与 d 交换，但 j,q 交换，所需是复形短正合。"
+    },
+    {
+      "relation_id": "mg:721d87a7-681c-5c30-98bf-05f582b2d944",
+      "source_id": "mg:75289932-ea42-5855-a769-7f99e6695ed9",
+      "target_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "strict_eligible": true,
+      "target_statement_hash": "c2eeede562dd87f8ceb1d71186105a9bef1de17882fd8f789f55ea4df41a70da",
+      "source_version_id": "mg:75289932-ea42-5855-a769-7f99e6695ed9@7948a975ba6a83004c93e9ddc8e64ee4b5c0f55c17d0ba18c9b3b769f18f5ba8",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-mv",
+      "step_id": "DR:dr-mv:well-defined",
+      "step_text_hash": "d24ca3cb4939929f03a9c49e042a621c624f0d53eb99a93975efd31d9b5cf9df",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-MV-COMPLEX→DR-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "dc=0 因 j 单射且 jdc=0。换提升 (a,b) 加 jθ 时 c 加 dθ；若 η 换 η+dζ，提升 ζ 为 q(A,B)=ζ 并将提升改为 (a+dA,b+dB)，c 不变。因此 δ 对类良定义。"
+    },
+    {
+      "relation_id": "mg:c8eef32f-d9d5-573c-8791-90149277a62b",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "strict_eligible": true,
+      "target_statement_hash": "c2eeede562dd87f8ceb1d71186105a9bef1de17882fd8f789f55ea4df41a70da",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-mv",
+      "step_id": "DR:dr-mv:well-defined",
+      "step_text_hash": "d24ca3cb4939929f03a9c49e042a621c624f0d53eb99a93975efd31d9b5cf9df",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "dc=0 因 j 单射且 jdc=0。换提升 (a,b) 加 jθ 时 c 加 dθ；若 η 换 η+dζ，提升 ζ 为 q(A,B)=ζ 并将提升改为 (a+dA,b+dB)，c 不变。因此 δ 对类良定义。"
+    },
+    {
+      "relation_id": "mg:ee7b2427-9580-55a0-ac99-9b0a01010156",
+      "source_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "target_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "strict_eligible": true,
+      "target_statement_hash": "c2eeede562dd87f8ceb1d71186105a9bef1de17882fd8f789f55ea4df41a70da",
+      "source_version_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f@20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-mv",
+      "step_id": "DR:dr-mv:natural",
+      "step_text_hash": "cd0d98f103ef528fa475cf436665cca9e1c499fd5b09ed9d0feff0280f271744",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-FUNCTOR→DR-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "光滑 f:M′→M 保持标号开覆盖时，(f*a,f*b) 是 f*η 的提升，胶合的微分是 f*c，因此 f*δ=δf*。这也表明 δ 不依赖分片选择。"
+    },
+    {
+      "relation_id": "mg:35356c81-d231-5619-be13-3ad949bbc3c6",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "strict_eligible": true,
+      "target_statement_hash": "b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-ring",
+      "step_id": "DR:dr-ring:boundaries",
+      "step_text_hash": "5a307a4e0e0a613f4d84acf5b0fdfb2d6edbfbe93c8cc393836333e50baee2ef",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "Leibniz 使闭外积闭。若 α′=α+dη、β′=β+dζ，差为 d(η∧β+(−1)^pα∧ζ+η∧dζ)，其中 α,β 闭。故类良定义；交换和结合律逐点由交替张量的置换符号得到，1 为单位。不比较奇异 cup product。"
+    },
+    {
+      "relation_id": "mg:97d54ca4-91e4-510d-87b1-c6ee4d117a69",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "strict_eligible": true,
+      "target_statement_hash": "b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-ring",
+      "step_id": "DR:dr-ring:boundaries",
+      "step_text_hash": "5a307a4e0e0a613f4d84acf5b0fdfb2d6edbfbe93c8cc393836333e50baee2ef",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "Leibniz 使闭外积闭。若 α′=α+dη、β′=β+dζ，差为 d(η∧β+(−1)^pα∧ζ+η∧dζ)，其中 α,β 闭。故类良定义；交换和结合律逐点由交替张量的置换符号得到，1 为单位。不比较奇异 cup product。"
+    },
+    {
+      "relation_id": "mg:d0d1767d-0e85-575b-a492-92ce4edf552c",
+      "source_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3",
+      "target_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "strict_eligible": true,
+      "target_statement_hash": "b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "source_version_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3@319ebaa8c2b7fdf6c6de7961ec99d6ecbbb43a1aecc495628427d6edafa09632",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-ring",
+      "step_id": "DR:dr-ring:boundaries",
+      "step_text_hash": "5a307a4e0e0a613f4d84acf5b0fdfb2d6edbfbe93c8cc393836333e50baee2ef",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-FORMS→DR-RING",
+      "verification_level": "written_use_checked",
+      "actual_use": "Leibniz 使闭外积闭。若 α′=α+dη、β′=β+dζ，差为 d(η∧β+(−1)^pα∧ζ+η∧dζ)，其中 α,β 闭。故类良定义；交换和结合律逐点由交替张量的置换符号得到，1 为单位。不比较奇异 cup product。"
+    },
+    {
+      "relation_id": "mg:f86bf369-fdd4-50b5-ae82-9c6203603ad9",
+      "source_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f",
+      "target_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5",
+      "strict_eligible": true,
+      "target_statement_hash": "26ea213dd1e1419f0b407e13f16241e2807d56b57265ecb4fc52c00d2e914a53",
+      "source_version_id": "mg:f863fff9-7220-5131-bcb9-5295fd56e81f@af2bcc9145ed434c76f11eaad8ffc70c5c6856e7fcc275184af4a4772bf71996",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-euclid",
+      "step_id": "DR:dr-euclid:compute",
+      "step_text_hash": "d22d1a4e37de6076f2e24c5cb57d0f3a61057a9f0e80acee1904f16e3d36e750",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-POINCARE→DR-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "Rⁿ 对 0 星形，正次数用积分原函数。H⁰ 用连通性；一般光滑可缩空间用光滑同伦不变性和一点上仅有零次形式。"
+    },
+    {
+      "relation_id": "mg:eec1d3c1-42cf-5b97-bb60-2ba9ca6a0ced",
+      "source_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "target_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5",
+      "strict_eligible": true,
+      "target_statement_hash": "26ea213dd1e1419f0b407e13f16241e2807d56b57265ecb4fc52c00d2e914a53",
+      "source_version_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058@919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-euclid",
+      "step_id": "DR:dr-euclid:compute",
+      "step_text_hash": "d22d1a4e37de6076f2e24c5cb57d0f3a61057a9f0e80acee1904f16e3d36e750",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-H0→DR-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "Rⁿ 对 0 星形，正次数用积分原函数。H⁰ 用连通性；一般光滑可缩空间用光滑同伦不变性和一点上仅有零次形式。"
+    },
+    {
+      "relation_id": "mg:3d99344d-a209-578c-babc-3928c14f6d82",
+      "source_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "target_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5",
+      "strict_eligible": true,
+      "target_statement_hash": "26ea213dd1e1419f0b407e13f16241e2807d56b57265ecb4fc52c00d2e914a53",
+      "source_version_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f@20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-euclid",
+      "step_id": "DR:dr-euclid:compute",
+      "step_text_hash": "d22d1a4e37de6076f2e24c5cb57d0f3a61057a9f0e80acee1904f16e3d36e750",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-FUNCTOR→DR-EUCLID",
+      "verification_level": "written_use_checked",
+      "actual_use": "Rⁿ 对 0 星形，正次数用积分原函数。H⁰ 用连通性；一般光滑可缩空间用光滑同伦不变性和一点上仅有零次形式。"
+    },
+    {
+      "relation_id": "mg:ace9734e-6230-5d32-9009-ce4339888395",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "strict_eligible": true,
+      "target_statement_hash": "db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-circle",
+      "step_id": "DR:dr-circle:period",
+      "step_text_hash": "a7cb4873cbe977b1b24138256adc800c3648c15fd471833c3343f9f0687989e0",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "分母在 S¹ 不为零，故 α 光滑。拉回 t↦(cos t,sin t) 得 dt，所以积分 2π。二维去原点直接微分得 dα=0，限制圆周也因维数自动闭。若 α=df，则一周积分为 f(终点)−f(起点)=0，矛盾。"
+    },
+    {
+      "relation_id": "mg:ed4a7f22-e64a-5891-a90b-72ad20accd5f",
+      "source_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "target_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "strict_eligible": true,
+      "target_statement_hash": "db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "source_version_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058@919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-circle",
+      "step_id": "DR:dr-circle:period",
+      "step_text_hash": "a7cb4873cbe977b1b24138256adc800c3648c15fd471833c3343f9f0687989e0",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-H0→DR-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "分母在 S¹ 不为零，故 α 光滑。拉回 t↦(cos t,sin t) 得 dt，所以积分 2π。二维去原点直接微分得 dα=0，限制圆周也因维数自动闭。若 α=df，则一周积分为 f(终点)−f(起点)=0，矛盾。"
+    },
+    {
+      "relation_id": "mg:5d5d252c-bfdb-5c3a-bf21-ab09853db664",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "strict_eligible": true,
+      "target_statement_hash": "db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-circle",
+      "step_id": "DR:dr-circle:complete",
+      "step_text_hash": "361f94e92b512112057df5371c949a62a40ec540917eeac5e647695bc9bff4e6",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意圆周一形式拉到 R 写成周期 2π 的 f(t)dt。令 c=(2π)^{-1}∫₀^{2π}f，F(t)=∫₀^t(f(s)−c)ds，则 F 周期且光滑，下降为圆周实函数，原形式减 cα=dF。故周期类映射既单射又满射。零次和高次由一般定理。"
+    },
+    {
+      "relation_id": "mg:218c65f3-6616-5501-bab8-8e63bfc4ce72",
+      "source_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "strict_eligible": true,
+      "target_statement_hash": "bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "source_version_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089@db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-torus",
+      "step_id": "DR:dr-torus:one",
+      "step_text_hash": "041316007d5410a16d92716325d00a8efba54e518359fcc0577a2dc6715786ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-CIRCLE→DR-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "写闭一形式 A(x,y)dx+B(x,y)dy，系数双周期且 A_y=B_x。横周期 ∫A dx 的 y 导数为 ∫B_x dx=0，纵周期同理。减去其周期均值 a dx+b dy 后两个周期为零；F(x,y)=∫₀^x A(s,0)ds+∫₀^y B(x,t)dt 满足 F_x=A、F_y=B。其两个平移差由相应零周期给零，所以 F 双周期并下降。dx,dy 的周期 (2π,0),(0,2π) 保证独立。"
+    },
+    {
+      "relation_id": "mg:468c3432-b236-5818-af89-75872aea8c8c",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "strict_eligible": true,
+      "target_statement_hash": "bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-torus",
+      "step_id": "DR:dr-torus:one",
+      "step_text_hash": "041316007d5410a16d92716325d00a8efba54e518359fcc0577a2dc6715786ac",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "写闭一形式 A(x,y)dx+B(x,y)dy，系数双周期且 A_y=B_x。横周期 ∫A dx 的 y 导数为 ∫B_x dx=0，纵周期同理。减去其周期均值 a dx+b dy 后两个周期为零；F(x,y)=∫₀^x A(s,0)ds+∫₀^y B(x,t)dt 满足 F_x=A、F_y=B。其两个平移差由相应零周期给零，所以 F 双周期并下降。dx,dy 的周期 (2π,0),(0,2π) 保证独立。"
+    },
+    {
+      "relation_id": "mg:110bba4f-8ebc-5d6b-b69d-b1dd1d42a1c1",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "strict_eligible": true,
+      "target_statement_hash": "bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-torus",
+      "step_id": "DR:dr-torus:two",
+      "step_text_hash": "b9fd64d33f9e5870468e3f137162dc2fd963012cd2eaebeee41e51a45bac268f",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意二形式 f dx∧dy 自动闭。令 m 为双周期平均值、g=f−m、h(y)=(2π)^{-1}∫g(x,y)dx，h 的总积分零。取 Q(x,y)=∫₀^x(g(s,y)−h(y))ds、P(y)=−∫₀^y h(t)dt；二者光滑双周期，d(Pdx+Qdy)=g dx∧dy。恰当二形式在基本方形积分为零，因为边积分双周期成对抵消。故积分给 H²≅R，dx∧dy 积分非零。"
+    },
+    {
+      "relation_id": "mg:5a99ff8e-703c-5c93-a822-758517b34d5b",
+      "source_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "strict_eligible": true,
+      "target_statement_hash": "bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "source_version_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058@919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-torus",
+      "step_id": "DR:dr-torus:ring",
+      "step_text_hash": "52735f54dcdca7144605b17c17c93d37d44757d53fbba211b7669c2de4d9cff4",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-H0→DR-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "H⁰ 用连通性，超过二维为零。dx∧dx=dy∧dy=0，dy∧dx=−dx∧dy，以上完整群计算加外积非零给所述环结构；没有调用 Künneth。"
+    },
+    {
+      "relation_id": "mg:1596ecba-edf9-598f-9488-a17409e2d7b1",
+      "source_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075",
+      "target_id": "mg:8e511832-7725-5658-96ef-879f6f1d8b8b",
+      "strict_eligible": true,
+      "target_statement_hash": "bd86bb43ba9723e9fe2f948ea6c5612c807dfcdb6ba3641ea50086658d3672a5",
+      "source_version_id": "mg:eca12fdf-e1f4-5f54-b1aa-b495c4ff2075@b0ff0fbc42a6822fe4c114441f2101825451a529ba5d8e151f85f314c2e26e73",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-torus",
+      "step_id": "DR:dr-torus:ring",
+      "step_text_hash": "52735f54dcdca7144605b17c17c93d37d44757d53fbba211b7669c2de4d9cff4",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:examples"
+      ],
+      "review_id": "V197-DR-DR-RING→DR-TORUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "H⁰ 用连通性，超过二维为零。dx∧dx=dy∧dy=0，dy∧dx=−dx∧dy，以上完整群计算加外积非零给所述环结构；没有调用 Künneth。"
+    },
+    {
+      "relation_id": "mg:a3695295-7f17-506e-a6e7-7becb0d2e1e7",
+      "source_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:e82e2065-c12a-5c93-bc92-ba86f92363b5@26ea213dd1e1419f0b407e13f16241e2807d56b57265ecb4fc52c00d2e914a53",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:cover",
+      "step_text_hash": "653b3db3aeba1f0bca7f1be42e6b15fb7eb1575d563e12dcdfaa8df8d88ebed4",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-EUCLID→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "U=S²\\{北极}、V=S²\\{南极} 由立体投影微分同胚 R²。W≅S¹×R，用经度与 log tan(θ/2) 坐标，将第二坐标线性缩至 0 是光滑收缩到赤道。故 U,V 正次数零，W 的 H⁰,H¹ 均 R。"
+    },
+    {
+      "relation_id": "mg:8a6223e5-e26c-58dd-acd4-bcf5b81a8a58",
+      "source_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:1a04283f-d955-54b9-bfdd-dd9dc77d2089@db72869cfdca914950a03dd2297c61e6b468585c5dd5bbd20740fa3ff2125a6b",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:cover",
+      "step_text_hash": "653b3db3aeba1f0bca7f1be42e6b15fb7eb1575d563e12dcdfaa8df8d88ebed4",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-CIRCLE→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "U=S²\\{北极}、V=S²\\{南极} 由立体投影微分同胚 R²。W≅S¹×R，用经度与 log tan(θ/2) 坐标，将第二坐标线性缩至 0 是光滑收缩到赤道。故 U,V 正次数零，W 的 H⁰,H¹ 均 R。"
+    },
+    {
+      "relation_id": "mg:c8ebf8fb-a64c-53e9-84c1-9a15ea9a98c1",
+      "source_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:e3301926-2f8e-5dc5-b489-b3f1646eb85f@20807115a61047de65d24da9fedc92e6c0034fbb11521172ce41039a606bedb7",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:cover",
+      "step_text_hash": "653b3db3aeba1f0bca7f1be42e6b15fb7eb1575d563e12dcdfaa8df8d88ebed4",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-FUNCTOR→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "U=S²\\{北极}、V=S²\\{南极} 由立体投影微分同胚 R²。W≅S¹×R，用经度与 log tan(θ/2) 坐标，将第二坐标线性缩至 0 是光滑收缩到赤道。故 U,V 正次数零，W 的 H⁰,H¹ 均 R。"
+    },
+    {
+      "relation_id": "mg:5c4b2296-147f-5f2c-bc70-542fc20936fe",
+      "source_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:b4836ede-5421-5ea8-a2eb-ea2f2667887b@c2eeede562dd87f8ceb1d71186105a9bef1de17882fd8f789f55ea4df41a70da",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:sequence",
+      "step_text_hash": "1b1d33f8d27021ca68b809a09c01bbfcb2d472f9587dc52ae59796649f58285d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-MV→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 的 H⁰(U)⊕H⁰(V)→H⁰(W) 为 (a,b)↦a−b，满射。因此 H¹(S²) 注入零，故为零；随后 0→H¹(W)→H²(S²)→0 给 H²≅R。零次和更高次由一般结论。标准球面面积积分 4πa² 非零，若面积形式恰当，闭曲面 Stokes 将使积分为零，故其类为非零生成元。"
+    },
+    {
+      "relation_id": "mg:3997a25b-cf56-5f16-b712-df688446f40d",
+      "source_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058@919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:sequence",
+      "step_text_hash": "1b1d33f8d27021ca68b809a09c01bbfcb2d472f9587dc52ae59796649f58285d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-DR-H0→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 的 H⁰(U)⊕H⁰(V)→H⁰(W) 为 (a,b)↦a−b，满射。因此 H¹(S²) 注入零，故为零；随后 0→H¹(W)→H²(S²)→0 给 H²≅R。零次和更高次由一般结论。标准球面面积积分 4πa² 非零，若面积形式恰当，闭曲面 Stokes 将使积分为零，故其类为非零生成元。"
+    },
+    {
+      "relation_id": "mg:9834f60d-31ad-5493-a7f6-6cc7f039404b",
+      "source_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a@f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:sequence",
+      "step_text_hash": "1b1d33f8d27021ca68b809a09c01bbfcb2d472f9587dc52ae59796649f58285d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-GB-SPHERE→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 的 H⁰(U)⊕H⁰(V)→H⁰(W) 为 (a,b)↦a−b，满射。因此 H¹(S²) 注入零，故为零；随后 0→H¹(W)→H²(S²)→0 给 H²≅R。零次和更高次由一般结论。标准球面面积积分 4πa² 非零，若面积形式恰当，闭曲面 Stokes 将使积分为零，故其类为非零生成元。"
+    },
+    {
+      "relation_id": "mg:de752d5f-1e2d-5035-b0d1-b8d05d548cf2",
+      "source_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "target_id": "mg:f1d36acb-0559-5206-8564-af4dab51d70d",
+      "strict_eligible": true,
+      "target_statement_hash": "4649dc8a0da4834eb8d0aa82112e533e220972ccc967df1b33feb71b58e28ba5",
+      "source_version_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8@6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-sphere",
+      "step_id": "DR:dr-sphere:sequence",
+      "step_text_hash": "1b1d33f8d27021ca68b809a09c01bbfcb2d472f9587dc52ae59796649f58285d",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:mv"
+      ],
+      "review_id": "V197-DR-GB-STOKES-PROOF→DR-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "MV 的 H⁰(U)⊕H⁰(V)→H⁰(W) 为 (a,b)↦a−b，满射。因此 H¹(S²) 注入零，故为零；随后 0→H¹(W)→H²(S²)→0 给 H²≅R。零次和更高次由一般结论。标准球面面积积分 4πa² 非零，若面积形式恰当，闭曲面 Stokes 将使积分为零，故其类为非零生成元。"
+    },
+    {
+      "relation_id": "mg:fbe0346c-e1a0-5f55-9672-b9790a0ad29c",
+      "source_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92",
+      "target_id": "mg:86966763-c33f-5815-ba83-258f09463ddc",
+      "strict_eligible": true,
+      "target_statement_hash": "3852d8d5c43973ac418e3fe79888cb2a2f9fff21a76e90182b64686ead4e4536",
+      "source_version_id": "mg:336e2017-e976-54c1-a2d9-8488dbbd7b92@2f1999eedc88d37228070cf9ac9084656b0b822a546c0a741a29cb245d7a7b4c",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-period",
+      "step_id": "DR:dr-period:square",
+      "step_text_hash": "4ed8896bdce17d0377f0f774507d512975f0235fc74fa5489800c5adb4bfa0f3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-CALCULUS→DR-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "把闭 α 拉回端点固定的光滑同伦方形，dF*α=0。按基本定理逐变量积分，方形边界积分为零，两个端点边常值而为零，故两路径积分相等。有限分段光滑情况分割方形，内边抵消。df 的路径积分为端值差，故对类良定义。"
+    },
+    {
+      "relation_id": "mg:4ebf2457-0c08-57b0-9e15-5d4e6605db86",
+      "source_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4",
+      "target_id": "mg:86966763-c33f-5815-ba83-258f09463ddc",
+      "strict_eligible": true,
+      "target_statement_hash": "3852d8d5c43973ac418e3fe79888cb2a2f9fff21a76e90182b64686ead4e4536",
+      "source_version_id": "mg:c36dd263-ef70-5acb-8700-ac6c03bcfff4@a9e4e12f8721cec0deff305d41830bcfe571bc387da143d0b684fcca62bc99f5",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-period",
+      "step_id": "DR:dr-period:square",
+      "step_text_hash": "4ed8896bdce17d0377f0f774507d512975f0235fc74fa5489800c5adb4bfa0f3",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-GB-STOKES-TRIANGLE→DR-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "把闭 α 拉回端点固定的光滑同伦方形，dF*α=0。按基本定理逐变量积分，方形边界积分为零，两个端点边常值而为零，故两路径积分相等。有限分段光滑情况分割方形，内边抵消。df 的路径积分为端值差，故对类良定义。"
+    },
+    {
+      "relation_id": "mg:1be48dc5-11f6-5ce9-9232-323f10eb229c",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:86966763-c33f-5815-ba83-258f09463ddc",
+      "strict_eligible": true,
+      "target_statement_hash": "3852d8d5c43973ac418e3fe79888cb2a2f9fff21a76e90182b64686ead4e4536",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-period",
+      "step_id": "DR:dr-period:group",
+      "step_text_hash": "edd33aa3ecee6464a5e3cd221133d6e9647d1f036df7af5ecc461b0af1d1942b",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:homotopy"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-PERIOD",
+      "verification_level": "written_use_checked",
+      "actual_use": "拼接积分相加，逆路径反号，常路径零。可用端部停顿的光滑重参数化拼接，积分不变；交换子积分因加法交换而零，所以经光滑闭路群的阿贝尔化。与 TOP-PI1 和 ATX-HUREWICZ-NAT 的一般连续版本之间尚需相对光滑近似及比较，作为接口保留。"
+    },
+    {
+      "relation_id": "mg:0d597cf9-492a-5e59-b060-cf222b4cf518",
+      "source_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:ffe6357b-3340-5bfa-9739-67d6b7120fa9@59ecaf74c90cc7e86261336eeda6b8854191f4ebb80b8c8576176f1909640f04",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:local",
+      "step_text_hash": "087008903e57f9e5a01b75a8426a9d8c226ba584da9cd0b6a6f077752b8a8c40",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-GB-CURVATUREFORM→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA 是全局二形式，二维没有三形式故闭。局部正交标架给 KdA=−dω；旋转时 ω 改变 dψ，局部原函数不能据此自动胶合。"
+    },
+    {
+      "relation_id": "mg:cf04de10-21e7-5a3f-b107-b74d01ea8fae",
+      "source_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3@22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:local",
+      "step_text_hash": "087008903e57f9e5a01b75a8426a9d8c226ba584da9cd0b6a6f077752b8a8c40",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-GB-GAUGE→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA 是全局二形式，二维没有三形式故闭。局部正交标架给 KdA=−dω；旋转时 ω 改变 dψ，局部原函数不能据此自动胶合。"
+    },
+    {
+      "relation_id": "mg:0bb73483-200f-5a7a-bf00-724713f710b1",
+      "source_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309@081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:local",
+      "step_text_hash": "087008903e57f9e5a01b75a8426a9d8c226ba584da9cd0b6a6f077752b8a8c40",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-COHOMOLOGY→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA 是全局二形式，二维没有三形式故闭。局部正交标架给 KdA=−dω；旋转时 ω 改变 dψ，局部原函数不能据此自动胶合。"
+    },
+    {
+      "relation_id": "mg:67ea0911-44a3-5791-92f8-d0d7a089dd1b",
+      "source_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:9ba81853-bd9e-5e10-a3c0-1edce5318058@919ec42ef4c26b61c81af4062b28deb62057eca878f6f061204aac0350399817",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:local",
+      "step_text_hash": "087008903e57f9e5a01b75a8426a9d8c226ba584da9cd0b6a6f077752b8a8c40",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DR-H0→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "KdA 是全局二形式，二维没有三形式故闭。局部正交标架给 KdA=−dω；旋转时 ω 改变 dψ，局部原函数不能据此自动胶合。"
+    },
+    {
+      "relation_id": "mg:5b454e4e-2d06-52a2-b319-fdf700c966c3",
+      "source_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:44d2cb5f-7f7d-53b3-84e2-3304487466c0@672ad33f7ee61fb3aa60693aeabea467be00519ba807baa145044a94f102f7a7",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:global",
+      "step_text_hash": "96b0fbbad5be301464ebc4fbc741b6f35a01e894a45670e864b797f0765f5ac7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-GB-CLOSED→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭曲面 GB-CLOSED 给积分 2πχ；球面的显式积分为 4π。若球面该形式为 dη 且 η 全局，二维闭曲面 Stokes 给积分零，矛盾。因此局部恰当与整体恰当有实质区别。"
+    },
+    {
+      "relation_id": "mg:85dd2f38-3d33-5ce2-85d5-15eda2b6e931",
+      "source_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a@f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:global",
+      "step_text_hash": "96b0fbbad5be301464ebc4fbc741b6f35a01e894a45670e864b797f0765f5ac7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-GB-SPHERE→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭曲面 GB-CLOSED 给积分 2πχ；球面的显式积分为 4π。若球面该形式为 dη 且 η 全局，二维闭曲面 Stokes 给积分零，矛盾。因此局部恰当与整体恰当有实质区别。"
+    },
+    {
+      "relation_id": "mg:24522986-8a30-5160-83bd-a1279a595029",
+      "source_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "target_id": "mg:fe9624f8-b015-5c8b-9d4f-b56b1d842c60",
+      "strict_eligible": true,
+      "target_statement_hash": "2546a1281ac266d69c75427eca951f55635a8317a25a5868ef06768d8d038e0b",
+      "source_version_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8@6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "locator_kind": "proof_step",
+      "route_id": "DR:dr-curvature",
+      "step_id": "DR:dr-curvature:global",
+      "step_text_hash": "96b0fbbad5be301464ebc4fbc741b6f35a01e894a45670e864b797f0765f5ac7",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-GB-STOKES-PROOF→DR-CURVATURE",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭曲面 GB-CLOSED 给积分 2πχ；球面的显式积分为 4π。若球面该形式为 dη 且 η 全局，二维闭曲面 Stokes 给积分零，矛盾。因此局部恰当与整体恰当有实质区别。"
+    },
+    {
+      "relation_id": "mg:4ce51fec-9f33-5281-b50d-6a03b4b1476b",
+      "source_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3",
+      "target_id": "mg:eb6cb7e8-e6dc-5227-89ce-c6914eeb5309",
+      "strict_eligible": true,
+      "target_statement_hash": "081a53cf3f66ce7d6e8dd1135c42579018a81e677f4c1af522a944a903693f65",
+      "source_version_id": "mg:bb494bb1-1623-507b-952b-586ebeef50b3@319ebaa8c2b7fdf6c6de7961ec99d6ecbbb43a1aecc495628427d6edafa09632",
+      "locator_kind": "definition_clause",
+      "route_id": "DR:definition:dr-cohomology",
+      "step_id": "DR:definition:dr-cohomology:dg-forms",
+      "step_text_hash": "6f2b8431c6794ae37febc0396a03aa6cda56f53a0b27c7d38d0938b7b6a59bd9",
+      "conditions": [
+        "有限维实 Hausdorff 第二可数光滑无边界流形；Ω^k 为光滑实微分形式，Ω^k=0 当 k<0 或 k>dim M。"
+      ],
+      "evidence_refs": [
+        "dr:forms"
+      ],
+      "review_id": "V197-DR-DG-FORMS→DR-COHOMOLOGY",
+      "verification_level": "definition_checked",
+      "actual_use": "复用光滑微分形式空间构造核和像。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

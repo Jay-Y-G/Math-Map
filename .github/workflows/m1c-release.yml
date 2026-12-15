@@ -1,0 +1,58 @@
+name: M1c independently approved migration candidate release
+on:
+  push:
+    tags:
+      - migration-v3.0.9-g04-release-request-*
+permissions: {}
+concurrency:
+  group: m1c-approved-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'Jay-Y-G/Math-Map'
+    environment: m1c-release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      actions: read
+    env:
+      M1C_ALLOW_ORIGINAL_PROVENANCE_IDS: ${{ vars.M1C_ALLOW_ORIGINAL_PROVENANCE_IDS }}
+      M1C_APPROVED_COMMIT: ${{ vars.M1C_APPROVED_COMMIT }}
+      M1C_APPROVED_MANIFEST_SHA: ${{ vars.M1C_APPROVED_MANIFEST_SHA }}
+      M1C_ENABLE_RELEASE: ${{ vars.M1C_ENABLE_RELEASE }}
+      M1C_REVIEWED_RUN_ID: ${{ vars.M1C_REVIEWED_RUN_ID }}
+      M1C_INDEPENDENT_REVIEW_SHA: ${{ vars.M1C_INDEPENDENT_REVIEW_SHA }}
+      M1C_APPROVED_REQUEST_TAG: ${{ vars.M1C_APPROVED_REQUEST_TAG }}
+      M1C_APPROVED_RELEASE_TAG: ${{ vars.M1C_APPROVED_RELEASE_TAG }}
+    steps:
+      - name: Protected external approval gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$M1C_ALLOW_ORIGINAL_PROVENANCE_IDS" = true
+          test "$M1C_ENABLE_RELEASE" = true
+          [[ "$M1C_APPROVED_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$M1C_APPROVED_MANIFEST_SHA" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$M1C_INDEPENDENT_REVIEW_SHA" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$M1C_REVIEWED_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          [[ "$M1C_APPROVED_RELEASE_TAG" =~ ^migration-v3\.0\.9-g04-rc[1-9][0-9]*$ ]]
+          [[ "$M1C_APPROVED_REQUEST_TAG" =~ ^migration-v3\.0\.9-g04-release-request-[1-9][0-9]*$ ]]
+          test "$GITHUB_REF" = "refs/tags/$M1C_APPROVED_REQUEST_TAG"
+          test "$GITHUB_SHA" = "$M1C_APPROVED_COMMIT"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Publish only exact audited assets (candidate, not main)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' "$M1C_APPROVED_MANIFEST_SHA" migration/PUBLIC_MANIFEST.json | sha256sum -c -
+          python -B migration/publish_candidate.py release --execute --manifest-sha "$M1C_APPROVED_MANIFEST_SHA" --commit "$M1C_APPROVED_COMMIT"

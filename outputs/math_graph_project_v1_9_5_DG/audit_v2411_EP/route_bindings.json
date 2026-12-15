@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "5c3f977c283e3ec6e83125786deab954aa598133843524caea5f24d04c9a1422",
+  "routes": {
+    "audit_v2411_EP:definition:K-883E19FCE6": {
+      "target_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "content_hash": "b4088cd93e6b706cf619b170dc10bc135a7b6c6bd9264040d8b4514ae647ecb2",
+      "steps": {
+        "audit_v2411_EP:definition:K-883E19FCE6:mg:65dc1e51-6ec2-5c94-a1d6-83aa6a615503": {
+          "path": [
+            "statement"
+          ],
+          "text": "欧几里得整环",
+          "offset": 2
+        },
+        "audit_v2411_EP:definition:K-883E19FCE6:mg:fcabf4c0-2575-5c6b-92f4-6c40f0040245": {
+          "path": [
+            "statement"
+          ],
+          "text": "PID",
+          "offset": 10
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:65dc1e51-6ec2-5c94-a1d6-83aa6a615503",
+      "source_id": "mg:bffea920-f8f1-57ce-b072-1ce840976b0c",
+      "target_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "strict_eligible": true,
+      "source_version_id": "mg:bffea920-f8f1-57ce-b072-1ce840976b0c@c719545714e6af652369f619ad9071203e0dc81c902f2e7279055796415dba97",
+      "target_statement_hash": "87e74e99870a920816891b69a980fde362c01f3878c8f0d706b94802d2051417",
+      "conditions": [
+        "R 为交换含幺整环，存在取自然数值且带余除法可下降的欧几里得函数。"
+      ],
+      "route_id": "audit_v2411_EP:definition:K-883E19FCE6",
+      "step_id": "audit_v2411_EP:definition:K-883E19FCE6:mg:65dc1e51-6ec2-5c94-a1d6-83aa6a615503",
+      "step_text_hash": "f3886b176f9e3104eb675a91846e347ee70bb15bb219e8d1e0c2b40e0996dc39",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v2411_EP:relation:mg:65dc1e51-6ec2-5c94-a1d6-83aa6a615503",
+      "evidence_refs": [
+        "gov2411:gotti:pid",
+        "v13:sharifi-algebra-modules",
+        "v13:sharifi-algebra-rings"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "命题假设引用欧几里得整环定义，其中的带余除法正用于最小性论证。"
+    },
+    {
+      "relation_id": "mg:fcabf4c0-2575-5c6b-92f4-6c40f0040245",
+      "source_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28",
+      "target_id": "mg:883e19fc-e62a-537b-93ef-9dd1bb969042",
+      "strict_eligible": true,
+      "source_version_id": "mg:727c77bd-8b35-5509-899e-a3d214f01b28@7ad40a5041d0c2654ff05bcc114bf2442612d24e7d6f14de9110dd578ed1d802",
+      "target_statement_hash": "87e74e99870a920816891b69a980fde362c01f3878c8f0d706b94802d2051417",
+      "conditions": [
+        "R 为整环，结论的每个理想均为主理想。"
+      ],
+      "route_id": "audit_v2411_EP:definition:K-883E19FCE6",
+      "step_id": "audit_v2411_EP:definition:K-883E19FCE6:mg:fcabf4c0-2575-5c6b-92f4-6c40f0040245",
+      "step_text_hash": "16994132deea56d2777a8bfdfe26749eda3ac2ab1ff3cc741e4791e33969b152",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v2411_EP:relation:mg:fcabf4c0-2575-5c6b-92f4-6c40f0040245",
+      "evidence_refs": [
+        "gov2411:gotti:pid",
+        "v13:sharifi-algebra-modules",
+        "v13:sharifi-algebra-rings"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "命题结论中的 PID 使用每个理想为主理想的定义。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,41 @@
+{
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "candidate_field_family_hits": 27342,
+  "candidate_nodes": 2426,
+  "candidate_relations": 5472,
+  "challenge_confusion": {
+    "FN": 0,
+    "FP": 5,
+    "TN": 1,
+    "TP": 6
+  },
+  "challenge_precision": 0.5454545454545454,
+  "challenge_recall": 1.0,
+  "curated_families": 27,
+  "curated_instances": 35,
+  "curated_nodes": 29,
+  "inherited_coverage": {
+    "not_identified": 89,
+    "not_reviewed": 15,
+    "reviewed_present": 197,
+    "reviewed_rejected": 9,
+    "uncovered": 2274
+  },
+  "inherited_semantic_source_sha256": "c2cb4c128c650512020f1fbc5261d41aca29b20acf4f0fc8dc921b04822d78c7",
+  "inherited_witness_mismatch": [],
+  "inherited_witnesses": 429,
+  "inputs": {
+    "catalog.json": "ea3eff813249e2aeeee29c3fdf71f221f88502f3206c2e7c6354b7b8df838f74",
+    "curated.json": "10d97b7ff8be66ea347b2ba03622719d8dc6f8e22d062dba1e2829ff7290a7a6",
+    "generate.py": "57adb74029d5842f2db78a39c6c2159c84baa7257dbfcd3d63d4e175547ad517",
+    "holdout.json": "8bf550add6500dc56c8adddf42f19a359b262ea97d2dcf9b2bb3f55f587fb25d"
+  },
+  "missing_statements": 6,
+  "note": "Challenge measures raw keyword candidate detection on purposive 12 pairs, not semantic classifier accuracy or random population estimate. Curated examples are not independent external review. Unidentified ≠ absent.",
+  "scanned": {
+    "node": 2584,
+    "node_fields": 9609,
+    "relation": 6176,
+    "relation_fields": 19493
+  }
+}

@@ -1,0 +1,2440 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "a19ba72929da52df70ba34c7b0138e264613d0935a68548abc583eb3d1f06c9f",
+  "routes": {
+    "PDE202:revision:K-A2B07F4675": {
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "content_hash": "8262a4eeed9432869df85500e8fdb9ebf72b99708bf156519cb817f53298848c",
+      "steps": {
+        "PDE202:revision:K-A2B07F4675:finite-p": {
+          "text": "[finite-p] 给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:PDE-MOLLIFY": {
+      "target_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "content_hash": "3f303a7de3103d809abf26592bca93ef8312ddb177739e33db6dc0e666f94c3f",
+      "steps": {
+        "PDE202:PDE-MOLLIFY:localization": {
+          "text": "[localization] 取 K 的有界闭邻域仍紧包含于 Ω，令 g 为 f 限制到该邻域并延零，故 g∈L¹(ℝⁿ)。在 K 的较小邻域，ε 足够小时两卷积相同。核的任意有限阶导数有界；对差商以常数乘 |g| 控制，控制收敛逐阶给光滑性及导数公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-MOLLIFY:translations": {
+          "text": "[translations] 对 g∈L¹，平移 τ_h g 在 L¹ 中趋 g。具体地，截断大小和支撑后用有限简单函数近似；对各有限测度集合 E，由 Lebesgue 测度正则性选 K⊂E⊂O（K 紧、O 开）且 |O∖K| 任意小。以 O 中有限个轴平行开盒覆盖 K，得有限盒并 U，|E△U|≤|O∖K|。盒示性函数在平移下的 L¹ 差由边缘薄片体积控制；有限并用差的并集估计，最后用平移等距和三角不等式传给 g。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 129
+        },
+        "PDE202:PDE-MOLLIFY:limit": {
+          "text": "[limit] Tonelli 及三角不等式给 ‖ρ_ε*g−g‖₁≤∫ρ_ε(h)‖τ_h g−g‖₁dh≤sup_{|h|≤ε}‖τ_h g−g‖₁→0，再限制至 K。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 341
+        }
+      }
+    },
+    "PDE202:PDE-REGULAR": {
+      "target_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+      "content_hash": "7f257128d84495b502a27de52366b62869abb74c35a1a85521268b248c752996",
+      "steps": {
+        "PDE202:PDE-REGULAR:continuous": {
+          "text": "[continuous] 对支撑于固定 K 的 φ，|T_u(φ)|≤‖u‖_{L¹(K)}‖φ‖∞，满足分布连续性判据。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-REGULAR:injective": {
+          "text": "[injective] 若 T_u=0，对 K⊂⊂Ω 及小 ε，y↦ρ_ε(x−y) 是 Ω 上测试函数（x∈K），所以 u_ε 在 K 为零。局部 L¹ 光滑化给 u 在 K 为零 a.e.；可数紧耗竭（按 |x| 和到补集的距离截断）得全域结论。反向由积分对零测修改不变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 63
+        }
+      }
+    },
+    "PDE202:PDE-WEAKCALC": {
+      "target_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "content_hash": "71b013f48289ea94680126716a9428fccb20869eb090d93237f942c02b7fddd0",
+      "steps": {
+        "PDE202:PDE-WEAKCALC:unique": {
+          "text": "[unique] 积分不受 u 或候选 w 的零测修改影响。由定义及分布求导号数，候选 w 正好满足 ∂ᵢT_u=T_w。两候选差给零分布，正则嵌入单射故 a.e. 相等。线性由测试恒等式的线性和唯一性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-WEAKCALC:classical": {
+          "text": "[classical] 对给定 φ，取光滑紧支撑截断 χ 等于 1 于 supp φ 的邻域，把 χu 延零为 ℝⁿ 上 C¹ 函数。沿 xᵢ 作经典分部积分，无端点项；紧支撑连续被积项绝对可积，Fubini 得全空间恒等式。由于 χ=1 于有关支撑，得 Ω 上公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 104
+        }
+      }
+    },
+    "PDE202:PDE-ABS": {
+      "target_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "content_hash": "44e19c38f1f6f50dc8f0e6be7c47223461f52f39fcd99e67f9f829cc2d58c01e",
+      "steps": {
+        "PDE202:PDE-ABS:corner": {
+          "text": "[corner] 将 ∫|x|φ′ 按零点分开，在两侧作分部积分。零点两端的边界项均因 |0|=0 消失，得到 −∫sgn(x)φ。经典左右斜率分别为 −1、1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-ABS:jump": {
+          "text": "[jump] 复用实轴 Heaviside 导数公式。若 δ₀=T_g，选 0≤φ≤1、φ(0)=1、支撑在 (−1,1) 的光滑 φ，令 φ_ε(x)=φ(x/ε)。∫gφ_ε 恒等于 1，但 |gφ_ε|≤|g|1_{[-1,1]} 且 a.e. 趋零，控制收敛给矛盾。区间版缩小 ε 使支撑在区间内。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 83
+        }
+      }
+    },
+    "PDE202:PDE-CLOSED": {
+      "target_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+      "content_hash": "296e9699a7e3d837a1391e543fd7edba80c95e0375708afcd4934fefe09eeda5",
+      "steps": {
+        "PDE202:PDE-CLOSED:testlimit": {
+          "text": "[testlimit] 对任一测试函数 φ，取有限测度紧支撑 K。Hölder 给 ‖h‖_{L¹(K)}≤|K|^{1−1/p}‖h‖_{Lᵖ(K)}，p=1 用恒等估计，p=∞ 用 |K|。故 u_j、∂ᵢu_j 的积分可分别对 φ 的偏导与 φ 取极限，得 ∫u∂ᵢφ=−∫gᵢφ。唯一性与线性给线性闭图。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:PDE-COMPLETE": {
+      "target_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "content_hash": "bf8d40144237ba3b0d8f2172754f0dc054a81b41d38810e59b1e0158b323d87e",
+      "steps": {
+        "PDE202:PDE-COMPLETE:product": {
+          "text": "[product] 由弱导数线性，u↦(u,∂₁u,…,∂ₙu) 线性且单射，范数正是 Lᵖ 有限积的 ℓᵖ 合成（p=∞ 为最大值）。W¹ᵖ Cauchy 列的每个坐标在 Lᵖ 中 Cauchy，Riesz–Fischer 给各坐标的 Lᵖ 极限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-COMPLETE:graph": {
+          "text": "[graph] 闭图将坐标极限识别为 (u,∇u)；因坐标数有限，各坐标范数误差趋零即图范数趋零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 127
+        }
+      }
+    },
+    "PDE202:PDE-H1": {
+      "target_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "content_hash": "809b5c0a2dc28fc36ea3db2c44f1fde1e5d9ee8f72731a7e2252e0e2d18fd209",
+      "steps": {
+        "PDE202:PDE-H1:hilbert": {
+          "text": "[hilbert] 各坐标 L² 内积按同一第一槽线性约定，配对有限，线性、共轭对称及正性逐项验证，零范数因第一坐标为零只对应零等价类。诱导范数与 p=2 的图范数相同。套用 W¹ᵖ 完备性 p=2 得 Hilbert。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:PDE-POINCARE": {
+      "target_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "content_hash": "a0ccf73bd3cfa72ecf62ca9fe19a93518d050e999cd56ad9429d8dff6ec40833",
+      "steps": {
+        "PDE202:PDE-POINCARE:line": {
+          "text": "[line] 令 φ∈C_c^∞(Ω)，光滑零延拓。对 x₁∈(a,b)，Newton–Leibniz 给 φ(x₁,x′)=∫_a^{x₁}∂₁φ(t,x′)dt。Cauchy–Schwarz 给 |φ(x₁,x′)|²≤L∫_a^b|∂₁φ(t,x′)|²dt。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-POINCARE:integrate": {
+          "text": "[integrate] 沿长度 L 的区间再积分，随后对 x′ 用 Tonelli 得 ‖φ‖₂²≤L²‖∂₁φ‖₂²；n=1 无 x′ 积分。有限条带长度在这两个估计中使用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 135
+        },
+        "PDE202:PDE-POINCARE:extend": {
+          "text": "[extend] 按 H₀¹ 定义取 φ_j→u 于 H¹，函数及弱梯度各自 L² 收敛，将不等式取极限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 225
+        }
+      }
+    },
+    "PDE202:PDE-ENERGYNORM": {
+      "target_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "content_hash": "58459be3d8fe8a1565b7cfa9bfbe4869c0a613458f44d86ab9803c79e45ceb01",
+      "steps": {
+        "PDE202:PDE-ENERGYNORM:equivalent": {
+          "text": "[equivalent] 梯度配对按坐标给半内积。Poincaré 控制零梯度的函数并给上界，下界由 H¹ 范数式直接得到。梯度 Cauchy 列由上界成为 H¹ Cauchy 列；H₀¹ 闭且完备，取其极限，再由下界得到梯度收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:PDE-LAXMILGRAM": {
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "content_hash": "076732c2e40974738bee421e11973753e1519ddb2be3c624b4ec3fb7116d3fb5",
+      "steps": {
+        "PDE202:PDE-LAXMILGRAM:riesz": {
+          "text": "[riesz] 固定 u。对连续线性泛函 v↦overline(a(u,v)) 用 Riesz，得到唯一 Au∈H 使 a(u,v)=⟨Au,v⟩，且 ‖Au‖≤M‖u‖。第一槽线性及表示唯一性给 A 线性。对 v↦overline(F(v)) 同理得 F(v)=⟨f,v⟩、‖F‖=‖f‖。实情形共轭可省。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-LAXMILGRAM:range": {
+          "text": "[range] 由 α‖u‖²≤Re⟨Au,u⟩≤‖Au‖‖u‖ 得 ‖Au‖≥α‖u‖。故 A 单射；若 Au_j 收敛则 u_j Cauchy，在完备 H 中收敛到 u，有界性给 Au_j→Au，所以值域闭。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 156
+        },
+        "PDE202:PDE-LAXMILGRAM:orthogonal": {
+          "text": "[orthogonal] 设 z⊥ran A。取 u=z，有 a(z,z)=⟨Az,z⟩=0，强制性给 z=0。闭子空间正交分解推出 ran A=H。也可用 ran A 的正交补等于 ker A* 表达该步骤。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 264
+        }
+      }
+    },
+    "PDE202:PDE-POISSON-CLASSIC": {
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "content_hash": "b64bf56628efe1db82428794a2b01d836d91a3703bd0343aef225a590525ff0a",
+      "steps": {
+        "PDE202:PDE-POISSON-CLASSIC:parts": {
+          "text": "[parts] 对紧支撑 φ，把弱导数与经典导数一致的分部积分公式用于每个 ∂ᵢu，求和得 −∫Δu φ=∫∇u·∇φ。无边界项是因为 φ 紧支撑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-POISSON-CLASSIC:density": {
+          "text": "[density] 以 H¹ 范数逼近任意 v∈H₀¹，两边用 L² 的 Cauchy–Schwarz 取极限，得到完整弱形式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 76
+        },
+        "PDE202:PDE-POISSON-CLASSIC:boundary": {
+          "text": "[boundary] 附加光滑到边界的情形，u 及梯度有界且 Ω 有界，所以 u∈H¹；由外部迹定理识别其连续零边值，故 u∈ker Tr=H₀¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 142
+        }
+      }
+    },
+    "PDE202:PDE-POISSON": {
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "content_hash": "662c7132328b5364e9c411cf19c32d485d219bfbe2d954d567326189832ebd96",
+      "steps": {
+        "PDE202:PDE-POISSON:forms": {
+          "text": "[forms] 用梯度内积将 H₀¹ 作 Hilbert 空间。Cauchy–Schwarz 给 |a(u,v)|≤‖∇u‖₂‖∇v‖₂，且 a(v,v)=‖∇v‖₂²。Poincaré 给 |∫fv|≤C_Ω‖f‖₂‖∇v‖₂。一般 H⁻¹ 的连续性由对偶范数等价传给梯度范数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-POISSON:solve": {
+          "text": "[solve] Lax–Milgram 取 M=α=1 得唯一解和梯度估计，Poincaré 再给 L² 估计。由弱形式的定义，这正是所求解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 142
+        }
+      }
+    },
+    "PDE202:PDE-DIVERGENCE": {
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "content_hash": "a0f7cdcbf79b4dac8e9ed6ee382b4691d4ac606f0f633b9c86a8be294c102499",
+      "steps": {
+        "PDE202:PDE-DIVERGENCE:bounded-coercive": {
+          "text": "[bounded-coercive] 取 V=H₀¹ 的梯度内积。令 Λ=ess sup‖A(x)‖op，则 |a_A(u,v)|≤Λ‖∇u‖₂‖∇v‖₂；逐点椭圆性积分得 a_A(u,u)≥α‖∇u‖₂²。对 L² 右端，Cauchy–Schwarz 和 Poincaré 给 ‖F‖_{∇,*}≤C_Ω‖f‖₂；对 H⁻¹ 用范数等价。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-DIVERGENCE:solve": {
+          "text": "[solve] Lax–Milgram 用上述 Λ、α 和 F 给存在唯一性及估计。对 φ∈C_c^∞，分布散度按 −div q 的作用 ∫q·∇φ 解释，q=A∇u∈L²；此处没有经典微分 A。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 172
+        }
+      }
+    },
+    "PDE202:PDE-INTERVAL": {
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "content_hash": "564f9a54e3468ef90ba41cb61b54666510c82a5734b28c873f12d1a80c55a26a",
+      "steps": {
+        "PDE202:PDE-INTERVAL:membership": {
+          "text": "[membership] 多项式二阶导数为 −1，端点值均为零。函数及一阶导在 L²；区间迹为端点值，故 u∈H₀¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-INTERVAL:identity": {
+          "text": "[identity] 对 φ∈C_c^∞ 分部积分得 ∫u′φ′=−∫u″φ=∫φ；对 v∈H₀¹ 由强逼近及两边连续性延拓。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 61
+        },
+        "PDE202:PDE-INTERVAL:energy": {
+          "text": "[energy] 直接积分得 ∫|u′|²=∫u=1/12，代入 J。对任意 v∈H₀¹ 展开平方并用弱式抵消线性项，J(u+v)−J(u)=½‖v′‖₂²。若另一弱解与 u 的差 w，取 w 作测试得 ‖w′‖₂=0；Poincaré 给 w=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 126
+        }
+      }
+    },
+    "PDE202:PDE-JUMP-COEFF": {
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "content_hash": "57ff7acd19e90c6c4badb9d683cf28bae32af96a636d28c6d31177a0d96ac9ee",
+      "steps": {
+        "PDE202:PDE-JUMP-COEFF:solve-flux": {
+          "text": "[solve-flux] 设 q=c−x。以 u(0)=0 积分，u(1)=0 要求 (3/4)c−5/16=0，故 c=5/12。u 为连续分段二次，端点为零；分段积分边界项因 u 连续而相消，弱导为 q/a∈L²。由区间迹 u∈H₀¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-JUMP-COEFF:test": {
+          "text": "[test] 对任意紧支撑 φ，∫a u′φ′=∫qφ′=∫φ。通量连续，所以分段积分没有界面 Dirac 项。由测试函数的 H¹ 逼近延拓至所有 H₀¹；系数满足 1≤a≤2，一致椭圆定理给唯一性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "PDE202:PDE-RELLICH": {
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "content_hash": "eddd7069b6d73ad70dfee80ddb1b915cb63738a35d29fbea5a8d50aef4e1f762",
+      "steps": {
+        "PDE202:PDE-RELLICH:zero": {
+          "text": "[zero] 取包含闭 Ω 的立方体 Q。对测试函数作光滑零延拓到 Q，H¹ 范数保持。对逼近 u 的测试列，延拓列在 H¹(Q) 中 Cauchy；Hilbert 完备性给极限，L² 部分为 u 的零延拓，且函数与梯度范数由取极限保持。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-RELLICH:cell": {
+          "text": "[cell] 将 Q 分成边长 h 的有限小立方。对每个小立方及坐标 i，E_i 为该坐标区间平均。Jensen（对平均用 Cauchy–Schwarz）与逐线 Newton–Leibniz 给 |w(x)−E_i w(x)|²≤h∫_{I_i}|∂ᵢw|²，固定其他坐标；积分得 ‖(I−E_i)w‖₂≤h‖∂ᵢw‖₂。E_i 为 L² 收缩。以 I−E₁⋯Eₙ=Σ_i E₁⋯E_{i−1}(I−E_i) 逐项估计，得单立方误差≤h√n‖∇w‖₂。平方后求和，P_h=E₁⋯Eₙ 即各立方的分片平均。对零延拓极限由测试列与 P_h 连续性传递估计。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 121
+        },
+        "PDE202:PDE-RELLICH:compact": {
+          "text": "[compact] H₀¹ 有界集合的零延拓梯度一致有界，取 h 足够小使平均误差统一小于给定 ε。P_h 的像是有限维有界集，在 L² 中有有限 ε 网（归一化示性函数给欧氏坐标），故原集合全有界。L²(Q) 完备，闭包紧（或依次取有限 2⁻ʲ 网抽 Cauchy 子列），限制回 Ω 保持收敛。连续嵌入由 H¹ 范数直接控制 L²。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 399
+        }
+      }
+    },
+    "PDE202:PDE-RESOLVENT": {
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "content_hash": "64f7b72bc993e92c5a058a0e060471182e56e0afb61593672626dcaae0c8c4c1",
+      "steps": {
+        "PDE202:PDE-RESOLVENT:operator": {
+          "text": "[operator] 由弱问题线性和唯一性得 S 线性，由一致椭圆解的先验界得 ‖Sf‖∇≤C_Ω‖f‖₂/α。等价梯度范数和 H¹ 范数保证同一有界性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-RESOLVENT:symmetry": {
+          "text": "[symmetry] 置 u=Sf、w=Sg，分别用 w、u 作测试，得 (f,w)=a_A(u,w)=a_A(w,u)=(g,u)。所以 R 自伴；(f,Rf)=a_A(u,u)≥0。若 Rf=0，则 u=0 a.e.，弱导也为零，故 f 对全部测试函数的积分为零，由正则分布单射得 f=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 79
+        },
+        "PDE202:PDE-RESOLVENT:compact": {
+          "text": "[compact] 任取 L² 有界序列，其 S 像在 H₀¹ 有界，应用紧嵌入抽得 L² 收敛子列，故 R 紧。该步骤独立于存在唯一性和有界性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 228
+        }
+      }
+    },
+    "PDE202:PDE-SPECTRAL": {
+      "target_id": "mg:f28641fb-b060-5ba7-95e1-6f5329b439a7",
+      "content_hash": "23bb5c13445c8a231fbe04ce1c021ee6611a9cb82cd2ec02d174cd7ad8170284",
+      "steps": {
+        "PDE202:PDE-SPECTRAL:identification": {
+          "text": "[identification] 正性给非零特征值 μ>0。若 R e=μe，则 e=μ⁻¹Se（按 L² 等价类识别），从而 e∈H₀¹；代入 Se 的弱式。若弱特征式成立，则 μe 满足右端 e 的弱方程，唯一性给 Re=μe。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "PDE202:PDE-SPECTRAL:apply-spectrum": {
+          "text": "[apply-spectrum] 由已证 R 紧自伴，调用紧自伴范数展开，得非零谱有限重数、唯一可能聚点 0，并由 ker R=0 得特征向量闭张成 L²。倒数给此弱特征问题的离散特征值；不推出模态具有 C² 正则性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 118
+        }
+      }
+    },
+    "PDE202:definition:PDE-WEAKDERIV": {
+      "target_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "content_hash": "11238296f87ef71685954a56b342f63af6a2e30d4953757f252eb9fe4c597614",
+      "steps": {
+        "PDE202:definition:PDE-WEAKDERIV:PDE-TEST": {
+          "text": "u,w∈L¹_loc(Ω)。若对每个 φ∈C_c^∞(Ω) 有 ∫u∂ᵢφ=−∫wφ，则 w 是 u 的弱偏导 ∂ᵢu。测试配对沿用无共轭约定。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:definition:PDE-W1P": {
+      "target_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+      "content_hash": "b874e5bbdb36adc4352cff82a63182edd38e1e1b14b93b90aed894534688a208",
+      "steps": {
+        "PDE202:definition:PDE-W1P:PDE-WEAKDERIV": {
+          "text": "W¹ᵖ(Ω) 为 u∈Lᵖ(Ω) 且各弱偏导 ∂ᵢu∈Lᵖ(Ω) 的等价类空间，弱梯度 ∇u=(∂₁u,…,∂ₙu)。p<∞ 用各分量 Lᵖ 范数的 ℓᵖ 合成；p=∞ 用分量范数最大值。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "PDE202:definition:PDE-W1P:K-CB2C7ED47D": {
+          "text": "W¹ᵖ(Ω) 为 u∈Lᵖ(Ω) 且各弱偏导 ∂ᵢu∈Lᵖ(Ω) 的等价类空间，弱梯度 ∇u=(∂₁u,…,∂ₙu)。p<∞ 用各分量 Lᵖ 范数的 ℓᵖ 合成；p=∞ 用分量范数最大值。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:definition:PDE-H01": {
+      "target_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "content_hash": "51d72ada4a52e04976addb78aeec123f01bf7927a50abcdc6ab586702c3897ca",
+      "steps": {
+        "PDE202:definition:PDE-H01:PDE-TEST": {
+          "text": "H₀¹(Ω) 是 C_c^∞(Ω) 在 H¹ 范数下的闭包，因此是闭线性子空间及继承内积的 Hilbert 空间。成员存在测试函数列作 H¹ 强逼近。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "PDE202:definition:PDE-H01:PDE-H1": {
+          "text": "H₀¹(Ω) 是 C_c^∞(Ω) 在 H¹ 范数下的闭包，因此是闭线性子空间及继承内积的 Hilbert 空间。成员存在测试函数列作 H¹ 强逼近。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:definition:PDE-HMINUS1": {
+      "target_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "content_hash": "9e20a57789a5927f8a70d747d5bfef0c04be83efa896cd407676242da480d886",
+      "steps": {
+        "PDE202:definition:PDE-HMINUS1:PDE-H01": {
+          "text": "实 H⁻¹(Ω) 定义为 H₀¹(Ω) 的连续线性对偶，通常取继承的 H¹ 范数。对有界 Ω 也可取等价梯度范数及相应对偶范数 ‖F‖_{∇,*}。对偶元素限制到测试函数给分布；并非任意分布在 H₀¹ 上连续。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "PDE202:definition:PDE-POISSON-FORM": {
+      "target_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "content_hash": "ee7d3a74eac242c4b407786495bec32df31f56e09dfa534f4230e81020d5667b",
+      "steps": {
+        "PDE202:definition:PDE-POISSON-FORM:PDE-H01": {
+          "text": "给定实 f∈L²(Ω)，弱解是 u∈H₀¹(Ω) 满足对所有 v∈H₀¹(Ω)，∫∇u·∇v=∫fv。对 F∈H⁻¹(Ω) 的版本用 F(v) 代替右端。H₀¹ 通过强闭包编码边界条件。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "PDE202:definition:PDE-POISSON-FORM:PDE-HMINUS1": {
+          "text": "给定实 f∈L²(Ω)，弱解是 u∈H₀¹(Ω) 满足对所有 v∈H₀¹(Ω)，∫∇u·∇v=∫fv。对 F∈H⁻¹(Ω) 的版本用 F(v) 代替右端。H₀¹ 通过强闭包编码边界条件。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:3571f882-baa6-5917-84f3-6c766e63415e",
+      "source_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd",
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "strict_eligible": true,
+      "target_statement_hash": "8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "source_version_id": "mg:fbc486ec-0696-5ee9-9f4b-4ecbf2464ecd@7218ec6cebd94580fa8f6a5dd94c86d2ff86e2bac1cd56cbb39aabf74cc51ee5",
+      "route_id": "PDE202:revision:K-A2B07F4675",
+      "step_id": "PDE202:revision:K-A2B07F4675:finite-p",
+      "step_text_hash": "3059ba1d7864f9ce97b697e21527f183e1b087a34e89a13856844051c2df9b9a",
+      "conditions": [
+        "函数先按几乎处处相等取商；p≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:measure"
+      ],
+      "review_id": "PDE202:mg:3571f882-baa6-5917-84f3-6c766e63415e",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。"
+    },
+    {
+      "relation_id": "mg:cc4dae11-da23-5710-bbed-738f56260eb7",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "strict_eligible": true,
+      "target_statement_hash": "8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "PDE202:revision:K-A2B07F4675",
+      "step_id": "PDE202:revision:K-A2B07F4675:finite-p",
+      "step_text_hash": "3059ba1d7864f9ce97b697e21527f183e1b087a34e89a13856844051c2df9b9a",
+      "conditions": [
+        "函数先按几乎处处相等取商；p≥1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:measure"
+      ],
+      "review_id": "PDE202:mg:cc4dae11-da23-5710-bbed-738f56260eb7",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定 Lᵖ Cauchy 列，选子列 f_j 使相邻差 d_j 的 Lᵖ 范数≤2⁻ʲ。p<∞ 时 Minkowski 对部分和 h_N=Σ_{j≤N}|d_j| 给 ‖h_N‖ₚ≤1，Fatou 施于 h_Nᵖ 得 h=Σ|d_j| 在 Lᵖ，故 a.e. 有限。于是 f=f₁+Σd_j a.e. 定义且 |f|≤|f₁|+h。对尾和再用 Minkowski、Fatou 得 ‖f−f_j‖ₚ≤Σ_{k≥j}2⁻ᵏ→0。全列由 Cauchy 性收敛同一 f。"
+    },
+    {
+      "relation_id": "mg:fb049c7a-c2a8-5387-855f-5b0278e3eca6",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "strict_eligible": true,
+      "target_statement_hash": "683b7b573894d43d944a2d661297cdac551bd405aaef0a2ac6d0e1c1e21be12e",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "PDE202:PDE-MOLLIFY",
+      "step_id": "PDE202:PDE-MOLLIFY:localization",
+      "step_text_hash": "4f057e971907b237e4e4d1c0208bf7ce963a798700c9b4369e6e4608b1b5ebb0",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:fb049c7a-c2a8-5387-855f-5b0278e3eca6",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 K 的有界闭邻域仍紧包含于 Ω，令 g 为 f 限制到该邻域并延零，故 g∈L¹(ℝⁿ)。在 K 的较小邻域，ε 足够小时两卷积相同。核的任意有限阶导数有界；对差商以常数乘 |g| 控制，控制收敛逐阶给光滑性及导数公式。"
+    },
+    {
+      "relation_id": "mg:e0a42250-f0c4-52fa-a957-4a38c2c24a84",
+      "source_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "target_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "strict_eligible": true,
+      "target_statement_hash": "683b7b573894d43d944a2d661297cdac551bd405aaef0a2ac6d0e1c1e21be12e",
+      "source_version_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc@f845d0405344a710bed50a22db169a99fc6a6e6fad7d00049752b0c3fa6f3a1d",
+      "route_id": "PDE202:PDE-MOLLIFY",
+      "step_id": "PDE202:PDE-MOLLIFY:translations",
+      "step_text_hash": "a2c8347bfa7d66d3043a1b33557d58f996292bb68b0e166859f5d4ae7cb266cc",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:e0a42250-f0c4-52fa-a957-4a38c2c24a84",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 g∈L¹，平移 τ_h g 在 L¹ 中趋 g。具体地，截断大小和支撑后用有限简单函数近似；对各有限测度集合 E，由 Lebesgue 测度正则性选 K⊂E⊂O（K 紧、O 开）且 |O∖K| 任意小。以 O 中有限个轴平行开盒覆盖 K，得有限盒并 U，|E△U|≤|O∖K|。盒示性函数在平移下的 L¹ 差由边缘薄片体积控制；有限并用差的并集估计，最后用平移等距和三角不等式传给 g。"
+    },
+    {
+      "relation_id": "mg:47326247-86ab-5e4b-b788-b3459a6f4126",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "strict_eligible": true,
+      "target_statement_hash": "683b7b573894d43d944a2d661297cdac551bd405aaef0a2ac6d0e1c1e21be12e",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "PDE202:PDE-MOLLIFY",
+      "step_id": "PDE202:PDE-MOLLIFY:limit",
+      "step_text_hash": "a5d3d3372c7880223e41fef41bc2ff6dc2058d9650624333e556688a8ea66783",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:47326247-86ab-5e4b-b788-b3459a6f4126",
+      "verification_level": "written_use_checked",
+      "actual_use": "Tonelli 及三角不等式给 ‖ρ_ε*g−g‖₁≤∫ρ_ε(h)‖τ_h g−g‖₁dh≤sup_{|h|≤ε}‖τ_h g−g‖₁→0，再限制至 K。"
+    },
+    {
+      "relation_id": "mg:82162e81-f927-5c13-83ff-8287829a4589",
+      "source_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+      "target_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+      "strict_eligible": true,
+      "target_statement_hash": "41b249e6e078932da51bec025eaed7ba79c3af3bb3d37510a14a11ee243bfffb",
+      "source_version_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2@dade66cdf0327e3810ac417ea2472d1f0c43cdfd0cc956eaaf7179c8d3ababfd",
+      "route_id": "PDE202:PDE-REGULAR",
+      "step_id": "PDE202:PDE-REGULAR:continuous",
+      "step_text_hash": "d243f98dd3fc7424af68dab3c267d31126bb43c399d07354b86ecbaca5e03dae",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:82162e81-f927-5c13-83ff-8287829a4589",
+      "verification_level": "written_use_checked",
+      "actual_use": "对支撑于固定 K 的 φ，|T_u(φ)|≤‖u‖_{L¹(K)}‖φ‖∞，满足分布连续性判据。"
+    },
+    {
+      "relation_id": "mg:e851d88e-6fed-56a0-b557-8b70741531f3",
+      "source_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc",
+      "target_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+      "strict_eligible": true,
+      "target_statement_hash": "41b249e6e078932da51bec025eaed7ba79c3af3bb3d37510a14a11ee243bfffb",
+      "source_version_id": "mg:a995e2f1-e2a7-5b3f-95c7-afd8533891dc@683b7b573894d43d944a2d661297cdac551bd405aaef0a2ac6d0e1c1e21be12e",
+      "route_id": "PDE202:PDE-REGULAR",
+      "step_id": "PDE202:PDE-REGULAR:injective",
+      "step_text_hash": "f04a30accaf2b5044d93aaaa5117a6195a88b0738af4084f13ac464666027316",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:e851d88e-6fed-56a0-b557-8b70741531f3",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 T_u=0，对 K⊂⊂Ω 及小 ε，y↦ρ_ε(x−y) 是 Ω 上测试函数（x∈K），所以 u_ε 在 K 为零。局部 L¹ 光滑化给 u 在 K 为零 a.e.；可数紧耗竭（按 |x| 和到补集的距离截断）得全域结论。反向由积分对零测修改不变。"
+    },
+    {
+      "relation_id": "mg:91294350-74e2-5ebc-b473-e1680e326e09",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "strict_eligible": true,
+      "target_statement_hash": "101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PDE202:PDE-WEAKCALC",
+      "step_id": "PDE202:PDE-WEAKCALC:unique",
+      "step_text_hash": "afa5ea3867de734afb7eb90cf1485d8881cc32329b431b35f34464f6769542b8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:91294350-74e2-5ebc-b473-e1680e326e09",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分不受 u 或候选 w 的零测修改影响。由定义及分布求导号数，候选 w 正好满足 ∂ᵢT_u=T_w。两候选差给零分布，正则嵌入单射故 a.e. 相等。线性由测试恒等式的线性和唯一性。"
+    },
+    {
+      "relation_id": "mg:39daf14e-b0e4-5c99-ab60-5b4d7960cc51",
+      "source_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+      "target_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "strict_eligible": true,
+      "target_statement_hash": "101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "source_version_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9@41b249e6e078932da51bec025eaed7ba79c3af3bb3d37510a14a11ee243bfffb",
+      "route_id": "PDE202:PDE-WEAKCALC",
+      "step_id": "PDE202:PDE-WEAKCALC:unique",
+      "step_text_hash": "afa5ea3867de734afb7eb90cf1485d8881cc32329b431b35f34464f6769542b8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:39daf14e-b0e4-5c99-ab60-5b4d7960cc51",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分不受 u 或候选 w 的零测修改影响。由定义及分布求导号数，候选 w 正好满足 ∂ᵢT_u=T_w。两候选差给零分布，正则嵌入单射故 a.e. 相等。线性由测试恒等式的线性和唯一性。"
+    },
+    {
+      "relation_id": "mg:779c37ef-bd73-50e4-8beb-e83f93ebd549",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "strict_eligible": true,
+      "target_statement_hash": "101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "PDE202:PDE-WEAKCALC",
+      "step_id": "PDE202:PDE-WEAKCALC:classical",
+      "step_text_hash": "f04b1d9f51652a78b72d47000cf1ccb3cb744724b23aa861d103fefe105a652e",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:779c37ef-bd73-50e4-8beb-e83f93ebd549",
+      "verification_level": "written_use_checked",
+      "actual_use": "对给定 φ，取光滑紧支撑截断 χ 等于 1 于 supp φ 的邻域，把 χu 延零为 ℝⁿ 上 C¹ 函数。沿 xᵢ 作经典分部积分，无端点项；紧支撑连续被积项绝对可积，Fubini 得全空间恒等式。由于 χ=1 于有关支撑，得 Ω 上公式。"
+    },
+    {
+      "relation_id": "mg:b225324e-6842-5fc8-a3d6-25301a84267b",
+      "source_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "target_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "strict_eligible": true,
+      "target_statement_hash": "101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "source_version_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4@eaa347fcf630a4e2cd00c2247838b9af67fe19ef26ed2b453058bd95ea976f2b",
+      "route_id": "PDE202:PDE-WEAKCALC",
+      "step_id": "PDE202:PDE-WEAKCALC:classical",
+      "step_text_hash": "f04b1d9f51652a78b72d47000cf1ccb3cb744724b23aa861d103fefe105a652e",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:b225324e-6842-5fc8-a3d6-25301a84267b",
+      "verification_level": "written_use_checked",
+      "actual_use": "对给定 φ，取光滑紧支撑截断 χ 等于 1 于 supp φ 的邻域，把 χu 延零为 ℝⁿ 上 C¹ 函数。沿 xᵢ 作经典分部积分，无端点项；紧支撑连续被积项绝对可积，Fubini 得全空间恒等式。由于 χ=1 于有关支撑，得 Ω 上公式。"
+    },
+    {
+      "relation_id": "mg:91c00749-8de3-56d3-ad3d-99b468ba8c08",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "strict_eligible": true,
+      "target_statement_hash": "98f9d7545acb185c9cf10e705582eeaf6a7b37316d00a561906a84483a9ed275",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PDE202:PDE-ABS",
+      "step_id": "PDE202:PDE-ABS:corner",
+      "step_text_hash": "eeb18e4c3c8176cae2505e0c321ce0b2e1f343996ce50e26dcc917a46bc2f2c8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:91c00749-8de3-56d3-ad3d-99b468ba8c08",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 ∫|x|φ′ 按零点分开，在两侧作分部积分。零点两端的边界项均因 |0|=0 消失，得到 −∫sgn(x)φ。经典左右斜率分别为 −1、1。"
+    },
+    {
+      "relation_id": "mg:040787d6-a213-5ddc-af79-ddb80f6282c1",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "strict_eligible": true,
+      "target_statement_hash": "98f9d7545acb185c9cf10e705582eeaf6a7b37316d00a561906a84483a9ed275",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "PDE202:PDE-ABS",
+      "step_id": "PDE202:PDE-ABS:corner",
+      "step_text_hash": "eeb18e4c3c8176cae2505e0c321ce0b2e1f343996ce50e26dcc917a46bc2f2c8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:040787d6-a213-5ddc-af79-ddb80f6282c1",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 ∫|x|φ′ 按零点分开，在两侧作分部积分。零点两端的边界项均因 |0|=0 消失，得到 −∫sgn(x)φ。经典左右斜率分别为 −1、1。"
+    },
+    {
+      "relation_id": "mg:c7bd0ea6-6c0b-58f1-b455-95a7cccf82db",
+      "source_id": "mg:13a21358-a547-58cc-a3c9-236ff7574cb2",
+      "target_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "strict_eligible": true,
+      "target_statement_hash": "98f9d7545acb185c9cf10e705582eeaf6a7b37316d00a561906a84483a9ed275",
+      "source_version_id": "mg:13a21358-a547-58cc-a3c9-236ff7574cb2@71be6bfee4e28944ee229d78e1a7acfdb11f659c337a06da377d0bae0c2a6834",
+      "route_id": "PDE202:PDE-ABS",
+      "step_id": "PDE202:PDE-ABS:jump",
+      "step_text_hash": "ed5c9234bc974626fefcb4cb9923e39bc4bc51c3b961c6bafe5f3215f3a32981",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:c7bd0ea6-6c0b-58f1-b455-95a7cccf82db",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用实轴 Heaviside 导数公式。若 δ₀=T_g，选 0≤φ≤1、φ(0)=1、支撑在 (−1,1) 的光滑 φ，令 φ_ε(x)=φ(x/ε)。∫gφ_ε 恒等于 1，但 |gφ_ε|≤|g|1_{[-1,1]} 且 a.e. 趋零，控制收敛给矛盾。区间版缩小 ε 使支撑在区间内。"
+    },
+    {
+      "relation_id": "mg:264ff714-2355-548d-845b-22ee2d6234d0",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:1c49d718-d4f9-5275-8c98-a0a0f94f1d78",
+      "strict_eligible": true,
+      "target_statement_hash": "98f9d7545acb185c9cf10e705582eeaf6a7b37316d00a561906a84483a9ed275",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "PDE202:PDE-ABS",
+      "step_id": "PDE202:PDE-ABS:jump",
+      "step_text_hash": "ed5c9234bc974626fefcb4cb9923e39bc4bc51c3b961c6bafe5f3215f3a32981",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:264ff714-2355-548d-845b-22ee2d6234d0",
+      "verification_level": "written_use_checked",
+      "actual_use": "复用实轴 Heaviside 导数公式。若 δ₀=T_g，选 0≤φ≤1、φ(0)=1、支撑在 (−1,1) 的光滑 φ，令 φ_ε(x)=φ(x/ε)。∫gφ_ε 恒等于 1，但 |gφ_ε|≤|g|1_{[-1,1]} 且 a.e. 趋零，控制收敛给矛盾。区间版缩小 ε 使支撑在区间内。"
+    },
+    {
+      "relation_id": "mg:28480bd3-e34b-5e84-aa36-648083e90b48",
+      "source_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+      "target_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+      "strict_eligible": true,
+      "target_statement_hash": "8aa0d5effff8e2315ac25f640eed0f93444bd87be0be2019a879d8e604519986",
+      "source_version_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579@c0cda29d1d48e0e481c770a9f1000da0e15d084df2fc1fbc11e3530bb956f635",
+      "route_id": "PDE202:PDE-CLOSED",
+      "step_id": "PDE202:PDE-CLOSED:testlimit",
+      "step_text_hash": "296e9699a7e3d837a1391e543fd7edba80c95e0375708afcd4934fefe09eeda5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞；各收敛均是范数收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:28480bd3-e34b-5e84-aa36-648083e90b48",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一测试函数 φ，取有限测度紧支撑 K。Hölder 给 ‖h‖_{L¹(K)}≤|K|^{1−1/p}‖h‖_{Lᵖ(K)}，p=1 用恒等估计，p=∞ 用 |K|。故 u_j、∂ᵢu_j 的积分可分别对 φ 的偏导与 φ 取极限，得 ∫u∂ᵢφ=−∫gᵢφ。唯一性与线性给线性闭图。"
+    },
+    {
+      "relation_id": "mg:9fa4a308-87b9-53c7-bb85-7d68f1302f38",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+      "strict_eligible": true,
+      "target_statement_hash": "8aa0d5effff8e2315ac25f640eed0f93444bd87be0be2019a879d8e604519986",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PDE202:PDE-CLOSED",
+      "step_id": "PDE202:PDE-CLOSED:testlimit",
+      "step_text_hash": "296e9699a7e3d837a1391e543fd7edba80c95e0375708afcd4934fefe09eeda5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞；各收敛均是范数收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:9fa4a308-87b9-53c7-bb85-7d68f1302f38",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一测试函数 φ，取有限测度紧支撑 K。Hölder 给 ‖h‖_{L¹(K)}≤|K|^{1−1/p}‖h‖_{Lᵖ(K)}，p=1 用恒等估计，p=∞ 用 |K|。故 u_j、∂ᵢu_j 的积分可分别对 φ 的偏导与 φ 取极限，得 ∫u∂ᵢφ=−∫gᵢφ。唯一性与线性给线性闭图。"
+    },
+    {
+      "relation_id": "mg:88249f67-faa3-50d7-b3c8-220adfe8000d",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+      "strict_eligible": true,
+      "target_statement_hash": "8aa0d5effff8e2315ac25f640eed0f93444bd87be0be2019a879d8e604519986",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "route_id": "PDE202:PDE-CLOSED",
+      "step_id": "PDE202:PDE-CLOSED:testlimit",
+      "step_text_hash": "296e9699a7e3d837a1391e543fd7edba80c95e0375708afcd4934fefe09eeda5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞；各收敛均是范数收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:88249f67-faa3-50d7-b3c8-220adfe8000d",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一测试函数 φ，取有限测度紧支撑 K。Hölder 给 ‖h‖_{L¹(K)}≤|K|^{1−1/p}‖h‖_{Lᵖ(K)}，p=1 用恒等估计，p=∞ 用 |K|。故 u_j、∂ᵢu_j 的积分可分别对 φ 的偏导与 φ 取极限，得 ∫u∂ᵢφ=−∫gᵢφ。唯一性与线性给线性闭图。"
+    },
+    {
+      "relation_id": "mg:fde5da99-4cf9-5bba-afc7-28489076905a",
+      "source_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+      "target_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "strict_eligible": true,
+      "target_statement_hash": "eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "source_version_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579@c0cda29d1d48e0e481c770a9f1000da0e15d084df2fc1fbc11e3530bb956f635",
+      "route_id": "PDE202:PDE-COMPLETE",
+      "step_id": "PDE202:PDE-COMPLETE:product",
+      "step_text_hash": "25200eda63e08c4a4db941b232474c8ef07a4e3999702ad2bcba6f8d0762bfb0",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:fde5da99-4cf9-5bba-afc7-28489076905a",
+      "verification_level": "written_use_checked",
+      "actual_use": "由弱导数线性，u↦(u,∂₁u,…,∂ₙu) 线性且单射，范数正是 Lᵖ 有限积的 ℓᵖ 合成（p=∞ 为最大值）。W¹ᵖ Cauchy 列的每个坐标在 Lᵖ 中 Cauchy，Riesz–Fischer 给各坐标的 Lᵖ 极限。"
+    },
+    {
+      "relation_id": "mg:779b578a-dfae-52bf-b967-2d806faa8e39",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "strict_eligible": true,
+      "target_statement_hash": "eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PDE202:PDE-COMPLETE",
+      "step_id": "PDE202:PDE-COMPLETE:product",
+      "step_text_hash": "25200eda63e08c4a4db941b232474c8ef07a4e3999702ad2bcba6f8d0762bfb0",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:779b578a-dfae-52bf-b967-2d806faa8e39",
+      "verification_level": "written_use_checked",
+      "actual_use": "由弱导数线性，u↦(u,∂₁u,…,∂ₙu) 线性且单射，范数正是 Lᵖ 有限积的 ℓᵖ 合成（p=∞ 为最大值）。W¹ᵖ Cauchy 列的每个坐标在 Lᵖ 中 Cauchy，Riesz–Fischer 给各坐标的 Lᵖ 极限。"
+    },
+    {
+      "relation_id": "mg:e7118a09-b882-582a-8364-9576ce9f8d91",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "strict_eligible": true,
+      "target_statement_hash": "eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "PDE202:PDE-COMPLETE",
+      "step_id": "PDE202:PDE-COMPLETE:product",
+      "step_text_hash": "25200eda63e08c4a4db941b232474c8ef07a4e3999702ad2bcba6f8d0762bfb0",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:e7118a09-b882-582a-8364-9576ce9f8d91",
+      "verification_level": "written_use_checked",
+      "actual_use": "由弱导数线性，u↦(u,∂₁u,…,∂ₙu) 线性且单射，范数正是 Lᵖ 有限积的 ℓᵖ 合成（p=∞ 为最大值）。W¹ᵖ Cauchy 列的每个坐标在 Lᵖ 中 Cauchy，Riesz–Fischer 给各坐标的 Lᵖ 极限。"
+    },
+    {
+      "relation_id": "mg:0c7f771d-28c6-52de-a8ea-d4165a5570c0",
+      "source_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394",
+      "target_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "strict_eligible": true,
+      "target_statement_hash": "eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "source_version_id": "mg:784fb3cc-6700-523e-9a5f-f60f70483394@8aa0d5effff8e2315ac25f640eed0f93444bd87be0be2019a879d8e604519986",
+      "route_id": "PDE202:PDE-COMPLETE",
+      "step_id": "PDE202:PDE-COMPLETE:graph",
+      "step_text_hash": "8d02313397322d112fc4b4029842eacf94db2ed78cacc17d1cc078950837c0f8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:0c7f771d-28c6-52de-a8ea-d4165a5570c0",
+      "verification_level": "written_use_checked",
+      "actual_use": "闭图将坐标极限识别为 (u,∇u)；因坐标数有限，各坐标范数误差趋零即图范数趋零。"
+    },
+    {
+      "relation_id": "mg:8af7ab42-54a0-5ae5-b5a5-e56fabf5f6ef",
+      "source_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20",
+      "target_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "strict_eligible": true,
+      "target_statement_hash": "ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "source_version_id": "mg:d383994d-e869-5e81-bb1b-d236b4613e20@eca52e51395edc5eacba6224c30a50e07e36ef73a7d54158b4968942c1c55066",
+      "route_id": "PDE202:PDE-H1",
+      "step_id": "PDE202:PDE-H1:hilbert",
+      "step_text_hash": "809b5c0a2dc28fc36ea3db2c44f1fde1e5d9ee8f72731a7e2252e0e2d18fd209",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:8af7ab42-54a0-5ae5-b5a5-e56fabf5f6ef",
+      "verification_level": "written_use_checked",
+      "actual_use": "各坐标 L² 内积按同一第一槽线性约定，配对有限，线性、共轭对称及正性逐项验证，零范数因第一坐标为零只对应零等价类。诱导范数与 p=2 的图范数相同。套用 W¹ᵖ 完备性 p=2 得 Hilbert。"
+    },
+    {
+      "relation_id": "mg:e563f54e-9901-51cc-bfc8-790d4726535d",
+      "source_id": "mg:b564a5ea-f167-5ce9-926c-b806c3760b26",
+      "target_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "strict_eligible": true,
+      "target_statement_hash": "ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "source_version_id": "mg:b564a5ea-f167-5ce9-926c-b806c3760b26@e77648a2051e7549b73d0b68cdd0faddcacc61a790f4b687f4c6d9f1732018dc",
+      "route_id": "PDE202:PDE-H1",
+      "step_id": "PDE202:PDE-H1:hilbert",
+      "step_text_hash": "809b5c0a2dc28fc36ea3db2c44f1fde1e5d9ee8f72731a7e2252e0e2d18fd209",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:e563f54e-9901-51cc-bfc8-790d4726535d",
+      "verification_level": "written_use_checked",
+      "actual_use": "各坐标 L² 内积按同一第一槽线性约定，配对有限，线性、共轭对称及正性逐项验证，零范数因第一坐标为零只对应零等价类。诱导范数与 p=2 的图范数相同。套用 W¹ᵖ 完备性 p=2 得 Hilbert。"
+    },
+    {
+      "relation_id": "mg:ea05097d-f8b8-5bc5-ab4f-a59fa16e3b49",
+      "source_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "target_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "strict_eligible": true,
+      "target_statement_hash": "ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "source_version_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0@0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "route_id": "PDE202:PDE-H1",
+      "step_id": "PDE202:PDE-H1:hilbert",
+      "step_text_hash": "809b5c0a2dc28fc36ea3db2c44f1fde1e5d9ee8f72731a7e2252e0e2d18fd209",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:ea05097d-f8b8-5bc5-ab4f-a59fa16e3b49",
+      "verification_level": "written_use_checked",
+      "actual_use": "各坐标 L² 内积按同一第一槽线性约定，配对有限，线性、共轭对称及正性逐项验证，零范数因第一坐标为零只对应零等价类。诱导范数与 p=2 的图范数相同。套用 W¹ᵖ 完备性 p=2 得 Hilbert。"
+    },
+    {
+      "relation_id": "mg:3e69a087-f044-5f2a-9790-35ba4d5667b3",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "strict_eligible": true,
+      "target_statement_hash": "0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "PDE202:PDE-POINCARE",
+      "step_id": "PDE202:PDE-POINCARE:line",
+      "step_text_hash": "42249207ba6f906191ba24bcc2ce8a3148af73d5f972fa5332cbd7d4db875d19",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:3e69a087-f044-5f2a-9790-35ba4d5667b3",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 φ∈C_c^∞(Ω)，光滑零延拓。对 x₁∈(a,b)，Newton–Leibniz 给 φ(x₁,x′)=∫_a^{x₁}∂₁φ(t,x′)dt。Cauchy–Schwarz 给 |φ(x₁,x′)|²≤L∫_a^b|∂₁φ(t,x′)|²dt。"
+    },
+    {
+      "relation_id": "mg:3544577e-4194-5f24-b0e8-908a6ead0daa",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "strict_eligible": true,
+      "target_statement_hash": "0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-POINCARE",
+      "step_id": "PDE202:PDE-POINCARE:line",
+      "step_text_hash": "42249207ba6f906191ba24bcc2ce8a3148af73d5f972fa5332cbd7d4db875d19",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:3544577e-4194-5f24-b0e8-908a6ead0daa",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 φ∈C_c^∞(Ω)，光滑零延拓。对 x₁∈(a,b)，Newton–Leibniz 给 φ(x₁,x′)=∫_a^{x₁}∂₁φ(t,x′)dt。Cauchy–Schwarz 给 |φ(x₁,x′)|²≤L∫_a^b|∂₁φ(t,x′)|²dt。"
+    },
+    {
+      "relation_id": "mg:1569c5bc-c81f-5e90-ae10-36556a22fc11",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "strict_eligible": true,
+      "target_statement_hash": "0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "PDE202:PDE-POINCARE",
+      "step_id": "PDE202:PDE-POINCARE:integrate",
+      "step_text_hash": "909db0af2795fe277597d906c992e9410d5a34bab5b095039413b1165675d527",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:1569c5bc-c81f-5e90-ae10-36556a22fc11",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿长度 L 的区间再积分，随后对 x′ 用 Tonelli 得 ‖φ‖₂²≤L²‖∂₁φ‖₂²；n=1 无 x′ 积分。有限条带长度在这两个估计中使用。"
+    },
+    {
+      "relation_id": "mg:c75016b9-0906-52da-9a2a-da409a058145",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "strict_eligible": true,
+      "target_statement_hash": "0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-POINCARE",
+      "step_id": "PDE202:PDE-POINCARE:extend",
+      "step_text_hash": "7737938f0c68862e398ea144be6062caa3cebf6641eb473b54b1e68fdeb1bd33",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:c75016b9-0906-52da-9a2a-da409a058145",
+      "verification_level": "written_use_checked",
+      "actual_use": "按 H₀¹ 定义取 φ_j→u 于 H¹，函数及弱梯度各自 L² 收敛，将不等式取极限。"
+    },
+    {
+      "relation_id": "mg:52c6f3a2-1388-5514-9af4-64ac08068059",
+      "source_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "target_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "strict_eligible": true,
+      "target_statement_hash": "e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "source_version_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6@0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "route_id": "PDE202:PDE-ENERGYNORM",
+      "step_id": "PDE202:PDE-ENERGYNORM:equivalent",
+      "step_text_hash": "58459be3d8fe8a1565b7cfa9bfbe4869c0a613458f44d86ab9803c79e45ceb01",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:52c6f3a2-1388-5514-9af4-64ac08068059",
+      "verification_level": "written_use_checked",
+      "actual_use": "梯度配对按坐标给半内积。Poincaré 控制零梯度的函数并给上界，下界由 H¹ 范数式直接得到。梯度 Cauchy 列由上界成为 H¹ Cauchy 列；H₀¹ 闭且完备，取其极限，再由下界得到梯度收敛。"
+    },
+    {
+      "relation_id": "mg:078a3fd4-795a-540b-918b-c257b7130431",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "strict_eligible": true,
+      "target_statement_hash": "e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-ENERGYNORM",
+      "step_id": "PDE202:PDE-ENERGYNORM:equivalent",
+      "step_text_hash": "58459be3d8fe8a1565b7cfa9bfbe4869c0a613458f44d86ab9803c79e45ceb01",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:poincare"
+      ],
+      "review_id": "PDE202:mg:078a3fd4-795a-540b-918b-c257b7130431",
+      "verification_level": "written_use_checked",
+      "actual_use": "梯度配对按坐标给半内积。Poincaré 控制零梯度的函数并给上界，下界由 H¹ 范数式直接得到。梯度 Cauchy 列由上界成为 H¹ Cauchy 列；H₀¹ 闭且完备，取其极限，再由下界得到梯度收敛。"
+    },
+    {
+      "relation_id": "mg:84896b9f-0807-5404-a1e1-e7d343302354",
+      "source_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "strict_eligible": true,
+      "target_statement_hash": "6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "source_version_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20@2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "route_id": "PDE202:PDE-LAXMILGRAM",
+      "step_id": "PDE202:PDE-LAXMILGRAM:riesz",
+      "step_text_hash": "40ab9512bbeede548b1a650929e597e3ef7a7834ef26885775b9a55ce0b36c02",
+      "conditions": [
+        "0<α≤M（H 非零时）；无需 a 对称或 Hermitian。",
+        "复数右端按反线性对偶定义。给定线性 ℓ 时取 F(v)=overline(ℓ(v))。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm"
+      ],
+      "review_id": "PDE202:mg:84896b9f-0807-5404-a1e1-e7d343302354",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 u。对连续线性泛函 v↦overline(a(u,v)) 用 Riesz，得到唯一 Au∈H 使 a(u,v)=⟨Au,v⟩，且 ‖Au‖≤M‖u‖。第一槽线性及表示唯一性给 A 线性。对 v↦overline(F(v)) 同理得 F(v)=⟨f,v⟩、‖F‖=‖f‖。实情形共轭可省。"
+    },
+    {
+      "relation_id": "mg:3741c675-7a70-5fb2-ae1b-170ba3bfb83c",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "strict_eligible": true,
+      "target_statement_hash": "6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-LAXMILGRAM",
+      "step_id": "PDE202:PDE-LAXMILGRAM:range",
+      "step_text_hash": "1a6d30190fa9520381d069ddb62702b19ea35280def1159acd8155e8ff77be25",
+      "conditions": [
+        "0<α≤M（H 非零时）；无需 a 对称或 Hermitian。",
+        "复数右端按反线性对偶定义。给定线性 ℓ 时取 F(v)=overline(ℓ(v))。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm"
+      ],
+      "review_id": "PDE202:mg:3741c675-7a70-5fb2-ae1b-170ba3bfb83c",
+      "verification_level": "written_use_checked",
+      "actual_use": "由 α‖u‖²≤Re⟨Au,u⟩≤‖Au‖‖u‖ 得 ‖Au‖≥α‖u‖。故 A 单射；若 Au_j 收敛则 u_j Cauchy，在完备 H 中收敛到 u，有界性给 Au_j→Au，所以值域闭。"
+    },
+    {
+      "relation_id": "mg:87bced43-733f-5ba0-a7cd-807a1f6e67db",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "strict_eligible": true,
+      "target_statement_hash": "6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "PDE202:PDE-LAXMILGRAM",
+      "step_id": "PDE202:PDE-LAXMILGRAM:orthogonal",
+      "step_text_hash": "26df25f034ae2ae85215363c7c77542d87cb92a250d03ca6387cda7723ea6d94",
+      "conditions": [
+        "0<α≤M（H 非零时）；无需 a 对称或 Hermitian。",
+        "复数右端按反线性对偶定义。给定线性 ℓ 时取 F(v)=overline(ℓ(v))。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:lm"
+      ],
+      "review_id": "PDE202:mg:87bced43-733f-5ba0-a7cd-807a1f6e67db",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 z⊥ran A。取 u=z，有 a(z,z)=⟨Az,z⟩=0，强制性给 z=0。闭子空间正交分解推出 ran A=H。也可用 ran A 的正交补等于 ker A* 表达该步骤。"
+    },
+    {
+      "relation_id": "mg:2de56f79-0e97-5388-b62f-55b92198e867",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PDE202:PDE-POISSON-CLASSIC",
+      "step_id": "PDE202:PDE-POISSON-CLASSIC:parts",
+      "step_text_hash": "ed53c3a97cd1db9fa038da00db794c240607299beb2c18b246c4f6993b9eb83e",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:2de56f79-0e97-5388-b62f-55b92198e867",
+      "verification_level": "written_use_checked",
+      "actual_use": "对紧支撑 φ，把弱导数与经典导数一致的分部积分公式用于每个 ∂ᵢu，求和得 −∫Δu φ=∫∇u·∇φ。无边界项是因为 φ 紧支撑。"
+    },
+    {
+      "relation_id": "mg:1d11bfc8-c2f5-55b5-8146-bd74301305ab",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-POISSON-CLASSIC",
+      "step_id": "PDE202:PDE-POISSON-CLASSIC:density",
+      "step_text_hash": "94b1b1e16593636566dbd5bcdddf40443eb4881694f497c0942c9c6dc0866ad8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:1d11bfc8-c2f5-55b5-8146-bd74301305ab",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 H¹ 范数逼近任意 v∈H₀¹，两边用 L² 的 Cauchy–Schwarz 取极限，得到完整弱形式。"
+    },
+    {
+      "relation_id": "mg:908d8c1b-a930-5970-82da-698b85ad5083",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-POISSON-CLASSIC",
+      "step_id": "PDE202:PDE-POISSON-CLASSIC:density",
+      "step_text_hash": "94b1b1e16593636566dbd5bcdddf40443eb4881694f497c0942c9c6dc0866ad8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:908d8c1b-a930-5970-82da-698b85ad5083",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 H¹ 范数逼近任意 v∈H₀¹，两边用 L² 的 Cauchy–Schwarz 取极限，得到完整弱形式。"
+    },
+    {
+      "relation_id": "mg:d8b0d3d7-6447-55ed-8381-cfbbfe551a0d",
+      "source_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596@c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "route_id": "PDE202:PDE-POISSON-CLASSIC",
+      "step_id": "PDE202:PDE-POISSON-CLASSIC:density",
+      "step_text_hash": "94b1b1e16593636566dbd5bcdddf40443eb4881694f497c0942c9c6dc0866ad8",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:d8b0d3d7-6447-55ed-8381-cfbbfe551a0d",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 H¹ 范数逼近任意 v∈H₀¹，两边用 L² 的 Cauchy–Schwarz 取极限，得到完整弱形式。"
+    },
+    {
+      "relation_id": "mg:8a573b74-7033-51c0-816a-0b6234b58953",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:42aeb959-8eb9-5a18-97df-1c31596734cd",
+      "strict_eligible": true,
+      "target_statement_hash": "0a61904fda68696d2297ec3fe42c68c9497dcfcb176d4178d7e257749365dcc9",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PDE202:PDE-POISSON-CLASSIC",
+      "step_id": "PDE202:PDE-POISSON-CLASSIC:boundary",
+      "step_text_hash": "b6991fb60132357c07fc484888ea1574f9ebac258431588ee6361c3a4c5b274e",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "核心推导要求已知 u∈H₀¹。以连续边值验证成员性的附加情形才调用 Lipschitz 迹。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:8a573b74-7033-51c0-816a-0b6234b58953",
+      "verification_level": "written_use_checked",
+      "actual_use": "附加光滑到边界的情形，u 及梯度有界且 Ω 有界，所以 u∈H¹；由外部迹定理识别其连续零边值，故 u∈ker Tr=H₀¹。"
+    },
+    {
+      "relation_id": "mg:4f78e7e7-7f68-5ad9-b7a5-46597dceeab2",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:forms",
+      "step_text_hash": "7168e8a6b37e2bc06ddd870aee8e48113d5b22eb21fd239bacda1b6ef8485fcf",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:4f78e7e7-7f68-5ad9-b7a5-46597dceeab2",
+      "verification_level": "written_use_checked",
+      "actual_use": "用梯度内积将 H₀¹ 作 Hilbert 空间。Cauchy–Schwarz 给 |a(u,v)|≤‖∇u‖₂‖∇v‖₂，且 a(v,v)=‖∇v‖₂²。Poincaré 给 |∫fv|≤C_Ω‖f‖₂‖∇v‖₂。一般 H⁻¹ 的连续性由对偶范数等价传给梯度范数。"
+    },
+    {
+      "relation_id": "mg:224eeb0c-ed28-53ea-b422-55aa786a48fb",
+      "source_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6@0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:forms",
+      "step_text_hash": "7168e8a6b37e2bc06ddd870aee8e48113d5b22eb21fd239bacda1b6ef8485fcf",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:224eeb0c-ed28-53ea-b422-55aa786a48fb",
+      "verification_level": "written_use_checked",
+      "actual_use": "用梯度内积将 H₀¹ 作 Hilbert 空间。Cauchy–Schwarz 给 |a(u,v)|≤‖∇u‖₂‖∇v‖₂，且 a(v,v)=‖∇v‖₂²。Poincaré 给 |∫fv|≤C_Ω‖f‖₂‖∇v‖₂。一般 H⁻¹ 的连续性由对偶范数等价传给梯度范数。"
+    },
+    {
+      "relation_id": "mg:e9a23341-9508-583a-9338-b1d3e5783dda",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:forms",
+      "step_text_hash": "7168e8a6b37e2bc06ddd870aee8e48113d5b22eb21fd239bacda1b6ef8485fcf",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:e9a23341-9508-583a-9338-b1d3e5783dda",
+      "verification_level": "written_use_checked",
+      "actual_use": "用梯度内积将 H₀¹ 作 Hilbert 空间。Cauchy–Schwarz 给 |a(u,v)|≤‖∇u‖₂‖∇v‖₂，且 a(v,v)=‖∇v‖₂²。Poincaré 给 |∫fv|≤C_Ω‖f‖₂‖∇v‖₂。一般 H⁻¹ 的连续性由对偶范数等价传给梯度范数。"
+    },
+    {
+      "relation_id": "mg:0f80eff4-0a6b-507d-9d9e-77e82bf62bfa",
+      "source_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4@79eeb410afd33704718e2d44e5c9d1dc751a1f2cf85287a83dbb53c01e77b8c1",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:forms",
+      "step_text_hash": "7168e8a6b37e2bc06ddd870aee8e48113d5b22eb21fd239bacda1b6ef8485fcf",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:0f80eff4-0a6b-507d-9d9e-77e82bf62bfa",
+      "verification_level": "written_use_checked",
+      "actual_use": "用梯度内积将 H₀¹ 作 Hilbert 空间。Cauchy–Schwarz 给 |a(u,v)|≤‖∇u‖₂‖∇v‖₂，且 a(v,v)=‖∇v‖₂²。Poincaré 给 |∫fv|≤C_Ω‖f‖₂‖∇v‖₂。一般 H⁻¹ 的连续性由对偶范数等价传给梯度范数。"
+    },
+    {
+      "relation_id": "mg:e0418ea9-665f-5f4b-94c1-265afbb0f0c5",
+      "source_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b@6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:solve",
+      "step_text_hash": "7bf124ff34928b25f4cb38c2be5895e52427820520ebe6b6db4d46332b828de2",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:e0418ea9-665f-5f4b-94c1-265afbb0f0c5",
+      "verification_level": "written_use_checked",
+      "actual_use": "Lax–Milgram 取 M=α=1 得唯一解和梯度估计，Poincaré 再给 L² 估计。由弱形式的定义，这正是所求解。"
+    },
+    {
+      "relation_id": "mg:3db078a8-8d72-5adb-8afc-d4acdfcbc932",
+      "source_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "target_id": "mg:07ebfc0e-dc7f-5ffb-8bb9-1e2031b8c32c",
+      "strict_eligible": true,
+      "target_statement_hash": "f67439bc2df8794709d3b3788611ef5a659a8b4bd23dd03744824748d0dc7990",
+      "source_version_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596@c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "route_id": "PDE202:PDE-POISSON",
+      "step_id": "PDE202:PDE-POISSON:solve",
+      "step_text_hash": "7bf124ff34928b25f4cb38c2be5895e52427820520ebe6b6db4d46332b828de2",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:3db078a8-8d72-5adb-8afc-d4acdfcbc932",
+      "verification_level": "written_use_checked",
+      "actual_use": "Lax–Milgram 取 M=α=1 得唯一解和梯度估计，Poincaré 再给 L² 估计。由弱形式的定义，这正是所求解。"
+    },
+    {
+      "relation_id": "mg:fc9d3543-f367-5c49-8ace-b161f49afb60",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:bounded-coercive",
+      "step_text_hash": "467b281cad96fd25ba0d4d492e9daff7831363f33c63199296b3602e022aa4f5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:fc9d3543-f367-5c49-8ace-b161f49afb60",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 V=H₀¹ 的梯度内积。令 Λ=ess sup‖A(x)‖op，则 |a_A(u,v)|≤Λ‖∇u‖₂‖∇v‖₂；逐点椭圆性积分得 a_A(u,u)≥α‖∇u‖₂²。对 L² 右端，Cauchy–Schwarz 和 Poincaré 给 ‖F‖_{∇,*}≤C_Ω‖f‖₂；对 H⁻¹ 用范数等价。"
+    },
+    {
+      "relation_id": "mg:8bc3ebc4-89de-52e9-8f76-6d1fe2d7d3fe",
+      "source_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6@0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:bounded-coercive",
+      "step_text_hash": "467b281cad96fd25ba0d4d492e9daff7831363f33c63199296b3602e022aa4f5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:8bc3ebc4-89de-52e9-8f76-6d1fe2d7d3fe",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 V=H₀¹ 的梯度内积。令 Λ=ess sup‖A(x)‖op，则 |a_A(u,v)|≤Λ‖∇u‖₂‖∇v‖₂；逐点椭圆性积分得 a_A(u,u)≥α‖∇u‖₂²。对 L² 右端，Cauchy–Schwarz 和 Poincaré 给 ‖F‖_{∇,*}≤C_Ω‖f‖₂；对 H⁻¹ 用范数等价。"
+    },
+    {
+      "relation_id": "mg:a2f7d2b7-426f-578c-b0ee-cc92d3cb8b95",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:bounded-coercive",
+      "step_text_hash": "467b281cad96fd25ba0d4d492e9daff7831363f33c63199296b3602e022aa4f5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:a2f7d2b7-426f-578c-b0ee-cc92d3cb8b95",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 V=H₀¹ 的梯度内积。令 Λ=ess sup‖A(x)‖op，则 |a_A(u,v)|≤Λ‖∇u‖₂‖∇v‖₂；逐点椭圆性积分得 a_A(u,u)≥α‖∇u‖₂²。对 L² 右端，Cauchy–Schwarz 和 Poincaré 给 ‖F‖_{∇,*}≤C_Ω‖f‖₂；对 H⁻¹ 用范数等价。"
+    },
+    {
+      "relation_id": "mg:fffa8139-d791-5bc3-b7f0-28a48438916d",
+      "source_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4@79eeb410afd33704718e2d44e5c9d1dc751a1f2cf85287a83dbb53c01e77b8c1",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:bounded-coercive",
+      "step_text_hash": "467b281cad96fd25ba0d4d492e9daff7831363f33c63199296b3602e022aa4f5",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:fffa8139-d791-5bc3-b7f0-28a48438916d",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 V=H₀¹ 的梯度内积。令 Λ=ess sup‖A(x)‖op，则 |a_A(u,v)|≤Λ‖∇u‖₂‖∇v‖₂；逐点椭圆性积分得 a_A(u,u)≥α‖∇u‖₂²。对 L² 右端，Cauchy–Schwarz 和 Poincaré 给 ‖F‖_{∇,*}≤C_Ω‖f‖₂；对 H⁻¹ 用范数等价。"
+    },
+    {
+      "relation_id": "mg:31854132-0c3d-59c2-a79e-132bc3879c4d",
+      "source_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:a0301f08-787c-5560-b5f3-90dbe92d0a2b@6264ec597e82ca44790c682504558f3b78a1ebe099dd629da721e0b232eff6b1",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:solve",
+      "step_text_hash": "d2ef2f663bb087ac39666c91506666686e74b709a23467a03d27e1c05e0b4b80",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:31854132-0c3d-59c2-a79e-132bc3879c4d",
+      "verification_level": "written_use_checked",
+      "actual_use": "Lax–Milgram 用上述 Λ、α 和 F 给存在唯一性及估计。对 φ∈C_c^∞，分布散度按 −div q 的作用 ∫q·∇φ 解释，q=A∇u∈L²；此处没有经典微分 A。"
+    },
+    {
+      "relation_id": "mg:294a64ab-4558-5937-98b0-845e2a065270",
+      "source_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+      "target_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "strict_eligible": true,
+      "target_statement_hash": "89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "source_version_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2@dade66cdf0327e3810ac417ea2472d1f0c43cdfd0cc956eaaf7179c8d3ababfd",
+      "route_id": "PDE202:PDE-DIVERGENCE",
+      "step_id": "PDE202:PDE-DIVERGENCE:solve",
+      "step_text_hash": "d2ef2f663bb087ac39666c91506666686e74b709a23467a03d27e1c05e0b4b80",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "有界 Lipschitz 足够；证明只要求有界开集。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:294a64ab-4558-5937-98b0-845e2a065270",
+      "verification_level": "written_use_checked",
+      "actual_use": "Lax–Milgram 用上述 Λ、α 和 F 给存在唯一性及估计。对 φ∈C_c^∞，分布散度按 −div q 的作用 ∫q·∇φ 解释，q=A∇u∈L²；此处没有经典微分 A。"
+    },
+    {
+      "relation_id": "mg:532e1c6e-1c0e-51b1-9a37-fb5477268c28",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PDE202:PDE-INTERVAL",
+      "step_id": "PDE202:PDE-INTERVAL:membership",
+      "step_text_hash": "d7117d7d6c789e09a91eab6db8efc7a7cdcf4b4907fd92c41fcbeed8ee31beaf",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:532e1c6e-1c0e-51b1-9a37-fb5477268c28",
+      "verification_level": "written_use_checked",
+      "actual_use": "多项式二阶导数为 −1，端点值均为零。函数及一阶导在 L²；区间迹为端点值，故 u∈H₀¹。"
+    },
+    {
+      "relation_id": "mg:7e9ff5ba-25cd-528a-b04d-1496609ab406",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "PDE202:PDE-INTERVAL",
+      "step_id": "PDE202:PDE-INTERVAL:identity",
+      "step_text_hash": "d03a0d824ee2eb7997acb94e5ecbf96522e561704f092be9a431bc03f5f81f57",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:7e9ff5ba-25cd-528a-b04d-1496609ab406",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 φ∈C_c^∞ 分部积分得 ∫u′φ′=−∫u″φ=∫φ；对 v∈H₀¹ 由强逼近及两边连续性延拓。"
+    },
+    {
+      "relation_id": "mg:3b5b579f-c153-53ba-966a-cad1d462c351",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-INTERVAL",
+      "step_id": "PDE202:PDE-INTERVAL:identity",
+      "step_text_hash": "d03a0d824ee2eb7997acb94e5ecbf96522e561704f092be9a431bc03f5f81f57",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:3b5b579f-c153-53ba-966a-cad1d462c351",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 φ∈C_c^∞ 分部积分得 ∫u′φ′=−∫u″φ=∫φ；对 v∈H₀¹ 由强逼近及两边连续性延拓。"
+    },
+    {
+      "relation_id": "mg:55ab5583-fe25-5c7a-8798-6714ed823fdd",
+      "source_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6",
+      "target_id": "mg:20736c2d-f7b4-57a9-adc8-9041a85d81aa",
+      "strict_eligible": true,
+      "target_statement_hash": "66abd86a4bb721ede59ca8f4e44f926a6360f687554af1c96f2586c3966c674f",
+      "source_version_id": "mg:4ff90010-69a0-55a0-9458-0684557e25d6@0482ff6578619c0ba40d646bc3ecf5b9150e6546d704f3e623b5d0db7f3bc509",
+      "route_id": "PDE202:PDE-INTERVAL",
+      "step_id": "PDE202:PDE-INTERVAL:energy",
+      "step_text_hash": "517b0acf41d66be66e83c49df7f3244a7112f7f8a5878bfd1a0498cca4ceb768",
+      "conditions": [
+        "Ω=(0,1)，右端恒为 1。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:55ab5583-fe25-5c7a-8798-6714ed823fdd",
+      "verification_level": "written_use_checked",
+      "actual_use": "直接积分得 ∫|u′|²=∫u=1/12，代入 J。对任意 v∈H₀¹ 展开平方并用弱式抵消线性项，J(u+v)−J(u)=½‖v′‖₂²。若另一弱解与 u 的差 w，取 w 作测试得 ‖w′‖₂=0；Poincaré 给 w=0。"
+    },
+    {
+      "relation_id": "mg:edc61640-792d-5a0d-922a-163190c06693",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PDE202:PDE-JUMP-COEFF",
+      "step_id": "PDE202:PDE-JUMP-COEFF:solve-flux",
+      "step_text_hash": "ba2b9b934afd586d6f9533da70f2c7073ac304d9c003322ed3b35cfd2892e942",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:edc61640-792d-5a0d-922a-163190c06693",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 q=c−x。以 u(0)=0 积分，u(1)=0 要求 (3/4)c−5/16=0，故 c=5/12。u 为连续分段二次，端点为零；分段积分边界项因 u 连续而相消，弱导为 q/a∈L²。由区间迹 u∈H₀¹。"
+    },
+    {
+      "relation_id": "mg:6f3b34aa-4dda-5ec0-8c5a-c12cf41b1c64",
+      "source_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:13bc3578-2767-513f-bbf9-b14d0dab282c@0b4260bc9de622010961281620ae48c829cc170a4abaec4f5318d5f933fd42b2",
+      "route_id": "PDE202:PDE-JUMP-COEFF",
+      "step_id": "PDE202:PDE-JUMP-COEFF:solve-flux",
+      "step_text_hash": "ba2b9b934afd586d6f9533da70f2c7073ac304d9c003322ed3b35cfd2892e942",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:6f3b34aa-4dda-5ec0-8c5a-c12cf41b1c64",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 q=c−x。以 u(0)=0 积分，u(1)=0 要求 (3/4)c−5/16=0，故 c=5/12。u 为连续分段二次，端点为零；分段积分边界项因 u 连续而相消，弱导为 q/a∈L²。由区间迹 u∈H₀¹。"
+    },
+    {
+      "relation_id": "mg:8d5b5bd6-319d-5bf7-8879-63b9a9124c2d",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "PDE202:PDE-JUMP-COEFF",
+      "step_id": "PDE202:PDE-JUMP-COEFF:test",
+      "step_text_hash": "68e960eb4ee2377f9966f46e0fd43d5f1cc2c2abfb8e9b902c4a3fa4ed0f6a85",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:8d5b5bd6-319d-5bf7-8879-63b9a9124c2d",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意紧支撑 φ，∫a u′φ′=∫qφ′=∫φ。通量连续，所以分段积分没有界面 Dirac 项。由测试函数的 H¹ 逼近延拓至所有 H₀¹；系数满足 1≤a≤2，一致椭圆定理给唯一性。"
+    },
+    {
+      "relation_id": "mg:7de8fdc3-64e9-5abc-93a5-847a4be690df",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-JUMP-COEFF",
+      "step_id": "PDE202:PDE-JUMP-COEFF:test",
+      "step_text_hash": "68e960eb4ee2377f9966f46e0fd43d5f1cc2c2abfb8e9b902c4a3fa4ed0f6a85",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:7de8fdc3-64e9-5abc-93a5-847a4be690df",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意紧支撑 φ，∫a u′φ′=∫qφ′=∫φ。通量连续，所以分段积分没有界面 Dirac 项。由测试函数的 H¹ 逼近延拓至所有 H₀¹；系数满足 1≤a≤2，一致椭圆定理给唯一性。"
+    },
+    {
+      "relation_id": "mg:71e108da-b878-5581-bf85-23d57c499b70",
+      "source_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "target_id": "mg:5c8d71c5-2186-5f10-8679-5a37824b0869",
+      "strict_eligible": true,
+      "target_statement_hash": "60b63f36c251cf430d1d51a1d9d9dc6c7551d32cf3ede9b171e21509d53edf3f",
+      "source_version_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c@89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "route_id": "PDE202:PDE-JUMP-COEFF",
+      "step_id": "PDE202:PDE-JUMP-COEFF:test",
+      "step_text_hash": "68e960eb4ee2377f9966f46e0fd43d5f1cc2c2abfb8e9b902c4a3fa4ed0f6a85",
+      "conditions": [
+        "Ω=(0,1)，界面处 a 的单点值无影响。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:elliptic"
+      ],
+      "review_id": "PDE202:mg:71e108da-b878-5581-bf85-23d57c499b70",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任意紧支撑 φ，∫a u′φ′=∫qφ′=∫φ。通量连续，所以分段积分没有界面 Dirac 项。由测试函数的 H¹ 逼近延拓至所有 H₀¹；系数满足 1≤a≤2，一致椭圆定理给唯一性。"
+    },
+    {
+      "relation_id": "mg:f89ff05a-e9dc-5969-9d9f-c1a19edd7e5b",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:zero",
+      "step_text_hash": "628c3ac8a7bbb640d03717b168280482f74d1cdad05418d8c290879fe2eab3e7",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:f89ff05a-e9dc-5969-9d9f-c1a19edd7e5b",
+      "verification_level": "written_use_checked",
+      "actual_use": "取包含闭 Ω 的立方体 Q。对测试函数作光滑零延拓到 Q，H¹ 范数保持。对逼近 u 的测试列，延拓列在 H¹(Q) 中 Cauchy；Hilbert 完备性给极限，L² 部分为 u 的零延拓，且函数与梯度范数由取极限保持。"
+    },
+    {
+      "relation_id": "mg:7fed2e2e-edc5-5367-837e-37f44f578815",
+      "source_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6@ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:zero",
+      "step_text_hash": "628c3ac8a7bbb640d03717b168280482f74d1cdad05418d8c290879fe2eab3e7",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:7fed2e2e-edc5-5367-837e-37f44f578815",
+      "verification_level": "written_use_checked",
+      "actual_use": "取包含闭 Ω 的立方体 Q。对测试函数作光滑零延拓到 Q，H¹ 范数保持。对逼近 u 的测试列，延拓列在 H¹(Q) 中 Cauchy；Hilbert 完备性给极限，L² 部分为 u 的零延拓，且函数与梯度范数由取极限保持。"
+    },
+    {
+      "relation_id": "mg:afa71e29-fcb3-5dfb-a3d6-50673796e78e",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:cell",
+      "step_text_hash": "a04154bc7b4b44cefdfa98182c81758afa0943fddc009b9d94f70d0b90c3ac70",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:afa71e29-fcb3-5dfb-a3d6-50673796e78e",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 Q 分成边长 h 的有限小立方。对每个小立方及坐标 i，E_i 为该坐标区间平均。Jensen（对平均用 Cauchy–Schwarz）与逐线 Newton–Leibniz 给 |w(x)−E_i w(x)|²≤h∫_{I_i}|∂ᵢw|²，固定其他坐标；积分得 ‖(I−E_i)w‖₂≤h‖∂ᵢw‖₂。E_i 为 L² 收缩。以 I−E₁⋯Eₙ=Σ_i E₁⋯E_{i−1}(I−E_i) 逐项估计，得单立方误差≤h√n‖∇w‖₂。平方后求和，P_h=E₁⋯Eₙ 即各立方的分片平均。对零延拓极限由测试列与 P_h 连续性传递估计。"
+    },
+    {
+      "relation_id": "mg:2aea391c-f6f2-5f03-9e75-e8dab809a52d",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:cell",
+      "step_text_hash": "a04154bc7b4b44cefdfa98182c81758afa0943fddc009b9d94f70d0b90c3ac70",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:2aea391c-f6f2-5f03-9e75-e8dab809a52d",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 Q 分成边长 h 的有限小立方。对每个小立方及坐标 i，E_i 为该坐标区间平均。Jensen（对平均用 Cauchy–Schwarz）与逐线 Newton–Leibniz 给 |w(x)−E_i w(x)|²≤h∫_{I_i}|∂ᵢw|²，固定其他坐标；积分得 ‖(I−E_i)w‖₂≤h‖∂ᵢw‖₂。E_i 为 L² 收缩。以 I−E₁⋯Eₙ=Σ_i E₁⋯E_{i−1}(I−E_i) 逐项估计，得单立方误差≤h√n‖∇w‖₂。平方后求和，P_h=E₁⋯Eₙ 即各立方的分片平均。对零延拓极限由测试列与 P_h 连续性传递估计。"
+    },
+    {
+      "relation_id": "mg:387e51b2-a585-5208-a97f-650345ccd88f",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:cell",
+      "step_text_hash": "a04154bc7b4b44cefdfa98182c81758afa0943fddc009b9d94f70d0b90c3ac70",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:387e51b2-a585-5208-a97f-650345ccd88f",
+      "verification_level": "written_use_checked",
+      "actual_use": "将 Q 分成边长 h 的有限小立方。对每个小立方及坐标 i，E_i 为该坐标区间平均。Jensen（对平均用 Cauchy–Schwarz）与逐线 Newton–Leibniz 给 |w(x)−E_i w(x)|²≤h∫_{I_i}|∂ᵢw|²，固定其他坐标；积分得 ‖(I−E_i)w‖₂≤h‖∂ᵢw‖₂。E_i 为 L² 收缩。以 I−E₁⋯Eₙ=Σ_i E₁⋯E_{i−1}(I−E_i) 逐项估计，得单立方误差≤h√n‖∇w‖₂。平方后求和，P_h=E₁⋯Eₙ 即各立方的分片平均。对零延拓极限由测试列与 P_h 连续性传递估计。"
+    },
+    {
+      "relation_id": "mg:57b5afa2-9e7a-52eb-aef0-3898825312d4",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "strict_eligible": true,
+      "target_statement_hash": "e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "PDE202:PDE-RELLICH",
+      "step_id": "PDE202:PDE-RELLICH:compact",
+      "step_text_hash": "b1604d45f2582bcd90bbf037d595a833c026067b57ea9badf56dc441bcf459e2",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:compact"
+      ],
+      "review_id": "PDE202:mg:57b5afa2-9e7a-52eb-aef0-3898825312d4",
+      "verification_level": "written_use_checked",
+      "actual_use": "H₀¹ 有界集合的零延拓梯度一致有界，取 h 足够小使平均误差统一小于给定 ε。P_h 的像是有限维有界集，在 L² 中有有限 ε 网（归一化示性函数给欧氏坐标），故原集合全有界。L²(Q) 完备，闭包紧（或依次取有限 2⁻ʲ 网抽 Cauchy 子列），限制回 Ω 保持收敛。连续嵌入由 H¹ 范数直接控制 L²。"
+    },
+    {
+      "relation_id": "mg:22c89e51-43a3-5d02-baf5-9c4800a173b7",
+      "source_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c@89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:operator",
+      "step_text_hash": "2f6d654a1513af417d95ef5572961d2269681f4ae632c7d5dc04c02d8ad95d43",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:22c89e51-43a3-5d02-baf5-9c4800a173b7",
+      "verification_level": "written_use_checked",
+      "actual_use": "由弱问题线性和唯一性得 S 线性，由一致椭圆解的先验界得 ‖Sf‖∇≤C_Ω‖f‖₂/α。等价梯度范数和 H¹ 范数保证同一有界性。"
+    },
+    {
+      "relation_id": "mg:64a58f34-f369-5354-b8d9-c7a74f5dc65e",
+      "source_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:4e68c3ea-c4d5-578c-b75c-58fbded33311@e392c85551576cf02b563fd1ccf8f7692020a9b2b6b6b5c121f1ac414e8323d3",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:operator",
+      "step_text_hash": "2f6d654a1513af417d95ef5572961d2269681f4ae632c7d5dc04c02d8ad95d43",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:64a58f34-f369-5354-b8d9-c7a74f5dc65e",
+      "verification_level": "written_use_checked",
+      "actual_use": "由弱问题线性和唯一性得 S 线性，由一致椭圆解的先验界得 ‖Sf‖∇≤C_Ω‖f‖₂/α。等价梯度范数和 H¹ 范数保证同一有界性。"
+    },
+    {
+      "relation_id": "mg:931045aa-01b2-5fac-a2df-8483bb081f69",
+      "source_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:34d377de-2c61-5e31-870a-c226f77c3df9@41b249e6e078932da51bec025eaed7ba79c3af3bb3d37510a14a11ee243bfffb",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:symmetry",
+      "step_text_hash": "f30e03fd7e2640c800f8e12105f2cca64abc51b9f63319220651e5aa307181fd",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:931045aa-01b2-5fac-a2df-8483bb081f69",
+      "verification_level": "written_use_checked",
+      "actual_use": "置 u=Sf、w=Sg，分别用 w、u 作测试，得 (f,w)=a_A(u,w)=a_A(w,u)=(g,u)。所以 R 自伴；(f,Rf)=a_A(u,u)≥0。若 Rf=0，则 u=0 a.e.，弱导也为零，故 f 对全部测试函数的积分为零，由正则分布单射得 f=0。"
+    },
+    {
+      "relation_id": "mg:25ac4330-d0bb-5532-a5ae-d7dad9c02c50",
+      "source_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:f6ff8287-0a81-5193-92cb-cc7599679814@101607d94f664eeb9fa4661f3045d07a801bf223677eb8c65f91bac23314c88d",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:symmetry",
+      "step_text_hash": "f30e03fd7e2640c800f8e12105f2cca64abc51b9f63319220651e5aa307181fd",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:25ac4330-d0bb-5532-a5ae-d7dad9c02c50",
+      "verification_level": "written_use_checked",
+      "actual_use": "置 u=Sf、w=Sg，分别用 w、u 作测试，得 (f,w)=a_A(u,w)=a_A(w,u)=(g,u)。所以 R 自伴；(f,Rf)=a_A(u,u)≥0。若 Rf=0，则 u=0 a.e.，弱导也为零，故 f 对全部测试函数的积分为零，由正则分布单射得 f=0。"
+    },
+    {
+      "relation_id": "mg:1198ed7f-a769-5433-9b8e-9e8b2aa530c5",
+      "source_id": "mg:f420b3fd-cb3f-514f-b56e-6cff4cd0829c",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:f420b3fd-cb3f-514f-b56e-6cff4cd0829c@76b79b29b378bc344088c5a2a1c9ec4df8342793edd0e3a2a0ae946d2e988622",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:symmetry",
+      "step_text_hash": "f30e03fd7e2640c800f8e12105f2cca64abc51b9f63319220651e5aa307181fd",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:1198ed7f-a769-5433-9b8e-9e8b2aa530c5",
+      "verification_level": "written_use_checked",
+      "actual_use": "置 u=Sf、w=Sg，分别用 w、u 作测试，得 (f,w)=a_A(u,w)=a_A(w,u)=(g,u)。所以 R 自伴；(f,Rf)=a_A(u,u)≥0。若 Rf=0，则 u=0 a.e.，弱导也为零，故 f 对全部测试函数的积分为零，由正则分布单射得 f=0。"
+    },
+    {
+      "relation_id": "mg:e7fdeecf-d52b-5c86-9196-b95bb8262d0b",
+      "source_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:d257e3c9-13e3-5dab-b958-7b24eceab8dc@e31bec285b459258e656abea35b0c77608d30ba5c7a522f305ae6f678a682e0d",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:compact",
+      "step_text_hash": "aed2ad9db4d6ac272162a0c536500c50fcc0ecb9fa1724ac0c27e0db485f8db2",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:e7fdeecf-d52b-5c86-9196-b95bb8262d0b",
+      "verification_level": "written_use_checked",
+      "actual_use": "任取 L² 有界序列，其 S 像在 H₀¹ 有界，应用紧嵌入抽得 L² 收敛子列，故 R 紧。该步骤独立于存在唯一性和有界性。"
+    },
+    {
+      "relation_id": "mg:e075bf64-2c59-509f-8fec-1ec7f4157433",
+      "source_id": "mg:c1596d23-a70e-5c58-aed1-f9c089e99dcf",
+      "target_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "strict_eligible": true,
+      "target_statement_hash": "e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "source_version_id": "mg:c1596d23-a70e-5c58-aed1-f9c089e99dcf@cfbd4a761ae28656cc06da1f888026739cf2236a34a56d92d5e4a70af6da1239",
+      "route_id": "PDE202:PDE-RESOLVENT",
+      "step_id": "PDE202:PDE-RESOLVENT:compact",
+      "step_text_hash": "aed2ad9db4d6ac272162a0c536500c50fcc0ecb9fa1724ac0c27e0db485f8db2",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "A 实对称、有界可测、一致椭圆；只考虑齐次 Dirichlet 主部。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:e075bf64-2c59-509f-8fec-1ec7f4157433",
+      "verification_level": "written_use_checked",
+      "actual_use": "任取 L² 有界序列，其 S 像在 H₀¹ 有界，应用紧嵌入抽得 L² 收敛子列，故 R 紧。该步骤独立于存在唯一性和有界性。"
+    },
+    {
+      "relation_id": "mg:014b9ece-234d-542c-8382-698da4107170",
+      "source_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61",
+      "target_id": "mg:f28641fb-b060-5ba7-95e1-6f5329b439a7",
+      "strict_eligible": true,
+      "target_statement_hash": "41d882b4ff0d8875e26e0a3d8360dd19267b03826d19b60216b549b36ba6a332",
+      "source_version_id": "mg:5b3b723b-3cbf-5b7a-bb96-c1aa7b40ee61@e988563d5b90dc6dc71ac53d63975becebffc548ee82416a7811679fd76eb5ef",
+      "route_id": "PDE202:PDE-SPECTRAL",
+      "step_id": "PDE202:PDE-SPECTRAL:identification",
+      "step_text_hash": "55474b9dfd764abf098a2718e6cb1c8734fca87080ad244c98e6596a50ef5503",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "只指本批齐次对称椭圆弱特征问题；不构造一般无界算子谱。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:014b9ece-234d-542c-8382-698da4107170",
+      "verification_level": "written_use_checked",
+      "actual_use": "正性给非零特征值 μ>0。若 R e=μe，则 e=μ⁻¹Se（按 L² 等价类识别），从而 e∈H₀¹；代入 Se 的弱式。若弱特征式成立，则 μe 满足右端 e 的弱方程，唯一性给 Re=μe。"
+    },
+    {
+      "relation_id": "mg:590a6932-5e4c-563a-a923-fc1317e32ae9",
+      "source_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c",
+      "target_id": "mg:f28641fb-b060-5ba7-95e1-6f5329b439a7",
+      "strict_eligible": true,
+      "target_statement_hash": "41d882b4ff0d8875e26e0a3d8360dd19267b03826d19b60216b549b36ba6a332",
+      "source_version_id": "mg:00cedb69-5ca8-560c-bf2d-4fba9490401c@89ddbb902cc5a583af6443aeb09710b3b701c58fa9941268ba0e66c31f67c888",
+      "route_id": "PDE202:PDE-SPECTRAL",
+      "step_id": "PDE202:PDE-SPECTRAL:identification",
+      "step_text_hash": "55474b9dfd764abf098a2718e6cb1c8734fca87080ad244c98e6596a50ef5503",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "只指本批齐次对称椭圆弱特征问题；不构造一般无界算子谱。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:590a6932-5e4c-563a-a923-fc1317e32ae9",
+      "verification_level": "written_use_checked",
+      "actual_use": "正性给非零特征值 μ>0。若 R e=μe，则 e=μ⁻¹Se（按 L² 等价类识别），从而 e∈H₀¹；代入 Se 的弱式。若弱特征式成立，则 μe 满足右端 e 的弱方程，唯一性给 Re=μe。"
+    },
+    {
+      "relation_id": "mg:d56fe738-62e7-5b6d-bdb8-6eb8fa5fee43",
+      "source_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0",
+      "target_id": "mg:f28641fb-b060-5ba7-95e1-6f5329b439a7",
+      "strict_eligible": true,
+      "target_statement_hash": "41d882b4ff0d8875e26e0a3d8360dd19267b03826d19b60216b549b36ba6a332",
+      "source_version_id": "mg:744010da-c432-5ccd-b7b7-c00e5e5980a0@2d69740dd8daaf075c9677ccc3673fe806415f741b021e3501200f7bbf3463e6",
+      "route_id": "PDE202:PDE-SPECTRAL",
+      "step_id": "PDE202:PDE-SPECTRAL:apply-spectrum",
+      "step_text_hash": "f341f6315d8afa96da338a2aff84c287f06ad0e76a99020549fb16f7685be051",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "Ω 为有界开集。无需边界光滑、连通或迹定理。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "只指本批齐次对称椭圆弱特征问题；不构造一般无界算子谱。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "pde:spectral"
+      ],
+      "review_id": "PDE202:mg:d56fe738-62e7-5b6d-bdb8-6eb8fa5fee43",
+      "verification_level": "written_use_checked",
+      "actual_use": "由已证 R 紧自伴，调用紧自伴范数展开，得非零谱有限重数、唯一可能聚点 0，并由 ker R=0 得特征向量闭张成 L²。倒数给此弱特征问题的离散特征值；不推出模态具有 C² 正则性。"
+    },
+    {
+      "relation_id": "mg:547f4ee1-ffbd-51e7-abbe-2af5cfa44cb6",
+      "source_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+      "target_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "strict_eligible": true,
+      "target_statement_hash": "e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "source_version_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2@dade66cdf0327e3810ac417ea2472d1f0c43cdfd0cc956eaaf7179c8d3ababfd",
+      "route_id": "PDE202:definition:PDE-WEAKDERIV",
+      "step_id": "PDE202:definition:PDE-WEAKDERIV:PDE-TEST",
+      "step_text_hash": "11238296f87ef71685954a56b342f63af6a2e30d4953757f252eb9fe4c597614",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:weak"
+      ],
+      "review_id": "PDE202:mg:547f4ee1-ffbd-51e7-abbe-2af5cfa44cb6",
+      "verification_level": "definition_checked",
+      "actual_use": "弱导数积分恒等式在开集测试函数上量化。"
+    },
+    {
+      "relation_id": "mg:24ff5cfe-67f8-58ac-b660-9215ab6c3112",
+      "source_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8",
+      "target_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+      "strict_eligible": true,
+      "target_statement_hash": "c0cda29d1d48e0e481c770a9f1000da0e15d084df2fc1fbc11e3530bb956f635",
+      "source_version_id": "mg:bf7909ec-5c77-50cc-ad91-87bcc07535e8@e0b032d3d673ab63677301b62389a5193589a79d889d2d50f7c57f2e613ce779",
+      "route_id": "PDE202:definition:PDE-W1P",
+      "step_id": "PDE202:definition:PDE-W1P:PDE-WEAKDERIV",
+      "step_text_hash": "b874e5bbdb36adc4352cff82a63182edd38e1e1b14b93b90aed894534688a208",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。在有限测度紧集上 Lᵖ 控制 L¹。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:24ff5cfe-67f8-58ac-b660-9215ab6c3112",
+      "verification_level": "definition_checked",
+      "actual_use": "Sobolev 成员要求所定义的各弱偏导属于 Lᵖ。"
+    },
+    {
+      "relation_id": "mg:e1f710e9-3c4e-5c9f-ac33-d850a723d740",
+      "source_id": "mg:cb2c7ed4-7dc5-544a-be38-b53b524d80cb",
+      "target_id": "mg:030cfd55-c79a-534f-8086-3478fdb0d579",
+      "strict_eligible": true,
+      "target_statement_hash": "c0cda29d1d48e0e481c770a9f1000da0e15d084df2fc1fbc11e3530bb956f635",
+      "source_version_id": "mg:cb2c7ed4-7dc5-544a-be38-b53b524d80cb@5a0d76bb93f3e3569aacfc71cd0a5f95bec026de3c09e8aab464539bb097d025",
+      "route_id": "PDE202:definition:PDE-W1P",
+      "step_id": "PDE202:definition:PDE-W1P:K-CB2C7ED47D",
+      "step_text_hash": "b874e5bbdb36adc4352cff82a63182edd38e1e1b14b93b90aed894534688a208",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "1≤p≤∞。在有限测度紧集上 Lᵖ 控制 L¹。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:e1f710e9-3c4e-5c9f-ac33-d850a723d740",
+      "verification_level": "definition_checked",
+      "actual_use": "有限 p 时用已有的 Lᵖ 等价类与积分范数；p=∞ 用本性上确界范数。"
+    },
+    {
+      "relation_id": "mg:4156e842-94d0-5a80-b555-56cd72a039f7",
+      "source_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2",
+      "target_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "strict_eligible": true,
+      "target_statement_hash": "0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "source_version_id": "mg:e19f8a9e-16ff-537a-a3aa-3d07b4d92cb2@dade66cdf0327e3810ac417ea2472d1f0c43cdfd0cc956eaaf7179c8d3ababfd",
+      "route_id": "PDE202:definition:PDE-H01",
+      "step_id": "PDE202:definition:PDE-H01:PDE-TEST",
+      "step_text_hash": "51d72ada4a52e04976addb78aeec123f01bf7927a50abcdc6ab586702c3897ca",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:4156e842-94d0-5a80-b555-56cd72a039f7",
+      "verification_level": "definition_checked",
+      "actual_use": "以 C_c^∞(Ω) 为取闭包的子空间。"
+    },
+    {
+      "relation_id": "mg:979a982e-d741-5e97-80dc-002091ab5153",
+      "source_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6",
+      "target_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "strict_eligible": true,
+      "target_statement_hash": "0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "source_version_id": "mg:6d514564-4841-58c1-a706-c6ebb430e9c6@ea92f5f5e13c68fc62b6fc701e8afad85efb3c9001d58057c0730ce19033584a",
+      "route_id": "PDE202:definition:PDE-H01",
+      "step_id": "PDE202:definition:PDE-H01:PDE-H1",
+      "step_text_hash": "51d72ada4a52e04976addb78aeec123f01bf7927a50abcdc6ab586702c3897ca",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:spaces"
+      ],
+      "review_id": "PDE202:mg:979a982e-d741-5e97-80dc-002091ab5153",
+      "verification_level": "definition_checked",
+      "actual_use": "闭包范数与环境空间为 H¹。"
+    },
+    {
+      "relation_id": "mg:684614b7-09ae-574d-a8fa-d489a45ac066",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "strict_eligible": true,
+      "target_statement_hash": "79eeb410afd33704718e2d44e5c9d1dc751a1f2cf85287a83dbb53c01e77b8c1",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:definition:PDE-HMINUS1",
+      "step_id": "PDE202:definition:PDE-HMINUS1:PDE-H01",
+      "step_text_hash": "9e20a57789a5927f8a70d747d5bfef0c04be83efa896cd407676242da480d886",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。",
+        "梯度对偶范数的写法限于有界 Ω。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:684614b7-09ae-574d-a8fa-d489a45ac066",
+      "verification_level": "definition_checked",
+      "actual_use": "取 H₀¹ 的连续线性对偶。"
+    },
+    {
+      "relation_id": "mg:e07c21fd-5e5d-5300-ab81-c7a4b52f6483",
+      "source_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002",
+      "target_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "strict_eligible": true,
+      "target_statement_hash": "c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "source_version_id": "mg:ef6996ea-a65b-53a2-92a4-8f1e5d9dd002@0e597e455df1a0f0917a0a1d971eac0dff3fe915d00c73ee77c47781b5c0ae84",
+      "route_id": "PDE202:definition:PDE-POISSON-FORM",
+      "step_id": "PDE202:definition:PDE-POISSON-FORM:PDE-H01",
+      "step_text_hash": "ee7d3a74eac242c4b407786495bec32df31f56e09dfa534f4230e81020d5667b",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:e07c21fd-5e5d-5300-ab81-c7a4b52f6483",
+      "verification_level": "definition_checked",
+      "actual_use": "解空间与测试空间均为 H₀¹。"
+    },
+    {
+      "relation_id": "mg:0630315d-50a4-5b38-ba14-2248b0f0d816",
+      "source_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4",
+      "target_id": "mg:04e8e464-d561-5e7a-aacc-1917fb7d8596",
+      "strict_eligible": true,
+      "target_statement_hash": "c0a9b5a5555b444d4593be4f971ca547094334cbdbb4e73170aeaa04ffcfb30e",
+      "source_version_id": "mg:11dfe256-fe7b-5207-a503-c28f44ef91f4@79eeb410afd33704718e2d44e5c9d1dc751a1f2cf85287a83dbb53c01e77b8c1",
+      "route_id": "PDE202:definition:PDE-POISSON-FORM",
+      "step_id": "PDE202:definition:PDE-POISSON-FORM:PDE-HMINUS1",
+      "step_text_hash": "ee7d3a74eac242c4b407786495bec32df31f56e09dfa534f4230e81020d5667b",
+      "conditions": [
+        "Ω⊂ℝⁿ 为开集，n≥1，Lebesgue 测度；函数按 a.e. 相等取商。可取实或复值。",
+        "本批 Dirichlet 主线取实函数、实系数。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "pde:dirichlet"
+      ],
+      "review_id": "PDE202:mg:0630315d-50a4-5b38-ba14-2248b0f0d816",
+      "verification_level": "definition_checked",
+      "actual_use": "推广版以 H₀¹ 的连续对偶元素作为右端。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

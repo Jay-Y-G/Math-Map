@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "54befd394cc8d203daf5a213b25dcdf601eadb8f91429b109ec40088ab9b8954",
+  "routes": {
+    "audit_v247_HR:definition:GT-HAMILTON": {
+      "target_id": "mg:effaf357-badb-5878-8460-e6e07d4f2e48",
+      "content_hash": "563e3d2957673fdaa3c7d42784583811189ebab83e1bdf0c50ea75dfd8405537",
+      "steps": {
+        "audit_v247_HR:definition:GT-HAMILTON:mg:045248cf-7a53-5d63-88c2-b6d1c541e605": {
+          "path": [
+            "statement"
+          ],
+          "text": "Hamilton圈",
+          "offset": 33
+        },
+        "audit_v247_HR:definition:GT-HAMILTON:mg:99b24a57-52f9-5bac-9a01-8c65a01231ad": {
+          "path": [
+            "statement"
+          ],
+          "text": "d(u)+d(v)≥n",
+          "offset": 19
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:045248cf-7a53-5d63-88c2-b6d1c541e605",
+      "source_id": "mg:a5eb7dcf-5e5a-51a3-9001-389faf634e67",
+      "target_id": "mg:effaf357-badb-5878-8460-e6e07d4f2e48",
+      "strict_eligible": true,
+      "source_version_id": "mg:a5eb7dcf-5e5a-51a3-9001-389faf634e67@d5f73e7c60bf4f8ec697e25bb381de3746ccddbe01fd2878bdd5ab0927209def",
+      "target_statement_hash": "8292110562e1a779f03b565c97c322336c632b7a6c445f710d559f6b31567220",
+      "conditions": [
+        "简单无向；n≥3；仅充分，例C₅为Hamilton但δ=2<2.5"
+      ],
+      "route_id": "audit_v247_HR:definition:GT-HAMILTON",
+      "step_id": "audit_v247_HR:definition:GT-HAMILTON:mg:045248cf-7a53-5d63-88c2-b6d1c541e605",
+      "step_text_hash": "ab23adfdff9f3864d5e3a655100ed8913e2368f527f94476791c0bf237df526f",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v247_HR:relation:mg:045248cf-7a53-5d63-88c2-b6d1c541e605",
+      "evidence_refs": [
+        "gov247:frieze:hamilton",
+        "v17gt:d1",
+        "v17gt:ham"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "目标陈述用“圈”的定义；选用路线按简单路径和圈的条件核对绕行，不调用关于游走的推导定理。"
+    },
+    {
+      "relation_id": "mg:99b24a57-52f9-5bac-9a01-8c65a01231ad",
+      "source_id": "mg:41d91d5d-4bfe-5011-8b58-ff1faef12f4c",
+      "target_id": "mg:effaf357-badb-5878-8460-e6e07d4f2e48",
+      "strict_eligible": true,
+      "source_version_id": "mg:41d91d5d-4bfe-5011-8b58-ff1faef12f4c@4f43d5cad79cb3ef22b7c6f37c88c4f811ce041453058e7108ca8d748214ed4e",
+      "target_statement_hash": "8292110562e1a779f03b565c97c322336c632b7a6c445f710d559f6b31567220",
+      "conditions": [
+        "简单无向；n≥3；仅充分，例C₅为Hamilton但δ=2<2.5"
+      ],
+      "route_id": "audit_v247_HR:definition:GT-HAMILTON",
+      "step_id": "audit_v247_HR:definition:GT-HAMILTON:mg:99b24a57-52f9-5bac-9a01-8c65a01231ad",
+      "step_text_hash": "868e133f5fb819b05cca1a52e60ce1dd705b0fe72442b467ebbd5318bcf833b9",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v247_HR:relation:mg:99b24a57-52f9-5bac-9a01-8c65a01231ad",
+      "evidence_refs": [
+        "gov247:frieze:hamilton",
+        "v17gt:d1",
+        "v17gt:ham"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "度和条件使用简单图的度数，即相异邻点的数量。定位只覆盖该定义，不把握手引理计作证明输入。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

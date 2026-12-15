@@ -1,0 +1,2418 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "31c74d9493419b4bf4dd2e9aefec7ac05613cc50b0eee89ed11bb3b17bf9a16c",
+  "routes": {
+    "VB:vb-transition": {
+      "target_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51",
+      "content_hash": "f9e1ae58f818eeb5a677f1c877d97af661666fc2eb2890846c788ae51cafaae2",
+      "steps": {
+        "VB:vb-transition:identity": {
+          "text": "[identity] gᵢⱼ 从 φᵢφⱼ⁻¹ 取纤维分量，复合时中间坐标抵消，给三重交的恒等式。取 k=i 得 gⱼᵢ=gᵢⱼ⁻¹。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-frame": {
+      "target_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "content_hash": "8876bdac0aa50413a5a442533a4ea95071621c65720ab1d1b3bba09bf9c63cfd",
+      "steps": {
+        "VB:vb-frame:proof": {
+          "text": "[proof] 平凡化的逆将标准基送为光滑截面。反之，给定全局标架，所列逐纤维线性映射在每个局部坐标中是光滑的可逆矩阵 A(x)；逆矩阵光滑，故是全局光滑丛同构。单个非零截面在 r>1 时只给一个方向。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-operations": {
+      "target_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "content_hash": "e6ee2c1f8721c930a925a3138f217ce3d11106a10a0dfd45d1ba20f367ee010f",
+      "steps": {
+        "VB:vb-operations:coordinates": {
+          "text": "[coordinates] 拉回坐标用 (y,v)，因 f(y)∈Uᵢ，变换矩阵是原矩阵与 f 复合。直和逐块变换；对偶变换由保持配对 λᵀv 得逆转置。三种矩阵均满足 cocycle，给光滑总空间；对应拉回丛同构的构造逐纤维，拉回保持零截面、直和、对偶及原截面的光滑性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-metric": {
+      "target_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847",
+      "content_hash": "147bd7b8b10c7df1959dce73988ba3b76cb244afa65a32b5d1ff48799d82a6ff",
+      "steps": {
+        "VB:vb-metric:patch": {
+          "text": "[patch] 对平凡化开覆盖取局部有限非负分片单位，支撑在相应开集。带权项延零在开集外光滑，因为对应支撑的补集开且权函数在其上为零；局部有限求和光滑。对任意非零 v，每项非负且至少一个正权重使一项为正。原 DR-PARTITION 仅登记二开覆盖；这里明确引用 Lee 的任意开覆盖版本。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-orientation": {
+      "target_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "content_hash": "794f853dfb8ff081c9754de52408837707cad8210aa489a15a8579c2f5303480",
+      "steps": {
+        "VB:vb-orientation:adapt": {
+          "text": "[adapt] 给定定向，缩小局部坐标使符号常值。若符号负，将第一坐标反号得正向平凡化，于是正向标架之间的过渡行列式正。反之，正过渡令各片由标准基给出的定向在交集上一致并胶合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-orientation:tangent": {
+          "text": "[tangent] 对 TM，坐标过渡是坐标变换的 Jacobian，正过渡等价于流形定向。一般丛的符号数据属于丛自身；可定向的底空间仍能承载不可定向丛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 90
+        }
+      }
+    },
+    "VB:vb-oriented-operations": {
+      "target_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7",
+      "content_hash": "ea1720c8c63f12c39fbd926a2585722e087fda5107eeeed4c1d6d0e33d9834ea",
+      "steps": {
+        "VB:vb-oriented-operations:blocks": {
+          "text": "[blocks] 拉回 gᵢⱼ∘f 保持正行列式，分块矩阵的行列式为各块正行列式的乘积。交换两基块需 rs 次相邻交换，给所列符号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-mobius": {
+      "target_id": "mg:e98fd337-749e-542c-92fc-ba0b184de3e7",
+      "content_hash": "f08dd99e1ba229718bfd05e0e05494ba87ebe015e845f444c4e18169d20d7892",
+      "steps": {
+        "VB:vb-mobius:twist": {
+          "text": "[twist] 取长度小于 1 的圆弧的一个实数提升，得到局部平凡化；跨一周的过渡乘 −1。若有连续定向，拉回到 ℝ 后相对标准正方向为连续的 ±1 函数，须为常数，却又须在 t+1 反号，矛盾。非零截面提升为连续实函数，其反周期性由中值定理强迫零点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-relative": {
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "content_hash": "d86f8698a89df4f493c67398dd42ad57154d8e7142af6efa92cb734c7ca0598f",
+      "steps": {
+        "VB:vb-relative:basis": {
+          "text": "[basis] 各相对链群以不在 A 内的单形为自由基。逐度以基延拓赋值给对偶短正合列，应用复形的连接同态追图得到相对上同调长正合列及其自然性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-relative:small": {
+          "text": "[small] 对两开覆盖同时取 X 与 A 中的小链。细分及链同伦保持 A 和小链；相对周期及边界证据只含有限个单形，可一起细分。也可将 X、A 的小链同调同构经两条空间对长正合列转移至相对小链商。该商逐度自由，应用上一步得整数上同调比较；切除对偶同理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 240
+        }
+      }
+    },
+    "VB:vb-relative-cup": {
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "content_hash": "e42efba3b925b0819207481bb8c5e6a7040ade63a240501b912cd8247fe002cd",
+      "steps": {
+        "VB:vb-relative-cup:mixed": {
+          "text": "[mixed] 相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-fiber": {
+      "target_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "content_hash": "9a6597f03ceeda4834afe7093497edd2bd0f6caa8cc5412f164aabf3d05af503",
+      "steps": {
+        "VB:vb-fiber:degree": {
+          "text": "[degree] 全空间可缩，去零空间径向收缩到 S^(r−1)，空间对正合列给正次数 H^k≅相应的约化 H^(k−1)；零次由常类的单射给零。球面整数同调是自由的（r=1 为两个点）；逐度将自由边界及自由同调的短正合分裂，整数对偶的上同调就是自由同调的对偶，给所列次数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-disk-pair": {
+      "target_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf",
+      "content_hash": "f3f7216feec312b9f97568f716c53d616a4875819b9439c924617085eb9d4e81",
+      "steps": {
+        "VB:vb-disk-pair:compare": {
+          "text": "[compare] 径向截断将总空间收缩到 D(E)，在零点连续；仅在补零空间可用径向归一化将其收缩到 S(E)。这两条分别使绝对项的包含成同伦等价。将两个包含组成对映射，以自然长正合列和五引理比较相对项。该证明不要求把零点连续归一化到球上。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-local": {
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "content_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "steps": {
+        "VB:vb-local:homotopy": {
+          "text": "[homotopy] 在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-mv": {
+      "target_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "content_hash": "e7d41a1ff6d2d472316084ac387ed112be6ec553d526c223f361f0e6b1cfc797",
+      "steps": {
+        "VB:vb-mv:small": {
+          "text": "[small] 记小链 S_X=C(U)+C(V)，S_A=C(U∩A)+C(V∩A)。两开片相对链直和到 S_X/S_A 的相加映射满射，核为相对交集经 (1,−1) 的像：逐单形看非 A 的基即得。交集基可延拓，取整数对偶给复形短正合列，差映射为限制之差，连接追图得长正合列。小链对偶比较将 S_X/S_A 的上同调识别为全对上同调。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-mv:multiply": {
+          "text": "[multiply] 应用于 E 的开片及补零子空间，同时对底空间取绝对短正合列；投影保持开片。给交集上的闭上链 a，选底空间提升 (b,c)，满足 b−c=a。右乘同一个全局闭 u 的限制后，(π*b∪u,π*c∪u) 的差仍是 π*a∪u。在短正合列追图中分别取 δ，Leibniz 的第二项因 δu=0 消失，正好是 (π*δb∪u,π*δc∪u)。按差映射的同一约定，这给连接交换；小链和全链的限制与乘积交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 171
+        }
+      }
+    },
+    "VB:vb-thom-finite": {
+      "target_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881",
+      "content_hash": "fcceae4661f65082996f8ca5211b7f475aa9ea9e8ac6143d444e77d985fb7302",
+      "steps": {
+        "VB:vb-thom-finite:induction": {
+          "text": "[induction] 一片时使用局部定理。令 U 为前 n−1 片之并，V 为末片。U∩V 由至多 n−1 个原片与 V 的交覆盖；仍平凡化、各非空交可缩。归纳给 U、V、U∩V 上的类和同构，并给相对次数 <r 的消失。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-thom-finite:glue": {
+          "text": "[glue] U、V 两类在交集上的每个纤维同为正生成元，按交集归纳的唯一性相等。相对 MV 的差映射核为全局限制的像，所以存在全局提升。其两限制确定全局类，因交集 H^(r−1) 为零而限制单射。纤维归一化和唯一性随之成立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 114
+        }
+      }
+    },
+    "VB:vb-thom-general": {
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "content_hash": "e1bb9640f9b18ba50700f4cc97210df11fdc7402708426c1df88800bcae055d9",
+      "steps": {
+        "VB:vb-thom-general:input": {
+          "text": "[input] 取纤维度量。保定向线性局部标架可光滑正交化，得到以定向盘球对为纤维的盘丛。引用 Hatcher 4D.10 的定向整数存在性和 4D.9 的 Thom 同构；一般底空间的 CW 逼近或相应局部到整体论证未在本批导入。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-thom-general:transport": {
+          "text": "[transport] 利用盘球对和总空间对的自然包含比较，搬运类与右杯积公式。由外部同构，每个 r 次类唯一为 Φ_E(a)，a∈H⁰(M;ℤ)；要求逐纤维为正生成元等价于 a 在每个点为 1，故唯一。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 118
+        }
+      }
+    },
+    "VB:vb-thom-natural": {
+      "target_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "content_hash": "a1502ef322567b4fb21fe95caf853da37404cd846bd12ebe3bc93bfb9bf27307",
+      "steps": {
+        "VB:vb-thom-natural:restriction": {
+          "text": "[restriction] 逐纤维线性同构把非零送到非零，因此是空间对映射。拉回类在每个纤维上的值由原类及纤维映射的度数决定。保向给正生成元，唯一性给等式。反向时 −u 具有新的逐纤维正生成元，仍用唯一性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-euler-natural": {
+      "target_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56",
+      "content_hash": "40ab83ec8848a9e387ecdfd2ab92832c8dce664bf51aa8cd61d868e79966e79e",
+      "steps": {
+        "VB:vb-euler-natural:square": {
+          "text": "[square] 拉回丛的零截面与原零截面交换：f̃s₀,F=s₀,E f。忘却相对条件与对拉回交换，代入 Thom 自然性得公式。对反向的 Thom 类用负号，零截面及 j 未变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-obstruction": {
+      "target_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "content_hash": "36ba13a2ed312194fdb993a712ff3cd48800fdf7c6630b3667f3bf137cab8d23",
+      "steps": {
+        "VB:vb-obstruction:homotopy": {
+          "text": "[homotopy] 纤维线性同伦 (x,t)↦t s(x) 将 s₀ 连到 s。绝对上同调中两者拉回相同；j(u_E) 在 Eˣ 上限制为零（相对代表逐单形为零）。s 通过 Eˣ 分解，故 s* j(u_E)=0。平凡丛取 s(x)=(x,e₁)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-thom-product": {
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "content_hash": "45a766e03a26627eaddbba5392bc1bf2127c8d51cbe2182ee46d3dcf4a8807d3",
+      "steps": {
+        "VB:vb-thom-product:pairs": {
+          "text": "[pairs] 两个投影分别为到去零对的对映射，故两拉回分别相对于 A、B。相对开并集杯积给目标类。它亦等于先在 E×F 上作两投影的外积，再沿 E⊕F→E×F 拉回；这条包含把底空间坐标限制在对角。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-thom-product:fiber": {
+          "text": "[fiber] 在一个纤维上，取含 0 为内点的正向仿射盘单形 D=Δʳ、D′=Δˢ。相对生成元可用在各自边界上消失且在恒等单形上取 1 的上链表示。乘积盘的阶梯链给乘积取向的相对基本链。限制相对杯积到这个盘对时，边界中每个阶梯面都全落入 ∂D×D′ 或 D×∂D′，因此可在小链商上直接评价。任何前 r 步含第二因子步的阶梯，其前段第一投影漏掉至少一个顶点、落入 ∂D，故 AW 该项为零。唯一其余阶梯先走完第一因子，再走第二因子，方向号 +1，两因子各取 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 102
+        },
+        "VB:vb-thom-product:unique": {
+          "text": "[unique] 盘乘积的边界与去中心对比较可用径向收缩及空间对长正合列，因而上述配对确定纤维正生成元。逐纤维均为正，用直和丛 Thom 类的唯一性得到等式。交换两个丛的标准块方向会多出 (−1)^(rs)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 336
+        }
+      }
+    },
+    "VB:vb-euler-sum": {
+      "target_id": "mg:f90d5d4d-5d1b-5564-b703-e8633670b789",
+      "content_hash": "0fa95c25255f9841692f741a46c9f4939bfaec8feced923e3e3130caa82a9149",
+      "steps": {
+        "VB:vb-euler-sum:zero": {
+          "text": "[zero] 忘却相对条件保持杯积。复合直和零截面与两个投影正是各自零截面，按杯积自然性拉回 Thom 外积公式即得。交换因子时，块方向反号和上同调的 Koszul 号均为 (−1)^(rs)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-circle": {
+      "target_id": "mg:d993d681-e99a-5404-a656-8710908e5f7a",
+      "content_hash": "e961ed28e796541e400964175cbd34422085bb3eb8c0f8d9868d8a6d50b1a35f",
+      "steps": {
+        "VB:vb-circle:frame": {
+          "text": "[frame] V 与径向量 (x,y) 点积为 0，且范数 1。它逐点张成一维切空间，故 (p,t)↦tV(p) 是光滑全局平凡化。非零截面定理给整数 Euler 类为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:vb-zero-index": {
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "content_hash": "a7992dc7961ea94d68dfe2ee0c8f094261df461f4f0f5adbf5f6735a7e51cf13",
+      "steps": {
+        "VB:vb-zero-index:relative": {
+          "text": "[relative] 零点由非退化孤立且集合闭，在紧流形中有限。s 给对映射 (M,M∖Z)→(E,Eˣ)，拉回 u 得相对类。其忘却像等于 s*j(u)=e(E)，因为 s 与 s₀ 有纤维线性同伦。切除把 (M,M∖Z) 的相对类和链配对限制到互不相交的零点小球对；引用 Hatcher Theorem 3.26(a)，[M] 的像在各小球是其所选定向的正生成元。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-zero-index:local": {
+          "text": "[local] 用保定向丛坐标及正向底坐标把局部截面写成 (x,v(x))，中心 0 处 v(0)=0。把第一坐标在小球内收缩到 0，纤维 v(x) 固定，得到相对对映射到中心纤维。若 A=Dv(0) 可逆，则 v(x)=Ax+o(|x|)，缩球后误差小于 A 的最小伸长率乘 |x|。线性插值到 Ax 在去心球上不为零，故局部 Thom 拉回是 A 作用于标准正生成元，系数即 det 符号。相加给式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 186
+        }
+      }
+    },
+    "VB:vb-sphere": {
+      "target_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "content_hash": "0d52083e71c784c02164b1c709d2475f154f2a8ab954291056245d763842a7ae",
+      "steps": {
+        "VB:vb-sphere:cover": {
+          "text": "[cover] 取正四面体的四个顶点作外法向，开半球覆盖：四向量和为零且张成 ℝ³，不可能所有内积均非正而至少一项严格负。每个非空交取一点 p，对任一点 x 作归一化线性插值到 p；半球不等式全程为正，故交可缩。每个半球是坐标开片，TM 可正向平凡化，因此适用有限 Thom 证明。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-sphere:zeros": {
+          "text": "[zeros] 在单位球面用高度 z，切梯度 V(p)=e₃−z(p)p。只在两极为零；沿切向 w 在两极有 dz(w)=0，故 D_wV=−z(p)w。北极是 −I₂，南极是 I₂，行列式都正；局部贡献各 1。和胞腔 χ(S²)=2 一致，但这一步不依赖 Gauss–Bonnet 或一般曲率代表。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 143
+        }
+      }
+    },
+    "VB:vb-real-interface": {
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "content_hash": "aba93df729a18aa87173009a35583251765c316fa34f0301bbd2272c3aa6d50a",
+      "steps": {
+        "VB:vb-real-interface:coefficients": {
+          "text": "[coefficients] 逐值把整数上链映到实上链，与 δ、拉回、AW 乘积交换。有限挠落到实向量空间只能为零。对有限良好覆盖用有限比较；一般 M 的逆映射继续调用外部一般加法定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "VB:vb-real-interface:convention": {
+          "text": "[convention] 沿 GB 约定 ∇e₁=ωe₂、∇e₂=−ωe₁，dω=−K dA，dω 在正向正交标架交集一致。因此候选形式全局定义。在曲面上是闭二形式。要认定其类等于拓扑 Euler 实像，需额外对照 Thom 或角形式，GB 总积分本身不提供这一步证明。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 95
+        }
+      }
+    },
+    "VB:definition:vb-sections": {
+      "target_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "content_hash": "9b98f3f28aee87b9a3ed439cdd4980e4afa06a70805eec4a5eec8568900bedb0",
+      "steps": {
+        "VB:definition:vb-sections:vb-bundle": {
+          "text": "截面 s:M→E 满足 πs=id_M，光滑截面还要求 s 光滑。s₀(x)=0_x 在所有坐标中为 (x,0)，是光滑截面。处处非零指 s(M)⊂E∖0_M。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:definition:vb-thom-class": {
+      "target_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "content_hash": "c365ec377e2a6a429d62f20959bda6d725baa58b68536770eed7f3c00c3eab5b",
+      "steps": {
+        "VB:definition:vb-thom-class:vb-orientation": {
+          "text": "令 Eˣ=E∖0_M。u_E∈H^r(E,Eˣ;ℤ) 若在每个纤维对 (E_x,E_x∖{0}) 上限制为给定定向的正生成元，称为该定向的 Thom 类。存在性与唯一性由覆盖定理另证。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "VB:definition:vb-thom-class:vb-fiber": {
+          "text": "令 Eˣ=E∖0_M。u_E∈H^r(E,Eˣ;ℤ) 若在每个纤维对 (E_x,E_x∖{0}) 上限制为给定定向的正生成元，称为该定向的 Thom 类。存在性与唯一性由覆盖定理另证。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "VB:definition:vb-thom-class:vb-relative": {
+          "text": "令 Eˣ=E∖0_M。u_E∈H^r(E,Eˣ;ℤ) 若在每个纤维对 (E_x,E_x∖{0}) 上限制为给定定向的正生成元，称为该定向的 Thom 类。存在性与唯一性由覆盖定理另证。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "VB:definition:vb-euler": {
+      "target_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "content_hash": "dfe40f65e617dd0ad1db7a264926407cc7ac31d2a6af94f21df49aa9824f991b",
+      "steps": {
+        "VB:definition:vb-euler:vb-thom-class": {
+          "text": "记 j:H^r(E,Eˣ;ℤ)→H^r(E;ℤ) 忘却相对条件。定义 e(E)=s₀* j(u_E)∈H^r(M;ℤ)。等价地用对映射 (M,∅)→(E,Eˣ) 拉回；零截面本身不落在 Eˣ。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "VB:definition:vb-euler:vb-sections": {
+          "text": "记 j:H^r(E,Eˣ;ℤ)→H^r(E;ℤ) 忘却相对条件。定义 e(E)=s₀* j(u_E)∈H^r(M;ℤ)。等价地用对映射 (M,∅)→(E,Eˣ) 拉回；零截面本身不落在 Eˣ。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:7fcf59df-18f1-5a27-b4ce-4521e9048295",
+      "source_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c",
+      "target_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51",
+      "strict_eligible": true,
+      "target_statement_hash": "5379bc2ab3d601bdcd0482c8ab9bb86e19b21c7f9122b684ff080944b50b3902",
+      "source_version_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c@ba49b8b202c875dd995402e04c0db0360adfd606faef59f5899272d8335f640b",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-transition",
+      "step_id": "VB:vb-transition:identity",
+      "step_text_hash": "ff979be21ffd725c052fe9a94ac814401317994c3a4b09eeb502fa66f9fbb935",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-BUNDLE→VB-TRANSITION",
+      "verification_level": "written_use_checked",
+      "actual_use": "gᵢⱼ 从 φᵢφⱼ⁻¹ 取纤维分量，复合时中间坐标抵消，给三重交的恒等式。取 k=i 得 gⱼᵢ=gᵢⱼ⁻¹。"
+    },
+    {
+      "relation_id": "mg:b4e13e64-9a07-5a88-a180-6078fa26329c",
+      "source_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "target_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "strict_eligible": true,
+      "target_statement_hash": "762526f1be198b97251706520e400fb3ee5d7b75bc6eda6d86d501b5391ffd08",
+      "source_version_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab@c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-frame",
+      "step_id": "VB:vb-frame:proof",
+      "step_text_hash": "8876bdac0aa50413a5a442533a4ea95071621c65720ab1d1b3bba09bf9c63cfd",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-SECTIONS→VB-FRAME",
+      "verification_level": "written_use_checked",
+      "actual_use": "平凡化的逆将标准基送为光滑截面。反之，给定全局标架，所列逐纤维线性映射在每个局部坐标中是光滑的可逆矩阵 A(x)；逆矩阵光滑，故是全局光滑丛同构。单个非零截面在 r>1 时只给一个方向。"
+    },
+    {
+      "relation_id": "mg:b3bc30b7-f68d-51e6-a48f-392204b29273",
+      "source_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c",
+      "target_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "strict_eligible": true,
+      "target_statement_hash": "762526f1be198b97251706520e400fb3ee5d7b75bc6eda6d86d501b5391ffd08",
+      "source_version_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c@ba49b8b202c875dd995402e04c0db0360adfd606faef59f5899272d8335f640b",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-frame",
+      "step_id": "VB:vb-frame:proof",
+      "step_text_hash": "8876bdac0aa50413a5a442533a4ea95071621c65720ab1d1b3bba09bf9c63cfd",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-BUNDLE→VB-FRAME",
+      "verification_level": "written_use_checked",
+      "actual_use": "平凡化的逆将标准基送为光滑截面。反之，给定全局标架，所列逐纤维线性映射在每个局部坐标中是光滑的可逆矩阵 A(x)；逆矩阵光滑，故是全局光滑丛同构。单个非零截面在 r>1 时只给一个方向。"
+    },
+    {
+      "relation_id": "mg:aca66c1e-06a3-5d98-a3ed-bc4771b9390a",
+      "source_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51",
+      "target_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "strict_eligible": true,
+      "target_statement_hash": "2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "source_version_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51@5379bc2ab3d601bdcd0482c8ab9bb86e19b21c7f9122b684ff080944b50b3902",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-operations",
+      "step_id": "VB:vb-operations:coordinates",
+      "step_text_hash": "e6ee2c1f8721c930a925a3138f217ce3d11106a10a0dfd45d1ba20f367ee010f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-TRANSITION→VB-OPERATIONS",
+      "verification_level": "written_use_checked",
+      "actual_use": "拉回坐标用 (y,v)，因 f(y)∈Uᵢ，变换矩阵是原矩阵与 f 复合。直和逐块变换；对偶变换由保持配对 λᵀv 得逆转置。三种矩阵均满足 cocycle，给光滑总空间；对应拉回丛同构的构造逐纤维，拉回保持零截面、直和、对偶及原截面的光滑性。"
+    },
+    {
+      "relation_id": "mg:3f2e93d2-021c-520e-9a5b-67be3cd5aaf4",
+      "source_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c",
+      "target_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847",
+      "strict_eligible": true,
+      "target_statement_hash": "bd4787c42f26df4f832cc44885e52868e19c84dc8456f41268249dd9e72cf1eb",
+      "source_version_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c@ba49b8b202c875dd995402e04c0db0360adfd606faef59f5899272d8335f640b",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-metric",
+      "step_id": "VB:vb-metric:patch",
+      "step_text_hash": "147bd7b8b10c7df1959dce73988ba3b76cb244afa65a32b5d1ff48799d82a6ff",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:metric"
+      ],
+      "review_id": "V1910-VB-VB-BUNDLE→VB-METRIC",
+      "verification_level": "written_use_checked",
+      "actual_use": "对平凡化开覆盖取局部有限非负分片单位，支撑在相应开集。带权项延零在开集外光滑，因为对应支撑的补集开且权函数在其上为零；局部有限求和光滑。对任意非零 v，每项非负且至少一个正权重使一项为正。原 DR-PARTITION 仅登记二开覆盖；这里明确引用 Lee 的任意开覆盖版本。"
+    },
+    {
+      "relation_id": "mg:bce0ea84-49b3-5ace-9c89-f5450170ac6d",
+      "source_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51",
+      "target_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "strict_eligible": true,
+      "target_statement_hash": "6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "source_version_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51@5379bc2ab3d601bdcd0482c8ab9bb86e19b21c7f9122b684ff080944b50b3902",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-orientation",
+      "step_id": "VB:vb-orientation:adapt",
+      "step_text_hash": "4016d18c1ea0b0e23725dd4f5b44b6a5408afd3828fa55b6c8c7d8d72c4be704",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-TRANSITION→VB-ORIENTATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定定向，缩小局部坐标使符号常值。若符号负，将第一坐标反号得正向平凡化，于是正向标架之间的过渡行列式正。反之，正过渡令各片由标准基给出的定向在交集上一致并胶合。"
+    },
+    {
+      "relation_id": "mg:15e46c3a-7c52-5e07-85e2-8f2e96d2ea47",
+      "source_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "target_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "strict_eligible": true,
+      "target_statement_hash": "6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "source_version_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906@fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-orientation",
+      "step_id": "VB:vb-orientation:tangent",
+      "step_text_hash": "020960bcbad982c5f0f7b072f9820140a773f126d5bfaebceb90c6911129112e",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-DG-BUNDLES→VB-ORIENTATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 TM，坐标过渡是坐标变换的 Jacobian，正过渡等价于流形定向。一般丛的符号数据属于丛自身；可定向的底空间仍能承载不可定向丛。"
+    },
+    {
+      "relation_id": "mg:89de1a25-74aa-52ca-a4e5-df1255e1afba",
+      "source_id": "mg:3d6fb513-12be-5160-bb20-4daebd4e4c7c",
+      "target_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "strict_eligible": true,
+      "target_statement_hash": "6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "source_version_id": "mg:3d6fb513-12be-5160-bb20-4daebd4e4c7c@362a1d0157a14666d1e44583d0bff54a09e592f55bbb2aef9e7ced031720c508",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-orientation",
+      "step_id": "VB:vb-orientation:tangent",
+      "step_text_hash": "020960bcbad982c5f0f7b072f9820140a773f126d5bfaebceb90c6911129112e",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-DG-ORIENTATION→VB-ORIENTATION",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 TM，坐标过渡是坐标变换的 Jacobian，正过渡等价于流形定向。一般丛的符号数据属于丛自身；可定向的底空间仍能承载不可定向丛。"
+    },
+    {
+      "relation_id": "mg:77054e9a-f0d2-5856-91b5-192bc85d703f",
+      "source_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "target_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7",
+      "strict_eligible": true,
+      "target_statement_hash": "70c40f857d2970f687049e4f1ff27d0937abf2eed848fa5f9bdcf0e1b4a4a549",
+      "source_version_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6@2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-oriented-operations",
+      "step_id": "VB:vb-oriented-operations:blocks",
+      "step_text_hash": "ea1720c8c63f12c39fbd926a2585722e087fda5107eeeed4c1d6d0e33d9834ea",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-OPERATIONS→VB-ORIENTED-OPERATIONS",
+      "verification_level": "written_use_checked",
+      "actual_use": "拉回 gᵢⱼ∘f 保持正行列式，分块矩阵的行列式为各块正行列式的乘积。交换两基块需 rs 次相邻交换，给所列符号。"
+    },
+    {
+      "relation_id": "mg:ea2db903-4d2e-5620-858e-b679fc0bdc9a",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7",
+      "strict_eligible": true,
+      "target_statement_hash": "70c40f857d2970f687049e4f1ff27d0937abf2eed848fa5f9bdcf0e1b4a4a549",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-oriented-operations",
+      "step_id": "VB:vb-oriented-operations:blocks",
+      "step_text_hash": "ea1720c8c63f12c39fbd926a2585722e087fda5107eeeed4c1d6d0e33d9834ea",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTATION→VB-ORIENTED-OPERATIONS",
+      "verification_level": "written_use_checked",
+      "actual_use": "拉回 gᵢⱼ∘f 保持正行列式，分块矩阵的行列式为各块正行列式的乘积。交换两基块需 rs 次相邻交换，给所列符号。"
+    },
+    {
+      "relation_id": "mg:79a5b59f-ff1d-5ebb-9725-9a17ec3bc941",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:e98fd337-749e-542c-92fc-ba0b184de3e7",
+      "strict_eligible": true,
+      "target_statement_hash": "0bd28088b1bf930b233059f52a9c64057569b381c3a3455921e1fa19fcf126cf",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mobius",
+      "step_id": "VB:vb-mobius:twist",
+      "step_text_hash": "f08dd99e1ba229718bfd05e0e05494ba87ebe015e845f444c4e18169d20d7892",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTATION→VB-MOBIUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "取长度小于 1 的圆弧的一个实数提升，得到局部平凡化；跨一周的过渡乘 −1。若有连续定向，拉回到 ℝ 后相对标准正方向为连续的 ±1 函数，须为常数，却又须在 t+1 反号，矛盾。非零截面提升为连续实函数，其反周期性由中值定理强迫零点。"
+    },
+    {
+      "relation_id": "mg:b4764d41-1523-55b7-ab6c-67d093f2aae7",
+      "source_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "target_id": "mg:e98fd337-749e-542c-92fc-ba0b184de3e7",
+      "strict_eligible": true,
+      "target_statement_hash": "0bd28088b1bf930b233059f52a9c64057569b381c3a3455921e1fa19fcf126cf",
+      "source_version_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab@c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mobius",
+      "step_id": "VB:vb-mobius:twist",
+      "step_text_hash": "f08dd99e1ba229718bfd05e0e05494ba87ebe015e845f444c4e18169d20d7892",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-SECTIONS→VB-MOBIUS",
+      "verification_level": "written_use_checked",
+      "actual_use": "取长度小于 1 的圆弧的一个实数提升，得到局部平凡化；跨一周的过渡乘 −1。若有连续定向，拉回到 ℝ 后相对标准正方向为连续的 ±1 函数，须为常数，却又须在 t+1 反号，矛盾。非零截面提升为连续实函数，其反周期性由中值定理强迫零点。"
+    },
+    {
+      "relation_id": "mg:204b1ce3-d03c-5d6b-9805-f10842064e5f",
+      "source_id": "mg:99e4d813-4544-548b-be75-3159799890a2",
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "strict_eligible": true,
+      "target_statement_hash": "2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "source_version_id": "mg:99e4d813-4544-548b-be75-3159799890a2@d04e1080379faa87424466aa5594ce684f3c09966537d25b624e58d91b57a5f5",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative",
+      "step_id": "VB:vb-relative:basis",
+      "step_text_hash": "4e264585508ac66c89f7667f4e6ace08a2d511fc462e63e5a0b22f45fba92fd2",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-RELATIVE→VB-RELATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "各相对链群以不在 A 内的单形为自由基。逐度以基延拓赋值给对偶短正合列，应用复形的连接同态追图得到相对上同调长正合列及其自然性。"
+    },
+    {
+      "relation_id": "mg:9ef96cac-0c4a-5c31-979c-61cac7c54993",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "strict_eligible": true,
+      "target_statement_hash": "2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative",
+      "step_id": "VB:vb-relative:basis",
+      "step_text_hash": "4e264585508ac66c89f7667f4e6ace08a2d511fc462e63e5a0b22f45fba92fd2",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-CONNECT→VB-RELATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "各相对链群以不在 A 内的单形为自由基。逐度以基延拓赋值给对偶短正合列，应用复形的连接同态追图得到相对上同调长正合列及其自然性。"
+    },
+    {
+      "relation_id": "mg:b6e32b88-fa27-5130-baa6-705d2167acf2",
+      "source_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8",
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "strict_eligible": true,
+      "target_statement_hash": "2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "source_version_id": "mg:fe349e9d-1996-56d1-a86e-f2c0206370d8@d8bab83f88a296cfd31f90e3ed9533b657a81ec304eefee6a42554aa6067ea11",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative",
+      "step_id": "VB:vb-relative:small",
+      "step_text_hash": "b01c8e1f8c662f583adcbf1f8257f49480a82822881dad8ff82a7dba210dd0de",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-SMALL→VB-RELATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两开覆盖同时取 X 与 A 中的小链。细分及链同伦保持 A 和小链；相对周期及边界证据只含有限个单形，可一起细分。也可将 X、A 的小链同调同构经两条空间对长正合列转移至相对小链商。该商逐度自由，应用上一步得整数上同调比较；切除对偶同理。"
+    },
+    {
+      "relation_id": "mg:d17646c0-c63e-5d95-bf51-fc884c288c96",
+      "source_id": "mg:02f22918-bac2-599b-a519-3a1679726794",
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "strict_eligible": true,
+      "target_statement_hash": "2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "source_version_id": "mg:02f22918-bac2-599b-a519-3a1679726794@29f9a9ae3f1aaf95d64971683611a13c473885f7dea553c40a62b8929ffbe38f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative",
+      "step_id": "VB:vb-relative:small",
+      "step_text_hash": "b01c8e1f8c662f583adcbf1f8257f49480a82822881dad8ff82a7dba210dd0de",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-PAIR-LES→VB-RELATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两开覆盖同时取 X 与 A 中的小链。细分及链同伦保持 A 和小链；相对周期及边界证据只含有限个单形，可一起细分。也可将 X、A 的小链同调同构经两条空间对长正合列转移至相对小链商。该商逐度自由，应用上一步得整数上同调比较；切除对偶同理。"
+    },
+    {
+      "relation_id": "mg:f4f89f4a-3a9c-596b-8e89-731d9458937b",
+      "source_id": "mg:63c21230-02d0-5117-a906-354c8604d651",
+      "target_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "strict_eligible": true,
+      "target_statement_hash": "2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "source_version_id": "mg:63c21230-02d0-5117-a906-354c8604d651@cb8a2765a8cf058830236e6efdadcb703f854eb2b34c752e4b6cb72d713252ad",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative",
+      "step_id": "VB:vb-relative:small",
+      "step_text_hash": "b01c8e1f8c662f583adcbf1f8257f49480a82822881dad8ff82a7dba210dd0de",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-EXCISION→VB-RELATIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两开覆盖同时取 X 与 A 中的小链。细分及链同伦保持 A 和小链；相对周期及边界证据只含有限个单形，可一起细分。也可将 X、A 的小链同调同构经两条空间对长正合列转移至相对小链商。该商逐度自由，应用上一步得整数上同调比较；切除对偶同理。"
+    },
+    {
+      "relation_id": "mg:7f286a79-c3b3-5813-b785-e59a62007edb",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative-cup",
+      "step_id": "VB:vb-relative-cup:mixed",
+      "step_text_hash": "417314daa067810d88949b5a3bd09df26fdeae83596cb5db2a511a7497e06140",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-RELATIVE-CUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。"
+    },
+    {
+      "relation_id": "mg:a42699be-95e1-548a-97f0-7b150d20994a",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative-cup",
+      "step_id": "VB:vb-relative-cup:mixed",
+      "step_text_hash": "417314daa067810d88949b5a3bd09df26fdeae83596cb5db2a511a7497e06140",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-CUP-AW→VB-RELATIVE-CUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。"
+    },
+    {
+      "relation_id": "mg:d2998788-3a68-52b3-ba55-90effa39cbd9",
+      "source_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "source_version_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e@61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative-cup",
+      "step_id": "VB:vb-relative-cup:mixed",
+      "step_text_hash": "417314daa067810d88949b5a3bd09df26fdeae83596cb5db2a511a7497e06140",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-CUP-LEIBNIZ→VB-RELATIVE-CUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。"
+    },
+    {
+      "relation_id": "mg:649ab08f-81df-5c4a-988f-45c16efdc9f7",
+      "source_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280",
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "source_version_id": "mg:84a5c2a8-0b17-5577-881d-712a81592280@1c4507325897d3b4e67e3c11e84185910ba689b133deb3aec023336817d1078f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative-cup",
+      "step_id": "VB:vb-relative-cup:mixed",
+      "step_text_hash": "417314daa067810d88949b5a3bd09df26fdeae83596cb5db2a511a7497e06140",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-CUP-DESCENT→VB-RELATIVE-CUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。"
+    },
+    {
+      "relation_id": "mg:1d41978f-5393-5a9e-817d-3db3ad5104c8",
+      "source_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "target_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "strict_eligible": true,
+      "target_statement_hash": "b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "source_version_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d@4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-relative-cup",
+      "step_id": "VB:vb-relative-cup:mixed",
+      "step_text_hash": "417314daa067810d88949b5a3bd09df26fdeae83596cb5db2a511a7497e06140",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-CUP-NATURAL→VB-RELATIVE-CUP",
+      "verification_level": "written_use_checked",
+      "actual_use": "相对上链在 A 的单形上消失，任何这样的单形的后面仍在 A，故普通 AW 给绝对×相对的相对上链。Leibniz 给积闭与换代表的边界，后复合给自然性。"
+    },
+    {
+      "relation_id": "mg:0d8331a3-90bc-599b-a5e0-b4ffb725ce2d",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "strict_eligible": true,
+      "target_statement_hash": "7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-fiber",
+      "step_id": "VB:vb-fiber:degree",
+      "step_text_hash": "0152793c2cec3b73ac541f381b8088e7f56f024dc87035ea45ecd852bc441131",
+      "conditions": [
+        "r≥1；标准整数系数与已选择的纤维取向。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-FIBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "全空间可缩，去零空间径向收缩到 S^(r−1)，空间对正合列给正次数 H^k≅相应的约化 H^(k−1)；零次由常类的单射给零。球面整数同调是自由的（r=1 为两个点）；逐度将自由边界及自由同调的短正合分裂，整数对偶的上同调就是自由同调的对偶，给所列次数。"
+    },
+    {
+      "relation_id": "mg:1eeb154c-c692-595a-af95-5ee4cd683d79",
+      "source_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400",
+      "target_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "strict_eligible": true,
+      "target_statement_hash": "7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "source_version_id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400@47097d7af3c7b3ff04034555a6088993a745130bec553e234fcb6b95f1f01155",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-fiber",
+      "step_id": "VB:vb-fiber:degree",
+      "step_text_hash": "0152793c2cec3b73ac541f381b8088e7f56f024dc87035ea45ecd852bc441131",
+      "conditions": [
+        "r≥1；标准整数系数与已选择的纤维取向。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-CELL-SPHERE→VB-FIBER",
+      "verification_level": "written_use_checked",
+      "actual_use": "全空间可缩，去零空间径向收缩到 S^(r−1)，空间对正合列给正次数 H^k≅相应的约化 H^(k−1)；零次由常类的单射给零。球面整数同调是自由的（r=1 为两个点）；逐度将自由边界及自由同调的短正合分裂，整数对偶的上同调就是自由同调的对偶，给所列次数。"
+    },
+    {
+      "relation_id": "mg:04b7c24b-265c-58d9-9fbe-fe607c0c238c",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf",
+      "strict_eligible": true,
+      "target_statement_hash": "5c74878a845120193e2fed7b0c41e82ade70030fd02c688ca15e0e8477b53cfd",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-disk-pair",
+      "step_id": "VB:vb-disk-pair:compare",
+      "step_text_hash": "f3f7216feec312b9f97568f716c53d616a4875819b9439c924617085eb9d4e81",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。",
+        "使用一项已给定的光滑纤维度量。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-DISK-PAIR",
+      "verification_level": "written_use_checked",
+      "actual_use": "径向截断将总空间收缩到 D(E)，在零点连续；仅在补零空间可用径向归一化将其收缩到 S(E)。这两条分别使绝对项的包含成同伦等价。将两个包含组成对映射，以自然长正合列和五引理比较相对项。该证明不要求把零点连续归一化到球上。"
+    },
+    {
+      "relation_id": "mg:7791c501-e229-5628-887e-60a97db39bb9",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf",
+      "strict_eligible": true,
+      "target_statement_hash": "5c74878a845120193e2fed7b0c41e82ade70030fd02c688ca15e0e8477b53cfd",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-disk-pair",
+      "step_id": "VB:vb-disk-pair:compare",
+      "step_text_hash": "f3f7216feec312b9f97568f716c53d616a4875819b9439c924617085eb9d4e81",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。",
+        "使用一项已给定的光滑纤维度量。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-SH-INVAR→VB-DISK-PAIR",
+      "verification_level": "written_use_checked",
+      "actual_use": "径向截断将总空间收缩到 D(E)，在零点连续；仅在补零空间可用径向归一化将其收缩到 S(E)。这两条分别使绝对项的包含成同伦等价。将两个包含组成对映射，以自然长正合列和五引理比较相对项。该证明不要求把零点连续归一化到球上。"
+    },
+    {
+      "relation_id": "mg:82dde9d5-d61e-5ad2-8303-e617f795547a",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "strict_eligible": true,
+      "target_statement_hash": "696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-local",
+      "step_id": "VB:vb-local:homotopy",
+      "step_text_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "U 可缩且正向平凡，或者 U 为空。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。"
+    },
+    {
+      "relation_id": "mg:c0238b47-8752-5199-a7d7-8579e8c0f620",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "strict_eligible": true,
+      "target_statement_hash": "696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-local",
+      "step_id": "VB:vb-local:homotopy",
+      "step_text_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "U 可缩且正向平凡，或者 U 为空。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-FIBER→VB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。"
+    },
+    {
+      "relation_id": "mg:5560687c-52f4-5fdb-ba58-ceeb68f123b8",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "strict_eligible": true,
+      "target_statement_hash": "696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-local",
+      "step_id": "VB:vb-local:homotopy",
+      "step_text_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "U 可缩且正向平凡，或者 U 为空。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。"
+    },
+    {
+      "relation_id": "mg:d7bca560-c2b4-5cc8-9152-938710b066e1",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "strict_eligible": true,
+      "target_statement_hash": "696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-local",
+      "step_id": "VB:vb-local:homotopy",
+      "step_text_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "U 可缩且正向平凡，或者 U 为空。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-SH-INVAR→VB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。"
+    },
+    {
+      "relation_id": "mg:1e489c3f-de91-5aed-930e-7d07414ae7ff",
+      "source_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "target_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "strict_eligible": true,
+      "target_statement_hash": "696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "source_version_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95@b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-local",
+      "step_id": "VB:vb-local:homotopy",
+      "step_text_hash": "acc2db5a53e933b0607d667295a18c43c0ad1b3bb48cc1ce474871f9477be74c",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "U 可缩且正向平凡，或者 U 为空。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE-CUP→VB-LOCAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在坐标 U×ℝʳ 中固定纤维向量并收缩 U 到一点，补零对同时保持。相对对偶复形的同伦等式由棱柱限制于子空间再取商。于是所有纤维限制给同一类，由标准纤维计算知只有 r 次非零，1∈H⁰(U) 正好送到该生成元。局部平凡化改变由正行列式保证取同一生成元。"
+    },
+    {
+      "relation_id": "mg:f1993cf1-8583-5e7b-92a2-7be339f9a3b0",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "strict_eligible": true,
+      "target_statement_hash": "e676f5ebc3f20adcb68ef313c6967f9f3e909325d399fb8f0e365c0fe40d920c",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mv",
+      "step_id": "VB:vb-mv:small",
+      "step_text_hash": "eb95474d11abc72421abb662271203709fad12a24f3969e90f2b53dc259f3b39",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "记小链 S_X=C(U)+C(V)，S_A=C(U∩A)+C(V∩A)。两开片相对链直和到 S_X/S_A 的相加映射满射，核为相对交集经 (1,−1) 的像：逐单形看非 A 的基即得。交集基可延拓，取整数对偶给复形短正合列，差映射为限制之差，连接追图得长正合列。小链对偶比较将 S_X/S_A 的上同调识别为全对上同调。"
+    },
+    {
+      "relation_id": "mg:a2efdd30-c5e9-503d-99ff-31ef7ed53253",
+      "source_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9",
+      "target_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "strict_eligible": true,
+      "target_statement_hash": "e676f5ebc3f20adcb68ef313c6967f9f3e909325d399fb8f0e365c0fe40d920c",
+      "source_version_id": "mg:0cffbef9-af74-5259-b0e8-8d8cf46104b9@7e1d91e082e7b3d59823c2d8ad8ceb016372bd189866756433b7757a5e02ffe5",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mv",
+      "step_id": "VB:vb-mv:small",
+      "step_text_hash": "eb95474d11abc72421abb662271203709fad12a24f3969e90f2b53dc259f3b39",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-SH-CONNECT→VB-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "记小链 S_X=C(U)+C(V)，S_A=C(U∩A)+C(V∩A)。两开片相对链直和到 S_X/S_A 的相加映射满射，核为相对交集经 (1,−1) 的像：逐单形看非 A 的基即得。交集基可延拓，取整数对偶给复形短正合列，差映射为限制之差，连接追图得长正合列。小链对偶比较将 S_X/S_A 的上同调识别为全对上同调。"
+    },
+    {
+      "relation_id": "mg:a91c47bf-6c84-5082-b650-852b70f5958f",
+      "source_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "target_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "strict_eligible": true,
+      "target_statement_hash": "e676f5ebc3f20adcb68ef313c6967f9f3e909325d399fb8f0e365c0fe40d920c",
+      "source_version_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95@b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mv",
+      "step_id": "VB:vb-mv:multiply",
+      "step_text_hash": "c000cf615c54bc55c2757d49208deb63b4e2432efbc83bf1306eae0499329e03",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE-CUP→VB-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "应用于 E 的开片及补零子空间，同时对底空间取绝对短正合列；投影保持开片。给交集上的闭上链 a，选底空间提升 (b,c)，满足 b−c=a。右乘同一个全局闭 u 的限制后，(π*b∪u,π*c∪u) 的差仍是 π*a∪u。在短正合列追图中分别取 δ，Leibniz 的第二项因 δu=0 消失，正好是 (π*δb∪u,π*δc∪u)。按差映射的同一约定，这给连接交换；小链和全链的限制与乘积交换。"
+    },
+    {
+      "relation_id": "mg:e9413fb5-6a1a-5e77-b99c-d80f96907b9d",
+      "source_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e",
+      "target_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "strict_eligible": true,
+      "target_statement_hash": "e676f5ebc3f20adcb68ef313c6967f9f3e909325d399fb8f0e365c0fe40d920c",
+      "source_version_id": "mg:4e8a9668-60a0-5667-9840-066b3837ba9e@61d117b19c7e4b6b7bc7460f101e1aada4dab776e181dbec47e829f4bc76f659",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-mv",
+      "step_id": "VB:vb-mv:multiply",
+      "step_text_hash": "c000cf615c54bc55c2757d49208deb63b4e2432efbc83bf1306eae0499329e03",
+      "conditions": [
+        "奇异链与上链取整数系数；开覆盖为两开集时，小链按单形像所在开集定义。"
+      ],
+      "evidence_refs": [
+        "vb:relative"
+      ],
+      "review_id": "V1910-VB-CUP-LEIBNIZ→VB-MV",
+      "verification_level": "written_use_checked",
+      "actual_use": "应用于 E 的开片及补零子空间，同时对底空间取绝对短正合列；投影保持开片。给交集上的闭上链 a，选底空间提升 (b,c)，满足 b−c=a。右乘同一个全局闭 u 的限制后，(π*b∪u,π*c∪u) 的差仍是 π*a∪u。在短正合列追图中分别取 δ，Leibniz 的第二项因 δu=0 消失，正好是 (π*δb∪u,π*δc∪u)。按差映射的同一约定，这给连接交换；小链和全链的限制与乘积交换。"
+    },
+    {
+      "relation_id": "mg:9910aa09-564a-5c90-8750-9c57da403cec",
+      "source_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c",
+      "target_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881",
+      "strict_eligible": true,
+      "target_statement_hash": "23535bdd61e903c2cf546caa3d94bdecb927d577706063b2464d75f989efde0b",
+      "source_version_id": "mg:205b4338-03f4-546e-974d-03d588be7f5c@696c1137a84f85205c8310136068c2db12a1ad407a76984b12f141959eabe132",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-finite",
+      "step_id": "VB:vb-thom-finite:induction",
+      "step_text_hash": "7d819395b6624b2a0c300a00b7c678a916bb532ee126baefc1b4ecef3213dc85",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "给定有限开覆盖，每个开集上有定向平凡化，各非空有限交可缩；允许空交，取空空间上同调为零。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-LOCAL→VB-THOM-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "一片时使用局部定理。令 U 为前 n−1 片之并，V 为末片。U∩V 由至多 n−1 个原片与 V 的交覆盖；仍平凡化、各非空交可缩。归纳给 U、V、U∩V 上的类和同构，并给相对次数 <r 的消失。"
+    },
+    {
+      "relation_id": "mg:b4e87100-4e55-5dd0-b607-f19465279121",
+      "source_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad",
+      "target_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881",
+      "strict_eligible": true,
+      "target_statement_hash": "23535bdd61e903c2cf546caa3d94bdecb927d577706063b2464d75f989efde0b",
+      "source_version_id": "mg:3f9092a1-7cc8-5d64-a5db-046a49c1cfad@e676f5ebc3f20adcb68ef313c6967f9f3e909325d399fb8f0e365c0fe40d920c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-finite",
+      "step_id": "VB:vb-thom-finite:glue",
+      "step_text_hash": "06ea4663d4f4a371edf53d850f7232c32a89fb62308623fe32ea3e2130ee3584",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "给定有限开覆盖，每个开集上有定向平凡化，各非空有限交可缩；允许空交，取空空间上同调为零。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-MV→VB-THOM-FINITE",
+      "verification_level": "written_use_checked",
+      "actual_use": "U、V 两类在交集上的每个纤维同为正生成元，按交集归纳的唯一性相等。相对 MV 的差映射核为全局限制的像，所以存在全局提升。其两限制确定全局类，因交集 H^(r−1) 为零而限制单射。纤维归一化和唯一性随之成立。"
+    },
+    {
+      "relation_id": "mg:7c9dd937-e960-5748-950e-ca336f7bd9a1",
+      "source_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:44405e4a-8b9c-51ce-b92b-93c7cff21847@bd4787c42f26df4f832cc44885e52868e19c84dc8456f41268249dd9e72cf1eb",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-general",
+      "step_id": "VB:vb-thom-general:input",
+      "step_text_hash": "6fd2feca6d5d949be992c4115827ce01573d04f8e182073f41be8cc51db644ec",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-METRIC→VB-THOM-GENERAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "取纤维度量。保定向线性局部标架可光滑正交化，得到以定向盘球对为纤维的盘丛。引用 Hatcher 4D.10 的定向整数存在性和 4D.9 的 Thom 同构；一般底空间的 CW 逼近或相应局部到整体论证未在本批导入。"
+    },
+    {
+      "relation_id": "mg:2c9516c2-b351-5e18-9755-d5d23914ac8e",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-general",
+      "step_id": "VB:vb-thom-general:input",
+      "step_text_hash": "6fd2feca6d5d949be992c4115827ce01573d04f8e182073f41be8cc51db644ec",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTATION→VB-THOM-GENERAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "取纤维度量。保定向线性局部标架可光滑正交化，得到以定向盘球对为纤维的盘丛。引用 Hatcher 4D.10 的定向整数存在性和 4D.9 的 Thom 同构；一般底空间的 CW 逼近或相应局部到整体论证未在本批导入。"
+    },
+    {
+      "relation_id": "mg:fcef828e-44f7-5663-b617-068a47bc0bb8",
+      "source_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:b3fb559c-01ae-5aef-be30-ec837b0900cf@5c74878a845120193e2fed7b0c41e82ade70030fd02c688ca15e0e8477b53cfd",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-general",
+      "step_id": "VB:vb-thom-general:transport",
+      "step_text_hash": "b8218a44bd733ad99fb54e28bbbd014c6ec50682fa2f8ebd48b23c8cdb6a1a85",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-DISK-PAIR→VB-THOM-GENERAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "利用盘球对和总空间对的自然包含比较，搬运类与右杯积公式。由外部同构，每个 r 次类唯一为 Φ_E(a)，a∈H⁰(M;ℤ)；要求逐纤维为正生成元等价于 a 在每个点为 1，故唯一。"
+    },
+    {
+      "relation_id": "mg:4318950f-ce92-5e45-921d-ab04c10869e4",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-general",
+      "step_id": "VB:vb-thom-general:transport",
+      "step_text_hash": "b8218a44bd733ad99fb54e28bbbd014c6ec50682fa2f8ebd48b23c8cdb6a1a85",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-THOM-GENERAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "利用盘球对和总空间对的自然包含比较，搬运类与右杯积公式。由外部同构，每个 r 次类唯一为 Φ_E(a)，a∈H⁰(M;ℤ)；要求逐纤维为正生成元等价于 a 在每个点为 1，故唯一。"
+    },
+    {
+      "relation_id": "mg:7c0bd680-e600-51d9-a6d8-27f777572908",
+      "source_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "target_id": "mg:06018746-5d73-552b-90e6-9723c69eddf9",
+      "strict_eligible": true,
+      "target_statement_hash": "1354d8c863b8b1bc97092fbff883f789ce83ac82db444533643376626c243203",
+      "source_version_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95@b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-general",
+      "step_id": "VB:vb-thom-general:transport",
+      "step_text_hash": "b8218a44bd733ad99fb54e28bbbd014c6ec50682fa2f8ebd48b23c8cdb6a1a85",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE-CUP→VB-THOM-GENERAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "利用盘球对和总空间对的自然包含比较，搬运类与右杯积公式。由外部同构，每个 r 次类唯一为 Φ_E(a)，a∈H⁰(M;ℤ)；要求逐纤维为正生成元等价于 a 在每个点为 1，故唯一。"
+    },
+    {
+      "relation_id": "mg:bd1eb10e-ffb8-5fd1-96d1-b678fe7ed3cc",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "strict_eligible": true,
+      "target_statement_hash": "d273dcec30540601131744a4e37b12f1b28a874757e62605426ba65039101cd7",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-natural",
+      "step_id": "VB:vb-thom-natural:restriction",
+      "step_text_hash": "a1502ef322567b4fb21fe95caf853da37404cd846bd12ebe3bc93bfb9bf27307",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；有限情形用 VB-THOM-FINITE，一般情形用 VB-THOM-GENERAL。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-THOM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐纤维线性同构把非零送到非零，因此是空间对映射。拉回类在每个纤维上的值由原类及纤维映射的度数决定。保向给正生成元，唯一性给等式。反向时 −u 具有新的逐纤维正生成元，仍用唯一性。"
+    },
+    {
+      "relation_id": "mg:aa6dd27a-0bda-537b-b998-32e64e56488f",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "strict_eligible": true,
+      "target_statement_hash": "d273dcec30540601131744a4e37b12f1b28a874757e62605426ba65039101cd7",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-natural",
+      "step_id": "VB:vb-thom-natural:restriction",
+      "step_text_hash": "a1502ef322567b4fb21fe95caf853da37404cd846bd12ebe3bc93bfb9bf27307",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；有限情形用 VB-THOM-FINITE，一般情形用 VB-THOM-GENERAL。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-FIBER→VB-THOM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐纤维线性同构把非零送到非零，因此是空间对映射。拉回类在每个纤维上的值由原类及纤维映射的度数决定。保向给正生成元，唯一性给等式。反向时 −u 具有新的逐纤维正生成元，仍用唯一性。"
+    },
+    {
+      "relation_id": "mg:0e3f362a-0edc-5034-b18d-67457cf35524",
+      "source_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "target_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "strict_eligible": true,
+      "target_statement_hash": "d273dcec30540601131744a4e37b12f1b28a874757e62605426ba65039101cd7",
+      "source_version_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6@2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-natural",
+      "step_id": "VB:vb-thom-natural:restriction",
+      "step_text_hash": "a1502ef322567b4fb21fe95caf853da37404cd846bd12ebe3bc93bfb9bf27307",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；有限情形用 VB-THOM-FINITE，一般情形用 VB-THOM-GENERAL。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-OPERATIONS→VB-THOM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐纤维线性同构把非零送到非零，因此是空间对映射。拉回类在每个纤维上的值由原类及纤维映射的度数决定。保向给正生成元，唯一性给等式。反向时 −u 具有新的逐纤维正生成元，仍用唯一性。"
+    },
+    {
+      "relation_id": "mg:add07460-33a6-588b-bd73-705896690f68",
+      "source_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7",
+      "target_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "strict_eligible": true,
+      "target_statement_hash": "d273dcec30540601131744a4e37b12f1b28a874757e62605426ba65039101cd7",
+      "source_version_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7@70c40f857d2970f687049e4f1ff27d0937abf2eed848fa5f9bdcf0e1b4a4a549",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-natural",
+      "step_id": "VB:vb-thom-natural:restriction",
+      "step_text_hash": "a1502ef322567b4fb21fe95caf853da37404cd846bd12ebe3bc93bfb9bf27307",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；有限情形用 VB-THOM-FINITE，一般情形用 VB-THOM-GENERAL。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTED-OPERATIONS→VB-THOM-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐纤维线性同构把非零送到非零，因此是空间对映射。拉回类在每个纤维上的值由原类及纤维映射的度数决定。保向给正生成元，唯一性给等式。反向时 −u 具有新的逐纤维正生成元，仍用唯一性。"
+    },
+    {
+      "relation_id": "mg:a13a6cec-84d2-539c-a578-89c54a18efd5",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56",
+      "strict_eligible": true,
+      "target_statement_hash": "f6b399c448ae82b64b61b1e16520ca20ea556746c884598caf928559d523333a",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-natural",
+      "step_id": "VB:vb-euler-natural:square",
+      "step_text_hash": "40ab83ec8848a9e387ecdfd2ab92832c8dce664bf51aa8cd61d868e79966e79e",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-EULER→VB-EULER-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "拉回丛的零截面与原零截面交换：f̃s₀,F=s₀,E f。忘却相对条件与对拉回交换，代入 Thom 自然性得公式。对反向的 Thom 类用负号，零截面及 j 未变。"
+    },
+    {
+      "relation_id": "mg:e30b4151-a85e-5dde-84ea-68546200b22c",
+      "source_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f",
+      "target_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56",
+      "strict_eligible": true,
+      "target_statement_hash": "f6b399c448ae82b64b61b1e16520ca20ea556746c884598caf928559d523333a",
+      "source_version_id": "mg:5839e2e1-920c-5210-8567-a7377db9315f@d273dcec30540601131744a4e37b12f1b28a874757e62605426ba65039101cd7",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-natural",
+      "step_id": "VB:vb-euler-natural:square",
+      "step_text_hash": "40ab83ec8848a9e387ecdfd2ab92832c8dce664bf51aa8cd61d868e79966e79e",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-THOM-NATURAL→VB-EULER-NATURAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "拉回丛的零截面与原零截面交换：f̃s₀,F=s₀,E f。忘却相对条件与对拉回交换，代入 Thom 自然性得公式。对反向的 Thom 类用负号，零截面及 j 未变。"
+    },
+    {
+      "relation_id": "mg:a02313d2-2ad5-5b24-984d-49da45e16ad2",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "strict_eligible": true,
+      "target_statement_hash": "d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-obstruction",
+      "step_id": "VB:vb-obstruction:homotopy",
+      "step_text_hash": "36ba13a2ed312194fdb993a712ff3cd48800fdf7c6630b3667f3bf137cab8d23",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；只要求非零截面连续。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-EULER→VB-OBSTRUCTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "纤维线性同伦 (x,t)↦t s(x) 将 s₀ 连到 s。绝对上同调中两者拉回相同；j(u_E) 在 Eˣ 上限制为零（相对代表逐单形为零）。s 通过 Eˣ 分解，故 s* j(u_E)=0。平凡丛取 s(x)=(x,e₁)。"
+    },
+    {
+      "relation_id": "mg:3a4d6c33-aa53-5573-a20f-00c634a7ddeb",
+      "source_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "target_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "strict_eligible": true,
+      "target_statement_hash": "d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "source_version_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab@c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-obstruction",
+      "step_id": "VB:vb-obstruction:homotopy",
+      "step_text_hash": "36ba13a2ed312194fdb993a712ff3cd48800fdf7c6630b3667f3bf137cab8d23",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；只要求非零截面连续。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-SECTIONS→VB-OBSTRUCTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "纤维线性同伦 (x,t)↦t s(x) 将 s₀ 连到 s。绝对上同调中两者拉回相同；j(u_E) 在 Eˣ 上限制为零（相对代表逐单形为零）。s 通过 Eˣ 分解，故 s* j(u_E)=0。平凡丛取 s(x)=(x,e₁)。"
+    },
+    {
+      "relation_id": "mg:d7c0c2ac-4294-5439-82cc-5b1afda58ecc",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "strict_eligible": true,
+      "target_statement_hash": "d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-obstruction",
+      "step_id": "VB:vb-obstruction:homotopy",
+      "step_text_hash": "36ba13a2ed312194fdb993a712ff3cd48800fdf7c6630b3667f3bf137cab8d23",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；只要求非零截面连续。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-OBSTRUCTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "纤维线性同伦 (x,t)↦t s(x) 将 s₀ 连到 s。绝对上同调中两者拉回相同；j(u_E) 在 Eˣ 上限制为零（相对代表逐单形为零）。s 通过 Eˣ 分解，故 s* j(u_E)=0。平凡丛取 s(x)=(x,e₁)。"
+    },
+    {
+      "relation_id": "mg:86d54f50-3e79-5d78-8de0-149ac5af3650",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "strict_eligible": true,
+      "target_statement_hash": "d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-obstruction",
+      "step_id": "VB:vb-obstruction:homotopy",
+      "step_text_hash": "36ba13a2ed312194fdb993a712ff3cd48800fdf7c6630b3667f3bf137cab8d23",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件；只要求非零截面连续。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-SH-INVAR→VB-OBSTRUCTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "纤维线性同伦 (x,t)↦t s(x) 将 s₀ 连到 s。绝对上同调中两者拉回相同；j(u_E) 在 Eˣ 上限制为零（相对代表逐单形为零）。s 通过 Eˣ 分解，故 s* j(u_E)=0。平凡丛取 s(x)=(x,e₁)。"
+    },
+    {
+      "relation_id": "mg:528d9394-e1a3-59bd-ba0c-4069c03b0540",
+      "source_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:d5ca8c12-7e78-5c7b-b5ff-57cda6756a95@b31b5439a4f03a0fb6d69241862f4c413831610318a82b723c9a3698b699f9d1",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:pairs",
+      "step_text_hash": "189f690d2c606828042ad3c5a5c9f90579b781fcb5632a50e29e639266439a4b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE-CUP→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "两个投影分别为到去零对的对映射，故两拉回分别相对于 A、B。相对开并集杯积给目标类。它亦等于先在 E×F 上作两投影的外积，再沿 E⊕F→E×F 拉回；这条包含把底空间坐标限制在对角。"
+    },
+    {
+      "relation_id": "mg:478db074-4a83-5965-a5af-35f7260b80d3",
+      "source_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6@2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:pairs",
+      "step_text_hash": "189f690d2c606828042ad3c5a5c9f90579b781fcb5632a50e29e639266439a4b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-OPERATIONS→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "两个投影分别为到去零对的对映射，故两拉回分别相对于 A、B。相对开并集杯积给目标类。它亦等于先在 E×F 上作两投影的外积，再沿 E⊕F→E×F 拉回；这条包含把底空间坐标限制在对角。"
+    },
+    {
+      "relation_id": "mg:dadb7c2e-c80c-5bfd-ae4b-00f17f73e5fb",
+      "source_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:ad07f66c-8441-5774-839f-7d3c4256cea7@70c40f857d2970f687049e4f1ff27d0937abf2eed848fa5f9bdcf0e1b4a4a549",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:pairs",
+      "step_text_hash": "189f690d2c606828042ad3c5a5c9f90579b781fcb5632a50e29e639266439a4b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTED-OPERATIONS→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "两个投影分别为到去零对的对映射，故两拉回分别相对于 A、B。相对开并集杯积给目标类。它亦等于先在 E×F 上作两投影的外积，再沿 E⊕F→E×F 拉回；这条包含把底空间坐标限制在对角。"
+    },
+    {
+      "relation_id": "mg:231bced2-0d51-56b3-afa2-ddfe65ee747f",
+      "source_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:4e2c655f-ede3-5d58-8916-8ebabf13fa6b@bdd00e9db14dd2cb4dba2200758127d8fe9cafd00cfb585d75aca20c918d961f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:fiber",
+      "step_text_hash": "80f1454c4d1888158b580da83860933cf41f5470e05bd86d6151cc737f553340",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-CUP-SHUFFLE→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在一个纤维上，取含 0 为内点的正向仿射盘单形 D=Δʳ、D′=Δˢ。相对生成元可用在各自边界上消失且在恒等单形上取 1 的上链表示。乘积盘的阶梯链给乘积取向的相对基本链。限制相对杯积到这个盘对时，边界中每个阶梯面都全落入 ∂D×D′ 或 D×∂D′，因此可在小链商上直接评价。任何前 r 步含第二因子步的阶梯，其前段第一投影漏掉至少一个顶点、落入 ∂D，故 AW 该项为零。唯一其余阶梯先走完第一因子，再走第二因子，方向号 +1，两因子各取 1。"
+    },
+    {
+      "relation_id": "mg:a8b20ecd-7835-5bd7-b60a-f3ae8e2affae",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:fiber",
+      "step_text_hash": "80f1454c4d1888158b580da83860933cf41f5470e05bd86d6151cc737f553340",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-CUP-AW→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在一个纤维上，取含 0 为内点的正向仿射盘单形 D=Δʳ、D′=Δˢ。相对生成元可用在各自边界上消失且在恒等单形上取 1 的上链表示。乘积盘的阶梯链给乘积取向的相对基本链。限制相对杯积到这个盘对时，边界中每个阶梯面都全落入 ∂D×D′ 或 D×∂D′，因此可在小链商上直接评价。任何前 r 步含第二因子步的阶梯，其前段第一投影漏掉至少一个顶点、落入 ∂D，故 AW 该项为零。唯一其余阶梯先走完第一因子，再走第二因子，方向号 +1，两因子各取 1。"
+    },
+    {
+      "relation_id": "mg:2486224c-6896-5fe2-8c2e-af2b9d7c7ecf",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:fiber",
+      "step_text_hash": "80f1454c4d1888158b580da83860933cf41f5470e05bd86d6151cc737f553340",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-FIBER→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在一个纤维上，取含 0 为内点的正向仿射盘单形 D=Δʳ、D′=Δˢ。相对生成元可用在各自边界上消失且在恒等单形上取 1 的上链表示。乘积盘的阶梯链给乘积取向的相对基本链。限制相对杯积到这个盘对时，边界中每个阶梯面都全落入 ∂D×D′ 或 D×∂D′，因此可在小链商上直接评价。任何前 r 步含第二因子步的阶梯，其前段第一投影漏掉至少一个顶点、落入 ∂D，故 AW 该项为零。唯一其余阶梯先走完第一因子，再走第二因子，方向号 +1，两因子各取 1。"
+    },
+    {
+      "relation_id": "mg:220d4e1a-d007-51db-95db-e2dafe006a8a",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:unique",
+      "step_text_hash": "7c10cc245a6e260012acafd44e152d16877d787b443bdf67c9bc11086f70380f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘乘积的边界与去中心对比较可用径向收缩及空间对长正合列，因而上述配对确定纤维正生成元。逐纤维均为正，用直和丛 Thom 类的唯一性得到等式。交换两个丛的标准块方向会多出 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:3f9907c7-0b54-5357-aac6-50b910353ffe",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "strict_eligible": true,
+      "target_statement_hash": "ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-thom-product",
+      "step_id": "VB:vb-thom-product:unique",
+      "step_text_hash": "7c10cc245a6e260012acafd44e152d16877d787b443bdf67c9bc11086f70380f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。有限路线可用共同的有限定向平凡化良好覆盖。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-THOM-PRODUCT",
+      "verification_level": "written_use_checked",
+      "actual_use": "盘乘积的边界与去中心对比较可用径向收缩及空间对长正合列，因而上述配对确定纤维正生成元。逐纤维均为正，用直和丛 Thom 类的唯一性得到等式。交换两个丛的标准块方向会多出 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:12897186-4555-53e0-a260-bb6531096b17",
+      "source_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d",
+      "target_id": "mg:f90d5d4d-5d1b-5564-b703-e8633670b789",
+      "strict_eligible": true,
+      "target_statement_hash": "4a0acfe433377e73677508386a0cf905d8996cb3a6bbf7ba3e81a1ca8eeabfff",
+      "source_version_id": "mg:0f282aad-3fab-595a-a76c-3d84c827f38d@ab0424a9c46b26ef1cebf6275e44e5810ef61cc86a539818032c9d84700b2ed6",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-sum",
+      "step_id": "VB:vb-euler-sum:zero",
+      "step_text_hash": "0fa95c25255f9841692f741a46c9f4939bfaec8feced923e3e3130caa82a9149",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-THOM-PRODUCT→VB-EULER-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "忘却相对条件保持杯积。复合直和零截面与两个投影正是各自零截面，按杯积自然性拉回 Thom 外积公式即得。交换因子时，块方向反号和上同调的 Koszul 号均为 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:3f709b04-ddcd-58cb-a41d-9d0583a64102",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:f90d5d4d-5d1b-5564-b703-e8633670b789",
+      "strict_eligible": true,
+      "target_statement_hash": "4a0acfe433377e73677508386a0cf905d8996cb3a6bbf7ba3e81a1ca8eeabfff",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-sum",
+      "step_id": "VB:vb-euler-sum:zero",
+      "step_text_hash": "0fa95c25255f9841692f741a46c9f4939bfaec8feced923e3e3130caa82a9149",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-EULER→VB-EULER-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "忘却相对条件保持杯积。复合直和零截面与两个投影正是各自零截面，按杯积自然性拉回 Thom 外积公式即得。交换因子时，块方向反号和上同调的 Koszul 号均为 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:5f1fd1e5-9877-540d-b46b-ebae05b1bffa",
+      "source_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d",
+      "target_id": "mg:f90d5d4d-5d1b-5564-b703-e8633670b789",
+      "strict_eligible": true,
+      "target_statement_hash": "4a0acfe433377e73677508386a0cf905d8996cb3a6bbf7ba3e81a1ca8eeabfff",
+      "source_version_id": "mg:dd703f2f-3677-5deb-a9f2-6d0d13c0d72d@4154a5bb7a9f3c258f174de7f0479030461a34bd8d1b7d48362b921537b2c7cc",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-sum",
+      "step_id": "VB:vb-euler-sum:zero",
+      "step_text_hash": "0fa95c25255f9841692f741a46c9f4939bfaec8feced923e3e3130caa82a9149",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-CUP-NATURAL→VB-EULER-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "忘却相对条件保持杯积。复合直和零截面与两个投影正是各自零截面，按杯积自然性拉回 Thom 外积公式即得。交换因子时，块方向反号和上同调的 Koszul 号均为 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:0b87a41e-f84f-50d6-bcab-f674974eb1d5",
+      "source_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826",
+      "target_id": "mg:f90d5d4d-5d1b-5564-b703-e8633670b789",
+      "strict_eligible": true,
+      "target_statement_hash": "4a0acfe433377e73677508386a0cf905d8996cb3a6bbf7ba3e81a1ca8eeabfff",
+      "source_version_id": "mg:d84aa688-95e9-505f-93ff-027e168d4826@dfdf5ff17a0f076904fb8a18d0aa692939f0283614afa208c5427d77291bea8e",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-euler-sum",
+      "step_id": "VB:vb-euler-sum:zero",
+      "step_text_hash": "0fa95c25255f9841692f741a46c9f4939bfaec8feced923e3e3130caa82a9149",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "E、F 和直和丛具有唯一 Thom 类。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-CUP-GRADED→VB-EULER-SUM",
+      "verification_level": "written_use_checked",
+      "actual_use": "忘却相对条件保持杯积。复合直和零截面与两个投影正是各自零截面，按杯积自然性拉回 Thom 外积公式即得。交换因子时，块方向反号和上同调的 Koszul 号均为 (−1)^(rs)。"
+    },
+    {
+      "relation_id": "mg:66ae7112-b9a1-5e93-8e68-50d0e1edd045",
+      "source_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "target_id": "mg:d993d681-e99a-5404-a656-8710908e5f7a",
+      "strict_eligible": true,
+      "target_statement_hash": "ee83589e7250c74d5edc59b442ec61651473bf9e2f96b4ed8fb1c56ae9adbbec",
+      "source_version_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906@fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-circle",
+      "step_id": "VB:vb-circle:frame",
+      "step_text_hash": "e961ed28e796541e400964175cbd34422085bb3eb8c0f8d9868d8a6d50b1a35f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "S¹ 采用标准光滑结构。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-DG-BUNDLES→VB-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "V 与径向量 (x,y) 点积为 0，且范数 1。它逐点张成一维切空间，故 (p,t)↦tV(p) 是光滑全局平凡化。非零截面定理给整数 Euler 类为零。"
+    },
+    {
+      "relation_id": "mg:4a37176e-b958-573c-8fa6-7528cf2abd56",
+      "source_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "target_id": "mg:d993d681-e99a-5404-a656-8710908e5f7a",
+      "strict_eligible": true,
+      "target_statement_hash": "ee83589e7250c74d5edc59b442ec61651473bf9e2f96b4ed8fb1c56ae9adbbec",
+      "source_version_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70@762526f1be198b97251706520e400fb3ee5d7b75bc6eda6d86d501b5391ffd08",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-circle",
+      "step_id": "VB:vb-circle:frame",
+      "step_text_hash": "e961ed28e796541e400964175cbd34422085bb3eb8c0f8d9868d8a6d50b1a35f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "S¹ 采用标准光滑结构。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-FRAME→VB-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "V 与径向量 (x,y) 点积为 0，且范数 1。它逐点张成一维切空间，故 (p,t)↦tV(p) 是光滑全局平凡化。非零截面定理给整数 Euler 类为零。"
+    },
+    {
+      "relation_id": "mg:5cce81cf-a676-54bf-b884-7d6de1ff7dd4",
+      "source_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090",
+      "target_id": "mg:d993d681-e99a-5404-a656-8710908e5f7a",
+      "strict_eligible": true,
+      "target_statement_hash": "ee83589e7250c74d5edc59b442ec61651473bf9e2f96b4ed8fb1c56ae9adbbec",
+      "source_version_id": "mg:e62c87fb-abed-55e7-85a7-b410f53ee090@d9dec0139b26e30be1ccd12948e54cefa0b13bc639f6077d667821e1355bc1bc",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-circle",
+      "step_id": "VB:vb-circle:frame",
+      "step_text_hash": "e961ed28e796541e400964175cbd34422085bb3eb8c0f8d9868d8a6d50b1a35f",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "S¹ 采用标准光滑结构。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-OBSTRUCTION→VB-CIRCLE",
+      "verification_level": "written_use_checked",
+      "actual_use": "V 与径向量 (x,y) 点积为 0，且范数 1。它逐点张成一维切空间，故 (p,t)↦tV(p) 是光滑全局平凡化。非零截面定理给整数 Euler 类为零。"
+    },
+    {
+      "relation_id": "mg:6ccda189-d66a-509c-a1b4-fcd4a8e4fef4",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "strict_eligible": true,
+      "target_statement_hash": "826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-zero-index",
+      "step_id": "VB:vb-zero-index:relative",
+      "step_text_hash": "1cac71a9c02b8999f5b60d3b8fc75faddf3e5af1bea2e7bcf18bf02458ef234b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "闭连通定向底空间，dim M=rank E；零点的竖直导数可逆；引用整数基本类及其局部方向。"
+      ],
+      "evidence_refs": [
+        "vb:orient"
+      ],
+      "review_id": "V1910-VB-VB-EULER→VB-ZERO-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "零点由非退化孤立且集合闭，在紧流形中有限。s 给对映射 (M,M∖Z)→(E,Eˣ)，拉回 u 得相对类。其忘却像等于 s*j(u)=e(E)，因为 s 与 s₀ 有纤维线性同伦。切除把 (M,M∖Z) 的相对类和链配对限制到互不相交的零点小球对；引用 Hatcher Theorem 3.26(a)，[M] 的像在各小球是其所选定向的正生成元。"
+    },
+    {
+      "relation_id": "mg:bd9d2a8d-5aab-593f-a0dd-985e52d0a689",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "strict_eligible": true,
+      "target_statement_hash": "826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-zero-index",
+      "step_id": "VB:vb-zero-index:relative",
+      "step_text_hash": "1cac71a9c02b8999f5b60d3b8fc75faddf3e5af1bea2e7bcf18bf02458ef234b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "闭连通定向底空间，dim M=rank E；零点的竖直导数可逆；引用整数基本类及其局部方向。"
+      ],
+      "evidence_refs": [
+        "vb:orient"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-ZERO-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "零点由非退化孤立且集合闭，在紧流形中有限。s 给对映射 (M,M∖Z)→(E,Eˣ)，拉回 u 得相对类。其忘却像等于 s*j(u)=e(E)，因为 s 与 s₀ 有纤维线性同伦。切除把 (M,M∖Z) 的相对类和链配对限制到互不相交的零点小球对；引用 Hatcher Theorem 3.26(a)，[M] 的像在各小球是其所选定向的正生成元。"
+    },
+    {
+      "relation_id": "mg:f599cb6f-1e31-5928-b474-f1a02a2f7d26",
+      "source_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac",
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "strict_eligible": true,
+      "target_statement_hash": "826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "source_version_id": "mg:172eca2f-8d9e-50c1-a792-0225ce0b82ac@5d771f5223122464b9d4655ac46f41fd960146cea4b7ba30a6c02b5072dcd529",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-zero-index",
+      "step_id": "VB:vb-zero-index:relative",
+      "step_text_hash": "1cac71a9c02b8999f5b60d3b8fc75faddf3e5af1bea2e7bcf18bf02458ef234b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "闭连通定向底空间，dim M=rank E；零点的竖直导数可逆；引用整数基本类及其局部方向。"
+      ],
+      "evidence_refs": [
+        "vb:orient"
+      ],
+      "review_id": "V1910-VB-SH-INVAR→VB-ZERO-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "零点由非退化孤立且集合闭，在紧流形中有限。s 给对映射 (M,M∖Z)→(E,Eˣ)，拉回 u 得相对类。其忘却像等于 s*j(u)=e(E)，因为 s 与 s₀ 有纤维线性同伦。切除把 (M,M∖Z) 的相对类和链配对限制到互不相交的零点小球对；引用 Hatcher Theorem 3.26(a)，[M] 的像在各小球是其所选定向的正生成元。"
+    },
+    {
+      "relation_id": "mg:a565de63-2274-5833-ac5b-6e2c3917b4bb",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "strict_eligible": true,
+      "target_statement_hash": "826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-zero-index",
+      "step_id": "VB:vb-zero-index:local",
+      "step_text_hash": "14c2113b2092ce7acbfa3645e5a01a1e323c7cf5170d0a8afc478fa681bcaf24",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "闭连通定向底空间，dim M=rank E；零点的竖直导数可逆；引用整数基本类及其局部方向。"
+      ],
+      "evidence_refs": [
+        "vb:orient"
+      ],
+      "review_id": "V1910-VB-VB-FIBER→VB-ZERO-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "用保定向丛坐标及正向底坐标把局部截面写成 (x,v(x))，中心 0 处 v(0)=0。把第一坐标在小球内收缩到 0，纤维 v(x) 固定，得到相对对映射到中心纤维。若 A=Dv(0) 可逆，则 v(x)=Ax+o(|x|)，缩球后误差小于 A 的最小伸长率乘 |x|。线性插值到 Ax 在去心球上不为零，故局部 Thom 拉回是 A 作用于标准正生成元，系数即 det 符号。相加给式。"
+    },
+    {
+      "relation_id": "mg:62b5bd15-284c-5b30-8195-5e8af1df9553",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "strict_eligible": true,
+      "target_statement_hash": "826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-zero-index",
+      "step_id": "VB:vb-zero-index:local",
+      "step_text_hash": "14c2113b2092ce7acbfa3645e5a01a1e323c7cf5170d0a8afc478fa681bcaf24",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "闭连通定向底空间，dim M=rank E；零点的竖直导数可逆；引用整数基本类及其局部方向。"
+      ],
+      "evidence_refs": [
+        "vb:orient"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-ZERO-INDEX",
+      "verification_level": "written_use_checked",
+      "actual_use": "用保定向丛坐标及正向底坐标把局部截面写成 (x,v(x))，中心 0 处 v(0)=0。把第一坐标在小球内收缩到 0，纤维 v(x) 固定，得到相对对映射到中心纤维。若 A=Dv(0) 可逆，则 v(x)=Ax+o(|x|)，缩球后误差小于 A 的最小伸长率乘 |x|。线性插值到 Ax 在去心球上不为零，故局部 Thom 拉回是 A 作用于标准正生成元，系数即 det 符号。相加给式。"
+    },
+    {
+      "relation_id": "mg:a81c891b-947f-5a12-b7c4-05368e0d24fe",
+      "source_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906",
+      "target_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "strict_eligible": true,
+      "target_statement_hash": "f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "source_version_id": "mg:1b075819-f3ba-5361-a44b-01729be0b906@fc6aec7f6c94f4690b18bbba83337af0901615e2ce79be477b4c594de15e0e85",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-sphere",
+      "step_id": "VB:vb-sphere:cover",
+      "step_text_hash": "7baec49549d8dadff24e1dbe2e04f4bd196add589ee43c69d0e56a2b48a0cf10",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "单位 S²；TM 采用与底相同的定向；继承局部基本类定理。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-DG-BUNDLES→VB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取正四面体的四个顶点作外法向，开半球覆盖：四向量和为零且张成 ℝ³，不可能所有内积均非正而至少一项严格负。每个非空交取一点 p，对任一点 x 作归一化线性插值到 p；半球不等式全程为正，故交可缩。每个半球是坐标开片，TM 可正向平凡化，因此适用有限 Thom 证明。"
+    },
+    {
+      "relation_id": "mg:85eb4420-1445-5546-aeed-436c294a04bc",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "strict_eligible": true,
+      "target_statement_hash": "f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-sphere",
+      "step_id": "VB:vb-sphere:cover",
+      "step_text_hash": "7baec49549d8dadff24e1dbe2e04f4bd196add589ee43c69d0e56a2b48a0cf10",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "单位 S²；TM 采用与底相同的定向；继承局部基本类定理。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTATION→VB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取正四面体的四个顶点作外法向，开半球覆盖：四向量和为零且张成 ℝ³，不可能所有内积均非正而至少一项严格负。每个非空交取一点 p，对任一点 x 作归一化线性插值到 p；半球不等式全程为正，故交可缩。每个半球是坐标开片，TM 可正向平凡化，因此适用有限 Thom 证明。"
+    },
+    {
+      "relation_id": "mg:cc408615-94c3-579e-ba61-e9e060c45eb5",
+      "source_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881",
+      "target_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "strict_eligible": true,
+      "target_statement_hash": "f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "source_version_id": "mg:e873b5d9-8a8f-56c3-8ce3-0827240b1881@23535bdd61e903c2cf546caa3d94bdecb927d577706063b2464d75f989efde0b",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-sphere",
+      "step_id": "VB:vb-sphere:cover",
+      "step_text_hash": "7baec49549d8dadff24e1dbe2e04f4bd196add589ee43c69d0e56a2b48a0cf10",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "单位 S²；TM 采用与底相同的定向；继承局部基本类定理。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-THOM-FINITE→VB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取正四面体的四个顶点作外法向，开半球覆盖：四向量和为零且张成 ℝ³，不可能所有内积均非正而至少一项严格负。每个非空交取一点 p，对任一点 x 作归一化线性插值到 p；半球不等式全程为正，故交可缩。每个半球是坐标开片，TM 可正向平凡化，因此适用有限 Thom 证明。"
+    },
+    {
+      "relation_id": "mg:79256e1a-cf4f-5e8b-9ca6-ad9ef727b0d3",
+      "source_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a",
+      "target_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "strict_eligible": true,
+      "target_statement_hash": "f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "source_version_id": "mg:e8dcf487-8525-5eed-ac30-305575e0ca8a@826cbc24d1443f9ffa57801d8beefabdbfd8c6ec3fd5267a57309179e055399e",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-sphere",
+      "step_id": "VB:vb-sphere:zeros",
+      "step_text_hash": "7e4138ede4de921773e3d2a7e9dba3c08dbf898de20b6265ff7c12f8cd33ac97",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "单位 S²；TM 采用与底相同的定向；继承局部基本类定理。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-ZERO-INDEX→VB-SPHERE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在单位球面用高度 z，切梯度 V(p)=e₃−z(p)p。只在两极为零；沿切向 w 在两极有 dz(w)=0，故 D_wV=−z(p)w。北极是 −I₂，南极是 I₂，行列式都正；局部贡献各 1。和胞腔 χ(S²)=2 一致，但这一步不依赖 Gauss–Bonnet 或一般曲率代表。"
+    },
+    {
+      "relation_id": "mg:8a5a0656-1d89-5215-9004-87ecc541e059",
+      "source_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb@1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:coefficients",
+      "step_text_hash": "3d26a908a0fde1018e7e015abc3bef0fa74c97fa4fdfa84de78d62da966f7cd8",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-VB-EULER→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐值把整数上链映到实上链，与 δ、拉回、AW 乘积交换。有限挠落到实向量空间只能为零。对有限良好覆盖用有限比较；一般 M 的逆映射继续调用外部一般加法定理。"
+    },
+    {
+      "relation_id": "mg:7b7e331d-dbed-5871-8cb7-0141ac1075aa",
+      "source_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:85d5ea11-f2be-5fe5-83ed-a73b1c402f1f@5d5c106880496c041ec874a4561b35079e8cecdb1de784f353ae8c0fba50501c",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:coefficients",
+      "step_text_hash": "3d26a908a0fde1018e7e015abc3bef0fa74c97fa4fdfa84de78d62da966f7cd8",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-CUP-AW→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐值把整数上链映到实上链，与 δ、拉回、AW 乘积交换。有限挠落到实向量空间只能为零。对有限良好覆盖用有限比较；一般 M 的逆映射继续调用外部一般加法定理。"
+    },
+    {
+      "relation_id": "mg:7b53e456-ea00-598f-88bd-e1982c3ef950",
+      "source_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:1d9e5273-43bd-53ed-92b7-89ba1b592f79@80429860e813894f7aee75e1e6f3aca062518747c5f6ad1a8e93919ed695dcb2",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:coefficients",
+      "step_text_hash": "3d26a908a0fde1018e7e015abc3bef0fa74c97fa4fdfa84de78d62da966f7cd8",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-DC-FINITE→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐值把整数上链映到实上链，与 δ、拉回、AW 乘积交换。有限挠落到实向量空间只能为零。对有限良好覆盖用有限比较；一般 M 的逆映射继续调用外部一般加法定理。"
+    },
+    {
+      "relation_id": "mg:64441e03-32d7-5507-9317-2efc6d992646",
+      "source_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:e3ed2c55-7794-5ff1-815a-875917975004@f9afeb01119b4f67c3a4546aae28d0a23836800383f7c65f6267d4c2a8d4ae21",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:coefficients",
+      "step_text_hash": "3d26a908a0fde1018e7e015abc3bef0fa74c97fa4fdfa84de78d62da966f7cd8",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-DC-GENERAL→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐值把整数上链映到实上链，与 δ、拉回、AW 乘积交换。有限挠落到实向量空间只能为零。对有限良好覆盖用有限比较；一般 M 的逆映射继续调用外部一般加法定理。"
+    },
+    {
+      "relation_id": "mg:9bf028c0-650a-5b12-956f-759c67ec680d",
+      "source_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:d728347a-bf1a-5d5e-b3de-7fa9868070d4@864ebc35da7fa89a130b355a54d105f2f8aeb06cb6ca1f0c8d730a18da614243",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:convention",
+      "step_text_hash": "220d0c998b5152c588271970efd55db2bd8b2cffa6469eed5ba9f72ec868d6fa",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-GB-CARTAN→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿 GB 约定 ∇e₁=ωe₂、∇e₂=−ωe₁，dω=−K dA，dω 在正向正交标架交集一致。因此候选形式全局定义。在曲面上是闭二形式。要认定其类等于拓扑 Euler 实像，需额外对照 Thom 或角形式，GB 总积分本身不提供这一步证明。"
+    },
+    {
+      "relation_id": "mg:59c2cbbe-5789-5fa7-ac22-3a5c062f667e",
+      "source_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3",
+      "target_id": "mg:c240a6f3-4d8d-5612-90d7-76a3e22d9af5",
+      "strict_eligible": true,
+      "target_statement_hash": "06bcc877a8b41486d89185d9a6d74fd7c98b02b9fcd77bf9b90840e4e617e59d",
+      "source_version_id": "mg:b3fbb33f-ca56-5767-bc20-ec873b26a7f3@22bad89a08a57ba91e7c2bbb054ef25dbc0053b45dde23474dcb16d54422f672",
+      "locator_kind": "proof_step",
+      "route_id": "VB:vb-real-interface",
+      "step_id": "VB:vb-real-interface:convention",
+      "step_text_hash": "220d0c998b5152c588271970efd55db2bd8b2cffa6469eed5ba9f72ec868d6fa",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "候选曲率公式仅对定向 Riemann 曲面切丛采用已登记的 GB 符号。"
+      ],
+      "evidence_refs": [
+        "vb:forms"
+      ],
+      "review_id": "V1910-VB-GB-GAUGE→VB-REAL-INTERFACE",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿 GB 约定 ∇e₁=ωe₂、∇e₂=−ωe₁，dω=−K dA，dω 在正向正交标架交集一致。因此候选形式全局定义。在曲面上是闭二形式。要认定其类等于拓扑 Euler 实像，需额外对照 Thom 或角形式，GB 总积分本身不提供这一步证明。"
+    },
+    {
+      "relation_id": "mg:dfaab172-0040-5173-8f46-329eff2f01f8",
+      "source_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c",
+      "target_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "strict_eligible": true,
+      "target_statement_hash": "c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "source_version_id": "mg:e8e114cc-9d4a-5762-94e1-829f9859107c@ba49b8b202c875dd995402e04c0db0360adfd606faef59f5899272d8335f640b",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-sections",
+      "step_id": "VB:definition:vb-sections:vb-bundle",
+      "step_text_hash": "9b98f3f28aee87b9a3ed439cdd4980e4afa06a70805eec4a5eec8568900bedb0",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。"
+      ],
+      "evidence_refs": [
+        "vb:bundle"
+      ],
+      "review_id": "V1910-VB-VB-BUNDLE→VB-SECTIONS",
+      "verification_level": "definition_checked",
+      "actual_use": "定义使用投影及纤维零向量。"
+    },
+    {
+      "relation_id": "mg:fb3798ca-b070-52c2-89ff-4f9b72a4b3cf",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "strict_eligible": true,
+      "target_statement_hash": "de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-thom-class",
+      "step_id": "VB:definition:vb-thom-class:vb-orientation",
+      "step_text_hash": "c365ec377e2a6a429d62f20959bda6d725baa58b68536770eed7f3c00c3eab5b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-ORIENTATION→VB-THOM-CLASS",
+      "verification_level": "definition_checked",
+      "actual_use": "给定的纤维方向确定局部正号。"
+    },
+    {
+      "relation_id": "mg:f01735e7-e71e-500b-889c-01f4faa5175f",
+      "source_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909",
+      "target_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "strict_eligible": true,
+      "target_statement_hash": "de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "source_version_id": "mg:ef89aeb5-ff58-5c48-9ab1-066faa0a1909@7a3d7df998efa7d7937e34ea5efa0d65f85e1ad24211a791cc61eb03d1684d55",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-thom-class",
+      "step_id": "VB:definition:vb-thom-class:vb-fiber",
+      "step_text_hash": "c365ec377e2a6a429d62f20959bda6d725baa58b68536770eed7f3c00c3eab5b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-FIBER→VB-THOM-CLASS",
+      "verification_level": "definition_checked",
+      "actual_use": "使用标准纤维对的整数正生成元。"
+    },
+    {
+      "relation_id": "mg:babee989-4037-5ec3-8395-510e8f66188f",
+      "source_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0",
+      "target_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "strict_eligible": true,
+      "target_statement_hash": "de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "source_version_id": "mg:a673c240-fe36-5982-b91f-5e66367420e0@2be58ed6b72851bc62cbc663112c8d879f491ae18dd804c9d9336c2e2771e975",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-thom-class",
+      "step_id": "VB:definition:vb-thom-class:vb-relative",
+      "step_text_hash": "c365ec377e2a6a429d62f20959bda6d725baa58b68536770eed7f3c00c3eab5b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。"
+      ],
+      "evidence_refs": [
+        "vb:thom"
+      ],
+      "review_id": "V1910-VB-VB-RELATIVE→VB-THOM-CLASS",
+      "verification_level": "definition_checked",
+      "actual_use": "类属于总空间去零对的相对上同调。"
+    },
+    {
+      "relation_id": "mg:078a5ecf-02ef-5bda-a4c1-7645917f6e75",
+      "source_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65",
+      "target_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "strict_eligible": true,
+      "target_statement_hash": "1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "source_version_id": "mg:b144ff33-76b9-5499-94c3-6829a0204e65@de3660f81707ae03e2f6616f1d27ef0eeb4bf6c5fe4cffd4a257f86ddd99bc7c",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-euler",
+      "step_id": "VB:definition:vb-euler:vb-thom-class",
+      "step_text_hash": "dfe40f65e617dd0ad1db7a264926407cc7ac31d2a6af94f21df49aa9824f991b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-THOM-CLASS→VB-EULER",
+      "verification_level": "definition_checked",
+      "actual_use": "使用该定向的唯一归一化 Thom 类。"
+    },
+    {
+      "relation_id": "mg:c6c28b71-f41c-5955-a7d6-c4f8beadcdcd",
+      "source_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab",
+      "target_id": "mg:7e62974c-ac5f-5602-b861-8077ba8155bb",
+      "strict_eligible": true,
+      "target_statement_hash": "1639f75e170092deda06578c865504570097a2c16e7b80214f210b6a77c68a6f",
+      "source_version_id": "mg:b5857860-ca35-5660-bb60-7a5e6e7207ab@c358a350d365953ef2009e9760fc1a280599be388e95e27307c5a4c30291cd41",
+      "locator_kind": "definition_clause",
+      "route_id": "VB:definition:vb-euler",
+      "step_id": "VB:definition:vb-euler:vb-sections",
+      "step_text_hash": "dfe40f65e617dd0ad1db7a264926407cc7ac31d2a6af94f21df49aa9824f991b",
+      "conditions": [
+        "底空间为有限维 Hausdorff、第二可数的光滑流形（本批取无边界，因而仿紧）；实光滑向量丛，有限秩 r≥1。 选定纤维定向，奇异上同调取 ℤ。",
+        "有关丛满足 Thom 存在唯一性条件。"
+      ],
+      "evidence_refs": [
+        "vb:euler"
+      ],
+      "review_id": "V1910-VB-VB-SECTIONS→VB-EULER",
+      "verification_level": "definition_checked",
+      "actual_use": "零截面给从底空间出发的对映射。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

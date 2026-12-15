@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "25f73d2896798ebfa3f5617ac84ee3048e21342675e8765656bb5ae577415201",
+  "routes": {
+    "IE2214:DG-IMMERSION": {
+      "target_id": "mg:63a6db0b-e4a7-53fe-9584-d8c497ad86c8",
+      "content_hash": "a2bf044900618c001406666987139b06f98bcbfcf6ad5a353506f120c622a2e0",
+      "steps": {
+        "IE2214:DG-IMMERSION:normal": {
+          "text": "[normal] 设 F:Mᵐ→Nⁿ 光滑，两流形有限维且无边界。切映射在一点单射时其秩为 m，满射时其秩为 n。相应的满秩子式由连续性在一个邻域上仍非零，而秩不能超过该维数，故可在该邻域调用 DG-CONSTANT-RANK。浸入局部形为 u↦(u,0)，浸没局部形为 (u,v)↦u。两种形式分别给局部嵌入与局部投影。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "IE2214:DG-IMMERSION:proper": {
+          "text": "[proper] 定义 proper 为每个紧集的原像紧。设 F 另外为 proper 单射浸入。对任意闭 C⊂M 以及任意 q∈N，取 q 的坐标小闭球 K，q 属于其内部。由有限维 Heine–Borel，坐标闭球紧，故 K 紧。C∩F⁻¹(K) 为紧集的闭子集，因而其像是 Hausdorff 空间中的紧闭集。在 int K 上该像恰好与 F(C) 一致。这样每一点有开邻域使 F(C) 相对闭，故 F(C) 全局闭。F 因单射而成为到像的连续闭双射，故到像为同胚。若 M 紧，N 中紧集闭，其原像为 M 的闭子集而紧，所以紧源的单射浸入也满足结论。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 373
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:18d2f46d-2d24-502d-a0f2-1d05e939d346",
+      "source_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "target_id": "mg:63a6db0b-e4a7-53fe-9584-d8c497ad86c8",
+      "strict_eligible": true,
+      "target_statement_hash": "c334e36be3b95b643d6275a7bf9b81016e5077ba5e0dc7bd426f45e3cc9b9d33",
+      "source_version_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc@8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "route_id": "IE2214:DG-IMMERSION",
+      "step_id": "IE2214:DG-IMMERSION:normal",
+      "step_text_hash": "25b40d69da7a3370320cb74d974c43dfd9ed2c4ea8985fa15aba51c7ba058dc3",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数、无边界光滑源及靶流形。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ie2214:lee-embeddings"
+      ],
+      "review_id": "IE2214:relation:mg:18d2f46d-2d24-502d-a0f2-1d05e939d346",
+      "verification_level": "written_use_checked",
+      "actual_use": "最大秩子式在近旁非零。切映射单射、满射分别给恒秩 m 或 n，用其正规形得到局部包含或投影。"
+    },
+    {
+      "relation_id": "mg:4e809452-2172-578f-a129-67924d515833",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:63a6db0b-e4a7-53fe-9584-d8c497ad86c8",
+      "strict_eligible": true,
+      "target_statement_hash": "c334e36be3b95b643d6275a7bf9b81016e5077ba5e0dc7bd426f45e3cc9b9d33",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "IE2214:DG-IMMERSION",
+      "step_id": "IE2214:DG-IMMERSION:proper",
+      "step_text_hash": "efe52b8d87214a604727ed891584ec39e04476843a5f11defedaa3a112dd5d89",
+      "conditions": [
+        "有限维实 Hausdorff、第二可数、无边界光滑源及靶流形。",
+        "proper 依紧集逆像紧定义；靶坐标闭球位于坐标开集内。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ie2214:lee-embeddings"
+      ],
+      "review_id": "IE2214:relation:mg:4e809452-2172-578f-a129-67924d515833",
+      "verification_level": "written_use_checked",
+      "actual_use": "proper 到闭映射的论证在靶流形坐标中用有限维 Heine–Borel 取得包含目标点内域的紧闭球。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

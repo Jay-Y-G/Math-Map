@@ -1,0 +1,1050 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "403ba485d7c8f3995419087d432041948c5f899cd74e0b3b21bde9d750322261",
+  "routes": {
+    "CO216:K-3A59A05A5B": {
+      "target_id": "mg:3a59a05a-5b43-593a-8df3-e8b616469eb4",
+      "content_hash": "c9faaf3702a36e388f5130dd657df72e97da0b3036da3cef1457ad54b021e5cc",
+      "steps": {
+        "CO216:K-3A59A05A5B:cauchy": {
+          "text": "[cauchy] 取任意闭圆盘 D̄(a,R)⊂Ω。局部一致收敛保证极限连续及圆周上的一致收敛。固定内部点 z，Cauchy 圆盘公式的分母在圆周上模长至少为 R−|z−a|>0，可逐项取极限，得到 f(z)=(2πi)⁻¹∮ f(ζ)/(ζ−z)dζ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:K-3A59A05A5B:series": {
+          "text": "[series] 在每个 |z−a|≤r<R 上，Cauchy 核按 (z−a)/(ζ−a) 的几何级数一致展开。逐项积分给出 f 在盘内的收敛幂级数，故在 a 附近全纯。对任一固定导数阶 k，在同一内盘将核求 k 阶导，f_n 与 f 的导数差由 k! R (R−r)^{−k−1} sup_{|ζ−a|=R}|f_n−f| 控制。因此所有固定阶的导数也局部一致收敛（任给紧集用有限内盘覆盖）。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 129
+        }
+      }
+    },
+    "CO216:CO-AA": {
+      "target_id": "mg:d44661bb-c045-5451-83e5-7d5eb6d89b6a",
+      "content_hash": "4d5e1b532990e502262d4803dfc8bb63c7240278af96ad1cf5c2fbdf57f3850d",
+      "steps": {
+        "CO216:CO-AA:nets": {
+          "text": "[nets] 每个整数 j≥1 选有限 1/j 网；各网的并给可数稠密集。各点上的值位于有限维有界球，逐坐标应用有界实数列的子列定理，再对网点做嵌套选取与对角抽取。得到同一子列于每个网点收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-AA:uniform": {
+          "text": "[uniform] 给 ε>0，等度连续性给统一 δ，使每个函数在距离小于 δ 的两点间差小于 ε/3。取一个网距<δ 的有限网，子列在有限网各点同时柯西。每一点经最近网点用三角不等式得一致柯西界 ε。C^m 完备给逐点极限并保留此一致界；一致极限连续。空 K 时结论平凡。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 98
+        }
+      }
+    },
+    "CO216:CO-MONTEL": {
+      "target_id": "mg:6fa70b95-3822-5b0a-872c-51e4880c83f6",
+      "content_hash": "ae55a9ca4089a458afb9df70805c27d597b1cda078341fe2c03afaabac7e5a37",
+      "steps": {
+        "CO216:CO-MONTEL:exhaust": {
+          "text": "[exhaust] 取 K_j={|z|≤j 且 dist(z,ℂ∖Ω)≥1/j}；Ω=ℂ 时把第二条件视为自动成立。K_j⊂int K_{j+1}，每个紧子集都落在某 K_j 中。略去空集。选 r_j>0 使 3r_j 小于 K_j 到 ℂ∖int K_{j+1} 的距离。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-MONTEL:cauchy": {
+          "text": "[cauchy] 对 dist(w,K_j)≤r_j 的 w，闭半径 r_j 圆盘落在 int K_{j+1}。令 M_{j+1}=sup_{f∈𝓕,z∈K_{j+1}}|f(z)|，Cauchy 导数估计给共同界 |f′(w)|≤M_{j+1}/r_j。若 z,z′∈K_j 且 |z−z′|<r_j，其线段处在该邻域，故 |f(z)−f(z′)|≤M_{j+1}|z−z′|/r_j。这给整个 K_j 的等度连续性，即使 K_j 不凸。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 140
+        },
+        "CO216:CO-MONTEL:diagonal": {
+          "text": "[diagonal] 在 K_1、K_2…依次用紧度量版 Arzelà–Ascoli，在上一次子列内抽取下一列。第 j 列的第 j 项形成原序列的严格递增下标子列；对固定 K_j，尾部取自第 j 列，故在 K_j 上一致收敛，各限制一致。任意紧子集落在某一 K_j，故同一子列对所有紧集一致收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 362
+        },
+        "CO216:CO-MONTEL:holomorphic": {
+          "text": "[holomorphic] 局部一致极限定理使拼接的极限全纯。所用条件是统一控制每个紧集上的全族；逐点条件 ∀z sup_f|f(z)|<∞ 只逐点给常数，在本推导中不能把它直接用作整个圆周的共同上界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 512
+        }
+      }
+    },
+    "CO216:CO-NORMAL-EXAMPLES": {
+      "target_id": "mg:5ea2c12a-2f90-5847-81a1-a7f294f961ce",
+      "content_hash": "a93021208bf0396c1e3daab8d053f4f0bdd7c02ffa5e31b237c9b554e6b40216",
+      "steps": {
+        "CO216:CO-NORMAL-EXAMPLES:finite": {
+          "text": "[finite] 令 K 紧含于单位盘，取 r<1 使 K⊂{|z|≤r}，则 ‖z^n‖_K≤r^n→0，故任何子列也收敛。对 g_n(z)=nz，g_n(0)=0；但在任意给定非零点，|g_{n_j}(z)|→∞，所以有限值极限不存在。此例仅说明在某点有界不足；它不声称是全域逐点有界的反例。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CO216:CO-POLY": {
+      "target_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c",
+      "content_hash": "fcc61fe3500d7a44fd1e0402f91658a3b7deb17bbfa9fe4498d0b869db3d7997",
+      "steps": {
+        "CO216:CO-POLY:polydisc": {
+          "text": "[polydisc] 取闭多圆盘 P 紧含于 U。逐坐标使用一元圆盘 Cauchy 公式，连续的有限重圆周积分给核 ∏(ζ_j−w_j)⁻¹。若 h_n→h 局部一致，则在圆周乘积上一致收敛；在任何更小同心多圆盘内分母有统一正下界，积分极限给 h 的同一核表示。逐坐标展开几何级数，有限个绝对一致几何级数之积给收敛多元幂级数，故 h 联合全纯。向量值逐分量。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-POLY:integral": {
+          "text": "[integral] 在每个紧 K⊂U 上，g 于 [0,1]×K 一致连续。关于 s 的 Riemann 和一致接近积分，且有限和在 w 联合全纯；用刚证的局部一致极限结论。此处不需要另加可分别全纯推出联合全纯的一般定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 181
+        }
+      }
+    },
+    "CO216:CO-HOLO": {
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "content_hash": "5abceebc3eae50c5617420a47f91f8c86563ccdb1b53c04746318d046cd384d6",
+      "steps": {
+        "CO216:CO-HOLO:box": {
+          "text": "[box] 取闭乘积 D̄_T(t₀)×B̄_R(z̄)×B̄_P(λ̄) 紧含于 F 的开域。令 M=max‖F‖、L=max‖D_zF‖（算子范数）；由凸状态球上的线段积分，F 关于状态以 L 为共同 Lipschitz 常数。数据取 K₀=B̄_{R/4}(z̄)、Kλ=B̄_{P/2}(λ̄)。选 0<r<T、rM≤R/2、q=rL<1，允许 M 或 L 为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-HOLO:space": {
+          "text": "[space] 在 Q=D̄_r×K₀×Kλ 的连续函数中，取在内部联合全纯且 ‖u−ξ‖∞≤R/2 的闭球。它含 u₀=ξ。一致柯西列在 C(Q) 收敛，内部由多圆盘极限定理保留全纯，因此此球完备。所有 u 的值与状态外球边界至少相隔 R/4。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 188
+        },
+        "CO216:CO-HOLO:map": {
+          "text": "[map] 沿 t₀ 到 t 线段令 t_s=t₀+s(t−t₀)，定义 𝒯u=ξ+(t−t₀)∫₀¹F(t_s,u(t_s,ξ,λ),λ)ds。对 s∈[0,1]，t_s 保持在时间盘内，内部变量的复合联合全纯，且整体连续到 Q。由参数积分引理保留全纯。范数估计 ‖𝒯u−ξ‖∞≤rM≤R/2；‖𝒯u−𝒯v‖∞≤rL‖u−v‖∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 313
+        },
+        "CO216:CO-HOLO:limit": {
+          "text": "[limit] Banach 不动点给唯一固定点且 Picard 迭代在整个 Q 一致收敛，尾差至多 q^n‖u₁−u₀‖∞/(1−q)。由闭性获得联合全纯；对固定数据，盘上全纯被积函数有原函数（在中心的 Taylor 级数逐项取原函数），故线段积分对 t 的导数就是 F，且在 t₀ 返回 ξ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 481
+        },
+        "CO216:CO-HOLO:germ": {
+          "text": "[germ] 任意同初值全纯解缩盘后由连续性落在以 ξ 为中心的状态函数球；在较小盘取积分方程，常数仍满足收缩，所以与上述限制一致，给出解芽唯一。若两延拓在连通交上共享开子集，则由恒等原理一致。跨非同伦闭路回来可能改变解芽，见分支例。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 631
+        }
+      }
+    },
+    "CO216:CO-SERIES": {
+      "target_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab",
+      "content_hash": "1ef9273b333f813471894eae4dafa0337c481b468e0c3317d724b20bcc000730",
+      "steps": {
+        "CO216:CO-SERIES:formal": {
+          "text": "[formal] 令 s=t−t₀、z=ξ+w。固定 λ 后把 F 在 (t₀,ξ,λ) 的局部 Taylor 级数写成关于 s 和 w 的多元级数（多圆盘核的几何展开）。形式代入 w∈sℂ[[s]]ᵐ，次数≤n 的项只涉及有限个单项以及 a₁,…,a_n，故系数比较唯一确定 a_{n+1}，除数 n+1 非零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-SERIES:converges": {
+          "text": "[converges] 全纯局部解由 Picard 构造存在。它的一元 Taylor 展开在小盘收敛；再缩盘令 (s,z(s)−ξ) 保持在 F 的 Taylor 绝对收敛多圆盘中。逐项求导与绝对收敛代入合法，解的 Taylor 系数满足同一递推，故与唯一形式系数相同。反过来，若一组系数已知在正半径内收敛，则同样缩盘代入，导数和右端各阶相等给出原方程，初值为 a₀；解芽唯一。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 159
+        }
+      }
+    },
+    "CO216:ODE-GRONWALL": {
+      "target_id": "mg:517dff80-6068-5da9-9d69-5a55de9ec942",
+      "content_hash": "98a1b1df2a841c214da373999fddbdc1c168fc67415c097d4d2fe08ff8efa6e6",
+      "steps": {
+        "CO216:ODE-GRONWALL:factor": {
+          "text": "[factor] 定义 v(t)=a+∫ₜ₀ᵗb(s)u(s)ds。连续性给 v′=bu≤bv，且 v(t₀)=a。令 H(t)=∫ₜ₀ᵗb(s)ds，则 (e^{−H}v)′≤0，故 u≤v≤a e^H。a=0 也由同一积分因子推出 u≡0。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CO216:ODE-DEPENDENCE": {
+      "target_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "content_hash": "ffe299d8d1cfde1ea97b5de60bc07ccea54d28c47d4770823c8a767658cd4cb8",
+      "steps": {
+        "CO216:ODE-DEPENDENCE:estimate": {
+          "text": "[estimate] 同一安全闭盒中，积分方程相减给 d(t)≤‖ξ−η‖+L∫ₜ₀ᵗd(s)ds（t≥t₀）。Grönwall 给指数界；左向令 τ=t₀−t，使用同一绝对时间估计。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:ODE-DEPENDENCE:patch": {
+          "text": "[patch] 参考解的紧时间区间之解图在时空开域内。取有限多 PL 小盒，先在较小闭盒覆盖解图，每个小盒内的状态和时间边界留正余量，f 有界且有状态 Lipschitz 常数。以全部余量和允许步长的最小值取统一步长，用 Picard 局部存在把有限网格逐段接上。每步的初值误差由上式放大至多 e^{Lh}，L 取有限最大值；取初误差使 e^{L·总时长} 倍误差仍小于所有安全余量。于是近初值解覆盖整段并一致接近。两方向相同。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 94
+        }
+      }
+    },
+    "CO216:CO-VARIATIONAL": {
+      "target_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "content_hash": "7c3be87c45fb618e85ede4cb680dc2d13d505bbc6efd4361e9ba99aa84144930",
+      "steps": {
+        "CO216:CO-VARIATIONAL:continuity": {
+          "text": "[continuity] 在参考初值和参数的较大凸闭盒内，f、Dₓf、Dλf 有共同上界。把 λ′=0 加为状态变量，对增广系统在内盒取共同 PL 存在窗 [t₀−h,t₀+h]，图留在大盒内部。两解相减给 ‖Δx‖∞≤e^{hLₓ}(‖Δξ‖+hLλ‖Δλ‖)；左右两端各用绝对时间的 Grönwall 估计。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-VARIATIONAL:linear": {
+          "text": "[linear] 在参考解上置 A(t)=Dₓf(t,x(t),λ)、B(t)=Dλf(t,x(t),λ)。对联合数据 v=(ξ,λ)，矩阵 W=[J S] 解 W′=AW+[0 B]、W(t₀)=[I 0]；连续线性系统在共同窗上给唯一解。积分不等式给 W 的统一上界，因为 A、B、初矩阵及窗长有统一上界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        },
+        "CO216:CO-VARIATIONAL:difference": {
+          "text": "[difference] 对任意数据增量 δv=(δξ,δλ)，大盒上 D_{(x,λ)}f 一致连续，线段积分把增量的右端写成 AΔx+Bδλ+ρ，且 sup‖ρ‖≤ω(C‖δv‖)C‖δv‖=o(‖δv‖)，用上一阶连续依赖界保证 C 统一。E=Δx−Wδv 初值为零且满足 E′=AE+ρ。Grönwall 给 sup‖E‖≤h e^{hLₓ}sup‖ρ‖=o(‖δv‖)，直接验证 Fréchet 导数，避免先假定可交换极限。对邻近数据比较 W 的积分方程，A、B 在 t 一致趋近且 W 一致有界，再用 Grönwall 得 W 连续；∂ₜx=f(t,x,λ) 也连续。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 315
+        },
+        "CO216:CO-VARIATIONAL:induction": {
+          "text": "[induction] 对所有此类有限维系统同步做阶数归纳。若 f∈Cᵏ、k≥2，则扩充状态 (x,λ,J,S) 的右端 (f,0,Dₓf J,Dₓf S+Dλf) 是 C^{k−1}；按归纳假设，取共同小窗后 J、S 对时间和所有初数据 C^{k−1}，再限制到初矩阵 (I,0)。x 自己为 C^{k−1}，由复合 ∂ₜx=f(t,x,λ) 为 C^{k−1}。所有一阶导数 C^{k−1}，所以 x 联合 Cᵏ。自治无参数的原有 RG-FLOW 是可复用的光滑特例；实 Cᵏ 结论没有提供复邻域。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 607
+        }
+      }
+    },
+    "CO216:ODE-MAXIMAL": {
+      "target_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32",
+      "content_hash": "ff197dd63589194821ad0e43bb1d9602f5cebebd4c2c4ad0e712fbcf397a0713",
+      "steps": {
+        "CO216:ODE-MAXIMAL:union": {
+          "text": "[union] 固定初值。PL 唯一性使任意两份解在包含初始时间的共同区间一致，故可在所有存在区间的并上胶合。并为开区间，所得解唯一且最大。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:ODE-MAXIMAL:escape": {
+          "text": "[escape] 若有限右端 β 前存在 t_n↑β 使 (t_n,x(t_n)) 落在 D 内同一紧集 K，有限个具有内外余量的 PL 小盒覆盖 K。由每盒的界、Lipschitz 常数与固定正安全余量，Picard 可从任何内盒点两向存在至少共同 h>0。充分晚的 t_n 用同一点重启并靠唯一性胶合，就跨过 β，矛盾。故每个 K 最终被永久离开；左端类似。自治时若状态仍反复访问 U 内紧集 K₀，时间接近有限端点，时空点落入闭时间条×K₀，给出同一矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "CO216:ODE-FLOW": {
+      "target_id": "mg:200ae4d3-059c-59a2-9832-5020a1b9fa7c",
+      "content_hash": "b9ed9da83b4d52cb5b45eb77be59e4c0fd9f0f0490d79f0ada76397d9a718106",
+      "steps": {
+        "CO216:ODE-FLOW:domain": {
+          "text": "[domain] 记每个状态 ξ 的最大解时间区间 I_ξ。D={(t,ξ):t∈I_ξ}。给 (t,ξ)∈D，取 I_ξ 内含 0、t 和 t 附近余量的紧时间段，连续依赖的紧段小盒拼接给邻近初值的解在整段共同存在，并一致接近参考解。故 D 开，且由时间连续性得 Φ 在 D 连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:ODE-FLOW:law": {
+          "text": "[law] 若 s∈I_ξ，则 u↦Φ(u+s,ξ) 是从 Φ(s,ξ) 出发的解。其最大区间是 I_ξ−s：若平移后可延拓，反平移延拓原最大解。故对 t∈I_ξ−s，Φ(t+s,ξ)=Φ(t,Φ(s,ξ))，Φ(0,ξ)=ξ。一般 D≠ℝ×U。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 144
+        },
+        "CO216:ODE-FLOW:smooth": {
+          "text": "[smooth] 若自治向量场为 C¹，局部变分定理给每个小盒短时间映射 C¹。对任意 (t,ξ)∈D，将 0 到 t 的紧时间段分成有限个固定短步，用局部保持律复合这些短步，最后一段允许终时间变化；邻域内都有效，因此 Φ 在 (t,ξ) 附近为 C¹。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 269
+        }
+      }
+    },
+    "CO216:CO-EVOLUTION": {
+      "target_id": "mg:f74edb5b-5f1c-5a7e-9c5c-f60628dd0d88",
+      "content_hash": "21bce586ce1879b2a65afd21aa56e23f43e4db17e52c02832a95dff00bb7d691",
+      "steps": {
+        "CO216:CO-EVOLUTION:restart": {
+          "text": "[restart] 在从 (r,ξ) 出发的最大区间 I 内取 s。重启初值 (s,Ψ(s,r,ξ))，两解在共同区间由 PL 唯一性一致；胶合和最大性使重启最大区间仍为 I，因此对 t∈I 成立等式。对于 f(t,x)=t，Ψ(t,s,ξ)=ξ+(t²−s²)/2；同一时间差对应不同演化量。提升到系统 (τ,x)′=(1,f(τ,x)) 才得到自治状态空间上的流。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CO216:CO-ODE-EXAMPLES": {
+      "target_id": "mg:d823bf14-d217-5403-810f-a5c4c4086525",
+      "content_hash": "ea46d20e4b1efd875f6c5fd6dfc29b55d25fb595c42630eee5f8c8dc1f12d412",
+      "steps": {
+        "CO216:CO-ODE-EXAMPLES:linear": {
+          "text": "[linear] z′=λz、z(0)=ξ 时以常数 ξ 开始迭代，P_{n+1}=ξ+∫₀ᵗλP_n(s)ds，归纳 P_n=ξ∑_{k=0}^n(λt)^k/k!。Taylor 递推 (k+1)a_{k+1}=λa_k 在每次迭代新增最高阶项处给同一系数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CO216:CO-ODE-EXAMPLES:nonlinear": {
+          "text": "[nonlinear] z′=λz² 的形式递推为 (n+1)a_{n+1}=λ∑_{j=0}^n a_j a_{n−j}。独立地，直接求导验证 ξ/(1−λξt) 满足初值方程，由其几何展开得 a_n=λⁿξ^{n+1}。取 λ=0 或 ξ=0 得常解。实变量下直接对显式式求导给 J=(1−λξt)⁻²、S=ξ²t(1−λξt)⁻²，且 J′=2λxJ，S′=2λxS+x²，初值 I=1、0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        },
+        "CO216:CO-ODE-EXAMPLES:escape": {
+          "text": "[escape] λ=1 时实自治流的最大定义域为 1−tξ>0；ξ=0 时是全时间。显式式在此连通时间分支给解，有限另一端分母趋零导致状态无界，不能跨过；分母<0 的另外分支不含初值时间零。在复时间平面该同一式于 t=1/ξ（ξ≠0）有极点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 333
+        },
+        "CO216:CO-ODE-EXAMPLES:branch": {
+          "text": "[branch] 复方程 z′=z/(2t)、z(1)=1 在 ℂ∖{0} 有全纯右端。沿 t=e^{iθ} 可在每小弧用局部对数延拓 z=t^{1/2}。链式法则给 d(z(e^{iθ}))/dθ=(i/2)z(e^{iθ})，故 z=e^{iθ/2}；θ 从 0 到 2π 后值为 −1。各局部解芽满足唯一性，闭路延拓却给不同返回芽。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 457
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:558abed0-3206-5649-b03e-f3f68f6f0092",
+      "source_id": "mg:dbabd4ad-9c85-52d8-83d5-7a74f4e7f30b",
+      "target_id": "mg:3a59a05a-5b43-593a-8df3-e8b616469eb4",
+      "strict_eligible": true,
+      "target_statement_hash": "0a49221ac03236ac360fda968c23102323a1d6a7f5028290fcca0a510f94618b",
+      "source_version_id": "mg:dbabd4ad-9c85-52d8-83d5-7a74f4e7f30b@067338406676109b7776f723fd6d0a79f43e37f941694b92e6c0d107643be778",
+      "route_id": "CO216:K-3A59A05A5B",
+      "step_id": "CO216:K-3A59A05A5B:cauchy",
+      "step_text_hash": "0c82a80ff7581f3422e8453a3eb39b0727347ac75b662d56d13013553d803377",
+      "conditions": [
+        "幂级数的内部结论不自动包含收敛圆周。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:lebl-ca-2",
+        "v13:lebl-ca-3",
+        "co:eur",
+        "v13:mit-ca"
+      ],
+      "review_id": "CO216:relation:K-DBABD4AD9C->K-3A59A05A5B",
+      "verification_level": "written_use_checked",
+      "actual_use": "取任意闭圆盘 D̄(a,R)⊂Ω。局部一致收敛保证极限连续及圆周上的一致收敛。固定内部点 z，Cauchy 圆盘公式的分母在圆周上模长至少为 R−|z−a|>0，可逐项取极限，得到 f(z)=(2πi)⁻¹∮ f(ζ)/(ζ−z)dζ。"
+    },
+    {
+      "relation_id": "mg:91eaaca7-6aa6-541d-8b7e-f038c7424b77",
+      "source_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396",
+      "target_id": "mg:d44661bb-c045-5451-83e5-7d5eb6d89b6a",
+      "strict_eligible": true,
+      "target_statement_hash": "cfa6930c02bbe098b159a9ed5268a2a061768c05d8a82dc4fa0e08dc99c44c4f",
+      "source_version_id": "mg:6e0913c7-fdd9-5067-b983-6babd71bd396@ef15ba05eb156098dd13ac95106716605a9706794ff8bfc74f0b26392e2b3a14",
+      "route_id": "CO216:CO-AA",
+      "step_id": "CO216:CO-AA:nets",
+      "step_text_hash": "3021db7fcf4e9f4dd24e094865afc53afded108e0e01f121f59090266d6b3836",
+      "conditions": [
+        "K 紧度量；m 有限；值域用欧氏范数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:eur",
+        "ref:own"
+      ],
+      "review_id": "CO216:relation:K-6E0913C7FD->CO-AA",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个整数 j≥1 选有限 1/j 网；各网的并给可数稠密集。各点上的值位于有限维有界球，逐坐标应用有界实数列的子列定理，再对网点做嵌套选取与对角抽取。得到同一子列于每个网点收敛。"
+    },
+    {
+      "relation_id": "mg:bd1f2067-9c50-5fad-9640-201196f2050c",
+      "source_id": "mg:a25eea20-6c93-5adb-8f75-3a092417fa16",
+      "target_id": "mg:6fa70b95-3822-5b0a-872c-51e4880c83f6",
+      "strict_eligible": true,
+      "target_statement_hash": "6f8572df3aa5ec1cf36a1e13f5f3186bac46f0cfb9b1c0c74667475529a4f27f",
+      "source_version_id": "mg:a25eea20-6c93-5adb-8f75-3a092417fa16@a14d73ea11c606b5a16df89d8497965055bc5fa50c866e19f87e515c36775a70",
+      "route_id": "CO216:CO-MONTEL",
+      "step_id": "CO216:CO-MONTEL:cauchy",
+      "step_text_hash": "456674b75169dc7788b9ebd482653cd7487794c9a4e87cc84fa01622327deed3",
+      "conditions": [
+        "对每个紧 K⊂Ω 同一个有限上界适用于全族；无需 Ω 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:eur",
+        "v13:lebl-ca-3",
+        "v13:mit-ca"
+      ],
+      "review_id": "CO216:relation:K-A25EEA206C->CO-MONTEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 dist(w,K_j)≤r_j 的 w，闭半径 r_j 圆盘落在 int K_{j+1}。令 M_{j+1}=sup_{f∈𝓕,z∈K_{j+1}}|f(z)|，Cauchy 导数估计给共同界 |f′(w)|≤M_{j+1}/r_j。若 z,z′∈K_j 且 |z−z′|<r_j，其线段处在该邻域，故 |f(z)−f(z′)|≤M_{j+1}|z−z′|/r_j。这给整个 K_j 的等度连续性，即使 K_j 不凸。"
+    },
+    {
+      "relation_id": "mg:533bfa06-cad5-58ae-af32-a5a8db84475f",
+      "source_id": "mg:d44661bb-c045-5451-83e5-7d5eb6d89b6a",
+      "target_id": "mg:6fa70b95-3822-5b0a-872c-51e4880c83f6",
+      "strict_eligible": true,
+      "target_statement_hash": "6f8572df3aa5ec1cf36a1e13f5f3186bac46f0cfb9b1c0c74667475529a4f27f",
+      "source_version_id": "mg:d44661bb-c045-5451-83e5-7d5eb6d89b6a@cfa6930c02bbe098b159a9ed5268a2a061768c05d8a82dc4fa0e08dc99c44c4f",
+      "route_id": "CO216:CO-MONTEL",
+      "step_id": "CO216:CO-MONTEL:diagonal",
+      "step_text_hash": "7c231aebe4fedfccce426c66aa0164ebe52e6e775013d11f717f35483dbcda81",
+      "conditions": [
+        "对每个紧 K⊂Ω 同一个有限上界适用于全族；无需 Ω 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:eur"
+      ],
+      "review_id": "CO216:relation:CO-AA->CO-MONTEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 K_1、K_2…依次用紧度量版 Arzelà–Ascoli，在上一次子列内抽取下一列。第 j 列的第 j 项形成原序列的严格递增下标子列；对固定 K_j，尾部取自第 j 列，故在 K_j 上一致收敛，各限制一致。任意紧子集落在某一 K_j，故同一子列对所有紧集一致收敛。"
+    },
+    {
+      "relation_id": "mg:662ea3a4-46b5-5953-a308-101cfc54ea51",
+      "source_id": "mg:3a59a05a-5b43-593a-8df3-e8b616469eb4",
+      "target_id": "mg:6fa70b95-3822-5b0a-872c-51e4880c83f6",
+      "strict_eligible": true,
+      "target_statement_hash": "6f8572df3aa5ec1cf36a1e13f5f3186bac46f0cfb9b1c0c74667475529a4f27f",
+      "source_version_id": "mg:3a59a05a-5b43-593a-8df3-e8b616469eb4@0a49221ac03236ac360fda968c23102323a1d6a7f5028290fcca0a510f94618b",
+      "route_id": "CO216:CO-MONTEL",
+      "step_id": "CO216:CO-MONTEL:holomorphic",
+      "step_text_hash": "6d6e3ad46374f54e4107af253882cdfd25f0b6d1f3814a4875db56b29fa5fee6",
+      "conditions": [
+        "对每个紧 K⊂Ω 同一个有限上界适用于全族；无需 Ω 有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:eur",
+        "v13:lebl-ca-2",
+        "v13:lebl-ca-3"
+      ],
+      "review_id": "CO216:relation:K-3A59A05A5B->CO-MONTEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部一致极限定理使拼接的极限全纯。所用条件是统一控制每个紧集上的全族；逐点条件 ∀z sup_f|f(z)|<∞ 只逐点给常数，在本推导中不能把它直接用作整个圆周的共同上界。"
+    },
+    {
+      "relation_id": "mg:c568af0b-939a-501f-b636-cb842c3ee0be",
+      "source_id": "mg:dbabd4ad-9c85-52d8-83d5-7a74f4e7f30b",
+      "target_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c",
+      "strict_eligible": true,
+      "target_statement_hash": "dcc2003d58ee54d2685730ab376ebbecb4783ff113674e96644057f250df25ef",
+      "source_version_id": "mg:dbabd4ad-9c85-52d8-83d5-7a74f4e7f30b@067338406676109b7776f723fd6d0a79f43e37f941694b92e6c0d107643be778",
+      "route_id": "CO216:CO-POLY",
+      "step_id": "CO216:CO-POLY:polydisc",
+      "step_text_hash": "71eb969f65d8f88ea86c5eede10a673111327c1a217a84608b4471a4b5bcbd0a",
+      "conditions": [
+        "有限维复坐标；向量值逐分量；紧集一致收敛；使用闭多圆盘紧包含"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex",
+        "v13:lebl-ca-3",
+        "v13:mit-ca"
+      ],
+      "review_id": "CO216:relation:K-DBABD4AD9C->CO-POLY",
+      "verification_level": "written_use_checked",
+      "actual_use": "取闭多圆盘 P 紧含于 U。逐坐标使用一元圆盘 Cauchy 公式，连续的有限重圆周积分给核 ∏(ζ_j−w_j)⁻¹。若 h_n→h 局部一致，则在圆周乘积上一致收敛；在任何更小同心多圆盘内分母有统一正下界，积分极限给 h 的同一核表示。逐坐标展开几何级数，有限个绝对一致几何级数之积给收敛多元幂级数，故 h 联合全纯。向量值逐分量。"
+    },
+    {
+      "relation_id": "mg:88619da7-8f48-5723-bfc7-2f5737971264",
+      "source_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c@dcc2003d58ee54d2685730ab376ebbecb4783ff113674e96644057f250df25ef",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:space",
+      "step_text_hash": "43f065ec80b77fb0f313279e2e53d3e2643a6788055da7900f2540b1c4de29b2",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex"
+      ],
+      "review_id": "CO216:relation:CO-POLY->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 Q=D̄_r×K₀×Kλ 的连续函数中，取在内部联合全纯且 ‖u−ξ‖∞≤R/2 的闭球。它含 u₀=ξ。一致柯西列在 C(Q) 收敛，内部由多圆盘极限定理保留全纯，因此此球完备。所有 u 的值与状态外球边界至少相隔 R/4。"
+    },
+    {
+      "relation_id": "mg:4a91d667-337a-5a03-847b-f6d571d96210",
+      "source_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:813703b0-6f08-51ed-aaac-386144fdffdd@aada9964b7bb6e29d97ff03530cb337308d3dd257d181e2ee38f85d9b1675c6f",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:limit",
+      "step_text_hash": "df59afb63a1f6ea41db6f5069d932d13215a871b9f94508367e3ced0bf616e7d",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex",
+        "ref:lebl-contraction"
+      ],
+      "review_id": "CO216:relation:K-813703B06F->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "Banach 不动点给唯一固定点且 Picard 迭代在整个 Q 一致收敛，尾差至多 q^n‖u₁−u₀‖∞/(1−q)。由闭性获得联合全纯；对固定数据，盘上全纯被积函数有原函数（在中心的 Taylor 级数逐项取原函数），故线段积分对 t 的导数就是 F，且在 t₀ 返回 ξ。"
+    },
+    {
+      "relation_id": "mg:3212c3d3-f349-5e43-8112-430a4d7674fb",
+      "source_id": "mg:77b8619c-b2a2-50f3-a65f-31a7069bb1fa",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:77b8619c-b2a2-50f3-a65f-31a7069bb1fa@3ae9d99fe4cf62598ab915bc7d505c6039f3a053f37f1762aae1eabbc52a1df7",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:limit",
+      "step_text_hash": "df59afb63a1f6ea41db6f5069d932d13215a871b9f94508367e3ced0bf616e7d",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex",
+        "v13:lebl-ca-2",
+        "v13:lebl-ca-3"
+      ],
+      "review_id": "CO216:relation:K-77B8619CB2->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "Banach 不动点给唯一固定点且 Picard 迭代在整个 Q 一致收敛，尾差至多 q^n‖u₁−u₀‖∞/(1−q)。由闭性获得联合全纯；对固定数据，盘上全纯被积函数有原函数（在中心的 Taylor 级数逐项取原函数），故线段积分对 t 的导数就是 F，且在 t₀ 返回 ξ。"
+    },
+    {
+      "relation_id": "mg:caf9dbab-59c4-5ed9-a9fa-5f4c0e0fc3b3",
+      "source_id": "mg:7c3442f6-162a-5c3c-8a38-6491a2302063",
+      "target_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "strict_eligible": true,
+      "target_statement_hash": "9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "source_version_id": "mg:7c3442f6-162a-5c3c-8a38-6491a2302063@5bdd04eb911495c78a95401805287691b8f4099ceb0c8751ed1768ea2c7f33f7",
+      "route_id": "CO216:CO-HOLO",
+      "step_id": "CO216:CO-HOLO:germ",
+      "step_text_hash": "9668f96375986d9bed4474fea2d8a25f6425ebeec48ee296f6b8f60d0acc2493",
+      "conditions": [
+        "t∈ℂ、z∈ℂᵐ、λ∈ℂᵖ；各维有限；使用固定 t₀；状态和参数球为欧氏球"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex",
+        "v13:lebl-ca-1",
+        "v13:lebl-ca-7",
+        "v13:lebl-ca-10"
+      ],
+      "review_id": "CO216:relation:K-7C3442F616->CO-HOLO",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意同初值全纯解缩盘后由连续性落在以 ξ 为中心的状态函数球；在较小盘取积分方程，常数仍满足收缩，所以与上述限制一致，给出解芽唯一。若两延拓在连通交上共享开子集，则由恒等原理一致。跨非同伦闭路回来可能改变解芽，见分支例。"
+    },
+    {
+      "relation_id": "mg:738d46a3-e28c-56bb-aafa-1ce3105f6730",
+      "source_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c",
+      "target_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab",
+      "strict_eligible": true,
+      "target_statement_hash": "a9913206d2d98c051e86be52824565ade408f51adc61a31e2f74f57bd79f2ae6",
+      "source_version_id": "mg:dc013b0b-208e-50d1-a04b-c844ea50263c@dcc2003d58ee54d2685730ab376ebbecb4783ff113674e96644057f250df25ef",
+      "route_id": "CO216:CO-SERIES",
+      "step_id": "CO216:CO-SERIES:formal",
+      "step_text_hash": "2ee663f400b7386656ac0497fe5e5ae0b0105f5adebbbd0fefec92fa03542884",
+      "conditions": [
+        "联合全纯 F；有限维；以 t₀ 为展开点；a₀=ξ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex"
+      ],
+      "review_id": "CO216:relation:CO-POLY->CO-SERIES",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 s=t−t₀、z=ξ+w。固定 λ 后把 F 在 (t₀,ξ,λ) 的局部 Taylor 级数写成关于 s 和 w 的多元级数（多圆盘核的几何展开）。形式代入 w∈sℂ[[s]]ᵐ，次数≤n 的项只涉及有限个单项以及 a₁,…,a_n，故系数比较唯一确定 a_{n+1}，除数 n+1 非零。"
+    },
+    {
+      "relation_id": "mg:558c6697-0735-5425-9b97-4290946c3910",
+      "source_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379",
+      "target_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab",
+      "strict_eligible": true,
+      "target_statement_hash": "a9913206d2d98c051e86be52824565ade408f51adc61a31e2f74f57bd79f2ae6",
+      "source_version_id": "mg:a4d642ae-c136-5353-aecb-365a1319c379@9aec4d625948c40b1560c7e49de27e3bb28d1c57d6e12473cbdd2011f78a424c",
+      "route_id": "CO216:CO-SERIES",
+      "step_id": "CO216:CO-SERIES:converges",
+      "step_text_hash": "c668136a8de35632915a7a2570cc0dc3a0dbdf559de63eba1a14736a351d3b53",
+      "conditions": [
+        "联合全纯 F；有限维；以 t₀ 为展开点；a₀=ξ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex"
+      ],
+      "review_id": "CO216:relation:CO-HOLO->CO-SERIES",
+      "verification_level": "written_use_checked",
+      "actual_use": "全纯局部解由 Picard 构造存在。它的一元 Taylor 展开在小盘收敛；再缩盘令 (s,z(s)−ξ) 保持在 F 的 Taylor 绝对收敛多圆盘中。逐项求导与绝对收敛代入合法，解的 Taylor 系数满足同一递推，故与唯一形式系数相同。反过来，若一组系数已知在正半径内收敛，则同样缩盘代入，导数和右端各阶相等给出原方程，初值为 a₀；解芽唯一。"
+    },
+    {
+      "relation_id": "mg:d2ec0608-b956-5acb-8ddc-d104b5a8cb05",
+      "source_id": "mg:77b8619c-b2a2-50f3-a65f-31a7069bb1fa",
+      "target_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab",
+      "strict_eligible": true,
+      "target_statement_hash": "a9913206d2d98c051e86be52824565ade408f51adc61a31e2f74f57bd79f2ae6",
+      "source_version_id": "mg:77b8619c-b2a2-50f3-a65f-31a7069bb1fa@3ae9d99fe4cf62598ab915bc7d505c6039f3a053f37f1762aae1eabbc52a1df7",
+      "route_id": "CO216:CO-SERIES",
+      "step_id": "CO216:CO-SERIES:converges",
+      "step_text_hash": "c668136a8de35632915a7a2570cc0dc3a0dbdf559de63eba1a14736a351d3b53",
+      "conditions": [
+        "联合全纯 F；有限维；以 t₀ 为展开点；a₀=ξ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex",
+        "v13:lebl-ca-2",
+        "v13:lebl-ca-3"
+      ],
+      "review_id": "CO216:relation:K-77B8619CB2->CO-SERIES",
+      "verification_level": "written_use_checked",
+      "actual_use": "全纯局部解由 Picard 构造存在。它的一元 Taylor 展开在小盘收敛；再缩盘令 (s,z(s)−ξ) 保持在 F 的 Taylor 绝对收敛多圆盘中。逐项求导与绝对收敛代入合法，解的 Taylor 系数满足同一递推，故与唯一形式系数相同。反过来，若一组系数已知在正半径内收敛，则同样缩盘代入，导数和右端各阶相等给出原方程，初值为 a₀；解芽唯一。"
+    },
+    {
+      "relation_id": "mg:91444c16-ad2f-5df5-86d4-6f3120981938",
+      "source_id": "mg:517dff80-6068-5da9-9d69-5a55de9ec942",
+      "target_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "strict_eligible": true,
+      "target_statement_hash": "c4d001ddabe81226fb82b7894ede76ed0f52a85127949ac431305c3030018e9f",
+      "source_version_id": "mg:517dff80-6068-5da9-9d69-5a55de9ec942@e5235eff0ad21f830b2f810e7ccba8f45dd299189b6e9e9d9b8e26fc3714f70a",
+      "route_id": "CO216:ODE-DEPENDENCE",
+      "step_id": "CO216:ODE-DEPENDENCE:estimate",
+      "step_text_hash": "b2e3c53cddf7038f59edf900e437d6757e1f28d036c8c3df0bfb3b5fc37c8365",
+      "conditions": [
+        "f满足PL条件；共同盒/紧时间范围；不宣称跨爆破时刻连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-GRONWALL->ODE-DEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "同一安全闭盒中，积分方程相减给 d(t)≤‖ξ−η‖+L∫ₜ₀ᵗd(s)ds（t≥t₀）。Grönwall 给指数界；左向令 τ=t₀−t，使用同一绝对时间估计。"
+    },
+    {
+      "relation_id": "mg:2b44c0b8-6f1d-5e43-9b3b-c9ee5979b6a5",
+      "source_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "target_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "strict_eligible": true,
+      "target_statement_hash": "c4d001ddabe81226fb82b7894ede76ed0f52a85127949ac431305c3030018e9f",
+      "source_version_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029@80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "route_id": "CO216:ODE-DEPENDENCE",
+      "step_id": "CO216:ODE-DEPENDENCE:patch",
+      "step_text_hash": "d39db9bfe374d5cccb4f4953837b72036da003835cb58d451e732b19f0f62280",
+      "conditions": [
+        "f满足PL条件；共同盒/紧时间范围；不宣称跨爆破时刻连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-PICARD->ODE-DEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "参考解的紧时间区间之解图在时空开域内。取有限多 PL 小盒，先在较小闭盒覆盖解图，每个小盒内的状态和时间边界留正余量，f 有界且有状态 Lipschitz 常数。以全部余量和允许步长的最小值取统一步长，用 Picard 局部存在把有限网格逐段接上。每步的初值误差由上式放大至多 e^{Lh}，L 取有限最大值；取初误差使 e^{L·总时长} 倍误差仍小于所有安全余量。于是近初值解覆盖整段并一致接近。两方向相同。"
+    },
+    {
+      "relation_id": "mg:6dac2958-3efb-576a-ad7f-9471444d3049",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "strict_eligible": true,
+      "target_statement_hash": "c4d001ddabe81226fb82b7894ede76ed0f52a85127949ac431305c3030018e9f",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "CO216:ODE-DEPENDENCE",
+      "step_id": "CO216:ODE-DEPENDENCE:patch",
+      "step_text_hash": "d39db9bfe374d5cccb4f4953837b72036da003835cb58d451e732b19f0f62280",
+      "conditions": [
+        "f满足PL条件；共同盒/紧时间范围；不宣称跨爆破时刻连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-PL->ODE-DEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "参考解的紧时间区间之解图在时空开域内。取有限多 PL 小盒，先在较小闭盒覆盖解图，每个小盒内的状态和时间边界留正余量，f 有界且有状态 Lipschitz 常数。以全部余量和允许步长的最小值取统一步长，用 Picard 局部存在把有限网格逐段接上。每步的初值误差由上式放大至多 e^{Lh}，L 取有限最大值；取初误差使 e^{L·总时长} 倍误差仍小于所有安全余量。于是近初值解覆盖整段并一致接近。两方向相同。"
+    },
+    {
+      "relation_id": "mg:a0a06308-ae6f-5f0b-b9e7-5262e27cf3ed",
+      "source_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "target_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "strict_eligible": true,
+      "target_statement_hash": "334dcaa5652c651e0f965a25c481a6f6cdc54c0b0aec4cf8579e0be288b40c79",
+      "source_version_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029@80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "route_id": "CO216:CO-VARIATIONAL",
+      "step_id": "CO216:CO-VARIATIONAL:continuity",
+      "step_text_hash": "b6ba861783f87979dca5c04d85f1ad965080e564db1e32ebe6905c9292e67d19",
+      "conditions": [
+        "f 在开时空参数域联合 Cᵏ；选择共同的紧闭盒；固定 t₀；初值 ξ 独立于 λ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-PICARD->CO-VARIATIONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在参考初值和参数的较大凸闭盒内，f、Dₓf、Dλf 有共同上界。把 λ′=0 加为状态变量，对增广系统在内盒取共同 PL 存在窗 [t₀−h,t₀+h]，图留在大盒内部。两解相减给 ‖Δx‖∞≤e^{hLₓ}(‖Δξ‖+hLλ‖Δλ‖)；左右两端各用绝对时间的 Grönwall 估计。"
+    },
+    {
+      "relation_id": "mg:1d8f3f57-c27a-551b-a1a8-ad124e67cf05",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "strict_eligible": true,
+      "target_statement_hash": "334dcaa5652c651e0f965a25c481a6f6cdc54c0b0aec4cf8579e0be288b40c79",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "CO216:CO-VARIATIONAL",
+      "step_id": "CO216:CO-VARIATIONAL:continuity",
+      "step_text_hash": "b6ba861783f87979dca5c04d85f1ad965080e564db1e32ebe6905c9292e67d19",
+      "conditions": [
+        "f 在开时空参数域联合 Cᵏ；选择共同的紧闭盒；固定 t₀；初值 ξ 独立于 λ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-PL->CO-VARIATIONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在参考初值和参数的较大凸闭盒内，f、Dₓf、Dλf 有共同上界。把 λ′=0 加为状态变量，对增广系统在内盒取共同 PL 存在窗 [t₀−h,t₀+h]，图留在大盒内部。两解相减给 ‖Δx‖∞≤e^{hLₓ}(‖Δξ‖+hLλ‖Δλ‖)；左右两端各用绝对时间的 Grönwall 估计。"
+    },
+    {
+      "relation_id": "mg:9c7a56e5-0826-5a8e-91bd-360db4af00ba",
+      "source_id": "mg:517dff80-6068-5da9-9d69-5a55de9ec942",
+      "target_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "strict_eligible": true,
+      "target_statement_hash": "334dcaa5652c651e0f965a25c481a6f6cdc54c0b0aec4cf8579e0be288b40c79",
+      "source_version_id": "mg:517dff80-6068-5da9-9d69-5a55de9ec942@e5235eff0ad21f830b2f810e7ccba8f45dd299189b6e9e9d9b8e26fc3714f70a",
+      "route_id": "CO216:CO-VARIATIONAL",
+      "step_id": "CO216:CO-VARIATIONAL:continuity",
+      "step_text_hash": "b6ba861783f87979dca5c04d85f1ad965080e564db1e32ebe6905c9292e67d19",
+      "conditions": [
+        "f 在开时空参数域联合 Cᵏ；选择共同的紧闭盒；固定 t₀；初值 ξ 独立于 λ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-GRONWALL->CO-VARIATIONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在参考初值和参数的较大凸闭盒内，f、Dₓf、Dλf 有共同上界。把 λ′=0 加为状态变量，对增广系统在内盒取共同 PL 存在窗 [t₀−h,t₀+h]，图留在大盒内部。两解相减给 ‖Δx‖∞≤e^{hLₓ}(‖Δξ‖+hLλ‖Δλ‖)；左右两端各用绝对时间的 Grönwall 估计。"
+    },
+    {
+      "relation_id": "mg:b07c99a3-bf4f-5601-803f-325f097449ed",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "strict_eligible": true,
+      "target_statement_hash": "334dcaa5652c651e0f965a25c481a6f6cdc54c0b0aec4cf8579e0be288b40c79",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "route_id": "CO216:CO-VARIATIONAL",
+      "step_id": "CO216:CO-VARIATIONAL:linear",
+      "step_text_hash": "da05184d7c6dbf523309ec1f8f5a0de44668f06a216eb2f4596c97e899fcb7ff",
+      "conditions": [
+        "f 在开时空参数域联合 Cᵏ；选择共同的紧闭盒；固定 t₀；初值 ξ 独立于 λ"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-LINEAR->CO-VARIATIONAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "在参考解上置 A(t)=Dₓf(t,x(t),λ)、B(t)=Dλf(t,x(t),λ)。对联合数据 v=(ξ,λ)，矩阵 W=[J S] 解 W′=AW+[0 B]、W(t₀)=[I 0]；连续线性系统在共同窗上给唯一解。积分不等式给 W 的统一上界，因为 A、B、初矩阵及窗长有统一上界。"
+    },
+    {
+      "relation_id": "mg:eac881cb-e566-5fd7-83b7-5e659517d6b0",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32",
+      "strict_eligible": true,
+      "target_statement_hash": "f00fdea114b587a754fdaef3f2002ce7fd06ff91ca555087f6875417c75b7252",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "CO216:ODE-MAXIMAL",
+      "step_id": "CO216:ODE-MAXIMAL:union",
+      "step_text_hash": "199404d7d0c594d70af47d552e5df8a369cf3db49aab1947d4f4e11a746cdca2",
+      "conditions": [
+        "时空紧集；D可能有有限边界，不必等价于状态范数爆破"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-PL->ODE-MAXIMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定初值。PL 唯一性使任意两份解在包含初始时间的共同区间一致，故可在所有存在区间的并上胶合。并为开区间，所得解唯一且最大。"
+    },
+    {
+      "relation_id": "mg:665d0d12-4901-50ca-88e6-b3c28c59229e",
+      "source_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029",
+      "target_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32",
+      "strict_eligible": true,
+      "target_statement_hash": "f00fdea114b587a754fdaef3f2002ce7fd06ff91ca555087f6875417c75b7252",
+      "source_version_id": "mg:55013c45-1995-52cd-94d7-8dbb84923029@80629e25ba6093ab507b844621e867fe89152819fc36fa53535df25128517558",
+      "route_id": "CO216:ODE-MAXIMAL",
+      "step_id": "CO216:ODE-MAXIMAL:escape",
+      "step_text_hash": "20abc5854f8b1a4184e12f17fe7014f1fc639f3094911542eae95de06f03eb50",
+      "conditions": [
+        "时空紧集；D可能有有限边界，不必等价于状态范数爆破"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-PICARD->ODE-MAXIMAL",
+      "verification_level": "written_use_checked",
+      "actual_use": "若有限右端 β 前存在 t_n↑β 使 (t_n,x(t_n)) 落在 D 内同一紧集 K，有限个具有内外余量的 PL 小盒覆盖 K。由每盒的界、Lipschitz 常数与固定正安全余量，Picard 可从任何内盒点两向存在至少共同 h>0。充分晚的 t_n 用同一点重启并靠唯一性胶合，就跨过 β，矛盾。故每个 K 最终被永久离开；左端类似。自治时若状态仍反复访问 U 内紧集 K₀，时间接近有限端点，时空点落入闭时间条×K₀，给出同一矛盾。"
+    },
+    {
+      "relation_id": "mg:9f21ad5c-cfb2-5c12-b9b9-4acda93448f4",
+      "source_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32",
+      "target_id": "mg:200ae4d3-059c-59a2-9832-5020a1b9fa7c",
+      "strict_eligible": true,
+      "target_statement_hash": "5f1e3e1504a7d95183e2bd0a0b5a9ff9804da2bdc52206f30ee96f659f1f8ea4",
+      "source_version_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32@f00fdea114b587a754fdaef3f2002ce7fd06ff91ca555087f6875417c75b7252",
+      "route_id": "CO216:ODE-FLOW",
+      "step_id": "CO216:ODE-FLOW:domain",
+      "step_text_hash": "338bb81be1bb934705c2c302bf3821797a9e7732be48aac0eb5812cf1b5b5bc4",
+      "conditions": [
+        "时间存在范围依赖初值；f局部Lipschitz，C¹正则性另列"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-MAXIMAL->ODE-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "记每个状态 ξ 的最大解时间区间 I_ξ。D={(t,ξ):t∈I_ξ}。给 (t,ξ)∈D，取 I_ξ 内含 0、t 和 t 附近余量的紧时间段，连续依赖的紧段小盒拼接给邻近初值的解在整段共同存在，并一致接近参考解。故 D 开，且由时间连续性得 Φ 在 D 连续。"
+    },
+    {
+      "relation_id": "mg:257c9360-34bf-58bf-8e06-59218cba17cf",
+      "source_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9",
+      "target_id": "mg:200ae4d3-059c-59a2-9832-5020a1b9fa7c",
+      "strict_eligible": true,
+      "target_statement_hash": "5f1e3e1504a7d95183e2bd0a0b5a9ff9804da2bdc52206f30ee96f659f1f8ea4",
+      "source_version_id": "mg:9b51c462-1bfc-51eb-8d5b-d9de837b40a9@c4d001ddabe81226fb82b7894ede76ed0f52a85127949ac431305c3030018e9f",
+      "route_id": "CO216:ODE-FLOW",
+      "step_id": "CO216:ODE-FLOW:domain",
+      "step_text_hash": "338bb81be1bb934705c2c302bf3821797a9e7732be48aac0eb5812cf1b5b5bc4",
+      "conditions": [
+        "时间存在范围依赖初值；f局部Lipschitz，C¹正则性另列"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-DEPENDENCE->ODE-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "记每个状态 ξ 的最大解时间区间 I_ξ。D={(t,ξ):t∈I_ξ}。给 (t,ξ)∈D，取 I_ξ 内含 0、t 和 t 附近余量的紧时间段，连续依赖的紧段小盒拼接给邻近初值的解在整段共同存在，并一致接近参考解。故 D 开，且由时间连续性得 Φ 在 D 连续。"
+    },
+    {
+      "relation_id": "mg:52298b16-fd34-58ef-8d67-b6243492603c",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:200ae4d3-059c-59a2-9832-5020a1b9fa7c",
+      "strict_eligible": true,
+      "target_statement_hash": "5f1e3e1504a7d95183e2bd0a0b5a9ff9804da2bdc52206f30ee96f659f1f8ea4",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "CO216:ODE-FLOW",
+      "step_id": "CO216:ODE-FLOW:law",
+      "step_text_hash": "8dcbeaa8d0299eefe3345962ba1159bfdcb0031e4b9fb08c3ce5e43df7a5e014",
+      "conditions": [
+        "时间存在范围依赖初值；f局部Lipschitz，C¹正则性另列"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:ODE-PL->ODE-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 s∈I_ξ，则 u↦Φ(u+s,ξ) 是从 Φ(s,ξ) 出发的解。其最大区间是 I_ξ−s：若平移后可延拓，反平移延拓原最大解。故对 t∈I_ξ−s，Φ(t+s,ξ)=Φ(t,Φ(s,ξ))，Φ(0,ξ)=ξ。一般 D≠ℝ×U。"
+    },
+    {
+      "relation_id": "mg:7e6e9ac2-70ec-5744-bbb0-c8fbcf9b47f6",
+      "source_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1",
+      "target_id": "mg:200ae4d3-059c-59a2-9832-5020a1b9fa7c",
+      "strict_eligible": true,
+      "target_statement_hash": "5f1e3e1504a7d95183e2bd0a0b5a9ff9804da2bdc52206f30ee96f659f1f8ea4",
+      "source_version_id": "mg:a3a884e3-38c0-5922-ad67-46fbe2e9cdb1@334dcaa5652c651e0f965a25c481a6f6cdc54c0b0aec4cf8579e0be288b40c79",
+      "route_id": "CO216:ODE-FLOW",
+      "step_id": "CO216:ODE-FLOW:smooth",
+      "step_text_hash": "5e58c59913b05e1bae75e6422a4fae9ed561cc4d734702cf3f26219fe36bded9",
+      "conditions": [
+        "时间存在范围依赖初值；f局部Lipschitz，C¹正则性另列"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ode:teschl",
+        "co:teschl-real"
+      ],
+      "review_id": "CO216:relation:CO-VARIATIONAL->ODE-FLOW",
+      "verification_level": "written_use_checked",
+      "actual_use": "若自治向量场为 C¹，局部变分定理给每个小盒短时间映射 C¹。对任意 (t,ξ)∈D，将 0 到 t 的紧时间段分成有限个固定短步，用局部保持律复合这些短步，最后一段允许终时间变化；邻域内都有效，因此 Φ 在 (t,ξ) 附近为 C¹。"
+    },
+    {
+      "relation_id": "mg:6f5f7f79-7adb-5eed-ab23-6d5a515d9760",
+      "source_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0",
+      "target_id": "mg:f74edb5b-5f1c-5a7e-9c5c-f60628dd0d88",
+      "strict_eligible": true,
+      "target_statement_hash": "5b39f158a932142ba99d62779ac6cc07cd68290c56cee7d6b8ee93edccec5782",
+      "source_version_id": "mg:45e0b1e1-ce7b-552f-a7d9-f34f740304e0@4914befd8a33c348eaecec4dd00ac53d3eb739383669ebc3ddc424b034d53e10",
+      "route_id": "CO216:CO-EVOLUTION",
+      "step_id": "CO216:CO-EVOLUTION:restart",
+      "step_text_hash": "21bce586ce1879b2a65afd21aa56e23f43e4db17e52c02832a95dff00bb7d691",
+      "conditions": [
+        "有限维实空间；开时空定义域；只在给定初值的最大存在区间评价"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-PL->CO-EVOLUTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在从 (r,ξ) 出发的最大区间 I 内取 s。重启初值 (s,Ψ(s,r,ξ))，两解在共同区间由 PL 唯一性一致；胶合和最大性使重启最大区间仍为 I，因此对 t∈I 成立等式。对于 f(t,x)=t，Ψ(t,s,ξ)=ξ+(t²−s²)/2；同一时间差对应不同演化量。提升到系统 (τ,x)′=(1,f(τ,x)) 才得到自治状态空间上的流。"
+    },
+    {
+      "relation_id": "mg:966c3b18-6caa-58b4-a443-251afa34eca0",
+      "source_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32",
+      "target_id": "mg:f74edb5b-5f1c-5a7e-9c5c-f60628dd0d88",
+      "strict_eligible": true,
+      "target_statement_hash": "5b39f158a932142ba99d62779ac6cc07cd68290c56cee7d6b8ee93edccec5782",
+      "source_version_id": "mg:92e4c225-31d7-5d2d-a41e-2ed4f69f8e32@f00fdea114b587a754fdaef3f2002ce7fd06ff91ca555087f6875417c75b7252",
+      "route_id": "CO216:CO-EVOLUTION",
+      "step_id": "CO216:CO-EVOLUTION:restart",
+      "step_text_hash": "21bce586ce1879b2a65afd21aa56e23f43e4db17e52c02832a95dff00bb7d691",
+      "conditions": [
+        "有限维实空间；开时空定义域；只在给定初值的最大存在区间评价"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-real",
+        "v15ode:teschl"
+      ],
+      "review_id": "CO216:relation:ODE-MAXIMAL->CO-EVOLUTION",
+      "verification_level": "written_use_checked",
+      "actual_use": "在从 (r,ξ) 出发的最大区间 I 内取 s。重启初值 (s,Ψ(s,r,ξ))，两解在共同区间由 PL 唯一性一致；胶合和最大性使重启最大区间仍为 I，因此对 t∈I 成立等式。对于 f(t,x)=t，Ψ(t,s,ξ)=ξ+(t²−s²)/2；同一时间差对应不同演化量。提升到系统 (τ,x)′=(1,f(τ,x)) 才得到自治状态空间上的流。"
+    },
+    {
+      "relation_id": "mg:51178843-96bb-5c0c-8ed1-aa5aad9df11e",
+      "source_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab",
+      "target_id": "mg:d823bf14-d217-5403-810f-a5c4c4086525",
+      "strict_eligible": true,
+      "target_statement_hash": "f355232db599773fe026216ed91c4c76936b8da9b2adf229f7659ac99dbf3c52",
+      "source_version_id": "mg:b2c279c6-5a8d-52f2-b8fe-e894e058c7ab@a9913206d2d98c051e86be52824565ade408f51adc61a31e2f74f57bd79f2ae6",
+      "route_id": "CO216:CO-ODE-EXAMPLES",
+      "step_id": "CO216:CO-ODE-EXAMPLES:linear",
+      "step_text_hash": "68476a6093dc389ac850b0b8e7266af81f12f38a480e0105225e13a3c18cb094",
+      "conditions": [
+        "线性与二次例从 t₀=0 出发；分支例取 t₀=1、初值 1"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "co:teschl-complex"
+      ],
+      "review_id": "CO216:relation:CO-SERIES->CO-ODE-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "z′=λz、z(0)=ξ 时以常数 ξ 开始迭代，P_{n+1}=ξ+∫₀ᵗλP_n(s)ds，归纳 P_n=ξ∑_{k=0}^n(λt)^k/k!。Taylor 递推 (k+1)a_{k+1}=λa_k 在每次迭代新增最高阶项处给同一系数。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

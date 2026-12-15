@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "0a8da78ce2c479c3496e1b49b5b1f074e1519d57a835b1937f8c09f4b73c6d83",
+  "routes": {
+    "RN:rn-weight": {
+      "target_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+      "content_hash": "485a93bf9c782cd0ecb67bc20ec88c4519df7c316880c0cdaf4e7fcde284482b",
+      "steps": {
+        "RN:rn-weight:measure": {
+          "text": "[measure] 令η(A)=∫1_A w dρ。空集取零。对互不相交的A_j，有限部分和Σ_{j≤n}1_{A_j}w逐点递增到1_{∪A_j}w，单调收敛给η(∪A_j)=Σ_jη(A_j)。若ρ(A)=0，则该积分为零。若w∈L¹(ρ)，η(Ω)=∫w dρ有限。约定非负积分中的0·∞=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RN:rn-weight:substitution": {
+          "text": "[substitution] 对非负可测简单函数u=Σ_i a_i1_{B_i}，由η定义与简单积分有限加法得∫u dη=∫uw dρ。一般非负可测u取非负简单函数u_n↑u，则u_nw↑uw，分别对η和ρ用单调收敛得同一等式。实可测u在∫|u|w dρ<∞时，先应用绝对值确保η可积，再用正负部分相减。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 152
+        }
+      }
+    },
+    "PR:rn:route1": {
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "content_hash": "120cbb46beca572baae7b08ca20055edd5bd1fef63c34021c9c92ccb03785ad4",
+      "steps": {
+        "PR:rn:route1:hilbert": {
+          "text": "[hilbert] 取实H=L²(λ)，按λ-a.e.相等取商，内积⟨h,k⟩=∫hk dλ。已有L² Hilbert结构定理以Riesz–Fischer保证完备，对任意测度空间适用。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 83
+        },
+        "PR:rn:route1:bounded": {
+          "text": "[bounded] 令T(h)=∫h dν。由ν≤λ，先对简单函数积分比较，再以单调收敛推广到|h|²，得∫|h|²dν≤∫|h|²dλ。对ν取Hölder的p=q=2情形，即Cauchy–Schwarz，得∫|h|dν≤√ν(Ω)‖h‖L²(λ)，因为常数1在L²(ν)。所以h是ν可积的，ν≪λ确保换λ-a.e.代表不变。积分线性给T线性，估计给连续。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 177
+        },
+        "PR:rn:route1:indicators": {
+          "text": "[indicators] 选g的有限值可测代表。因λ有限，1_A∈H且g∈L¹(λ)，后者可再次对λ用p=q=2的Hölder。令h=1_A得ν(A)=∫_A g dλ，相减得μ(A)=∫_A(1−g)dλ。若可积实k在每个可测A上积分非负，则对A={k≤−1/n}有0≤∫_A k≤−λ(A)/n，故{k<0}为零测。分别应用于g和1−g，得0≤g≤1 λ-a.e.。在整个可测异常集合上置g=0，保持所有积分及可测性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 455
+        },
+        "PR:rn:route1:riesz": {
+          "text": "[riesz] 将实Hilbert空间Riesz泛函表示用于连续线性T，得到唯一等价类g∈L²(λ)，使对所有h∈H有T(h)=⟨h,g⟩=∫hg dλ。实内积的此约定与库内第一变量线性一致。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 357
+        },
+        "PR:rn:route1:change": {
+          "text": "[change] 对μ(A)=∫_A(1−g)dλ，应用密度测度积分引理，从简单函数到非负可测函数的单调极限给∫_A f dμ=∫_A f(1−g)dλ=∫_A g dλ=ν(A)。取A=Ω得∫f dμ=ν(Ω)<∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 788
+        },
+        "PR:rn:route1:unique": {
+          "text": "[unique] 任意两个非负μ可积密度在全部可测集合上的积分相同，由可积函数积分判别，分别测试差的正阈值和反向阈值，得二者μ-a.e.相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 899
+        }
+      }
+    },
+    "RN:rn-signed": {
+      "target_id": "mg:6b3ea90d-28e4-577c-b9eb-5aeb94f51165",
+      "content_hash": "1fcae00a95737613e96e817a0cd015aab3c7c782e58ce0094dc4035191d5c917",
+      "steps": {
+        "RN:rn-signed:jordan": {
+          "text": "[jordan] 对有限实有符号测度ν使用Hahn–Jordan分解，取Hahn分割P、N并有ν⁺(A)=ν(A∩P)、ν⁻(A)=−ν(A∩N)。若μ(A)=0，则μ(A∩P)=μ(A∩N)=0，由ν≪μ得两部分均在A上为零，故ν⁺≪μ且ν⁻≪μ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RN:rn-signed:positive": {
+          "text": "[positive] 分别对有限非负的ν⁺与ν⁻应用有限RN定理，得非负μ可积密度f⁺、f⁻。取有限值可测代表并令f=f⁺−f⁻，由|f|≤f⁺+f⁻得μ可积。对每个A相减两积分恒等式得ν(A)=∫_A f dμ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 127
+        },
+        "RN:rn-signed:unique": {
+          "text": "[unique] 若另有实μ可积密度h表示ν，则所有可测集合上f与h积分相同。应用可积函数积分判别得f=h μ-a.e.。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 236
+        }
+      }
+    },
+    "PR:ceexists:route1": {
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "content_hash": "b83ab84175f0c9ba85a3ecb48f3eeb04b8421fec88443cd282f6d79534e7d4e8",
+      "steps": {
+        "PR:ceexists:route1:measures": {
+          "text": "[measures] 对A∈G置ν⁺(A)=∫_A X⁺dP、ν⁻(A)=∫_A X⁻dP。先由密度测度引理在F得到两个测度，再限制到G。互不相交A_j的有限指示和乘X±递增，单调收敛给可数可加。两总质量≤E|X|<∞。若μ(A)=0，则P(A)=0而两个积分为零，故ν⁺、ν⁻均≪μ。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 71
+        },
+        "PR:ceexists:route1:rn": {
+          "text": "[rn] 在(Ω,G)上分别对ν⁺、ν⁻相对于μ调用有限非负RN定理，取得G可测非负密度f⁺、f⁻，且∫f±dμ=ν±(Ω)。在G中可测的零集上整体取0，使代表有限值。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 216
+        },
+        "PR:ceexists:route1:assemble": {
+          "text": "[assemble] 令Z=f⁺−f⁻，则Z为G可测。限制测度与P对G可测函数的积分相同，由指示、简单函数、单调收敛及正负部分依次得到。因此E|Z|≤∫(f⁺+f⁻)dμ=E|X|，Z确实在L¹(P)。对每个A∈G相减两条RN等式得∫_A Z dP=ν⁺(A)−ν⁻(A)=∫_A X dP，满足PR-CE的积分定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 302
+        },
+        "PR:ceexists:route1:unique": {
+          "text": "[unique] 若W亦满足PR-CE定义，则Z、W作为(Ω,G,μ)上的实可积函数在每个A∈G上的积分相同。对{Z−W≥1/n}及反向集合应用积分判别，得Z=W μ-a.e.，也即P-a.s.。全程异常集合均由可测函数的水平集产生，无需完备化。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 463
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:70dfe0ca-bd47-59d5-8099-8c91263c8902",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+      "strict_eligible": true,
+      "target_statement_hash": "9986308a739dd0a83b270767cfffd69d1bf14089271ec8c07316969e93322788",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "locator_kind": "proof_step",
+      "route_id": "RN:rn-weight",
+      "step_id": "RN:rn-weight:measure",
+      "step_text_hash": "28e686ba4c4dd96db49237d885555572f6a1fef20e3b0003514a9f2c35a659d3",
+      "conditions": [
+        "同一可测空间，ρ为非负测度，w与u为可测函数"
+      ],
+      "evidence_refs": [
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:70dfe0ca-bd47-59d5-8099-8c91263c8902-measure",
+      "verification_level": "written_use_checked",
+      "actual_use": "不交集合的有限并积分递增"
+    },
+    {
+      "relation_id": "mg:70dfe0ca-bd47-59d5-8099-8c91263c8902",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+      "strict_eligible": true,
+      "target_statement_hash": "9986308a739dd0a83b270767cfffd69d1bf14089271ec8c07316969e93322788",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "locator_kind": "proof_step",
+      "route_id": "RN:rn-weight",
+      "step_id": "RN:rn-weight:substitution",
+      "step_text_hash": "9e7c85ed3145c4532facf1b1f1a7316d5c7b900fea2a269a0c8aa1e59529b34a",
+      "conditions": [
+        "同一可测空间，ρ为非负测度，w与u为可测函数"
+      ],
+      "evidence_refs": [
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:70dfe0ca-bd47-59d5-8099-8c91263c8902-substitution",
+      "verification_level": "written_use_checked",
+      "actual_use": "由简单函数推广到非负可测函数"
+    },
+    {
+      "relation_id": "mg:d061e9aa-d448-51d5-82ff-547e99184bff",
+      "source_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0@0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:hilbert",
+      "step_text_hash": "f80d0e6d26588825450ebee41fe8b9fb763fd7e19ed8c706a6cb918895ffebf2",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:d061e9aa-d448-51d5-82ff-547e99184bff-hilbert",
+      "verification_level": "written_use_checked",
+      "actual_use": "实L²内积及完备性，Riesz–Fischer经现有Hilbert结构节点传递"
+    },
+    {
+      "relation_id": "mg:05fae276-cb19-56f9-987b-0af8ed371350",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:bounded",
+      "step_text_hash": "715bfd5445278f1ac1546f0857252e13857783def25b71ca4f379850271b5e41",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:05fae276-cb19-56f9-987b-0af8ed371350-bounded",
+      "verification_level": "written_use_checked",
+      "actual_use": "p=q=2对ν的Cauchy–Schwarz估计"
+    },
+    {
+      "relation_id": "mg:05fae276-cb19-56f9-987b-0af8ed371350",
+      "source_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:65b0313d-d272-5707-bf3c-7cc2aa9d1186@5467287bf1dec2aea744279496c6403e64f9889424627ba62d4dea9522d7b7f4",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:indicators",
+      "step_text_hash": "76be3fceed0b88e84dad31642ef73efede40e243c87cc0ad51477445e8840be9",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:05fae276-cb19-56f9-987b-0af8ed371350-indicators",
+      "verification_level": "written_use_checked",
+      "actual_use": "对λ用p=q=2推出g∈L¹"
+    },
+    {
+      "relation_id": "mg:1dddcb70-3794-5416-9f93-91a6ef3b79cf",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:bounded",
+      "step_text_hash": "715bfd5445278f1ac1546f0857252e13857783def25b71ca4f379850271b5e41",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:1dddcb70-3794-5416-9f93-91a6ef3b79cf-bounded",
+      "verification_level": "written_use_checked",
+      "actual_use": "由简单函数推广测度支配的积分比较"
+    },
+    {
+      "relation_id": "mg:180e475c-9ea4-501e-b672-3a3b84a382ca",
+      "source_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:4e756fc1-91d3-5a7f-9a0b-24bad68daf20@2d60e7660073e1c3e44e9ccfffc4d5b67ad55ccc46c343afe9992a92c8992652",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:riesz",
+      "step_text_hash": "5812560493c262538efb054f7fe0aee9d220d59637e2e52621ba6849199e93bc",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:180e475c-9ea4-501e-b672-3a3b84a382ca-riesz",
+      "verification_level": "written_use_checked",
+      "actual_use": "连续线性泛函在实Hilbert空间中的表示"
+    },
+    {
+      "relation_id": "mg:17443060-93ee-56e6-8735-e4d992e1a3ea",
+      "source_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676@9986308a739dd0a83b270767cfffd69d1bf14089271ec8c07316969e93322788",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:change",
+      "step_text_hash": "133291c16fb513c35368bfb265269b1633dfb0f9c8ce4b5abd4dd7dd53306aab",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:17443060-93ee-56e6-8735-e4d992e1a3ea-change",
+      "verification_level": "written_use_checked",
+      "actual_use": "将对μ的积分转为对λ的加权积分"
+    },
+    {
+      "relation_id": "mg:e5cf9385-57bb-5de6-aa66-10269e6f3266",
+      "source_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7",
+      "target_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "strict_eligible": true,
+      "target_statement_hash": "8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "source_version_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7@526784026caa2d903b761cf8017400c7f4b00b72066d575ccd92221f5a1a733c",
+      "locator_kind": "proof_step",
+      "route_id": "PR:rn:route1",
+      "step_id": "PR:rn:route1:unique",
+      "step_text_hash": "e3b66cd2a2a28dc028bc2f122c5092a5b1609430f78cb9026675e86db5363ae6",
+      "conditions": [
+        "同一任意可测空间，μ和ν有限非负，ν≪μ",
+        "允许非完备测度空间，无标准Borel或可分性假设"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:axler-rn",
+        "rn:axler-hilbert",
+        "rn:axler-integration"
+      ],
+      "review_id": "RN-mg:e5cf9385-57bb-5de6-aa66-10269e6f3266-unique",
+      "verification_level": "written_use_checked",
+      "actual_use": "由逐集合积分相等得几乎处处唯一"
+    },
+    {
+      "relation_id": "mg:3ea52e47-96e2-5eed-9e26-babe8f18a746",
+      "source_id": "mg:bc052938-e5be-5f89-b0b2-f193cefaa8ce",
+      "target_id": "mg:6b3ea90d-28e4-577c-b9eb-5aeb94f51165",
+      "strict_eligible": true,
+      "target_statement_hash": "579fc204677ac5005ee688cc0c4fe50d9a20a67baf8090cad17194a13a4ee22a",
+      "source_version_id": "mg:bc052938-e5be-5f89-b0b2-f193cefaa8ce@0adc72332d9a2f5fc89045ce18beef59eac3a2f4d075cab1e5ad77efb1057bd9",
+      "locator_kind": "proof_step",
+      "route_id": "RN:rn-signed",
+      "step_id": "RN:rn-signed:jordan",
+      "step_text_hash": "bbb4f58f93e56ec346332bba99dcd8959565f00ae657edaa4f147acee3fe75e7",
+      "conditions": [
+        "ν≪μ指μ(A)=0蕴含ν(A)=0",
+        "μ与ν在同一可测空间，有限版"
+      ],
+      "evidence_refs": [
+        "rn:axler-rn",
+        "rn:axler-jordan"
+      ],
+      "review_id": "RN-mg:3ea52e47-96e2-5eed-9e26-babe8f18a746-jordan",
+      "verification_level": "written_use_checked",
+      "actual_use": "取互相奇异的有限正负部分并传递绝对连续"
+    },
+    {
+      "relation_id": "mg:f67da1a1-e31d-5247-b9a1-dd3a212c6cee",
+      "source_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "target_id": "mg:6b3ea90d-28e4-577c-b9eb-5aeb94f51165",
+      "strict_eligible": true,
+      "target_statement_hash": "579fc204677ac5005ee688cc0c4fe50d9a20a67baf8090cad17194a13a4ee22a",
+      "source_version_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971@8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "locator_kind": "proof_step",
+      "route_id": "RN:rn-signed",
+      "step_id": "RN:rn-signed:positive",
+      "step_text_hash": "e4f848da15ea6bfea83ac879a784e463e83d40f521782b4c465d1cf5f14875f3",
+      "conditions": [
+        "ν≪μ指μ(A)=0蕴含ν(A)=0",
+        "μ与ν在同一可测空间，有限版"
+      ],
+      "evidence_refs": [
+        "rn:axler-rn",
+        "rn:axler-jordan"
+      ],
+      "review_id": "RN-mg:f67da1a1-e31d-5247-b9a1-dd3a212c6cee-positive",
+      "verification_level": "written_use_checked",
+      "actual_use": "对正负部分各应用一次有限非负定理"
+    },
+    {
+      "relation_id": "mg:1f43258f-88a0-5123-b67d-fea819e9d4fa",
+      "source_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7",
+      "target_id": "mg:6b3ea90d-28e4-577c-b9eb-5aeb94f51165",
+      "strict_eligible": true,
+      "target_statement_hash": "579fc204677ac5005ee688cc0c4fe50d9a20a67baf8090cad17194a13a4ee22a",
+      "source_version_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7@526784026caa2d903b761cf8017400c7f4b00b72066d575ccd92221f5a1a733c",
+      "locator_kind": "proof_step",
+      "route_id": "RN:rn-signed",
+      "step_id": "RN:rn-signed:unique",
+      "step_text_hash": "ffcf0d118b09d7c6c849a9e09428300989187d756040aa20b1edcf5f4963e634",
+      "conditions": [
+        "ν≪μ指μ(A)=0蕴含ν(A)=0",
+        "μ与ν在同一可测空间，有限版"
+      ],
+      "evidence_refs": [
+        "rn:axler-rn",
+        "rn:axler-jordan"
+      ],
+      "review_id": "RN-mg:1f43258f-88a0-5123-b67d-fea819e9d4fa-unique",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两实可积密度使用唯一性判别"
+    },
+    {
+      "relation_id": "mg:b0537016-deae-5cc9-adce-47ddbbfa64d4",
+      "source_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676",
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "strict_eligible": true,
+      "target_statement_hash": "f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "source_version_id": "mg:58e26ed7-be55-55dd-91bb-8fc6335e8676@9986308a739dd0a83b270767cfffd69d1bf14089271ec8c07316969e93322788",
+      "locator_kind": "proof_step",
+      "route_id": "PR:ceexists:route1",
+      "step_id": "PR:ceexists:route1:measures",
+      "step_text_hash": "1c327a24d3c0fa0974283d301dec4221524a7e479e047e28baa47913ba64a181",
+      "conditions": [
+        "P为概率测度，G为F的任意子σ代数，X为实L¹(P)",
+        "允许非完备空间；正则条件分布是另一个命题"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "RN-mg:b0537016-deae-5cc9-adce-47ddbbfa64d4-measures",
+      "verification_level": "written_use_checked",
+      "actual_use": "先由X±在F产生有限密度测度再限制到G"
+    },
+    {
+      "relation_id": "mg:93d21eb3-701e-55d4-904e-355fc941b404",
+      "source_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971",
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "strict_eligible": true,
+      "target_statement_hash": "f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "source_version_id": "mg:103083fe-0a80-58ba-b295-ecea57b8f971@8f7f24aa26d190ed38bcb60a069f1e785b17383e9090c6c26e08bfaa4fb67b52",
+      "locator_kind": "proof_step",
+      "route_id": "PR:ceexists:route1",
+      "step_id": "PR:ceexists:route1:rn",
+      "step_text_hash": "8a822c964349035934fe3263cef12fca0c1c90b8c243ff4a2b6f0e01aa5ad4d3",
+      "conditions": [
+        "任意G⊆F；实L¹"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "RN-mg:93d21eb3-701e-55d4-904e-355fc941b404-rn",
+      "verification_level": "written_use_checked",
+      "actual_use": "在子σ代数上两次调用有限非负RN"
+    },
+    {
+      "relation_id": "mg:73ba3a88-004b-509a-8830-1a115ccd8d44",
+      "source_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523",
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "strict_eligible": true,
+      "target_statement_hash": "f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "source_version_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523@d8d3a1c7d74056b8a67d451e915abf9364aba2f8cf8f677b54e491d558d37ebe",
+      "locator_kind": "proof_step",
+      "route_id": "PR:ceexists:route1",
+      "step_id": "PR:ceexists:route1:assemble",
+      "step_text_hash": "013beee4159373f95848c9c42cb21f7e870ba19dd241d901a6308cca74428894",
+      "conditions": [
+        "P为概率测度，G为F的任意子σ代数，X为实L¹(P)",
+        "允许非完备空间；正则条件分布是另一个命题"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "RN-mg:73ba3a88-004b-509a-8830-1a115ccd8d44-assemble",
+      "verification_level": "written_use_checked",
+      "actual_use": "验证条件期望的可测、可积及积分刻画"
+    },
+    {
+      "relation_id": "mg:c754d4c1-cafc-5e79-9219-db3a70b98dc4",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "strict_eligible": true,
+      "target_statement_hash": "f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "locator_kind": "proof_step",
+      "route_id": "PR:ceexists:route1",
+      "step_id": "PR:ceexists:route1:assemble",
+      "step_text_hash": "013beee4159373f95848c9c42cb21f7e870ba19dd241d901a6308cca74428894",
+      "conditions": [
+        "P为概率测度，G为F的任意子σ代数，X为实L¹(P)",
+        "允许非完备空间；正则条件分布是另一个命题"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "RN-mg:c754d4c1-cafc-5e79-9219-db3a70b98dc4-assemble",
+      "verification_level": "written_use_checked",
+      "actual_use": "从简单函数推广限制测度积分等式"
+    },
+    {
+      "relation_id": "mg:b8a66051-a38c-50ca-a15c-0cf414f63268",
+      "source_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7",
+      "target_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "strict_eligible": true,
+      "target_statement_hash": "f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "source_version_id": "mg:4c51e3c9-a3cb-52ac-b01c-e59311bc35a7@526784026caa2d903b761cf8017400c7f4b00b72066d575ccd92221f5a1a733c",
+      "locator_kind": "proof_step",
+      "route_id": "PR:ceexists:route1",
+      "step_id": "PR:ceexists:route1:unique",
+      "step_text_hash": "7c475cc614c1f54b7a52f781ca9d9494e1dc933c3d1dc8904db2a93b855b2ac9",
+      "conditions": [
+        "P为概率测度，G为F的任意子σ代数，X为实L¹(P)",
+        "允许非完备空间；正则条件分布是另一个命题"
+      ],
+      "evidence_refs": [
+        "v16p:durrett",
+        "rn:durrett-ce",
+        "rn:axler-rn"
+      ],
+      "review_id": "RN-mg:b8a66051-a38c-50ca-a15c-0cf414f63268-unique",
+      "verification_level": "written_use_checked",
+      "actual_use": "在(Ω,G,μ)上比较所有测试集合"
+    }
+  ],
+  "legacy_proof_links": {}
+}

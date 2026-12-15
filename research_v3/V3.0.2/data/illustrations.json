@@ -1,0 +1,91 @@
+{
+  "explicit_equivalence": {
+    "legend": "对象分离和条件；不呈现全部运算表",
+    "local_scope": "T线性；维数公式另有限维",
+    "mathematical_ref": "v301:K-4A53BB639C:equivalence",
+    "physical": {
+      "panel_gap": 1
+    },
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "equivalence_paired"
+  },
+  "orthogonal": {
+    "instance": {
+      "legend": "实际示例向量和正交关系；二维示例不能表示任意Hilbert空间",
+      "local_scope": "R² usual inner product",
+      "mathematical_ref": "illustration:projection",
+      "physical": {
+        "vector_scale": 1
+      },
+      "physical_comparison_across_rules": false,
+      "status": "candidate",
+      "template": "decomposition_vectors"
+    },
+    "projection": [
+      3,
+      0
+    ],
+    "residual": [
+      0,
+      2
+    ],
+    "x": [
+      3,
+      2
+    ]
+  },
+  "poset": {
+    "covers": [
+      [
+        "∅",
+        "{a}"
+      ],
+      [
+        "∅",
+        "{b}"
+      ],
+      [
+        "{a}",
+        "{a,b}"
+      ],
+      [
+        "{b}",
+        "{a,b}"
+      ]
+    ],
+    "dag": {
+      "legend": "可比、不可比、传递可达；布局距离不度量大小",
+      "local_scope": "P({a,b}), inclusion, four elements; teaching example only",
+      "mathematical_ref": "illustration:power-set-two",
+      "physical": {
+        "spacing": 1
+      },
+      "physical_comparison_across_rules": false,
+      "status": "candidate",
+      "template": "order_dag"
+    },
+    "incomparable": [
+      [
+        "{a}",
+        "{b}"
+      ]
+    ],
+    "nested_general_poset_rejected": {
+      "reason": "missing laminar",
+      "status": "fallback",
+      "template": "neutral_text"
+    },
+    "nodes": [
+      "∅",
+      "{a}",
+      "{b}",
+      "{a,b}"
+    ]
+  },
+  "unknown_fallback": {
+    "reason": "missing exact_scope,numeric_example",
+    "status": "fallback",
+    "template": "neutral_text"
+  }
+}

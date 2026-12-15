@@ -1,0 +1,367 @@
+[
+  {
+    "id": "research306:projection:normsplit",
+    "stage": "exhaust_capacity",
+    "module": "LA:I",
+    "name": "正交投影范数平方分解（研究记录）",
+    "statement": "实内积空间V，有限维子空间U，P=P_U，则对x∈V有‖x‖²=‖Px‖²+‖(I−P)x‖²。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "x∈V"
+    ],
+    "proof": "由有限维正交分解定理，Px∈U、x−Px∈U⊥，展开内积平方，交叉项2⟨Px,x−Px⟩=0。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "使用有限维正交分解与投影公式"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:inner-product",
+        "assumption",
+        "statement",
+        "实内积空间"
+      ],
+      [
+        "mc:orthogonal-projection",
+        "proof_tool",
+        "proof",
+        "正交分解"
+      ],
+      [
+        "mc:norm",
+        "conclusion",
+        "statement",
+        "‖x‖²"
+      ]
+    ]
+  },
+  {
+    "id": "research306:projection:contraction",
+    "stage": "exhaust_capacity",
+    "module": "LA:I",
+    "name": "正交投影的差值收缩（研究记录）",
+    "statement": "同一实内积空间V及有限维U，对x,y∈V，‖P_Ux−P_Uy‖≤‖x−y‖。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "x,y∈V"
+    ],
+    "proof": "原投影的有限基公式给出P_U线性；对z=x−y应用范数平方分解，残差平方非负，开平方得到结论。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "有限正交基投影公式保证线性"
+      ],
+      [
+        "research306:projection:normsplit",
+        "在z=x−y上应用平方分解"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:orthogonal-projection",
+        "proof_tool",
+        "proof",
+        "投影"
+      ],
+      [
+        "mc:norm",
+        "conclusion",
+        "proof",
+        "范数平方分解"
+      ]
+    ]
+  },
+  {
+    "id": "research306:projection:equality",
+    "stage": "exhaust_capacity",
+    "module": "LA:I",
+    "name": "正交投影收缩的取等条件（研究记录）",
+    "statement": "实内积空间V、有限维U；‖P_Ux−P_Uy‖=‖x−y‖当且仅当x−y∈U。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "x,y∈V"
+    ],
+    "proof": "差值收缩的平方差为‖(I−P_U)(x−y)‖²。等号当且仅当该残差为零，也即x−y=P_U(x−y)∈U；反向使用P_U在U上为恒等。",
+    "dependencies": [
+      [
+        "research306:projection:normsplit",
+        "得到范数平方差"
+      ],
+      [
+        "K-652A6FA381",
+        "投影在U上恒等"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:orthogonal-projection",
+        "proof_tool",
+        "proof",
+        "P_U"
+      ],
+      [
+        "mc:norm",
+        "conclusion",
+        "statement",
+        "‖P_Ux−P_Uy‖"
+      ]
+    ]
+  },
+  {
+    "id": "research306:projection:residualcontraction",
+    "stage": "exhaust_capacity",
+    "module": "LA:I",
+    "name": "正交残差映射的收缩（研究记录）",
+    "statement": "实内积空间V、有限维U，Q=I−P_U，则对x,y∈V有‖Qx−Qy‖≤‖x−y‖。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "x,y∈V"
+    ],
+    "proof": "P_U由有限正交基公式为线性，Q也线性。对z=x−y使用范数平方分解，‖Qz‖²≤‖z‖²，开平方即可。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "有限正交基投影公式"
+      ],
+      [
+        "research306:projection:normsplit",
+        "非负平方分量"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:linear-map",
+        "proof_tool",
+        "proof",
+        "线性"
+      ],
+      [
+        "mc:norm",
+        "conclusion",
+        "statement",
+        "‖Qx−Qy‖"
+      ]
+    ]
+  },
+  {
+    "id": "research306:reflection:involution",
+    "stage": "new_module",
+    "module": "EXP:REFLECTION",
+    "name": "正交反射的对合与不动空间（研究记录）",
+    "statement": "实内积空间V、有限维U，P=P_U，R=2P−I。则R²=I，且Rx=x当且仅当x∈U，Rx=−x当且仅当x∈U⊥。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维"
+    ],
+    "proof": "P线性且P²=P，展开(2P−I)²=I。写x=u+v，u∈U,v∈U⊥，则Rx=u−v。利用实数域2≠0与分解唯一性，分别得到两个等号条件。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "幂等性与正交直和"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:orthogonality",
+        "proof_tool",
+        "proof",
+        "U⊥"
+      ]
+    ]
+  },
+  {
+    "id": "research306:reflection:isometry",
+    "stage": "new_module",
+    "module": "EXP:REFLECTION",
+    "name": "正交反射是等距映射（研究记录）",
+    "statement": "实内积空间V、有限维U，R=2P_U−I，则‖Rx−Ry‖=‖x−y‖，且R为双射。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "x,y∈V"
+    ],
+    "proof": "令z=x−y=u+v，u=P_Uz，v∈U⊥。Rz=u−v，交叉项为零，故‖Rz‖²=‖u‖²+‖v‖²=‖z‖²。R线性给出差值式，R²=I给出双射。",
+    "dependencies": [
+      [
+        "research306:reflection:involution",
+        "反射公式及自逆"
+      ],
+      [
+        "research306:projection:normsplit",
+        "正交平方分解"
+      ],
+      [
+        "K-652A6FA381",
+        "正交分量与线性公式"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:orthogonality",
+        "proof_tool",
+        "proof",
+        "交叉项为零"
+      ],
+      [
+        "mc:norm",
+        "conclusion",
+        "statement",
+        "‖Rx−Ry‖"
+      ]
+    ]
+  },
+  {
+    "id": "research306:affine:nearest",
+    "stage": "new_region",
+    "module": "EXP:AFFINE",
+    "name": "仿射子空间的最近点公式（研究记录）",
+    "statement": "实内积空间V，有限维U，a,x∈V。仿射子空间a+U上距x最近的唯一点为a+P_U(x−a)。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "a,x∈V"
+    ],
+    "proof": "每个候选点可唯一写为a+u，u∈U；‖x−(a+u)‖=‖(x−a)−u‖。原有限维投影最近点定理用于x−a，唯一最小点为u=P_U(x−a)，再平移回a+U。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "原有限维最近点定理"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:metric-projection",
+        "conclusion",
+        "statement",
+        "最近的唯一点"
+      ],
+      [
+        "mc:orthogonal-projection",
+        "proof_tool",
+        "proof",
+        "投影最近点定理"
+      ]
+    ]
+  },
+  {
+    "id": "research306:affine:translation",
+    "stage": "new_region",
+    "module": "EXP:AFFINE",
+    "name": "仿射最近点不依赖基点代表（研究记录）",
+    "statement": "实内积空间V、有限维U；a′−a∈U时，a′+P_U(x−a′)=a+P_U(x−a)，对任意x∈V成立。",
+    "hypotheses": [
+      "V为实内积空间",
+      "U有限维",
+      "a′−a∈U",
+      "x∈V"
+    ],
+    "proof": "a′−a∈U意味着a′+U=a+U。两式均由仿射最近点公式给出同一集合的唯一最近点，故相等。",
+    "dependencies": [
+      [
+        "research306:affine:nearest",
+        "同一仿射集合最近点唯一"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:metric-projection",
+        "proof_tool",
+        "proof",
+        "仿射最近点公式"
+      ]
+    ]
+  },
+  {
+    "id": "research306:prob:cellmean",
+    "stage": "affinity_change",
+    "module": "PR:C",
+    "name": "有限概率分块的加权正交投影（研究记录）",
+    "statement": "有限非空Ω，每点概率p_i>0且Σp_i=1；分割B_1,…,B_k非空。实随机变量X在分块常值子空间的正交投影是每块的加权均值Z_i=Σ_{j∈B_l}p_jX_j/Σ_{j∈B_l}p_j (i∈B_l)，它等于相应条件期望。",
+    "hypotheses": [
+      "有限概率空间，每点质量正",
+      "分割各块非空",
+      "X实值",
+      "G为该分割生成的σ代数"
+    ],
+    "proof": "用加权内积⟨X,Y⟩=Σp_iX_iY_i。各块非空且质量正，Z良定义且在分块常值子空间U。对每个分块常值Y，逐块计算Σ_{i∈B_l}p_i(X_i−Z_i)=0，故X−Z与U正交。U有限维，原有限维正交投影定理给唯一投影；原L²条件期望投影刻画辨认Z为E[X|G]。",
+    "dependencies": [
+      [
+        "K-652A6FA381",
+        "有限维加权内积上的正交投影"
+      ],
+      [
+        "PR-PROJECTION",
+        "L²条件期望正交投影刻画"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:inner-product",
+        "assumption",
+        "proof",
+        "加权内积"
+      ],
+      [
+        "mc:orthogonality",
+        "proof_tool",
+        "proof",
+        "正交"
+      ],
+      [
+        "mc:conditional-expectation",
+        "conclusion",
+        "statement",
+        "条件期望"
+      ]
+    ]
+  },
+  {
+    "id": "research306:prob:cellerror",
+    "stage": "affinity_change",
+    "module": "PR:C",
+    "name": "有限概率分块均方误差的精确差值（研究记录）",
+    "statement": "在上述有限正质量分割概率空间，对任意分块常值Y，E(X−Y)²=E(X−E[X|G])²+E(E[X|G]−Y)²，且Y=E[X|G]时且仅时残差最小。",
+    "hypotheses": [
+      "有限概率空间，每点质量正",
+      "G为非空分块生成的σ代数",
+      "X,Y实值，Y为G可测"
+    ],
+    "proof": "前一分块均值命题给Z=E[X|G]=P_UX。因为X−Z∈U⊥、Z−Y∈U，展开加权内积平方得到公式。正质量保证E(Z−Y)²=0当且仅当逐点Z=Y。",
+    "dependencies": [
+      [
+        "research306:prob:cellmean",
+        "分块均值为投影"
+      ],
+      [
+        "K-652A6FA381",
+        "正交分解与正交残差"
+      ]
+    ],
+    "semantic": [
+      [
+        "mc:conditional-expectation",
+        "core_object",
+        "statement",
+        "E[X|G]"
+      ],
+      [
+        "mc:inner-product",
+        "proof_tool",
+        "proof",
+        "加权内积"
+      ],
+      [
+        "mc:orthogonality",
+        "proof_tool",
+        "proof",
+        "U⊥"
+      ]
+    ]
+  }
+]

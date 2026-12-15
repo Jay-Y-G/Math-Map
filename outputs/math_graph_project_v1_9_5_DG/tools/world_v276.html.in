@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学空间实验 · V2.7.6</title>
+<style>
+:root{color-scheme:dark;--ink:#e7edf2;--muted:#9aafc0;--line:#2c3f4d;--panel:#152733;--sea:#0c1d2a;--gold:#edc88d}
+*{box-sizing:border-box}body{margin:0;background:#10212e;color:var(--ink);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+header{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 30px 18px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(23px,3vw,34px);letter-spacing:.03em;margin:0;font-weight:720}h2{font-size:17px;margin:0 0 10px}h3{font-size:14px;margin:0 0 5px}
+header p,.note{color:var(--muted);margin:4px 0 0}.pill{color:var(--gold);font-size:13px;white-space:nowrap}
+select,input,button{background:#203747;color:var(--ink);border:1px solid #426174;border-radius:5px;padding:7px 10px;min-height:35px;font:inherit}
+button{cursor:pointer}button:hover,select:hover{border-color:#7d9cae}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.controls{display:flex;gap:10px 17px;align-items:flex-end;flex-wrap:wrap;padding:14px 30px;background:#142633;border-bottom:1px solid var(--line)}
+.controls label{display:grid;gap:4px;color:var(--muted);font-size:12px}.controls select,.controls button{font-size:14px}.toggle{display:flex!important;gap:7px;align-items:center;height:35px}.toggle input{min-height:0;accent-color:#ecbc7c}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:calc(100vh - 156px)}.viewport{position:relative;min-width:0;overflow:hidden;background:var(--sea);border-right:1px solid var(--line);min-height:610px}
+canvas{display:block;width:100%;height:100%;position:absolute;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.map-note{position:absolute;top:18px;left:20px;border-left:2px solid var(--gold);padding-left:10px;font-size:12px;color:#cfdae2;pointer-events:none}
+.legend{position:absolute;bottom:15px;left:20px;right:20px;display:flex;flex-wrap:wrap;gap:6px 16px;pointer-events:none;color:#aebfcc;font-size:12px}
+.legend b{color:var(--gold);font-weight:650}.side{background:var(--panel);padding:15px 17px;overflow:auto;max-height:calc(100vh - 156px);min-height:610px}
+section{padding:12px 0;border-bottom:1px solid var(--line)}section:first-child{padding-top:0}section:last-child{border-bottom:0}
+label.full{display:grid;gap:4px;font-size:12px;color:var(--muted)}.row{display:flex;gap:7px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.side input,.side select{width:100%;min-width:0;font-size:13px}.key{color:var(--gold);font-size:12px;overflow-wrap:anywhere}
+#results{max-height:160px;overflow:auto;display:grid;gap:3px;margin-top:6px}#results button{text-align:left;min-height:29px;font-size:12px;padding:4px 7px}#results small{color:var(--muted);margin-left:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}.card{background:#102431;padding:6px 8px;border:1px solid #28414e;border-radius:4px;font-size:12px;min-width:0}.card b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+#trace{max-height:340px;overflow:auto;display:grid;gap:5px;margin-top:8px}.edge{border-left:2px solid #c8a875;padding:4px 6px;background:#102431;font-size:12px}
+#trace details{padding:0}.edge summary{cursor:pointer}.edge p{margin:4px 0;overflow-wrap:anywhere}a{color:#a9cbdc;text-underline-offset:3px}
+.footerlinks{display:flex;flex-wrap:wrap;gap:12px;font-size:12px}
+@media(max-width:980px){header,.controls{padding-left:17px;padding-right:17px}main{grid-template-columns:minmax(0,1fr) 290px}.side{padding:12px}.viewport,.side{min-height:525px}}
+@media(max-width:710px){header{align-items:flex-start;display:block}.pill{display:none}main{display:block}.viewport{min-height:460px;border-right:0}.side{max-height:none;min-height:0}.controls{gap:8px}}
+#decision{padding:12px 30px;border-bottom:1px solid var(--line);background:#142633}#decision summary{cursor:pointer;font-weight:650}#decisionBody{display:grid;grid-template-columns:minmax(250px,1fr) minmax(250px,1fr);gap:18px;margin-top:12px}#budgetMap{width:100%;max-height:360px;display:block;background:var(--sea)}#decisionTable{width:100%;font-size:12px;border-collapse:collapse}#decisionTable th,#decisionTable td{padding:5px 3px;border-bottom:1px solid var(--line);text-align:right}#decisionTable th:first-child,#decisionTable td:first-child{text-align:left}#traceFilters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#traceFilters input{grid-column:1/-1}#navPath{overflow-wrap:anywhere}#navChildren{width:100%}.navbuttons button[disabled],#tracePaging button[disabled]{opacity:.4;cursor:default}#traceStatus{font-size:12px;color:var(--muted)}.edge pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px}.candidateTableWrap{overflow:auto}#candidatePairIds{max-height:200px;overflow:auto}#candidatePairIds button{display:block;max-width:100%;overflow-wrap:anywhere;text-align:left;margin:3px 0;font-size:11px}.selectedNode{color:var(--gold)}@media(max-width:710px){#decision{padding:12px}#decisionBody{display:block}}
+</style>
+</head>
+<body>
+<header><div><h1>数学空间实验</h1><p>比较大陆位置、面积预算、分类候选及真实关系；不冻结正式地图</p></div><div class="pill">V2.7.6 · V2 收口候选（未批准）</div></header>
+<div class="controls">
+<label>大陆位置<select id="model"><option value="fixed">分类 · 固定锚点</option><option value="affinity" selected>分类约束 · 亲和生成</option><option value="balanced">分类约束 · 多目标限位</option></select></label>
+<label>轮廓算法<select id="coast"><option value="radial">径向海岸</option><option value="frontier">网格前沿</option></select></label>
+<label>观察层级<select id="level"><option value="continent">大陆</option><option value="domain">领域</option><option value="module">模块</option></select></label>
+<label>比较指标（不重新求解布局）<select id="content"><option value="lexical">原词表</option><option value="mixed">治理混合</option><option value="gated" selected>覆盖门控</option><option value="affinity">内容与关系等权亲和</option><option value="relation">关系偏重亲和</option></select></label>
+<label class="toggle"><input type="checkbox" id="reserve">扩张预留</label><label class="toggle"><input type="checkbox" id="ports" checked>跨陆接口</label><button id="reset" type="button">适配全图</button>
+</div>
+<details id="decision"><summary>候选选型台 · 分类 / 面积 / 水陆比例（圆形预算代理，非正式海岸）</summary><p class="note">54 种固定中心圆形候选：6% 陆地预算基础及面积×1.5 后均 18/18 无重叠出界；12% 基础 18/18、增长 6/18 无冲突；24% 基础 18/18 至少一类冲突。不能据此否定重新布局；B 只重聚合，不重求解或生成新海岸。所有正式地理选择仍待用户审批。</p><div id="decisionBody"><div>
+<div class="row"><label>分类 <select id="classification"><option value="baseline">八大陆原分类</option><option value="measure_probability">测度论改归概率（派生）</option></select></label><label>面积分配 <select id="areaScheme"><option value="inherited">沿用固定前沿面积份额</option><option value="breadth">模块/领域广度各半</option><option value="equal">纯设计等面积</option></select></label><label>名义陆地 <select id="landBudget"><option value="0.06">6%</option><option value="0.12">12%</option><option value="0.24">24%</option></select></label></div>
+<svg id="budgetMap" viewBox="0 0 1000 1000" role="img" aria-label="面积预算圆形代理与增长外缘"></svg><p class="note" id="budgetFacts"></p><p class="note">实圆：面积预算；虚圈：面积统一增加50%，中心不动。红色标记冲突/出界。实际海岸在下方原实验图。面积、水量和容量均非数学事实；名义水量不扣除重叠/出界。未求解新分类位置。</p></div><div>
+<p class="note" id="classificationFacts"></p><div class="candidateTableWrap"><table id="decisionTable"><thead><tr><th>大陆</th><th>节点记录</th><th>模块</th><th>领域</th><th>接口模块</th><th>面积份额</th></tr></thead><tbody></tbody></table></div><p class="note">节点记录数不等于有效理论身份数；模块目录身份也不等于定理等价类。有效理论身份未全量去重；未来容量待用户指定，不由当前节点数推导。</p><label class="full">候选真实大陆接口（原 RAW_TYPES）<select id="candidatePair"></select></label><div id="candidatePairFacts" class="note"></div><label class="full">接口差异筛选<select id="candidatePairScope"><option value="current">当前候选接口</option><option value="added">相对原分类新增</option><option value="removed">相对原分类移出</option></select></label><div id="candidatePairIds"></div><div class="row"><button id="candidatePrev">上一页</button><button id="candidateNext">下一页</button><span id="candidatePage"></span></div><div id="candidateEdge"></div>
+</div></div></details>
+<main>
+<div class="viewport"><canvas id="world" tabindex="0" role="img" aria-label="可拖动与缩放的实验数学地图"></canvas><div class="map-note" id="mapState"></div><div class="legend"><b>实线 · 已登记接口的海域可见段（非道路）</b><span>浅色虚线 · 预留外缘</span><span>拖动平移 · 滚轮缩放</span><span>领域分区按海岸裁剪 · 遮断不改变关系 · 空间邻近不表示证明依赖</span></div></div>
+<aside class="side">
+<section><label class="full" for="search">定位领域、模块或数学节点<input id="search" type="search" placeholder="名称、原编号或稳定 ID" autocomplete="off"></label><div id="results"></div></section>
+<section><h2>多尺度导航</h2><p class="note" id="navPath"></p><div class="row navbuttons"><button id="navBack">返回</button><button id="navForward">前进</button><button id="navUp">上一级</button><button id="navHome">世界</button><button id="navZoom">定位放大</button></div><label class="full">当前下级（节点仅为检索记录）<select id="navChildren"></select></label><button id="navEnter">进入选中项</button></section>
+<section><h2 id="regionTitle">概览</h2><div class="note" id="regionText"></div><div class="cards" id="facts"></div></section>
+<section><h2>核对一对区域</h2><div class="row"><select aria-label="起始区域" id="from"></select><select aria-label="目标区域" id="to"></select></div><div id="comparison" class="cards"></div><p class="note" id="comparisonNote"></p><p class="note" id="evidenceScope">定位口径：原大陆接口目录 660 条（271 已定位、389 未定位、5516 不在该口径）；全库现行严格边 3391 条，2216 已有步骤定位、1175 未定位。两套范围独立，未定位不是数学否定；非严格关系不计入严格步骤定位。</p><div id="traceFilters"><label class="full">来源范围<select id="traceScope"><option value="measured">测量登记接口</option><option value="all">权威全部直接关系</option></select></label><label class="full">严格性<select id="traceStrict"><option value="any">全部</option><option value="strict">严格</option><option value="non">非严格</option></select></label><label class="full">方向<select id="traceDirection"><option value="any">全部</option><option value="forward">起始→目标</option><option value="reverse">目标→起始</option><option value="undirected">无方向</option></select></label><label class="full">类型<select id="traceType"><option value="any">全部</option></select></label><input id="traceQuery" type="search" aria-label="筛选关系ID、端点、条件" placeholder="筛选 ID / 端点 / 条件 / 证据状态"></div><div id="tracePaging" class="row"><button id="tracePrev">上一页</button><button id="traceNext">下一页</button><span id="traceStatus" aria-live="polite"></span></div><div id="trace"></div></section>
+<section><h2>扩张与约束</h2><div id="growth" class="note"></div><h3 style="margin-top:10px">布局求解口径</h3><div id="solver" class="note"></div><div class="row footerlinks"><a href="math_graph_latest.html">打开权威图谱</a><a href="TEST_REPORT.md">实验报告</a><a href="DECISION_REPORT.md">候选决策报告</a><a href="FINAL_READINESS.md">V2 最终验收准备</a><a href="RISK_QUEUE.json">风险队列（稳定 ID）</a></div></section>
+</aside>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.querySelector('#payload').textContent);
+const $=id=>document.getElementById(id);
+const state={focus:null, node:null, scale:1, x:0, y:0, points:[], transform:null, tracePage:0, traceKey:null, candidatePage:0, history:[], cursor:-1};
+const canvas=$('world'), ctx=canvas.getContext('2d');
+const nodeById=new Map(data.nodes.map(n=>[n.id,n]));
+const nodeMap=new Map(data.nodes.map(n=>[n.id,n.module]));
+const captions={fixed:'固定锚点',affinity:'亲和生成',balanced:'多目标限位',radial:'径向海岸',frontier:'网格前沿'};
+const metrics={lexical:'词表 S',mixed:'混合 S',gated:'门控 S',affinity:'等权亲和',relation:'关系偏重亲和'};
+function text(tag,body,cls){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=body;return el}
+function selected(){return data.worlds[$('model').value][$('coast').value]}
+function fixed(){return data.positions[$('model').value]}
+function label(id){return data.regions[id]?.label ?? nodeById.get(id)?.label ?? id}
+function value(num){return num==null?'未测量':typeof num==='number'?Number(num.toFixed(4)).toString():String(num)}
+function card(parent,title,v){const el=text('div',title,'card');el.append(text('b',value(v)));parent.append(el)}
+function level(kind=$('level').value){return data.levels[kind]}
+function line(points,T){ctx.beginPath();for(let i=0;i<points.length;i++){const [x,y]=T(points[i]);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)}}
+function draw(){
+  const box=canvas.getBoundingClientRect(), dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(box.width*dpr);canvas.height=Math.round(box.height*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  const size=Math.max(1,Math.min(box.width-50,box.height-70)), cx=box.width/2+state.x,cy=box.height/2+state.y;
+  const scale=size*state.scale,T=p=>[cx+(p[0]-.5)*scale,cy+(p[1]-.5)*scale];state.transform={T,size,box};
+  ctx.strokeStyle='#163044';ctx.lineWidth=1;ctx.setLineDash([2,5]);
+  for(let pos=.1;pos<1;pos+=.1){line([[pos,0],[pos,1]],T);ctx.stroke();line([[0,pos],[1,pos]],T);ctx.stroke()}
+  ctx.setLineDash([]);
+  const world=selected(), layout=fixed();
+  if($('reserve').checked){ctx.strokeStyle='#9daebd';ctx.globalAlpha=.42;ctx.setLineDash([4,5]);for(const area of Object.values(world.mainlands)){if(!area.reserve_outline?.length)continue;line(area.reserve_outline,T);ctx.closePath();ctx.stroke()}ctx.setLineDash([]);ctx.globalAlpha=1}
+  for(const [id,area] of Object.entries(world.mainlands)){
+    line(area.outline,T);ctx.closePath();
+    ctx.fillStyle=layout.mainlands[id].color || '#a8c7b4';ctx.globalAlpha=state.focus===id?.9:.66;ctx.fill();ctx.globalAlpha=1;
+    ctx.lineWidth=state.focus===id?2.2:1.15;ctx.strokeStyle=state.focus===id?'#ffe3aa':'#d2e0cd';ctx.stroke();
+  }
+  if($('level').value==='domain'||$('level').value==='module'){
+    for(const area of Object.values(world.mainlands)){
+      const partition=area.interior_partition;
+      if(!partition?.domains)continue;
+      ctx.save();line(area.outline,T);ctx.closePath();ctx.clip();
+      const cell=1/partition.resolution,swatches=['#10232a','#dbe7d0','#456a62','#10283f'];
+      Object.entries(partition.domains).forEach(([id,block],index)=>{
+        ctx.beginPath();
+        for(const pair of block.cells){
+          const [x,y]=T([pair[0]*cell,pair[1]*cell]);
+          ctx.rect(x,y,cell*scale,cell*scale);
+        }
+        ctx.globalAlpha=state.focus===id?.42:.23;
+        ctx.fillStyle=swatches[index%swatches.length];ctx.fill();ctx.globalAlpha=1;
+      });ctx.restore();
+    }
+  }
+  if($('ports').checked){
+    // The land mask also clips the finite-width stroke at coastline edges.
+    ctx.save();ctx.beginPath();ctx.rect(0,0,box.width,box.height);
+    for(const area of Object.values(world.mainlands)){
+      area.outline.forEach((q,i)=>{const [x,y]=T(q);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.closePath();
+    }
+    ctx.clip('evenodd');
+    for(const [key,p] of Object.entries(world.display_interfaces)){
+      const [a,b]=key.split('|');
+      const highlight=[a,b].includes(state.focus)||[$('from').value,$('to').value].sort().join('|')===key;
+      ctx.globalAlpha=highlight?.95:.43;ctx.strokeStyle=highlight?'#ffe1a5':'#b0cad1';ctx.lineWidth=highlight?1.8:1.05;
+      for(const segment of p.water_segments){line(segment,T);ctx.stroke()}
+      ctx.globalAlpha=1;
+    }
+    ctx.restore();
+    for(const [key,p] of Object.entries(world.display_interfaces)){
+      const highlight=key.split('|').includes(state.focus)||[$('from').value,$('to').value].sort().join('|')===key;
+      for(const end of p.endpoints){const [x,y]=T(end);ctx.beginPath();ctx.arc(x,y,highlight?3.3:2,0,Math.PI*2);ctx.fillStyle='#f6c885';ctx.fill()}
+    }
+  }
+  const lvl=$('level').value;
+  state.points=[];
+  const dense=lvl==='module';
+  for(const id of level(lvl)){
+    const region=data.regions[id], coord=world.display_points[id];
+    if(!coord)continue;
+    const [x,y]=T(coord),active=id===state.focus;
+    state.points.push({id,x,y});
+    if(lvl!=='continent'){ctx.beginPath();ctx.arc(x,y,active?5:dense?2:3,0,Math.PI*2);ctx.fillStyle=active?'#fff3bf':'#173340';ctx.fill()}
+    if(dense&&!active&&state.scale<2.6)continue;
+    ctx.font=lvl==='continent'?'600 14px system-ui':active?'600 13px system-ui':'11px system-ui';
+    ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=3.1;ctx.strokeStyle='#142733';
+    ctx.strokeText(region.label,x,y-(lvl==='continent'?0:9));ctx.fillStyle='#f7f1df';ctx.fillText(region.label,x,y-(lvl==='continent'?0:9));
+  }
+  $('mapState').textContent=captions[$('model').value]+' / '+captions[$('coast').value]+' · '+data.stats.continents+' 块候选大陆';
+  const model=$('model').value, audit=data.audit274.objective.models[model];
+  const loss=audit.objectives[model==='balanced'?'balanced':'affinity'];
+  $('solver').textContent=(audit.solved?'实际求解目标':'固定锚点未求解；以下仅为亲和评估')+'：'+
+    value(loss.total)+'（亲和项 '+value(loss.parts.affinity)+'；广布项 '+value(loss.parts.breadth)+'；锚点项 '+value(loss.parts.anchor)+'）。'+
+    '大陆亲和输入：全大陆对最大值归一化后，关系强度 0.65 / 门控 S 0.35；缺项按可用权重重归一化。'+
+    '比较指标切换只改变读数，不改变位置。Gabriel 邻接为事后代理，并非直接最小化的损失。'+
+    (model==='balanced'?' 位移上限 0.09；亲和项系数 0.35、广布项 1.65、锚点项 0.42。':'');
+  const g=layout.diagnostics.all_broad;
+  const shift=data.summary.endToEnd?.model_results?.[$('model').value];
+  const coast=shift?.methods?.[$('coast').value];
+  const suffix=shift?' 组合扩张试验中，最大中心漂移 '+value(shift.max_center_shift)+'，最大抽样海岸漂移 '+value(coast?.max_sampled_coast_distance)+'。':'';
+  $('growth').textContent='广布邻接代理实现 '+g.realized+'/'+g.requested+'，至少 '+layout.diagnostics.graph_euler_lower_bound_unmet+
+    ' 对无法同时实现。保护水道下界 '+value(world.diagnostics.certified_min_water_gap)+'。'+suffix+' 第三大陆遮断接口 '+data.audit274.geometry[model][$('coast').value].third_mainland_crossings+' 对。领域栅格留白 '+(100*data.decision275.coast_gaps[model][$('coast').value].unassigned_fraction).toFixed(3)+'%；并非完全连续分区。模块为点锚，不是领土；节点无独立坐标。';
+}
+function selectLevel(preserve=false){
+  const ids=level(),first=$('from').value,second=$('to').value;
+  for(const name of ['from','to'])$(name).replaceChildren(...ids.map(id=>{const o=text('option',label(id));o.value=id;return o}));
+  $('from').value=preserve&&ids.includes(first)?first:ids[0];
+  $('to').value=preserve&&ids.includes(second)?second:ids[1];
+  inspectPair();draw();
+}
+function region(id,selectedNode=null,record=true){
+  state.focus=id;state.node=selectedNode?.id??null;
+  const r=data.regions[id];
+  $('regionTitle').textContent=selectedNode?.label ?? r?.label ?? '概览';
+  $('regionText').textContent=selectedNode?selectedNode.alias+' · '+selectedNode.id:r?.id ?? '选择地图上的区域，或搜索具体数学节点。';
+  $('facts').replaceChildren();
+  if(r){card($('facts'),'主归属节点',r.population);card($('facts'),'显示模块',r.modules)}
+  else{card($('facts'),'数学节点',data.stats.nodes);card($('facts'),'登记关系',data.stats.relations)}
+  if(level().includes(id))$('from').value=id;
+  inspectPair();draw();updateNav();if(record)pushNav();
+}
+function inspectPair(){
+  const a=$('from').value,b=$('to').value, kind=$('level').value;
+  $('comparison').replaceChildren();$('trace').replaceChildren();
+  const key=[a,b].sort().join('|'),all=a&&b?(data.all_pairs[kind]?.[key]??[]):[],direct=a&&b&&a!==b?(data.pairs[kind][key]?.links??[]):[];
+  function counts(){card($('comparison'),'测量登记接口数',direct.length);card($('comparison'),'权威全部直接关系数',all.length)}
+  if(!a||!b){$('comparisonNote').textContent='请选择两个区域。';renderTrace([],a,b,kind);return}
+  if(a===b){counts();$('comparisonNote').textContent='同区域无跨区测量；'+(all.length?'存在区内权威直接关系，选择全部直接关系查看。':'本区域无已登记直接关系。');renderTrace($('traceScope').value==='all'?all:[],a,b,kind);return}
+  const entry=data.pairs[kind][[a,b].sort().join('|')], content=$('content').value;
+  if(kind==='continent'){
+    const v=entry?.solver_input;
+    const field={lexical:'s_lexical',mixed:'s_governed',gated:'s_gated'}[content];
+    card($('comparison'),field?metrics[content]+'（领域对均值）':metrics[content]+'（领域亲和均值，非求解输入）',field?v?.[field]:entry?.scores?.[content]);
+    card($('comparison'),'实际大陆亲和输入',v?.affinity);
+    card($('comparison'),'大陆关系强度',v?.relation_strength);
+    card($('comparison'),'大陆广布分数',v?.broad_score);
+    card($('comparison'),'大陆接口分数',v?.port_score);
+    card($('comparison'),'大陆集中度（两端 HHI 几何均值）',v?.r_concentration?Math.sqrt(v.r_concentration[0]*v.r_concentration[1]):null);
+    card($('comparison'),'共同前提（领域对均值）',v?.r_common);
+    card($('comparison'),'门控 S 有观测领域对',v?`${v.observed_domains.s_gated}/${v.domain_pair_count}`:null);
+  }else{
+    card($('comparison'),metrics[content],entry?.scores?.[content]);
+    card($('comparison'),'关系广度',entry?.breadth);
+    card($('comparison'),'关系集中',entry?.concentration);
+    card($('comparison'),'关系强度',entry?.strength);
+    card($('comparison'),'共同前提',entry?.common);
+  }
+  counts();
+  $('comparisonNote').textContent=(direct.length?'测量接口为真实直接关系；可切换至权威全部直接关系。':all.length?'本对区域无测量登记接口，但有权威直接关系；选择权威全部直接关系查看。':'本对区域无已登记直接关系。')+' 内容分数缺测与实测为零分别显示。';
+  if(kind==='continent'){
+    const p=selected().display_interfaces[[a,b].sort().join('|')];
+    if(p?.third_mainlands.length)$('comparisonNote').textContent+=' 直线经过 '+p.third_mainlands.map(label).join('、')+'；陆地段隐藏，不表示经由第三大陆，也不是规划航线。';
+    $('comparisonNote').textContent+=' 比较指标不参与实时重新求解。';
+  }
+  renderTrace($('traceScope').value==='all'?all:direct,a,b,kind);
+}
+function owner(id,kind){let m=nodeMap.get(id);if(kind==='module')return m;m=data.parents[m];return kind==='domain'?m:data.parents[m]}
+function edgeDetail(id){
+ const e=data.edges[id],details=text('details','','edge');details.dataset.relationId=id;
+ details.append(text('summary',label(e.source)+(e.directed?' → ':' ↔ ')+label(e.target)));
+ details.append(text('p',e.type+(e.strict?' · 严格':' · 非严格')),text('p',id,'key'),text('p','验证状态：'+(e.verification_status??'未登记')+'；形式验证：'+String(e.formal_verified??'未登记')+'；定位状态（大陆接口登记范围）：'+(e.located==null?'未在该口径登记':e.located?'已定位':'未定位')));
+ details.append(text('p','条件：'+(e.conditions.length?e.conditions.join('；'):'未登记（不等于无条件）')),text('p','证明 ID：'+(e.proof_id??'未登记')),text('p','引用：'+(e.references.length?e.references.join('；'):'未登记')));
+ const loc=data.evidence276.by_relation[id]??[];
+ const global=text('div','','global-evidence');
+ global.append(text('p','全库现行严格步骤定位：'+(!e.strict?'非严格关系，不计入严格步骤定位':loc.length?`已定位（${loc.length} 条既有绑定）`:'未定位（不表示无证据或结论错误）')));
+ for(const v of loc){const r=v.record;const item=text('details','','step-evidence');item.append(text('summary','步骤：'+r.step_id),text('p','原步骤文本：'+v.step.text),text('p','实际使用：'+r.actual_use),text('p','路线：'+r.route_id+'；验证级别：'+r.verification_level+'；审核 ID：'+r.review_id),text('p','来源：'+v.original_paths.join('；')+'；原证据引用：'+r.evidence_refs.join('；')),text('p','原定位：'+v.step.path.join('/')+' @ '+v.step.offset+'；步骤 SHA-256：'+r.step_text_hash,'key'));global.append(item)}
+ details.append(global);
+ if(e.reason)details.append(text('p',e.reason,'note'));
+ if(e.source_record){const src=text('details','');src.append(text('summary','原始来源记录'),text('pre',JSON.stringify(e.source_record,null,2)));details.append(src)}
+ for(const [name,n] of [['定位源端',e.source],['定位目标端',e.target]]){const b=text('button',name);b.onclick=()=>navigate(nodeMap.get(n),n);details.append(b)}
+ return details;
+}
+function renderTrace(ids,a,b,kind){
+ const strict=$('traceStrict').value,dir=$('traceDirection').value,type=$('traceType').value,q=$('traceQuery').value.trim().toLowerCase(),key=JSON.stringify([a,b,kind,$('traceScope').value,strict,dir,type,q]);
+ if(key!==state.traceKey){state.tracePage=0;state.traceKey=key}
+ const hits=ids.filter(id=>{const e=data.edges[id];if(!e)return false;if(strict!=='any'&&e.strict!==(strict==='strict'))return false;if(type!=='any'&&e.type!==type)return false;
+ if(dir==='undirected'&&e.directed)return false;if(dir==='forward'&&(a===b||!e.directed||owner(e.source,kind)!==a))return false;if(dir==='reverse'&&(a===b||!e.directed||owner(e.source,kind)!==b))return false;
+ return !q||[id,e.source,e.target,label(e.source),label(e.target),e.type,e.reason,e.verification_status,...e.conditions,...e.references].some(v=>String(v??'').toLowerCase().includes(q))});
+ const pages=Math.max(1,Math.ceil(hits.length/20));state.tracePage=Math.min(state.tracePage,pages-1);
+ $('traceStatus').textContent=`${hits.length}/${ids.length} 条 · ${state.tracePage+1}/${pages} 页`;$('tracePrev').disabled=state.tracePage===0;$('traceNext').disabled=state.tracePage+1>=pages;
+ $('trace').replaceChildren(...hits.slice(state.tracePage*20,state.tracePage*20+20).map(edgeDetail));
+}
+function snap(){return {focus:state.focus,node:state.node,level:$('level').value,from:$('from').value,to:$('to').value,scale:state.scale,x:state.x,y:state.y,filters:Object.fromEntries(['traceScope','traceStrict','traceDirection','traceType','traceQuery'].map(k=>[k,$(k).value])),tracePage:state.tracePage}}
+function pushNav(){const n=snap();if(JSON.stringify(state.history[state.cursor])===JSON.stringify(n))return;state.history.splice(state.cursor+1);state.history.push(n);state.cursor=state.history.length-1;updateNav()}
+function saveNav(){if(state.cursor>=0)state.history[state.cursor]=snap()}
+function restoreNav(i){if(i<0||i>=state.history.length)return;saveNav();state.cursor=i;const n=state.history[i];$('level').value=n.level;selectLevel();$('from').value=n.from;$('to').value=n.to;Object.assign(state,{scale:n.scale,x:n.x,y:n.y});region(n.focus,nodeById.get(n.node),false);$('from').value=n.from;$('to').value=n.to;for(const [k,v] of Object.entries(n.filters))$(k).value=v;inspectPair();state.tracePage=n.tracePage;inspectPair();draw();updateNav()}
+function navigate(id,node=null){saveNav();$('level').value=data.regions[id]?.kind??'continent';selectLevel();region(id,nodeById.get(node));}
+function updateNav(){
+ let id=state.focus,chain=[];while(id){chain.unshift(label(id));id=data.parents[id]}if(state.node)chain.push(label(state.node));$('navPath').textContent=['世界',...chain].join(' › ');
+ $('navBack').disabled=state.cursor<=0;$('navForward').disabled=state.cursor>=state.history.length-1;$('navUp').disabled=!state.focus;$('navZoom').disabled=!state.focus;
+ const children=state.node?[]:state.focus?(data.regions[state.focus]?.kind==='module'?data.nodes.filter(n=>n.module===state.focus).map(n=>n.id):Object.keys(data.parents).filter(k=>data.parents[k]===state.focus)):data.levels.continent;
+ $('navChildren').replaceChildren(...children.map(k=>{const o=text('option',label(k));o.value=k;return o}));$('navEnter').disabled=!children.length;
+}
+function up(){if(state.node)navigate(state.focus);else if(state.focus)navigate(data.parents[state.focus]??null)}
+function zoomFocus(){if(!state.focus)return;const p=selected().display_points[state.focus],size=state.transform.size;state.scale=data.regions[state.focus].kind==='continent'?2.2:data.regions[state.focus].kind==='domain'?3.5:5;state.x=-(p[0]-.5)*size*state.scale;state.y=-(p[1]-.5)*size*state.scale;draw();saveNav()}
+$('navBack').onclick=()=>restoreNav(state.cursor-1);$('navForward').onclick=()=>restoreNav(state.cursor+1);$('navUp').onclick=up;$('navHome').onclick=()=>navigate(null);$('navZoom').onclick=zoomFocus;
+$('navEnter').onclick=()=>{const k=$('navChildren').value;if(nodeById.has(k))navigate(nodeMap.get(k),k);else if(k)navigate(k)};
+$('navChildren').addEventListener('keydown',e=>{if(e.key==='Enter'){$('navEnter').click();e.preventDefault()}});
+for(const id of ['traceScope','traceStrict','traceDirection','traceType'])$(id).addEventListener('change',()=>{inspectPair();saveNav()});$('traceQuery').addEventListener('input',()=>{inspectPair();saveNav()});
+$('tracePrev').onclick=()=>{state.tracePage--;inspectPair();saveNav()};$('traceNext').onclick=()=>{state.tracePage++;inspectPair();saveNav()};
+for(const k of [...new Set(Object.values(data.edges).map(e=>e.type))].sort()){const o=text('option',k);o.value=k;$('traceType').append(o)}
+function candidate(){return data.decision275.mappings[$('classification').value]}
+function candidatePair(reset=true){
+ if(reset)state.candidatePage=0;const k=$('candidatePair').value,r=candidate().pairs[k];if(!r)return;const ids=$(`candidatePairScope`).value==='added'?r.added_ids:$('candidatePairScope').value==='removed'?r.removed_ids:r.ids;const pages=Math.max(1,Math.ceil(ids.length/20));state.candidatePage=Math.max(0,Math.min(state.candidatePage,pages-1));
+ $('candidatePairFacts').textContent=`登记接口 ${r.count} 条，其中严格 ${r.strict}；相对原分类新增 ${r.added_ids.length}、移出 ${r.removed_ids.length}（仅归属变化）。`;
+ $('candidatePairIds').replaceChildren(...ids.slice(state.candidatePage*20,state.candidatePage*20+20).map(id=>{const b=text('button',id+' · '+label(data.edges[id].source)+(data.edges[id].directed?' → ':' ↔ ')+label(data.edges[id].target));b.onclick=()=>{$('candidateEdge').replaceChildren(edgeDetail(id));$('candidateEdge').firstChild.open=true};return b}));
+ $('candidatePrev').disabled=state.candidatePage===0;$('candidateNext').disabled=state.candidatePage+1>=pages;$('candidatePage').textContent=`${state.candidatePage+1}/${pages} · ${ids.length} 条`;if(reset)$('candidateEdge').replaceChildren();
+}
+function drawDecision(){const c=candidate(),scheme=$('areaScheme').value,budget=Number($('landBudget').value),model=$('model').value,v=c.variants.find(x=>x.model===model&&x.scheme===scheme&&x.budget===budget);const svg=$('budgetMap');svg.replaceChildren();
+ const make=(tag,attrs)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));svg.append(e);return e};
+ const bad=new Set([...v.base.overlaps.flatMap(x=>x.split('|')),...v.base.outside]);
+ const growBad=new Set([...v.growth50.overlaps.flatMap(x=>x.split('|')),...v.growth50.outside]);
+ for(const [k,p] of Object.entries(v.centers)){const x=p[0]*1000,y=p[1]*1000,r=v.radii[k]*1000;make('circle',{cx:x,cy:y,r:r*Math.sqrt(1.5),fill:'none',stroke:growBad.has(k)?'#ff8070':'#b7c6cc','stroke-width':2,'stroke-dasharray':'8 6'});make('circle',{cx:x,cy:y,r,fill:fixed().mainlands[k].color,'fill-opacity':.7,stroke:bad.has(k)?'#ff8070':'#dbebd1','stroke-width':4});const t=make('text',{x,y,fill:'#fff','font-size':22,'text-anchor':'middle','dominant-baseline':'middle',stroke:'#132633','stroke-width':3,'paint-order':'stroke'});t.textContent=label(k)}
+ $('budgetFacts').textContent=`${captions[model]} 原中心 · 名义陆/水 ${(100*budget).toFixed(0)}% / ${(100*(1-budget)).toFixed(0)}%；最小圆间隙 ${value(v.base.min_gap)}，重叠 ${v.base.overlaps.length} 对、出界 ${v.base.outside.length} 块；低于0.016水道 ${v.base.water_gap_below_016.length} 对。统一增长50%后重叠 ${v.growth50.overlaps.length} 对、出界 ${v.growth50.outside.length} 块；最小间隙 ${value(v.growth50.min_gap)}；最小边界余量 ${value(v.growth50.min_margin)}。登记关系×中心距离代理 ${value(v.interface_distance_proxy)}（非求解损失）。`;
+ $('classificationFacts').textContent=`${c.changed_domains.length} 个领域 / ${c.changed_modules.length} 模块 / ${c.changed_nodes.length} 节点记录改变派生大陆；${Object.values(c.pairs).reduce((s,r)=>s+r.count,0)} 条跨陆登记接口。测度论方案因概率测度及积分共同结构提出，非唯一归属，也不表示概率是测度论的全部。`+(c.changed_modules.length?' 移动模块：'+c.changed_modules.map(k=>k+' '+label(k)).join('；'):'');
+ const body=$('decisionTable').querySelector('tbody');body.replaceChildren(...Object.entries(c.stats).map(([k,r])=>{const tr=text('tr','');for(const x of [label(k),r.nodes,r.module_count,r.domain_count,r.interface_module_count,(100*c.shares[scheme][k]).toFixed(2)+'%'])tr.append(text('td',String(x)));return tr}));
+ const prev=$('candidatePair').value;$('candidatePair').replaceChildren(...Object.entries(c.pairs).map(([k,r])=>{const o=text('option',k.split('|').map(label).join(' — ')+' · '+r.count);o.value=k;return o}));if(c.pairs[prev])$('candidatePair').value=prev;candidatePair();
+}
+for(const k of ['classification','areaScheme','landBudget','model'])$(k).addEventListener('change',drawDecision);$('candidatePair').addEventListener('change',()=>candidatePair());$('candidatePairScope').addEventListener('change',()=>candidatePair());$('candidatePrev').onclick=()=>{state.candidatePage--;candidatePair(false)};$('candidateNext').onclick=()=>{state.candidatePage++;candidatePair(false)};
+
+function search(){
+  const query=$('search').value.trim().toLocaleLowerCase();$('results').replaceChildren();if(!query)return;
+  const all=[...Object.values(data.regions),...data.nodes];const matches=all.filter(r=>[r.id,r.label,r.alias].some(s=>String(s??'').toLocaleLowerCase().includes(query))).slice(0,12);
+  for(const r of matches){const b=text('button',r.label);b.type='button';b.append(text('small',r.alias??r.id));b.onclick=()=>{if(r.module){navigate(r.module,r.id)}else{navigate(r.id)}$('results').replaceChildren()};$('results').append(b)}
+  if(!matches.length)$('results').append(text('span','无匹配','note'));
+}
+for(const id of ['from','to','content'])$(id).addEventListener('change',()=>{inspectPair();draw();saveNav()});
+for(const id of ['model','coast','reserve','ports'])$(id).addEventListener('change',()=>{inspectPair();draw()});
+$('level').addEventListener('change',()=>{selectLevel();region(null)});
+$('search').addEventListener('input',search);
+$('reset').onclick=()=>{Object.assign(state,{scale:1,x:0,y:0});draw();saveNav()};
+let drag=null;
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,vx:state.x,vy:state.y}});
+canvas.addEventListener('pointermove',e=>{if(!drag)return;state.x=drag.vx+e.clientX-drag.x;state.y=drag.vy+e.clientY-drag.y;draw()});
+canvas.addEventListener('pointerup',e=>{if(!drag)return;const moved=Math.hypot(e.clientX-drag.x,e.clientY-drag.y);drag=null;if(moved>5){saveNav();return;}const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;const match=state.points.map(p=>[Math.hypot(p.x-x,p.y-y),p.id]).sort((a,b)=>a[0]-b[0])[0];if(match&&match[0]<42)navigate(match[1])});
+canvas.addEventListener('pointercancel',()=>drag=null);
+canvas.addEventListener('wheel',e=>{e.preventDefault();state.scale=Math.max(.65,Math.min(5,state.scale*Math.exp(-e.deltaY/600)));draw();saveNav()},{passive:false});
+canvas.addEventListener('keydown',e=>{if(e.key==='Escape'){up();e.preventDefault()}else if(e.key==='Enter'&&state.focus){zoomFocus();e.preventDefault()}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){state.x+=e.key==='ArrowLeft'?20:e.key==='ArrowRight'?-20:0;state.y+=e.key==='ArrowUp'?20:e.key==='ArrowDown'?-20:0;draw();saveNav();e.preventDefault()}});
+new ResizeObserver(draw).observe(canvas.parentElement);
+selectLevel();region(null);drawDecision();
+</script>
+</body></html>

@@ -1,0 +1,3073 @@
+{
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "bases": [
+    "baseline/0.00/breadth/ring",
+    "baseline/0.00/breadth/joint",
+    "baseline/0.25/breadth/joint",
+    "measure_probability/0.25/breadth/joint"
+  ],
+  "no_release_or_selection": true,
+  "rational_checks": {
+    "non_axis_projection_reflection_affine_exact_fraction_cases": 363,
+    "note": "Checks supplement explicit proofs; do not constitute full theorem verification.",
+    "weighted_partition_exact_fraction_cases": 121
+  },
+  "results": [
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 132.300089382212,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 48639.36200406954,
+      "bounds": [
+        -110.63081137716395,
+        -109.55222394866497,
+        113.10246239530792,
+        107.8466509881667
+      ],
+      "capacity": 2996,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:research306:annex:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "annex_local",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 13447.36827092721,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.2764709016907356,
+      "min_gap": 12.271225873363925,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 132.4600017134515,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 2,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 132.300089382212,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 48639.36200406954,
+      "bounds": [
+        -110.63081137716395,
+        -109.55222394866497,
+        113.10246239530792,
+        107.8466509881667
+      ],
+      "capacity": 3000,
+      "cross_region_relations": 676,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "new_module_local",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 13447.36827092721,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.2764709016907356,
+      "min_gap": 12.271225873363925,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 132.4600017134515,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 2,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 132.02894963593388,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": 2497.949386191998,
+      "bbox_area_change_pct": 5.135654094276565,
+      "bounding_box_area": 51137.31139026154,
+      "bounds": [
+        -110.63081137716395,
+        -109.55222394866497,
+        124.59262943006287,
+        107.8466509881667
+      ],
+      "capacity": 3004,
+      "cross_region_relations": 677,
+      "entities": 284,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "new_region",
+          "region": "research306:approximation"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "spare_slot",
+          "region": "research306:approximation"
+        }
+      ],
+      "land_area": 13503.982076692278,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4210028655753151,
+      "local_bounding_box_land_fraction": 0.2640729774319724,
+      "min_gap": 3.000000000000009,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 132.30977750353728,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 2,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 132.01639634505463,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": 2497.949386191998,
+      "bbox_area_change_pct": 5.135654094276565,
+      "bounding_box_area": 51137.31139026154,
+      "bounds": [
+        -110.63081137716395,
+        -109.55222394866497,
+        124.59262943006287,
+        107.8466509881667
+      ],
+      "capacity": 3008,
+      "cross_region_relations": 679,
+      "entities": 285,
+      "events": [
+        {
+          "entity": "geo:research306:annex:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "annex_local",
+          "region": "probability"
+        },
+        {
+          "entity": "geo:research306:annex:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "annex_spare",
+          "region": "probability"
+        }
+      ],
+      "land_area": 13503.982076692278,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4210028655753151,
+      "local_bounding_box_land_fraction": 0.2640729774319724,
+      "min_gap": 3.000000000000009,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 132.29324929771485,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 2,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 96.37764319869521,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": -16836.150528958573,
+      "bbox_area_change_pct": -34.614250342243245,
+      "bounding_box_area": 31803.211475110966,
+      "bounds": [
+        -86.66563271229171,
+        -88.53274350785965,
+        90.9106257301499,
+        90.56333472953293
+      ],
+      "capacity": 2996,
+      "cross_region_relations": 676,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 13709.583656814773,
+      "land_area_change": 262.21538588756266,
+      "land_area_change_pct": 1.9499383121265756,
+      "local_bounding_box_land_fraction": 0.4310754487025257,
+      "min_gap": 2.9999999999983444,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 44.50184127645814,
+      "old_entry_displacement_mean": 25.365594813299854,
+      "old_entry_displacement_p95": 35.9737859041571,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 35.9737859041571,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 4.151025963242137,
+      "old_route_length_change_p95": 37.077350215869004,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 95.61668241194472,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 63,
+            "objective": 5.617259243762415,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 5.617259022730713,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 166,
+            "objective": 5.617258836208465,
+            "success": true
+          }
+        ],
+        "iterations": 409,
+        "min_clearance_minus_required": -1.6555645743210334e-12,
+        "objective": 5.617258836208465,
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 44.50184127645814,
+      "step_moved_previous_entries": 2584,
+      "straight_center_lines_cross_third_region": 4,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 71.53536007523007,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": -26895.193814613183,
+      "bbox_area_change_pct": -55.295120467170044,
+      "bounding_box_area": 21744.168189456355,
+      "bounds": [
+        -59.71799730720966,
+        -73.89579071131,
+        82.7260124264617,
+        78.7548418432747
+      ],
+      "capacity": 3000,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11355.427222298174,
+      "land_area_change": -2091.9410486290362,
+      "land_area_change_pct": -15.556508950169434,
+      "local_bounding_box_land_fraction": 0.5222286326779043,
+      "min_gap": 2.999999999967386,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 72.03339289843319,
+      "old_entry_displacement_mean": 46.578877520819205,
+      "old_entry_displacement_p95": 72.03339289843318,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 72.03339289843318,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 6.974738837539569,
+      "old_route_length_change_p95": 67.85322422142117,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 70.04135863037799,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 83,
+            "objective": 3.8375306981804997,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 170,
+            "objective": 4.2356479688415085,
+            "success": true
+          },
+          {
+            "feasible": false,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": null,
+            "success": false
+          }
+        ],
+        "iterations": 433,
+        "min_clearance_minus_required": -3.26139115713886e-11,
+        "objective": 3.8375306981804997,
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 36.10718724426751,
+      "step_moved_previous_entries": 2588,
+      "straight_center_lines_cross_third_region": 6,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 66.83967096419994,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": -28353.33977924697,
+      "bbox_area_change_pct": -58.292992775840105,
+      "bounding_box_area": 20286.02222482257,
+      "bounds": [
+        -62.716445659091285,
+        -63.63728942796436,
+        80.00073733992896,
+        78.50412479096563
+      ],
+      "capacity": 3004,
+      "cross_region_relations": 677,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11079.0468147218,
+      "land_area_change": -2368.321456205411,
+      "land_area_change_pct": -17.611784019670583,
+      "local_bounding_box_land_fraction": 0.5461419046048936,
+      "min_gap": 3.0000000009549606,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 74.74346690831256,
+      "old_entry_displacement_mean": 51.8262463627856,
+      "old_entry_displacement_p95": 74.74346690831254,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 74.74346690831254,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 7.454079222874859,
+      "old_route_length_change_p95": 70.79420677088271,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 66.00341701853753,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 104,
+            "objective": 3.3577258831594423,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 6.301764293856221,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 7.10164607443545,
+            "success": false
+          }
+        ],
+        "iterations": 464,
+        "min_clearance_minus_required": 0.0,
+        "objective": 3.3577258831594423,
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 13.975207730293269,
+      "step_moved_previous_entries": 2590,
+      "straight_center_lines_cross_third_region": 8,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 65.62038220723008,
+      "base": "baseline/0.00/breadth/ring",
+      "bbox_area_change": -29064.96057190286,
+      "bbox_area_change_pct": -59.75604813539918,
+      "bounding_box_area": 19574.40143216668,
+      "bounds": [
+        -67.51915186192448,
+        -62.51300587472838,
+        75.4224326936148,
+        74.42686010640699
+      ],
+      "capacity": 3008,
+      "cross_region_relations": 679,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11079.046814721798,
+      "land_area_change": -2368.3214562054127,
+      "land_area_change_pct": -17.611784019670594,
+      "local_bounding_box_land_fraction": 0.5659967101990441,
+      "min_gap": 3.000000000820579,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 79.82942970413771,
+      "old_entry_displacement_mean": 53.81663248020304,
+      "old_entry_displacement_p95": 79.82942970413771,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 79.82942970413771,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 7.627764016557435,
+      "old_route_length_change_p95": 71.24964019765997,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 65.09840673766921,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 106,
+            "objective": 3.179275866254426,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 162,
+            "objective": 4.186376779569704,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 6.8671762528316505,
+            "success": false
+          }
+        ],
+        "iterations": 448,
+        "min_clearance_minus_required": 0.0,
+        "objective": 3.179275866254426,
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 13.813366948174313,
+      "step_moved_previous_entries": 2592,
+      "straight_center_lines_cross_third_region": 9,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 63.77873151208669,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19496.56597839406,
+      "bounds": [
+        -66.44837151314022,
+        -71.23550395131069,
+        88.10694257844717,
+        54.91069873985438
+      ],
+      "capacity": 2996,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:research306:annex:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "annex_local",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 11022.43300895673,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.5653525354758219,
+      "min_gap": 2.999999999854019,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 63.630837672288976,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 63.77873151208669,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19496.56597839406,
+      "bounds": [
+        -66.44837151314022,
+        -71.23550395131069,
+        88.10694257844717,
+        54.91069873985438
+      ],
+      "capacity": 3000,
+      "cross_region_relations": 676,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "new_module_local",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 11022.43300895673,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.5653525354758219,
+      "min_gap": 2.999999999854019,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 63.630837672288976,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 63.68976116108068,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19496.56597839406,
+      "bounds": [
+        -66.44837151314022,
+        -71.23550395131069,
+        88.10694257844717,
+        54.91069873985438
+      ],
+      "capacity": 3004,
+      "cross_region_relations": 677,
+      "entities": 284,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "new_region",
+          "region": "research306:approximation"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "spare_slot",
+          "region": "research306:approximation"
+        }
+      ],
+      "land_area": 11079.046814721798,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.5136234960018804,
+      "local_bounding_box_land_fraction": 0.568256318933268,
+      "min_gap": 2.999999999854019,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 63.57896666769786,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 1,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 16,
+      "LAI_occupancy": 16,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 63.78224709838193,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19496.56597839406,
+      "bounds": [
+        -66.44837151314022,
+        -71.23550395131069,
+        88.10694257844717,
+        54.91069873985438
+      ],
+      "capacity": 3008,
+      "cross_region_relations": 679,
+      "entities": 285,
+      "events": [
+        {
+          "entity": "geo:research306:annex:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "annex_local",
+          "region": "probability"
+        },
+        {
+          "entity": "geo:research306:annex:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "annex_spare",
+          "region": "probability"
+        }
+      ],
+      "land_area": 11079.046814721798,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.5136234960018804,
+      "local_bounding_box_land_fraction": 0.568256318933268,
+      "min_gap": 2.999999999854019,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 63.63676599687879,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 63.77873150751566,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": -0.0048346836847485974,
+      "bbox_area_change_pct": -2.479761661566826e-05,
+      "bounding_box_area": 19496.561143710376,
+      "bounds": [
+        -66.44837219783383,
+        -71.23549012301599,
+        88.10694924219511,
+        54.91067528918883
+      ],
+      "capacity": 2996,
+      "cross_region_relations": 676,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11022.43300895673,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.565352675669811,
+      "min_gap": 2.9999999999413625,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 24.91226621728922,
+      "old_entry_displacement_mean": 0.3635579802878608,
+      "old_entry_displacement_p95": 3.8734510451488646e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 3.8734510451488646e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.2654806754231489,
+      "old_route_length_change_p95": 0.1933894568743142,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 63.63083766827013,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 81,
+            "objective": 7.479480909207524,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 9.050049482918876,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 84,
+            "objective": 2.689086377914993,
+            "success": true
+          }
+        ],
+        "iterations": 345,
+        "min_clearance_minus_required": -5.863753926860227e-11,
+        "objective": 2.689086377914993,
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 24.91226621728922,
+      "step_moved_previous_entries": 2584,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 63.77873150764613,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": -0.008260933667770587,
+      "bbox_area_change_pct": -4.237122412931171e-05,
+      "bounding_box_area": 19496.557717460393,
+      "bounds": [
+        -66.44837267668558,
+        -71.23548032501597,
+        88.10695397182526,
+        54.910658667652925
+      ],
+      "capacity": 3000,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11022.43300895673,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.5653527750227133,
+      "min_gap": 3.000000000050804,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 24.912246411471777,
+      "old_entry_displacement_mean": 0.36357449984776574,
+      "old_entry_displacement_p95": 6.61852896067818e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 6.61852896038088e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.26548118013490524,
+      "old_route_length_change_p95": 0.1933894568743142,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 63.63083766839352,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 87,
+            "objective": 7.4795619063761585,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 5.148919558092712,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 84,
+            "objective": 2.689107036647206,
+            "success": true
+          }
+        ],
+        "iterations": 351,
+        "min_clearance_minus_required": 0.0,
+        "objective": 2.689107036647206,
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 2.7450779708336026e-05,
+      "step_moved_previous_entries": 2588,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 63.79454255186419,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 32.3848253986871,
+      "bbox_area_change_pct": 0.1661052794352358,
+      "bounding_box_area": 19528.950803792748,
+      "bounds": [
+        -67.96836625511008,
+        -73.17403750061784,
+        85.98317102966266,
+        53.67725056199474
+      ],
+      "capacity": 3004,
+      "cross_region_relations": 677,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11079.046814721816,
+      "land_area_change": 56.613805765086,
+      "land_area_change_pct": 0.5136234960020358,
+      "local_bounding_box_land_fraction": 0.5673139804607494,
+      "min_gap": 2.9999999995972484,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 29.58975454532255,
+      "old_entry_displacement_mean": 4.02042149116935,
+      "old_entry_displacement_p95": 5.556518807981137,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 5.556518807981137,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.3701880591942026,
+      "old_route_length_change_p95": 1.9807698524114272,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 63.65155302744273,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 100,
+            "objective": 8.650548547349576,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 162,
+            "objective": 3.0037181136535462,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 116,
+            "objective": 3.002324205457732,
+            "success": true
+          }
+        ],
+        "iterations": 378,
+        "min_clearance_minus_required": -4.027516098403794e-10,
+        "objective": 3.002324205457732,
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 5.556579656751078,
+      "step_moved_previous_entries": 2590,
+      "straight_center_lines_cross_third_region": 11,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 16,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 63.90910170901596,
+      "base": "baseline/0.00/breadth/joint",
+      "bbox_area_change": 32.384647319489886,
+      "bbox_area_change_pct": 0.16610436604773682,
+      "bounding_box_area": 19528.95062571355,
+      "bounds": [
+        -67.9683659754394,
+        -73.17403597637866,
+        85.98317249368333,
+        53.677249953643866
+      ],
+      "capacity": 3008,
+      "cross_region_relations": 679,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 11079.046814721803,
+      "land_area_change": 56.613805765073266,
+      "land_area_change_pct": 0.5136234960019248,
+      "local_bounding_box_land_fraction": 0.5673139856339309,
+      "min_gap": 2.999999999998316,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 29.589749852389318,
+      "old_entry_displacement_mean": 4.074995835541089,
+      "old_entry_displacement_p95": 5.556513588669106,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 5.556513588669106,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.4286156344302373,
+      "old_route_length_change_p95": 2.6620983363304322,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 63.7223288847441,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 93,
+            "objective": 8.241784256377858,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 129,
+            "objective": 3.887496295768371,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 106,
+            "objective": 2.959812436094182,
+            "success": true
+          }
+        ],
+        "iterations": 328,
+        "min_clearance_minus_required": -1.6839862837514374e-12,
+        "objective": 2.959812436094182,
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 14.400003385207404,
+      "step_moved_previous_entries": 1754,
+      "straight_center_lines_cross_third_region": 11,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 69.61314165195998,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 20457.925585291057,
+      "bounds": [
+        -65.23379951758767,
+        -79.79748315203315,
+        67.50822391373775,
+        74.3204446636072
+      ],
+      "capacity": 3748,
+      "cross_region_relations": 676,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 12355.35448568446,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.6039397510844293,
+      "min_gap": 2.9999999945774114,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 68.55788468508467,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 69.61314165195998,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 20457.925585291057,
+      "bounds": [
+        -65.23379951758767,
+        -79.79748315203315,
+        67.50822391373775,
+        74.3204446636072
+      ],
+      "capacity": 3752,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "new_module_local",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 12355.35448568446,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.6039397510844293,
+      "min_gap": 2.9999999945774114,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 68.55788468508467,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 69.50783115668224,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 20457.925585291057,
+      "bounds": [
+        -65.23379951758767,
+        -79.79748315203315,
+        67.50822391373775,
+        74.3204446636072
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 677,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "new_region",
+          "region": "research306:approximation"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "spare_slot",
+          "region": "research306:approximation"
+        }
+      ],
+      "land_area": 12411.968291449526,
+      "land_area_change": 56.61380576506599,
+      "land_area_change_pct": 0.45821271927617424,
+      "local_bounding_box_land_fraction": 0.6067070798406631,
+      "min_gap": 2.9999999945774114,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 68.50006671760491,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 69.38468361541504,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 20457.925585291057,
+      "bounds": [
+        -65.23379951758767,
+        -79.79748315203315,
+        67.50822391373775,
+        74.3204446636072
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 679,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "spare_slot",
+          "region": "probability"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "spare_slot",
+          "region": "probability"
+        }
+      ],
+      "land_area": 12411.968291449526,
+      "land_area_change": 56.61380576506599,
+      "land_area_change_pct": 0.45821271927617424,
+      "local_bounding_box_land_fraction": 0.6067070798406631,
+      "min_gap": 2.9999999945774114,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 68.42847268025157,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 69.61314165200902,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": -0.00014364649177878164,
+      "bbox_area_change_pct": -7.021557002495626e-07,
+      "bounding_box_area": 20457.925441644566,
+      "bounds": [
+        -65.23379261926917,
+        -79.79748063375676,
+        67.50823702601679,
+        74.32043888512021
+      ],
+      "capacity": 3752,
+      "cross_region_relations": 676,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12355.354485678157,
+      "land_area_change": -6.302798283286393e-09,
+      "land_area_change_pct": -5.101474798152594e-11,
+      "local_bounding_box_land_fraction": 0.6039397553247188,
+      "min_gap": 2.999999999990795,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 25.285613479822683,
+      "old_entry_displacement_mean": 0.372729411021648,
+      "old_entry_displacement_p95": 1.80406596288441e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 1.804065962367974e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.23678478507853246,
+      "old_route_length_change_p95": 0.05775800230091477,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 68.55788468510728,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": false,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": null,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 81,
+            "objective": 2.7956289482851253,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 127,
+            "objective": 3.25134503361979,
+            "success": true
+          }
+        ],
+        "iterations": 388,
+        "min_clearance_minus_required": -9.205081141772098e-12,
+        "objective": 2.7956289482851253,
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 25.285613479822683,
+      "step_moved_previous_entries": 2584,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 69.61314165194251,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": -0.0004270216631994117,
+      "bbox_area_change_pct": -2.0873165307300212e-06,
+      "bounding_box_area": 20457.925158269394,
+      "bounds": [
+        -65.23377895239705,
+        -79.79747564544219,
+        67.50826300733496,
+        74.32042744117307
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 676,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12355.35448567816,
+      "land_area_change": -6.300979293882847e-09,
+      "land_area_change_pct": -5.099254352103344e-11,
+      "local_bounding_box_land_fraction": 0.6039397636902559,
+      "min_gap": 2.9999999999846914,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 25.285638911895752,
+      "old_entry_displacement_mean": 0.3727496438299242,
+      "old_entry_displacement_p95": 5.3787636322112974e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 5.3787636322112974e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.236785181616599,
+      "old_route_length_change_p95": 0.05776244065391012,
+      "regions": 8,
+      "registered_pair_count": 23,
+      "relation_weighted_center_distance": 68.55788468504102,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 5.184405180783124,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 82,
+            "objective": 2.7956434985885856,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 110,
+            "objective": 2.795643498592548,
+            "success": true
+          }
+        ],
+        "iterations": 372,
+        "min_clearance_minus_required": -1.530864324195136e-11,
+        "objective": 2.7956434985885856,
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 3.574697670423792e-05,
+      "step_moved_previous_entries": 2588,
+      "straight_center_lines_cross_third_region": 12,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 69.56789218787685,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": -9.708592187962495e-05,
+      "bbox_area_change_pct": -4.7456386598199174e-07,
+      "bounding_box_area": 20457.925488205135,
+      "bounds": [
+        -64.16480203689113,
+        -80.06543139483374,
+        68.57722568882801,
+        74.05249070348415
+      ],
+      "capacity": 3760,
+      "cross_region_relations": 677,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12411.968291443283,
+      "land_area_change": 56.61380575882322,
+      "land_area_change_pct": 0.4582127192256591,
+      "local_bounding_box_land_fraction": 0.6067070827195705,
+      "min_gap": 3.0000000015567583,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 24.186755814113912,
+      "old_entry_displacement_mean": 1.4539265729112598,
+      "old_entry_displacement_p95": 1.1020722418080193,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 1.1020722418080193,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.23678472307222131,
+      "old_route_length_change_p95": 0.057757303466615895,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 68.5374226127198,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 166,
+            "objective": 5.388944207041831,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 180,
+            "objective": 3.037807963236401,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 119,
+            "objective": 3.1530417857865363,
+            "success": true
+          }
+        ],
+        "iterations": 465,
+        "min_clearance_minus_required": 0.0,
+        "objective": 3.037807963236401,
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 1.1020920622834527,
+      "step_moved_previous_entries": 2590,
+      "straight_center_lines_cross_third_region": 13,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.011538461538464162,
+        "algebra|probability": 4.705882352941176,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.4000000000000057,
+        "analysis|research306:approximation": 0.20689655172413793
+      },
+      "affinity_weighted_center_distance": 69.44441508370151,
+      "base": "baseline/0.25/breadth/joint",
+      "bbox_area_change": 8.49055650178343e-05,
+      "bbox_area_change_pct": 4.1502528080883394e-07,
+      "bounding_box_area": 20457.925670196622,
+      "bounds": [
+        -64.16481058961686,
+        -80.06543482122575,
+        68.57720952774041,
+        74.05249748167097
+      ],
+      "capacity": 3760,
+      "cross_region_relations": 679,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12411.968291455221,
+      "land_area_change": 56.613805770761246,
+      "land_area_change_pct": 0.4582127193222707,
+      "local_bounding_box_land_fraction": 0.6067070773229537,
+      "min_gap": 3.0000000085363308,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 24.186740031404444,
+      "old_entry_displacement_mean": 1.453926020812979,
+      "old_entry_displacement_p95": 1.1020697385893774,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 1.1020697385893774,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.23678471195634815,
+      "old_route_length_change_p95": 0.05775454111363132,
+      "regions": 9,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 68.46571856002076,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 155,
+            "objective": 7.9584854686561926,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 111,
+            "objective": 4.240188559141297,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 112,
+            "objective": 3.030304901070748,
+            "success": true
+          }
+        ],
+        "iterations": 378,
+        "min_clearance_minus_required": 0.0,
+        "objective": 3.030304901070748,
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 2.2421852099934782e-05,
+      "step_moved_previous_entries": 2592,
+      "straight_center_lines_cross_third_region": 13,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 67.37118287470642,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19911.28410050903,
+      "bounds": [
+        -66.83796490957538,
+        -75.10330345552707,
+        65.52395079965433,
+        75.32730941237506
+      ],
+      "capacity": 3748,
+      "cross_region_relations": 661,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "spare_slot",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 12462.384052246493,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.6258955469340067,
+      "min_gap": 2.9999999999996874,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 69.70369330699138,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 9,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 67.37118287470642,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19911.28410050903,
+      "bounds": [
+        -66.83796490957538,
+        -75.10330345552707,
+        65.52395079965433,
+        75.32730941237506
+      ],
+      "capacity": 3752,
+      "cross_region_relations": 661,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "new_module_local",
+          "region": "algebra"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "spare_slot",
+          "region": "algebra"
+        }
+      ],
+      "land_area": 12462.384052246493,
+      "land_area_change": 0.0,
+      "land_area_change_pct": 0.0,
+      "local_bounding_box_land_fraction": 0.6258955469340067,
+      "min_gap": 2.9999999999996874,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 8,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 69.70369330699138,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 9,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.2222222222222222
+      },
+      "affinity_weighted_center_distance": 67.26507600283772,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19911.28410050903,
+      "bounds": [
+        -66.83796490957538,
+        -75.10330345552707,
+        65.52395079965433,
+        75.32730941237506
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 662,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "new_region",
+          "region": "research306:approximation"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "spare_slot",
+          "region": "research306:approximation"
+        }
+      ],
+      "land_area": 12518.99785801156,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4542774923941062,
+      "local_bounding_box_land_fraction": 0.6287388495296249,
+      "min_gap": 2.9999999999996874,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 25,
+      "relation_weighted_center_distance": 69.64283443598579,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 20,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|probability": 4.5454545454545485,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.3793103448275872,
+        "analysis|research306:approximation": 0.2222222222222222
+      },
+      "affinity_weighted_center_distance": 67.2795223720301,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 0.0,
+      "bbox_area_change_pct": 0.0,
+      "bounding_box_area": 19911.28410050903,
+      "bounds": [
+        -66.83796490957538,
+        -75.10330345552707,
+        65.52395079965433,
+        75.32730941237506
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 664,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "spare_slot",
+          "region": "probability"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "spare_slot",
+          "region": "probability"
+        }
+      ],
+      "land_area": 12518.99785801156,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4542774923941062,
+      "local_bounding_box_land_fraction": 0.6287388495296249,
+      "min_gap": 2.9999999999996874,
+      "mode": "anchor_first",
+      "moved_old_entries": 0,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 0.0,
+      "old_entry_displacement_mean": 0.0,
+      "old_entry_displacement_p95": 0.0,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 0.0,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.0,
+      "old_route_length_change_p95": 0.0,
+      "regions": 9,
+      "registered_pair_count": 25,
+      "relation_weighted_center_distance": 69.64728689825836,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "anchor_first_append",
+        "description": "fixed prior centers and buildings; spare/annex/expand or open satellite; no repack",
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 0.0,
+      "step_moved_previous_entries": 0,
+      "straight_center_lines_cross_third_region": 10,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 67.37118287472639,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": -0.0010047293471870944,
+      "bbox_area_change_pct": -5.046029893929216e-06,
+      "bounding_box_area": 19911.283095779683,
+      "bounds": [
+        -66.83795325423097,
+        -75.10329865002893,
+        65.52396653848477,
+        75.32730198617806
+      ],
+      "capacity": 3752,
+      "cross_region_relations": 661,
+      "entities": 281,
+      "events": [
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:normsplit",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:contraction",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:equality",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:LA:I",
+          "id": "research306:projection:residualcontraction",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12462.384052246498,
+      "land_area_change": 5.4569682106375694e-12,
+      "land_area_change_pct": 4.440892098500626e-14,
+      "local_bounding_box_land_fraction": 0.625895578516885,
+      "min_gap": 2.999999999984432,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 4,
+      "new_math_relations": 7,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 9,
+      "occupied": 2588,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 25.285599192207155,
+      "old_entry_displacement_mean": 0.37273864004787405,
+      "old_entry_displacement_p95": 2.5616842100055347e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 2.5616842095689817e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.25320455179639867,
+      "old_route_length_change_p95": 0.10723306936734645,
+      "regions": 8,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 69.7036933070144,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 3.42241904211523,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 91,
+            "objective": 2.617772003201173,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 156,
+            "objective": 5.828355444186135,
+            "success": true
+          }
+        ],
+        "iterations": 427,
+        "min_clearance_minus_required": -1.5567991340503795e-11,
+        "objective": 2.617772003201173,
+        "solver_success": true
+      },
+      "stage": "exhaust_capacity",
+      "step_displacement_max": 25.285599192207155,
+      "step_moved_previous_entries": 2584,
+      "straight_center_lines_cross_third_region": 9,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|space": -0.01960784313725128
+      },
+      "affinity_weighted_center_distance": 67.3711828747245,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": -0.0006421407088055275,
+      "bbox_area_change_pct": -3.2250090264973608e-06,
+      "bounding_box_area": 19911.28345836832,
+      "bounds": [
+        -66.83795746040472,
+        -75.10330038421625,
+        65.523960858684,
+        75.3273046661549
+      ],
+      "capacity": 3756,
+      "cross_region_relations": 661,
+      "entities": 282,
+      "events": [
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:involution",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:REFLECTION",
+          "id": "research306:reflection:isometry",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12462.384052246513,
+      "land_area_change": 2.000888343900442e-11,
+      "land_area_change_pct": 1.5543122344752192e-13,
+      "local_bounding_box_land_fraction": 0.6258955671191962,
+      "min_gap": 2.9999999999953673,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 6,
+      "new_math_relations": 11,
+      "new_physical_patches": [],
+      "new_semantic_bindings": 12,
+      "occupied": 2590,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 25.285599716627228,
+      "old_entry_displacement_mean": 0.3727316244673923,
+      "old_entry_displacement_p95": 1.637224278683514e-05,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 1.6372242782469596e-05,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.25320441547702516,
+      "old_route_length_change_p95": 0.1072360980837459,
+      "regions": 8,
+      "registered_pair_count": 24,
+      "relation_weighted_center_distance": 69.70369330700943,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 2.6201232351096806,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 89,
+            "objective": 2.6177808315939632,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 5.130391517196671,
+            "success": false
+          }
+        ],
+        "iterations": 449,
+        "min_clearance_minus_required": -4.632738637155853e-12,
+        "objective": 2.6177808315939632,
+        "solver_success": true
+      },
+      "stage": "new_module",
+      "step_displacement_max": 9.244599313300287e-06,
+      "step_moved_previous_entries": 2588,
+      "straight_center_lines_cross_third_region": 9,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|research306:approximation": 0.2222222222222222
+      },
+      "affinity_weighted_center_distance": 69.02704864967922,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 1545.8928063607964,
+      "bbox_area_change_pct": 7.763903114220927,
+      "bounding_box_area": 21457.176906869827,
+      "bounds": [
+        -75.55774767490503,
+        -65.98659596282079,
+        69.68172115328329,
+        81.74994617678655
+      ],
+      "capacity": 3760,
+      "cross_region_relations": 662,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:nearest",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:EXP:AFFINE",
+          "id": "research306:affine:translation",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12518.99785801156,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4542774923941062,
+      "local_bounding_box_land_fraction": 0.583441051558065,
+      "min_gap": 3.0000037034423492,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 8,
+      "new_math_relations": 13,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 15,
+      "occupied": 2592,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 42.39235345556707,
+      "old_entry_displacement_mean": 15.516168438303428,
+      "old_entry_displacement_p95": 40.60944493336193,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 42.39235345556707,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 0.8634657544593336,
+      "old_route_length_change_p95": 3.066642096212094,
+      "regions": 9,
+      "registered_pair_count": 25,
+      "relation_weighted_center_distance": 70.98555318685106,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 4.001294160213481,
+            "success": false
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 128,
+            "objective": 4.2636702369149795,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 5.631949376753219,
+            "success": false
+          }
+        ],
+        "iterations": 488,
+        "min_clearance_minus_required": 0.0,
+        "objective": 4.001294160213481,
+        "solver_success": true
+      },
+      "stage": "new_region",
+      "step_displacement_max": 42.39236609885045,
+      "step_moved_previous_entries": 2590,
+      "straight_center_lines_cross_third_region": 11,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    },
+    {
+      "LAI_annex_members": 0,
+      "LAI_base_capacity": 20,
+      "LAI_base_occupancy": 13,
+      "LAI_capacity": 24,
+      "LAI_occupancy": 17,
+      "affinity_weight_delta_from_baseline": {
+        "algebra|analysis": -0.01280227596016914,
+        "algebra|probability": 4.5454545454545485,
+        "algebra|research306:approximation": 2.375,
+        "algebra|space": -0.01960784313725128,
+        "analysis|probability": 0.3793103448275872,
+        "analysis|research306:approximation": 0.2222222222222222
+      },
+      "affinity_weighted_center_distance": 69.73881273634608,
+      "base": "measure_probability/0.25/breadth/joint",
+      "bbox_area_change": 2518.022951259678,
+      "bbox_area_change_pct": 12.646210754409882,
+      "bounding_box_area": 22429.30705176871,
+      "bounds": [
+        -65.16517457928335,
+        -95.32380263358101,
+        65.66513288069743,
+        76.11435636202887
+      ],
+      "capacity": 3760,
+      "cross_region_relations": 664,
+      "entities": 283,
+      "events": [
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellmean",
+          "mode": "repack"
+        },
+        {
+          "entity": "geo:module:PR:C",
+          "id": "research306:prob:cellerror",
+          "mode": "repack"
+        }
+      ],
+      "land_area": 12518.99785801156,
+      "land_area_change": 56.61380576506781,
+      "land_area_change_pct": 0.4542774923941062,
+      "local_bounding_box_land_fraction": 0.5581535724272119,
+      "min_gap": 3.0000000003611866,
+      "mode": "joint_reflow",
+      "moved_old_entries": 2584,
+      "new_math_nodes": 10,
+      "new_math_relations": 17,
+      "new_physical_patches": [
+        "research306:approximation"
+      ],
+      "new_semantic_bindings": 21,
+      "occupied": 2594,
+      "old_entity_changes": 0,
+      "old_entry_displacement_max": 61.8983527261845,
+      "old_entry_displacement_mean": 25.03987233225239,
+      "old_entry_displacement_p95": 61.89835272618449,
+      "old_entry_id_changes": 0,
+      "old_math_ids_lost": 0,
+      "old_pair_topology_changes": 0,
+      "old_region_center_max_displacement": 61.89835272618449,
+      "old_region_changes": 0,
+      "old_registered_relation_changes": 0,
+      "old_route_length_change_mean": 1.4867626582980844,
+      "old_route_length_change_p95": 8.488638215408116,
+      "regions": 9,
+      "registered_pair_count": 25,
+      "relation_weighted_center_distance": 71.40513642210114,
+      "satellites": 0,
+      "solver": {
+        "algorithm": "joint",
+        "attempts": [
+          "constructive ring",
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 128,
+            "objective": 5.1169607058430655,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Optimization terminated successfully",
+            "nit": 178,
+            "objective": 5.0532396599597575,
+            "success": true
+          },
+          {
+            "feasible": true,
+            "message": "Iteration limit reached",
+            "nit": 180,
+            "objective": 10.810155043112033,
+            "success": false
+          }
+        ],
+        "iterations": 486,
+        "min_clearance_minus_required": 0.0,
+        "objective": 5.0532396599597575,
+        "solver_success": true
+      },
+      "stage": "affinity_change",
+      "step_displacement_max": 60.51925817655249,
+      "step_moved_previous_entries": 2592,
+      "straight_center_lines_cross_third_region": 11,
+      "unknown_outside_viewport": "unbounded; outside known footprints unknown/unassigned, not empty or ocean classification"
+    }
+  ],
+  "separate_geometry_pressure": [
+    {
+      "base": "baseline/0.00/breadth/ring",
+      "land_area_multiplier": 1.5,
+      "math_growth": false,
+      "min_gap": -0.3813444877547596,
+      "overlap_pairs": 1,
+      "violations_clearance": 2
+    },
+    {
+      "base": "baseline/0.00/breadth/joint",
+      "land_area_multiplier": 1.5,
+      "math_growth": false,
+      "min_gap": -10.189335288362457,
+      "overlap_pairs": 13,
+      "violations_clearance": 13
+    },
+    {
+      "base": "baseline/0.25/breadth/joint",
+      "land_area_multiplier": 1.5,
+      "math_growth": false,
+      "min_gap": -10.947179081215367,
+      "overlap_pairs": 13,
+      "violations_clearance": 14
+    },
+    {
+      "base": "measure_probability/0.25/breadth/joint",
+      "land_area_multiplier": 1.5,
+      "math_growth": false,
+      "min_gap": -8.936233327300826,
+      "overlap_pairs": 13,
+      "violations_clearance": 13
+    }
+  ],
+  "stages": [
+    "exhaust_capacity",
+    "new_module",
+    "new_region",
+    "affinity_change"
+  ]
+}

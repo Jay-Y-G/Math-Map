@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "e5a6cca99db8188cb21383f5cf42cfe342dfda4b66cb2466f60183e5f30445b7",
+  "routes": {
+    "RL2215:DG-REGULAR": {
+      "target_id": "mg:c102a682-67b3-504d-9807-0b399570e621",
+      "content_hash": "fc19e2d17530d48108953d23e67ae59ec143593533498a2a1f0be6e24a76eb9d",
+      "steps": {
+        "RL2215:DG-REGULAR:rank": {
+          "text": "[rank] 令 S=F⁻¹(q)。若 S 非空，取 p∈S，则 dF_p 的秩为 n=dim N≤m=dim M。一个 n 阶子式在近 p 的坐标中仍非零，因此在这个开邻域内恒有秩 n。由 DG-CONSTANT-RANK，在 p 和 q 附近取中心坐标，使 F 的表达为 (u,v)↦u，其中 u∈ℝⁿ、v∈ℝᵐ⁻ⁿ。缩小源、靶坐标使表达有效。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "RL2215:DG-REGULAR:structure": {
+          "text": "[structure] 在该源图内，F(p′)=q 当且仅当 u(p′)=0。交换坐标顺序后，S 恰为局部切片。由 DG-SUBMAN 的 [topology] 和 [transition] 构造相容子流形坐标，得维数 m−n。S 在 M 中闭，因为 q 在 Hausdorff 靶中是闭点。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 176
+        },
+        "RL2215:DG-REGULAR:implicit": {
+          "text": "[implicit] 可独立采用历史隐函数路线。以靶坐标中心的 0 为方程右端，重排源变量使 x∈ℝᵐ⁻ⁿ、y∈ℝⁿ 且相应 D_yF 块在 p 可逆。调用 K-7C6F6B6C1C 的 C¹ 隐函数定理，得到零集 y=h(x)；收缩邻域使沿图的 D_yF 保持可逆。公式 Dh=−(D_yF(x,h(x)))⁻¹D_xF(x,h(x)) 给出升级：h∈Cᵏ 时右式由复合和矩阵伴随式／行列式公式属于 Cᵏ，故 h∈Cᵏ⁺¹，归纳得光滑。变换 (x,y)↦(x,y−h(x)) 有显式光滑逆，因而零集为切片。对 F(x,h(x))=0 求导得切片切向量落在 ker dF_p；两者维数均为 m−n，故相等。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 460
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:51e45698-bab2-556a-b254-76f51b94d7b0",
+      "source_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc",
+      "target_id": "mg:c102a682-67b3-504d-9807-0b399570e621",
+      "strict_eligible": true,
+      "target_statement_hash": "24aeedb594f3b574437a8feec953739e647036d1e410c03aea78ec5f7d44e2dd",
+      "source_version_id": "mg:f400d092-fa29-58d9-b52f-7e653e878fdc@8d5f47cd7a8306e3b080e55dee913ed5c05a7a5a312a72c60d1cd4318236f504",
+      "route_id": "RL2215:DG-REGULAR",
+      "step_id": "RL2215:DG-REGULAR:rank",
+      "step_text_hash": "366c591ae6625e87ac0e0b4667f47cec89cfa03238499b61c0e3d72e1f27194c",
+      "conditions": [
+        "M、N 为有限维实 Hausdorff、第二可数、无边界光滑流形；F 光滑。",
+        "q 为正则值，即在纤维上 dF 逐点满射；空纤维单列。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "rl2215:lee-levels"
+      ],
+      "review_id": "RL2215:relation:mg:51e45698-bab2-556a-b254-76f51b94d7b0",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个纤维点的开邻域取得恒满秩，由常秩定理得到投影正规形。"
+    },
+    {
+      "relation_id": "mg:a70de7ac-5185-59ac-a681-ceee92eac22c",
+      "source_id": "mg:6a584fbc-94b7-5bb7-bfe0-5f8e13f389b4",
+      "target_id": "mg:c102a682-67b3-504d-9807-0b399570e621",
+      "strict_eligible": true,
+      "target_statement_hash": "24aeedb594f3b574437a8feec953739e647036d1e410c03aea78ec5f7d44e2dd",
+      "source_version_id": "mg:6a584fbc-94b7-5bb7-bfe0-5f8e13f389b4@271087a5ee10fcc04d154ad4eb8d73e653afba25255d3384f6340cb94f190a97",
+      "route_id": "RL2215:DG-REGULAR",
+      "step_id": "RL2215:DG-REGULAR:structure",
+      "step_text_hash": "8ad66775dd1b4087a71b5a5c215ed34001ab72c62ccb0fd2647f2fe372f5ccb4",
+      "conditions": [
+        "M、N 为有限维实 Hausdorff、第二可数、无边界光滑流形；F 光滑。",
+        "q 为正则值，即在纤维上 dF 逐点满射；空纤维单列。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "rl2215:lee-levels"
+      ],
+      "review_id": "RL2215:relation:mg:a70de7ac-5185-59ac-a681-ceee92eac22c",
+      "verification_level": "written_use_checked",
+      "actual_use": "调用已证明的局部切片坐标构造及其过渡相容性，将各点的投影零水平拼成具有子空间拓扑的光滑嵌入子流形。"
+    },
+    {
+      "relation_id": "mg:85653fe3-7384-5b9d-9c4b-7a0667c8c735",
+      "source_id": "mg:7c6f6b6c-1c17-559f-b606-6b0fa0fdd94f",
+      "target_id": "mg:c102a682-67b3-504d-9807-0b399570e621",
+      "strict_eligible": true,
+      "target_statement_hash": "24aeedb594f3b574437a8feec953739e647036d1e410c03aea78ec5f7d44e2dd",
+      "source_version_id": "mg:7c6f6b6c-1c17-559f-b606-6b0fa0fdd94f@1f5e1101d022623d839a09504aeca85a585c909c47e79870d2a21523738b6631",
+      "route_id": "RL2215:DG-REGULAR",
+      "step_id": "RL2215:DG-REGULAR:implicit",
+      "step_text_hash": "ac3f2b05e55257ee4a64b8b5643af8d4ef79aa324910611a6838b71452b27bb0",
+      "conditions": [
+        "q正则；不直接套到带边界或任意临界纤维"
+      ],
+      "locator_kind": "alternative_route",
+      "evidence_refs": [
+        "rl2215:lee-levels"
+      ],
+      "review_id": "RL2215:relation:mg:85653fe3-7384-5b9d-9c4b-7a0667c8c735",
+      "verification_level": "written_use_checked",
+      "actual_use": "另一条书面路线明确调用旧 C¹ 隐函数定理，只取得 C¹ 与导数公式，再通过光滑系数和逆矩阵公式逐阶提升。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "3714cf4d4f2b62d76daed54d36e15a9c475ea83fa034e14e08bdc34f65f15348",
+  "routes": {
+    "audit_v2413_LR:definition:K-0EED966241": {
+      "target_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "content_hash": "3489bdbfff69c8063ec1672c7c6d3a197fcd59646d0cbd91017437e694c000f1",
+      "steps": {
+        "audit_v2413_LR:definition:K-0EED966241:mg:2f1bc8ba-f667-5333-92bf-afd261673353": {
+          "path": [
+            "statement"
+          ],
+          "text": "Lebesgue可测",
+          "offset": 1
+        },
+        "audit_v2413_LR:definition:K-0EED966241:mg:7faa1ca2-e9fa-577a-9f01-628e92860f51": {
+          "path": [
+            "statement"
+          ],
+          "text": "K紧",
+          "offset": 52
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2f1bc8ba-f667-5333-92bf-afd261673353",
+      "source_id": "mg:dc45ba29-84c1-5d88-9917-18aaa93b1945",
+      "target_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "strict_eligible": true,
+      "source_version_id": "mg:dc45ba29-84c1-5d88-9917-18aaa93b1945@baa717785d47a6e7f4cbe609f14ad3e48d594af15c39b90ab8a8c87305608103",
+      "target_statement_hash": "f845d0405344a710bed50a22db169a99fc6a6e6fad7d00049752b0c3fa6f3a1d",
+      "conditions": [
+        "ℝ^n 上完备的 Lebesgue 测度；对 Lebesgue 可测集取外测度的限制。"
+      ],
+      "route_id": "audit_v2413_LR:definition:K-0EED966241",
+      "step_id": "audit_v2413_LR:definition:K-0EED966241:mg:2f1bc8ba-f667-5333-92bf-afd261673353",
+      "step_text_hash": "b1ff8ffb765adffcd59eb45f2b41969a7a91aa576a7ae7ded1c72589f85b5c4d",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v2413_LR:relation:mg:2f1bc8ba-f667-5333-92bf-afd261673353",
+      "evidence_refs": [
+        "gov2413:hunter:regularity",
+        "v13:hunter-measure-2"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "命题的对象范围和 λ=λ* 的使用采用完备 Lebesgue 可测集的定义。"
+    },
+    {
+      "relation_id": "mg:7faa1ca2-e9fa-577a-9f01-628e92860f51",
+      "source_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983",
+      "target_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "strict_eligible": true,
+      "source_version_id": "mg:62976a02-707c-5636-bf5f-f11c7e776983@afc613353887ea57e800247b5533df09f537f376297e5228e7722806631110a8",
+      "target_statement_hash": "f845d0405344a710bed50a22db169a99fc6a6e6fad7d00049752b0c3fa6f3a1d",
+      "conditions": [
+        "ℝ^n 中紧子集使用开覆盖定义。闭立方体的紧性另外来自 Heine–Borel。"
+      ],
+      "route_id": "audit_v2413_LR:definition:K-0EED966241",
+      "step_id": "audit_v2413_LR:definition:K-0EED966241:mg:7faa1ca2-e9fa-577a-9f01-628e92860f51",
+      "step_text_hash": "31a85e465b25fbf7e1ddbbda3f8daa5cbd0efcae1e52031e3711c0d5306e871c",
+      "locator_kind": "definition_clause",
+      "review_id": "audit_v2413_LR:relation:mg:7faa1ca2-e9fa-577a-9f01-628e92860f51",
+      "evidence_refs": [
+        "gov2413:hunter:regularity",
+        "v13:hunter-measure-2",
+        "v13:lebl-metric",
+        "v13:sharifi-top3"
+      ],
+      "verification_level": "definition_checked",
+      "actual_use": "目标上确界的取值对象是开覆盖意义的紧子集。定义定位不把它混同于欧氏紧性定理。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

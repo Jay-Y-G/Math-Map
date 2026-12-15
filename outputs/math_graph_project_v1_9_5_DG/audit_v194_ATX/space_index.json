@@ -1,0 +1,255 @@
+{
+  "display_only": true,
+  "spaces": [
+    {
+      "id": "circle",
+      "title": "圆周 S¹",
+      "construction": "I/∂I，一点一环；正向绕一周。",
+      "pi1": "ℤ",
+      "abelianization": "ℤ",
+      "homology": "ℤ, ℤ；更高为零。",
+      "cellular": "D₁=[0]；D₂ 为 1×0。",
+      "smith": "非零 Smith 因子皆无。",
+      "euler": 0,
+      "links": [
+        {
+          "role": "构造与基本群",
+          "alias": "TOP-CIRCLE",
+          "id": "mg:a9f5bd61-c9dc-5948-a28d-a7f28f1da0be"
+        },
+        {
+          "role": "奇异同调 · MV",
+          "alias": "SH-CIRCLE",
+          "id": "mg:aeca82aa-3f2f-5813-af43-8bd1debe49b4"
+        },
+        {
+          "role": "胞腔矩阵",
+          "alias": "CELL-SPHERE",
+          "id": "mg:78bcd5a7-2f67-5875-86fe-bd6d9dd72400"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "指数覆盖、两开集 MV、胞腔边界三条路线分别登记。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    },
+    {
+      "id": "bouquet",
+      "title": "两圆楔和 S¹∨S¹",
+      "construction": "两个圆的基点相粘；一点两自环。",
+      "pi1": "F₂",
+      "abelianization": "ℤ²",
+      "homology": "ℤ, ℤ²；更高为零。",
+      "cellular": "D₁=[0 0]；D₂ 为 2×0。",
+      "smith": "非零 Smith 因子皆无。",
+      "euler": -1,
+      "links": [
+        {
+          "role": "构造与基本群",
+          "alias": "TOP-BOUQUET",
+          "id": "mg:a09b7ed5-07c4-5fdd-a476-3f0d77faad0e"
+        },
+        {
+          "role": "奇异同调 · MV",
+          "alias": "SH-BOUQUET",
+          "id": "mg:f2135e66-987c-5351-93a4-6bb4b8c5a50e"
+        },
+        {
+          "role": "胞腔矩阵",
+          "alias": "CELL-GRAPH",
+          "id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "van Kampen 给非交换自由群；MV 与图胞腔链分别给 H₁。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    },
+    {
+      "id": "torus",
+      "title": "环面 T²",
+      "construction": "S¹×S¹ 或对边平移识别；一个顶点、两边、一面。",
+      "pi1": "ℤ²",
+      "abelianization": "ℤ²",
+      "homology": "ℤ, ℤ², ℤ；更高为零。",
+      "cellular": "D₁=[0 0]；D₂=(0,0)ᵀ，附着词 aba⁻¹b⁻¹。",
+      "smith": "D₁、D₂ 无非零因子。",
+      "euler": 0,
+      "links": [
+        {
+          "role": "基本群 · 积",
+          "alias": "TOP-TORUS",
+          "id": "mg:e99c583a-4d2b-5e8a-88f9-6c9c0f3b1e54"
+        },
+        {
+          "role": "胞腔矩阵及同调",
+          "alias": "CELL-TORUS",
+          "id": "mg:fb002d6c-89b3-52e3-a81d-e2991dfe1efc"
+        },
+        {
+          "role": "与奇异同调比较",
+          "alias": "CELL-COMPARE",
+          "id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "积基本群经阿贝尔化独立核对 H₁；H₂ 的库内路线为胞腔比较。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    },
+    {
+      "id": "graph",
+      "title": "有限连通图 |G|",
+      "construction": "非空有限无向图，每条边独立粘闭区间；允许重边和自环。",
+      "pi1": "F_r，r=|E|−|V|+1",
+      "abelianization": "ℤ^r",
+      "homology": "ℤ, ℤ^r；更高为零。",
+      "cellular": "D₁ 为终点减起点的整数关联矩阵，D₂=0。",
+      "smith": "D₁ 有 |V|−1 个单位因子，无挠。",
+      "euler": "1−r",
+      "links": [
+        {
+          "role": "拓扑实现",
+          "alias": "TOP-REALIZE",
+          "id": "mg:a755dcdc-9a69-5648-8f3b-5b958c39d7db"
+        },
+        {
+          "role": "基本群 · 树塌缩",
+          "alias": "TOP-GRAPH-PI1",
+          "id": "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890"
+        },
+        {
+          "role": "图链的奇异比较",
+          "alias": "SH-GRAPH-COMPARE",
+          "id": "mg:5bfca04a-acb1-5224-a738-e415e9e2636f"
+        },
+        {
+          "role": "关联矩阵 Smith 形",
+          "alias": "SH-GRAPH-SMITH",
+          "id": "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac"
+        },
+        {
+          "role": "胞腔矩阵",
+          "alias": "CELL-GRAPH",
+          "id": "mg:84cf3759-3ba4-5b3c-ac99-f296fa435ea4"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "π₁ 证明与整数核计算分开；SH 比较与 π₁ 路线共享树塌缩；CELL 提供一般比较的另一条证明。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    },
+    {
+      "id": "rp2",
+      "title": "实射影平面 RP²",
+      "construction": "D² 边界按对径识别；一点、一边、一面。",
+      "pi1": "旧库未定位到独立计算",
+      "abelianization": "由 H₁ 和 Hurewicz 识别为 ℤ/2",
+      "homology": "ℤ, ℤ/2, 0；更高为零。",
+      "cellular": "D₁=[0]；D₂=[2]，边界圆映射 z↦z²。",
+      "smith": "D₂ 的非零因子为 2。",
+      "euler": 1,
+      "links": [
+        {
+          "role": "附着构造、度数与同调",
+          "alias": "CELL-RP2",
+          "id": "mg:9eea4146-0103-56b9-8c0e-0847fb690c41"
+        },
+        {
+          "role": "胞腔比较",
+          "alias": "CELL-COMPARE",
+          "id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558"
+        },
+        {
+          "role": "阿贝尔化接口",
+          "alias": "SH-HUREWICZ",
+          "id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "H₁ 经胞腔比较得到；由此反读阿贝尔化不提供 π₁ 本身的独立证明。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    },
+    {
+      "id": "klein",
+      "title": "Klein 瓶",
+      "construction": "正方形一组对边平移、另一组反射识别；一点、两边、一面。",
+      "pi1": "旧库未定位到独立计算",
+      "abelianization": "由 H₁ 和 Hurewicz 识别为 ℤ⊕ℤ/2",
+      "homology": "ℤ, ℤ⊕ℤ/2, 0；更高为零。",
+      "cellular": "D₁=[0 0]；D₂=(0,2)ᵀ，附着词 aba⁻¹b。",
+      "smith": "D₂ 的非零因子为 2。",
+      "euler": 0,
+      "links": [
+        {
+          "role": "附着构造与同调",
+          "alias": "CELL-KLEIN",
+          "id": "mg:adb96a9f-8759-5994-a578-f37b50472944"
+        },
+        {
+          "role": "胞腔比较",
+          "alias": "CELL-COMPARE",
+          "id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558"
+        },
+        {
+          "role": "阿贝尔化接口",
+          "alias": "SH-HUREWICZ",
+          "id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9"
+        },
+        {
+          "role": "Smith 核基算法",
+          "alias": "CELL-SMITH",
+          "id": "mg:9f33bc08-9cf1-596e-a88e-5cf111a7d1a1"
+        },
+        {
+          "role": "Euler 特征数",
+          "alias": "CELL-EULER",
+          "id": "mg:1ea334d7-1571-5809-9201-c637e271fe11"
+        }
+      ],
+      "proof_comparison": "附着词指数和只给胞腔边界；完整 π₁ 展示需要另证二维附着关系。",
+      "hypotheses": "整数同调；取给定有限 CW 模型，空间道路连通并选标准基点；图取根顶点。"
+    }
+  ]
+}

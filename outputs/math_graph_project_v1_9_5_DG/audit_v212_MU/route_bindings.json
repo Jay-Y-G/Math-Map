@@ -1,0 +1,1603 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "c8973b61ee4f64cb317d76f4c1d88a7d78122c05cad90c238fa64f48f02b8745",
+  "routes": {
+    "MU212:MU-ABS": {
+      "target_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "content_hash": "961e33b85f1f92841ce491c08cd3c71198b0ab42b777a4d99c9464f7cd4fdc79",
+      "steps": {
+        "MU212:MU-ABS:tail": {
+          "text": "[tail] 对 f∈L¹，|f|1_{|f|≤K} 随 K↑∞ 单调趋于 |f|，故单调收敛和积分有限性给 ∫_{|f|>K}|f|→0。取 K≥1 使尾积分<ε/2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-ABS:split": {
+          "text": "[split] 任意可测 E 上分成 |f|≤K 与其补，∫_E|f|≤Kμ(E)+∫_{|f|>K}|f|。令 δ=ε/(2K) 即得。δ 依赖 f；函数族共用 δ 需要统一控制。此处按 μ(E) 控制积分大小，区分于函数在区间上的绝对连续性及测度的零集意义下绝对连续性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 87
+        }
+      }
+    },
+    "MU212:K-E39A02C0C5": {
+      "target_id": "mg:e39a02c0-c581-5910-802b-67459ec29977",
+      "content_hash": "6ba8d0277b9388e832ac476354b7ad8458f873d7d147484168fbec42a19bf6de",
+      "steps": {
+        "MU212:K-E39A02C0C5:definition": {
+          "text": "[definition] 记 A_n(ε)={|f_n−f|>ε}。依测度要求 μ(A_n(ε))→0 对每个 ε>0。若改用 ≥ε，可由阈值 ε/2 夹逼得到等价条件。局部版本只要求每个有限测度可测 E 上 μ(A_n(ε)∩E)→0。取 g_n=1_[n,n+1]，任一点最终为零；对有限测度 E，交集测度趋零（这些区间除端点外互不交），但 μ(A_n(1/2))=1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:K-D201C84C07": {
+      "target_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f",
+      "content_hash": "492a049ad3df169a36c913ace918182c19326a49de7313a9469a842a6102f600",
+      "steps": {
+        "MU212:K-D201C84C07:decreasing": {
+          "text": "[decreasing] 令 B_N=⋃_{n≥N}{|f_n−f|>ε}。B_N 递减，交集包含于可测的收敛异常零集。因 μ(B_1)≤μ(X)<∞，用从上连续性得 μ(B_N)→0，继而 μ({|f_n−f|>ε})≤μ(B_n)→0。对无限空间限制到任意有限测度 E 仍成立；全局反例在依测度条目。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:K-73574302F5": {
+      "target_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "content_hash": "bca3203103e19cfe490d243a522fda04ad86106e4524013aaa02fe2a7b6b75b9",
+      "steps": {
+        "MU212:K-73574302F5:subsequence": {
+          "text": "[subsequence] 由全局依测度递增选择 n_k，使 E_k={|f_{n_k}−f|>2^{−k}} 满足 μ(E_k)<2^{−k}。第一 Borel–Cantelli 的测度论证明：μ(limsup E_k)≤μ(⋃_{k≥m}E_k)≤Σ_{k≥m}2^{−k}→0。其外对所有够大的 k 误差≤2^{−k}。无需有限总测度。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:K-73574302F5:typewriter": {
+          "text": "[typewriter] 在 [0,1) 依次按层枚举半开 dyadic 格的示性函数，第 m 层取 2^m 个等长单元（长度 2^{−m}）。测度趋零，每个点每层命中一次且其余为零，因此整列处处不收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 173
+        }
+      }
+    },
+    "MU212:K-3DAB76B37F": {
+      "target_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "content_hash": "44f795672d9225a266791c60ed76766624eca91c41c6e181b532ac56f13d0824",
+      "steps": {
+        "MU212:K-3DAB76B37F:bound": {
+          "text": "[bound] Chebyshev 给 μ(|f_n−f|>ε)≤ε^{−p}‖f_n−f‖_p^p→0。由全局依测度子列定理可得 a.e. 收敛子列；运算以任意可测代表作，改动可数列的代表只影响一个零集。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:K-9401C704FB": {
+      "target_id": "mg:9401c704-fb7a-5d52-8f33-965d4f779cbf",
+      "content_hash": "cbaceacd0bdb25d9b659f715b6edd4d171b3f1c36df353ef69c24b0f0d25bcdf",
+      "steps": {
+        "MU212:K-9401C704FB:uniform": {
+          "text": "[uniform] 给 δ>0。对 m≥1，集合 B_{m,N}=⋃_{n≥N}{|f_n−f|>1/m} 随 N 递减至零测集。由有限测度下从上连续性，选 N_m 使 μ(B_{m,N_m})<δ2^{−m−1}。删去 E=⋃_m B_{m,N_m}，可数次可加给 μ(E)≤δ/2；在余集对每 m 及 n≥N_m 误差≤1/m，故一致收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-COVER": {
+      "target_id": "mg:76dc8539-cd49-59a2-8a84-cd1497a75ed9",
+      "content_hash": "0fc754ab2adcf7b079e136df54bbe5acb2f1d7c4e3b398eae50d429c198be205",
+      "steps": {
+        "MU212:MU-COVER:greedy": {
+          "text": "[greedy] 有限球族按半径递减排序。依次接受与已选球不相交的球，拒绝者必交一个已选半径 R≥r 的球。两中心距离<R+r，故被拒球任一点距已选中心<R+2r≤3R。每个原球落在同一已选球的三倍球内，选中球两两不交；三倍体积因子为 3^n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-MAX": {
+      "target_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "content_hash": "b6f90253ea92ddf5cb98f54954a9a1e797996cc401d3a40a14bbf5b122a509f8",
+      "steps": {
+        "MU212:MU-MAX:open": {
+          "text": "[open] 对固定 r>0，x↦∫_{B(x,r)}|f| 连续：x_j→x 时球示性函数在球面外逐点收敛，球面零测（用厚度趋零的球壳）；全部球在共同有界球内，以其上的 |f| 支配。由控制收敛得到连续性，超水平集为开集。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-MAX:estimate": {
+          "text": "[estimate] 给 λ>0 与 R>0。取 K⊂{Mf>λ}∩B(0,R) 紧；对每个 x∈K 取其中心球平均>λ，紧性给有限子覆盖。用三倍球引理选不交 B_i，故 |K|≤3^nΣ|B_i|≤(3^n/λ)Σ∫_{B_i}|f|≤3^n‖f‖₁/λ。Lebesgue 内正则性给截断超水平集同样界，再用从下连续令 R→∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 114
+        }
+      }
+    },
+    "MU212:MU-DENSITY": {
+      "target_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "content_hash": "7a913c194778322bc5baa23267a7abe80ea8b7609e48cdc13640d047792f93f7",
+      "steps": {
+        "MU212:MU-DENSITY:regular": {
+          "text": "[regular] 有限测度支集的简单函数在 Lᵖ 稠密。对有限测度 E，取紧 K⊂E、开 U⊃E，使 |U∖K| 任意小。若 K=∅ 且 |E| 小可取零函数；否则取有界开 V，K⊂V⊂U，使 K 距 V 的补为正。函数 ψ(x)=d(x,Vᶜ)/(d(x,Vᶜ)+d(x,K)) 连续，等于 1 于 K、在 V 外为 0、值在 [0,1] 且紧支撑。‖ψ−1_E‖_p^p≤|U∖K|，线性组合和三角不等式给 C_c 在任意有限 p 的稠密性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-DIFF": {
+      "target_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "content_hash": "55f0c284e055108f8ca8eac33d1d1144f7d080ce6cd6a4afd9ab437fc193c7d5",
+      "steps": {
+        "MU212:MU-DIFF:defect": {
+          "text": "[defect] 对全局 L¹ 的有限值 Borel 代表，记 D(x)=limsup_{r↓0} 平均 |f(y)−f(x)|。积分对 r>0 连续（球面零测及局部支配），可用正有理 r 表示 limsup；各半径函数经参数积分可测。任取 g∈C_c，连续性使其点振荡平均趋零，三角不等式给 D≤M(f−g)+|f−g|。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-DIFF:null": {
+          "text": "[null] 由极大弱型与 Chebyshev，|{D>λ}|≤[2(3^n+1)/λ]‖f−g‖₁。取 C_c 的 L¹ 逼近使右端趋零，再对 λ=1/j 取可数并，得 D=0 a.e.，普通平均的偏差也被绝对误差平均控制。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 164
+        },
+        "MU212:MU-DIFF:local": {
+          "text": "[local] 若 f∈L¹_loc，令 f_j=f1_{B(0,j)}，对每个 j 用全局结论；在球内部充分小平均与原 f 相同。并去各异常零集。Lebesgue 可测函数可取 Borel a.e. 代表（以可数有理水平集的 Borel 代表重构，再在异常零集外一致）；换代表不影响积分，只可能在代表不同的零集改变点值断言。任意点并无保证，例如跳跃点。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 279
+        }
+      }
+    },
+    "MU212:MU-PRIMITIVE": {
+      "target_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+      "content_hash": "ea8fd115118a4b320fc84e384cda19103b7c00e6fb6e2ee9c7773cb607da2d5f",
+      "steps": {
+        "MU212:MU-PRIMITIVE:intervals": {
+          "text": "[intervals] 在任一紧区间内 F(x)=∫_a^x f。有限不交区间 (u_i,v_i) 上 Σ|F(v_i)−F(u_i)|≤∫_{⋃(u_i,v_i)}|f|；总长度够小由单个积分的绝对连续性变小，所以 F 在该区间绝对连续。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-PRIMITIVE:differentiate": {
+          "text": "[differentiate] 在一维 Lebesgue 点 x，对正负 h 用有向积分，|[F(x+h)−F(x)]/h−f(x)|≤(1/|h|)∫_{x−|h|}^{x+|h|}|f(t)−f(x)|，右端是中心平均的两倍，趋零。故 a.e. 求导；连续的 f 在每个内点都直接满足局部平均条件。本路线从给定密度构造原函数，未使用绝对连续函数积分表示的逆向定理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 122
+        }
+      }
+    },
+    "MU212:MU-UI": {
+      "target_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+      "content_hash": "003da7a11920b2351883513e015f311b20f2ff72c4f0527a647e597aa27eb2ba",
+      "steps": {
+        "MU212:MU-UI:forward": {
+          "text": "[forward] 对任意可测 E，∫_E|f|≤Kμ(E)+∫_{|f|>K}|f|。统一选 K≥1 使尾<ε/2，再用 δ=ε/(2K)，得到一致绝对连续性。取 E=X，固定该 K 并用 μ(X)<∞，得 sup‖f‖₁<∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-UI:reverse": {
+          "text": "[reverse] 若 sup‖f‖₁=C<∞ 且已有统一 δ，取 K>C/δ；μ(|f|>K)≤C/K<δ，故幅度尾积分一致小。对 [0,1] 上 n1_(0,1/n)，范数为 1，超水平集长度随 n 趋零，但对 n>K 尾积分恒为 1。有限总测度只用于正向的统一 L¹ 有界性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        }
+      }
+    },
+    "MU212:PL-UI": {
+      "target_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "content_hash": "095f90c694fe3f6968fe50d49d5c88f13f595d055b7f2056c6fd61211f6f2d0a",
+      "steps": {
+        "MU212:PL-UI:probability": {
+          "text": "[probability] 共同概率空间是有限测度的特例，应用 MU-UI 的尾部↔L¹ 有界且积分一致绝对连续。若变量定义在各自概率空间，尾部定义仍逐个适用；同一 K 和同一 δ 在各空间复用，范数界用每个总测度均为 1，反向用各自的 Chebyshev。尖峰反例范数统一但幅度尾不小。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-VITALI": {
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "content_hash": "216c1b3f4bffffcfd08c8c7500a12ee06a16108aff17a68ff19f8c088bfa90f7",
+      "steps": {
+        "MU212:MU-VITALI:forward": {
+          "text": "[forward] 设 μ(X)<∞，f_n 全局依测度趋于有限可测 f 且 {f_n} 幅度尾一致可积。由子列定理取 a.e. 收敛子列，Fatou 与统一 L¹ 界给 ‖f‖₁≤liminf_k‖f_{n_k}‖₁<∞。对误差 g_n=f_n−f，L¹ 统一有界；对小集用 ∫_E|g_n|≤∫_E|f_n|+∫_E|f|，前项由 UI 等价条件统一小，后项由单个积分绝对连续性小。于是 {g_n} 也 UI。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-VITALI:split": {
+          "text": "[split] 任给 ε>0，选 a>0 使 aμ(X)<ε/2。以误差族的一致绝对连续性选 δ，依测度收敛使 E_n={|g_n|>a} 的测度最终<δ，故 ‖g_n‖₁≤aμ(X)+∫_{E_n}|g_n|<ε。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 209
+        },
+        "MU212:MU-VITALI:reverse": {
+          "text": "[reverse] 若已 L¹ 收敛，Chebyshev 给依测度且范数统一有界。对 n≥N，用 ‖f_n−f‖₁<ε/2 和 f 的积分绝对连续性控制小集。有限个剩余 f_n 各选自己的 δ 后取最小，故一致绝对连续，UI 等价判据给尾控制。单凭依测度，尖峰反例失败；单凭 UI，交替常数 0、1 在正总测度空间不收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 319
+        }
+      }
+    },
+    "MU212:PL-VITALI": {
+      "target_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "content_hash": "6178f657d415b4bed5f549f1bee2e19b824c846a45044981876dc06a89c49350",
+      "steps": {
+        "MU212:PL-VITALI:finite": {
+          "text": "[finite] 在共同概率空间用 PL-UI 的尾部约定，μ(X)=1，依概率即全局依测度。套用有限测度 Vitali 的双向结论：若极限仅有限可测，a.e. 子列与 Fatou 先给其 L¹ 可积，再给 L¹ 收敛；反向给 UI 和依概率。最后 |EX_n−EX|≤E|X_n−X|。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-ESCAPE": {
+      "target_id": "mg:561970db-6640-5644-88d0-9196e605f25e",
+      "content_hash": "6ae5d297651cab8dee982dfb361ea066363345e0f5309c43bda698060a53ee03",
+      "steps": {
+        "MU212:MU-ESCAPE:examples": {
+          "text": "[examples] 在 ℝ 上 f_n=n⁻¹1_[0,n]，sup|f_n|=1/n，故一致且全局依测度趋零；K≥1 时幅度尾为零，‖f_n‖₁=1。任给有限测度 E，∫_{Eᶜ}|f_n|≥1−|E|/n→1，空间质量未统一集中。g_n=1_[n,n+1] 则 a.e. 和局部依测度趋零，但阈值 1/2 的全局水平集测度恒为 1。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-ESCAPE:criterion": {
+          "text": "[criterion] 设 f_n∈L¹、f 有限可测，在每个有限测度 E 上依测度收敛且限制族幅度 UI，并有空间尾：任给 ε>0 可取有限测度 E 使 sup_n∫_{Eᶜ}|f_n|<ε。取各 ε=2^{−j} 的 E_j，置 H_j=⋃_{i≤j}E_i、H=⋃H_j。H_j 上有限 Vitali 给 L¹ 收敛。H 外 ∫|f_n|=0 对每 n；任意有限测度子集上的依测度结论只在 μ 半有限时足以给 f=0 a.e. 于 H 外，因此本局部版本明确假设 μ 半有限（含 σ 有限）。对每 j，H_k∖H_j 上的 L¹ 收敛给 ∫_{H_k∖H_j}|f|≤2^{−j}，让 k↑∞ 得同一外部界。于是 f∈L¹ 且 ‖f_n−f‖₁≤‖f_n−f‖_{L¹(H_j)}+2·2^{−j}→0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 171
+        }
+      }
+    },
+    "MU212:PL-UIQ": {
+      "target_id": "mg:6df06649-be50-5223-ab22-89d64b1efb40",
+      "content_hash": "a37ec74a44a4b6d71f289b126351ca6161c89228e80f647a0fd01cbfb5141acf",
+      "steps": {
+        "MU212:PL-UIQ:moment": {
+          "text": "[moment] 在 |X_n|>K 上 |X_n|≤K^{1−q}|X_n|^q。若 sup E|X_n|^q=C<∞ 且 q>1，则尾≤K^{1−q}C→0。若共同 G∈L¹ 支配，则同一尾≤∫_{G>K}G→0，依概率时用概率 Vitali 得 L¹ 收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:PL-UIQ:exponents": {
+          "text": "[exponents] 若 X_n→X 依概率，a.e. 子列与 Fatou 给 E|X|^q≤C。对 1≤p<q，Y_n=|X_n−X|^p 依概率趋零，且以指数 q/p>1 有 E|Y_n|^{q/p}≤2^{q−1}(C+E|X|^q)。上一尾界给 Y_n UI，概率 Vitali 得 E Y_n→0，即 Lᵖ 收敛。若 |X_n|≤M，同样由子列得 |X|≤M，直接对每个有限 p 用有界 Y_n 的 UI，无需另选 q；也可取 q>p。p=q 一般失败：X_n=n^{1/q}1_(0,1/n)，q 矩恒为 1。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 134
+        }
+      }
+    },
+    "MU212:SM-OST-EXT": {
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "content_hash": "b84822a4cd014da193924eba3cc80d291bfa01af521127039375b96f1eb162ec",
+      "steps": {
+        "MU212:SM-OST-EXT:bounded": {
+          "text": "[bounded] 对每个 n 用有界停时 τ∧n 得 E M_{n∧τ}=E M₀。τ a.s. 有限，故停止列在每条这样的轨道上最终为 M_τ，概率收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:SM-OST-EXT:vitali": {
+          "text": "[vitali] 停止族 UI 时，概率 Vitali 给 M_τ∈L¹ 和 L¹ 收敛，因 |E(M_{n∧τ}−M_τ)|≤‖M_{n∧τ}−M_τ‖₁ 可交换期望。若 Z∈L¹，条件期望族也是 UI：设 X_G=E[Z|G]、A_G={|X_G|>K}∈G，则由正性与条件期望积分刻画 ∫_{A_G}|X_G|≤∫_{A_G}|Z|，并且 P(A_G)≤E|Z|/K；单个 Z 的绝对连续性给统一尾。此是获得 UI 的一个场景。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 81
+        },
+        "MU212:SM-OST-EXT:increments": {
+          "text": "[increments] 另一旧路线在增量统一有界且 Eτ<∞ 时用 |M_{n∧τ}|≤|M₀|+Cτ 和控制收敛。仅 Eτ<∞ 无法保证 UI：加倍下注有 Eτ=2，但每个 E M_n=0 而 E M_τ=1。一般 UI 鞅的 a.s. 极限需另用 Doob 收敛，本路线已由停时有限性得到点态极限。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 300
+        }
+      }
+    },
+    "MU212:HA-TRANSLATELP": {
+      "target_id": "mg:87ad1c8e-d47d-5345-9dd8-2c563a987803",
+      "content_hash": "aa600b57ea5f960e6653c7a25ffd0b8d496729fd15105ec6926cac78ccbb78db",
+      "steps": {
+        "MU212:HA-TRANSLATELP:translate": {
+          "text": "[translate] τ_h f(x)=f(x−h) 是 Lᵖ 等距。对 g∈C_c，|h|≤1 时差的支集落在共同紧集，g 一致连续使差的上确界趋零，故 Lᵖ 差趋零。取 g Lᵖ 逼近 f，三角不等式给 ‖τ_h f−f‖_p≤2‖f−g‖_p+‖τ_hg−g‖_p。对 1_[0,1]，每个小非零平移有正长度的对称差，L∞ 差为 1。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:HA-APPROX": {
+      "target_id": "mg:0728069d-ca49-5ceb-91a2-01e4d58bc97f",
+      "content_hash": "59e58083ab70a298bb444adfa548b3cb90ec3ccbfe900afcf5a9c11bbbb3fedd",
+      "steps": {
+        "MU212:HA-APPROX:scale": {
+          "text": "[scale] 沿用实轴三项条件：质量 1、L¹ 范数统一有界、每个固定邻域外的绝对质量趋零。任取 η∈L¹ 且 ∫η=1，置 η_ε(x)=ε⁻¹η(x/ε)。一元线性换元给 ∫η_ε=1、‖η_ε‖₁=‖η‖₁，邻域外积分等于 ∫_{|u|>δ/ε}|η(u)|du→0。非负是常见选择；一般有符号核使用绝对值控制。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:HA-APPROXLP": {
+      "target_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b",
+      "content_hash": "30d1e4b271da181096b1a6fe21b3250269d4284e62e417384ff3f144e6606bab",
+      "steps": {
+        "MU212:HA-APPROXLP:norm": {
+          "text": "[norm] 令 C=sup‖η_ε‖₁。由质量 1，η_ε*f−f=∫η_ε(y)(τ_y f−f)dy。积分范数界为 ∫|η_ε(y)|‖τ_y f−f‖_p dy：若 p=1 用 Tonelli；p>1 对非负积分 G(x)=∫|η_ε(y)||τ_y f(x)−f(x)|dy，令 G_j=min(G,j)1_{[-j,j]}，以 G_j^{p−1}/‖G_j‖_p^{p−1} 测试（零范数时直接跳过），再交换积分并用 Hölder，得同一界并可单调去截断。这个论证也保证卷积 a.e. 有定义（同法将差换为 τ_y f）。|y|≤δ 部分由 Lᵖ 平移连续性控制为 Cη（按需选 δ），尾部由 2‖f‖_p∫_{|y|>δ}|η_ε(y)| 控制，故有限 p 收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:HA-APPROXLP:sup": {
+          "text": "[sup] f 有界一致连续时，将上述范数界直接写在每个 x，近区用统一连续性，远区用 2‖f‖∞，得一致收敛。一般 L∞ 失败：对称均匀核 (2ε)⁻¹1_{[-ε,ε]} 卷积 1_{[0,∞)}，在零点两侧的误差本质上确界为 1/2。有限 p 的结论仅给依测度及 a.e. 子列；整列的逐点结论需要更多控制。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 341
+        }
+      }
+    },
+    "MU212:HA-MOLLIFIER": {
+      "target_id": "mg:f648f25e-9e12-5d1d-9548-562bebc238f4",
+      "content_hash": "c7c447507dc4a5a5eb96cde1a0589b1d15caf023fe2c5bbda37544a47b622b41",
+      "steps": {
+        "MU212:HA-MOLLIFIER:smooth": {
+          "text": "[smooth] 固定 x 的紧邻域 K，f∈L¹_loc。核 ρ_ε 的各阶导数在紧支撑内有界；当 x∈K，参与积分的 y 均落在共同紧集。按均值定理控制差商后用控制收敛，可反复把 x 导数移到核上；同一支配也给各阶导数连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:HA-MOLLIFIER:local": {
+          "text": "[local] 给紧集 K，取含其固定正距离邻域的有界区间 I，令 g=f1_I。紧支撑缩放核 ε 足够小时，在 K 上 ρ_ε*g=ρ_ε*f，且 g=f。g∈Lᵖ，按实轴近似恒等族定理得 K 上 Lᵖ 收敛。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 116
+        }
+      }
+    },
+    "MU212:HA-MOLLIFIER-P": {
+      "target_id": "mg:355b20a8-fa2a-563f-bf0f-b9df5049867d",
+      "content_hash": "2b581d6a8c9ae78e9c748d1266648c7efcd6582e2d03468bc329b1affa801427",
+      "steps": {
+        "MU212:HA-MOLLIFIER-P:details": {
+          "text": "[details] 局部计算写作 f_ε(x)=∫ρ_ε(x−y)f(y)dy。对任意紧 K，核支撑使所有 x∈K 附近只读取一个固定紧区间里的 f。每次用核一阶更高导数的上界乘 |f| 作差商支配，因此可以逐阶求导。局部 Lᵖ 逼近先在稍大的有界区间截断 f，再应用全局近似恒等估计。完整适用条件及证明见 HA-MOLLIFIER。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MU212:MU-POINTKERNEL": {
+      "target_id": "mg:5e5b1341-fdaa-5423-b93c-a06921a6bb6f",
+      "content_hash": "05907cd6ca0af1f3df3d0d36f761a8199be1baa2daace835181ea421b11b5740",
+      "steps": {
+        "MU212:MU-POINTKERNEL:bounded": {
+          "text": "[bounded] 设 η_ε 支撑于 B(0,cε)，‖η_ε‖∞≤Aε⁻ⁿ 且 ∫η_ε=1，允许符号。对局部可积 f 在每个有限值 Lebesgue 点 x，|η_ε*f(x)−f(x)|≤Aε⁻ⁿ∫_{B(x,cε)}|f(y)−f(x)|，右边是固定常数乘中心平均，故趋零。由微分定理此结论 a.e. 成立，适用于有界紧支撑缩放核。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MU212:MU-POINTKERNEL:counterexample": {
+          "text": "[counterexample] 仅有 L¹ 集中并不足够，甚至非负也会失败。在实轴令 I_n=(2⁻ⁿ,2⁻ⁿ+2^{−3n−2})，f=1_{⋃I_n} 且 f(0)=0。若 2^{−m}≤r<2^{−m+1}，则正半局部积分≤Σ_{n≥m}|I_n|=O(2^{−3m})，所以 0 是 Lebesgue 点。取 η_n=1_{−I_n}/|I_n|，归一化且支撑趋零，但 (η_n*f)(0)=1。可令连续参数 ε 落在 (1/(n+1),1/n] 时取 η_n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 173
+        }
+      }
+    },
+    "MU212:MU-ENDKERNEL": {
+      "target_id": "mg:43cde4a7-0986-5c38-8c2e-43730fb492e0",
+      "content_hash": "23543bde54330960207d02af601f3017d1757ee8d9cb4ba1657255e201697047",
+      "steps": {
+        "MU212:MU-ENDKERNEL:mass": {
+          "text": "[mass] K_n≥0，幂函数积分给 ∫₀¹K_n=1，且 0<δ<1 时 ∫₀^{1−δ}K_n=(1−δ)^{n+1}。设 f 连续于 [0,1]，令 M=‖f‖∞。把 ∫K_n(f−f(1)) 分成靠近 1 的区域和其补，绝对值≤sup_{[1−δ,1]}|f−f(1)|+2M(1−δ)^{n+1}。先选小 δ 再令 n→∞。这是区间上向端点 1 集中的概率密度，其积分作用弱趋于点质量 δ₁。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:266c0d7d-b3bc-58fd-a258-0153b2870283",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "strict_eligible": true,
+      "target_statement_hash": "a80f844a2419b010865d2b9a9dd8cf95f38bd20140543183a497122a48805a63",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MU212:MU-ABS",
+      "step_id": "MU212:MU-ABS:tail",
+      "step_text_hash": "876db58cc4c4957ee942cd873bf14e6dc0bf5cf3166262da2f1f415c0b658491",
+      "conditions": [
+        "任意测度空间；E 可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-5E30687070->MU-ABS",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 f∈L¹，|f|1_{|f|≤K} 随 K↑∞ 单调趋于 |f|，故单调收敛和积分有限性给 ∫_{|f|>K}|f|→0。取 K≥1 使尾积分<ε/2。"
+    },
+    {
+      "relation_id": "mg:7d0dbec9-b23d-5c49-bea3-fb47b0a05b5b",
+      "source_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+      "target_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f",
+      "strict_eligible": true,
+      "target_statement_hash": "26b1d6cabe96dd8cf6b90580dd2b27f55db04f2b87c7e8082ed775d805a26f36",
+      "source_version_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a@36e254e79cfc5c65cf7f650fe51923e03faea52215a158a93d808fae687285a8",
+      "route_id": "MU212:K-D201C84C07",
+      "step_id": "MU212:K-D201C84C07:decreasing",
+      "step_text_hash": "492a049ad3df169a36c913ace918182c19326a49de7313a9469a842a6102f600",
+      "conditions": [
+        "μ(X)<∞；函数有限值可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "MU212:relation:K-499F6E53CF->K-D201C84C07",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 B_N=⋃_{n≥N}{|f_n−f|>ε}。B_N 递减，交集包含于可测的收敛异常零集。因 μ(B_1)≤μ(X)<∞，用从上连续性得 μ(B_N)→0，继而 μ({|f_n−f|>ε})≤μ(B_n)→0。对无限空间限制到任意有限测度 E 仍成立；全局反例在依测度条目。"
+    },
+    {
+      "relation_id": "mg:ee4a2fba-364a-5e6e-9d54-7b2ef1523982",
+      "source_id": "mg:e39a02c0-c581-5910-802b-67459ec29977",
+      "target_id": "mg:d201c84c-0736-5b97-81b1-33a596124b9f",
+      "strict_eligible": true,
+      "target_statement_hash": "26b1d6cabe96dd8cf6b90580dd2b27f55db04f2b87c7e8082ed775d805a26f36",
+      "source_version_id": "mg:e39a02c0-c581-5910-802b-67459ec29977@bd34232e13a8c6c4bd0af1c75a09316ec6cc6a862cab049d1f440be70e810f9e",
+      "route_id": "MU212:K-D201C84C07",
+      "step_id": "MU212:K-D201C84C07:decreasing",
+      "step_text_hash": "492a049ad3df169a36c913ace918182c19326a49de7313a9469a842a6102f600",
+      "conditions": [
+        "μ(X)<∞；函数有限值可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-E39A02C0C5->K-D201C84C07",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 B_N=⋃_{n≥N}{|f_n−f|>ε}。B_N 递减，交集包含于可测的收敛异常零集。因 μ(B_1)≤μ(X)<∞，用从上连续性得 μ(B_N)→0，继而 μ({|f_n−f|>ε})≤μ(B_n)→0。对无限空间限制到任意有限测度 E 仍成立；全局反例在依测度条目。"
+    },
+    {
+      "relation_id": "mg:64c14c17-c6e8-567a-bbb3-4a556d1d2364",
+      "source_id": "mg:a7f9318b-1152-5566-b13c-f94d26f73504",
+      "target_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "strict_eligible": true,
+      "target_statement_hash": "f437ffb9f41b85d9ff0f95b065acb8cca9fe35dec8fc0642c5c7ef5efe8f24a1",
+      "source_version_id": "mg:a7f9318b-1152-5566-b13c-f94d26f73504@5d761bd19f0992b31bd0ca192499e05b1c6b3056405376342df25acd428a6b40",
+      "route_id": "MU212:K-73574302F5",
+      "step_id": "MU212:K-73574302F5:subsequence",
+      "step_text_hash": "4ae5432753414aa3c9d030e4c46e918b9d98b81aa788c7da20375076d8e691ed",
+      "conditions": [
+        "依测度收敛默认全局定义；有限测度条件逐条指定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "MU212:relation:K-A7F9318B11->K-73574302F5",
+      "verification_level": "written_use_checked",
+      "actual_use": "由全局依测度递增选择 n_k，使 E_k={|f_{n_k}−f|>2^{−k}} 满足 μ(E_k)<2^{−k}。第一 Borel–Cantelli 的测度论证明：μ(limsup E_k)≤μ(⋃_{k≥m}E_k)≤Σ_{k≥m}2^{−k}→0。其外对所有够大的 k 误差≤2^{−k}。无需有限总测度。"
+    },
+    {
+      "relation_id": "mg:9434b5ca-014d-5e0b-ad8f-e1f71eb3a069",
+      "source_id": "mg:e39a02c0-c581-5910-802b-67459ec29977",
+      "target_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "strict_eligible": true,
+      "target_statement_hash": "f437ffb9f41b85d9ff0f95b065acb8cca9fe35dec8fc0642c5c7ef5efe8f24a1",
+      "source_version_id": "mg:e39a02c0-c581-5910-802b-67459ec29977@bd34232e13a8c6c4bd0af1c75a09316ec6cc6a862cab049d1f440be70e810f9e",
+      "route_id": "MU212:K-73574302F5",
+      "step_id": "MU212:K-73574302F5:subsequence",
+      "step_text_hash": "4ae5432753414aa3c9d030e4c46e918b9d98b81aa788c7da20375076d8e691ed",
+      "conditions": [
+        "依测度收敛默认全局定义；有限测度条件逐条指定。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-E39A02C0C5->K-73574302F5",
+      "verification_level": "written_use_checked",
+      "actual_use": "由全局依测度递增选择 n_k，使 E_k={|f_{n_k}−f|>2^{−k}} 满足 μ(E_k)<2^{−k}。第一 Borel–Cantelli 的测度论证明：μ(limsup E_k)≤μ(⋃_{k≥m}E_k)≤Σ_{k≥m}2^{−k}→0。其外对所有够大的 k 误差≤2^{−k}。无需有限总测度。"
+    },
+    {
+      "relation_id": "mg:4dc315fd-8527-5c75-92ac-d907596b5c6b",
+      "source_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6",
+      "target_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "strict_eligible": true,
+      "target_statement_hash": "3291b6bb2a82caeaf1682a39c0e17e5e50d8212bb5e9e04bfe8161c718e210e9",
+      "source_version_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6@333fbed601ae996bb3dbcc5822898bf4780bd317b3affc4413253377a8c0e5e2",
+      "route_id": "MU212:K-3DAB76B37F",
+      "step_id": "MU212:K-3DAB76B37F:bound",
+      "step_text_hash": "44f795672d9225a266791c60ed76766624eca91c41c6e181b532ac56f13d0824",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MU212:relation:K-1BF7622A99->K-3DAB76B37F",
+      "verification_level": "written_use_checked",
+      "actual_use": "Chebyshev 给 μ(|f_n−f|>ε)≤ε^{−p}‖f_n−f‖_p^p→0。由全局依测度子列定理可得 a.e. 收敛子列；运算以任意可测代表作，改动可数列的代表只影响一个零集。"
+    },
+    {
+      "relation_id": "mg:b8169713-8b01-5086-91c4-310785a38879",
+      "source_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "target_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "strict_eligible": true,
+      "target_statement_hash": "3291b6bb2a82caeaf1682a39c0e17e5e50d8212bb5e9e04bfe8161c718e210e9",
+      "source_version_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e@f437ffb9f41b85d9ff0f95b065acb8cca9fe35dec8fc0642c5c7ef5efe8f24a1",
+      "route_id": "MU212:K-3DAB76B37F",
+      "step_id": "MU212:K-3DAB76B37F:bound",
+      "step_text_hash": "44f795672d9225a266791c60ed76766624eca91c41c6e181b532ac56f13d0824",
+      "conditions": [
+        "L^p的元素是可测函数按几乎处处相等取商，非原始点值函数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-7",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-73574302F5->K-3DAB76B37F",
+      "verification_level": "written_use_checked",
+      "actual_use": "Chebyshev 给 μ(|f_n−f|>ε)≤ε^{−p}‖f_n−f‖_p^p→0。由全局依测度子列定理可得 a.e. 收敛子列；运算以任意可测代表作，改动可数列的代表只影响一个零集。"
+    },
+    {
+      "relation_id": "mg:9cfdc0b2-0d40-5d5e-9819-0f3a5a295039",
+      "source_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a",
+      "target_id": "mg:9401c704-fb7a-5d52-8f33-965d4f779cbf",
+      "strict_eligible": true,
+      "target_statement_hash": "c9fda6b751f965a4c886754638f49e41c4ccd4b62246314e70385a25975192f5",
+      "source_version_id": "mg:499f6e53-cfd0-595f-93d6-859a346c2b5a@36e254e79cfc5c65cf7f650fe51923e03faea52215a158a93d808fae687285a8",
+      "route_id": "MU212:K-9401C704FB",
+      "step_id": "MU212:K-9401C704FB:uniform",
+      "step_text_hash": "cbaceacd0bdb25d9b659f715b6edd4d171b3f1c36df353ef69c24b0f0d25bcdf",
+      "conditions": [
+        "总测度有限；极限有限值，函数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "MU212:relation:K-499F6E53CF->K-9401C704FB",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 δ>0。对 m≥1，集合 B_{m,N}=⋃_{n≥N}{|f_n−f|>1/m} 随 N 递减至零测集。由有限测度下从上连续性，选 N_m 使 μ(B_{m,N_m})<δ2^{−m−1}。删去 E=⋃_m B_{m,N_m}，可数次可加给 μ(E)≤δ/2；在余集对每 m 及 n≥N_m 误差≤1/m，故一致收敛。"
+    },
+    {
+      "relation_id": "mg:f5d1606f-d9b2-500a-8ae0-9cae6fbf20d0",
+      "source_id": "mg:a7f9318b-1152-5566-b13c-f94d26f73504",
+      "target_id": "mg:9401c704-fb7a-5d52-8f33-965d4f779cbf",
+      "strict_eligible": true,
+      "target_statement_hash": "c9fda6b751f965a4c886754638f49e41c4ccd4b62246314e70385a25975192f5",
+      "source_version_id": "mg:a7f9318b-1152-5566-b13c-f94d26f73504@5d761bd19f0992b31bd0ca192499e05b1c6b3056405376342df25acd428a6b40",
+      "route_id": "MU212:K-9401C704FB",
+      "step_id": "MU212:K-9401C704FB:uniform",
+      "step_text_hash": "cbaceacd0bdb25d9b659f715b6edd4d171b3f1c36df353ef69c24b0f0d25bcdf",
+      "conditions": [
+        "总测度有限；极限有限值，函数可测。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "MU212:relation:K-A7F9318B11->K-9401C704FB",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 δ>0。对 m≥1，集合 B_{m,N}=⋃_{n≥N}{|f_n−f|>1/m} 随 N 递减至零测集。由有限测度下从上连续性，选 N_m 使 μ(B_{m,N_m})<δ2^{−m−1}。删去 E=⋃_m B_{m,N_m}，可数次可加给 μ(E)≤δ/2；在余集对每 m 及 n≥N_m 误差≤1/m，故一致收敛。"
+    },
+    {
+      "relation_id": "mg:5f6dcbe4-c634-5dc4-8666-d6633b2c63ef",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "strict_eligible": true,
+      "target_statement_hash": "3d6c30bd0885f82c0fdd004537dcba7007a0e0451103562659ef14834ad280f5",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "MU212:MU-MAX",
+      "step_id": "MU212:MU-MAX:open",
+      "step_text_hash": "419ae11e1b76c899860ae1c66add8094e561e4c8bdf1a9ba7a936ed6b3ff0cec",
+      "conditions": [
+        "欧氏 Lebesgue 测度；中心球；λ>0"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-DF39A3B5FF->MU-MAX",
+      "verification_level": "written_use_checked",
+      "actual_use": "对固定 r>0，x↦∫_{B(x,r)}|f| 连续：x_j→x 时球示性函数在球面外逐点收敛，球面零测（用厚度趋零的球壳）；全部球在共同有界球内，以其上的 |f| 支配。由控制收敛得到连续性，超水平集为开集。"
+    },
+    {
+      "relation_id": "mg:7149d5a6-1f2b-54ba-9be0-e5c93da3d8d0",
+      "source_id": "mg:76dc8539-cd49-59a2-8a84-cd1497a75ed9",
+      "target_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "strict_eligible": true,
+      "target_statement_hash": "3d6c30bd0885f82c0fdd004537dcba7007a0e0451103562659ef14834ad280f5",
+      "source_version_id": "mg:76dc8539-cd49-59a2-8a84-cd1497a75ed9@8bab3004ba1da384940605943e15f4acd199003f6a5aa9655631bff891d1767d",
+      "route_id": "MU212:MU-MAX",
+      "step_id": "MU212:MU-MAX:estimate",
+      "step_text_hash": "a44708878109624a268613531d2289022f43ab18bf80ac924e2328698da469c6",
+      "conditions": [
+        "欧氏 Lebesgue 测度；中心球；λ>0"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-COVER->MU-MAX",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 λ>0 与 R>0。取 K⊂{Mf>λ}∩B(0,R) 紧；对每个 x∈K 取其中心球平均>λ，紧性给有限子覆盖。用三倍球引理选不交 B_i，故 |K|≤3^nΣ|B_i|≤(3^n/λ)Σ∫_{B_i}|f|≤3^n‖f‖₁/λ。Lebesgue 内正则性给截断超水平集同样界，再用从下连续令 R→∞。"
+    },
+    {
+      "relation_id": "mg:fbb0e315-afef-5f15-8f65-ae0da712dca2",
+      "source_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "target_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "strict_eligible": true,
+      "target_statement_hash": "3d6c30bd0885f82c0fdd004537dcba7007a0e0451103562659ef14834ad280f5",
+      "source_version_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc@f845d0405344a710bed50a22db169a99fc6a6e6fad7d00049752b0c3fa6f3a1d",
+      "route_id": "MU212:MU-MAX",
+      "step_id": "MU212:MU-MAX:estimate",
+      "step_text_hash": "a44708878109624a268613531d2289022f43ab18bf80ac924e2328698da469c6",
+      "conditions": [
+        "欧氏 Lebesgue 测度；中心球；λ>0"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-2"
+      ],
+      "review_id": "MU212:relation:K-0EED966241->MU-MAX",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 λ>0 与 R>0。取 K⊂{Mf>λ}∩B(0,R) 紧；对每个 x∈K 取其中心球平均>λ，紧性给有限子覆盖。用三倍球引理选不交 B_i，故 |K|≤3^nΣ|B_i|≤(3^n/λ)Σ∫_{B_i}|f|≤3^n‖f‖₁/λ。Lebesgue 内正则性给截断超水平集同样界，再用从下连续令 R→∞。"
+    },
+    {
+      "relation_id": "mg:3062372d-a815-5019-9cbc-ea999401b696",
+      "source_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+      "target_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "strict_eligible": true,
+      "target_statement_hash": "3d6c30bd0885f82c0fdd004537dcba7007a0e0451103562659ef14834ad280f5",
+      "source_version_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2@3141ff7061ebf2091ce06da636e827a6e58b92dcdf3e889765d41a0a5db1855a",
+      "route_id": "MU212:MU-MAX",
+      "step_id": "MU212:MU-MAX:estimate",
+      "step_text_hash": "a44708878109624a268613531d2289022f43ab18bf80ac924e2328698da469c6",
+      "conditions": [
+        "欧氏 Lebesgue 测度；中心球；λ>0"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "MU212:relation:K-5AA397FB2F->MU-MAX",
+      "verification_level": "written_use_checked",
+      "actual_use": "给 λ>0 与 R>0。取 K⊂{Mf>λ}∩B(0,R) 紧；对每个 x∈K 取其中心球平均>λ，紧性给有限子覆盖。用三倍球引理选不交 B_i，故 |K|≤3^nΣ|B_i|≤(3^n/λ)Σ∫_{B_i}|f|≤3^n‖f‖₁/λ。Lebesgue 内正则性给截断超水平集同样界，再用从下连续令 R→∞。"
+    },
+    {
+      "relation_id": "mg:1ca72575-e02a-5aa0-a41e-fb9afa7e379a",
+      "source_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc",
+      "target_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "strict_eligible": true,
+      "target_statement_hash": "bb8ef3c06d66e7757b1033404af1fb959d5a8085d6feda6c61cb94ba53fc6085",
+      "source_version_id": "mg:0eed9662-4114-50a3-9bd1-caa62cb41adc@f845d0405344a710bed50a22db169a99fc6a6e6fad7d00049752b0c3fa6f3a1d",
+      "route_id": "MU212:MU-DENSITY",
+      "step_id": "MU212:MU-DENSITY:regular",
+      "step_text_hash": "7a913c194778322bc5baa23267a7abe80ea8b7609e48cdc13640d047792f93f7",
+      "conditions": [
+        "Lebesgue 测度；1≤p<∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-2"
+      ],
+      "review_id": "MU212:relation:K-0EED966241->MU-DENSITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限测度支集的简单函数在 Lᵖ 稠密。对有限测度 E，取紧 K⊂E、开 U⊃E，使 |U∖K| 任意小。若 K=∅ 且 |E| 小可取零函数；否则取有界开 V，K⊂V⊂U，使 K 距 V 的补为正。函数 ψ(x)=d(x,Vᶜ)/(d(x,Vᶜ)+d(x,K)) 连续，等于 1 于 K、在 V 外为 0、值在 [0,1] 且紧支撑。‖ψ−1_E‖_p^p≤|U∖K|，线性组合和三角不等式给 C_c 在任意有限 p 的稠密性。"
+    },
+    {
+      "relation_id": "mg:60618300-8327-5abb-a820-bf6c2e45efdd",
+      "source_id": "mg:1d518220-04a0-5187-9dd5-a817b0ddb277",
+      "target_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "strict_eligible": true,
+      "target_statement_hash": "bb8ef3c06d66e7757b1033404af1fb959d5a8085d6feda6c61cb94ba53fc6085",
+      "source_version_id": "mg:1d518220-04a0-5187-9dd5-a817b0ddb277@ae588d6efc95362061feb3bc20ee2d533ea1d2d28912936a02da757ce8a9691b",
+      "route_id": "MU212:MU-DENSITY",
+      "step_id": "MU212:MU-DENSITY:regular",
+      "step_text_hash": "7a913c194778322bc5baa23267a7abe80ea8b7609e48cdc13640d047792f93f7",
+      "conditions": [
+        "Lebesgue 测度；1≤p<∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MU212:relation:K-1D51822004->MU-DENSITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "有限测度支集的简单函数在 Lᵖ 稠密。对有限测度 E，取紧 K⊂E、开 U⊃E，使 |U∖K| 任意小。若 K=∅ 且 |E| 小可取零函数；否则取有界开 V，K⊂V⊂U，使 K 距 V 的补为正。函数 ψ(x)=d(x,Vᶜ)/(d(x,Vᶜ)+d(x,K)) 连续，等于 1 于 K、在 V 外为 0、值在 [0,1] 且紧支撑。‖ψ−1_E‖_p^p≤|U∖K|，线性组合和三角不等式给 C_c 在任意有限 p 的稠密性。"
+    },
+    {
+      "relation_id": "mg:43d0a811-96ad-522b-826a-54111bd5dd91",
+      "source_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb",
+      "target_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "strict_eligible": true,
+      "target_statement_hash": "6d0f51188243e87413bff5925b23afa7af5bf3055e4d7595deb64aaeec7f8909",
+      "source_version_id": "mg:369f51c9-e6e3-52b5-8397-2ad13fecc4fb@3d6c30bd0885f82c0fdd004537dcba7007a0e0451103562659ef14834ad280f5",
+      "route_id": "MU212:MU-DIFF",
+      "step_id": "MU212:MU-DIFF:null",
+      "step_text_hash": "77f70b7da1676ad6ddf590f4f17e0318a29ad30e01ba03d4303f0c06cf07c65b",
+      "conditions": [
+        "ℝⁿ Lebesgue 测度；f∈L¹_loc；可测代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-MAX->MU-DIFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "由极大弱型与 Chebyshev，|{D>λ}|≤[2(3^n+1)/λ]‖f−g‖₁。取 C_c 的 L¹ 逼近使右端趋零，再对 λ=1/j 取可数并，得 D=0 a.e.，普通平均的偏差也被绝对误差平均控制。"
+    },
+    {
+      "relation_id": "mg:fa593aa2-e311-5a98-93cc-dc4cadeb4f9b",
+      "source_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "target_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "strict_eligible": true,
+      "target_statement_hash": "6d0f51188243e87413bff5925b23afa7af5bf3055e4d7595deb64aaeec7f8909",
+      "source_version_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0@bb8ef3c06d66e7757b1033404af1fb959d5a8085d6feda6c61cb94ba53fc6085",
+      "route_id": "MU212:MU-DIFF",
+      "step_id": "MU212:MU-DIFF:null",
+      "step_text_hash": "77f70b7da1676ad6ddf590f4f17e0318a29ad30e01ba03d4303f0c06cf07c65b",
+      "conditions": [
+        "ℝⁿ Lebesgue 测度；f∈L¹_loc；可测代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-DENSITY->MU-DIFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "由极大弱型与 Chebyshev，|{D>λ}|≤[2(3^n+1)/λ]‖f−g‖₁。取 C_c 的 L¹ 逼近使右端趋零，再对 λ=1/j 取可数并，得 D=0 a.e.，普通平均的偏差也被绝对误差平均控制。"
+    },
+    {
+      "relation_id": "mg:3d0bf1db-7f58-5369-aea8-5c525738549f",
+      "source_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6",
+      "target_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "strict_eligible": true,
+      "target_statement_hash": "6d0f51188243e87413bff5925b23afa7af5bf3055e4d7595deb64aaeec7f8909",
+      "source_version_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6@333fbed601ae996bb3dbcc5822898bf4780bd317b3affc4413253377a8c0e5e2",
+      "route_id": "MU212:MU-DIFF",
+      "step_id": "MU212:MU-DIFF:null",
+      "step_text_hash": "77f70b7da1676ad6ddf590f4f17e0318a29ad30e01ba03d4303f0c06cf07c65b",
+      "conditions": [
+        "ℝⁿ Lebesgue 测度；f∈L¹_loc；可测代表"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MU212:relation:K-1BF7622A99->MU-DIFF",
+      "verification_level": "written_use_checked",
+      "actual_use": "由极大弱型与 Chebyshev，|{D>λ}|≤[2(3^n+1)/λ]‖f−g‖₁。取 C_c 的 L¹ 逼近使右端趋零，再对 λ=1/j 取可数并，得 D=0 a.e.，普通平均的偏差也被绝对误差平均控制。"
+    },
+    {
+      "relation_id": "mg:df801b9e-432d-54a4-90cd-67c6f0e9d41e",
+      "source_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "target_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+      "strict_eligible": true,
+      "target_statement_hash": "ae9f63db3cfa7de456a8bf5f2c79705ec499aa4ee0b198f46f4d264928da8851",
+      "source_version_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a@a80f844a2419b010865d2b9a9dd8cf95f38bd20140543183a497122a48805a63",
+      "route_id": "MU212:MU-PRIMITIVE",
+      "step_id": "MU212:MU-PRIMITIVE:intervals",
+      "step_text_hash": "1542e93453baaad9a66962f223227601ca0bc5ad1bae57224cf93f3a77f1db0a",
+      "conditions": [
+        "a 与 x 在同一实开区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-ABS->MU-PRIMITIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在任一紧区间内 F(x)=∫_a^x f。有限不交区间 (u_i,v_i) 上 Σ|F(v_i)−F(u_i)|≤∫_{⋃(u_i,v_i)}|f|；总长度够小由单个积分的绝对连续性变小，所以 F 在该区间绝对连续。"
+    },
+    {
+      "relation_id": "mg:605b49b3-178d-51a6-b633-28b90bcf5144",
+      "source_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "target_id": "mg:98cd2ff2-9bab-5a00-ba77-f47c7e59937e",
+      "strict_eligible": true,
+      "target_statement_hash": "ae9f63db3cfa7de456a8bf5f2c79705ec499aa4ee0b198f46f4d264928da8851",
+      "source_version_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d@6d0f51188243e87413bff5925b23afa7af5bf3055e4d7595deb64aaeec7f8909",
+      "route_id": "MU212:MU-PRIMITIVE",
+      "step_id": "MU212:MU-PRIMITIVE:differentiate",
+      "step_text_hash": "68c364a36bca317e71b44affd866dceddbe9566a7e944410a62a8a09784412f4",
+      "conditions": [
+        "a 与 x 在同一实开区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-DIFF->MU-PRIMITIVE",
+      "verification_level": "written_use_checked",
+      "actual_use": "在一维 Lebesgue 点 x，对正负 h 用有向积分，|[F(x+h)−F(x)]/h−f(x)|≤(1/|h|)∫_{x−|h|}^{x+|h|}|f(t)−f(x)|，右端是中心平均的两倍，趋零。故 a.e. 求导；连续的 f 在每个内点都直接满足局部平均条件。本路线从给定密度构造原函数，未使用绝对连续函数积分表示的逆向定理。"
+    },
+    {
+      "relation_id": "mg:3ebe3710-d266-5168-ac26-08227e7da8fc",
+      "source_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6",
+      "target_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+      "strict_eligible": true,
+      "target_statement_hash": "de716d07c4b7e90b4617ee7fcec3add24141fe5e782cb334a35accdc463e466a",
+      "source_version_id": "mg:1bf7622a-999c-5076-b318-1169053b8ca6@333fbed601ae996bb3dbcc5822898bf4780bd317b3affc4413253377a8c0e5e2",
+      "route_id": "MU212:MU-UI",
+      "step_id": "MU212:MU-UI:reverse",
+      "step_text_hash": "238ac93440a83345202f2f942450ffad3d7475d86a53beece1b0633041576492",
+      "conditions": [
+        "μ(X)<∞；每个函数属 L¹"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MU212:relation:K-1BF7622A99->MU-UI",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 sup‖f‖₁=C<∞ 且已有统一 δ，取 K>C/δ；μ(|f|>K)≤C/K<δ，故幅度尾积分一致小。对 [0,1] 上 n1_(0,1/n)，范数为 1，超水平集长度随 n 趋零，但对 n>K 尾积分恒为 1。有限总测度只用于正向的统一 L¹ 有界性。"
+    },
+    {
+      "relation_id": "mg:39b69aed-b788-57b1-b676-feda4232fe94",
+      "source_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+      "target_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "strict_eligible": true,
+      "target_statement_hash": "c714f52f2fd1199029842975f75b5c6d483ef8c0050fa6b2d059a348c983d3aa",
+      "source_version_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093@de716d07c4b7e90b4617ee7fcec3add24141fe5e782cb334a35accdc463e466a",
+      "route_id": "MU212:PL-UI",
+      "step_id": "MU212:PL-UI:probability",
+      "step_text_hash": "095f90c694fe3f6968fe50d49d5c88f13f595d055b7f2056c6fd61211f6f2d0a",
+      "conditions": [
+        "每个X_i∈L¹；本批只概率测度"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-UI->PL-UI",
+      "verification_level": "written_use_checked",
+      "actual_use": "共同概率空间是有限测度的特例，应用 MU-UI 的尾部↔L¹ 有界且积分一致绝对连续。若变量定义在各自概率空间，尾部定义仍逐个适用；同一 K 和同一 δ 在各空间复用，范数界用每个总测度均为 1，反向用各自的 Chebyshev。尖峰反例范数统一但幅度尾不小。"
+    },
+    {
+      "relation_id": "mg:4bac600c-a7f6-58a2-bca4-2041638de182",
+      "source_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:e0c7f217-3862-5293-8032-d0fc28c3b093@de716d07c4b7e90b4617ee7fcec3add24141fe5e782cb334a35accdc463e466a",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:forward",
+      "step_text_hash": "7dccc6a754362c17f7b4aa78ea61459cee73d74bd12ad190bf52bc770fe882b7",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-UI->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 μ(X)<∞，f_n 全局依测度趋于有限可测 f 且 {f_n} 幅度尾一致可积。由子列定理取 a.e. 收敛子列，Fatou 与统一 L¹ 界给 ‖f‖₁≤liminf_k‖f_{n_k}‖₁<∞。对误差 g_n=f_n−f，L¹ 统一有界；对小集用 ∫_E|g_n|≤∫_E|f_n|+∫_E|f|，前项由 UI 等价条件统一小，后项由单个积分绝对连续性小。于是 {g_n} 也 UI。"
+    },
+    {
+      "relation_id": "mg:c7317182-9673-5386-b4ae-6ae611afc005",
+      "source_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a@a80f844a2419b010865d2b9a9dd8cf95f38bd20140543183a497122a48805a63",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:forward",
+      "step_text_hash": "7dccc6a754362c17f7b4aa78ea61459cee73d74bd12ad190bf52bc770fe882b7",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-ABS->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 μ(X)<∞，f_n 全局依测度趋于有限可测 f 且 {f_n} 幅度尾一致可积。由子列定理取 a.e. 收敛子列，Fatou 与统一 L¹ 界给 ‖f‖₁≤liminf_k‖f_{n_k}‖₁<∞。对误差 g_n=f_n−f，L¹ 统一有界；对小集用 ∫_E|g_n|≤∫_E|f_n|+∫_E|f|，前项由 UI 等价条件统一小，后项由单个积分绝对连续性小。于是 {g_n} 也 UI。"
+    },
+    {
+      "relation_id": "mg:b79dd4ca-6953-5d52-8493-b9a09248ffc9",
+      "source_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e@f437ffb9f41b85d9ff0f95b065acb8cca9fe35dec8fc0642c5c7ef5efe8f24a1",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:forward",
+      "step_text_hash": "7dccc6a754362c17f7b4aa78ea61459cee73d74bd12ad190bf52bc770fe882b7",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-73574302F5->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 μ(X)<∞，f_n 全局依测度趋于有限可测 f 且 {f_n} 幅度尾一致可积。由子列定理取 a.e. 收敛子列，Fatou 与统一 L¹ 界给 ‖f‖₁≤liminf_k‖f_{n_k}‖₁<∞。对误差 g_n=f_n−f，L¹ 统一有界；对小集用 ∫_E|g_n|≤∫_E|f_n|+∫_E|f|，前项由 UI 等价条件统一小，后项由单个积分绝对连续性小。于是 {g_n} 也 UI。"
+    },
+    {
+      "relation_id": "mg:b96ef2e0-03fe-581c-bdb1-8b328325aadb",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:forward",
+      "step_text_hash": "7dccc6a754362c17f7b4aa78ea61459cee73d74bd12ad190bf52bc770fe882b7",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-B8DD37D89F->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 μ(X)<∞，f_n 全局依测度趋于有限可测 f 且 {f_n} 幅度尾一致可积。由子列定理取 a.e. 收敛子列，Fatou 与统一 L¹ 界给 ‖f‖₁≤liminf_k‖f_{n_k}‖₁<∞。对误差 g_n=f_n−f，L¹ 统一有界；对小集用 ∫_E|g_n|≤∫_E|f_n|+∫_E|f|，前项由 UI 等价条件统一小，后项由单个积分绝对连续性小。于是 {g_n} 也 UI。"
+    },
+    {
+      "relation_id": "mg:1717c281-bfaf-5c44-b8c5-c52e2433de4d",
+      "source_id": "mg:e39a02c0-c581-5910-802b-67459ec29977",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:e39a02c0-c581-5910-802b-67459ec29977@bd34232e13a8c6c4bd0af1c75a09316ec6cc6a862cab049d1f440be70e810f9e",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:split",
+      "step_text_hash": "c8e0f4daf7cec4264d67326bb70be3d6d3bff147db208b1957521bf3beb604f9",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-E39A02C0C5->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "任给 ε>0，选 a>0 使 aμ(X)<ε/2。以误差族的一致绝对连续性选 δ，依测度收敛使 E_n={|g_n|>a} 的测度最终<δ，故 ‖g_n‖₁≤aμ(X)+∫_{E_n}|g_n|<ε。"
+    },
+    {
+      "relation_id": "mg:98e5e6e9-0996-5fd8-8b8e-7f4e4e7b8f79",
+      "source_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "target_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "strict_eligible": true,
+      "target_statement_hash": "937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "source_version_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f@3291b6bb2a82caeaf1682a39c0e17e5e50d8212bb5e9e04bfe8161c718e210e9",
+      "route_id": "MU212:MU-VITALI",
+      "step_id": "MU212:MU-VITALI:reverse",
+      "step_text_hash": "78f8de702f2adb67f3ab685f45e87fbd968fbea73c81d57e1deb5124a14aa80a",
+      "conditions": [
+        "μ(X)<∞；f_n∈L¹；极限有限可测"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:driver",
+        "v13:hunter-measure-7"
+      ],
+      "review_id": "MU212:relation:K-3DAB76B37F->MU-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "若已 L¹ 收敛，Chebyshev 给依测度且范数统一有界。对 n≥N，用 ‖f_n−f‖₁<ε/2 和 f 的积分绝对连续性控制小集。有限个剩余 f_n 各选自己的 δ 后取最小，故一致绝对连续，UI 等价判据给尾控制。单凭依测度，尖峰反例失败；单凭 UI，交替常数 0、1 在正总测度空间不收敛。"
+    },
+    {
+      "relation_id": "mg:9d919475-8fab-5f47-ad7c-19b3b4950805",
+      "source_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "target_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "strict_eligible": true,
+      "target_statement_hash": "3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "source_version_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d@c714f52f2fd1199029842975f75b5c6d483ef8c0050fa6b2d059a348c983d3aa",
+      "route_id": "MU212:PL-VITALI",
+      "step_id": "MU212:PL-VITALI:finite",
+      "step_text_hash": "6178f657d415b4bed5f549f1bee2e19b824c846a45044981876dc06a89c49350",
+      "conditions": [
+        "实可积序列；共同空间；UI不是单纯L¹有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "analysis201:measure",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:PL-UI->PL-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "在共同概率空间用 PL-UI 的尾部约定，μ(X)=1，依概率即全局依测度。套用有限测度 Vitali 的双向结论：若极限仅有限可测，a.e. 子列与 Fatou 先给其 L¹ 可积，再给 L¹ 收敛；反向给 UI 和依概率。最后 |EX_n−EX|≤E|X_n−X|。"
+    },
+    {
+      "relation_id": "mg:f798cafa-2406-5a25-9218-3ee6b1665e4a",
+      "source_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "target_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "strict_eligible": true,
+      "target_statement_hash": "3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "source_version_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6@937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "route_id": "MU212:PL-VITALI",
+      "step_id": "MU212:PL-VITALI:finite",
+      "step_text_hash": "6178f657d415b4bed5f549f1bee2e19b824c846a45044981876dc06a89c49350",
+      "conditions": [
+        "实可积序列；共同空间；UI不是单纯L¹有界"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "analysis201:measure",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-VITALI->PL-VITALI",
+      "verification_level": "written_use_checked",
+      "actual_use": "在共同概率空间用 PL-UI 的尾部约定，μ(X)=1，依概率即全局依测度。套用有限测度 Vitali 的双向结论：若极限仅有限可测，a.e. 子列与 Fatou 先给其 L¹ 可积，再给 L¹ 收敛；反向给 UI 和依概率。最后 |EX_n−EX|≤E|X_n−X|。"
+    },
+    {
+      "relation_id": "mg:75447d49-f772-5667-a67e-60e81a6cb66e",
+      "source_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6",
+      "target_id": "mg:561970db-6640-5644-88d0-9196e605f25e",
+      "strict_eligible": true,
+      "target_statement_hash": "6d4838a96d6cf7ddbf3c98792b79bf8efde3dc2b3a90fc8b322afdd7c3d2b807",
+      "source_version_id": "mg:a6f120fc-18f8-584c-87f3-8d0f6dc4eee6@937087b3028969f11d71ef0f900c37f462ed9bde9a9caf63e1232e7b62d4fb74",
+      "route_id": "MU212:MU-ESCAPE",
+      "step_id": "MU212:MU-ESCAPE:criterion",
+      "step_text_hash": "17ddf13ce86c86c6eedadb263d03c594e6a85c9e260720d6b2c3f2171fd8e021",
+      "conditions": [
+        "f_n∈L¹；f 有限可测；半有限即正测度集含正的有限测度子集"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:general",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-VITALI->MU-ESCAPE",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f_n∈L¹、f 有限可测，在每个有限测度 E 上依测度收敛且限制族幅度 UI，并有空间尾：任给 ε>0 可取有限测度 E 使 sup_n∫_{Eᶜ}|f_n|<ε。取各 ε=2^{−j} 的 E_j，置 H_j=⋃_{i≤j}E_i、H=⋃H_j。H_j 上有限 Vitali 给 L¹ 收敛。H 外 ∫|f_n|=0 对每 n；任意有限测度子集上的依测度结论只在 μ 半有限时足以给 f=0 a.e. 于 H 外，因此本局部版本明确假设 μ 半有限（含 σ 有限）。对每 j，H_k∖H_j 上的 L¹ 收敛给 ∫_{H_k∖H_j}|f|≤2^{−j}，让 k↑∞ 得同一外部界。于是 f∈L¹ 且 ‖f_n−f‖₁≤‖f_n−f‖_{L¹(H_j)}+2·2^{−j}→0。"
+    },
+    {
+      "relation_id": "mg:a5e8995d-9dc6-56e1-b4b5-1b894c7124d3",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:561970db-6640-5644-88d0-9196e605f25e",
+      "strict_eligible": true,
+      "target_statement_hash": "6d4838a96d6cf7ddbf3c98792b79bf8efde3dc2b3a90fc8b322afdd7c3d2b807",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MU212:MU-ESCAPE",
+      "step_id": "MU212:MU-ESCAPE:criterion",
+      "step_text_hash": "17ddf13ce86c86c6eedadb263d03c594e6a85c9e260720d6b2c3f2171fd8e021",
+      "conditions": [
+        "f_n∈L¹；f 有限可测；半有限即正测度集含正的有限测度子集"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:general",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-5E30687070->MU-ESCAPE",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f_n∈L¹、f 有限可测，在每个有限测度 E 上依测度收敛且限制族幅度 UI，并有空间尾：任给 ε>0 可取有限测度 E 使 sup_n∫_{Eᶜ}|f_n|<ε。取各 ε=2^{−j} 的 E_j，置 H_j=⋃_{i≤j}E_i、H=⋃H_j。H_j 上有限 Vitali 给 L¹ 收敛。H 外 ∫|f_n|=0 对每 n；任意有限测度子集上的依测度结论只在 μ 半有限时足以给 f=0 a.e. 于 H 外，因此本局部版本明确假设 μ 半有限（含 σ 有限）。对每 j，H_k∖H_j 上的 L¹ 收敛给 ∫_{H_k∖H_j}|f|≤2^{−j}，让 k↑∞ 得同一外部界。于是 f∈L¹ 且 ‖f_n−f‖₁≤‖f_n−f‖_{L¹(H_j)}+2·2^{−j}→0。"
+    },
+    {
+      "relation_id": "mg:fc3161b2-f9f5-573c-b588-92a0d95244d0",
+      "source_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a",
+      "target_id": "mg:6df06649-be50-5223-ab22-89d64b1efb40",
+      "strict_eligible": true,
+      "target_statement_hash": "aba5874bf8dac2633e0b9e317bd14740789255e8779ce7acc2ec84a74f5c77ff",
+      "source_version_id": "mg:c4b01f44-3b00-5269-b7b3-ed530e99613a@a80f844a2419b010865d2b9a9dd8cf95f38bd20140543183a497122a48805a63",
+      "route_id": "MU212:PL-UIQ",
+      "step_id": "MU212:PL-UIQ:moment",
+      "step_text_hash": "e49935643a3e9b9b9e382a7cd26ac53a9b5e9241a6e50e675f12905fdb1596be",
+      "conditions": [
+        "共同空间用于收敛；有限p；不推广到L∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:MU-ABS->PL-UIQ",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 |X_n|>K 上 |X_n|≤K^{1−q}|X_n|^q。若 sup E|X_n|^q=C<∞ 且 q>1，则尾≤K^{1−q}C→0。若共同 G∈L¹ 支配，则同一尾≤∫_{G>K}G→0，依概率时用概率 Vitali 得 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:3d58e64b-9f11-52c6-b5f6-51c0265eff2e",
+      "source_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "target_id": "mg:6df06649-be50-5223-ab22-89d64b1efb40",
+      "strict_eligible": true,
+      "target_statement_hash": "aba5874bf8dac2633e0b9e317bd14740789255e8779ce7acc2ec84a74f5c77ff",
+      "source_version_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9@3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "route_id": "MU212:PL-UIQ",
+      "step_id": "MU212:PL-UIQ:moment",
+      "step_text_hash": "e49935643a3e9b9b9e382a7cd26ac53a9b5e9241a6e50e675f12905fdb1596be",
+      "conditions": [
+        "共同空间用于收敛；有限p；不推广到L∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "mu:driver",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:PL-VITALI->PL-UIQ",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 |X_n|>K 上 |X_n|≤K^{1−q}|X_n|^q。若 sup E|X_n|^q=C<∞ 且 q>1，则尾≤K^{1−q}C→0。若共同 G∈L¹ 支配，则同一尾≤∫_{G>K}G→0，依概率时用概率 Vitali 得 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:ad0d25bd-4535-560b-a78a-be3ae4037a45",
+      "source_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e",
+      "target_id": "mg:6df06649-be50-5223-ab22-89d64b1efb40",
+      "strict_eligible": true,
+      "target_statement_hash": "aba5874bf8dac2633e0b9e317bd14740789255e8779ce7acc2ec84a74f5c77ff",
+      "source_version_id": "mg:73574302-f598-589b-a2c7-bed1d0e1459e@f437ffb9f41b85d9ff0f95b065acb8cca9fe35dec8fc0642c5c7ef5efe8f24a1",
+      "route_id": "MU212:PL-UIQ",
+      "step_id": "MU212:PL-UIQ:exponents",
+      "step_text_hash": "7bf5723df8f3fe76ee3f8437916e3aba05c6a5986acf63cd924d87f6d88192b9",
+      "conditions": [
+        "共同空间用于收敛；有限p；不推广到L∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "mu:driver",
+        "v13:wilkins-convergence",
+        "v13:hunter-measure-4"
+      ],
+      "review_id": "MU212:relation:K-73574302F5->PL-UIQ",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 X_n→X 依概率，a.e. 子列与 Fatou 给 E|X|^q≤C。对 1≤p<q，Y_n=|X_n−X|^p 依概率趋零，且以指数 q/p>1 有 E|Y_n|^{q/p}≤2^{q−1}(C+E|X|^q)。上一尾界给 Y_n UI，概率 Vitali 得 E Y_n→0，即 Lᵖ 收敛。若 |X_n|≤M，同样由子列得 |X|≤M，直接对每个有限 p 用有界 Y_n 的 UI，无需另选 q；也可取 q>p。p=q 一般失败：X_n=n^{1/q}1_(0,1/n)，q 矩恒为 1。"
+    },
+    {
+      "relation_id": "mg:f8b04c60-62a1-5daf-a366-b1d28f26cd77",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:6df06649-be50-5223-ab22-89d64b1efb40",
+      "strict_eligible": true,
+      "target_statement_hash": "aba5874bf8dac2633e0b9e317bd14740789255e8779ce7acc2ec84a74f5c77ff",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "MU212:PL-UIQ",
+      "step_id": "MU212:PL-UIQ:exponents",
+      "step_text_hash": "7bf5723df8f3fe76ee3f8437916e3aba05c6a5986acf63cd924d87f6d88192b9",
+      "conditions": [
+        "共同空间用于收敛；有限p；不推广到L∞"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v16l:durrett",
+        "mu:driver",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-B8DD37D89F->PL-UIQ",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 X_n→X 依概率，a.e. 子列与 Fatou 给 E|X|^q≤C。对 1≤p<q，Y_n=|X_n−X|^p 依概率趋零，且以指数 q/p>1 有 E|Y_n|^{q/p}≤2^{q−1}(C+E|X|^q)。上一尾界给 Y_n UI，概率 Vitali 得 E Y_n→0，即 Lᵖ 收敛。若 |X_n|≤M，同样由子列得 |X|≤M，直接对每个有限 p 用有界 Y_n 的 UI，无需另选 q；也可取 q>p。p=q 一般失败：X_n=n^{1/q}1_(0,1/n)，q 矩恒为 1。"
+    },
+    {
+      "relation_id": "mg:c7d83846-33ac-5a26-9406-bd37d4b39494",
+      "source_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4@6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "route_id": "MU212:SM-OST-EXT",
+      "step_id": "MU212:SM-OST-EXT:bounded",
+      "step_text_hash": "27d41180c8fd6470c34df3fc7b82108bcbf07fe5df4e6b5dac165560dc40180d",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui",
+        "mart:ost"
+      ],
+      "review_id": "MU212:relation:SM-OST->SM-OST-EXT",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个 n 用有界停时 τ∧n 得 E M_{n∧τ}=E M₀。τ a.s. 有限，故停止列在每条这样的轨道上最终为 M_τ，概率收敛。"
+    },
+    {
+      "relation_id": "mg:dbf1d9ac-228a-574a-af43-5a82d7608742",
+      "source_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:2749af10-e0dc-5e8f-ac28-4747c3b903d9@3eb80004d5b7b4025a9f3ec645ee48a44335b9876d8847cbe7e7815f26b5c1cf",
+      "route_id": "MU212:SM-OST-EXT",
+      "step_id": "MU212:SM-OST-EXT:vitali",
+      "step_text_hash": "df0ca7b9200a6c2a525cf7698798ccad8aa7f6118a98669f44d2732e8c3872ea",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui",
+        "v16l:durrett",
+        "analysis201:measure",
+        "mu:driver"
+      ],
+      "review_id": "MU212:relation:PL-VITALI->SM-OST-EXT",
+      "verification_level": "written_use_checked",
+      "actual_use": "停止族 UI 时，概率 Vitali 给 M_τ∈L¹ 和 L¹ 收敛，因 |E(M_{n∧τ}−M_τ)|≤‖M_{n∧τ}−M_τ‖₁ 可交换期望。若 Z∈L¹，条件期望族也是 UI：设 X_G=E[Z|G]、A_G={|X_G|>K}∈G，则由正性与条件期望积分刻画 ∫_{A_G}|X_G|≤∫_{A_G}|Z|，并且 P(A_G)≤E|Z|/K；单个 Z 的绝对连续性给统一尾。此是获得 UI 的一个场景。"
+    },
+    {
+      "relation_id": "mg:eba5b080-e08a-5e70-b19b-5dd300710daa",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "MU212:SM-OST-EXT",
+      "step_id": "MU212:SM-OST-EXT:increments",
+      "step_text_hash": "bc4a98f774008262372df8da4c047c325aaa77ebb82f09c29e0ac97144bb432f",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-DF39A3B5FF->SM-OST-EXT",
+      "verification_level": "written_use_checked",
+      "actual_use": "另一旧路线在增量统一有界且 Eτ<∞ 时用 |M_{n∧τ}|≤|M₀|+Cτ 和控制收敛。仅 Eτ<∞ 无法保证 UI：加倍下注有 Eτ=2，但每个 E M_n=0 而 E M_τ=1。一般 UI 鞅的 a.s. 极限需另用 Doob 收敛，本路线已由停时有限性得到点态极限。"
+    },
+    {
+      "relation_id": "mg:d0ae9082-2cf4-59e0-a500-af00c1fbbd37",
+      "source_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0",
+      "target_id": "mg:87ad1c8e-d47d-5345-9dd8-2c563a987803",
+      "strict_eligible": true,
+      "target_statement_hash": "972f8c165b6301417c5702fd1d48eadd53a03d5fe8001cd907e368daac63271b",
+      "source_version_id": "mg:2df9aeb3-1816-5eb4-bb87-60c456935ca0@bb8ef3c06d66e7757b1033404af1fb959d5a8085d6feda6c61cb94ba53fc6085",
+      "route_id": "MU212:HA-TRANSLATELP",
+      "step_id": "MU212:HA-TRANSLATELP:translate",
+      "step_text_hash": "aa600b57ea5f960e6653c7a25ffd0b8d496729fd15105ec6926cac78ccbb78db",
+      "conditions": [
+        "p有限；实轴；a.e.范数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter",
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-DENSITY->HA-TRANSLATELP",
+      "verification_level": "written_use_checked",
+      "actual_use": "τ_h f(x)=f(x−h) 是 Lᵖ 等距。对 g∈C_c，|h|≤1 时差的支集落在共同紧集，g 一致连续使差的上确界趋零，故 Lᵖ 差趋零。取 g Lᵖ 逼近 f，三角不等式给 ‖τ_h f−f‖_p≤2‖f−g‖_p+‖τ_hg−g‖_p。对 1_[0,1]，每个小非零平移有正长度的对称差，L∞ 差为 1。"
+    },
+    {
+      "relation_id": "mg:94d4cb65-5c2f-5bb7-8d87-d25a0ccb96e9",
+      "source_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "target_id": "mg:0728069d-ca49-5ceb-91a2-01e4d58bc97f",
+      "strict_eligible": true,
+      "target_statement_hash": "19817380f262f794aa54f83423d4c568c582d2e40122edaf8ab3262864100d9e",
+      "source_version_id": "mg:5150703c-be14-5a30-a23e-154893a74806@a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "route_id": "MU212:HA-APPROX",
+      "step_id": "MU212:HA-APPROX:scale",
+      "step_text_hash": "59e58083ab70a298bb444adfa548b3cb90ec3ccbfe900afcf5a9c11bbbb3fedd",
+      "conditions": [
+        "ε↓0；Lebesgue实轴"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter",
+        "cb:change"
+      ],
+      "review_id": "MU212:relation:K-5150703CBE->HA-APPROX",
+      "verification_level": "written_use_checked",
+      "actual_use": "沿用实轴三项条件：质量 1、L¹ 范数统一有界、每个固定邻域外的绝对质量趋零。任取 η∈L¹ 且 ∫η=1，置 η_ε(x)=ε⁻¹η(x/ε)。一元线性换元给 ∫η_ε=1、‖η_ε‖₁=‖η‖₁，邻域外积分等于 ∫_{|u|>δ/ε}|η(u)|du→0。非负是常见选择；一般有符号核使用绝对值控制。"
+    },
+    {
+      "relation_id": "mg:fab1a3b1-afe8-5a2c-b5d6-5cc48babe987",
+      "source_id": "mg:87ad1c8e-d47d-5345-9dd8-2c563a987803",
+      "target_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b",
+      "strict_eligible": true,
+      "target_statement_hash": "85075d3711a48e4b5c5994eade34977bda7737561e858bbd8b5672ed33ecd9f7",
+      "source_version_id": "mg:87ad1c8e-d47d-5345-9dd8-2c563a987803@972f8c165b6301417c5702fd1d48eadd53a03d5fe8001cd907e368daac63271b",
+      "route_id": "MU212:HA-APPROXLP",
+      "step_id": "MU212:HA-APPROXLP:norm",
+      "step_text_hash": "8feeb415b646f6045b450c15ed561ac6a912bd08590373da708a925a4990f184",
+      "conditions": [
+        "ηε满足近似恒等定义；f∈Lp或BUC"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter"
+      ],
+      "review_id": "MU212:relation:HA-TRANSLATELP->HA-APPROXLP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 C=sup‖η_ε‖₁。由质量 1，η_ε*f−f=∫η_ε(y)(τ_y f−f)dy。积分范数界为 ∫|η_ε(y)|‖τ_y f−f‖_p dy：若 p=1 用 Tonelli；p>1 对非负积分 G(x)=∫|η_ε(y)||τ_y f(x)−f(x)|dy，令 G_j=min(G,j)1_{[-j,j]}，以 G_j^{p−1}/‖G_j‖_p^{p−1} 测试（零范数时直接跳过），再交换积分并用 Hölder，得同一界并可单调去截断。这个论证也保证卷积 a.e. 有定义（同法将差换为 τ_y f）。|y|≤δ 部分由 Lᵖ 平移连续性控制为 Cη（按需选 δ），尾部由 2‖f‖_p∫_{|y|>δ}|η_ε(y)| 控制，故有限 p 收敛。"
+    },
+    {
+      "relation_id": "mg:28fee9c9-1f82-5d3c-80af-5598cee97c02",
+      "source_id": "mg:0728069d-ca49-5ceb-91a2-01e4d58bc97f",
+      "target_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b",
+      "strict_eligible": true,
+      "target_statement_hash": "85075d3711a48e4b5c5994eade34977bda7737561e858bbd8b5672ed33ecd9f7",
+      "source_version_id": "mg:0728069d-ca49-5ceb-91a2-01e4d58bc97f@19817380f262f794aa54f83423d4c568c582d2e40122edaf8ab3262864100d9e",
+      "route_id": "MU212:HA-APPROXLP",
+      "step_id": "MU212:HA-APPROXLP:norm",
+      "step_text_hash": "8feeb415b646f6045b450c15ed561ac6a912bd08590373da708a925a4990f184",
+      "conditions": [
+        "ηε满足近似恒等定义；f∈Lp或BUC"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter"
+      ],
+      "review_id": "MU212:relation:HA-APPROX->HA-APPROXLP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 C=sup‖η_ε‖₁。由质量 1，η_ε*f−f=∫η_ε(y)(τ_y f−f)dy。积分范数界为 ∫|η_ε(y)|‖τ_y f−f‖_p dy：若 p=1 用 Tonelli；p>1 对非负积分 G(x)=∫|η_ε(y)||τ_y f(x)−f(x)|dy，令 G_j=min(G,j)1_{[-j,j]}，以 G_j^{p−1}/‖G_j‖_p^{p−1} 测试（零范数时直接跳过），再交换积分并用 Hölder，得同一界并可单调去截断。这个论证也保证卷积 a.e. 有定义（同法将差换为 τ_y f）。|y|≤δ 部分由 Lᵖ 平移连续性控制为 Cη（按需选 δ），尾部由 2‖f‖_p∫_{|y|>δ}|η_ε(y)| 控制，故有限 p 收敛。"
+    },
+    {
+      "relation_id": "mg:fdb99f3e-aca7-5361-bae0-b243bc24aba4",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b",
+      "strict_eligible": true,
+      "target_statement_hash": "85075d3711a48e4b5c5994eade34977bda7737561e858bbd8b5672ed33ecd9f7",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "MU212:HA-APPROXLP",
+      "step_id": "MU212:HA-APPROXLP:norm",
+      "step_text_hash": "8feeb415b646f6045b450c15ed561ac6a912bd08590373da708a925a4990f184",
+      "conditions": [
+        "ηε满足近似恒等定义；f∈Lp或BUC"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "MU212:relation:K-346A749EF1->HA-APPROXLP",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 C=sup‖η_ε‖₁。由质量 1，η_ε*f−f=∫η_ε(y)(τ_y f−f)dy。积分范数界为 ∫|η_ε(y)|‖τ_y f−f‖_p dy：若 p=1 用 Tonelli；p>1 对非负积分 G(x)=∫|η_ε(y)||τ_y f(x)−f(x)|dy，令 G_j=min(G,j)1_{[-j,j]}，以 G_j^{p−1}/‖G_j‖_p^{p−1} 测试（零范数时直接跳过），再交换积分并用 Hölder，得同一界并可单调去截断。这个论证也保证卷积 a.e. 有定义（同法将差换为 τ_y f）。|y|≤δ 部分由 Lᵖ 平移连续性控制为 Cη（按需选 δ），尾部由 2‖f‖_p∫_{|y|>δ}|η_ε(y)| 控制，故有限 p 收敛。"
+    },
+    {
+      "relation_id": "mg:2dda9e77-5e22-5a2e-8bab-d18f4a6db9ae",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:f648f25e-9e12-5d1d-9548-562bebc238f4",
+      "strict_eligible": true,
+      "target_statement_hash": "3186871aebe29ef838af273317147c73a3a130611dd91d0bc73de8c1cfb77699",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "MU212:HA-MOLLIFIER",
+      "step_id": "MU212:HA-MOLLIFIER:smooth",
+      "step_text_hash": "37cf5b24d554dcb2cd5a7138b888e941a85914e75d9642139df16fcdf4c9b146",
+      "conditions": [
+        "实轴；紧支撑核；不对一般L¹核宣称光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "MU212:relation:K-DF39A3B5FF->HA-MOLLIFIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 x 的紧邻域 K，f∈L¹_loc。核 ρ_ε 的各阶导数在紧支撑内有界；当 x∈K，参与积分的 y 均落在共同紧集。按均值定理控制差商后用控制收敛，可反复把 x 导数移到核上；同一支配也给各阶导数连续。"
+    },
+    {
+      "relation_id": "mg:280624d4-2dd0-5218-8abf-05ebe6e92270",
+      "source_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b",
+      "target_id": "mg:f648f25e-9e12-5d1d-9548-562bebc238f4",
+      "strict_eligible": true,
+      "target_statement_hash": "3186871aebe29ef838af273317147c73a3a130611dd91d0bc73de8c1cfb77699",
+      "source_version_id": "mg:5b18cdae-799e-57a2-8528-1ee3ab40305b@85075d3711a48e4b5c5994eade34977bda7737561e858bbd8b5672ed33ecd9f7",
+      "route_id": "MU212:HA-MOLLIFIER",
+      "step_id": "MU212:HA-MOLLIFIER:local",
+      "step_text_hash": "17f6c654546f56ebc693b570cc02c166f17517a393e614abf85a11790e42e544",
+      "conditions": [
+        "实轴；紧支撑核；不对一般L¹核宣称光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter"
+      ],
+      "review_id": "MU212:relation:HA-APPROXLP->HA-MOLLIFIER",
+      "verification_level": "written_use_checked",
+      "actual_use": "给紧集 K，取含其固定正距离邻域的有界区间 I，令 g=f1_I。紧支撑缩放核 ε 足够小时，在 K 上 ρ_ε*g=ρ_ε*f，且 g=f。g∈Lᵖ，按实轴近似恒等族定理得 K 上 Lᵖ 收敛。"
+    },
+    {
+      "relation_id": "mg:bc40e70f-baa0-5036-8552-65c844bef58c",
+      "source_id": "mg:f648f25e-9e12-5d1d-9548-562bebc238f4",
+      "target_id": "mg:355b20a8-fa2a-563f-bf0f-b9df5049867d",
+      "strict_eligible": true,
+      "target_statement_hash": "6aad5f5085de10bf009bf54b5a69e3cea27f82f5e7726e42ecc697bbadfe29eb",
+      "source_version_id": "mg:f648f25e-9e12-5d1d-9548-562bebc238f4@3186871aebe29ef838af273317147c73a3a130611dd91d0bc73de8c1cfb77699",
+      "route_id": "MU212:HA-MOLLIFIER-P",
+      "step_id": "MU212:HA-MOLLIFIER-P:details",
+      "step_text_hash": "2b581d6a8c9ae78e9c748d1266648c7efcd6582e2d03468bc329b1affa801427",
+      "conditions": [
+        "实轴；紧支撑核；不对一般L¹核宣称光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15ha:hunter"
+      ],
+      "review_id": "MU212:relation:HA-MOLLIFIER->HA-MOLLIFIER-P",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部计算写作 f_ε(x)=∫ρ_ε(x−y)f(y)dy。对任意紧 K，核支撑使所有 x∈K 附近只读取一个固定紧区间里的 f。每次用核一阶更高导数的上界乘 |f| 作差商支配，因此可以逐阶求导。局部 Lᵖ 逼近先在稍大的有界区间截断 f，再应用全局近似恒等估计。完整适用条件及证明见 HA-MOLLIFIER。"
+    },
+    {
+      "relation_id": "mg:860208ba-3ebf-5d82-a902-7476deff31f8",
+      "source_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d",
+      "target_id": "mg:5e5b1341-fdaa-5423-b93c-a06921a6bb6f",
+      "strict_eligible": true,
+      "target_statement_hash": "5072debcb95b6b3e82a83b30e9aa9a8780292f0675a1a37a4135225a4ffd2545",
+      "source_version_id": "mg:3624d7f6-7d0e-5032-ac40-51948c11677d@6d0f51188243e87413bff5925b23afa7af5bf3055e4d7595deb64aaeec7f8909",
+      "route_id": "MU212:MU-POINTKERNEL",
+      "step_id": "MU212:MU-POINTKERNEL:bounded",
+      "step_text_hash": "12af575c87cbc1ff51f2891e696aa42decb838e84780807b467f392714372639",
+      "conditions": [
+        "c,A>0 固定；ℝⁿ；允许符号；ε↓0"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mu:hunter"
+      ],
+      "review_id": "MU212:relation:MU-DIFF->MU-POINTKERNEL",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 η_ε 支撑于 B(0,cε)，‖η_ε‖∞≤Aε⁻ⁿ 且 ∫η_ε=1，允许符号。对局部可积 f 在每个有限值 Lebesgue 点 x，|η_ε*f(x)−f(x)|≤Aε⁻ⁿ∫_{B(x,cε)}|f(y)−f(x)|，右边是固定常数乘中心平均，故趋零。由微分定理此结论 a.e. 成立，适用于有界紧支撑缩放核。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

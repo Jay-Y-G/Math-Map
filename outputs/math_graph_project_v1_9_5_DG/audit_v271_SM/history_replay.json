@@ -1,0 +1,17 @@
+{
+  "relation_id": "mg:f83c96a9-da73-5b1e-a916-77f242b8f19f",
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "legacy_book": "audit_v217_AR",
+  "historical_replay_matched": 1,
+  "legacy_generic_status": "known_mismatch_on_active_graph",
+  "old_binding_digest": "0efdb83bfc2aaf640ac423af5f7af3dbcdc641884579d22d8749478ce09115f4",
+  "formal_revision": {
+    "version": "2.4.8-MASCHKE-SCOPE",
+    "prior_hash": "a3238c5f6383cbe4f43596e792e16f6334071672fc0f3195f371cc85edb3560b"
+  },
+  "active_type": "structural_correspondence",
+  "active_strict": false,
+  "active_primary_route": "audit_v248_MS:AR-MASCHKE",
+  "isolated_view_only": true,
+  "unified_verifier_follow_up": "retained; current generic version dispatch excludes audit_v248_MS"
+}

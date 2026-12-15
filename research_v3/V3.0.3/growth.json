@@ -1,0 +1,495 @@
+{
+  "additions": [
+    {
+      "hypotheses": [
+        "实内积空间 V",
+        "U有限维",
+        "x∈V,u∈U"
+      ],
+      "id": "research-growth:projection-error-identity",
+      "name": "正交投影误差的平方分解（隔离样本）",
+      "proof": "由既有有限维正交分解与投影，x−P_Ux∈U⊥，P_Ux−u∈U。展开内积平方，交叉项为0，得等式。",
+      "shared_semantic": [
+        {
+          "concept_id": "mc:inner-product",
+          "quote": "实内积空间",
+          "role": "assumption"
+        },
+        {
+          "concept_id": "mc:orthogonality",
+          "quote": "U⊥",
+          "role": "proof_tool"
+        },
+        {
+          "concept_id": "mc:norm",
+          "quote": "‖x−u‖²",
+          "role": "conclusion"
+        }
+      ],
+      "statement": "若 U 是实内积空间 V 的有限维子空间，x∈V，u∈U，则 ‖x−u‖²=‖x−P_Ux‖²+‖P_Ux−u‖²。"
+    },
+    {
+      "hypotheses": [
+        "实内积空间 V",
+        "U有限维",
+        "x∈V,u∈U"
+      ],
+      "id": "research-growth:projection-error-gap",
+      "name": "正交投影误差差值的精确表达（隔离样本）",
+      "proof": "由隔离样本的平方分解等式移项。正定范数的平方非负，且仅零向量时为0，得到等号条件。",
+      "shared_semantic": [
+        {
+          "concept_id": "mc:norm",
+          "quote": "正定范数",
+          "role": "proof_tool"
+        }
+      ],
+      "statement": "在上述条件下，‖x−u‖²−‖x−P_Ux‖²=‖P_Ux−u‖²≥0，等号当且仅当u=P_Ux。"
+    }
+  ],
+  "after_area": 356160,
+  "after_entities": [
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:L",
+      "nodes": [
+        "mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424",
+        "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+        "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92",
+        "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:I",
+      "nodes": [
+        "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+        "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+        "research-growth:projection-error-identity",
+        "research-growth:projection-error-gap"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:E",
+      "nodes": [
+        "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7"
+      ],
+      "w": 265,
+      "x": 600,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:N",
+      "nodes": [
+        "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+        "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+        "mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:U",
+      "nodes": [
+        "mg:41ac48de-3976-5c73-be8d-be5eae3ac300"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:J",
+      "nodes": [
+        "mg:45b07d57-7586-593e-a384-4b5b4263e886",
+        "mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec"
+      ],
+      "w": 265,
+      "x": 600,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:A",
+      "nodes": [
+        "mg:89e99928-c767-58d3-ad52-ab4e18eda620"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 415
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:S",
+      "nodes": [
+        "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 415
+    }
+  ],
+  "after_positions": {
+    "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+      "x": 72,
+      "y": 277
+    },
+    "mg:41ac48de-3976-5c73-be8d-be5eae3ac300": {
+      "entity": "geo:module:LA:U",
+      "entry": "entry:mg:41ac48de-3976-5c73-be8d-be5eae3ac300",
+      "x": 357,
+      "y": 277
+    },
+    "mg:45b07d57-7586-593e-a384-4b5b4263e886": {
+      "entity": "geo:module:LA:J",
+      "entry": "entry:mg:45b07d57-7586-593e-a384-4b5b4263e886",
+      "x": 642,
+      "y": 277
+    },
+    "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+      "x": 158,
+      "y": 87
+    },
+    "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "x": 357,
+      "y": 87
+    },
+    "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7": {
+      "entity": "geo:module:LA:E",
+      "entry": "entry:mg:6551c439-73b1-5179-b8f1-315c12d2d6b7",
+      "x": 642,
+      "y": 87
+    },
+    "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d": {
+      "entity": "geo:module:LA:S",
+      "entry": "entry:mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "x": 357,
+      "y": 467
+    },
+    "mg:89e99928-c767-58d3-ad52-ab4e18eda620": {
+      "entity": "geo:module:LA:A",
+      "entry": "entry:mg:89e99928-c767-58d3-ad52-ab4e18eda620",
+      "x": 72,
+      "y": 467
+    },
+    "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852",
+      "x": 72,
+      "y": 114
+    },
+    "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92",
+      "x": 244,
+      "y": 87
+    },
+    "mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424",
+      "x": 72,
+      "y": 87
+    },
+    "mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387",
+      "x": 244,
+      "y": 277
+    },
+    "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+      "x": 158,
+      "y": 277
+    },
+    "mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec": {
+      "entity": "geo:module:LA:J",
+      "entry": "entry:mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec",
+      "x": 728,
+      "y": 277
+    },
+    "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+      "x": 443,
+      "y": 87
+    },
+    "research-growth:projection-error-gap": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:research-growth:projection-error-gap",
+      "x": 357,
+      "y": 114
+    },
+    "research-growth:projection-error-identity": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:research-growth:projection-error-identity",
+      "x": 529,
+      "y": 87
+    }
+  },
+  "authority_sha256_after": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "authority_sha256_before": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "before_area": 356160,
+  "before_entities": [
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:L",
+      "nodes": [
+        "mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424",
+        "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+        "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92",
+        "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:I",
+      "nodes": [
+        "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+        "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:E",
+      "nodes": [
+        "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7"
+      ],
+      "w": 265,
+      "x": 600,
+      "y": 35
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:N",
+      "nodes": [
+        "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+        "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+        "mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:U",
+      "nodes": [
+        "mg:41ac48de-3976-5c73-be8d-be5eae3ac300"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:J",
+      "nodes": [
+        "mg:45b07d57-7586-593e-a384-4b5b4263e886",
+        "mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec"
+      ],
+      "w": 265,
+      "x": 600,
+      "y": 225
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:A",
+      "nodes": [
+        "mg:89e99928-c767-58d3-ad52-ab4e18eda620"
+      ],
+      "w": 265,
+      "x": 30,
+      "y": 415
+    },
+    {
+      "capacity": 12,
+      "h": 168,
+      "id": "geo:module:LA:S",
+      "nodes": [
+        "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d"
+      ],
+      "w": 265,
+      "x": 315,
+      "y": 415
+    }
+  ],
+  "before_positions": {
+    "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+      "x": 72,
+      "y": 277
+    },
+    "mg:41ac48de-3976-5c73-be8d-be5eae3ac300": {
+      "entity": "geo:module:LA:U",
+      "entry": "entry:mg:41ac48de-3976-5c73-be8d-be5eae3ac300",
+      "x": 357,
+      "y": 277
+    },
+    "mg:45b07d57-7586-593e-a384-4b5b4263e886": {
+      "entity": "geo:module:LA:J",
+      "entry": "entry:mg:45b07d57-7586-593e-a384-4b5b4263e886",
+      "x": 642,
+      "y": 277
+    },
+    "mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:4a53bb63-9cac-5dd5-9d95-9abc0f618d42",
+      "x": 158,
+      "y": 87
+    },
+    "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "x": 357,
+      "y": 87
+    },
+    "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7": {
+      "entity": "geo:module:LA:E",
+      "entry": "entry:mg:6551c439-73b1-5179-b8f1-315c12d2d6b7",
+      "x": 642,
+      "y": 87
+    },
+    "mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d": {
+      "entity": "geo:module:LA:S",
+      "entry": "entry:mg:6de51950-e0ed-5b34-8ea4-27f577bafb4d",
+      "x": 357,
+      "y": 467
+    },
+    "mg:89e99928-c767-58d3-ad52-ab4e18eda620": {
+      "entity": "geo:module:LA:A",
+      "entry": "entry:mg:89e99928-c767-58d3-ad52-ab4e18eda620",
+      "x": 72,
+      "y": 467
+    },
+    "mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:a4d58fb7-49a0-5afb-a77b-0abcb8870852",
+      "x": 72,
+      "y": 114
+    },
+    "mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:b5f33bdc-5fb5-5cf6-9dda-014ad7620e92",
+      "x": 244,
+      "y": 87
+    },
+    "mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424": {
+      "entity": "geo:module:LA:L",
+      "entry": "entry:mg:bd1bbac5-de4d-5246-9116-b8df4bb9c424",
+      "x": 72,
+      "y": 87
+    },
+    "mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:c31a34ed-b46d-57de-b406-ec2c7ab8a387",
+      "x": 244,
+      "y": 277
+    },
+    "mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5": {
+      "entity": "geo:module:LA:N",
+      "entry": "entry:mg:ca15ffb6-b831-52c5-870c-166f10e2f3c5",
+      "x": 158,
+      "y": 277
+    },
+    "mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec": {
+      "entity": "geo:module:LA:J",
+      "entry": "entry:mg:d52423c8-82a4-5ce7-8ef5-79ee8e4150ec",
+      "x": 728,
+      "y": 277
+    },
+    "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef": {
+      "entity": "geo:module:LA:I",
+      "entry": "entry:mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+      "x": 443,
+      "y": 87
+    }
+  },
+  "entity_set_changed": false,
+  "exact_rational_example_count": 297,
+  "existing_positions_changed": 0,
+  "limits": "2 appended exhibits in existing spare slots; no new continent/module; no arbitrary growth stability guarantee; area uses display units only. Strict and shared semantic claims are sandbox research, pending external review, not authority.",
+  "new_capacity": 12,
+  "new_node_count": 2,
+  "new_shared_semantic_bindings": 4,
+  "new_strict_edge_count": 2,
+  "new_strict_edges": [
+    {
+      "conditions": [
+        "实内积空间 V",
+        "U有限维",
+        "x∈V,u∈U"
+      ],
+      "evidence": "proof:第一句，x−P_Ux∈U⊥，P_Ux−u∈U。",
+      "id": "research-growth:edge1",
+      "scope": "sandbox only; explicit use, not sole sufficient premise",
+      "source": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+      "strict_eligible": true,
+      "target": "research-growth:projection-error-identity",
+      "type": "logical_dependency"
+    },
+    {
+      "conditions": [
+        "实内积空间 V",
+        "U有限维",
+        "x∈V,u∈U"
+      ],
+      "evidence": "proof:由隔离样本的平方分解等式移项。",
+      "id": "research-growth:edge2",
+      "scope": "sandbox only; explicit use",
+      "source": "research-growth:projection-error-identity",
+      "strict_eligible": true,
+      "target": "research-growth:projection-error-gap",
+      "type": "logical_dependency"
+    }
+  ],
+  "old_capacity": 12,
+  "old_entries_changed": 0,
+  "old_internal_relation_ids_changed": 0,
+  "old_strict_relation_ids_changed": 0,
+  "separate_geometric_pressure": {
+    "area_multiplier": 1.5,
+    "not_math_growth": true,
+    "target_entity_area": 66780.0
+  },
+  "source_math_id": "mg:652a6fa3-81e6-5583-a528-4ad555a5af3f",
+  "source_statement": "V=U⊕U⊥；P_Ux=Σ⟨x,e_j⟩e_j 为唯一最近点，且 P_U²=P_U，ker P_U=U⊥。"
+}

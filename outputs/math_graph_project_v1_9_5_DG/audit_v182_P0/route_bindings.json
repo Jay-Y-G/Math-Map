@@ -1,0 +1,3550 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "6ef3eaca686f5e20c12ac7468a28dc6ba50f3712d5d2853863cdb59a1bc2a991",
+  "routes": {
+    "MT-THEORY:definition": {
+      "target_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "content_hash": "8baf8a2ddeea2d6b0ad6415581ac47e972e13755b8faf0d5a94558278caa1d42",
+      "steps": {
+        "MT-THEORY:definition:ab111d76d9c5b63a": {
+          "text": "Cn(T)={σ:T⊢σ}",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "MT-THEORY:definition:38e034da24e4b22a": {
+          "text": "Mod(T)为满足T的结构类",
+          "path": [
+            "statement"
+          ],
+          "offset": 50
+        },
+        "MT-THEORY:definition:f87e38c98403155e": {
+          "text": "本库称完备理论时另要求一致",
+          "path": [
+            "statement"
+          ],
+          "offset": 36
+        }
+      }
+    },
+    "MT-SUBSTRUCTURE:definition": {
+      "target_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "content_hash": "e8f662729933108df7ec036238c48ea1a22831b7147fd20f416d76bcdc1d4d5a",
+      "steps": {
+        "MT-SUBSTRUCTURE:definition:0f844be74f9c629d": {
+          "text": "含全部常量、对函数封闭且各关系为B关系在A上的限制",
+          "path": [
+            "statement"
+          ],
+          "offset": 8
+        }
+      }
+    },
+    "META:substructure": {
+      "target_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "content_hash": "e85ca74efc99e521c51ea6bbfef53eaca4b928c40793318343d7a7923a98ad90",
+      "steps": {
+        "META:substructure:74b991062202ef08": {
+          "text": "存在量词的正向把证人 b 送到 h(b)",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 118
+        }
+      }
+    },
+    "MT-EMBEDDING:definition": {
+      "target_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "content_hash": "4a373c327f5e476eb2edf2445c5c698ef7d895cbeaf60eb6aa9934bb32fa91db",
+      "steps": {
+        "MT-EMBEDDING:definition:befa309142a74d5e": {
+          "text": "M⊨φ(a⃗)⇔N⊨φ(e(a⃗))",
+          "path": [
+            "statement"
+          ],
+          "offset": 21
+        }
+      }
+    },
+    "META:vaught": {
+      "target_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666",
+      "content_hash": "21b4043be316229b71f5579b32f90bb51ba526009868bbaa452306d0bdd81035",
+      "steps": {
+        "META:vaught:fb7a6309f4f881c0": {
+          "text": "原子来自子结构",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 28
+        },
+        "META:vaught:30b15fb30279319d": {
+          "text": "正向由初等性把存在式传入A取证人再传回",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:vaught:af0b81ef169953dc": {
+          "text": "存在正向用给定证人与归纳假设",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 42
+        }
+      }
+    },
+    "META:definability": {
+      "target_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223",
+      "content_hash": "afe2dfa2d1de8cf138c2cbdc43cb8695bd2b4d9f828a5e953968d3f5fa23e373",
+      "steps": {
+        "META:definability:635a08bfa9a04086": {
+          "text": "反向由有限合取的存在式经初等性回到M",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 53
+        }
+      }
+    },
+    "MT-DEFINABILITY:definition": {
+      "target_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223",
+      "content_hash": "e264290d008efe0cff381f50eb39b07fc99c4929c6faf12503d465dad0e3f509",
+      "steps": {
+        "MT-DEFINABILITY:definition:6b5e5ab190fdf2f7": {
+          "text": "M⊨φ(b⃗,a⃗)",
+          "path": [
+            "statement"
+          ],
+          "offset": 12
+        }
+      }
+    },
+    "MT-CONSERVATIVE:definition": {
+      "target_id": "mg:edde0b82-aa40-5848-8bd9-e8ed067cfe6e",
+      "content_hash": "f6f459bbe5d53a77a9318a8c1a73e6a0849cda978145780165935869d4b3aa10",
+      "steps": {
+        "MT-CONSERVATIVE:definition:5a015d648b61eeca": {
+          "text": "每个L句σ若T′⊢σ则T⊢σ",
+          "path": [
+            "statement"
+          ],
+          "offset": 8
+        }
+      }
+    },
+    "META:conservative": {
+      "target_id": "mg:edde0b82-aa40-5848-8bd9-e8ed067cfe6e",
+      "content_hash": "f02fa18a36944821fe3adfb1c3b67231f9aff1ed88c572ad089cbc7f8e8c8004",
+      "steps": {
+        "META:conservative:7a986ab5f94c6809": {
+          "text": "由完备性取得T∪{¬σ}模型",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 5
+        },
+        "META:conservative:10c6a2fd17aca39e": {
+          "text": "可靠性排除T′⊢σ",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 29
+        }
+      }
+    },
+    "META:finite-sat": {
+      "target_id": "mg:53b2e19e-ef27-504c-b747-db947e221866",
+      "content_hash": "d8f23103f516cdfe1e318a23b2f2cb6686eb27499e130f653657e13967c70a58",
+      "steps": {
+        "META:finite-sat:25dbd7f6937c5beb": {
+          "text": "完备性给Γ⊢⊥",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 6
+        },
+        "META:finite-sat:34d51af04ebf7855": {
+          "text": "有限推导只用某有限Δ",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 14
+        },
+        "META:finite-sat:ed3e2f17ba880f8f": {
+          "text": "可靠性推出Δ无模型",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 25
+        }
+      }
+    },
+    "META:general-compact": {
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "content_hash": "867270f9ebcf426eaab2a399e62d62f5d1ba4273ef01a217e2a8aed1c3598c56",
+      "steps": {
+        "META:general-compact:24c39295dd31b3d1": {
+          "text": "极限用有限支撑",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 61
+        },
+        "META:general-compact:65d71bbd5d6cff7d": {
+          "text": "良序枚举最终语言句子",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 83
+        }
+      }
+    },
+    "META:diagram": {
+      "target_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9",
+      "content_hash": "6a4548ddc3170dbefeb8d93aa9037ef35a51b96aa3cc250e960bc38766da8c64",
+      "steps": {
+        "META:diagram:82901e74c80651da": {
+          "text": "全部带名句子保证所有公式真值",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 13
+        },
+        "META:diagram:68d3d8b2dedee461": {
+          "text": "与完整初等图合用紧致性",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 59
+        },
+        "META:diagram:d428d125fc6db4f2": {
+          "text": "令新常量满足p的各实例",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 28
+        }
+      }
+    },
+    "META:skolem": {
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "content_hash": "57d4ea0e79ec246daab633b22bc7114f8bc829697037cc9f99ef97d1ff638522",
+      "steps": {
+        "META:skolem:77af3c6d34ab691c": {
+          "text": "由Tarski–Vaught得N≺M",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 200
+        },
+        "META:skolem:92653f8cc3bdbbeb": {
+          "text": "并集含常量且对原函数封闭，取关系限制给子结构",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 147
+        },
+        "META:skolem:152b3a0366cb5902": {
+          "text": "在ZFC中良序化M",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:skolem:c4c00564ac481ca8": {
+          "text": "以C启动同一闭包",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 270
+        },
+        "META:skolem:884d033c1ba55612": {
+          "text": "有限元组数及可数并均至多λ",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 132
+        }
+      }
+    },
+    "META:upward": {
+      "target_id": "mg:016aff4b-ec43-5062-80b9-c42e1f8e47df",
+      "content_hash": "40d3d2d625aae8caa8085d37166e7a3fbfa33a8dcfa7de58885cb1965de0fb6b",
+      "steps": {
+        "META:upward:fb6e883f68b6a1e3": {
+          "text": "其L约化含M的初等副本i[M]",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 50
+        },
+        "META:upward:8428064ad9df4a09": {
+          "text": "由任意集合大小签名的紧致性得模型K",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 32
+        },
+        "META:upward:97edbfebdf26f983": {
+          "text": "应用指定A的精确向下版本",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 123
+        }
+      }
+    },
+    "META:nonstandard": {
+      "target_id": "mg:3db8662a-4681-5e19-a6f4-f017c39dc0a1",
+      "content_hash": "396ebb9860e92b3832c025d2ae57f09d30e763562ed7b708b8951f9a7aee0598",
+      "steps": {
+        "META:nonstandard:09ba6e87725d4665": {
+          "text": "用紧致性取模型",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 27
+        }
+      }
+    },
+    "META:skolem-paradox": {
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "content_hash": "419448c9c5ac25a4e0c98e90a8a12b569c2aa5d466953eaba00017a459398106",
+      "steps": {
+        "META:skolem-paradox:0e9cb3807fe6638d": {
+          "text": "经典可数完备性给模型",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:skolem-paradox:264b6d1b835b3c9c": {
+          "text": "向下定理得到可数模型",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 11
+        }
+      }
+    },
+    "META:ce": {
+      "target_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1",
+      "content_hash": "1cc589ad5e5e88c0f279ebeb85ecf9ea16baee84998d782cae63f66fe530c783",
+      "steps": {
+        "META:ce:0340fa269adcf972": {
+          "text": "反向交错模拟所有输入，将出现停机者输出",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 12
+        }
+      }
+    },
+    "META:pr": {
+      "target_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "content_hash": "8bada5d7a3aa51e7a7be06e96d00574188f8ba6a22cd519c066dd61b09447d5b",
+      "steps": {
+        "META:pr:bd68a2b34adfeb8a": {
+          "text": "原始递归以参数和上一步值产生下一步",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "META:coding-models": {
+      "target_id": "mg:a2476eee-d99f-5792-a279-28e6528d2f8a",
+      "content_hash": "0e7488c8119f19b262f6ea57edb11a36c1e23dc1026c44d4f3f1b809a13770e8",
+      "steps": {
+        "META:coding-models:176693acd221b42f": {
+          "text": "有限配置编码使一步转移及t步模拟原始递归",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 44
+        },
+        "META:coding-models:d2a540a073ef11e7": {
+          "text": "μ搜索首次停机时间",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 65
+        }
+      }
+    },
+    "META:universal": {
+      "target_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "content_hash": "d62861b0de2d9e53945a2963a28b892d40818d142f39da6bf48d7c048330c3b6",
+      "steps": {
+        "META:universal:f1301cab8881bf62": {
+          "text": "通用机读有限程序表并逐步模拟",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "META:halting": {
+      "target_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940",
+      "content_hash": "d089fd9a8caebd0cf1f8d557807ec6d86f140f253bd1f89d59b1425e0b1c044d",
+      "steps": {
+        "META:halting:f0cb11c2c0186304": {
+          "text": "令d为D代码",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 34
+        },
+        "META:halting:ab6e08b4a6a202ef": {
+          "text": "可枚举性由通用模拟在观察到停机时接受",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 63
+        }
+      }
+    },
+    "META:reduction": {
+      "target_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06",
+      "content_hash": "d5366f0fde4bb16b0e63d90d0da44a27916f1b13d1dd4c05df136977fde73010",
+      "steps": {
+        "META:reduction:a0c528bdc23fa733": {
+          "text": "先算f(x)，再用B的判定或半判定",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "META:rice": {
+      "target_id": "mg:de87539d-ca45-5799-9114-e993c3fc0c7c",
+      "content_hash": "e7739374bee73012e8f63fcf37676c262e03e1f4ae94464d83ca8f180770f9d1",
+      "steps": {
+        "META:rice:fff886a8d55a4b55": {
+          "text": "所以K≤ₘ该索引集",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        },
+        "META:rice:afc9775627824ec4": {
+          "text": "编译程序q_(e,x)(y)",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 20
+        }
+      }
+    },
+    "MT-ARITH:definition": {
+      "target_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "content_hash": "d1a9c1dc0d9f506d6325a685d52d8cb38c6f9024ed16875a522510ae2a305663",
+      "steps": {
+        "MT-ARITH:definition:480deca913477a93": {
+          "text": "以自然数为域",
+          "path": [
+            "statement"
+          ],
+          "offset": 5
+        },
+        "MT-ARITH:definition:bf5fdaa315943b33": {
+          "text": "0、后继、加法和乘法按通常意义解释",
+          "path": [
+            "statement"
+          ],
+          "offset": 12
+        }
+      }
+    },
+    "META:arith": {
+      "target_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "content_hash": "9ec37b8431ffc00a2d3a1876deb9958d23e72c28f1f3608990aaabd17850cc0c",
+      "steps": {
+        "META:arith:9cecfefe825aff8d": {
+          "text": "加乘可用自然数递归定义",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 12
+        }
+      }
+    },
+    "MT-PA:definition": {
+      "target_id": "mg:f303df45-1574-552e-8241-7055874a7612",
+      "content_hash": "06371055655f620dda7d5d9cdcba565549165ef9e35a4a2b6554db777bfdc233",
+      "steps": {
+        "MT-PA:definition:bdf1aaec950e770b": {
+          "text": "PA取Q并加入所有归纳实例",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "MT-PA:definition:cbf36a1724c3981c": {
+          "text": "加入所有归纳实例",
+          "path": [
+            "statement"
+          ],
+          "offset": 5
+        },
+        "MT-PA:definition:aac68b6ba0a2ce22": {
+          "text": "推理规则沿用经典一阶演算",
+          "path": [
+            "statement"
+          ],
+          "offset": 53
+        }
+      }
+    },
+    "META:effective": {
+      "target_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "content_hash": "b7214269452bc64044c08e3107101b539a5c3be116ca77abb266ba58e33699a1",
+      "steps": {
+        "META:effective:e8dc4185f0b0e2ed": {
+          "text": "并行枚举有限候选推导及公理出现的枚举阶段",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:effective:3af3e2910ce0c253": {
+          "text": "证明有限保证每个定理终被列出",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 33
+        }
+      }
+    },
+    "MT-CODE:definition": {
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "content_hash": "bb8fe8b2e45a41b2a23dc4850123e301bd2fa411383574488589933d303ec4b0",
+      "steps": {
+        "MT-CODE:definition:1b26f542b7c882dc": {
+          "text": "固定变量编号及连结词元数",
+          "path": [
+            "statement"
+          ],
+          "offset": 60
+        }
+      }
+    },
+    "META:code": {
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "content_hash": "490250866c91e31aee3a23f2d016320247e7df6407388b637d263a10e2324fb7",
+      "steps": {
+        "META:code:52c5f769a46fbd40": {
+          "text": "长度、提取、串接可由有界因子搜索、原始递归素数枚举与乘方实现",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 25
+        }
+      }
+    },
+    "META:represent": {
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "content_hash": "0aac985063fc785e24a45f665a984cb5054d10b2ca6ef0c149404e8e7f8139c8",
+      "steps": {
+        "META:represent:f78a5976b3010b79": {
+          "text": "原始递归计算用有限序列编码",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "META:proof-predicate": {
+      "target_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "content_hash": "4ac4bfcb9e13f3734f2b7fdccb44378805769a2ad5e138869aebd24431d36937",
+      "steps": {
+        "META:proof-predicate:6f66f04b8245307c": {
+          "text": "逐行验公式、规则和作用域",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:proof-predicate:e65339b13d3bae2e": {
+          "text": "公理叶附固定枚举器的有限计算证书",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 13
+        },
+        "META:proof-predicate:1949839667d2ca31": {
+          "text": "每个固定p,n的真伪由表示定理在Q内处理",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 62
+        }
+      }
+    },
+    "MT-CON-FORMULA:definition": {
+      "target_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "content_hash": "3c6ccbc466dad9da135a804e9e0c7948869b8e7d22108ade5d9c94441137d678",
+      "steps": {
+        "MT-CON-FORMULA:definition:5114cbb41bd060c1": {
+          "text": "¬Pr_T(⌜0=S0⌝)",
+          "path": [
+            "statement"
+          ],
+          "offset": 7
+        }
+      }
+    },
+    "META:diag-function": {
+      "target_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "content_hash": "6f441244d9247b029e69c0a6e15260cec4541be4a2d28944af96e353c770650f",
+      "steps": {
+        "META:diag-function:fead88d01fc2ba29": {
+          "text": "扫描、替换及再编码均可按原始递归实现",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 34
+        }
+      }
+    },
+    "MT-DIAG-FUNCTION:definition": {
+      "target_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "content_hash": "c051ce7e6654dde15d80db2072155baac70bfc8e9f483f3e4f94e1a1cea6f494",
+      "steps": {
+        "MT-DIAG-FUNCTION:definition:1a178e85cfb2e5a5": {
+          "text": "自由x替换成数词n̄",
+          "path": [
+            "statement"
+          ],
+          "offset": 17
+        }
+      }
+    },
+    "META:diagonal": {
+      "target_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "content_hash": "ab86147f047876329926d184d70009b846e1b8e996728febd42b3688e6581179",
+      "steps": {
+        "META:diagonal:2ea6d0b1ee2dfcd6": {
+          "text": "所以d(k)=⌜G⌝",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 47
+        },
+        "META:diagonal:bf7bfc6c47d4dbec": {
+          "text": "在Q中D(k̄,y)等价于y=d(k)的数词等式",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 58
+        }
+      }
+    },
+    "META:godel-sentence": {
+      "target_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe",
+      "content_hash": "fa078f333de08d8803fd74c2890bda05df6a01a61fce73c2bb6fbadf3bac1e41",
+      "steps": {
+        "META:godel-sentence:4558297fd7a9d645": {
+          "text": "把已固定的证明谓词否定后代入对角引理",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MT-GODEL-SENTENCE:definition": {
+      "target_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe",
+      "content_hash": "bbcb80e9e79bd24f82127dcc0cd531f514a6ab98148990bf24766411a44eac61",
+      "steps": {
+        "MT-GODEL-SENTENCE:definition:df80e12cff0bce0d": {
+          "text": "取φ(v)=¬Pr_T(v)",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "META:tarski": {
+      "target_id": "mg:1da77e3f-1b3c-5a96-8539-7aff972c0e5e",
+      "content_hash": "f62ef44d95bc04b239661dd3567c7333578b2af3be060e8d4ca585855ff8de60",
+      "steps": {
+        "META:tarski:21cb4b60bfcd8da8": {
+          "text": "若有Tr，将¬Tr代入对角引理",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:tarski:4716245b6ea578b4": {
+          "text": "Q的定理在ℕ真",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 16
+        }
+      }
+    },
+    "META:godel-first": {
+      "target_id": "mg:89cdbb50-25c7-54e3-b2c6-8a57ebeeb208",
+      "content_hash": "1f3f6affa183deb7339b5e03e1d9c49cd0751d5e4e6d4859aaf8931308d3b2bb",
+      "steps": {
+        "META:godel-first:5fda2447136742a2": {
+          "text": "于是T同时证明Pr_T与其否定",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 35
+        },
+        "META:godel-first:382c34ede4228e5c": {
+          "text": "Q核对Prf_T(p̄,⌜G_T⌝)",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 16
+        },
+        "META:godel-first:0783ba83c77e0586": {
+          "text": "Q逐项可证¬Prf_T",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 108
+        }
+      }
+    },
+    "META:rosser": {
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "content_hash": "ef820ed4d30d6a93ba20afed7e042f818028ebbd2488e4f7aa695cc4f6060c91",
+      "steps": {
+        "META:rosser:c9ecbed032aaa4fd": {
+          "text": "Q逐个否定q≤n的有限个候选并核对n",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 21
+        },
+        "META:rosser:457b4bf737962f41": {
+          "text": "对p有限次用前驱公理",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 128
+        }
+      }
+    },
+    "META:derivability": {
+      "target_id": "mg:327ac71c-7eec-586c-af43-3ddf14ffb96e",
+      "content_hash": "b890d9f1dfa25c6f99dbfc4d886e1032dc88b1bc8b5423f9743a0c0f4d35a04a",
+      "steps": {
+        "META:derivability:318715f6abb52f88": {
+          "text": "D3以标准Σ₁证明谓词及PA形式化的Σ₁完备性",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 47
+        },
+        "META:derivability:0b26f707bf3f0c32": {
+          "text": "D2在PA中形式化证明拼接和末步蕴含消去",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 13
+        }
+      }
+    },
+    "META:lob": {
+      "target_id": "mg:ae7b3162-265d-5aed-817b-b97c37262391",
+      "content_hash": "5e427c86389ab15ce3f45090905c8aa8cf48d3f077ccf2eee6e3df6db46bc02a",
+      "steps": {
+        "META:lob:8b50b067a0fc8d39": {
+          "text": "取L↔(□L→A)",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:lob:5f544ac699764e5f": {
+          "text": "由D1、D2得",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 10
+        }
+      }
+    },
+    "META:second": {
+      "target_id": "mg:3c1d5ff8-d20b-5478-9c7e-28b595dc577b",
+      "content_hash": "bdb6d6d377ca0f53c96919d536b0ac80013e5dcd409a41acdf104c7dcb6e55ce",
+      "steps": {
+        "META:second:f2297c97e421de44": {
+          "text": "令A为0=S0",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:second:3f4d79a7c2d37258": {
+          "text": "Löb推出T⊢A",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 38
+        }
+      }
+    },
+    "META:decidable-theory": {
+      "target_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc",
+      "content_hash": "55d4a31a53747851fe0c8330a30b424689b6f15cb9c332320b7eb73613aaf1e7",
+      "steps": {
+        "META:decidable-theory:3c9a8c55e6f91fff": {
+          "text": "前者并行找σ或¬σ的证明",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:decidable-theory:45e06d210850fdbd": {
+          "text": "一致性由每步保留及有限证明得到",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 72
+        }
+      }
+    },
+    "META:arith-undecidable": {
+      "target_id": "mg:c16a782e-95e3-57b3-ba53-144fa73e63db",
+      "content_hash": "4b248c3f62b9b255333db8d23862549354a36812da246fe00c2b1b353d91f3c5",
+      "steps": {
+        "META:arith-undecidable:affbf3b0dec257e6": {
+          "text": "再用有效完备扩张构造",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 22
+        },
+        "META:arith-undecidable:1f0cddd2f963c6fd": {
+          "text": "与Rosser定理冲突",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 47
+        },
+        "META:arith-undecidable:50f04392f69a2309": {
+          "text": "半判定另由有效证明枚举给出",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 59
+        }
+      }
+    },
+    "META:bounded-run": {
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "content_hash": "22d8c09900014053c4a99368177e75252f7a2746ec377996de6673237f854e07",
+      "steps": {
+        "META:bounded-run:01765092c18a7436": {
+          "text": "一步更新和t次迭代均原始递归",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:bounded-run:d23858a0e83b31fb": {
+          "text": "具体t的h实例可在Q证明",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 19
+        },
+        "META:bounded-run:c4f60fc876238d21": {
+          "text": "标准ℕ满足Q但使存在句为假",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 36
+        }
+      }
+    },
+    "META:church": {
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "content_hash": "94e47172a3d757546b7e77cbec27acf85b643f5a54202a6bdb2ca149e70181b9",
+      "steps": {
+        "META:church:f46a01919dfedea2": {
+          "text": "将(e,x)有效变换为Q₀→∃t h(ē,x̄,t)",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 13
+        },
+        "META:church:982c6ab3ddafb3c0": {
+          "text": "故停机问题归约到有效性",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 69
+        },
+        "META:church:28b5ac388bf71c37": {
+          "text": "由Q推出后件和可靠性得有效",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 45
+        },
+        "META:church:93f52b0083bdfb38": {
+          "text": "枚举有效句则用可靠性与可数完备性及逻辑证明枚举",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 81
+        }
+      }
+    },
+    "META:computable-real": {
+      "target_id": "mg:720c84ac-30b6-56f9-92e1-2ea0b293053b",
+      "content_hash": "02c8ac788deaf4230949a32c99ec356c7e8080984017ae2ffee43dd1d4a55998",
+      "steps": {
+        "META:computable-real:cc98c9ff3f23072c": {
+          "text": "每个程序至多确定一个满足此误差的实数",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "META:computable-real:e52291e3fa10d169": {
+          "text": "得注入ℕ",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 43
+        }
+      }
+    },
+    "GT:cauchybinet:route1": {
+      "target_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8",
+      "content_hash": "407d5dd1e3851427475b59d64610914bf5d380b079cc079f48653e42b0c99e51",
+      "steps": {
+        "GT:cauchybinet:route1:4dcb9a87a0a41bbd": {
+          "text": "环行列式的列多线性",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 58
+        },
+        "GT:cauchybinet:route1:2f4fb2da01777fbd": {
+          "text": "环行列式的交替性消去重复索引",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 123
+        },
+        "GT:cauchybinet:route1:5f7afaef1f670fba": {
+          "text": "列置换符号律",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 204
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:07d8303a-f74d-585a-93ac-d2312d549569",
+      "source_id": "mg:e0915cca-576b-514b-90f5-9f7ea2e22001",
+      "target_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "source_version_id": "mg:e0915cca-576b-514b-90f5-9f7ea2e22001@d5a150e58d5a01dda1f45b7773912abf399b7257921a47fa6d8781e76e03342d",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-THEORY:definition",
+      "step_id": "MT-THEORY:definition:ab111d76d9c5b63a",
+      "step_text_hash": "ab111d76d9c5b63a3b3777a398dbf2b2b6fd1303407ab3904d150ffc4933b9e4",
+      "conditions": [
+        "固定经典一阶语言及有效演算；T为句子公理集"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-001",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用旧演算的语法可证性"
+    },
+    {
+      "relation_id": "mg:19f4d046-5b90-5f33-8c9f-73999cfeded2",
+      "source_id": "mg:13f30a3a-49cc-5e9b-af12-54838395ae07",
+      "target_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "source_version_id": "mg:13f30a3a-49cc-5e9b-af12-54838395ae07@06c68d56ae2f1476c963904d2e232961ffb0cf81c4d10dc00e7672701dbcc4fa",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-THEORY:definition",
+      "step_id": "MT-THEORY:definition:38e034da24e4b22a",
+      "step_text_hash": "38e034da24e4b22a28f019d033acdd29916e8ad76564d0a773fcdd1850ce10ee",
+      "conditions": [
+        "固定经典一阶语言及有效演算；T为句子公理集"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-002",
+      "verification_level": "written_use_checked",
+      "actual_use": "用满足所有公理定义模型类"
+    },
+    {
+      "relation_id": "mg:8ee41854-ccd1-552c-bb98-99fe4274e804",
+      "source_id": "mg:4fdb2b62-6e14-5c87-9242-8ba0658bd6df",
+      "target_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "source_version_id": "mg:4fdb2b62-6e14-5c87-9242-8ba0658bd6df@0c0762311b46d523cd6dee3de225042ef00b5fa5b8db5ce48fbda994844afd36",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-THEORY:definition",
+      "step_id": "MT-THEORY:definition:f87e38c98403155e",
+      "step_text_hash": "f87e38c98403155ee781d46db5c40d91a6d86802eba0b0eaa305d9c007146959",
+      "conditions": [
+        "固定经典一阶语言及有效演算；T为句子公理集"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-003",
+      "verification_level": "written_use_checked",
+      "actual_use": "附加一致性排除平凡情形"
+    },
+    {
+      "relation_id": "mg:6aa3db94-c6c8-5588-8782-44692ba63b6e",
+      "source_id": "mg:caba8690-7e6c-5037-a879-fc2478c87b98",
+      "target_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "21b30fcf07b9ab9bd41f725d9fd586a5f16cba98d88cb2a1a41f94d176b7c900",
+      "source_version_id": "mg:caba8690-7e6c-5037-a879-fc2478c87b98@cf895b2783c6e256a07ebef652bf0dce2fbb86c2f928552cb073da9f668b4f6e",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-SUBSTRUCTURE:definition",
+      "step_id": "MT-SUBSTRUCTURE:definition:0f844be74f9c629d",
+      "step_text_hash": "0f844be74f9c629de0f73427ac3101044feeda72e663109ae89d088ead6bee69",
+      "conditions": [
+        "同一一阶语言；含函数符号时必须对函数和常量封闭"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-004",
+      "verification_level": "written_use_checked",
+      "actual_use": "函数及关系解释决定限制"
+    },
+    {
+      "relation_id": "mg:75127aa2-4a0b-503e-9074-6fd27440fc4d",
+      "source_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61",
+      "target_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "21b30fcf07b9ab9bd41f725d9fd586a5f16cba98d88cb2a1a41f94d176b7c900",
+      "source_version_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61@07b0c9612c748103a6fe391477ad41baf62ed1614ef62ea9866f94147b812663",
+      "locator_kind": "proof_step",
+      "route_id": "META:substructure",
+      "step_id": "META:substructure:74b991062202ef08",
+      "step_text_hash": "74b991062202ef08af750d404dc8742a6cb5c83f6a2c5e5bce7ec3416f51e800",
+      "conditions": [
+        "同一一阶语言；含函数符号时必须对函数和常量封闭"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "P0-R15",
+      "verification_level": "written_use_checked",
+      "actual_use": "仅绑定同构保真的量词归纳步。用存在量词满足条件和同构满射双向搬运证人。"
+    },
+    {
+      "relation_id": "mg:fcac9072-8af1-541b-b1e4-c544853b3279",
+      "source_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61",
+      "target_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "dcca580fdd047837245e387db08070b269afadab6b2bab2e52a99e5265878da5",
+      "source_version_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61@07b0c9612c748103a6fe391477ad41baf62ed1614ef62ea9866f94147b812663",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-EMBEDDING:definition",
+      "step_id": "MT-EMBEDDING:definition:befa309142a74d5e",
+      "step_text_hash": "befa309142a74d5e3a19a0e9ababde163315dcab840247bd120427d54ab98373",
+      "conditions": [
+        "同一语言；公式可含任意有限参数元组"
+      ],
+      "evidence_refs": [
+        "v18mt:elementary"
+      ],
+      "review_id": "MT-E-006",
+      "verification_level": "written_use_checked",
+      "actual_use": "以公式满足定义参数真值保持"
+    },
+    {
+      "relation_id": "mg:449d6f20-9ad8-5453-8ff3-52159dcfdbcb",
+      "source_id": "mg:df057460-0a20-5e1d-8765-1ddb976e98bd",
+      "target_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "strict_eligible": false,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "dcca580fdd047837245e387db08070b269afadab6b2bab2e52a99e5265878da5",
+      "source_version_id": "mg:df057460-0a20-5e1d-8765-1ddb976e98bd@69dd7f4a42be1c63873d666371e51691907692f96414220fdc09bc0d5930e4ae",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "同一语言；公式可含任意有限参数元组"
+      ],
+      "evidence_refs": [
+        "v18mt:elementary"
+      ],
+      "review_id": "P0-R14",
+      "verification_level": "non_strict_comparison",
+      "actual_use": "初等嵌入的保真条件限制到空参数元组，给出源节点描述的句子判据。现存方向只用于比较概念。"
+    },
+    {
+      "relation_id": "mg:f2303c71-dd52-532a-847b-f311327fd056",
+      "source_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "target_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "481909e8cea9b73574ea2160a994a0cf85e770d37badd5d621ac0136b33c2724",
+      "source_version_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8@21b30fcf07b9ab9bd41f725d9fd586a5f16cba98d88cb2a1a41f94d176b7c900",
+      "locator_kind": "proof_step",
+      "route_id": "META:vaught",
+      "step_id": "META:vaught:fb7a6309f4f881c0",
+      "step_text_hash": "fb7a6309f4f881c08c771cec7babd9e870d08528a4c744a16118de613df44c6b",
+      "conditions": [
+        "A为B的非空子结构；所有公式及来自A的参数"
+      ],
+      "evidence_refs": [
+        "v18mt:elementary"
+      ],
+      "review_id": "MT-E-008",
+      "verification_level": "written_use_checked",
+      "actual_use": "原子式以及项取值的限制"
+    },
+    {
+      "relation_id": "mg:e8d2786e-9769-544c-a5c0-76c244812319",
+      "source_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "target_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "481909e8cea9b73574ea2160a994a0cf85e770d37badd5d621ac0136b33c2724",
+      "source_version_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e@dcca580fdd047837245e387db08070b269afadab6b2bab2e52a99e5265878da5",
+      "locator_kind": "proof_step",
+      "route_id": "META:vaught",
+      "step_id": "META:vaught:30b15fb30279319d",
+      "step_text_hash": "30b15fb30279319d8fc6be40a2ad518d8df9d0b00cbc0b0f39c75214b9bc4713",
+      "conditions": [
+        "A为B的非空子结构；所有公式及来自A的参数"
+      ],
+      "evidence_refs": [
+        "v18mt:elementary"
+      ],
+      "review_id": "MT-E-009",
+      "verification_level": "written_use_checked",
+      "actual_use": "正向使用初等性，反向验证其定义"
+    },
+    {
+      "relation_id": "mg:be8f9450-6261-5421-bc26-3925ac46f5ec",
+      "source_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61",
+      "target_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "481909e8cea9b73574ea2160a994a0cf85e770d37badd5d621ac0136b33c2724",
+      "source_version_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61@07b0c9612c748103a6fe391477ad41baf62ed1614ef62ea9866f94147b812663",
+      "locator_kind": "proof_step",
+      "route_id": "META:vaught",
+      "step_id": "META:vaught:af0b81ef169953dc",
+      "step_text_hash": "af0b81ef169953dc16208862bed278221f22d75b761a895b44d15940d47fa699",
+      "conditions": [
+        "A为B的非空子结构；所有公式及来自A的参数"
+      ],
+      "evidence_refs": [
+        "v18mt:elementary"
+      ],
+      "review_id": "MT-E-010",
+      "verification_level": "written_use_checked",
+      "actual_use": "存在量词的证人语义"
+    },
+    {
+      "relation_id": "mg:b596189e-992c-5bf1-8d89-db0a666b962c",
+      "source_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "target_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "43214f1adf79dcd4d2f25bead51abb117289a30776c7aa5cc987dc91ad34ba88",
+      "source_version_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e@dcca580fdd047837245e387db08070b269afadab6b2bab2e52a99e5265878da5",
+      "locator_kind": "proof_step",
+      "route_id": "META:definability",
+      "step_id": "META:definability:635a08bfa9a04086",
+      "step_text_hash": "635a08bfa9a0408618909609b806b0f9692580c13551b394af103f9c191be7c6",
+      "conditions": [
+        "固定L结构M、参数集A⊆M与有限变量元组"
+      ],
+      "evidence_refs": [
+        "v18mt:types"
+      ],
+      "review_id": "MT-E-011",
+      "verification_level": "written_use_checked",
+      "actual_use": "用初等扩张及参数真值"
+    },
+    {
+      "relation_id": "mg:4eca052d-495b-587d-bab1-30d6cbba5645",
+      "source_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61",
+      "target_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "43214f1adf79dcd4d2f25bead51abb117289a30776c7aa5cc987dc91ad34ba88",
+      "source_version_id": "mg:b54e6bc8-bd36-5364-832b-20d1524e4d61@07b0c9612c748103a6fe391477ad41baf62ed1614ef62ea9866f94147b812663",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-DEFINABILITY:definition",
+      "step_id": "MT-DEFINABILITY:definition:6b5e5ab190fdf2f7",
+      "step_text_hash": "6b5e5ab190fdf2f79fc9f1f245793c3367957338bf74d12f0f3b277981953d46",
+      "conditions": [
+        "固定L结构M、参数集A⊆M与有限变量元组"
+      ],
+      "evidence_refs": [
+        "v18mt:types"
+      ],
+      "review_id": "MT-E-012",
+      "verification_level": "written_use_checked",
+      "actual_use": "定义带参数解集及同时实现"
+    },
+    {
+      "relation_id": "mg:7999788f-3b9c-5341-ae6f-49c1330a2de2",
+      "source_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "target_id": "mg:edde0b82-aa40-5848-8bd9-e8ed067cfe6e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "924bc01699e3f8d2c15ce02622092b1a6d24d7a67168be619f4af687d63a0c70",
+      "source_version_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b@90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-CONSERVATIVE:definition",
+      "step_id": "MT-CONSERVATIVE:definition:5a015d648b61eeca",
+      "step_text_hash": "5a015d648b61eeca1849d73a8cb3eb3d6494e622b8e93d8823ac4a0e97e7e396",
+      "conditions": [
+        "T⊆T′的公理呈现，可扩语言L⊆L′"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-013",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定定理闭包和原语言"
+    },
+    {
+      "relation_id": "mg:36ae8cce-214a-5311-af09-aedaa8737e77",
+      "source_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f",
+      "target_id": "mg:edde0b82-aa40-5848-8bd9-e8ed067cfe6e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "924bc01699e3f8d2c15ce02622092b1a6d24d7a67168be619f4af687d63a0c70",
+      "source_version_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f@140f79f2052d8e5242a8ca505b9835baded97d9fb4533345025edb153ade5460",
+      "locator_kind": "proof_step",
+      "route_id": "META:conservative",
+      "step_id": "META:conservative:7a986ab5f94c6809",
+      "step_text_hash": "7a986ab5f94c6809007d6c6825e022936ad2dcb9715354030acf7afb2d8c73fe",
+      "conditions": [
+        "T⊆T′的公理呈现，可扩语言L⊆L′"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-014",
+      "verification_level": "written_use_checked",
+      "actual_use": "取得可数语言的反模型"
+    },
+    {
+      "relation_id": "mg:c65c8580-3eb6-584f-890a-0130aa23f91c",
+      "source_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf",
+      "target_id": "mg:edde0b82-aa40-5848-8bd9-e8ed067cfe6e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "924bc01699e3f8d2c15ce02622092b1a6d24d7a67168be619f4af687d63a0c70",
+      "source_version_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf@56f98c8be66743eb5d85be1794b71746da2778219cd48dfbc950ee8074416956",
+      "locator_kind": "proof_step",
+      "route_id": "META:conservative",
+      "step_id": "META:conservative:10c6a2fd17aca39e",
+      "step_text_hash": "10c6a2fd17aca39e99cd41aff26af99c69eabd5d6f1e9501b486f51c11c2ad8a",
+      "conditions": [
+        "T⊆T′的公理呈现，可扩语言L⊆L′"
+      ],
+      "evidence_refs": [
+        "v18mt:theory"
+      ],
+      "review_id": "MT-E-015",
+      "verification_level": "written_use_checked",
+      "actual_use": "扩张模型排除新定理"
+    },
+    {
+      "relation_id": "mg:497e40b7-ddf9-5e34-83cf-16b8bce573fe",
+      "source_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f",
+      "target_id": "mg:53b2e19e-ef27-504c-b747-db947e221866",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "13e36c49c1dc07e0cac1db69714cdc1021af2355c31e1c3e34282a4c84d652c7",
+      "source_version_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f@140f79f2052d8e5242a8ca505b9835baded97d9fb4533345025edb153ade5460",
+      "locator_kind": "proof_step",
+      "route_id": "META:finite-sat",
+      "step_id": "META:finite-sat:25dbd7f6937c5beb",
+      "step_text_hash": "25dbd7f6937c5beb663c0a0a02a852d0056f2c293f43f10fc1f894ecc1ca7495",
+      "conditions": [
+        "经典可数一阶语言、句子集、非空模型；沿用FL"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-016",
+      "verification_level": "written_use_checked",
+      "actual_use": "由无模型推出矛盾可证"
+    },
+    {
+      "relation_id": "mg:e0110769-1643-595b-a3cb-8e535c0da057",
+      "source_id": "mg:868a0e82-8979-5cef-baff-340231934efb",
+      "target_id": "mg:53b2e19e-ef27-504c-b747-db947e221866",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "13e36c49c1dc07e0cac1db69714cdc1021af2355c31e1c3e34282a4c84d652c7",
+      "source_version_id": "mg:868a0e82-8979-5cef-baff-340231934efb@644c9b148163a79e464632e00dcdd8df9fdbfb8995b40b4fda10b8e7ce4bbe26",
+      "locator_kind": "proof_step",
+      "route_id": "META:finite-sat",
+      "step_id": "META:finite-sat:34d51af04ebf7855",
+      "step_text_hash": "34d51af04ebf78555ac111259b77e834dbc8eed474aecb8c3b22a10dc6bca812",
+      "conditions": [
+        "经典可数一阶语言、句子集、非空模型；沿用FL"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-017",
+      "verification_level": "written_use_checked",
+      "actual_use": "提取有限推导的实际前提"
+    },
+    {
+      "relation_id": "mg:e9ddf915-c5a0-5ccb-b98e-e2669df9ce95",
+      "source_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf",
+      "target_id": "mg:53b2e19e-ef27-504c-b747-db947e221866",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "13e36c49c1dc07e0cac1db69714cdc1021af2355c31e1c3e34282a4c84d652c7",
+      "source_version_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf@56f98c8be66743eb5d85be1794b71746da2778219cd48dfbc950ee8074416956",
+      "locator_kind": "proof_step",
+      "route_id": "META:finite-sat",
+      "step_id": "META:finite-sat:ed3e2f17ba880f8f",
+      "step_text_hash": "ed3e2f17ba880f8f1eb59939a1f425f6aabd8a8577a347d4dd064edb14d0c784",
+      "conditions": [
+        "经典可数一阶语言、句子集、非空模型；沿用FL"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-018",
+      "verification_level": "written_use_checked",
+      "actual_use": "由有限前提导矛盾排除其模型"
+    },
+    {
+      "relation_id": "mg:33578df0-0a74-5b27-8d6c-19c23680e84d",
+      "source_id": "mg:868a0e82-8979-5cef-baff-340231934efb",
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "source_version_id": "mg:868a0e82-8979-5cef-baff-340231934efb@644c9b148163a79e464632e00dcdd8df9fdbfb8995b40b4fda10b8e7ce4bbe26",
+      "locator_kind": "proof_step",
+      "route_id": "META:general-compact",
+      "step_id": "META:general-compact:24c39295dd31b3d1",
+      "step_text_hash": "24c39295dd31b3d14f96be6fc93ac1ecbe3d8b2dc6e123b796812492652800c0",
+      "conditions": [
+        "任意集合大小一阶签名；非空语义；本路线的元理论用ZFC"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-020",
+      "verification_level": "written_use_checked",
+      "actual_use": "证明有限性贯穿良序并集步骤"
+    },
+    {
+      "relation_id": "mg:ee75205c-0ea0-5ae1-ae30-9a0c53d75806",
+      "source_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf",
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "source_version_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf@56f98c8be66743eb5d85be1794b71746da2778219cd48dfbc950ee8074416956",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "任意集合大小一阶签名；非空语义；本路线的元理论用ZFC"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-021",
+      "verification_level": "pending_step_review",
+      "actual_use": "有限可满足推出一致性"
+    },
+    {
+      "relation_id": "mg:6eca34b7-5f87-541f-b009-bd246f184897",
+      "source_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb",
+      "target_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "source_version_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb@2f7fe6260e3b20be42288016fec9b9cc1372a023441b5bfcca2590caf39e0041",
+      "locator_kind": "assumed_axiom",
+      "route_id": "META:general-compact",
+      "step_id": "META:general-compact:65d71bbd5d6cff7d",
+      "step_text_hash": "65d71bbd5d6cff7ddff303f2d46b2d98297205dfda0155482ea63d0afb05eacf",
+      "conditions": [
+        "任意集合大小一阶签名；非空语义；本路线的元理论用ZFC"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-022",
+      "verification_level": "written_use_checked",
+      "actual_use": "对集合大小的公式和句子作良序化"
+    },
+    {
+      "relation_id": "mg:505fde7d-dab8-51c2-be1e-3c099329e976",
+      "source_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e",
+      "target_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "69d3fd6f653fb06a865f62ccd4a2a4cc64c422c11ebc8fa5a7d183627ea9d1ac",
+      "source_version_id": "mg:5a07fe88-aea5-5263-a602-564bd616700e@dcca580fdd047837245e387db08070b269afadab6b2bab2e52a99e5265878da5",
+      "locator_kind": "proof_step",
+      "route_id": "META:diagram",
+      "step_id": "META:diagram:82901e74c80651da",
+      "step_text_hash": "82901e74c80651da6ff0e88a1508f60c457b9e73830ec6d017eabaf4a94cd826",
+      "conditions": [
+        "ZFC元理论；固定结构M；扩语言有每个元素的名字"
+      ],
+      "evidence_refs": [
+        "v18mt:types"
+      ],
+      "review_id": "MT-E-023",
+      "verification_level": "written_use_checked",
+      "actual_use": "初等图确保每个带参数公式的真值"
+    },
+    {
+      "relation_id": "mg:f8308271-d7fe-5a38-a2c5-57ba5cc4e490",
+      "source_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "target_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "69d3fd6f653fb06a865f62ccd4a2a4cc64c422c11ebc8fa5a7d183627ea9d1ac",
+      "source_version_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6@864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "locator_kind": "proof_step",
+      "route_id": "META:diagram",
+      "step_id": "META:diagram:68d3d8b2dedee461",
+      "step_text_hash": "68d3d8b2dedee461370e55d80f8c2434b35f3fc2909edabf15b0f21ab8f12dc9",
+      "conditions": [
+        "ZFC元理论；固定结构M；扩语言有每个元素的名字"
+      ],
+      "evidence_refs": [
+        "v18mt:types"
+      ],
+      "review_id": "MT-E-024",
+      "verification_level": "written_use_checked",
+      "actual_use": "从有限实现取扩名模型"
+    },
+    {
+      "relation_id": "mg:9be97cba-a888-5772-8542-820bbf8ee6ca",
+      "source_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223",
+      "target_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "69d3fd6f653fb06a865f62ccd4a2a4cc64c422c11ebc8fa5a7d183627ea9d1ac",
+      "source_version_id": "mg:b5b2741c-70ce-580a-a827-1c909ac4a223@43214f1adf79dcd4d2f25bead51abb117289a30776c7aa5cc987dc91ad34ba88",
+      "locator_kind": "proof_step",
+      "route_id": "META:diagram",
+      "step_id": "META:diagram:d428d125fc6db4f2",
+      "step_text_hash": "d428d125fc6db4f2b714e63751b6bb2000b66e82ef2a50f0fc0e87a8d97d4d6c",
+      "conditions": [
+        "ZFC元理论；固定结构M；扩语言有每个元素的名字"
+      ],
+      "evidence_refs": [
+        "v18mt:types"
+      ],
+      "review_id": "MT-E-025",
+      "verification_level": "written_use_checked",
+      "actual_use": "按定义将所有公式一并实现"
+    },
+    {
+      "relation_id": "mg:72eac739-3a96-5512-8903-20d511e6d29a",
+      "source_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666",
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "source_version_id": "mg:356aa700-7d3f-55be-8f2f-d391a29f1666@481909e8cea9b73574ea2160a994a0cf85e770d37badd5d621ac0136b33c2724",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem",
+      "step_id": "META:skolem:77af3c6d34ab691c",
+      "step_text_hash": "77af3c6d34ab691c8abab4ce8a8a811a5402afe73990c49d373984d7492d2260",
+      "conditions": [
+        "ZFC元理论；L为集合签名，M非空；A⊆M"
+      ],
+      "evidence_refs": [
+        "v18mt:down"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "将证人闭包升级为初等子结构"
+    },
+    {
+      "relation_id": "mg:28be5656-f3e1-5302-84ee-b61a7d10a2ea",
+      "source_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8",
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "source_version_id": "mg:aa031dee-1a56-5ba1-8762-e14fe2da6be8@21b30fcf07b9ab9bd41f725d9fd586a5f16cba98d88cb2a1a41f94d176b7c900",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem",
+      "step_id": "META:skolem:92653f8cc3bdbbeb",
+      "step_text_hash": "92653f8cc3bdbbeb9b6c018f841041e100702c6d11384cd8b1b1b450d3018540",
+      "conditions": [
+        "ZFC元理论；L为集合签名，M非空；A⊆M"
+      ],
+      "evidence_refs": [
+        "v18mt:down"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "要求包含常量且对原函数封闭"
+    },
+    {
+      "relation_id": "mg:1d71f6cf-35d8-5eeb-9929-231254ad799e",
+      "source_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb",
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "source_version_id": "mg:cb1d92f3-1949-50ab-99c5-802d848d8deb@2f7fe6260e3b20be42288016fec9b9cc1372a023441b5bfcca2590caf39e0041",
+      "locator_kind": "assumed_axiom",
+      "route_id": "META:skolem",
+      "step_id": "META:skolem:152b3a0366cb5902",
+      "step_text_hash": "152b3a0366cb59023c19db1f9d237ad1c8c7f31ecd1d0d75f8d7742f78413c9f",
+      "conditions": [
+        "ZFC元理论；L为集合签名，M非空；A⊆M"
+      ],
+      "evidence_refs": [
+        "v18mt:down"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "以统一良序选证人"
+    },
+    {
+      "relation_id": "mg:c3903522-919f-5067-8ff9-62e562867f06",
+      "source_id": "mg:063e5eb2-cd69-59dd-be71-1be82705ca57",
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "source_version_id": "mg:063e5eb2-cd69-59dd-be71-1be82705ca57@e82684595f413bc3d85cf995124747b394d3ff8fe4c4b821291a0f5ddc49e5f3",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem",
+      "step_id": "META:skolem:c4c00564ac481ca8",
+      "step_text_hash": "c4c00564ac481ca8197d05ea33bf739702b07b9dac7ec4eeb8d58e495156f225",
+      "conditions": [
+        "ZFC元理论；L为集合签名，M非空；A⊆M"
+      ],
+      "evidence_refs": [
+        "v18mt:down"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "给定κ时使用可良序基数比较"
+    },
+    {
+      "relation_id": "mg:a32d06c2-39b6-5dd2-b0ee-680a020b51dc",
+      "source_id": "mg:22e01a0b-0d68-5f67-a7ae-af6f5547c7d5",
+      "target_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "source_version_id": "mg:22e01a0b-0d68-5f67-a7ae-af6f5547c7d5@941aacc60be289b01fda7772ed93e375792798f44b509f6528502b54d983c134",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem",
+      "step_id": "META:skolem:884d033c1ba55612",
+      "step_text_hash": "884d033c1ba556120eb08b95e45ced5e824c773eacc5d338fd96e32026b01881",
+      "conditions": [
+        "ZFC元理论；L为集合签名，M非空；A⊆M"
+      ],
+      "evidence_refs": [
+        "v18mt:down"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "用无限基数平方处理有限元组的数量和可数并界"
+    },
+    {
+      "relation_id": "mg:07b17e65-496e-5fec-9591-fafb2431adc8",
+      "source_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9",
+      "target_id": "mg:016aff4b-ec43-5062-80b9-c42e1f8e47df",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "972972715548e6995995fba7dcd3694e73a5f87dd663cab83f1574f2567495f9",
+      "source_version_id": "mg:57c6b57f-1a5f-533d-9b41-74f58b4b97c9@69d3fd6f653fb06a865f62ccd4a2a4cc64c422c11ebc8fa5a7d183627ea9d1ac",
+      "locator_kind": "proof_step",
+      "route_id": "META:upward",
+      "step_id": "META:upward:fb6e883f68b6a1e3",
+      "step_text_hash": "fb6e883f68b6a1e3aa7e314cf930845a0c832c118be3690ee88104270afaf025",
+      "conditions": [
+        "ZFC元理论；M无限；κ≥max(|M|,|L|,ℵ₀)"
+      ],
+      "evidence_refs": [
+        "v18mt:up"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "保证原结构的初等嵌入"
+    },
+    {
+      "relation_id": "mg:a4ead051-b24b-5365-a67c-eb03b61616e4",
+      "source_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6",
+      "target_id": "mg:016aff4b-ec43-5062-80b9-c42e1f8e47df",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "972972715548e6995995fba7dcd3694e73a5f87dd663cab83f1574f2567495f9",
+      "source_version_id": "mg:1f664b0b-0bfa-53cb-bbf8-9e01909f8ec6@864361baddcba737337a9c4e4f2ea75ca2f03cf00bb62cae698b609fd8ab8d56",
+      "locator_kind": "proof_step",
+      "route_id": "META:upward",
+      "step_id": "META:upward:8428064ad9df4a09",
+      "step_text_hash": "8428064ad9df4a09903e9e9135a2985cf2ef0e489eb139c12aee56e8fbb20f11",
+      "conditions": [
+        "ZFC元理论；M无限；κ≥max(|M|,|L|,ℵ₀)"
+      ],
+      "evidence_refs": [
+        "v18mt:up"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "实现所有互异常量要求"
+    },
+    {
+      "relation_id": "mg:63df31c7-e416-51d1-9ebf-6b2ee4744524",
+      "source_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "target_id": "mg:016aff4b-ec43-5062-80b9-c42e1f8e47df",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "972972715548e6995995fba7dcd3694e73a5f87dd663cab83f1574f2567495f9",
+      "source_version_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a@6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "locator_kind": "proof_step",
+      "route_id": "META:upward",
+      "step_id": "META:upward:97edbfebdf26f983",
+      "step_text_hash": "97edbfebdf26f983a37378fe4b38d1bcac4c30a160d56cb3f63d79abf4416592",
+      "conditions": [
+        "ZFC元理论；M无限；κ≥max(|M|,|L|,ℵ₀)"
+      ],
+      "evidence_refs": [
+        "v18mt:up"
+      ],
+      "review_id": "P0-R16-edges",
+      "verification_level": "written_use_checked",
+      "actual_use": "截取恰κ大小的初等子模型"
+    },
+    {
+      "relation_id": "mg:93888cce-7f32-5c77-8ee4-f618e40d9fea",
+      "source_id": "mg:29915848-a925-5c6a-b4b9-2b0da8deb545",
+      "target_id": "mg:3db8662a-4681-5e19-a6f4-f017c39dc0a1",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "45be451a49ecc0028557a4272428d8412f806e0eae46f589d1c0ec9194e8044a",
+      "source_version_id": "mg:29915848-a925-5c6a-b4b9-2b0da8deb545@9f8d2f2472d3d14f687a22f9a20bf274b0fcc56ea4d37f8219f9ce67c6ae68fa",
+      "locator_kind": "proof_step",
+      "route_id": "META:nonstandard",
+      "step_id": "META:nonstandard:09ba6e87725d4665",
+      "step_text_hash": "09ba6e87725d46656fcd17adf56cb0cded94014c28093ff105d9650bce0267ef",
+      "conditions": [
+        "经典可数一阶语言；算术取标准ℕ的全句子理论"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-034",
+      "verification_level": "written_use_checked",
+      "actual_use": "两次对可数语言的有限可满足句族应用紧致性"
+    },
+    {
+      "relation_id": "mg:46039372-b5ff-5563-a6e2-36ef6d966c96",
+      "source_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "target_id": "mg:3db8662a-4681-5e19-a6f4-f017c39dc0a1",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "45be451a49ecc0028557a4272428d8412f806e0eae46f589d1c0ec9194e8044a",
+      "source_version_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b@90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "经典可数一阶语言；算术取标准ℕ的全句子理论"
+      ],
+      "evidence_refs": [
+        "v18mt:compact"
+      ],
+      "review_id": "MT-E-035",
+      "verification_level": "pending_step_review",
+      "actual_use": "全真句理论按每个句子真值决定"
+    },
+    {
+      "relation_id": "mg:1fee13c7-b8ae-5a4c-b0da-ef38e8344163",
+      "source_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f",
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "62941787b428184b863949a5d091a401a1ec14e94525736dc3cf2c8f4630dd32",
+      "source_version_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f@140f79f2052d8e5242a8ca505b9835baded97d9fb4533345025edb153ade5460",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem-paradox",
+      "step_id": "META:skolem-paradox:0e9cb3807fe6638d",
+      "step_text_hash": "0e9cb3807fe6638dc230012bc7e5e799a54ba10d4de6ca78cce5ecf8c550401f",
+      "conditions": [
+        "若ZFC一致，经典集合论元理论给可数模型M；不假设M传递"
+      ],
+      "evidence_refs": [
+        "v18mt:skolem-paradox"
+      ],
+      "review_id": "MT-E-036",
+      "verification_level": "written_use_checked",
+      "actual_use": "由成员语言的句法一致性获得ZFC模型"
+    },
+    {
+      "relation_id": "mg:da83495b-c392-5495-9af9-a09b3e4bb571",
+      "source_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a",
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "62941787b428184b863949a5d091a401a1ec14e94525736dc3cf2c8f4630dd32",
+      "source_version_id": "mg:4dbe94f1-8111-57dc-9674-43fd6a6f4c7a@6471484241f7195fa7afff28e228614817310dfc78f2e990356a0616de363f18",
+      "locator_kind": "proof_step",
+      "route_id": "META:skolem-paradox",
+      "step_id": "META:skolem-paradox:264b6d1b835b3c9c",
+      "step_text_hash": "264b6d1b835b3c9c99541ceaf5b55bb81b65ca215df033f9345d8c3bbf7e38ba",
+      "conditions": [
+        "若ZFC一致，经典集合论元理论给可数模型M；不假设M传递"
+      ],
+      "evidence_refs": [
+        "v18mt:skolem-paradox"
+      ],
+      "review_id": "MT-E-037",
+      "verification_level": "written_use_checked",
+      "actual_use": "向下取可数初等子模型"
+    },
+    {
+      "relation_id": "mg:4555b66b-7fd4-5b4a-896d-1e7e66c5a0b8",
+      "source_id": "mg:e2c5c22d-da73-5474-bcff-185d99fa8033",
+      "target_id": "mg:27960ac0-9571-5d1c-a3a3-7a484da1e3a3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "62941787b428184b863949a5d091a401a1ec14e94525736dc3cf2c8f4630dd32",
+      "source_version_id": "mg:e2c5c22d-da73-5474-bcff-185d99fa8033@8ad59e6e929d1aaa298848e8748486672699c70398121fe9df24945d1140a44b",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "若ZFC一致，经典集合论元理论给可数模型M；不假设M传递"
+      ],
+      "evidence_refs": [
+        "v18mt:skolem-paradox"
+      ],
+      "review_id": "MT-E-038",
+      "verification_level": "pending_step_review",
+      "actual_use": "内部Cantor定理给相对于ω不可数的幂集"
+    },
+    {
+      "relation_id": "mg:480a5542-05f6-537b-960c-83ee58ba701a",
+      "source_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11",
+      "target_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "bcf8d7ebabd7fac76231c885635d86c63f7f2a95c9eda1be9b8b6fb623f2b661",
+      "source_version_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11@54f888d188c5e15a8c39bc0a72da5db26a80c0cf8a7563ae39c67618270f6075",
+      "locator_kind": "proof_step",
+      "route_id": "META:ce",
+      "step_id": "META:ce:0340fa269adcf972",
+      "step_text_hash": "0340fa269adcf9725b3d15408b5fe200c3f9da2ddf37fba3046459a30a6cbe2b",
+      "conditions": [
+        "自然数或有效编码有限串；c.e.允许空集"
+      ],
+      "evidence_refs": [
+        "v18mt:ce"
+      ],
+      "review_id": "MT-E-039",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用部分运行、有限交错和总停机的机器语义"
+    },
+    {
+      "relation_id": "mg:c6e81fe5-e135-577d-9050-db06dc73d8c9",
+      "source_id": "mg:5bca3d04-93c9-5538-b8e6-9b256ae34d99",
+      "target_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "source_version_id": "mg:5bca3d04-93c9-5538-b8e6-9b256ae34d99@ae3bbda2fcb4fd021a2817ac0b40ceea3ddfdc3ece1e7deb0bc1f7b4fb85dcb5",
+      "locator_kind": "proof_step",
+      "route_id": "META:pr",
+      "step_id": "META:pr:bd68a2b34adfeb8a",
+      "step_text_hash": "bd68a2b34adfeb8a619c46b0237dce4fba45a75ad9560beec16988b0c3f29adf",
+      "conditions": [
+        "自然数域；部分函数的最小化要求此前每次试算均有定义"
+      ],
+      "evidence_refs": [
+        "v18mt:recursive"
+      ],
+      "review_id": "MT-E-040",
+      "verification_level": "written_use_checked",
+      "actual_use": "原始递归定义的自然数递推背景"
+    },
+    {
+      "relation_id": "mg:769c07a4-93be-5a97-9a9b-32f45021d3bc",
+      "source_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11",
+      "target_id": "mg:a2476eee-d99f-5792-a279-28e6528d2f8a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "97d92aeefa6ae3ce7131a35167d2ba08ab13bff4e8d667f1867e49da364e77ad",
+      "source_version_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11@54f888d188c5e15a8c39bc0a72da5db26a80c0cf8a7563ae39c67618270f6075",
+      "locator_kind": "proof_step",
+      "route_id": "META:coding-models",
+      "step_id": "META:coding-models:176693acd221b42f",
+      "step_text_hash": "176693acd221b42f7c62652163ac533858f9233846b96f2f6f4f6451bc4ae674",
+      "conditions": [
+        "固定标准有效编码及相同输入输出域"
+      ],
+      "evidence_refs": [
+        "v18mt:recursive"
+      ],
+      "review_id": "MT-E-041",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐步机器运行可编码为有界迭代"
+    },
+    {
+      "relation_id": "mg:63329612-23d2-5aba-8422-d9d64db99ae8",
+      "source_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "target_id": "mg:a2476eee-d99f-5792-a279-28e6528d2f8a",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "97d92aeefa6ae3ce7131a35167d2ba08ab13bff4e8d667f1867e49da364e77ad",
+      "source_version_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0@b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "locator_kind": "proof_step",
+      "route_id": "META:coding-models",
+      "step_id": "META:coding-models:d2a540a073ef11e7",
+      "step_text_hash": "d2a540a073ef11e73b5c7d53fc79a1a4b3acb58e2e5a6573ff36eef4c8404c11",
+      "conditions": [
+        "固定标准有效编码及相同输入输出域"
+      ],
+      "evidence_refs": [
+        "v18mt:recursive"
+      ],
+      "review_id": "MT-E-042",
+      "verification_level": "written_use_checked",
+      "actual_use": "用原始递归编码模拟，用μ搜索停机"
+    },
+    {
+      "relation_id": "mg:110f31e0-ba3c-51e5-93ba-3a07df741330",
+      "source_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11",
+      "target_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "4c375be6b017a72267f45064404c3cff820cfc8c15695d06e3753bea5ce81694",
+      "source_version_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11@54f888d188c5e15a8c39bc0a72da5db26a80c0cf8a7563ae39c67618270f6075",
+      "locator_kind": "proof_step",
+      "route_id": "META:universal",
+      "step_id": "META:universal:f1301cab8881bf62",
+      "step_text_hash": "f1301cab8881bf62024d12c126a5a6af1ad82483011d61d2714c7394f4f21d8f",
+      "conditions": [
+        "采用能有效编译常数与包装器的机器编号；多元输入有有效元组编码"
+      ],
+      "evidence_refs": [
+        "v18mt:universal"
+      ],
+      "review_id": "MT-E-043",
+      "verification_level": "written_use_checked",
+      "actual_use": "解释有效程序编号和通用模拟"
+    },
+    {
+      "relation_id": "mg:f85270c5-d420-5bf7-ad3b-33fdf79c6af3",
+      "source_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "target_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "8eeccf097693499d20dab8a69eae3188278aa8c649513112c3c48a6a4a7c454f",
+      "source_version_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90@4c375be6b017a72267f45064404c3cff820cfc8c15695d06e3753bea5ce81694",
+      "locator_kind": "proof_step",
+      "route_id": "META:halting",
+      "step_id": "META:halting:f0cb11c2c0186304",
+      "step_text_hash": "f0cb11c2c0186304e824294e0eedbf82d2dd3faed7c33003aa0c23e4e4072b94",
+      "conditions": [
+        "固定通用图灵编号；假设的判定器必须对所有合法程序输入停机"
+      ],
+      "evidence_refs": [
+        "v18mt:halting"
+      ],
+      "review_id": "MT-E-044",
+      "verification_level": "written_use_checked",
+      "actual_use": "编译D为程序并取其编号，自输入时使用通用运行语义"
+    },
+    {
+      "relation_id": "mg:111797f9-b27f-52d1-8d80-364770454edc",
+      "source_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1",
+      "target_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "8eeccf097693499d20dab8a69eae3188278aa8c649513112c3c48a6a4a7c454f",
+      "source_version_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1@bcf8d7ebabd7fac76231c885635d86c63f7f2a95c9eda1be9b8b6fb623f2b661",
+      "locator_kind": "proof_step",
+      "route_id": "META:halting",
+      "step_id": "META:halting:ab6e08b4a6a202ef",
+      "step_text_hash": "ab6e08b4a6a202efa94bc5e0b4c2486c693b3dbe0f68d54a42bedd6908349a9d",
+      "conditions": [
+        "固定通用图灵编号；假设的判定器必须对所有合法程序输入停机"
+      ],
+      "evidence_refs": [
+        "v18mt:halting"
+      ],
+      "review_id": "MT-E-045",
+      "verification_level": "written_use_checked",
+      "actual_use": "由观察到停机给半判定"
+    },
+    {
+      "relation_id": "mg:1cbf81c8-c048-5844-bd33-aa4a558f35e6",
+      "source_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1",
+      "target_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "584a9790cb467fda355a18b88c81613711623eeb16d0c35d1392047078d9801e",
+      "source_version_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1@bcf8d7ebabd7fac76231c885635d86c63f7f2a95c9eda1be9b8b6fb623f2b661",
+      "locator_kind": "proof_step",
+      "route_id": "META:reduction",
+      "step_id": "META:reduction:a0c528bdc23fa733",
+      "step_text_hash": "a0c528bdc23fa7330a04b74241e0301e7d6840b424b64a67f3af7bb3d935962f",
+      "conditions": [
+        "A、B为有效编码集合；归约函数必须总可计算"
+      ],
+      "evidence_refs": [
+        "v18mt:rice"
+      ],
+      "review_id": "MT-E-046",
+      "verification_level": "written_use_checked",
+      "actual_use": "把B的判定或半判定同f复合"
+    },
+    {
+      "relation_id": "mg:2a08e520-cf6f-5b34-a3ce-bb12f465977b",
+      "source_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940",
+      "target_id": "mg:de87539d-ca45-5799-9114-e993c3fc0c7c",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "10f2cc972df6aaa476368554bfa3e8d238d1accddf6e9b4924b47a5d357181ff",
+      "source_version_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940@8eeccf097693499d20dab8a69eae3188278aa8c649513112c3c48a6a4a7c454f",
+      "locator_kind": "proof_step",
+      "route_id": "META:rice",
+      "step_id": "META:rice:fff886a8d55a4b55",
+      "step_text_hash": "fff886a8d55a4b55f2a5921531ef4afaecf5f702be2290f2d47aa1ba90ce3a44",
+      "conditions": [
+        "性质P定义在部分可计算函数上，且有正反函数；采用可有效特化的编号"
+      ],
+      "evidence_refs": [
+        "v18mt:rice"
+      ],
+      "review_id": "MT-E-047",
+      "verification_level": "written_use_checked",
+      "actual_use": "以K作不可判定源问题"
+    },
+    {
+      "relation_id": "mg:f3b787cb-536b-505b-ab71-11b019028e84",
+      "source_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "target_id": "mg:de87539d-ca45-5799-9114-e993c3fc0c7c",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "10f2cc972df6aaa476368554bfa3e8d238d1accddf6e9b4924b47a5d357181ff",
+      "source_version_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90@4c375be6b017a72267f45064404c3cff820cfc8c15695d06e3753bea5ce81694",
+      "locator_kind": "proof_step",
+      "route_id": "META:rice",
+      "step_id": "META:rice:afc9775627824ec4",
+      "step_text_hash": "afc9775627824ec45a9d10357560ff9a44dfe0477485108a8125726b19ff0599",
+      "conditions": [
+        "性质P定义在部分可计算函数上，且有正反函数；采用可有效特化的编号"
+      ],
+      "evidence_refs": [
+        "v18mt:rice"
+      ],
+      "review_id": "MT-E-048",
+      "verification_level": "written_use_checked",
+      "actual_use": "包装器的参数特化给总编译映射"
+    },
+    {
+      "relation_id": "mg:5dc1ce0c-4eb6-5f2a-bf2a-60a53cd47281",
+      "source_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06",
+      "target_id": "mg:de87539d-ca45-5799-9114-e993c3fc0c7c",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "10f2cc972df6aaa476368554bfa3e8d238d1accddf6e9b4924b47a5d357181ff",
+      "source_version_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06@584a9790cb467fda355a18b88c81613711623eeb16d0c35d1392047078d9801e",
+      "locator_kind": "proof_step",
+      "route_id": "META:rice",
+      "step_id": "META:rice:fff886a8d55a4b55",
+      "step_text_hash": "fff886a8d55a4b55f2a5921531ef4afaecf5f702be2290f2d47aa1ba90ce3a44",
+      "conditions": [
+        "性质P定义在部分可计算函数上，且有正反函数；采用可有效特化的编号"
+      ],
+      "evidence_refs": [
+        "v18mt:rice"
+      ],
+      "review_id": "MT-E-049",
+      "verification_level": "written_use_checked",
+      "actual_use": "由多对一归约传递不可判定性"
+    },
+    {
+      "relation_id": "mg:14549fcf-44fe-5d11-95d9-82d79e5cecba",
+      "source_id": "mg:a1cf2ff4-afb4-521f-9a18-1281b266d110",
+      "target_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a338edf991ae09cda6327a5ef7881b700a94e6e9577cee27297656b234a64a50",
+      "source_version_id": "mg:a1cf2ff4-afb4-521f-9a18-1281b266d110@5ae84acb01edcbbe2ff5998ad25c1a2ac305721049b4b68a594106d22c6749ec",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-ARITH:definition",
+      "step_id": "MT-ARITH:definition:480deca913477a93",
+      "step_text_hash": "480deca913477a93bc5ac5898fe994b4221495be015df25fb8f3cc4cf745eb26",
+      "conditions": [
+        "语言L_A={0,S,+,×}，逻辑含等号；<可作定义缩写"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-050",
+      "verification_level": "written_use_checked",
+      "actual_use": "给标准自然数域"
+    },
+    {
+      "relation_id": "mg:389ed484-03fd-50df-93ec-019fb5f248ab",
+      "source_id": "mg:5bca3d04-93c9-5538-b8e6-9b256ae34d99",
+      "target_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a338edf991ae09cda6327a5ef7881b700a94e6e9577cee27297656b234a64a50",
+      "source_version_id": "mg:5bca3d04-93c9-5538-b8e6-9b256ae34d99@ae3bbda2fcb4fd021a2817ac0b40ceea3ddfdc3ece1e7deb0bc1f7b4fb85dcb5",
+      "locator_kind": "proof_step",
+      "route_id": "META:arith",
+      "step_id": "META:arith:9cecfefe825aff8d",
+      "step_text_hash": "9cecfefe825aff8d1f9a929b8ddd3273dfb0a5b342e29c6c3585dfa4db080e0c",
+      "conditions": [
+        "语言L_A={0,S,+,×}，逻辑含等号；<可作定义缩写"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-051",
+      "verification_level": "written_use_checked",
+      "actual_use": "给标准加乘运算"
+    },
+    {
+      "relation_id": "mg:59e87f8e-69f7-5ef7-8d16-76d5d1a87338",
+      "source_id": "mg:caba8690-7e6c-5037-a879-fc2478c87b98",
+      "target_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a338edf991ae09cda6327a5ef7881b700a94e6e9577cee27297656b234a64a50",
+      "source_version_id": "mg:caba8690-7e6c-5037-a879-fc2478c87b98@cf895b2783c6e256a07ebef652bf0dce2fbb86c2f928552cb073da9f668b4f6e",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-ARITH:definition",
+      "step_id": "MT-ARITH:definition:bf5fdaa315943b33",
+      "step_text_hash": "bf5fdaa315943b33707a89aa72032cf1660f6488c0ab0a0446320d487f2e0588",
+      "conditions": [
+        "语言L_A={0,S,+,×}，逻辑含等号；<可作定义缩写"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-052",
+      "verification_level": "written_use_checked",
+      "actual_use": "构造指定签名的结构"
+    },
+    {
+      "relation_id": "mg:d5603419-6181-54c2-ba8e-d0fc8d5d5d4b",
+      "source_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12",
+      "target_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "source_version_id": "mg:9aac2a6d-f6d9-5a1d-bf10-a8ae5bb1dc12@a338edf991ae09cda6327a5ef7881b700a94e6e9577cee27297656b234a64a50",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "经典带等号一阶逻辑；语言{0,S,+,×}；以下取全称闭包"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-053",
+      "verification_level": "pending_step_review",
+      "actual_use": "固定算术语言及标准解释"
+    },
+    {
+      "relation_id": "mg:5f79aa10-513d-50e9-b4a7-4f9ea6e3cc40",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:f303df45-1574-552e-8241-7055874a7612",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "5e9970cb9377bff0e4c42a74e14309269a286b3196ac0361a30c183c21d5425c",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-PA:definition",
+      "step_id": "MT-PA:definition:bdf1aaec950e770b",
+      "step_text_hash": "bdf1aaec950e770bfb3de3c90dcc4e829c9d0753ad8b834f3aee0bde897bf2f8",
+      "conditions": [
+        "L_A及经典一阶演算；每个合式φ(x,p⃗)给一条公理的全称闭包"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-054",
+      "verification_level": "written_use_checked",
+      "actual_use": "PA包含所选七条Q公理"
+    },
+    {
+      "relation_id": "mg:3c5a8227-1f9d-5570-a63a-5c5d14e8ac11",
+      "source_id": "mg:225cce8a-2367-5415-9d68-cb91d7925b1b",
+      "target_id": "mg:f303df45-1574-552e-8241-7055874a7612",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "5e9970cb9377bff0e4c42a74e14309269a286b3196ac0361a30c183c21d5425c",
+      "source_version_id": "mg:225cce8a-2367-5415-9d68-cb91d7925b1b@39055b3e72334a2723ec4ab8421161738d5bb9fb4feed07cbbf947a776e104ea",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-PA:definition",
+      "step_id": "MT-PA:definition:cbf36a1724c3981c",
+      "step_text_hash": "cbf36a1724c3981cb250f46997e3507a79cad40ffe8b2d1f818e2cdd9b6dfb4b",
+      "conditions": [
+        "L_A及经典一阶演算；每个合式φ(x,p⃗)给一条公理的全称闭包"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-055",
+      "verification_level": "written_use_checked",
+      "actual_use": "模式按合式公式及参数生成"
+    },
+    {
+      "relation_id": "mg:a523e320-ff10-5ec0-9cbf-5b76fd26ea0b",
+      "source_id": "mg:8da3fd5a-4b1f-5fd3-98cf-bf8ad5c262ad",
+      "target_id": "mg:f303df45-1574-552e-8241-7055874a7612",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "5e9970cb9377bff0e4c42a74e14309269a286b3196ac0361a30c183c21d5425c",
+      "source_version_id": "mg:8da3fd5a-4b1f-5fd3-98cf-bf8ad5c262ad@f62043400a66a67690a275ef41b51c20a16b5051684ecb6c5f535cee47743a36",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-PA:definition",
+      "step_id": "MT-PA:definition:aac68b6ba0a2ce22",
+      "step_text_hash": "aac68b6ba0a2ce22d692508e1f228aead911df97c534dbddfcb5dde195ce71a8",
+      "conditions": [
+        "L_A及经典一阶演算；每个合式φ(x,p⃗)给一条公理的全称闭包"
+      ],
+      "evidence_refs": [
+        "v18mt:arithmetic"
+      ],
+      "review_id": "MT-E-056",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定逻辑演算与公理叶角色"
+    },
+    {
+      "relation_id": "mg:1e8ff59b-ee13-5b6d-8b0d-70f2b8f98e84",
+      "source_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1",
+      "target_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "source_version_id": "mg:8bf6ff39-ba35-54d5-9869-b9029112c5f1@bcf8d7ebabd7fac76231c885635d86c63f7f2a95c9eda1be9b8b6fb623f2b661",
+      "locator_kind": "proof_step",
+      "route_id": "META:effective",
+      "step_id": "META:effective:e8dc4185f0b0e2ed",
+      "step_text_hash": "e8dc4185f0b0e2edc89310f4689edfbea36443b59fe22ce7491ec8f72f93fd06",
+      "conditions": [
+        "固定有限或有效编码语言；递推可检查的证明规则；c.e.公理呈现"
+      ],
+      "evidence_refs": [
+        "v18mt:effective"
+      ],
+      "review_id": "MT-E-057",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用枚举与交错执行"
+    },
+    {
+      "relation_id": "mg:66db67d7-d157-596e-a353-e9fb4241d3db",
+      "source_id": "mg:868a0e82-8979-5cef-baff-340231934efb",
+      "target_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "source_version_id": "mg:868a0e82-8979-5cef-baff-340231934efb@644c9b148163a79e464632e00dcdd8df9fdbfb8995b40b4fda10b8e7ce4bbe26",
+      "locator_kind": "proof_step",
+      "route_id": "META:effective",
+      "step_id": "META:effective:3af3e2910ce0c253",
+      "step_text_hash": "3af3e2910ce0c253aee803a33938b1e6c62d283ac4acebbd21f6ca597ceb5b7a",
+      "conditions": [
+        "固定有限或有效编码语言；递推可检查的证明规则；c.e.公理呈现"
+      ],
+      "evidence_refs": [
+        "v18mt:effective"
+      ],
+      "review_id": "MT-E-058",
+      "verification_level": "written_use_checked",
+      "actual_use": "用有限证明保证只需有限公理证据"
+    },
+    {
+      "relation_id": "mg:36695bd6-cd1f-54db-8c11-ea395ad4e1d2",
+      "source_id": "mg:225cce8a-2367-5415-9d68-cb91d7925b1b",
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "source_version_id": "mg:225cce8a-2367-5415-9d68-cb91d7925b1b@39055b3e72334a2723ec4ab8421161738d5bb9fb4feed07cbbf947a776e104ea",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-CODE:definition",
+      "step_id": "MT-CODE:definition:1b26f542b7c882dc",
+      "step_text_hash": "1b26f542b7c882dc9409e0db7641b3a8df084ece1aa89d77ce4143cb922714d9",
+      "conditions": [
+        "采用有效符号表和固定无歧义前缀语法；在证明内保留规则、指针及公理证书"
+      ],
+      "evidence_refs": [
+        "v18mt:coding"
+      ],
+      "review_id": "MT-E-059",
+      "verification_level": "written_use_checked",
+      "actual_use": "有效识别合式句法及绑定"
+    },
+    {
+      "relation_id": "mg:fba29f7a-5638-5029-bb7d-6e503cdd9020",
+      "source_id": "mg:313add2d-d505-5fb0-97f3-3bdc39904b69",
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "source_version_id": "mg:313add2d-d505-5fb0-97f3-3bdc39904b69@b3eebd6a015b5cb7ce870169f3c8edd16ce46a901d6e1e6d4412ff54ba590862",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "采用有效符号表和固定无歧义前缀语法；在证明内保留规则、指针及公理证书"
+      ],
+      "evidence_refs": [
+        "v18mt:coding"
+      ],
+      "review_id": "MT-E-060",
+      "verification_level": "pending_step_review",
+      "actual_use": "按递归元数形成项"
+    },
+    {
+      "relation_id": "mg:fe2c2a27-624d-56a0-a8fe-33b4c4c276d5",
+      "source_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "target_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "source_version_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0@b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "locator_kind": "proof_step",
+      "route_id": "META:code",
+      "step_id": "META:code:52c5f769a46fbd40",
+      "step_text_hash": "52c5f769a46fbd40b7cc31529f106e80969b9f8f28d2db4f64a3d02ab939fe83",
+      "conditions": [
+        "采用有效符号表和固定无歧义前缀语法；在证明内保留规则、指针及公理证书"
+      ],
+      "evidence_refs": [
+        "v18mt:coding"
+      ],
+      "review_id": "MT-E-061",
+      "verification_level": "written_use_checked",
+      "actual_use": "以原始递归实现有限编码操作"
+    },
+    {
+      "relation_id": "mg:73d8951f-d8cc-5281-978c-dcbd671179ed",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "标准自然数上原始递归关系或函数；固定标准Q语言与数词"
+      ],
+      "evidence_refs": [
+        "v18mt:represent"
+      ],
+      "review_id": "MT-E-062",
+      "verification_level": "pending_step_review",
+      "actual_use": "表示定理的对象理论"
+    },
+    {
+      "relation_id": "mg:56b9656c-e80a-59ea-820b-91d17ba134d6",
+      "source_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "target_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "source_version_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0@b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "locator_kind": "proof_step",
+      "route_id": "META:represent",
+      "step_id": "META:represent:f78a5976b3010b79",
+      "step_text_hash": "f78a5976b3010b79203bae1481ea766d3b3328496dfb65ce0c059ecb2553f89e",
+      "conditions": [
+        "标准自然数上原始递归关系或函数；固定标准Q语言与数词"
+      ],
+      "evidence_refs": [
+        "v18mt:represent"
+      ],
+      "review_id": "MT-E-063",
+      "verification_level": "written_use_checked",
+      "actual_use": "划定外部计算关系的闭包"
+    },
+    {
+      "relation_id": "mg:3e33a674-fa01-5a54-a363-72e3dc79c6e0",
+      "source_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "target_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "source_version_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd@0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "locator_kind": "proof_step",
+      "route_id": "META:proof-predicate",
+      "step_id": "META:proof-predicate:6f66f04b8245307c",
+      "step_text_hash": "6f66f04b8245307c52455413d19ca7c14f06eb424cb6a2757997ffd8bf33d92d",
+      "conditions": [
+        "T为c.e.呈现的经典Q扩张；固定证明演算与PR可验的有限运行证书"
+      ],
+      "evidence_refs": [
+        "v18mt:proof"
+      ],
+      "review_id": "MT-E-064",
+      "verification_level": "written_use_checked",
+      "actual_use": "证明代码、公式和行指针的有效检查"
+    },
+    {
+      "relation_id": "mg:ce54aba4-a276-5720-be33-5e5fbb163264",
+      "source_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "target_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "source_version_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0@ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "locator_kind": "proof_step",
+      "route_id": "META:proof-predicate",
+      "step_id": "META:proof-predicate:e65339b13d3bae2e",
+      "step_text_hash": "e65339b13d3bae2eaf3f50a4a828f4974f95ac0a9cdd8f0a30fa6d84af563f6c",
+      "conditions": [
+        "T为c.e.呈现的经典Q扩张；固定证明演算与PR可验的有限运行证书"
+      ],
+      "evidence_refs": [
+        "v18mt:proof"
+      ],
+      "review_id": "MT-E-065",
+      "verification_level": "written_use_checked",
+      "actual_use": "给c.e.公理加枚举证书"
+    },
+    {
+      "relation_id": "mg:5dceb6b7-407b-5c6f-97a2-bf06eec1f633",
+      "source_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "target_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "source_version_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2@11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "locator_kind": "proof_step",
+      "route_id": "META:proof-predicate",
+      "step_id": "META:proof-predicate:1949839667d2ca31",
+      "step_text_hash": "1949839667d2ca3161e8c57ab60bed98a538646bab9711923bc88899c14553cc",
+      "conditions": [
+        "T为c.e.呈现的经典Q扩张；固定证明演算与PR可验的有限运行证书"
+      ],
+      "evidence_refs": [
+        "v18mt:proof"
+      ],
+      "review_id": "MT-E-066",
+      "verification_level": "written_use_checked",
+      "actual_use": "将外部PR检查关系算术表示"
+    },
+    {
+      "relation_id": "mg:78f51af3-b22e-5d70-a63e-cebcfa19a4bc",
+      "source_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "target_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "5f1bbf88af1ab4b231c589684036a710e528955514c3a269c8af9f141a7f6e1d",
+      "source_version_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f@a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-CON-FORMULA:definition",
+      "step_id": "MT-CON-FORMULA:definition:5114cbb41bd060c1",
+      "step_text_hash": "5114cbb41bd060c169d20ae6b03418759f737c451606129ecca3a07e4633e206",
+      "conditions": [
+        "固定T、证明呈现与标准证明谓词；经典背景"
+      ],
+      "evidence_refs": [
+        "v18mt:second"
+      ],
+      "review_id": "MT-E-067",
+      "verification_level": "written_use_checked",
+      "actual_use": "以固定Pr_T表达矛盾公式的可证性"
+    },
+    {
+      "relation_id": "mg:ae3dc8c4-2c3d-5582-b4cf-52965ea117ea",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "5f1bbf88af1ab4b231c589684036a710e528955514c3a269c8af9f141a7f6e1d",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "固定T、证明呈现与标准证明谓词；经典背景"
+      ],
+      "evidence_refs": [
+        "v18mt:second"
+      ],
+      "review_id": "MT-E-068",
+      "verification_level": "pending_step_review",
+      "actual_use": "以0=S0作为已可否定的固定矛盾"
+    },
+    {
+      "relation_id": "mg:7843a6c0-7f38-58a9-ada3-bf272da69c10",
+      "source_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd",
+      "target_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a4e82fd5aa587ab5bb5f1ad93db42b2682876788923e46e10731219a6e272b35",
+      "source_version_id": "mg:49b7a4e4-0f2e-59e6-b250-c941eb6b1abd@0c52d235e91d44a1fa81621cfc69b394bc62fb3a499030d09acd67451ba1b7cb",
+      "locator_kind": "proof_step",
+      "route_id": "META:diag-function",
+      "step_id": "META:diag-function:fead88d01fc2ba29",
+      "step_text_hash": "fead88d01fc2ba299ba5087a5d8927ae578c7343cf3afe7b809bcd17cbfa0448",
+      "conditions": [
+        "固定公式代码和指定自由变量x；非公式代码采用固定默认值"
+      ],
+      "evidence_refs": [
+        "v18mt:diagonal"
+      ],
+      "review_id": "MT-E-069",
+      "verification_level": "written_use_checked",
+      "actual_use": "按前缀句法的有限编码处理替换"
+    },
+    {
+      "relation_id": "mg:7a955654-e773-5c31-bd65-cb3bb9bc4503",
+      "source_id": "mg:f85638a2-4a14-56dc-bb6e-cb58d8aff31b",
+      "target_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a4e82fd5aa587ab5bb5f1ad93db42b2682876788923e46e10731219a6e272b35",
+      "source_version_id": "mg:f85638a2-4a14-56dc-bb6e-cb58d8aff31b@acea230063b9d9d8231db54fc22703f308cde68bce9c2cc736e806679c80e455",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-DIAG-FUNCTION:definition",
+      "step_id": "MT-DIAG-FUNCTION:definition:1a178e85cfb2e5a5",
+      "step_text_hash": "1a178e85cfb2e5a533d0ceb6b11a204a0c1e5de209962cc81fc8c91818436929",
+      "conditions": [
+        "固定公式代码和指定自由变量x；非公式代码采用固定默认值"
+      ],
+      "evidence_refs": [
+        "v18mt:diagonal"
+      ],
+      "review_id": "MT-E-070",
+      "verification_level": "written_use_checked",
+      "actual_use": "只替换指定自由出现"
+    },
+    {
+      "relation_id": "mg:ce110757-023b-59c5-9e95-bad7edd7ccac",
+      "source_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0",
+      "target_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "a4e82fd5aa587ab5bb5f1ad93db42b2682876788923e46e10731219a6e272b35",
+      "source_version_id": "mg:3cad2c91-2898-5d4c-89e1-27644195b5b0@b2bd28864a2a69fb21b6f844ce2e4f8d8aed3e1d55c20f35efb5badf4c05741d",
+      "locator_kind": "proof_step",
+      "route_id": "META:diag-function",
+      "step_id": "META:diag-function:fead88d01fc2ba29",
+      "step_text_hash": "fead88d01fc2ba299ba5087a5d8927ae578c7343cf3afe7b809bcd17cbfa0448",
+      "conditions": [
+        "固定公式代码和指定自由变量x；非公式代码采用固定默认值"
+      ],
+      "evidence_refs": [
+        "v18mt:diagonal"
+      ],
+      "review_id": "MT-E-071",
+      "verification_level": "written_use_checked",
+      "actual_use": "对扫描和构造给总原始递归实现"
+    },
+    {
+      "relation_id": "mg:b1ae23c7-c0a1-5de4-b1f0-766434a6288b",
+      "source_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075",
+      "target_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "source_version_id": "mg:e0d6665c-3a84-5fbd-9a81-57cafb310075@a4e82fd5aa587ab5bb5f1ad93db42b2682876788923e46e10731219a6e272b35",
+      "locator_kind": "proof_step",
+      "route_id": "META:diagonal",
+      "step_id": "META:diagonal:2ea6d0b1ee2dfcd6",
+      "step_text_hash": "2ea6d0b1ee2dfcd6b94e7169c2f83338eab69329d6f3a1b5736750d921c23631",
+      "conditions": [
+        "T扩展Q；φ(v)只有指定自由变量；d有逐数词唯一图公式D"
+      ],
+      "evidence_refs": [
+        "v18mt:diagonal"
+      ],
+      "review_id": "MT-E-072",
+      "verification_level": "written_use_checked",
+      "actual_use": "d(k)等于实例G的代码"
+    },
+    {
+      "relation_id": "mg:c7437826-0611-559d-a4bd-8d6933ef01ae",
+      "source_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "target_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "source_version_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2@11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "locator_kind": "proof_step",
+      "route_id": "META:diagonal",
+      "step_id": "META:diagonal:bf7bfc6c47d4dbec",
+      "step_text_hash": "bf7bfc6c47d4dbecf420b7c47e83b86ebfc4a970f350f4b56400353ddf5b84fd",
+      "conditions": [
+        "T扩展Q；φ(v)只有指定自由变量；d有逐数词唯一图公式D"
+      ],
+      "evidence_refs": [
+        "v18mt:diagonal"
+      ],
+      "review_id": "MT-E-073",
+      "verification_level": "written_use_checked",
+      "actual_use": "在Q中证明固定k的输出唯一"
+    },
+    {
+      "relation_id": "mg:34a60338-51db-5c5b-816f-cc7bb8cc8fbf",
+      "source_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "target_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6aad8cb4d9d594bfe106db40e07e40132d9bf61739d0e825577b90cb0c47a83f",
+      "source_version_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2@2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "locator_kind": "proof_step",
+      "route_id": "META:godel-sentence",
+      "step_id": "META:godel-sentence:4558297fd7a9d645",
+      "step_text_hash": "4558297fd7a9d645a6d5e8f333d79a73f20fa507c9d7296e39d66213d99c8b48",
+      "conditions": [
+        "经典T扩展Q，固定标准Pr_T"
+      ],
+      "evidence_refs": [
+        "v18mt:first"
+      ],
+      "review_id": "MT-E-074",
+      "verification_level": "written_use_checked",
+      "actual_use": "对否定证明谓词取固定点"
+    },
+    {
+      "relation_id": "mg:9fedf247-22dc-57da-b6f9-85497980adc8",
+      "source_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "target_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6aad8cb4d9d594bfe106db40e07e40132d9bf61739d0e825577b90cb0c47a83f",
+      "source_version_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f@a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "locator_kind": "definition_clause",
+      "route_id": "MT-GODEL-SENTENCE:definition",
+      "step_id": "MT-GODEL-SENTENCE:definition:df80e12cff0bce0d",
+      "step_text_hash": "df80e12cff0bce0dc765a616aaaa0f8a4cceee1c44c2aef7859ae23d6d1c4493",
+      "conditions": [
+        "经典T扩展Q，固定标准Pr_T"
+      ],
+      "evidence_refs": [
+        "v18mt:first"
+      ],
+      "review_id": "MT-E-075",
+      "verification_level": "written_use_checked",
+      "actual_use": "指定所用的Pr_T"
+    },
+    {
+      "relation_id": "mg:46ebdbd1-4406-5894-b985-ce61a1292ef9",
+      "source_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "target_id": "mg:1da77e3f-1b3c-5a96-8539-7aff972c0e5e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "997888c50b7b3cd1fc38c48842f4b4ba7f013401a4b6b123a707386f3b7e6b14",
+      "source_version_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2@2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "locator_kind": "proof_step",
+      "route_id": "META:tarski",
+      "step_id": "META:tarski:21cb4b60bfcd8da8",
+      "step_text_hash": "21cb4b60bfcd8da8d86876670d08553f8d7c8ca77dd27c586f24b2b43330f192",
+      "conditions": [
+        "标准ℕ；只论原算术语言全部闭句的真理代码"
+      ],
+      "evidence_refs": [
+        "v18mt:tarski"
+      ],
+      "review_id": "MT-E-076",
+      "verification_level": "written_use_checked",
+      "actual_use": "对假设的真谓词之否定作固定点"
+    },
+    {
+      "relation_id": "mg:8ba8701a-add1-5586-bc46-6057b9ea6fd9",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:1da77e3f-1b3c-5a96-8539-7aff972c0e5e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "997888c50b7b3cd1fc38c48842f4b4ba7f013401a4b6b123a707386f3b7e6b14",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": "proof_step",
+      "route_id": "META:tarski",
+      "step_id": "META:tarski:4716245b6ea578b4",
+      "step_text_hash": "4716245b6ea578b4123120b2602698d6218c2ef092b50e1915183549e12a2084",
+      "conditions": [
+        "标准ℕ；只论原算术语言全部闭句的真理代码"
+      ],
+      "evidence_refs": [
+        "v18mt:tarski"
+      ],
+      "review_id": "MT-E-077",
+      "verification_level": "written_use_checked",
+      "actual_use": "Q在ℕ中有效，双条件因此在ℕ为真"
+    },
+    {
+      "relation_id": "mg:7db3dde8-e0fa-5c8c-b6fd-a07e8d586721",
+      "source_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe",
+      "target_id": "mg:89cdbb50-25c7-54e3-b2c6-8a57ebeeb208",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "7b47b45fa40fa33525052c99cb10ac639e6fc3caf506d399df2ed446d8c045cf",
+      "source_version_id": "mg:5aa513a1-c0a1-5ec3-bb78-2048ecc6a0fe@6aad8cb4d9d594bfe106db40e07e40132d9bf61739d0e825577b90cb0c47a83f",
+      "locator_kind": "proof_step",
+      "route_id": "META:godel-first",
+      "step_id": "META:godel-first:5fda2447136742a2",
+      "step_text_hash": "5fda2447136742a22c0dee97781c6ea00e98cc3004a177f5f80ce13f8fe0c417",
+      "conditions": [
+        "T为c.e.呈现经典算术理论且扩展Q；使用标准证明谓词"
+      ],
+      "evidence_refs": [
+        "v18mt:first"
+      ],
+      "review_id": "MT-E-078",
+      "verification_level": "written_use_checked",
+      "actual_use": "使用Q内固定点双条件"
+    },
+    {
+      "relation_id": "mg:08f98c41-f091-5ef8-8b04-fa8a39b613b4",
+      "source_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "target_id": "mg:89cdbb50-25c7-54e3-b2c6-8a57ebeeb208",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "7b47b45fa40fa33525052c99cb10ac639e6fc3caf506d399df2ed446d8c045cf",
+      "source_version_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f@a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "locator_kind": "proof_step",
+      "route_id": "META:godel-first",
+      "step_id": "META:godel-first:382c34ede4228e5c",
+      "step_text_hash": "382c34ede4228e5cd03499a89ae575eab4d201079317ff875b4a3fef358a6bd0",
+      "conditions": [
+        "T为c.e.呈现经典算术理论且扩展Q；使用标准证明谓词"
+      ],
+      "evidence_refs": [
+        "v18mt:first"
+      ],
+      "review_id": "MT-E-079",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐数词证明或否定证书"
+    },
+    {
+      "relation_id": "mg:f2a0ca5f-1a29-57f1-9cf8-f14b503654cb",
+      "source_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "target_id": "mg:89cdbb50-25c7-54e3-b2c6-8a57ebeeb208",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "7b47b45fa40fa33525052c99cb10ac639e6fc3caf506d399df2ed446d8c045cf",
+      "source_version_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2@11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "locator_kind": "proof_step",
+      "route_id": "META:godel-first",
+      "step_id": "META:godel-first:0783ba83c77e0586",
+      "step_text_hash": "0783ba83c77e05864faef0346e97e74bfdf5134154311244a4a4daa55c027c5c",
+      "conditions": [
+        "T为c.e.呈现经典算术理论且扩展Q；使用标准证明谓词"
+      ],
+      "evidence_refs": [
+        "v18mt:first"
+      ],
+      "review_id": "MT-E-080",
+      "verification_level": "written_use_checked",
+      "actual_use": "支持逐数词真伪的证明"
+    },
+    {
+      "relation_id": "mg:2a57e69b-ac15-577e-ae15-7d1cc1c3acc0",
+      "source_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "78fe65f0b4cc0a4887ea7b2882781309cfb8db75e7f69bf2a62a5a238a4df090",
+      "source_version_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2@2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "T为c.e.呈现、一致、经典且包含Q；证明检验有逐数词表示"
+      ],
+      "evidence_refs": [
+        "v18mt:rosser"
+      ],
+      "review_id": "MT-E-081",
+      "verification_level": "pending_step_review",
+      "actual_use": "对带对方证明编号界的公式取固定点"
+    },
+    {
+      "relation_id": "mg:433b81da-e827-5c3c-bda7-190796b6f192",
+      "source_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "78fe65f0b4cc0a4887ea7b2882781309cfb8db75e7f69bf2a62a5a238a4df090",
+      "source_version_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f@a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "locator_kind": "proof_step",
+      "route_id": "META:rosser",
+      "step_id": "META:rosser:c9ecbed032aaa4fd",
+      "step_text_hash": "c9ecbed032aaa4fd19d3e2286b34b164d0556b46462bfdfc4d8de6b0a28cd157",
+      "conditions": [
+        "T为c.e.呈现、一致、经典且包含Q；证明检验有逐数词表示"
+      ],
+      "evidence_refs": [
+        "v18mt:rosser"
+      ],
+      "review_id": "MT-E-082",
+      "verification_level": "written_use_checked",
+      "actual_use": "对具体证明编码作正负核对"
+    },
+    {
+      "relation_id": "mg:9d4d0f2a-3d72-5fc2-9cd2-b325777e339e",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "78fe65f0b4cc0a4887ea7b2882781309cfb8db75e7f69bf2a62a5a238a4df090",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": "proof_step",
+      "route_id": "META:rosser",
+      "step_id": "META:rosser:457b4bf737962f41",
+      "step_text_hash": "457b4bf737962f4151fb3eaf4f56e97e023a3fd8f1c0f800e806da8c9fd66724",
+      "conditions": [
+        "T为c.e.呈现、一致、经典且包含Q；证明检验有逐数词表示"
+      ],
+      "evidence_refs": [
+        "v18mt:rosser"
+      ],
+      "review_id": "MT-E-083",
+      "verification_level": "written_use_checked",
+      "actual_use": "用固定标准数词的有限分段论证"
+    },
+    {
+      "relation_id": "mg:a8bcf505-d0a1-5aa8-8a19-b78a32fe82fd",
+      "source_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f",
+      "target_id": "mg:327ac71c-7eec-586c-af43-3ddf14ffb96e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "746939647f5436c7765afda3cd0c73da9e47950c0d6b291de1be2ec5db1b9d10",
+      "source_version_id": "mg:4794c9f9-ab73-553f-b61d-a2d0bbcff08f@a12c68293127b7d07b23d428f54a49dd1cd594ba1020883dcecad0db29d01bb8",
+      "locator_kind": "proof_step",
+      "route_id": "META:derivability",
+      "step_id": "META:derivability:318715f6abb52f88",
+      "step_text_hash": "318715f6abb52f88efbe7021c12a2faec8149689809697c9bce81e2105bf7d4d",
+      "conditions": [
+        "T是经典c.e.算术理论且含PA；固定可在PA内形式化的标准证书及表示"
+      ],
+      "evidence_refs": [
+        "v18mt:derivability"
+      ],
+      "review_id": "MT-E-084",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定证书核对的标准算术谓词"
+    },
+    {
+      "relation_id": "mg:27839d4c-11ff-58e7-8522-ea4099418fff",
+      "source_id": "mg:f303df45-1574-552e-8241-7055874a7612",
+      "target_id": "mg:327ac71c-7eec-586c-af43-3ddf14ffb96e",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "746939647f5436c7765afda3cd0c73da9e47950c0d6b291de1be2ec5db1b9d10",
+      "source_version_id": "mg:f303df45-1574-552e-8241-7055874a7612@5e9970cb9377bff0e4c42a74e14309269a286b3196ac0361a30c183c21d5425c",
+      "locator_kind": "proof_step",
+      "route_id": "META:derivability",
+      "step_id": "META:derivability:0b26f707bf3f0c32",
+      "step_text_hash": "0b26f707bf3f0c327e47e96575ce78d65e0eef1ab20e533ee3e8688126fe768b",
+      "conditions": [
+        "T是经典c.e.算术理论且含PA；固定可在PA内形式化的标准证书及表示"
+      ],
+      "evidence_refs": [
+        "v18mt:derivability"
+      ],
+      "review_id": "MT-E-085",
+      "verification_level": "written_use_checked",
+      "actual_use": "在PA内形式化证书运算与Σ₁完备性"
+    },
+    {
+      "relation_id": "mg:fb0806d5-4b3a-506b-a692-bebd00204225",
+      "source_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2",
+      "target_id": "mg:ae7b3162-265d-5aed-817b-b97c37262391",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "37121fffe2c5b8d528b6045b10a787005eaecfe021debd5184c95e58e0f9c124",
+      "source_version_id": "mg:8e4cdad0-0c4d-5140-b6a0-8e5133503dd2@2ac83c137a528938aae0d7629d0f0eab0d41a6400e78f99c39b37f20e6fa7edd",
+      "locator_kind": "proof_step",
+      "route_id": "META:lob",
+      "step_id": "META:lob:8b50b067a0fc8d39",
+      "step_text_hash": "8b50b067a0fc8d39a0c735483d2af490c321cd713d193468f6cb04436d162ee1",
+      "conditions": [
+        "T含PA且固定证明谓词满足D1、D2、D3"
+      ],
+      "evidence_refs": [
+        "v18mt:lob"
+      ],
+      "review_id": "MT-E-086",
+      "verification_level": "written_use_checked",
+      "actual_use": "以□L→A为固定点性质"
+    },
+    {
+      "relation_id": "mg:aace46c9-11d6-569f-9f48-8e258316f949",
+      "source_id": "mg:327ac71c-7eec-586c-af43-3ddf14ffb96e",
+      "target_id": "mg:ae7b3162-265d-5aed-817b-b97c37262391",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "37121fffe2c5b8d528b6045b10a787005eaecfe021debd5184c95e58e0f9c124",
+      "source_version_id": "mg:327ac71c-7eec-586c-af43-3ddf14ffb96e@746939647f5436c7765afda3cd0c73da9e47950c0d6b291de1be2ec5db1b9d10",
+      "locator_kind": "proof_step",
+      "route_id": "META:lob",
+      "step_id": "META:lob:5f544ac699764e5f",
+      "step_text_hash": "5f544ac699764e5fa54c7a8198ba0bc9d38759169988e6587d44419ae5ce1c54",
+      "conditions": [
+        "T含PA且固定证明谓词满足D1、D2、D3"
+      ],
+      "evidence_refs": [
+        "v18mt:lob"
+      ],
+      "review_id": "MT-E-087",
+      "verification_level": "written_use_checked",
+      "actual_use": "三条件推导□L→□A并用D1提升L"
+    },
+    {
+      "relation_id": "mg:b219e50a-5265-5258-ab3a-2219eb3e3f76",
+      "source_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf",
+      "target_id": "mg:3c1d5ff8-d20b-5478-9c7e-28b595dc577b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "4946efad8a45712727ef490428950d93a43f6ca6d69cb5253c86130cf2303479",
+      "source_version_id": "mg:71a05ae8-e23e-597d-a1cf-dc97c452ebcf@5f1bbf88af1ab4b231c589684036a710e528955514c3a269c8af9f141a7f6e1d",
+      "locator_kind": "proof_step",
+      "route_id": "META:second",
+      "step_id": "META:second:f2297c97e421de44",
+      "step_text_hash": "f2297c97e421de44dc30f336b55e4d98a22caef33b1c98bebc439c6afe02bb75",
+      "conditions": [
+        "T一致、经典、c.e.公理化并含PA；标准Pr_T满足三条导出条件"
+      ],
+      "evidence_refs": [
+        "v18mt:second"
+      ],
+      "review_id": "MT-E-088",
+      "verification_level": "written_use_checked",
+      "actual_use": "取标准形式化矛盾的不可证性"
+    },
+    {
+      "relation_id": "mg:21631def-788f-5033-99fa-2e2c78343770",
+      "source_id": "mg:ae7b3162-265d-5aed-817b-b97c37262391",
+      "target_id": "mg:3c1d5ff8-d20b-5478-9c7e-28b595dc577b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "4946efad8a45712727ef490428950d93a43f6ca6d69cb5253c86130cf2303479",
+      "source_version_id": "mg:ae7b3162-265d-5aed-817b-b97c37262391@37121fffe2c5b8d528b6045b10a787005eaecfe021debd5184c95e58e0f9c124",
+      "locator_kind": "proof_step",
+      "route_id": "META:second",
+      "step_id": "META:second:3f4d79a7c2d37258",
+      "step_text_hash": "3f4d79a7c2d37258fd3d667d87a9ef5caf10470a258411fbcae9275879f4bc20",
+      "conditions": [
+        "T一致、经典、c.e.公理化并含PA；标准Pr_T满足三条导出条件"
+      ],
+      "evidence_refs": [
+        "v18mt:second"
+      ],
+      "review_id": "MT-E-089",
+      "verification_level": "written_use_checked",
+      "actual_use": "从□A→A可证推出A可证"
+    },
+    {
+      "relation_id": "mg:02f9a604-ba57-5708-b960-4b42cb7fc9f9",
+      "source_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "target_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6d0216b8c05a5162b3811f06354ac3a0697a01c023209cf2e7c121fb3a4fd6df",
+      "source_version_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0@ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "locator_kind": "proof_step",
+      "route_id": "META:decidable-theory",
+      "step_id": "META:decidable-theory:3c9a8c55e6f91fff",
+      "step_text_hash": "3c9a8c55e6f91fff74ca372e545ce4d1a4a342a797c24c37770f06a22a95187b",
+      "conditions": [
+        "经典有效演算；T一致；有关完整理论的句子可枚举"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-090",
+      "verification_level": "written_use_checked",
+      "actual_use": "用枚举等待某一方的证明"
+    },
+    {
+      "relation_id": "mg:d17e40c1-df24-5418-9d26-4fa4fb072500",
+      "source_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b",
+      "target_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6d0216b8c05a5162b3811f06354ac3a0697a01c023209cf2e7c121fb3a4fd6df",
+      "source_version_id": "mg:7000828c-0a2c-5fb2-9fb8-6f50b49dab2b@90d62310ba19789f2ee6bd3d08b9057ec3da2e0c2c7ded424f50924daa9bce6d",
+      "locator_kind": "proof_step",
+      "route_id": "META:decidable-theory",
+      "step_id": "META:decidable-theory:3c9a8c55e6f91fff",
+      "step_text_hash": "3c9a8c55e6f91fff74ca372e545ce4d1a4a342a797c24c37770f06a22a95187b",
+      "conditions": [
+        "经典有效演算；T一致；有关完整理论的句子可枚举"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-091",
+      "verification_level": "written_use_checked",
+      "actual_use": "用否定完备性确保终止"
+    },
+    {
+      "relation_id": "mg:ad0ea4b4-f70c-5521-b22a-a969e14a8929",
+      "source_id": "mg:868a0e82-8979-5cef-baff-340231934efb",
+      "target_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "6d0216b8c05a5162b3811f06354ac3a0697a01c023209cf2e7c121fb3a4fd6df",
+      "source_version_id": "mg:868a0e82-8979-5cef-baff-340231934efb@644c9b148163a79e464632e00dcdd8df9fdbfb8995b40b4fda10b8e7ce4bbe26",
+      "locator_kind": "proof_step",
+      "route_id": "META:decidable-theory",
+      "step_id": "META:decidable-theory:45e06d210850fdbd",
+      "step_text_hash": "45e06d210850fdbd90c088eb1ddb21bca8b60083ea389822792696f0755a1ca8",
+      "conditions": [
+        "经典有效演算；T一致；有关完整理论的句子可枚举"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-092",
+      "verification_level": "written_use_checked",
+      "actual_use": "极限并的一致性由有限支撑"
+    },
+    {
+      "relation_id": "mg:8d18788a-cc11-541c-ad20-f0eed9c8207f",
+      "source_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc",
+      "target_id": "mg:c16a782e-95e3-57b3-ba53-144fa73e63db",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "333d92ef844e7b467f35363c76d744832cb999f3c77a1edbfe880a92838c2cd8",
+      "source_version_id": "mg:3e6d3d1d-88f8-5dfd-a3db-48faf76ba0cc@6d0216b8c05a5162b3811f06354ac3a0697a01c023209cf2e7c121fb3a4fd6df",
+      "locator_kind": "proof_step",
+      "route_id": "META:arith-undecidable",
+      "step_id": "META:arith-undecidable:affbf3b0dec257e6",
+      "step_text_hash": "affbf3b0dec257e6895d175d468e26d156f3f91c76eb079e21b32344dff70439",
+      "conditions": [
+        "T为有效算术语言中的一致Q扩张；判定性指句子定理集"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-093",
+      "verification_level": "written_use_checked",
+      "actual_use": "从假设的判定算法构造一致完备扩张"
+    },
+    {
+      "relation_id": "mg:01f0628e-b083-5a9e-a9bb-31f845b9db38",
+      "source_id": "mg:9e4168de-1192-580a-b092-9763094a3de3",
+      "target_id": "mg:c16a782e-95e3-57b3-ba53-144fa73e63db",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "333d92ef844e7b467f35363c76d744832cb999f3c77a1edbfe880a92838c2cd8",
+      "source_version_id": "mg:9e4168de-1192-580a-b092-9763094a3de3@78fe65f0b4cc0a4887ea7b2882781309cfb8db75e7f69bf2a62a5a238a4df090",
+      "locator_kind": "proof_step",
+      "route_id": "META:arith-undecidable",
+      "step_id": "META:arith-undecidable:1f0cddd2f963c6fd",
+      "step_text_hash": "1f0cddd2f963c6fddb520ee6d7374cfb46bd5a51a6c57fa61eb4f738470e529e",
+      "conditions": [
+        "T为有效算术语言中的一致Q扩张；判定性指句子定理集"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-094",
+      "verification_level": "written_use_checked",
+      "actual_use": "排除有效的一致完备Q扩张"
+    },
+    {
+      "relation_id": "mg:991a428f-a6ee-5229-bd50-a1176689d824",
+      "source_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "target_id": "mg:c16a782e-95e3-57b3-ba53-144fa73e63db",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "333d92ef844e7b467f35363c76d744832cb999f3c77a1edbfe880a92838c2cd8",
+      "source_version_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0@ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "locator_kind": "proof_step",
+      "route_id": "META:arith-undecidable",
+      "step_id": "META:arith-undecidable:50f04392f69a2309",
+      "step_text_hash": "50f04392f69a230970a0964d099a33e765093a6a1a4a7d1399c20143920af7ec",
+      "conditions": [
+        "T为有效算术语言中的一致Q扩张；判定性指句子定理集"
+      ],
+      "evidence_refs": [
+        "v18mt:decidability"
+      ],
+      "review_id": "MT-E-095",
+      "verification_level": "written_use_checked",
+      "actual_use": "c.e.公理给可枚举的定理集"
+    },
+    {
+      "relation_id": "mg:0ae51fe9-6677-582e-be49-9aecd110c0c0",
+      "source_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11",
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "source_version_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11@54f888d188c5e15a8c39bc0a72da5db26a80c0cf8a7563ae39c67618270f6075",
+      "locator_kind": "proof_step",
+      "route_id": "META:bounded-run",
+      "step_id": "META:bounded-run:01765092c18a7436",
+      "step_text_hash": "01765092c18a74360917debac69a6398dae6d24f7b2fe90617b4653ebff8524f",
+      "conditions": [
+        "固定通用机及自然数配置编码；标准ℕ与有限公理Q"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-096",
+      "verification_level": "written_use_checked",
+      "actual_use": "给有界配置模拟"
+    },
+    {
+      "relation_id": "mg:6a94af06-bc47-5765-a42e-5356a4a35c8a",
+      "source_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90",
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "source_version_id": "mg:92cd304c-0ab7-56f9-90c4-8d9c57fb5f90@4c375be6b017a72267f45064404c3cff820cfc8c15695d06e3753bea5ce81694",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "固定通用机及自然数配置编码；标准ℕ与有限公理Q"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-097",
+      "verification_level": "pending_step_review",
+      "actual_use": "把程序及输入交同一通用机运行"
+    },
+    {
+      "relation_id": "mg:bd46867f-f705-582c-8667-8783a2060983",
+      "source_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2",
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "source_version_id": "mg:a1992080-7b14-5518-9e18-10fcb860c4e2@11feaaa6bb9a67639d49256e6b27fd1962d85b1dc2534c4162e0ec1c50009545",
+      "locator_kind": "proof_step",
+      "route_id": "META:bounded-run",
+      "step_id": "META:bounded-run:d23858a0e83b31fb",
+      "step_text_hash": "d23858a0e83b31fbfbf7b27acaceb2b12f9b2439f54fa8205e45c1e6b4ad9295",
+      "conditions": [
+        "固定通用机及自然数配置编码；标准ℕ与有限公理Q"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-098",
+      "verification_level": "written_use_checked",
+      "actual_use": "在Q核对具体停机证书"
+    },
+    {
+      "relation_id": "mg:9faec47e-7016-5326-afa1-190686f77029",
+      "source_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93",
+      "target_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "source_version_id": "mg:529eafa0-2bcc-5f60-a29f-443dbe514b93@4e045bc74c46aac32784710da47eda3f85b5f23cd49ec1e448660b642c09ad99",
+      "locator_kind": "proof_step",
+      "route_id": "META:bounded-run",
+      "step_id": "META:bounded-run:c4f60fc876238d21",
+      "step_text_hash": "c4f60fc876238d214da5640357b20f3c43b844eeccfa7fa518e64fa6096164e6",
+      "conditions": [
+        "固定通用机及自然数配置编码；标准ℕ与有限公理Q"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-099",
+      "verification_level": "written_use_checked",
+      "actual_use": "以标准ℕ作为Q模型排除假存在句"
+    },
+    {
+      "relation_id": "mg:c5db6b34-4631-5c07-a568-4a8c826883b4",
+      "source_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:9d74a569-45ac-5767-88fb-2039a4092fde@e08f69fa9c49f9a177700d714243381bb6054c34a1026f00aafd574e4c0967ef",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:f46a01919dfedea2",
+      "step_text_hash": "f46a01919dfedea24215e1d1b1eeb91aa88c3d6ddd7d79cfd0d0327ece38fb66",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-100",
+      "verification_level": "written_use_checked",
+      "actual_use": "构造每个(e,x)的见证公式及双向校验"
+    },
+    {
+      "relation_id": "mg:5f681c8b-d1a2-5f8d-bf90-abdeba7e3cdf",
+      "source_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:5de9bbdf-02f9-5b5f-b584-dc71ac909940@8eeccf097693499d20dab8a69eae3188278aa8c649513112c3c48a6a4a7c454f",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:982c6ab3ddafb3c0",
+      "step_text_hash": "982c6ab3ddafb3c0bb3b86d73608c2ec6593262ef368c1b84ebdb5ae9cfdaa19",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-101",
+      "verification_level": "written_use_checked",
+      "actual_use": "用不可判定的K为源"
+    },
+    {
+      "relation_id": "mg:7cfc6c3a-9a97-5afc-b1ca-06a7eb9dc94b",
+      "source_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:b45e2509-94db-597e-8eb3-b19568d11b06@584a9790cb467fda355a18b88c81613711623eeb16d0c35d1392047078d9801e",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:982c6ab3ddafb3c0",
+      "step_text_hash": "982c6ab3ddafb3c0bb3b86d73608c2ec6593262ef368c1b84ebdb5ae9cfdaa19",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-102",
+      "verification_level": "written_use_checked",
+      "actual_use": "由总可计算变换传递不可判定性"
+    },
+    {
+      "relation_id": "mg:c8121285-c11b-5c76-9890-71290fc642ef",
+      "source_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:5784ab44-ed16-5732-a5f3-77aa98352ccf@56f98c8be66743eb5d85be1794b71746da2778219cd48dfbc950ee8074416956",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:28b5ac388bf71c37",
+      "step_text_hash": "28b5ac388bf71c373018bb8b51eed9ec47564204265693eba74c70cfd35d6f56",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-103",
+      "verification_level": "written_use_checked",
+      "actual_use": "Q的推导保证相对语义有效"
+    },
+    {
+      "relation_id": "mg:b25ed6c3-5311-5d79-8075-2ab2ebb0de0e",
+      "source_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:91c34d6e-05d5-559c-8a93-4f38d26a367f@140f79f2052d8e5242a8ca505b9835baded97d9fb4533345025edb153ade5460",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:93f52b0083bdfb38",
+      "step_text_hash": "93f52b0083bdfb389eb790d5f575705bd162fbc836e3a585e530aafc16e316cb",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-104",
+      "verification_level": "written_use_checked",
+      "actual_use": "有效句可由一阶演算枚举"
+    },
+    {
+      "relation_id": "mg:eb2fa4f1-4c32-5a89-91a5-670fb8bbb850",
+      "source_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0",
+      "target_id": "mg:cffed64e-af2e-5234-82ff-de5e5d33b4d3",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "666c77a9fd54536393cae428f8fed77c33c88e9415093bd513cdc6b9db6d87bf",
+      "source_version_id": "mg:d489dff4-b930-522c-baf1-bcd6e24fadb0@ec1eeacd1d4d1d0499b6a5f2818dea2fdba1c30db604ac67e1e4d86c1cdad555",
+      "locator_kind": "proof_step",
+      "route_id": "META:church",
+      "step_id": "META:church:93f52b0083bdfb38",
+      "step_text_hash": "93f52b0083bdfb389eb790d5f575705bd162fbc836e3a585e530aafc16e316cb",
+      "conditions": [
+        "固定含0、S、+、×及等号的有限一阶签名；讨论一般经典一阶有效性"
+      ],
+      "evidence_refs": [
+        "v18mt:church"
+      ],
+      "review_id": "MT-E-105",
+      "verification_level": "written_use_checked",
+      "actual_use": "空理论的逻辑证明枚举"
+    },
+    {
+      "relation_id": "mg:58e6aae3-e9a1-5e4d-929f-03e9beb61bd4",
+      "source_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11",
+      "target_id": "mg:720c84ac-30b6-56f9-92e1-2ea0b293053b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "959a34b3d189c4470f5548d522dfb36a7334f7425fd5aeff04df91b63915c4fb",
+      "source_version_id": "mg:ba7e446e-5f01-5415-913b-9abe972f0e11@54f888d188c5e15a8c39bc0a72da5db26a80c0cf8a7563ae39c67618270f6075",
+      "locator_kind": "proof_step",
+      "route_id": "META:computable-real",
+      "step_id": "META:computable-real:cc98c9ff3f23072c",
+      "step_text_hash": "cc98c9ff3f23072cc63276922c175ecbaa3343740c4d4315d13ed34a03f57f68",
+      "conditions": [
+        "标准实数构造；有理数按有效编码；给定误差速率"
+      ],
+      "evidence_refs": [
+        "v18mt:analysis"
+      ],
+      "review_id": "MT-E-106",
+      "verification_level": "written_use_checked",
+      "actual_use": "程序编号可数，每个程序确定至多一个实数"
+    },
+    {
+      "relation_id": "mg:20e6da69-dd76-5f7a-894b-407e7833bd58",
+      "source_id": "mg:cf460ee6-b45c-55da-ac32-0edc7a27bbbf",
+      "target_id": "mg:720c84ac-30b6-56f9-92e1-2ea0b293053b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "959a34b3d189c4470f5548d522dfb36a7334f7425fd5aeff04df91b63915c4fb",
+      "source_version_id": "mg:cf460ee6-b45c-55da-ac32-0edc7a27bbbf@bfc547fba4b5a0accca1b3bb26bde2d47545b407abac5fcc9f7eac5b2162cb1d",
+      "locator_kind": null,
+      "route_id": null,
+      "step_id": null,
+      "step_text_hash": null,
+      "conditions": [
+        "标准实数构造；有理数按有效编码；给定误差速率"
+      ],
+      "evidence_refs": [
+        "v18mt:analysis"
+      ],
+      "review_id": "MT-E-107",
+      "verification_level": "pending_step_review",
+      "actual_use": "使用标准有理数与实数距离结构"
+    },
+    {
+      "relation_id": "mg:8f39f504-86f1-5c7b-bb92-0e0b02ceaf18",
+      "source_id": "mg:43af2364-5d50-5022-a17d-9942b883b5a9",
+      "target_id": "mg:720c84ac-30b6-56f9-92e1-2ea0b293053b",
+      "strict_eligible": true,
+      "pilot_historical_mt": true,
+      "target_statement_hash": "959a34b3d189c4470f5548d522dfb36a7334f7425fd5aeff04df91b63915c4fb",
+      "source_version_id": "mg:43af2364-5d50-5022-a17d-9942b883b5a9@cfefbb6864124a6f4d3cfc93cf7dab0e202a7e3a322984f2983800e4d3cdd40d",
+      "locator_kind": "proof_step",
+      "route_id": "META:computable-real",
+      "step_id": "META:computable-real:e52291e3fa10d169",
+      "step_text_hash": "e52291e3fa10d169fec5b25f9902221ee894327191acc430b9198bb530900727",
+      "conditions": [
+        "标准实数构造；有理数按有效编码；给定误差速率"
+      ],
+      "evidence_refs": [
+        "v18mt:analysis"
+      ],
+      "review_id": "MT-E-108",
+      "verification_level": "written_use_checked",
+      "actual_use": "用注入ℕ判别至多可数"
+    },
+    {
+      "relation_id": "mg:04585bfe-e729-51e8-93ec-bf26d6b45501",
+      "source_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453",
+      "target_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8",
+      "strict_eligible": true,
+      "pilot_historical_mt": false,
+      "target_statement_hash": "45f498ffa8cb690e3304b98c866b3d37cb641aa012aa062a82c9424cac7d9e74",
+      "source_version_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453@90723d7fa18ae5f6621219c8467289838fd5b41b56edefac0dca5d170da3ce71",
+      "locator_kind": "proof_step",
+      "route_id": "GT:cauchybinet:route1",
+      "step_id": "GT:cauchybinet:route1:4dcb9a87a0a41bbd",
+      "step_text_hash": "4dcb9a87a0a41bbd046f59f80e19b6b1b410d953d481fa33b70e76f0fa99e9d7",
+      "conditions": [
+        "交换系数环；各子集按自然顺序取列/行；非普通det乘法的方阵限制"
+      ],
+      "evidence_refs": [
+        "p0:ring-det",
+        "v17gt:mtt"
+      ],
+      "review_id": "P0-R03",
+      "verification_level": "written_use_checked",
+      "actual_use": "展开各列"
+    },
+    {
+      "relation_id": "mg:04585bfe-e729-51e8-93ec-bf26d6b45501",
+      "source_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453",
+      "target_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8",
+      "strict_eligible": true,
+      "pilot_historical_mt": false,
+      "target_statement_hash": "45f498ffa8cb690e3304b98c866b3d37cb641aa012aa062a82c9424cac7d9e74",
+      "source_version_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453@90723d7fa18ae5f6621219c8467289838fd5b41b56edefac0dca5d170da3ce71",
+      "locator_kind": "proof_step",
+      "route_id": "GT:cauchybinet:route1",
+      "step_id": "GT:cauchybinet:route1:2f4fb2da01777fbd",
+      "step_text_hash": "2f4fb2da01777fbd8cf2de73121c3ef85cc4f4ff6443ffc0edbf763bc29333b4",
+      "conditions": [
+        "交换系数环；各子集按自然顺序取列/行；非普通det乘法的方阵限制"
+      ],
+      "evidence_refs": [
+        "p0:ring-det",
+        "v17gt:mtt"
+      ],
+      "review_id": "P0-R03",
+      "verification_level": "written_use_checked",
+      "actual_use": "消去重复列"
+    },
+    {
+      "relation_id": "mg:04585bfe-e729-51e8-93ec-bf26d6b45501",
+      "source_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453",
+      "target_id": "mg:9a67f692-ff0b-5fe2-94fa-a74f937074c8",
+      "strict_eligible": true,
+      "pilot_historical_mt": false,
+      "target_statement_hash": "45f498ffa8cb690e3304b98c866b3d37cb641aa012aa062a82c9424cac7d9e74",
+      "source_version_id": "mg:07b01dc4-d2ea-5c53-b6f8-a48450d3d453@90723d7fa18ae5f6621219c8467289838fd5b41b56edefac0dca5d170da3ce71",
+      "locator_kind": "proof_step",
+      "route_id": "GT:cauchybinet:route1",
+      "step_id": "GT:cauchybinet:route1:5f7afaef1f670fba",
+      "step_text_hash": "5f7afaef1f670fba5affe285ce6bea930923c168fd4f07a340de4e2da207c259",
+      "conditions": [
+        "交换系数环；各子集按自然顺序取列/行；非普通det乘法的方阵限制"
+      ],
+      "evidence_refs": [
+        "p0:ring-det",
+        "v17gt:mtt"
+      ],
+      "review_id": "P0-R03",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定索引集重组"
+    }
+  ],
+  "legacy_proof_links": {
+    "mg:89c62976-86cf-5ab7-894e-497eade88eee": {
+      "proof_id": "mg:b4d0e922-e55c-5a71-821a-17c515cc8083",
+      "via": "proof_of",
+      "proof_of_id": "mg:8e5b1e17-75ab-5003-8e0f-1be66ca38dd4"
+    },
+    "mg:04585bfe-e729-51e8-93ec-bf26d6b45501": {
+      "proof_id": "mg:b1290afc-f946-589d-bd22-85d13d7fb7e0",
+      "via": "direct_or_proof_for"
+    }
+  }
+}

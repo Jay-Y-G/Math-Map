@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "exists-compose",
+  "source_node_alias": "FL-QUANTIFIER",
+  "target_statement": [
+    "exists",
+    "x",
+    [
+      "pred",
+      "Q",
+      [
+        [
+          "var",
+          "x"
+        ]
+      ]
+    ]
+  ],
+  "logic_system": "classical-fol-nd-fl-subset",
+  "signature": {
+    "constants": [
+      "k"
+    ],
+    "functions": {},
+    "relations": {
+      "P": 1,
+      "Q": 1
+    }
+  },
+  "assumptions": {
+    "g1": [
+      "exists",
+      "x",
+      [
+        "pred",
+        "P",
+        [
+          [
+            "var",
+            "x"
+          ]
+        ]
+      ]
+    ],
+    "g2": [
+      "forall",
+      "x",
+      [
+        "imp",
+        [
+          "pred",
+          "P",
+          [
+            [
+              "var",
+              "x"
+            ]
+          ]
+        ],
+        [
+          "pred",
+          "Q",
+          [
+            [
+              "var",
+              "x"
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "derivation": [
+    {
+      "step_id": "p1",
+      "rule": "premise",
+      "conclusion": [
+        "exists",
+        "x",
+        [
+          "pred",
+          "P",
+          [
+            [
+              "var",
+              "x"
+            ]
+          ]
+        ]
+      ],
+      "premises": [],
+      "scope": [],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "p2",
+      "rule": "premise",
+      "conclusion": [
+        "forall",
+        "x",
+        [
+          "imp",
+          [
+            "pred",
+            "P",
+            [
+              [
+                "var",
+                "x"
+              ]
+            ]
+          ],
+          [
+            "pred",
+            "Q",
+            [
+              [
+                "var",
+                "x"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "premises": [],
+      "scope": [],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "h",
+      "rule": "assume",
+      "conclusion": [
+        "pred",
+        "P",
+        [
+          [
+            "const",
+            "k"
+          ]
+        ]
+      ],
+      "premises": [],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "specialize",
+      "rule": "forallE",
+      "conclusion": [
+        "imp",
+        [
+          "pred",
+          "P",
+          [
+            [
+              "const",
+              "k"
+            ]
+          ]
+        ],
+        [
+          "pred",
+          "Q",
+          [
+            [
+              "const",
+              "k"
+            ]
+          ]
+        ]
+      ],
+      "premises": [
+        "p2"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {
+        "term": [
+          "const",
+          "k"
+        ]
+      },
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "apply",
+      "rule": "impE",
+      "conclusion": [
+        "pred",
+        "Q",
+        [
+          [
+            "const",
+            "k"
+          ]
+        ]
+      ],
+      "premises": [
+        "specialize",
+        "h"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {},
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "introduce",
+      "rule": "existsI",
+      "conclusion": [
+        "exists",
+        "x",
+        [
+          "pred",
+          "Q",
+          [
+            [
+              "var",
+              "x"
+            ]
+          ]
+        ]
+      ],
+      "premises": [
+        "apply"
+      ],
+      "scope": [
+        "h"
+      ],
+      "discharged_assumptions": [],
+      "variable_conditions": {
+        "term": [
+          "const",
+          "k"
+        ]
+      },
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    },
+    {
+      "step_id": "out",
+      "rule": "existsE",
+      "conclusion": [
+        "exists",
+        "x",
+        [
+          "pred",
+          "Q",
+          [
+            [
+              "var",
+              "x"
+            ]
+          ]
+        ]
+      ],
+      "premises": [
+        "p1",
+        "introduce"
+      ],
+      "scope": [],
+      "discharged_assumptions": [
+        "h"
+      ],
+      "variable_conditions": {
+        "parameter": "k"
+      },
+      "source_reference": "https://forallx.openlogicproject.org/bookml/A3.html"
+    }
+  ],
+  "root_step": "out",
+  "checker_version": "1.0.0",
+  "verification_scope": "指定形式判断的实例证书；知识节点的规则模式及一般性结论维持原审核等级。",
+  "written_route": "取局部见证 k，实例化全称蕴含并推出 Q(k)，用 ∃I 隐藏 k，再用 ∃E 撤销见证假设。",
+  "source_node_id": "mg:9dbea423-2f0a-5eca-9c7d-5dfc028f3ac6"
+}

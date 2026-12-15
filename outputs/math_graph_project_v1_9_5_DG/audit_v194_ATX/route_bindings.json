@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "48cdd054769f3e8800acd0261b6b8e954e18fc66e254c8457d6f37e04a538c53",
+  "routes": {
+    "ATX:atx-hurewicz-nat": {
+      "target_id": "mg:01a7cb1b-37f3-559f-9676-64492f5e1c98",
+      "content_hash": "61510eaa23509722a5c3721e93d308e9ebc45b8676e970b39fd610acd434f501",
+      "steps": {
+        "ATX:atx-hurewicz-nat:types": {
+          "text": "[types] 在基本群层，f_*^π([γ])=[f∘γ]；在奇异链层，f_#(σ)=f∘σ，交换边界并诱导 H₁(f)。两者定义域、等价关系和层级各异。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ATX:atx-hurewicz-nat:commute": {
+          "text": "[commute] 对任一基点闭路 γ，两条复合都给奇异周期 f∘γ 在 H₁(Y;ℤ) 中的类。因此未阿贝尔化的方块交换。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 80
+        },
+        "ATX:atx-hurewicz-nat:abelian": {
+          "text": "[abelian] 群同态送交换子到交换子，所以诱导 Ab(f_*^π)；h_X 与 h_Y 经过各自阿贝尔化。用 π₁(X,x₀)→π₁(X,x₀)_ab 的满射消去前复合，得阿贝尔化方块。道路连通时应用已证的一阶 Hurewicz 得横向同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 144
+        }
+      }
+    },
+    "ATX:atx-basis": {
+      "target_id": "mg:c07c0aca-af45-5d44-9303-5d8453a19fc6",
+      "content_hash": "a6a3603216381630b8575fe47353f4e74a2ad343eeadd5c20d9cb893b149da95",
+      "steps": {
+        "ATX:atx-basis:change": {
+          "text": "[change] 写旧坐标为 S_n 乘新坐标；交换的中间 S_n 和 S_n⁻¹ 消去，得到边界复合仍为零。同一 S_n 同时作用于下边界的列与上边界的行。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "ATX:atx-basis:iso": {
+          "text": "[iso] 等式 D_nS_n=S_{n−1}D'_n 给链映射，S_n⁻¹ 逐度给其链逆。同调函子把这两个映射变为互逆，故保留自由秩和所有挠因子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 81
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:0eee9a99-a6e3-563f-9733-77b72a0ae9cf",
+      "source_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37",
+      "target_id": "mg:01a7cb1b-37f3-559f-9676-64492f5e1c98",
+      "strict_eligible": true,
+      "target_statement_hash": "16d45d0c60ce1e38ca307b18a6c0540b308027a5d9e2182d985c521ed3e4a9a8",
+      "source_version_id": "mg:99b77ce4-0b8a-56c3-8040-94d448603b37@4709911a9cef27c72803b4a4f5d59c822117b5fb8fb6c29dc5116765a1dbaecc",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-hurewicz-nat",
+      "step_id": "ATX:atx-hurewicz-nat:types",
+      "step_text_hash": "3aff03c84b0fd80d4ddf215a7fc7e785c46a7d4ca05c873cf3a8a9591f07b4f7",
+      "conditions": [
+        "整数奇异同调；f(x₀)=y₀。方块交换本身不需道路连通，横边为全空间 H₁ 的同构才需要。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V194-ATX-TOP-FUNCTOR→ATX-HUREWICZ-NAT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在基本群层，f_*^π([γ])=[f∘γ]；在奇异链层，f_#(σ)=f∘σ，交换边界并诱导 H₁(f)。两者定义域、等价关系和层级各异。"
+    },
+    {
+      "relation_id": "mg:457e30fe-b67c-5ef7-bb1e-d118045a11c9",
+      "source_id": "mg:00120752-8312-585c-a67e-f91677b0265a",
+      "target_id": "mg:01a7cb1b-37f3-559f-9676-64492f5e1c98",
+      "strict_eligible": true,
+      "target_statement_hash": "16d45d0c60ce1e38ca307b18a6c0540b308027a5d9e2182d985c521ed3e4a9a8",
+      "source_version_id": "mg:00120752-8312-585c-a67e-f91677b0265a@ee13498a587e23d32d41b969a1f9fb8cfb9e24a85aab2fccb833d781796a1dc5",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-hurewicz-nat",
+      "step_id": "ATX:atx-hurewicz-nat:types",
+      "step_text_hash": "3aff03c84b0fd80d4ddf215a7fc7e785c46a7d4ca05c873cf3a8a9591f07b4f7",
+      "conditions": [
+        "整数奇异同调；f(x₀)=y₀。方块交换本身不需道路连通，横边为全空间 H₁ 的同构才需要。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V194-ATX-SH-FUNCTOR→ATX-HUREWICZ-NAT",
+      "verification_level": "written_use_checked",
+      "actual_use": "在基本群层，f_*^π([γ])=[f∘γ]；在奇异链层，f_#(σ)=f∘σ，交换边界并诱导 H₁(f)。两者定义域、等价关系和层级各异。"
+    },
+    {
+      "relation_id": "mg:b4dedf48-8aa5-56aa-b8df-9aa13de57a44",
+      "source_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9",
+      "target_id": "mg:01a7cb1b-37f3-559f-9676-64492f5e1c98",
+      "strict_eligible": true,
+      "target_statement_hash": "16d45d0c60ce1e38ca307b18a6c0540b308027a5d9e2182d985c521ed3e4a9a8",
+      "source_version_id": "mg:c8ad10b3-3121-5c89-89d6-c01e05a92ff9@65abfe0797fded9d793bc115b30b9e57a2b25335a09827c997e307b73adc7b85",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-hurewicz-nat",
+      "step_id": "ATX:atx-hurewicz-nat:commute",
+      "step_text_hash": "108ad094f073ceb16b95553c863bb108ae0e13f59fb9973300f7ef875b78f8f8",
+      "conditions": [
+        "整数奇异同调；f(x₀)=y₀。方块交换本身不需道路连通，横边为全空间 H₁ 的同构才需要。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V194-ATX-SH-HUREWICZ→ATX-HUREWICZ-NAT",
+      "verification_level": "written_use_checked",
+      "actual_use": "对任一基点闭路 γ，两条复合都给奇异周期 f∘γ 在 H₁(Y;ℤ) 中的类。因此未阿贝尔化的方块交换。"
+    },
+    {
+      "relation_id": "mg:244b555a-cd25-53ef-9f12-26a6c5ec31c8",
+      "source_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94",
+      "target_id": "mg:01a7cb1b-37f3-559f-9676-64492f5e1c98",
+      "strict_eligible": true,
+      "target_statement_hash": "16d45d0c60ce1e38ca307b18a6c0540b308027a5d9e2182d985c521ed3e4a9a8",
+      "source_version_id": "mg:d83fde06-3471-5c5b-a80d-af8eaaf73b94@6d4356f13e2dee04ba7d453a4f46acda83e7784ba61409d69419b36295787c79",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-hurewicz-nat",
+      "step_id": "ATX:atx-hurewicz-nat:abelian",
+      "step_text_hash": "c462c9e4ef7e6d1d825fc169e39c53cb9e515e76565d94d3731f3ee6cc731216",
+      "conditions": [
+        "整数奇异同调；f(x₀)=y₀。方块交换本身不需道路连通，横边为全空间 H₁ 的同构才需要。"
+      ],
+      "evidence_refs": [
+        "cell:hurewicz"
+      ],
+      "review_id": "V194-ATX-CELL-ABEL→ATX-HUREWICZ-NAT",
+      "verification_level": "written_use_checked",
+      "actual_use": "群同态送交换子到交换子，所以诱导 Ab(f_*^π)；h_X 与 h_Y 经过各自阿贝尔化。用 π₁(X,x₀)→π₁(X,x₀)_ab 的满射消去前复合，得阿贝尔化方块。道路连通时应用已证的一阶 Hurewicz 得横向同构。"
+    },
+    {
+      "relation_id": "mg:46432635-b2d3-5a2a-a6ab-610d378480f2",
+      "source_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2",
+      "target_id": "mg:c07c0aca-af45-5d44-9303-5d8453a19fc6",
+      "strict_eligible": true,
+      "target_statement_hash": "12c4224ddf3105dac1a78a35c66db0e738c3331abefab4126c0dc36d39d4dc6d",
+      "source_version_id": "mg:20b453ce-9060-5cc0-8dc3-d790a8e535d2@c2e83b17b80a7ce68b436586bad0b8da75e6acc6a070fb22ed8643981d0d6249",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-basis",
+      "step_id": "ATX:atx-basis:change",
+      "step_text_hash": "df364ab0adceb057e308be7bf23dfb6af37f1412435593c5d78490d5c21a8ed8",
+      "conditions": [
+        "有限自由整数链复形；同一个度的基变换必须同时用于相邻矩阵。不同 CW 结构不必给逐度同构链群。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V194-ATX-SH-COMPLEX→ATX-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "写旧坐标为 S_n 乘新坐标；交换的中间 S_n 和 S_n⁻¹ 消去，得到边界复合仍为零。同一 S_n 同时作用于下边界的列与上边界的行。"
+    },
+    {
+      "relation_id": "mg:dfeb40af-6a0e-5d77-80e9-1773ffd75027",
+      "source_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0",
+      "target_id": "mg:c07c0aca-af45-5d44-9303-5d8453a19fc6",
+      "strict_eligible": true,
+      "target_statement_hash": "12c4224ddf3105dac1a78a35c66db0e738c3331abefab4126c0dc36d39d4dc6d",
+      "source_version_id": "mg:16e9f3a8-97a1-56ea-8db8-89f6e4e16bd0@6d620209d7eb0ed5b7cf6db9e3bc67bf76d50e827cb28e27e0f547992bce4332",
+      "locator_kind": "proof_step",
+      "route_id": "ATX:atx-basis",
+      "step_id": "ATX:atx-basis:iso",
+      "step_text_hash": "77dfc2055989f735ee5befe12cc8bc572343058f3612246d12f9b6a2a0f0fd42",
+      "conditions": [
+        "有限自由整数链复形；同一个度的基变换必须同时用于相邻矩阵。不同 CW 结构不必给逐度同构链群。"
+      ],
+      "evidence_refs": [
+        "cell:smith"
+      ],
+      "review_id": "V194-ATX-SH-CHAINMAP→ATX-BASIS",
+      "verification_level": "written_use_checked",
+      "actual_use": "等式 D_nS_n=S_{n−1}D'_n 给链映射，S_n⁻¹ 逐度给其链逆。同调函子把这两个映射变为互逆，故保留自由秩和所有挠因子。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

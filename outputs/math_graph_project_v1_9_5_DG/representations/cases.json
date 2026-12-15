@@ -1,0 +1,826 @@
+{
+  "schema_version": "1.0",
+  "mathematical_knowledge": false,
+  "cases": [
+    {
+      "id": "mc:gt:spanning:001",
+      "revision": 1,
+      "title": "树与生成树：六点图",
+      "knowledge_node_ids": [
+        "mg:0e9ea0c0-4b38-5065-8c01-06fb9d62e272",
+        "mg:6d05338d-3f73-5d8d-8b6b-51ddca64ac13",
+        "mg:94515b71-e1dc-552f-853c-180ee1df5eab"
+      ],
+      "object": {
+        "id": "mo:gt:spanning-six",
+        "revision": 1,
+        "type": "finite_graph",
+        "directed": false,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "b",
+            "label": "b"
+          },
+          {
+            "id": "c",
+            "label": "c"
+          },
+          {
+            "id": "d",
+            "label": "d"
+          },
+          {
+            "id": "e",
+            "label": "e"
+          },
+          {
+            "id": "f",
+            "label": "f"
+          }
+        ],
+        "edges": [
+          {
+            "id": "ab",
+            "source": "a",
+            "target": "b"
+          },
+          {
+            "id": "ac",
+            "source": "a",
+            "target": "c"
+          },
+          {
+            "id": "bc",
+            "source": "b",
+            "target": "c"
+          },
+          {
+            "id": "bd",
+            "source": "b",
+            "target": "d"
+          },
+          {
+            "id": "ce",
+            "source": "c",
+            "target": "e"
+          },
+          {
+            "id": "de",
+            "source": "d",
+            "target": "e"
+          },
+          {
+            "id": "df",
+            "source": "d",
+            "target": "f"
+          },
+          {
+            "id": "ef",
+            "source": "e",
+            "target": "f"
+          }
+        ],
+        "selected": {
+          "tree_edge_ids": [
+            "ab",
+            "ac",
+            "bd",
+            "ce",
+            "df"
+          ]
+        }
+      },
+      "assumptions": [
+        "有限图；显式边ID；本试点流量/容量限安全整数"
+      ],
+      "explanation": "灰线为原图边，绿色为选中树边；点击边可在交互副本中加入或移出树。",
+      "render": {
+        "positions": {
+          "a": [
+            65,
+            140
+          ],
+          "b": [
+            205,
+            60
+          ],
+          "c": [
+            205,
+            230
+          ],
+          "d": [
+            385,
+            60
+          ],
+          "e": [
+            385,
+            230
+          ],
+          "f": [
+            535,
+            140
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "graph_connected",
+          "expected": true
+        },
+        {
+          "property": "tree_connected",
+          "expected": true
+        },
+        {
+          "property": "tree_acyclic",
+          "expected": true
+        },
+        {
+          "property": "tree_covers_vertices",
+          "expected": true
+        },
+        {
+          "property": "tree_edge_count",
+          "expected": true
+        },
+        {
+          "property": "spanning_tree",
+          "expected": true
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "按已有定义人工设计的有限实例，无新增一般数学结论"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "这是满足所列条件的一个例子，不是一般定理的完整证明。"
+    },
+    {
+      "id": "mc:gt:hall:001",
+      "revision": 1,
+      "title": "Hall 条件：可饱和实例",
+      "knowledge_node_ids": [
+        "mg:5e931eec-35fa-54d7-83f4-d90b563b1d55",
+        "mg:299ffccf-9d31-5cae-8479-f35de1d17c29",
+        "mg:ce6ee2f9-f4b9-576d-bdaa-f129870eaf15"
+      ],
+      "object": {
+        "id": "mo:gt:hall:001",
+        "revision": 1,
+        "type": "bipartite_graph",
+        "directed": false,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "x1",
+            "label": "x1"
+          },
+          {
+            "id": "x2",
+            "label": "x2"
+          },
+          {
+            "id": "x3",
+            "label": "x3"
+          },
+          {
+            "id": "y1",
+            "label": "y1"
+          },
+          {
+            "id": "y2",
+            "label": "y2"
+          },
+          {
+            "id": "y3",
+            "label": "y3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "x1-y1",
+            "source": "x1",
+            "target": "y1"
+          },
+          {
+            "id": "x1-y2",
+            "source": "x1",
+            "target": "y2"
+          },
+          {
+            "id": "x2-y2",
+            "source": "x2",
+            "target": "y2"
+          },
+          {
+            "id": "x2-y3",
+            "source": "x2",
+            "target": "y3"
+          },
+          {
+            "id": "x3-y1",
+            "source": "x3",
+            "target": "y1"
+          },
+          {
+            "id": "x3-y3",
+            "source": "x3",
+            "target": "y3"
+          }
+        ],
+        "parts": {
+          "X": [
+            "x1",
+            "x2",
+            "x3"
+          ],
+          "Y": [
+            "y1",
+            "y2",
+            "y3"
+          ]
+        },
+        "selected": {
+          "matching_edge_ids": [
+            "x1-y1",
+            "x2-y2",
+            "x3-y3"
+          ],
+          "S": [
+            "x1",
+            "x3"
+          ]
+        }
+      },
+      "assumptions": [
+        "有限图；显式边ID；本试点流量/容量限安全整数"
+      ],
+      "explanation": "点击左部顶点选择 S，高亮其邻域 N(S)；点击边切换匹配。Hall 条件对本例全部8个子集检查。所示匹配饱和X。",
+      "render": {
+        "positions": {
+          "x1": [
+            140,
+            50
+          ],
+          "x2": [
+            140,
+            150
+          ],
+          "x3": [
+            140,
+            250
+          ],
+          "y1": [
+            460,
+            50
+          ],
+          "y2": [
+            460,
+            150
+          ],
+          "y3": [
+            460,
+            250
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "bipartite",
+          "expected": true
+        },
+        {
+          "property": "matching_valid",
+          "expected": true
+        },
+        {
+          "property": "saturates_X",
+          "expected": true
+        },
+        {
+          "property": "hall_condition",
+          "expected": true
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "按已有定义人工设计的有限实例，无新增一般数学结论"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "这是满足所列条件的一个例子，不是一般定理的完整证明。"
+    },
+    {
+      "id": "mc:gt:hall-obstruction:001",
+      "revision": 1,
+      "title": "Hall 条件：障碍实例",
+      "knowledge_node_ids": [
+        "mg:5e931eec-35fa-54d7-83f4-d90b563b1d55",
+        "mg:299ffccf-9d31-5cae-8479-f35de1d17c29",
+        "mg:ce6ee2f9-f4b9-576d-bdaa-f129870eaf15"
+      ],
+      "object": {
+        "id": "mo:gt:hall-obstruction:001",
+        "revision": 1,
+        "type": "bipartite_graph",
+        "directed": false,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "x1",
+            "label": "x1"
+          },
+          {
+            "id": "x2",
+            "label": "x2"
+          },
+          {
+            "id": "x3",
+            "label": "x3"
+          },
+          {
+            "id": "y1",
+            "label": "y1"
+          },
+          {
+            "id": "y2",
+            "label": "y2"
+          },
+          {
+            "id": "y3",
+            "label": "y3"
+          }
+        ],
+        "edges": [
+          {
+            "id": "x1-y1",
+            "source": "x1",
+            "target": "y1"
+          },
+          {
+            "id": "x2-y1",
+            "source": "x2",
+            "target": "y1"
+          },
+          {
+            "id": "x3-y2",
+            "source": "x3",
+            "target": "y2"
+          },
+          {
+            "id": "x3-y3",
+            "source": "x3",
+            "target": "y3"
+          }
+        ],
+        "parts": {
+          "X": [
+            "x1",
+            "x2",
+            "x3"
+          ],
+          "Y": [
+            "y1",
+            "y2",
+            "y3"
+          ]
+        },
+        "selected": {
+          "matching_edge_ids": [
+            "x1-y1",
+            "x3-y2"
+          ],
+          "S": [
+            "x1",
+            "x2"
+          ]
+        }
+      },
+      "assumptions": [
+        "有限图；显式边ID；本试点流量/容量限安全整数"
+      ],
+      "explanation": "点击左部顶点选择 S，高亮其邻域 N(S)；点击边切换匹配。Hall 条件对本例全部8个子集检查。S={x1,x2}只有一个邻点，不能饱和X。",
+      "render": {
+        "positions": {
+          "x1": [
+            140,
+            50
+          ],
+          "x2": [
+            140,
+            150
+          ],
+          "x3": [
+            140,
+            250
+          ],
+          "y1": [
+            460,
+            50
+          ],
+          "y2": [
+            460,
+            150
+          ],
+          "y3": [
+            460,
+            250
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "bipartite",
+          "expected": true
+        },
+        {
+          "property": "matching_valid",
+          "expected": true
+        },
+        {
+          "property": "saturates_X",
+          "expected": false
+        },
+        {
+          "property": "hall_condition",
+          "expected": false
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "按已有定义人工设计的有限实例，无新增一般数学结论"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "这是满足所列条件的一个例子，不是一般定理的完整证明。"
+    },
+    {
+      "id": "mc:gt:maxflow:001",
+      "revision": 1,
+      "title": "容量网络：流、剩余网络与割",
+      "knowledge_node_ids": [
+        "mg:e2db84dd-2eb5-5338-aa6d-bf440fa4d509",
+        "mg:7697890a-09d2-5495-8ff5-27d027322bcc",
+        "mg:1a2b1a2b-7e0c-5e9a-8724-de005a7bf4e9",
+        "mg:d71fab9a-2d85-5779-872f-f4554548360e"
+      ],
+      "object": {
+        "id": "mo:gt:flow-four",
+        "revision": 1,
+        "type": "capacity_network",
+        "directed": true,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "s",
+            "label": "s"
+          },
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "b",
+            "label": "b"
+          },
+          {
+            "id": "t",
+            "label": "t"
+          }
+        ],
+        "edges": [
+          {
+            "id": "sa",
+            "source": "s",
+            "target": "a",
+            "capacity": 3
+          },
+          {
+            "id": "sb",
+            "source": "s",
+            "target": "b",
+            "capacity": 2
+          },
+          {
+            "id": "ab",
+            "source": "a",
+            "target": "b",
+            "capacity": 1
+          },
+          {
+            "id": "at",
+            "source": "a",
+            "target": "t",
+            "capacity": 2
+          },
+          {
+            "id": "bt",
+            "source": "b",
+            "target": "t",
+            "capacity": 3
+          }
+        ],
+        "source": "s",
+        "sink": "t",
+        "selected": {
+          "flow": {
+            "sa": 3,
+            "sb": 2,
+            "ab": 1,
+            "at": 2,
+            "bt": 3
+          },
+          "cut": [
+            "s",
+            "a"
+          ]
+        }
+      },
+      "assumptions": [
+        "有限图；显式边ID；本试点流量/容量限安全整数"
+      ],
+      "explanation": "箭头标注流量/容量。可切换剩余网络、修改交互副本流量或选择割；被选中的割不会自动被称为最小割。",
+      "render": {
+        "positions": {
+          "s": [
+            65,
+            145
+          ],
+          "a": [
+            270,
+            50
+          ],
+          "b": [
+            270,
+            240
+          ],
+          "t": [
+            535,
+            145
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "flow_feasible",
+          "expected": true
+        },
+        {
+          "property": "flow_value",
+          "expected": 5
+        },
+        {
+          "property": "minimum_cut_capacity",
+          "expected": 5
+        },
+        {
+          "property": "is_maximum",
+          "expected": true
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "按已有定义人工设计的有限实例，无新增一般数学结论"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "这是满足所列条件的一个例子，不是一般定理的完整证明。"
+    },
+    {
+      "id": "mc:top:bowtie:001",
+      "revision": 1,
+      "title": "双三角图：选生成树后留下两个自由生成元",
+      "knowledge_node_ids": [
+        "mg:e2a3e63f-8fc6-59c8-828e-e716b1c77890",
+        "mg:a62ba6a7-8d6d-50d2-a359-7ccadfbccd81"
+      ],
+      "object": {
+        "id": "mo:top:bowtie",
+        "revision": 1,
+        "type": "finite_graph",
+        "directed": false,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "0",
+            "label": "0"
+          },
+          {
+            "id": "1",
+            "label": "1"
+          },
+          {
+            "id": "2",
+            "label": "2"
+          },
+          {
+            "id": "3",
+            "label": "3"
+          },
+          {
+            "id": "4",
+            "label": "4"
+          }
+        ],
+        "edges": [
+          {
+            "id": "1",
+            "source": "0",
+            "target": "1"
+          },
+          {
+            "id": "2",
+            "source": "0",
+            "target": "2"
+          },
+          {
+            "id": "3",
+            "source": "1",
+            "target": "2"
+          },
+          {
+            "id": "4",
+            "source": "0",
+            "target": "3"
+          },
+          {
+            "id": "5",
+            "source": "0",
+            "target": "4"
+          },
+          {
+            "id": "6",
+            "source": "3",
+            "target": "4"
+          }
+        ],
+        "selected": {
+          "tree_edge_ids": [
+            "1",
+            "2",
+            "4",
+            "5"
+          ]
+        }
+      },
+      "assumptions": [
+        "有限连通无向简单图；按边编号区分各边"
+      ],
+      "explanation": "绿色边是原选生成树。收缩这些边后，另两条边各成为一条圆周，给自由秩 2。可点击修改树边并核验交互副本。",
+      "render": {
+        "positions": {
+          "0": [
+            300,
+            150
+          ],
+          "1": [
+            110,
+            55
+          ],
+          "2": [
+            110,
+            245
+          ],
+          "3": [
+            490,
+            55
+          ],
+          "4": [
+            490,
+            245
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "spanning_tree",
+          "expected": true
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "exact_TOP.py 的双三角图实例"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "绘制坐标仅用于说明。一般同伦等价及自由秩公式使用书面证明。"
+    },
+    {
+      "id": "mc:sh:triangle-boundary:001",
+      "revision": 1,
+      "title": "同一个三角形边链，是否被二维单形填充？",
+      "knowledge_node_ids": [
+        "mg:1a9ba629-cf60-5a29-96bd-cfd9e0435f21",
+        "mg:5fc2502a-7e08-5f1e-854d-621a862cbf9f",
+        "mg:c726c6a3-42c7-5bf4-b69c-5a408223b8ac"
+      ],
+      "object": {
+        "id": "mo:sh:triangle-boundary",
+        "revision": 1,
+        "type": "finite_graph",
+        "directed": false,
+        "simple": true,
+        "vertices": [
+          {
+            "id": "0",
+            "label": "0"
+          },
+          {
+            "id": "1",
+            "label": "1"
+          },
+          {
+            "id": "2",
+            "label": "2"
+          }
+        ],
+        "edges": [
+          {
+            "id": "1",
+            "source": "0",
+            "target": "1"
+          },
+          {
+            "id": "2",
+            "source": "1",
+            "target": "2"
+          },
+          {
+            "id": "3",
+            "source": "0",
+            "target": "2"
+          }
+        ],
+        "selected": {
+          "tree_edge_ids": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "assumptions": [
+        "边按 01、12、02 排序，并按较小顶点至较大顶点定向。图中线段只表示边。"
+      ],
+      "explanation": "带符号的链 [01]+[12]−[02] 的边界为零。在仅有三条边的组合链中它生成 H₁；添加 [012] 这条二维生成元后，它成为该二维单形的边界，H₁ 变为零。点击边可核对生成树；填充与未填充的同调计算另见精确报告。",
+      "render": {
+        "positions": {
+          "0": [
+            130,
+            235
+          ],
+          "1": [
+            300,
+            55
+          ],
+          "2": [
+            470,
+            235
+          ]
+        },
+        "width": 600,
+        "height": 300
+      },
+      "claims": [
+        {
+          "property": "spanning_tree",
+          "expected": true
+        }
+      ],
+      "provenance": {
+        "kind": "designed_example",
+        "note": "exact_SH.py 校验有符号边界、Smith 形与两种有限链复形"
+      },
+      "review": {
+        "status": "finite_instance_checked",
+        "formal_verified": false
+      },
+      "disclaimer": "坐标只用于显示。图示没有把顶点、边或单形加入主知识图谱。"
+    }
+  ]
+}

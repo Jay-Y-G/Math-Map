@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "4d11a7740f2f3830d2e307e0a4d5628b1d60e2221ea4c0e8c3f662372a3b6a73",
+  "routes": {
+    "audit_v2412_CS:K-2CAADF8A31": {
+      "target_id": "mg:2caadf8a-3172-5ed9-965e-c9a810ad6aa2",
+      "content_hash": "f1adcacb995840b5fd49bdc3bf6f419cc5d5ff7b7814703a496a2e175c94bd07",
+      "steps": {
+        "audit_v2412_CS:K-2CAADF8A31:mg:387a3c06-fb07-599a-9e33-0e9e2f0f384b": {
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "text": "[eigen] 按复维数归纳。一维自动上三角。n>1 时，代数基本定理 K-2C0FB98D89 给出 χ_T 的复根 λ；按特征多项式的根与特征值的刻画 K-6551C43973，取单位特征向量 q₁，满足 Tq₁=λq₁。",
+          "offset": 0
+        },
+        "audit_v2412_CS:K-2CAADF8A31:mg:9f28bbe9-fa61-59a3-97aa-7ded400e0496": {
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "text": "[complete] 把 q₁ 扩为一组线性基，再按既有 Gram–Schmidt 过程 K-F02BC8223C 依次正交化，首向量 q₁ 保持。设 Q₀ 为以所得正交基为列的酉矩阵。由第一列为特征向量，Q₀*AQ₀ 的左下列为 0，右下块 B 是 T 在 q₁⊥ 上的正交压缩；这个补空间可以并不被 T 保持。",
+          "offset": 115
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:387a3c06-fb07-599a-9e33-0e9e2f0f384b",
+      "source_id": "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7",
+      "target_id": "mg:2caadf8a-3172-5ed9-965e-c9a810ad6aa2",
+      "strict_eligible": true,
+      "source_version_id": "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7@d4f480410edafaa1cc1d8bcde6ad6bf35a383dce21aaa28c8599ff2131617fc2",
+      "target_statement_hash": "9cf32cc425675378e0f55892e470afa016d40b70ffae0fc71c4925a25f706bbe",
+      "conditions": [
+        "有限维复内积空间。复特征多项式有根，利用根与特征值等价取得首向量。"
+      ],
+      "route_id": "audit_v2412_CS:K-2CAADF8A31",
+      "step_id": "audit_v2412_CS:K-2CAADF8A31:mg:387a3c06-fb07-599a-9e33-0e9e2f0f384b",
+      "step_text_hash": "0cf379b1dc12e987eb5df410738e715a4823996502b9d8fc8b222ce5ca94c416",
+      "locator_kind": "proof_step",
+      "review_id": "audit_v2412_CS:relation:mg:387a3c06-fb07-599a-9e33-0e9e2f0f384b",
+      "evidence_refs": [
+        "gov2412:alaff:schur"
+      ],
+      "verification_level": "written_use_checked",
+      "actual_use": "确实用根与特征值的等价将一个复根换成非零特征向量。"
+    },
+    {
+      "relation_id": "mg:9f28bbe9-fa61-59a3-97aa-7ded400e0496",
+      "source_id": "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef",
+      "target_id": "mg:2caadf8a-3172-5ed9-965e-c9a810ad6aa2",
+      "strict_eligible": true,
+      "source_version_id": "mg:f02bc822-3c4b-508a-a57d-8cb9b2218fef@b35d7b6ca8948741061475c846e446b7aed8ce7730f131d2d5d9f5fdac71aa15",
+      "target_statement_hash": "9cf32cc425675378e0f55892e470afa016d40b70ffae0fc71c4925a25f706bbe",
+      "conditions": [
+        "有限维复内积空间；将首个单位特征向量扩成线性基再正交化。"
+      ],
+      "route_id": "audit_v2412_CS:K-2CAADF8A31",
+      "step_id": "audit_v2412_CS:K-2CAADF8A31:mg:9f28bbe9-fa61-59a3-97aa-7ded400e0496",
+      "step_text_hash": "32913965893094917734a0cd98b61f137f5dbc31d70845cb2727b77108d58750",
+      "locator_kind": "proof_step",
+      "review_id": "audit_v2412_CS:relation:mg:9f28bbe9-fa61-59a3-97aa-7ded400e0496",
+      "evidence_refs": [
+        "gov2412:alaff:schur"
+      ],
+      "verification_level": "written_use_checked",
+      "actual_use": "对扩张基用 Gram–Schmidt 并保持首单位向量，构造首列所需的酉矩阵。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

@@ -1,0 +1,1683 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "aeccd347716450c21d12af40d3cfc4484d23d4d1a066f561bd2adeab9311f737",
+  "routes": {
+    "CB211:CB-OSC": {
+      "target_id": "mg:c22350d5-7092-56b5-a6f3-9c5852ed8c01",
+      "content_hash": "c3e6664a98b62f28a488bfc054e7966baed185e128603e3604ffcda59fabd6f0",
+      "steps": {
+        "CB211:CB-OSC:zero": {
+          "text": "[zero] 在 I=[a,b] 上用相对邻域定义 ω。振幅非负；连续时使邻域内函数值距 f(x) 小于 ε/2，得到 ω=0。反之振幅小于 ε 的邻域包含 x，因此每个 y 都满足 |f(y)−f(x)|<ε。端点同理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:CB-OSC:closed": {
+          "text": "[closed] 若 ω(x)<ε，可取半径 δ 使该相对邻域振幅<ε。每个距离 x 小于 δ/2 的 y 的 δ/2 邻域包含在原邻域内，故 ω(y)<ε。这证明上半连续，D_ε={ω≥ε} 相对闭，因 I 紧而紧。D(f)={ω>0}=⋃_{k≥1}D_{1/k}。一般不连续，例如单点示性函数在该点振幅为 1，在其余点为 0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 113
+        }
+      }
+    },
+    "CB211:K-34D9C5DB0E": {
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "content_hash": "08c218a90a48ed19e8ac8b9378833efb23ef134c81846b4c1277eb938a189876",
+      "steps": {
+        "CB211:K-34D9C5DB0E:necessity": {
+          "text": "[necessity] 设 f 有界、Riemann 可积。给 ε>0 和 η>0，用 Darboux 判据取分割使 U−L<εη。也可直接从带标记定义得到这一步：在同一充分细分割上，选两组标记分别逼近各区间上、下确界；两组和因统一网格极限可任意接近，故其上下和差可任意小。若 x 不是分割点且 ω(x)≥ε，包含 x 的小区间振幅至少 ε，因此这些闭小区间总长≤(U−L)/ε<η。分割点有限，可用总长<η 的开区间覆盖；其余闭区间也可略加宽使总增量<η。故每个 D_ε 零测，由可数次可加性得 D(f)=⋃D_{1/k} 零测。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-34D9C5DB0E:sufficiency": {
+          "text": "[sufficiency] 若 D(f) 零测，取 ε,η>0，用总长<η 的开区间覆盖 D_ε，利用其紧性取有限子覆盖 O。I∖O 中每点有相对开邻域振幅<ε。这些邻域和 O 覆盖 I，Lebesgue 数给网格足够细的分割，使每个闭小区间包含于一个覆盖元。优先把能放入低振幅邻域的区间列为好区间，其余必包含于 O，内部不交，故总长<η。若 |f|≤M，则 U−L≤ε(b−a)+2Mη。任给误差可分别取 ε,η 小，再用 Darboux 判据。端点用相对邻域并包含在闭小区间内；a=b 按零积分约定。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 268
+        }
+      }
+    },
+    "CB211:K-7FBE5FC58C": {
+      "target_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+      "content_hash": "ec93eb96e465bd43039a7fb9376ed235d4f72bb1a627b8a009b478da440defa8",
+      "steps": {
+        "CB211:K-7FBE5FC58C:measurable": {
+          "text": "[measurable] D(f) 是相对 Fσ 零测集。f 在 C=I∖D 上相对连续，故对任意开集 O，f⁻¹(O)∩C 是 C 中相对开集，因而 Borel；剩余部分是零测集的子集，由 Lebesgue 完备性可测。f 有界，I 有限长，故 Lebesgue 可积。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-7FBE5FC58C:squeeze": {
+          "text": "[squeeze] 在每个小区间内部令 s_P,t_P 为 f 的下确界、上确界；在有限分割点处令二者为 f(x)。这是可测简单函数且 s_P≤f≤t_P，积分分别是 L(P),U(P)。Riemann 积分也在该区间内；Darboux 判据给差任意小，故两积分相等。反例见 CB-EXAMPLES。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 138
+        }
+      }
+    },
+    "CB211:K-0FCDEF0C5B": {
+      "target_id": "mg:0fcdef0c-5b6c-557d-87f4-ad1f34105d63",
+      "content_hash": "b0ab80d5dc6572102b5c02bad607d37a238215cb5da071f57c29d2628d7001ce",
+      "steps": {
+        "CB211:K-0FCDEF0C5B:box": {
+          "text": "[box] 令 E 为有界 Jordan 可测集，取包含 E 的大闭矩形 B，零延拓到 B。内点连续性不变，外部点延拓局部为零；所有新增间断点落在 ∂E，它按 Jordan 假设 Lebesgue 零测。这里 D(f|E) 用相对拓扑。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-0FCDEF0C5B:cover": {
+          "text": "[cover] 在 B 以相对球定义点振幅，CB-OSC 的 δ/2 论证原样给 D_ε 紧。用总矩形体积<η 的开矩形有限覆盖 D_ε；与低振幅邻域构成开覆盖。用 Lebesgue 数选细网格，坏闭小矩形内部不交且落在上述有限并内。于是上下和差≤ε vol(B)+2Mη。矩形 Darboux 充分性可直接验证：取该固定网格 P，加细任意网格 Q；被 P 的有限多个坐标超平面切过的 Q 格全在各超平面的 mesh(Q) 邻带内，故改变标记的总误差≤2M 乘这些邻带体积，趋零。其余格保留标记，加细和夹在 P 上下和间。由共同加细得上下积分一致。按零延拓定义即得 E 上可积。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 120
+        }
+      }
+    },
+    "CB211:CB-EXAMPLES": {
+      "target_id": "mg:3cd21c98-df51-55a3-a9f8-01d32a309d61",
+      "content_hash": "3de5d247e6cad227da62d36fc88b2ce3a050c330b2f176438cc6467022dfe675",
+      "steps": {
+        "CB211:CB-EXAMPLES:continuous": {
+          "text": "[continuous] 连续函数在闭区间有界且 D(f)=∅，套用零测判据。Thomae 函数在既约 p/q 处取 1/q（0=0/1），无理点取 0。有限闭区间内分母≤N 的有理点有限；对无理 x 避开这些点，剩余值≤1/(N+1)，故连续。有理点由无理点逼近而不连续（端点用相对邻域）。D 可数故可积；每个正长度小区间下和为 0，故积分为 0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:CB-EXAMPLES:dirichlet": {
+          "text": "[dirichlet] 1_Q 在每个非退化小区间因有理无理稠密有上下确界 1 与 0，任意分割差=b−a，故不可 Riemann 积。作为可数零测集的示性函数，Lebesgue 积分为 0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 177
+        },
+        "CB211:CB-EXAMPLES:fat": {
+          "text": "[fat] 在 [0,1] 第 n≥1 步从剩余的 2^{n−1} 个等长闭区间中分别挖去中央长度 4^{−n} 的开区间。之前总长≥1/2，故每个父区间长≥2^{−n}>4^{−n}。剩余分量最大长度≤2^{−n}，极限 C 闭且无内点；去除总长 Σ2^{n−1}4^{−n}=1/2，m(C)=1/2。1_C 在 C 外局部为 0，在 C 内每个相对邻域都遇补集，故间断集正好为 C；Lebesgue 积分为 1/2，零测判据排除 Riemann 可积。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 275
+        }
+      }
+    },
+    "CB211:K-475074C4E8": {
+      "target_id": "mg:475074c4-e809-55d3-869a-b50ac0fb02ee",
+      "content_hash": "6072fb2824ace89d4cc512f869826d5066fb1de0356c8c400ec22770072b4227",
+      "steps": {
+        "CB211:K-475074C4E8:primitive": {
+          "text": "[primitive] 在包含 φ([α,β]) 的区间令 F(u)=∫_{u₀}^u f；由变上限积分求导，F′=f（端点取单侧）。链式法则给 (F∘φ)′=(f∘φ)φ′。Newton–Leibniz 给 ∫_α^β(f∘φ)φ′=F(φ(β))−F(φ(α))=∫_{φ(α)}^{φ(β)}f。若 φ 往返，有向贡献抵消，无须单调；无向替换则需单射或按覆盖次数处理，不能把 φ′ 换成 |φ′| 后仍沿用同一有向端点式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-F59D2BD87C": {
+      "target_id": "mg:f59d2bd8-7cce-5aee-9f79-1f23770f46c5",
+      "content_hash": "8652e9629680adbc85086d0ab8c9433a462afebe1092e4e767f9a08630d2c759",
+      "steps": {
+        "CB211:K-F59D2BD87C:chain": {
+          "text": "[chain] 在局部 C¹ 逆 ψ 下对 ψ∘Φ=id 求导：Dψ(Φ(x))DΦ(x)=I。同维方阵可逆，得 Dψ(Φ(x))=DΦ(x)⁻¹；行列式互为倒数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-C68DE4BA06": {
+      "target_id": "mg:c68de4ba-06be-581e-af4f-ed44c8ea74ee",
+      "content_hash": "58d824cf7a62bc11403c97fce31ac3b8fa0b0fa4ff2aa8f11bc3228a133b797e",
+      "steps": {
+        "CB211:K-C68DE4BA06:glue": {
+          "text": "[glue] 每点由欧氏逆函数定理有局部 C¹ 逆，且局部像开，故 f(U) 开。单射使这些局部逆在重叠处都是同一集合逆，于是拼成全像上的 C¹ 逆。若没有单射，局部逆可能属于不同分支；像仍不必等于整个目标空间。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-8B941EFE49": {
+      "target_id": "mg:8b941efe-4924-5bad-b8b6-722005c61d2c",
+      "content_hash": "84a7b8f96276a44eb285c883b56bb0bfe00e37f08e76e92dd47df5fd5a58a350",
+      "steps": {
+        "CB211:K-8B941EFE49:linear": {
+          "text": "[linear] 任意实可逆矩阵经初等行运算化成 I，故线性变换由交换、非零伸缩、剪切三类组成。交换坐标保持乘积测度。沿被改变的坐标切片，伸缩使一维测度乘 |c|；剪切使每条切片平移，长度不变。Tonelli 对示性函数给 n 维因子；复合乘因子，与行列式的乘法一致。可先对 Borel 集做，再用可逆线性映射和逆的 Lipschitz 性保存零测集推广到完成测度；立方体覆盖使 Lipschitz 零测保持直接成立。奇异 A 的像落在真线性子空间，旋转至坐标超平面后用 Tonelli 得零测。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-8B941EFE49:affine": {
+          "text": "[affine] 平移保测度，故 y=Ax+b 对任意 Lebesgue 可测 E 有 |AE+b|=|det A||E|（A 可逆）。示性函数推至非负简单函数，经单调收敛推至非负函数；分别用正负部分得可积版。对 C¹ 变换，以上是逐点导数的线性因子；真正积分等式在 K-5150703CBE 中另证。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 250
+        }
+      }
+    },
+    "CB211:K-5150703CBE": {
+      "target_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "content_hash": "2859d3a6a1491b4f681ffcdee2d13555aeb91d44d4aaf275558b01efe70d48a8",
+      "steps": {
+        "CB211:K-5150703CBE:local": {
+          "text": "[local] 取 0<η<1，用最大范数。固定 x₀∈U，A=DΦ(x₀) 可逆（由逆的链式法则）。由 DΦ 连续，取 U 内凸开小立方体 Q，令 T(x)=A⁻¹(Φ(x)−Φ(x₀))，使 ‖DT−I‖∞<η，且 J(x)=|det DΦ(x)| 满足 (1−η)|det A|≤J(x)≤(1+η)|det A|。沿线段积分给 ‖(T(x)−T(y))−(x−y)‖∞≤η‖x−y‖∞，故 T 和 T⁻¹ 在各自定义域 Lipschitz 常数分别≤1+η、≤1/(1−η)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-5150703CBE:volume": {
+          "text": "[volume] 最大范数 L-Lipschitz 映射对任意子集 S 有外测度 |T(S)|*≤Lⁿ|S|*：用可数立方体覆盖 S（开矩形可用足够细立方体覆盖到任意小的附加总体积，因此下确界相同），每个交集像的各坐标振幅≤L 乘原边长，可装入同等边长的闭立方体，再取外测度下确界。对 T 与逆各用一次，加上已证线性缩放，得 (1−η)ⁿ|det A||E|≤|Φ(E)|≤(1+η)ⁿ|det A||E|，E⊂Q 可测。像可测：Φ 为同胚，送 Borel 集到 Borel 集；本地 Lipschitz 保持零测子集，可数覆盖推广到 U，逆同理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 244
+        },
+        "CB211:K-5150703CBE:global": {
+          "text": "[global] 取这些开立方体的可数子覆盖 Q_j（欧氏空间第二可数）。令 E_j=E∩(Q_j∖⋃_{i<j}Q_i)，则 E_j 可测且不交；全局单射保证 Φ(E_j) 也不交。逐块用 J 比较并求和得 [(1−η)ⁿ/(1+η)]∫_E J≤|Φ(E)|≤[(1+η)ⁿ/(1−η)]∫_E J。令 η↓0 得等式，零及无穷情形直接由界处理。把 E 取 Φ⁻¹(B)，从示性函数、非负简单函数、单调收敛得到任意非负可测 g 的公式；对 |g| 和正负部分应用，得到可积有号情形。体积取绝对值，因为线性测度伸缩与定向无关；非单射时不能用像不交这一步。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 520
+        }
+      }
+    },
+    "CB211:K-0C76DA0439": {
+      "target_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12",
+      "content_hash": "ab6800490c303667576ee5de7135ea50f5b84c95167078a8014484711bc5ed19",
+      "steps": {
+        "CB211:K-0C76DA0439:coordinates": {
+          "text": "[coordinates] 在 r>0, 0<θ<2π 上，Φ=(r cosθ,r sinθ) 单射到去掉非负 x 轴的平面；逆以模长与该支路辐角给出。两列 (cosθ,sinθ)、(−r sinθ,r cosθ) 的行列式为 r。原点与割线零测，故按换元得到 dA=r dr dθ；半径零处和角度周期端点不构成同一双射图。盘面积为 2π∫₀ᴿr dr=πR²。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-5CC27B88C2": {
+      "target_id": "mg:5cc27b88-c210-5632-8a80-5a1ace3f6da3",
+      "content_hash": "9747eb895a0afb637f2dddd050dded2271bd2a5eb529e43338a86a41d99d3892",
+      "steps": {
+        "CB211:K-5CC27B88C2:coordinates": {
+          "text": "[coordinates] 在 r>0, 0<θ<2π, z∈ℝ 上，极坐标图乘 z 恒等，导数为极坐标块和 1，故行列式 r。像去掉包括轴的半平面，三维零测；角度每周期只取一个支路，轴上非局部可逆。换元得 dV=r dr dθ dz，半径 R、高 h 的圆柱体积 πR²h。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-C8FC4F78CC": {
+      "target_id": "mg:c8fc4f78-cce8-5ac9-a5ef-4a9f256dc6b9",
+      "content_hash": "3dfdac434fb2a739489b20d113053a88106f1f44d2453b4525ef28edbe972c5d",
+      "steps": {
+        "CB211:K-C8FC4F78CC:coordinates": {
+          "text": "[coordinates] 取 ρ>0、0<φ<π、0<θ<2π。以 (ρ,φ,θ) 作列序，三列是相互垂直的 e_ρ、ρe_φ、ρsinφ e_θ，且 e_φ×e_θ=e_ρ，故行列式 ρ²sinφ。逆由模长、arccos(z/ρ) 和选定辐角给出；轴、极点、原点及方位角割半平面属于零测遗漏，轴处不能当作正则图。勿同时纳入重复的完整角周期。换元给球体体积 4π∫₀ᴿρ²dρ=4πR³/3。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:DG-PULLBACK": {
+      "target_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "content_hash": "1a41421b6fa876c01f3df6183674002976acdb60e36df76fe5011c389323e0a8",
+      "steps": {
+        "CB211:DG-PULLBACK:wedge": {
+          "text": "[wedge] 点态拉回将每个输入向量送入同一线性映射 dF_p 后代入形式。楔积按交错化对同一列向量求和，代入与该和交换，故 F*(α∧β)=F*α∧F*β。0 形式为复合；局部展开系数为光滑 Jacobian 子式，所以拉回光滑。由切映射复合律两次代入等于复合映射的拉回。无需单射或同维。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:DG-PULLBACK:top": {
+          "text": "[top] 同维局部坐标下，F*(b dy¹∧…∧dyⁿ)=(b∘F) det DF dx¹∧…∧dxⁿ，因为 dyⁱ 的拉回是 Jacobian 各行对应的线性组合，楔展开只保留排列项。定向反转使有向积分变号；无向体积以 |det| 变换。多对一参数化可能重复计算，即使拉回本身有定义。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 148
+        }
+      }
+    },
+    "CB211:DG-NATURALITY": {
+      "target_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0",
+      "content_hash": "6f903fcb1a4c2c4ecd2b5f76ffbbbae814d46e571ebf757b57256856ba0081d0",
+      "steps": {
+        "CB211:DG-NATURALITY:compute": {
+          "text": "[compute] 写 ω=Σ a_I dy^{i₁}∧…∧dy^{i_k}，则 F*ω=Σ(a_I∘F)dF^{i₁}∧…∧dF^{i_k}。按分次 Leibniz，因 d²Fⁱ=0，微分只落在 a_I∘F 上。一元函数微分的坐标链式法则给 d(a_I∘F)=Σ_j(∂_ja_I∘F)dFʲ，代入恰得 F*dω；k=0 也是此式。坐标验证对任意光滑 F，且 C² 参数化对 C¹ 系数作一次微分也足够。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:DG-INDEPENDENCE": {
+      "target_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda",
+      "content_hash": "851bce78b3a163da88db23ace10e50609add71c240ac30bedb59b1c774a153bf",
+      "steps": {
+        "CB211:DG-INDEPENDENCE:transitions": {
+          "text": "[transitions] 正图之间的过渡微分同胚满足 det>0。顶形式拉回给有符号行列式，正图上它与 |det| 一致，故由欧氏换元得支撑在交叠内的两种坐标积分相等。半空间图只需在内部用换元，边界在 n 维测度为零；边界作为独立 (n−1) 维流形时用自己的图。n=0 的积分是带符号的有限求和。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:DG-INDEPENDENCE:compare": {
+          "text": "[compare] 给两个从属分片单位 ρ_i、σ_j，在紧支撑 K 上各只有有限多个支撑相交。分解 ω=Σ_{i,j}ρ_iσ_jω，每项紧支撑在两图的交叠内，按上一段从任一图积分相等。分别按 i、j 求和，得到图册与分片单位无关。反转定向可在每张图中以一次坐标反射改变正图，行列式负号使积分整体反号。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 152
+        }
+      }
+    },
+    "CB211:DG-LOCALSTOKES": {
+      "target_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "content_hash": "1ab24d47fddbcc8cbd5407ccd56ca9ff1ba695f4eff77ad55346db3855f15028",
+      "steps": {
+        "CB211:DG-LOCALSTOKES:coefficients": {
+          "text": "[coefficients] 令 ω=Σ_i(−1)^{i−1}a_i dx¹∧…∧省去 dxⁱ∧…∧dxⁿ。外微分中除 ∂_i a_i 外都因重复楔因子消失；留下 dω=Σ_i ∂_i a_i dx¹∧…∧dxⁿ。各导数紧支撑连续，可用 Fubini。全空间每一坐标积分是端点值差 0。半空间 x¹≥0 中 i>1 同样为 0；i=1 在 [0,∞) 上由基本定理得 −a₁(0,x′)。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:DG-LOCALSTOKES:boundary": {
+          "text": "[boundary] 边界限制只留下 a₁ dx²∧…∧dxⁿ。外向 −∂₁ 放首位时，标准 (∂₂,…,∂ₙ) 与内部取向相反，所以边界积分为 −∫a₁(0,x′)dx′，正合上一段；n=1 时边界点取负号。这一计算只用系数 C¹、紧支撑和半空间上的单侧导数，故亦适用该有限正则版本。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 197
+        }
+      }
+    },
+    "CB211:DG-STOKES": {
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "content_hash": "ffb24601c2673d1f6a826197f714eccb6879b34acbfd7b979b8d9d1305d50dbb",
+      "steps": {
+        "CB211:DG-STOKES:localize": {
+          "text": "[localize] 取正向内部图与边界半空间图的开覆盖，并取从属局部有限光滑分片单位 ρ_i。紧支撑 K 只遇有限多个 suppρ_i。ω_i=ρ_iω 紧支撑在图内；Σ_iω_i=ω，Σ_i dω_i=(Σ_i dρ_i)∧ω+Σ_iρ_i dω=dω，因为在 K 的邻域局部求导 Σ_iρ_i=1 得 Σ_i dρ_i=0。边界限制亦为有限和。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:DG-STOKES:charts": {
+          "text": "[charts] 在每个图上用逆坐标拉回 ω_i，因支撑紧含于相对开图像，可在 ℝⁿ 或 Hⁿ 的其余部分零延拓，仍光滑。外微分和拉回交换；边界图限制与拉回复合交换，且正向图按外法向优先诱导正边界方向。内部图边界项为空，边界图用半空间局部等式。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 177
+        },
+        "CB211:DG-STOKES:sum": {
+          "text": "[sum] 积分独立性允许把每个局部等式解释成原流形及其边界上的等式；有限求和完成。对光滑 M 而 C¹ 系数，局部计算、分片、坐标自然性所用的一次微分同样成立，给下述向量场应用的 C¹ 版本。角点不属于此定理的假设。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 301
+        }
+      }
+    },
+    "CB211:DG-INTEGRALIDENT": {
+      "target_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a",
+      "content_hash": "e50a6e2b96eab9e4e204d6cf86bbb1acfc5fa1ebeaf438ec06ceea33ab193dc3",
+      "steps": {
+        "CB211:DG-INTEGRALIDENT:evaluate": {
+          "text": "[evaluate] 令 F=(P,Q,R)，F♭=Pdx+Qdy+Rdz，dV=dx∧dy∧dz。按拉回定义，在曲线中 F♭(γ′)=F·γ′；在曲面图中 (ι_F dV)(r_u,r_v)=det(F,r_u,r_v)=F·(r_u×r_v)。故两种有向积分正是题设公式。参数反向会改变有向符号；弧长和面积密度分别用 |γ′| 和 |r_u×r_v|，不因反向变号。若参数重复覆盖，积分逐次计入（有向版本还带每支符号）。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CB211:K-C244A6843A": {
+      "target_id": "mg:c244a684-3a34-5a62-91fc-812ec73799a5",
+      "content_hash": "384550defd5ee34e4aff1fd89bc0aa6c6c798a7645809cef5fc559efae9e53cd",
+      "steps": {
+        "CB211:K-C244A6843A:smooth": {
+          "text": "[smooth] 在光滑边界的紧平面域，取 α=Pdx+Qdy，dα=(Q_x−P_y)dx∧dy。广义 Stokes 的 C¹ 系数论证给 ∮α=∬(Q_x−P_y)。外法向优先使行走时区域在左，故外圈逆时针、孔圈顺时针。用 α=−Q dx+P dy 同理得向外通量版。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-C244A6843A:pieces": {
+          "text": "[pieces] 旧分片 C¹ 边界采用标准分片光滑 Green 推广，见 OpenStax Calculus vol. 3 §6.4。对能作有限常规简单域分解的情形可直接用 FTC：竖向区间积分 −P_y 对应上下图边，横向区间积分 Q_x 对应左右图边；各项分别用对应方向的分解。公共边方向相反而相消。旧分片表述作为有来源范围保留；上述图卡证明只处理光滑边界，分解存在性不作为本库已证结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 138
+        }
+      }
+    },
+    "CB211:K-8D7A19E6A5": {
+      "target_id": "mg:8d7a19e6-a58d-572e-accc-f3d303faca87",
+      "content_hash": "5db861541029b36689c32cef7f1a856104c15f6b1cc0bd429feac7b0dba6a799",
+      "steps": {
+        "CB211:K-8D7A19E6A5:smooth": {
+          "text": "[smooth] 取 α=F♭。直接展开 dα=(R_y−Q_z)dy∧dz+(P_z−R_x)dz∧dx+(Q_x−P_y)dx∧dy=ι_{curl F}dV。限制到曲面并用积分识别，广义 Stokes 给 ∮F·dγ=∬curl F·n dS。边界切向由曲面内外向横截向量和已定法向 n 决定，即右手规则。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-8D7A19E6A5:pieces": {
+          "text": "[pieces] 若 S 有有限相容且正则的 C² 参数片分解，分片 C¹ 边界可在参数平面使用分片 Green，链式计算给 r*dα=d(r*α)，积分内部公共边成对反向抵消。旧分片范围参照 OpenStax Calculus vol. 3 §6.7；此处假设给定相容分片，不主张任意不规则曲面都有这样的分解。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 158
+        }
+      }
+    },
+    "CB211:K-517B9646EE": {
+      "target_id": "mg:517b9646-ee9d-565a-884c-c19e78e5e27d",
+      "content_hash": "09f62aa025a5eddc823aae001b1f1070b621ee625397617c828a030c81d3191f",
+      "steps": {
+        "CB211:K-517B9646EE:smooth": {
+          "text": "[smooth] 取 β=ι_FdV=Pdy∧dz+Qdz∧dx+Rdx∧dy。dβ=(P_x+Q_y+R_z)dV。由广义 Stokes 及通量识别得到光滑边界时的公式；外法向优先给 β|∂Ω=(F·n)dS。空腔上的 Ω 外法向指向空腔。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CB211:K-517B9646EE:pieces": {
+          "text": "[pieces] 对旧节点指定的有限正则简单体分解，分别沿 x,y,z 作 FTC。例如 x 方向区间 [a(y,z),b(y,z)] 给 P(b,y,z)−P(a,y,z)，两图面的 n_x dS 分别是 +dy dz 与 −dy dz，侧面为零；另两坐标同理。若用不同方向的简单体分解，分别对三个分量做这一计算。有限求和时公共面法向相反，棱边零面积，得到外边界通量。保留正则分解假设，出处为 OpenStax Calculus vol. 3 §6.8 的简单体计算。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 123
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:63321e6f-0d22-5c8e-95af-075f4a78f7dc",
+      "source_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486",
+      "target_id": "mg:c22350d5-7092-56b5-a6f3-9c5852ed8c01",
+      "strict_eligible": true,
+      "target_statement_hash": "460bca960be169be7f3d3e3f59ac94768b3cd56d486544c68ee3941f8fa2138b",
+      "source_version_id": "mg:4aae22f7-2c50-5024-88f6-ec3cab797486@b2866249e7548c4ff4e932a503cadc92c86583feb9db1f395fe7ed8ec4be3eb1",
+      "route_id": "CB211:CB-OSC",
+      "step_id": "CB211:CB-OSC:closed",
+      "step_text_hash": "11936c16db9360b7cb59bcdda428a64ebe3e4e130b4689d2bfe6aebaf0269ae6",
+      "conditions": [
+        "有限闭区间；有界实函数；ε>0；相对连续"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:hunter",
+        "ref:lebl-metric",
+        "core:analysis"
+      ],
+      "review_id": "CB211:relation:K-4AAE22F72C->CB-OSC",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 ω(x)<ε，可取半径 δ 使该相对邻域振幅<ε。每个距离 x 小于 δ/2 的 y 的 δ/2 邻域包含在原邻域内，故 ω(y)<ε。这证明上半连续，D_ε={ω≥ε} 相对闭，因 I 紧而紧。D(f)={ω>0}=⋃_{k≥1}D_{1/k}。一般不连续，例如单点示性函数在该点振幅为 1，在其余点为 0。"
+    },
+    {
+      "relation_id": "mg:b82723b9-6588-5251-9e18-a5afcd2cd96d",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "strict_eligible": true,
+      "target_statement_hash": "5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "CB211:K-34D9C5DB0E",
+      "step_id": "CB211:K-34D9C5DB0E:necessity",
+      "step_text_hash": "546564cba96065a7580456e2cec01dd9513f83601e55d69373313f44897f038a",
+      "conditions": [
+        "a<b为有限实数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-F7AEAD2245->K-34D9C5DB0E",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 有界、Riemann 可积。给 ε>0 和 η>0，用 Darboux 判据取分割使 U−L<εη。也可直接从带标记定义得到这一步：在同一充分细分割上，选两组标记分别逼近各区间上、下确界；两组和因统一网格极限可任意接近，故其上下和差可任意小。若 x 不是分割点且 ω(x)≥ε，包含 x 的小区间振幅至少 ε，因此这些闭小区间总长≤(U−L)/ε<η。分割点有限，可用总长<η 的开区间覆盖；其余闭区间也可略加宽使总增量<η。故每个 D_ε 零测，由可数次可加性得 D(f)=⋃D_{1/k} 零测。"
+    },
+    {
+      "relation_id": "mg:2df119ba-3ab7-5548-a49e-e5f8ed86d79a",
+      "source_id": "mg:c22350d5-7092-56b5-a6f3-9c5852ed8c01",
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "strict_eligible": true,
+      "target_statement_hash": "5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "source_version_id": "mg:c22350d5-7092-56b5-a6f3-9c5852ed8c01@460bca960be169be7f3d3e3f59ac94768b3cd56d486544c68ee3941f8fa2138b",
+      "route_id": "CB211:K-34D9C5DB0E",
+      "step_id": "CB211:K-34D9C5DB0E:necessity",
+      "step_text_hash": "546564cba96065a7580456e2cec01dd9513f83601e55d69373313f44897f038a",
+      "conditions": [
+        "a<b为有限实数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "cb:hunter"
+      ],
+      "review_id": "CB211:relation:CB-OSC->K-34D9C5DB0E",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 有界、Riemann 可积。给 ε>0 和 η>0，用 Darboux 判据取分割使 U−L<εη。也可直接从带标记定义得到这一步：在同一充分细分割上，选两组标记分别逼近各区间上、下确界；两组和因统一网格极限可任意接近，故其上下和差可任意小。若 x 不是分割点且 ω(x)≥ε，包含 x 的小区间振幅至少 ε，因此这些闭小区间总长≤(U−L)/ε<η。分割点有限，可用总长<η 的开区间覆盖；其余闭区间也可略加宽使总增量<η。故每个 D_ε 零测，由可数次可加性得 D(f)=⋃D_{1/k} 零测。"
+    },
+    {
+      "relation_id": "mg:0f8e5d2a-54e7-5506-b2f1-71c6f4c2f757",
+      "source_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2",
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "strict_eligible": true,
+      "target_statement_hash": "5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "source_version_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2@91bb207cfbec4448928531ed5170bb0ea9451a2419eb480ccd584a3afe7eb625",
+      "route_id": "CB211:K-34D9C5DB0E",
+      "step_id": "CB211:K-34D9C5DB0E:necessity",
+      "step_text_hash": "546564cba96065a7580456e2cec01dd9513f83601e55d69373313f44897f038a",
+      "conditions": [
+        "a<b为有限实数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-B8A632F646->K-34D9C5DB0E",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 有界、Riemann 可积。给 ε>0 和 η>0，用 Darboux 判据取分割使 U−L<εη。也可直接从带标记定义得到这一步：在同一充分细分割上，选两组标记分别逼近各区间上、下确界；两组和因统一网格极限可任意接近，故其上下和差可任意小。若 x 不是分割点且 ω(x)≥ε，包含 x 的小区间振幅至少 ε，因此这些闭小区间总长≤(U−L)/ε<η。分割点有限，可用总长<η 的开区间覆盖；其余闭区间也可略加宽使总增量<η。故每个 D_ε 零测，由可数次可加性得 D(f)=⋃D_{1/k} 零测。"
+    },
+    {
+      "relation_id": "mg:2a6628a7-0ff5-5855-9e45-b631db0f5cc8",
+      "source_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e",
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "strict_eligible": true,
+      "target_statement_hash": "5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "source_version_id": "mg:a6a48520-9321-51f9-92a3-7f58662e8e7e@2f348af00baeefdcf80d915dc47355ff5b2c51e4ff09daeab3f3ed414aad0365",
+      "route_id": "CB211:K-34D9C5DB0E",
+      "step_id": "CB211:K-34D9C5DB0E:necessity",
+      "step_text_hash": "546564cba96065a7580456e2cec01dd9513f83601e55d69373313f44897f038a",
+      "conditions": [
+        "a<b为有限实数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-A6A4852093->K-34D9C5DB0E",
+      "verification_level": "written_use_checked",
+      "actual_use": "设 f 有界、Riemann 可积。给 ε>0 和 η>0，用 Darboux 判据取分割使 U−L<εη。也可直接从带标记定义得到这一步：在同一充分细分割上，选两组标记分别逼近各区间上、下确界；两组和因统一网格极限可任意接近，故其上下和差可任意小。若 x 不是分割点且 ω(x)≥ε，包含 x 的小区间振幅至少 ε，因此这些闭小区间总长≤(U−L)/ε<η。分割点有限，可用总长<η 的开区间覆盖；其余闭区间也可略加宽使总增量<η。故每个 D_ε 零测，由可数次可加性得 D(f)=⋃D_{1/k} 零测。"
+    },
+    {
+      "relation_id": "mg:9aa4f4cc-e782-5d8d-a2ec-8d07639a88e1",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "strict_eligible": true,
+      "target_statement_hash": "5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "route_id": "CB211:K-34D9C5DB0E",
+      "step_id": "CB211:K-34D9C5DB0E:sufficiency",
+      "step_text_hash": "fe708934afef82f7504f0232b5c0ca2af4bacdf6b304327d6d4e4cf61988fd18",
+      "conditions": [
+        "a<b为有限实数"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "cb:hunter",
+        "top:lift"
+      ],
+      "review_id": "CB211:relation:TOP-MESH->K-34D9C5DB0E",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 D(f) 零测，取 ε,η>0，用总长<η 的开区间覆盖 D_ε，利用其紧性取有限子覆盖 O。I∖O 中每点有相对开邻域振幅<ε。这些邻域和 O 覆盖 I，Lebesgue 数给网格足够细的分割，使每个闭小区间包含于一个覆盖元。优先把能放入低振幅邻域的区间列为好区间，其余必包含于 O，内部不交，故总长<η。若 |f|≤M，则 U−L≤ε(b−a)+2Mη。任给误差可分别取 ε,η 小，再用 Darboux 判据。端点用相对邻域并包含在闭小区间内；a=b 按零积分约定。"
+    },
+    {
+      "relation_id": "mg:855d86a2-5bbc-5fe6-bf87-9a08bdac0e90",
+      "source_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "target_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+      "strict_eligible": true,
+      "target_statement_hash": "1758653bcfb6fdfa6a2fb4e7596737cea5c3b820d22f215a4dc4689486e5904a",
+      "source_version_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66@5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "route_id": "CB211:K-7FBE5FC58C",
+      "step_id": "CB211:K-7FBE5FC58C:measurable",
+      "step_text_hash": "91e099a6f5e561ba2cf05a5bf38451622bf2303e2fc68555b800426823b4dd5c",
+      "conditions": [
+        "有限a<b；f:[a,b]→ℝ为Riemann可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-4",
+        "cb:hunter",
+        "ref:own"
+      ],
+      "review_id": "CB211:relation:K-34D9C5DB0E->K-7FBE5FC58C",
+      "verification_level": "written_use_checked",
+      "actual_use": "D(f) 是相对 Fσ 零测集。f 在 C=I∖D 上相对连续，故对任意开集 O，f⁻¹(O)∩C 是 C 中相对开集，因而 Borel；剩余部分是零测集的子集，由 Lebesgue 完备性可测。f 有界，I 有限长，故 Lebesgue 可积。"
+    },
+    {
+      "relation_id": "mg:65369688-1d80-52ea-9dbb-d5e2a3745474",
+      "source_id": "mg:a5f8528b-5e8b-553b-9f06-dcfe55831bdc",
+      "target_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+      "strict_eligible": true,
+      "target_statement_hash": "1758653bcfb6fdfa6a2fb4e7596737cea5c3b820d22f215a4dc4689486e5904a",
+      "source_version_id": "mg:a5f8528b-5e8b-553b-9f06-dcfe55831bdc@093c6228590d397dd2ad0405039ba50b5b1e5a78fc904bbfb7bbb8f995082901",
+      "route_id": "CB211:K-7FBE5FC58C",
+      "step_id": "CB211:K-7FBE5FC58C:measurable",
+      "step_text_hash": "91e099a6f5e561ba2cf05a5bf38451622bf2303e2fc68555b800426823b4dd5c",
+      "conditions": [
+        "有限a<b；f:[a,b]→ℝ为Riemann可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-4",
+        "cb:hunter",
+        "v13:hunter-measure-1"
+      ],
+      "review_id": "CB211:relation:K-A5F8528B5E->K-7FBE5FC58C",
+      "verification_level": "written_use_checked",
+      "actual_use": "D(f) 是相对 Fσ 零测集。f 在 C=I∖D 上相对连续，故对任意开集 O，f⁻¹(O)∩C 是 C 中相对开集，因而 Borel；剩余部分是零测集的子集，由 Lebesgue 完备性可测。f 有界，I 有限长，故 Lebesgue 可积。"
+    },
+    {
+      "relation_id": "mg:83feebf1-d6b6-5472-aa86-bbf6aed33e86",
+      "source_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2",
+      "target_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+      "strict_eligible": true,
+      "target_statement_hash": "1758653bcfb6fdfa6a2fb4e7596737cea5c3b820d22f215a4dc4689486e5904a",
+      "source_version_id": "mg:b8a632f6-4660-5f8b-9f38-8577d5adc4c2@91bb207cfbec4448928531ed5170bb0ea9451a2419eb480ccd584a3afe7eb625",
+      "route_id": "CB211:K-7FBE5FC58C",
+      "step_id": "CB211:K-7FBE5FC58C:squeeze",
+      "step_text_hash": "4ac36c194f92a1cc03025287b784dd617a5d33d61059057e19c0eb03791949b1",
+      "conditions": [
+        "有限a<b；f:[a,b]→ℝ为Riemann可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-4",
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-B8A632F646->K-7FBE5FC58C",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个小区间内部令 s_P,t_P 为 f 的下确界、上确界；在有限分割点处令二者为 f(x)。这是可测简单函数且 s_P≤f≤t_P，积分分别是 L(P),U(P)。Riemann 积分也在该区间内；Darboux 判据给差任意小，故两积分相等。反例见 CB-EXAMPLES。"
+    },
+    {
+      "relation_id": "mg:856d5c00-f3ed-51a7-90a8-5e567a44a1de",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:7fbe5fc5-8c56-58e2-8e88-66a1ccff9f45",
+      "strict_eligible": true,
+      "target_statement_hash": "1758653bcfb6fdfa6a2fb4e7596737cea5c3b820d22f215a4dc4689486e5904a",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "CB211:K-7FBE5FC58C",
+      "step_id": "CB211:K-7FBE5FC58C:squeeze",
+      "step_text_hash": "4ac36c194f92a1cc03025287b784dd617a5d33d61059057e19c0eb03791949b1",
+      "conditions": [
+        "有限a<b；f:[a,b]→ℝ为Riemann可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:hunter-measure-4",
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-F7AEAD2245->K-7FBE5FC58C",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个小区间内部令 s_P,t_P 为 f 的下确界、上确界；在有限分割点处令二者为 f(x)。这是可测简单函数且 s_P≤f≤t_P，积分分别是 L(P),U(P)。Riemann 积分也在该区间内；Darboux 判据给差任意小，故两积分相等。反例见 CB-EXAMPLES。"
+    },
+    {
+      "relation_id": "mg:f45e86a2-1829-56a9-868d-308841c7a785",
+      "source_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b",
+      "target_id": "mg:0fcdef0c-5b6c-557d-87f4-ad1f34105d63",
+      "strict_eligible": true,
+      "target_statement_hash": "ad8846e2debbc043aa55d228186ed5830b345bfd0f693f9745e2c9330062653d",
+      "source_version_id": "mg:ab489e58-828e-50d7-9b55-c06960a7b74b@662c061ccc1eb80935902dfc207ab8c871627ead1b2448ef07605cf120d6a87f",
+      "route_id": "CB211:K-0FCDEF0C5B",
+      "step_id": "CB211:K-0FCDEF0C5B:cover",
+      "step_text_hash": "701e2d2fbe18327070b1e37530bce21f9755cf6d1b096f2ba5f07611ceba55a4",
+      "conditions": [
+        "采用有界Jordan可测域；不是任意闭集版本"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "web:jordan",
+        "cb:hunter",
+        "top:lift"
+      ],
+      "review_id": "CB211:relation:TOP-MESH->K-0FCDEF0C5B",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 B 以相对球定义点振幅，CB-OSC 的 δ/2 论证原样给 D_ε 紧。用总矩形体积<η 的开矩形有限覆盖 D_ε；与低振幅邻域构成开覆盖。用 Lebesgue 数选细网格，坏闭小矩形内部不交且落在上述有限并内。于是上下和差≤ε vol(B)+2Mη。矩形 Darboux 充分性可直接验证：取该固定网格 P，加细任意网格 Q；被 P 的有限多个坐标超平面切过的 Q 格全在各超平面的 mesh(Q) 邻带内，故改变标记的总误差≤2M 乘这些邻带体积，趋零。其余格保留标记，加细和夹在 P 上下和间。由共同加细得上下积分一致。按零延拓定义即得 E 上可积。"
+    },
+    {
+      "relation_id": "mg:941b094a-93fd-557b-88f5-7e6712ff6945",
+      "source_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66",
+      "target_id": "mg:3cd21c98-df51-55a3-a9f8-01d32a309d61",
+      "strict_eligible": true,
+      "target_statement_hash": "e71ae43848611c5f88176d7d180b4ccb89a97629dbf1bdc992ed2afbdf99a588",
+      "source_version_id": "mg:34d9c5db-0e70-5a45-b638-a72c339f1d66@5a86626e32b3ed94478b1a8d5f1286d280f04612bc5a5af75802b999fe1c9b35",
+      "route_id": "CB211:CB-EXAMPLES",
+      "step_id": "CB211:CB-EXAMPLES:continuous",
+      "step_text_hash": "1cf2453091e4d0ab266d3bbd2c3dd965c3aa0e8a7a64d2e98003fc0ea2a1c9a7",
+      "conditions": [
+        "连续函数与 Thomae 取有限非退化闭区间；胖 Cantor 取 [0,1]"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:hunter",
+        "ref:own"
+      ],
+      "review_id": "CB211:relation:K-34D9C5DB0E->CB-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "连续函数在闭区间有界且 D(f)=∅，套用零测判据。Thomae 函数在既约 p/q 处取 1/q（0=0/1），无理点取 0。有限闭区间内分母≤N 的有理点有限；对无理 x 避开这些点，剩余值≤1/(N+1)，故连续。有理点由无理点逼近而不连续（端点用相对邻域）。D 可数故可积；每个正长度小区间下和为 0，故积分为 0。"
+    },
+    {
+      "relation_id": "mg:a8d5fe5b-eb18-558f-89ac-479da09f36dd",
+      "source_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2",
+      "target_id": "mg:3cd21c98-df51-55a3-a9f8-01d32a309d61",
+      "strict_eligible": true,
+      "target_statement_hash": "e71ae43848611c5f88176d7d180b4ccb89a97629dbf1bdc992ed2afbdf99a588",
+      "source_version_id": "mg:f7aead22-45e8-527f-9cb0-dd5c0a216bc2@93d0d685076020df533d789505140e454f6c6adf928254ecbde07f8a264be2d8",
+      "route_id": "CB211:CB-EXAMPLES",
+      "step_id": "CB211:CB-EXAMPLES:dirichlet",
+      "step_text_hash": "623b49cba1201def1d5d1e3a311e58acd4f139266863992d738dd29a0c76b2ed",
+      "conditions": [
+        "连续函数与 Thomae 取有限非退化闭区间；胖 Cantor 取 [0,1]"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:hunter",
+        "web:integral"
+      ],
+      "review_id": "CB211:relation:K-F7AEAD2245->CB-EXAMPLES",
+      "verification_level": "written_use_checked",
+      "actual_use": "1_Q 在每个非退化小区间因有理无理稠密有上下确界 1 与 0，任意分割差=b−a，故不可 Riemann 积。作为可数零测集的示性函数，Lebesgue 积分为 0。"
+    },
+    {
+      "relation_id": "mg:d675bdea-3e37-581a-a52c-37aedd795ea4",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:475074c4-e809-55d3-869a-b50ac0fb02ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4ab79e68f51e32dab56d2c944f63fcc548ea45946b2d307032aeb3cbf366f9e8",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "CB211:K-475074C4E8",
+      "step_id": "CB211:K-475074C4E8:primitive",
+      "step_text_hash": "6072fb2824ace89d4cc512f869826d5066fb1de0356c8c400ec22770072b4227",
+      "conditions": [
+        "φ∈C¹([α,β])；f在包含φ([α,β])的区间连续；按方向积分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral",
+        "web:ftc",
+        "analysis201:ftc"
+      ],
+      "review_id": "CB211:relation:K-0C54FB3B66->K-475074C4E8",
+      "verification_level": "written_use_checked",
+      "actual_use": "在包含 φ([α,β]) 的区间令 F(u)=∫_{u₀}^u f；由变上限积分求导，F′=f（端点取单侧）。链式法则给 (F∘φ)′=(f∘φ)φ′。Newton–Leibniz 给 ∫_α^β(f∘φ)φ′=F(φ(β))−F(φ(α))=∫_{φ(α)}^{φ(β)}f。若 φ 往返，有向贡献抵消，无须单调；无向替换则需单射或按覆盖次数处理，不能把 φ′ 换成 |φ′| 后仍沿用同一有向端点式。"
+    },
+    {
+      "relation_id": "mg:ccc44287-661a-53b3-9d42-7792851fed2a",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:475074c4-e809-55d3-869a-b50ac0fb02ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4ab79e68f51e32dab56d2c944f63fcc548ea45946b2d307032aeb3cbf366f9e8",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "CB211:K-475074C4E8",
+      "step_id": "CB211:K-475074C4E8:primitive",
+      "step_text_hash": "6072fb2824ace89d4cc512f869826d5066fb1de0356c8c400ec22770072b4227",
+      "conditions": [
+        "φ∈C¹([α,β])；f在包含φ([α,β])的区间连续；按方向积分"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:integral",
+        "web:ftc",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "CB211:relation:K-DC647BF845->K-475074C4E8",
+      "verification_level": "written_use_checked",
+      "actual_use": "在包含 φ([α,β]) 的区间令 F(u)=∫_{u₀}^u f；由变上限积分求导，F′=f（端点取单侧）。链式法则给 (F∘φ)′=(f∘φ)φ′。Newton–Leibniz 给 ∫_α^β(f∘φ)φ′=F(φ(β))−F(φ(α))=∫_{φ(α)}^{φ(β)}f。若 φ 往返，有向贡献抵消，无须单调；无向替换则需单射或按覆盖次数处理，不能把 φ′ 换成 |φ′| 后仍沿用同一有向端点式。"
+    },
+    {
+      "relation_id": "mg:108d3a47-72cf-544b-a480-e67c9f47758f",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:f59d2bd8-7cce-5aee-9f79-1f23770f46c5",
+      "strict_eligible": true,
+      "target_statement_hash": "c71f187fd91d5a10738726a86a5663206d6763423775b31a364adbd43ba2fbee",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "CB211:K-F59D2BD87C",
+      "step_id": "CB211:K-F59D2BD87C:chain",
+      "step_text_hash": "8652e9629680adbc85086d0ab8c9433a462afebe1092e4e767f9a08630d2c759",
+      "conditions": [
+        "采用C¹局部微分同胚版本"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multider",
+        "core:matrix"
+      ],
+      "review_id": "CB211:relation:K-3636A3AE6D->K-F59D2BD87C",
+      "verification_level": "written_use_checked",
+      "actual_use": "在局部 C¹ 逆 ψ 下对 ψ∘Φ=id 求导：Dψ(Φ(x))DΦ(x)=I。同维方阵可逆，得 Dψ(Φ(x))=DΦ(x)⁻¹；行列式互为倒数。"
+    },
+    {
+      "relation_id": "mg:63cfdddc-2af7-5c40-b24a-e6b222f18fe0",
+      "source_id": "mg:f91424b5-9f28-5125-8852-6e95a1484976",
+      "target_id": "mg:c68de4ba-06be-581e-af4f-ed44c8ea74ee",
+      "strict_eligible": true,
+      "target_statement_hash": "5cc9d840a52de936f1e16c8ab3eddf56c87949bd6dd550b6b58b44400a5dbb45",
+      "source_version_id": "mg:f91424b5-9f28-5125-8852-6e95a1484976@66b8c38c7052e8718210cf4ad9bb14aed1a8cb24b38f508dd3ee13909b09dc08",
+      "route_id": "CB211:K-C68DE4BA06",
+      "step_id": "CB211:K-C68DE4BA06:glue",
+      "step_text_hash": "58d824cf7a62bc11403c97fce31ac3b8fa0b0fa4ff2aa8f11bc3228a133b797e",
+      "conditions": [
+        "U开；单射；处处Jacobian可逆"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "ref:own",
+        "ref:lebl-inverse"
+      ],
+      "review_id": "CB211:relation:K-F91424B59F->K-C68DE4BA06",
+      "verification_level": "written_use_checked",
+      "actual_use": "每点由欧氏逆函数定理有局部 C¹ 逆，且局部像开，故 f(U) 开。单射使这些局部逆在重叠处都是同一集合逆，于是拼成全像上的 C¹ 逆。若没有单射，局部逆可能属于不同分支；像仍不必等于整个目标空间。"
+    },
+    {
+      "relation_id": "mg:0b39d4ed-15e3-556b-bfbd-f40d89d40c9c",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:8b941efe-4924-5bad-b8b6-722005c61d2c",
+      "strict_eligible": true,
+      "target_statement_hash": "24fea77a494f3c131f588409ca9ac72f34bed15291e8d82d7490d0166e1589d8",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "CB211:K-8B941EFE49",
+      "step_id": "CB211:K-8B941EFE49:linear",
+      "step_text_hash": "79820a0b332ddae4ee0a3324d44980af8ec279c3ab6cdf806ef25e77a6e7cbbd",
+      "conditions": [
+        "相同维数；正则C¹局部变换；无定向体积取绝对值"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "CB211:relation:K-346A749EF1->K-8B941EFE49",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意实可逆矩阵经初等行运算化成 I，故线性变换由交换、非零伸缩、剪切三类组成。交换坐标保持乘积测度。沿被改变的坐标切片，伸缩使一维测度乘 |c|；剪切使每条切片平移，长度不变。Tonelli 对示性函数给 n 维因子；复合乘因子，与行列式的乘法一致。可先对 Borel 集做，再用可逆线性映射和逆的 Lipschitz 性保存零测集推广到完成测度；立方体覆盖使 Lipschitz 零测保持直接成立。奇异 A 的像落在真线性子空间，旋转至坐标超平面后用 Tonelli 得零测。"
+    },
+    {
+      "relation_id": "mg:1c92b01c-0c5d-56b2-8bdd-651f0a8f515d",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:8b941efe-4924-5bad-b8b6-722005c61d2c",
+      "strict_eligible": true,
+      "target_statement_hash": "24fea77a494f3c131f588409ca9ac72f34bed15291e8d82d7490d0166e1589d8",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "CB211:K-8B941EFE49",
+      "step_id": "CB211:K-8B941EFE49:affine",
+      "step_text_hash": "0713696194fed2a97310317cd8b5c5dd693492531ee605db52e98a50f2aa4bff",
+      "conditions": [
+        "相同维数；正则C¹局部变换；无定向体积取绝对值"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "CB211:relation:K-5E30687070->K-8B941EFE49",
+      "verification_level": "written_use_checked",
+      "actual_use": "平移保测度，故 y=Ax+b 对任意 Lebesgue 可测 E 有 |AE+b|=|det A||E|（A 可逆）。示性函数推至非负简单函数，经单调收敛推至非负函数；分别用正负部分得可积版。对 C¹ 变换，以上是逐点导数的线性因子；真正积分等式在 K-5150703CBE 中另证。"
+    },
+    {
+      "relation_id": "mg:c271be7f-2df1-5475-974a-c5b2a4ea5dac",
+      "source_id": "mg:f59d2bd8-7cce-5aee-9f79-1f23770f46c5",
+      "target_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "strict_eligible": true,
+      "target_statement_hash": "a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "source_version_id": "mg:f59d2bd8-7cce-5aee-9f79-1f23770f46c5@c71f187fd91d5a10738726a86a5663206d6763423775b31a364adbd43ba2fbee",
+      "route_id": "CB211:K-5150703CBE",
+      "step_id": "CB211:K-5150703CBE:local",
+      "step_text_hash": "2f09a28b0500010aef4559d4b546ecbe956e80646cd7bcce647700e1411f7763",
+      "conditions": [
+        "U,V⊆Rⁿ 开；Φ:U→V 为 C¹ 微分同胚；g 非负可测或可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:change",
+        "web:multider"
+      ],
+      "review_id": "CB211:relation:K-F59D2BD87C->K-5150703CBE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 0<η<1，用最大范数。固定 x₀∈U，A=DΦ(x₀) 可逆（由逆的链式法则）。由 DΦ 连续，取 U 内凸开小立方体 Q，令 T(x)=A⁻¹(Φ(x)−Φ(x₀))，使 ‖DT−I‖∞<η，且 J(x)=|det DΦ(x)| 满足 (1−η)|det A|≤J(x)≤(1+η)|det A|。沿线段积分给 ‖(T(x)−T(y))−(x−y)‖∞≤η‖x−y‖∞，故 T 和 T⁻¹ 在各自定义域 Lipschitz 常数分别≤1+η、≤1/(1−η)。"
+    },
+    {
+      "relation_id": "mg:2f888b11-d95d-5e28-934d-4860477368f8",
+      "source_id": "mg:8b941efe-4924-5bad-b8b6-722005c61d2c",
+      "target_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "strict_eligible": true,
+      "target_statement_hash": "a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "source_version_id": "mg:8b941efe-4924-5bad-b8b6-722005c61d2c@24fea77a494f3c131f588409ca9ac72f34bed15291e8d82d7490d0166e1589d8",
+      "route_id": "CB211:K-5150703CBE",
+      "step_id": "CB211:K-5150703CBE:volume",
+      "step_text_hash": "2f2556813082a6b07181b0038fdf4dee98d0db5ea0ee2d7f77f50a5093c48fed",
+      "conditions": [
+        "U,V⊆Rⁿ 开；Φ:U→V 为 C¹ 微分同胚；g 非负可测或可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:change",
+        "web:multiint"
+      ],
+      "review_id": "CB211:relation:K-8B941EFE49->K-5150703CBE",
+      "verification_level": "written_use_checked",
+      "actual_use": "最大范数 L-Lipschitz 映射对任意子集 S 有外测度 |T(S)|*≤Lⁿ|S|*：用可数立方体覆盖 S（开矩形可用足够细立方体覆盖到任意小的附加总体积，因此下确界相同），每个交集像的各坐标振幅≤L 乘原边长，可装入同等边长的闭立方体，再取外测度下确界。对 T 与逆各用一次，加上已证线性缩放，得 (1−η)ⁿ|det A||E|≤|Φ(E)|≤(1+η)ⁿ|det A||E|，E⊂Q 可测。像可测：Φ 为同胚，送 Borel 集到 Borel 集；本地 Lipschitz 保持零测子集，可数覆盖推广到 U，逆同理。"
+    },
+    {
+      "relation_id": "mg:2b7f0103-b4c4-501e-8a2c-994f0944236f",
+      "source_id": "mg:c633545c-c255-5717-8edc-7ef357eb4d1a",
+      "target_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "strict_eligible": true,
+      "target_statement_hash": "a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "source_version_id": "mg:c633545c-c255-5717-8edc-7ef357eb4d1a@e2f7ad8ee26ec1d5f15489d98a54dc3c822fac1f0013076411fd2d2d93ab4379",
+      "route_id": "CB211:K-5150703CBE",
+      "step_id": "CB211:K-5150703CBE:volume",
+      "step_text_hash": "2f2556813082a6b07181b0038fdf4dee98d0db5ea0ee2d7f77f50a5093c48fed",
+      "conditions": [
+        "U,V⊆Rⁿ 开；Φ:U→V 为 C¹ 微分同胚；g 非负可测或可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:change",
+        "v13:hunter-measure-2"
+      ],
+      "review_id": "CB211:relation:K-C633545CC2->K-5150703CBE",
+      "verification_level": "written_use_checked",
+      "actual_use": "最大范数 L-Lipschitz 映射对任意子集 S 有外测度 |T(S)|*≤Lⁿ|S|*：用可数立方体覆盖 S（开矩形可用足够细立方体覆盖到任意小的附加总体积，因此下确界相同），每个交集像的各坐标振幅≤L 乘原边长，可装入同等边长的闭立方体，再取外测度下确界。对 T 与逆各用一次，加上已证线性缩放，得 (1−η)ⁿ|det A||E|≤|Φ(E)|≤(1+η)ⁿ|det A||E|，E⊂Q 可测。像可测：Φ 为同胚，送 Borel 集到 Borel 集；本地 Lipschitz 保持零测子集，可数覆盖推广到 U，逆同理。"
+    },
+    {
+      "relation_id": "mg:d4b15ef2-7534-5277-999a-158bd10f277b",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "strict_eligible": true,
+      "target_statement_hash": "a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "CB211:K-5150703CBE",
+      "step_id": "CB211:K-5150703CBE:global",
+      "step_text_hash": "1314e424c8084116a1de93d3f30115fea949b41d8f95813041f8705c484ea2d8",
+      "conditions": [
+        "U,V⊆Rⁿ 开；Φ:U→V 为 C¹ 微分同胚；g 非负可测或可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cb:change",
+        "v13:hunter-measure-4",
+        "analysis201:measure"
+      ],
+      "review_id": "CB211:relation:K-5E30687070->K-5150703CBE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取这些开立方体的可数子覆盖 Q_j（欧氏空间第二可数）。令 E_j=E∩(Q_j∖⋃_{i<j}Q_i)，则 E_j 可测且不交；全局单射保证 Φ(E_j) 也不交。逐块用 J 比较并求和得 [(1−η)ⁿ/(1+η)]∫_E J≤|Φ(E)|≤[(1+η)ⁿ/(1−η)]∫_E J。令 η↓0 得等式，零及无穷情形直接由界处理。把 E 取 Φ⁻¹(B)，从示性函数、非负简单函数、单调收敛得到任意非负可测 g 的公式；对 |g| 和正负部分应用，得到可积有号情形。体积取绝对值，因为线性测度伸缩与定向无关；非单射时不能用像不交这一步。"
+    },
+    {
+      "relation_id": "mg:f0fbb547-be71-5ecc-8859-19509aae3119",
+      "source_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "target_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12",
+      "strict_eligible": true,
+      "target_statement_hash": "7342f35ecfff63a6720c32695f1d4d498856390210579f05ef652a3446b14cbb",
+      "source_version_id": "mg:5150703c-be14-5a30-a23e-154893a74806@a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "route_id": "CB211:K-0C76DA0439",
+      "step_id": "CB211:K-0C76DA0439:coordinates",
+      "step_text_hash": "ab6800490c303667576ee5de7135ea50f5b84c95167078a8014484711bc5ed19",
+      "conditions": [
+        "避免角度重复覆盖；奇点r=0单独处理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change"
+      ],
+      "review_id": "CB211:relation:K-5150703CBE->K-0C76DA0439",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 r>0, 0<θ<2π 上，Φ=(r cosθ,r sinθ) 单射到去掉非负 x 轴的平面；逆以模长与该支路辐角给出。两列 (cosθ,sinθ)、(−r sinθ,r cosθ) 的行列式为 r。原点与割线零测，故按换元得到 dA=r dr dθ；半径零处和角度周期端点不构成同一双射图。盘面积为 2π∫₀ᴿr dr=πR²。"
+    },
+    {
+      "relation_id": "mg:96a32e2b-a1dc-5874-8f0c-b904797a5571",
+      "source_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12",
+      "target_id": "mg:5cc27b88-c210-5632-8a80-5a1ace3f6da3",
+      "strict_eligible": true,
+      "target_statement_hash": "7e3d8749b9f74bbf8b679c32b5b8a4d251695eb608fa751de1680ca10664e15b",
+      "source_version_id": "mg:0c76da04-3939-5a30-b92d-965e43fe0f12@7342f35ecfff63a6720c32695f1d4d498856390210579f05ef652a3446b14cbb",
+      "route_id": "CB211:K-5CC27B88C2",
+      "step_id": "CB211:K-5CC27B88C2:coordinates",
+      "step_text_hash": "9747eb895a0afb637f2dddd050dded2271bd2a5eb529e43338a86a41d99d3892",
+      "conditions": [
+        "r≥0；角度区间需避免多重覆盖，奇轴可另处理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change"
+      ],
+      "review_id": "CB211:relation:K-0C76DA0439->K-5CC27B88C2",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 r>0, 0<θ<2π, z∈ℝ 上，极坐标图乘 z 恒等，导数为极坐标块和 1，故行列式 r。像去掉包括轴的半平面，三维零测；角度每周期只取一个支路，轴上非局部可逆。换元得 dV=r dr dθ dz，半径 R、高 h 的圆柱体积 πR²h。"
+    },
+    {
+      "relation_id": "mg:d8b7df01-c317-5b81-9492-b9a87a1714fb",
+      "source_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "target_id": "mg:5cc27b88-c210-5632-8a80-5a1ace3f6da3",
+      "strict_eligible": true,
+      "target_statement_hash": "7e3d8749b9f74bbf8b679c32b5b8a4d251695eb608fa751de1680ca10664e15b",
+      "source_version_id": "mg:5150703c-be14-5a30-a23e-154893a74806@a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "route_id": "CB211:K-5CC27B88C2",
+      "step_id": "CB211:K-5CC27B88C2:coordinates",
+      "step_text_hash": "9747eb895a0afb637f2dddd050dded2271bd2a5eb529e43338a86a41d99d3892",
+      "conditions": [
+        "r≥0；角度区间需避免多重覆盖，奇轴可另处理"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change"
+      ],
+      "review_id": "CB211:relation:K-5150703CBE->K-5CC27B88C2",
+      "verification_level": "written_use_checked",
+      "actual_use": "在 r>0, 0<θ<2π, z∈ℝ 上，极坐标图乘 z 恒等，导数为极坐标块和 1，故行列式 r。像去掉包括轴的半平面，三维零测；角度每周期只取一个支路，轴上非局部可逆。换元得 dV=r dr dθ dz，半径 R、高 h 的圆柱体积 πR²h。"
+    },
+    {
+      "relation_id": "mg:6f334e2e-b61d-5e70-bbdc-da6728d19276",
+      "source_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "target_id": "mg:c8fc4f78-cce8-5ac9-a5ef-4a9f256dc6b9",
+      "strict_eligible": true,
+      "target_statement_hash": "cb070c3298909f27be9f04703370f9eb9fb93d5f344c939ea299e538648125e4",
+      "source_version_id": "mg:5150703c-be14-5a30-a23e-154893a74806@a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "route_id": "CB211:K-C8FC4F78CC",
+      "step_id": "CB211:K-C8FC4F78CC:coordinates",
+      "step_text_hash": "3dfdac434fb2a739489b20d113053a88106f1f44d2453b4525ef28edbe972c5d",
+      "conditions": [
+        "ρ≥0；0≤φ≤π；θ采用避免多重覆盖的区间"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "cb:change"
+      ],
+      "review_id": "CB211:relation:K-5150703CBE->K-C8FC4F78CC",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 ρ>0、0<φ<π、0<θ<2π。以 (ρ,φ,θ) 作列序，三列是相互垂直的 e_ρ、ρe_φ、ρsinφ e_θ，且 e_φ×e_θ=e_ρ，故行列式 ρ²sinφ。逆由模长、arccos(z/ρ) 和选定辐角给出；轴、极点、原点及方位角割半平面属于零测遗漏，轴处不能当作正则图。勿同时纳入重复的完整角周期。换元给球体体积 4π∫₀ᴿρ²dρ=4πR³/3。"
+    },
+    {
+      "relation_id": "mg:864fc07c-1921-5dcb-8b7a-021fec558619",
+      "source_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639",
+      "target_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "strict_eligible": true,
+      "target_statement_hash": "68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "source_version_id": "mg:575cb57d-3cd6-5f0f-aab7-136c06cc8639@4e5ebd71c649a9ffe834fa4b34c62732345179996323bcde811923e09bb754f9",
+      "route_id": "CB211:DG-PULLBACK",
+      "step_id": "CB211:DG-PULLBACK:wedge",
+      "step_text_hash": "b20b7fd7623a78827ea14df0c836057a0be4d0bd69c11e24aee4a30f146a151f",
+      "conditions": [
+        "光滑映射与光滑形式；不是任意向量场的同样拉回"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes",
+        "v15dg:velocity"
+      ],
+      "review_id": "CB211:relation:DG-CHAIN->DG-PULLBACK",
+      "verification_level": "written_use_checked",
+      "actual_use": "点态拉回将每个输入向量送入同一线性映射 dF_p 后代入形式。楔积按交错化对同一列向量求和，代入与该和交换，故 F*(α∧β)=F*α∧F*β。0 形式为复合；局部展开系数为光滑 Jacobian 子式，所以拉回光滑。由切映射复合律两次代入等于复合映射的拉回。无需单射或同维。"
+    },
+    {
+      "relation_id": "mg:645540ba-4d20-5470-8ec2-a83895a832e6",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0",
+      "strict_eligible": true,
+      "target_statement_hash": "405c6cd32f8eb0f93297386b2841dabad919c6f579be9b96031a2f1d51c0c190",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "route_id": "CB211:DG-NATURALITY",
+      "step_id": "CB211:DG-NATURALITY:compute",
+      "step_text_hash": "6f903fcb1a4c2c4ecd2b5f76ffbbbae814d46e571ebf757b57256856ba0081d0",
+      "conditions": [
+        "无需F可逆；光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-PULLBACK->DG-NATURALITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 ω=Σ a_I dy^{i₁}∧…∧dy^{i_k}，则 F*ω=Σ(a_I∘F)dF^{i₁}∧…∧dF^{i_k}。按分次 Leibniz，因 d²Fⁱ=0，微分只落在 a_I∘F 上。一元函数微分的坐标链式法则给 d(a_I∘F)=Σ_j(∂_ja_I∘F)dFʲ，代入恰得 F*dω；k=0 也是此式。坐标验证对任意光滑 F，且 C² 参数化对 C¹ 系数作一次微分也足够。"
+    },
+    {
+      "relation_id": "mg:712b0d21-a28f-54d7-b92c-4157ac7c30e7",
+      "source_id": "mg:608f49de-6a5f-532f-a72b-7d75125503cd",
+      "target_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0",
+      "strict_eligible": true,
+      "target_statement_hash": "405c6cd32f8eb0f93297386b2841dabad919c6f579be9b96031a2f1d51c0c190",
+      "source_version_id": "mg:608f49de-6a5f-532f-a72b-7d75125503cd@62389ae25eae64298232bd0f831743655f55fb3788304ad6e33ba45f355aade5",
+      "route_id": "CB211:DG-NATURALITY",
+      "step_id": "CB211:DG-NATURALITY:compute",
+      "step_text_hash": "6f903fcb1a4c2c4ecd2b5f76ffbbbae814d46e571ebf757b57256856ba0081d0",
+      "conditions": [
+        "无需F可逆；光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-LEIBNIZ->DG-NATURALITY",
+      "verification_level": "written_use_checked",
+      "actual_use": "写 ω=Σ a_I dy^{i₁}∧…∧dy^{i_k}，则 F*ω=Σ(a_I∘F)dF^{i₁}∧…∧dF^{i_k}。按分次 Leibniz，因 d²Fⁱ=0，微分只落在 a_I∘F 上。一元函数微分的坐标链式法则给 d(a_I∘F)=Σ_j(∂_ja_I∘F)dFʲ，代入恰得 F*dω；k=0 也是此式。坐标验证对任意光滑 F，且 C² 参数化对 C¹ 系数作一次微分也足够。"
+    },
+    {
+      "relation_id": "mg:12b17399-377c-5913-8535-5f807e8160d9",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda",
+      "strict_eligible": true,
+      "target_statement_hash": "a6bf47b534ba45b397a97c606306b155b5f2bd296af416b8b703dd9743930ee8",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "route_id": "CB211:DG-INDEPENDENCE",
+      "step_id": "CB211:DG-INDEPENDENCE:transitions",
+      "step_text_hash": "fbc58887a7d16339211d6fee564130b6aafbc96e5e7d4ff4d21a6b7bcade746f",
+      "conditions": [
+        "同一光滑结构和选定取向；光滑紧支撑顶形式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-PULLBACK->DG-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "正图之间的过渡微分同胚满足 det>0。顶形式拉回给有符号行列式，正图上它与 |det| 一致，故由欧氏换元得支撑在交叠内的两种坐标积分相等。半空间图只需在内部用换元，边界在 n 维测度为零；边界作为独立 (n−1) 维流形时用自己的图。n=0 的积分是带符号的有限求和。"
+    },
+    {
+      "relation_id": "mg:c2e853a4-6506-542d-8de9-4e0703a1faff",
+      "source_id": "mg:5150703c-be14-5a30-a23e-154893a74806",
+      "target_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda",
+      "strict_eligible": true,
+      "target_statement_hash": "a6bf47b534ba45b397a97c606306b155b5f2bd296af416b8b703dd9743930ee8",
+      "source_version_id": "mg:5150703c-be14-5a30-a23e-154893a74806@a730a35180eb8e5264fb6d09e5179d5f1a918043adca9b9188d297ec44f4939b",
+      "route_id": "CB211:DG-INDEPENDENCE",
+      "step_id": "CB211:DG-INDEPENDENCE:transitions",
+      "step_text_hash": "fbc58887a7d16339211d6fee564130b6aafbc96e5e7d4ff4d21a6b7bcade746f",
+      "conditions": [
+        "同一光滑结构和选定取向；光滑紧支撑顶形式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes",
+        "cb:change"
+      ],
+      "review_id": "CB211:relation:K-5150703CBE->DG-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "正图之间的过渡微分同胚满足 det>0。顶形式拉回给有符号行列式，正图上它与 |det| 一致，故由欧氏换元得支撑在交叠内的两种坐标积分相等。半空间图只需在内部用换元，边界在 n 维测度为零；边界作为独立 (n−1) 维流形时用自己的图。n=0 的积分是带符号的有限求和。"
+    },
+    {
+      "relation_id": "mg:9cfe1626-b68f-56f3-aef3-1d142f6cac55",
+      "source_id": "mg:497ce714-05d9-5a5a-9d43-208de5ffcb02",
+      "target_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda",
+      "strict_eligible": true,
+      "target_statement_hash": "a6bf47b534ba45b397a97c606306b155b5f2bd296af416b8b703dd9743930ee8",
+      "source_version_id": "mg:497ce714-05d9-5a5a-9d43-208de5ffcb02@c6e953caf5ae1e53fdd9a2df57788a700afe9a8d06408d0b2469e025142f6b31",
+      "route_id": "CB211:DG-INDEPENDENCE",
+      "step_id": "CB211:DG-INDEPENDENCE:compare",
+      "step_text_hash": "2a0a267dece6ab8717df7e30d8b02fa76d4c3e4bfb582d20598b81ef109bb71f",
+      "conditions": [
+        "同一光滑结构和选定取向；光滑紧支撑顶形式"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "cb:stokes",
+        "v15dg:bump"
+      ],
+      "review_id": "CB211:relation:DG-PARTITION->DG-INDEPENDENCE",
+      "verification_level": "written_use_checked",
+      "actual_use": "给两个从属分片单位 ρ_i、σ_j，在紧支撑 K 上各只有有限多个支撑相交。分解 ω=Σ_{i,j}ρ_iσ_jω，每项紧支撑在两图的交叠内，按上一段从任一图积分相等。分别按 i、j 求和，得到图册与分片单位无关。反转定向可在每张图中以一次坐标反射改变正图，行列式负号使积分整体反号。"
+    },
+    {
+      "relation_id": "mg:eb76f77a-8067-5f58-9d9e-ad7a80edbd9d",
+      "source_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee",
+      "target_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "strict_eligible": true,
+      "target_statement_hash": "adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "source_version_id": "mg:aa7cb8a3-59be-5619-b3d0-b95aa24c54ee@9572d9b31daefa6876d0ca2e08afc805d651b4ab9b870bf2f2ffdd681de3e646",
+      "route_id": "CB211:DG-LOCALSTOKES",
+      "step_id": "CB211:DG-LOCALSTOKES:coefficients",
+      "step_text_hash": "5dc1d55098b9901fdac674ebb6264faf9810e5b2817689c9900a3cd22f356cc1",
+      "conditions": [
+        "允许支撑碰到x¹=0；n≥1；半空间延拓光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-D->DG-LOCALSTOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 ω=Σ_i(−1)^{i−1}a_i dx¹∧…∧省去 dxⁱ∧…∧dxⁿ。外微分中除 ∂_i a_i 外都因重复楔因子消失；留下 dω=Σ_i ∂_i a_i dx¹∧…∧dxⁿ。各导数紧支撑连续，可用 Fubini。全空间每一坐标积分是端点值差 0。半空间 x¹≥0 中 i>1 同样为 0；i=1 在 [0,∞) 上由基本定理得 −a₁(0,x′)。"
+    },
+    {
+      "relation_id": "mg:e37c6a3d-a17e-5480-acb6-40afd88efb57",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "strict_eligible": true,
+      "target_statement_hash": "adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "CB211:DG-LOCALSTOKES",
+      "step_id": "CB211:DG-LOCALSTOKES:coefficients",
+      "step_text_hash": "5dc1d55098b9901fdac674ebb6264faf9810e5b2817689c9900a3cd22f356cc1",
+      "conditions": [
+        "允许支撑碰到x¹=0；n≥1；半空间延拓光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "CB211:relation:K-DC647BF845->DG-LOCALSTOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 ω=Σ_i(−1)^{i−1}a_i dx¹∧…∧省去 dxⁱ∧…∧dxⁿ。外微分中除 ∂_i a_i 外都因重复楔因子消失；留下 dω=Σ_i ∂_i a_i dx¹∧…∧dxⁿ。各导数紧支撑连续，可用 Fubini。全空间每一坐标积分是端点值差 0。半空间 x¹≥0 中 i>1 同样为 0；i=1 在 [0,∞) 上由基本定理得 −a₁(0,x′)。"
+    },
+    {
+      "relation_id": "mg:e02be1fc-f2eb-5a39-bfa0-02d9f4c0a274",
+      "source_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4",
+      "target_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "strict_eligible": true,
+      "target_statement_hash": "adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "source_version_id": "mg:2161418b-5502-5e34-9dd1-3f9eba5641d4@eaa347fcf630a4e2cd00c2247838b9af67fe19ef26ed2b453058bd95ea976f2b",
+      "route_id": "CB211:DG-LOCALSTOKES",
+      "step_id": "CB211:DG-LOCALSTOKES:coefficients",
+      "step_text_hash": "5dc1d55098b9901fdac674ebb6264faf9810e5b2817689c9900a3cd22f356cc1",
+      "conditions": [
+        "允许支撑碰到x¹=0；n≥1；半空间延拓光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes",
+        "v13:hunter-measure-5"
+      ],
+      "review_id": "CB211:relation:K-2161418B55->DG-LOCALSTOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 ω=Σ_i(−1)^{i−1}a_i dx¹∧…∧省去 dxⁱ∧…∧dxⁿ。外微分中除 ∂_i a_i 外都因重复楔因子消失；留下 dω=Σ_i ∂_i a_i dx¹∧…∧dxⁿ。各导数紧支撑连续，可用 Fubini。全空间每一坐标积分是端点值差 0。半空间 x¹≥0 中 i>1 同样为 0；i=1 在 [0,∞) 上由基本定理得 −a₁(0,x′)。"
+    },
+    {
+      "relation_id": "mg:517f44a8-03f8-526b-a083-d9ae10b9a97d",
+      "source_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30",
+      "target_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "strict_eligible": true,
+      "target_statement_hash": "adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "source_version_id": "mg:c8d36125-77d1-560d-978b-f149c177bb30@83a4dfc4972312724d039bc76801075eb52155c5206a91ca9dce76df761c8dd0",
+      "route_id": "CB211:DG-LOCALSTOKES",
+      "step_id": "CB211:DG-LOCALSTOKES:boundary",
+      "step_text_hash": "3c9cfa12c1394f2d84b4327347d26c29e8b9f883ba4379536db6c477106aaffc",
+      "conditions": [
+        "允许支撑碰到x¹=0；n≥1；半空间延拓光滑"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-BOUNDARYORIENTATION->DG-LOCALSTOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "边界限制只留下 a₁ dx²∧…∧dxⁿ。外向 −∂₁ 放首位时，标准 (∂₂,…,∂ₙ) 与内部取向相反，所以边界积分为 −∫a₁(0,x′)dx′，正合上一段；n=1 时边界点取负号。这一计算只用系数 C¹、紧支撑和半空间上的单侧导数，故亦适用该有限正则版本。"
+    },
+    {
+      "relation_id": "mg:74d43ee9-4d69-5b68-bc1f-2c6183b916ea",
+      "source_id": "mg:497ce714-05d9-5a5a-9d43-208de5ffcb02",
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "strict_eligible": true,
+      "target_statement_hash": "a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "source_version_id": "mg:497ce714-05d9-5a5a-9d43-208de5ffcb02@c6e953caf5ae1e53fdd9a2df57788a700afe9a8d06408d0b2469e025142f6b31",
+      "route_id": "CB211:DG-STOKES",
+      "step_id": "CB211:DG-STOKES:localize",
+      "step_text_hash": "00d5a54f70ac2829e4975a378a8b9dce0d0fbb39a777fee6dc927968c63cda66",
+      "conditions": [
+        "C∞充分版本；∂M可空；不声称未建低正则/角点版本自动覆盖"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes",
+        "v15dg:bump"
+      ],
+      "review_id": "CB211:relation:DG-PARTITION->DG-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "取正向内部图与边界半空间图的开覆盖，并取从属局部有限光滑分片单位 ρ_i。紧支撑 K 只遇有限多个 suppρ_i。ω_i=ρ_iω 紧支撑在图内；Σ_iω_i=ω，Σ_i dω_i=(Σ_i dρ_i)∧ω+Σ_iρ_i dω=dω，因为在 K 的邻域局部求导 Σ_iρ_i=1 得 Σ_i dρ_i=0。边界限制亦为有限和。"
+    },
+    {
+      "relation_id": "mg:d3b315e7-aeda-59fb-b475-1b8a274c9ccb",
+      "source_id": "mg:608f49de-6a5f-532f-a72b-7d75125503cd",
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "strict_eligible": true,
+      "target_statement_hash": "a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "source_version_id": "mg:608f49de-6a5f-532f-a72b-7d75125503cd@62389ae25eae64298232bd0f831743655f55fb3788304ad6e33ba45f355aade5",
+      "route_id": "CB211:DG-STOKES",
+      "step_id": "CB211:DG-STOKES:localize",
+      "step_text_hash": "00d5a54f70ac2829e4975a378a8b9dce0d0fbb39a777fee6dc927968c63cda66",
+      "conditions": [
+        "C∞充分版本；∂M可空；不声称未建低正则/角点版本自动覆盖"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-LEIBNIZ->DG-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "取正向内部图与边界半空间图的开覆盖，并取从属局部有限光滑分片单位 ρ_i。紧支撑 K 只遇有限多个 suppρ_i。ω_i=ρ_iω 紧支撑在图内；Σ_iω_i=ω，Σ_i dω_i=(Σ_i dρ_i)∧ω+Σ_iρ_i dω=dω，因为在 K 的邻域局部求导 Σ_iρ_i=1 得 Σ_i dρ_i=0。边界限制亦为有限和。"
+    },
+    {
+      "relation_id": "mg:91e226c8-f89c-52a8-9752-ec423e9d5174",
+      "source_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0",
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "strict_eligible": true,
+      "target_statement_hash": "a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "source_version_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0@405c6cd32f8eb0f93297386b2841dabad919c6f579be9b96031a2f1d51c0c190",
+      "route_id": "CB211:DG-STOKES",
+      "step_id": "CB211:DG-STOKES:charts",
+      "step_text_hash": "b1d3bee13ce82a53a2312d56bd23b538af27af0467aa30a7f3963d93313c9d1c",
+      "conditions": [
+        "C∞充分版本；∂M可空；不声称未建低正则/角点版本自动覆盖"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-NATURALITY->DG-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个图上用逆坐标拉回 ω_i，因支撑紧含于相对开图像，可在 ℝⁿ 或 Hⁿ 的其余部分零延拓，仍光滑。外微分和拉回交换；边界图限制与拉回复合交换，且正向图按外法向优先诱导正边界方向。内部图边界项为空，边界图用半空间局部等式。"
+    },
+    {
+      "relation_id": "mg:0b5a0357-ec39-5936-9e45-ac489286b1fe",
+      "source_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea",
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "strict_eligible": true,
+      "target_statement_hash": "a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "source_version_id": "mg:f349feb4-701a-5b50-9f06-4a3ee37df2ea@adab9061e0e7577991236bddb2372d69b491de2a4cc001863ba5f4be5f9e27f3",
+      "route_id": "CB211:DG-STOKES",
+      "step_id": "CB211:DG-STOKES:charts",
+      "step_text_hash": "b1d3bee13ce82a53a2312d56bd23b538af27af0467aa30a7f3963d93313c9d1c",
+      "conditions": [
+        "C∞充分版本；∂M可空；不声称未建低正则/角点版本自动覆盖"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-LOCALSTOKES->DG-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "在每个图上用逆坐标拉回 ω_i，因支撑紧含于相对开图像，可在 ℝⁿ 或 Hⁿ 的其余部分零延拓，仍光滑。外微分和拉回交换；边界图限制与拉回复合交换，且正向图按外法向优先诱导正边界方向。内部图边界项为空，边界图用半空间局部等式。"
+    },
+    {
+      "relation_id": "mg:40ce7bdc-9437-5d7a-959c-5cc7a56dd919",
+      "source_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda",
+      "target_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "strict_eligible": true,
+      "target_statement_hash": "a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "source_version_id": "mg:a86ac974-48a7-54a3-bd6f-5ef300fb8cda@a6bf47b534ba45b397a97c606306b155b5f2bd296af416b8b703dd9743930ee8",
+      "route_id": "CB211:DG-STOKES",
+      "step_id": "CB211:DG-STOKES:sum",
+      "step_text_hash": "c784b121fd776b0c1f3eacb70f54a02a2c55278a3de0e9e88af8469399c9998b",
+      "conditions": [
+        "C∞充分版本；∂M可空；不声称未建低正则/角点版本自动覆盖"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-INDEPENDENCE->DG-STOKES",
+      "verification_level": "written_use_checked",
+      "actual_use": "积分独立性允许把每个局部等式解释成原流形及其边界上的等式；有限求和完成。对光滑 M 而 C¹ 系数，局部计算、分片、坐标自然性所用的一次微分同样成立，给下述向量场应用的 C¹ 版本。角点不属于此定理的假设。"
+    },
+    {
+      "relation_id": "mg:ce1aa96c-d9f7-5bc7-a2f4-c0027b27c8e6",
+      "source_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab",
+      "target_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a",
+      "strict_eligible": true,
+      "target_statement_hash": "26e552a9fa9a54daf331953f2414d7da448106f7ff79b861b773c9f774d9f686",
+      "source_version_id": "mg:1db8f4a7-3928-5678-a780-4ee86f6b4fab@68e885b7e9431625b19cc721e27421659c89203e9d58aa61a5dbcdc1b10a34c7",
+      "route_id": "CB211:DG-INTEGRALIDENT",
+      "step_id": "CB211:DG-INTEGRALIDENT:evaluate",
+      "step_text_hash": "e50a6e2b96eab9e4e204d6cf86bbb1acfc5fa1ebeaf438ec06ceea33ab193dc3",
+      "conditions": [
+        "有向光滑参数化；重复覆盖需多重计数；标准欧氏结构"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v15dg:stokes",
+        "cb:stokes",
+        "v15dg:forms"
+      ],
+      "review_id": "CB211:relation:DG-PULLBACK->DG-INTEGRALIDENT",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 F=(P,Q,R)，F♭=Pdx+Qdy+Rdz，dV=dx∧dy∧dz。按拉回定义，在曲线中 F♭(γ′)=F·γ′；在曲面图中 (ι_F dV)(r_u,r_v)=det(F,r_u,r_v)=F·(r_u×r_v)。故两种有向积分正是题设公式。参数反向会改变有向符号；弧长和面积密度分别用 |γ′| 和 |r_u×r_v|，不因反向变号。若参数重复覆盖，积分逐次计入（有向版本还带每支符号）。"
+    },
+    {
+      "relation_id": "mg:d6c5ffd1-325d-5c41-8946-7bebd5539b2f",
+      "source_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "target_id": "mg:c244a684-3a34-5a62-91fc-812ec73799a5",
+      "strict_eligible": true,
+      "target_statement_hash": "a286593523d5a02879b9dfd9a01c6489896afe77254d3ed963c7b25ba0cfdf6b",
+      "source_version_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c@a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "route_id": "CB211:K-C244A6843A",
+      "step_id": "CB211:K-C244A6843A:smooth",
+      "step_text_hash": "81089ac468a360f9605bfd549c5b66f06ad5318015605cbe921e7685d921a0fe",
+      "conditions": [
+        "有界平面域，边界有限条分片C¹简单闭曲线；场在闭域邻域C¹；外边界逆时针、孔边界顺时针",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-C244A6843A:smooth"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "ref:own",
+        "cb:green",
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-STOKES->K-C244A6843A",
+      "verification_level": "written_use_checked",
+      "actual_use": "在光滑边界的紧平面域，取 α=Pdx+Qdy，dα=(Q_x−P_y)dx∧dy。广义 Stokes 的 C¹ 系数论证给 ∮α=∬(Q_x−P_y)。外法向优先使行走时区域在左，故外圈逆时针、孔圈顺时针。用 α=−Q dx+P dy 同理得向外通量版。"
+    },
+    {
+      "relation_id": "mg:5e555fe1-f5e5-5053-80de-fdd573e18dcc",
+      "source_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "target_id": "mg:8d7a19e6-a58d-572e-accc-f3d303faca87",
+      "strict_eligible": true,
+      "target_statement_hash": "30855e9258f2a8ce9cf230a71d63773579d75508c1141232a7023456c47a963c",
+      "source_version_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c@a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "route_id": "CB211:K-8D7A19E6A5",
+      "step_id": "CB211:K-8D7A19E6A5:smooth",
+      "step_text_hash": "d6037484db5f950b2249d3a0d2440e0a1b53ef503680875f5ed995ec5e0cf25d",
+      "conditions": [
+        "紧致、可定向、分片C²曲面，分片C¹边界；场在邻域C¹；边界方向由法向按右手法则诱导",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-8D7A19E6A5:smooth"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "ref:own",
+        "cb:classical",
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-STOKES->K-8D7A19E6A5",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 α=F♭。直接展开 dα=(R_y−Q_z)dy∧dz+(P_z−R_x)dz∧dx+(Q_x−P_y)dx∧dy=ι_{curl F}dV。限制到曲面并用积分识别，广义 Stokes 给 ∮F·dγ=∬curl F·n dS。边界切向由曲面内外向横截向量和已定法向 n 决定，即右手规则。"
+    },
+    {
+      "relation_id": "mg:bbe554cc-3791-55c5-bb98-7a5a096639d8",
+      "source_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a",
+      "target_id": "mg:8d7a19e6-a58d-572e-accc-f3d303faca87",
+      "strict_eligible": true,
+      "target_statement_hash": "30855e9258f2a8ce9cf230a71d63773579d75508c1141232a7023456c47a963c",
+      "source_version_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a@26e552a9fa9a54daf331953f2414d7da448106f7ff79b861b773c9f774d9f686",
+      "route_id": "CB211:K-8D7A19E6A5",
+      "step_id": "CB211:K-8D7A19E6A5:smooth",
+      "step_text_hash": "d6037484db5f950b2249d3a0d2440e0a1b53ef503680875f5ed995ec5e0cf25d",
+      "conditions": [
+        "紧致、可定向、分片C²曲面，分片C¹边界；场在邻域C¹；边界方向由法向按右手法则诱导",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-8D7A19E6A5:smooth"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "ref:own",
+        "cb:classical",
+        "v15dg:stokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-INTEGRALIDENT->K-8D7A19E6A5",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 α=F♭。直接展开 dα=(R_y−Q_z)dy∧dz+(P_z−R_x)dz∧dx+(Q_x−P_y)dx∧dy=ι_{curl F}dV。限制到曲面并用积分识别，广义 Stokes 给 ∮F·dγ=∬curl F·n dS。边界切向由曲面内外向横截向量和已定法向 n 决定，即右手规则。"
+    },
+    {
+      "relation_id": "mg:d2ec2aed-450f-5afa-979a-aa56014c3d5d",
+      "source_id": "mg:c244a684-3a34-5a62-91fc-812ec73799a5",
+      "target_id": "mg:8d7a19e6-a58d-572e-accc-f3d303faca87",
+      "strict_eligible": true,
+      "target_statement_hash": "30855e9258f2a8ce9cf230a71d63773579d75508c1141232a7023456c47a963c",
+      "source_version_id": "mg:c244a684-3a34-5a62-91fc-812ec73799a5@a286593523d5a02879b9dfd9a01c6489896afe77254d3ed963c7b25ba0cfdf6b",
+      "route_id": "CB211:K-8D7A19E6A5",
+      "step_id": "CB211:K-8D7A19E6A5:pieces",
+      "step_text_hash": "0d7df4a9878468c53e87e317742e66d73d2d513cd4eda296b23407a7903de1cb",
+      "conditions": [
+        "紧致、可定向、分片C²曲面，分片C¹边界；场在邻域C¹；边界方向由法向按右手法则诱导",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-8D7A19E6A5:pieces"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "ref:own",
+        "cb:classical",
+        "cb:green"
+      ],
+      "review_id": "CB211:relation:K-C244A6843A->K-8D7A19E6A5",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 S 有有限相容且正则的 C² 参数片分解，分片 C¹ 边界可在参数平面使用分片 Green，链式计算给 r*dα=d(r*α)，积分内部公共边成对反向抵消。旧分片范围参照 OpenStax Calculus vol. 3 §6.7；此处假设给定相容分片，不主张任意不规则曲面都有这样的分解。"
+    },
+    {
+      "relation_id": "mg:f3f8859c-9066-5759-985e-f6875308e41d",
+      "source_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0",
+      "target_id": "mg:8d7a19e6-a58d-572e-accc-f3d303faca87",
+      "strict_eligible": true,
+      "target_statement_hash": "30855e9258f2a8ce9cf230a71d63773579d75508c1141232a7023456c47a963c",
+      "source_version_id": "mg:07b3f388-3697-5e50-b9b4-6fedf1ef5dc0@405c6cd32f8eb0f93297386b2841dabad919c6f579be9b96031a2f1d51c0c190",
+      "route_id": "CB211:K-8D7A19E6A5",
+      "step_id": "CB211:K-8D7A19E6A5:pieces",
+      "step_text_hash": "0d7df4a9878468c53e87e317742e66d73d2d513cd4eda296b23407a7903de1cb",
+      "conditions": [
+        "紧致、可定向、分片C²曲面，分片C¹边界；场在邻域C¹；边界方向由法向按右手法则诱导",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-8D7A19E6A5:pieces"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:multiint",
+        "ref:own",
+        "cb:classical",
+        "v15dg:forms",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-NATURALITY->K-8D7A19E6A5",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 S 有有限相容且正则的 C² 参数片分解，分片 C¹ 边界可在参数平面使用分片 Green，链式计算给 r*dα=d(r*α)，积分内部公共边成对反向抵消。旧分片范围参照 OpenStax Calculus vol. 3 §6.7；此处假设给定相容分片，不主张任意不规则曲面都有这样的分解。"
+    },
+    {
+      "relation_id": "mg:538854dd-d3e0-5cf6-a362-5247382db04d",
+      "source_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c",
+      "target_id": "mg:517b9646-ee9d-565a-884c-c19e78e5e27d",
+      "strict_eligible": true,
+      "target_statement_hash": "a68bf2de2202219cbfd064c8d7c9123bf688d59348cb364aa034a68cd7d98b84",
+      "source_version_id": "mg:d29b1340-1d4d-59e6-b997-50e95fbdb22c@a48d204c90c2a4d7c6ea908964e34b6619fb9ee89d7cb2f03b65881061ffe701",
+      "route_id": "CB211:K-517B9646EE",
+      "step_id": "CB211:K-517B9646EE:smooth",
+      "step_text_hash": "4940bf1306138488a2d5ca2217823ef3fc24dbd31709771e30b59751adec4328",
+      "conditions": [
+        "Ω⊂ℝ³为有界区域，边界为封闭的分片C¹曲面（采用可按有限正则简单体分解的标准充分版本）",
+        "F=(P,Q,R)在包含闭包Ω的开邻域上C¹；n为Ω外法向；div F=P_x+Q_y+R_z",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-517B9646EE:smooth"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v141:gauss",
+        "cb:divergence",
+        "v15dg:forms",
+        "v15dg:localstokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-STOKES->K-517B9646EE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 β=ι_FdV=Pdy∧dz+Qdz∧dx+Rdx∧dy。dβ=(P_x+Q_y+R_z)dV。由广义 Stokes 及通量识别得到光滑边界时的公式；外法向优先给 β|∂Ω=(F·n)dS。空腔上的 Ω 外法向指向空腔。"
+    },
+    {
+      "relation_id": "mg:429dc459-b543-5578-bca9-de11fb257fd1",
+      "source_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a",
+      "target_id": "mg:517b9646-ee9d-565a-884c-c19e78e5e27d",
+      "strict_eligible": true,
+      "target_statement_hash": "a68bf2de2202219cbfd064c8d7c9123bf688d59348cb364aa034a68cd7d98b84",
+      "source_version_id": "mg:007cde3f-22c0-549f-bacb-dba5ed928f8a@26e552a9fa9a54daf331953f2414d7da448106f7ff79b861b773c9f774d9f686",
+      "route_id": "CB211:K-517B9646EE",
+      "step_id": "CB211:K-517B9646EE:smooth",
+      "step_text_hash": "4940bf1306138488a2d5ca2217823ef3fc24dbd31709771e30b59751adec4328",
+      "conditions": [
+        "Ω⊂ℝ³为有界区域，边界为封闭的分片C¹曲面（采用可按有限正则简单体分解的标准充分版本）",
+        "F=(P,Q,R)在包含闭包Ω的开邻域上C¹；n为Ω外法向；div F=P_x+Q_y+R_z",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-517B9646EE:smooth"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v141:gauss",
+        "cb:divergence",
+        "v15dg:stokes",
+        "cb:stokes"
+      ],
+      "review_id": "CB211:relation:DG-INTEGRALIDENT->K-517B9646EE",
+      "verification_level": "written_use_checked",
+      "actual_use": "取 β=ι_FdV=Pdy∧dz+Qdz∧dx+Rdx∧dy。dβ=(P_x+Q_y+R_z)dV。由广义 Stokes 及通量识别得到光滑边界时的公式；外法向优先给 β|∂Ω=(F·n)dS。空腔上的 Ω 外法向指向空腔。"
+    },
+    {
+      "relation_id": "mg:c158fece-8617-509d-b1ac-33917ac3071c",
+      "source_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4",
+      "target_id": "mg:517b9646-ee9d-565a-884c-c19e78e5e27d",
+      "strict_eligible": true,
+      "target_statement_hash": "a68bf2de2202219cbfd064c8d7c9123bf688d59348cb364aa034a68cd7d98b84",
+      "source_version_id": "mg:dc647bf8-45ea-5602-992c-b7dbad90b5a4@646d25e2c381098d4b98c947a24ae1d9e4e7bf1fddfda5e40e5501aecdb1289b",
+      "route_id": "CB211:K-517B9646EE",
+      "step_id": "CB211:K-517B9646EE:pieces",
+      "step_text_hash": "13b10faba296d107231571afa15f09127127f7f0d272668c11a43444113ba916",
+      "conditions": [
+        "Ω⊂ℝ³为有界区域，边界为封闭的分片C¹曲面（采用可按有限正则简单体分解的标准充分版本）",
+        "F=(P,Q,R)在包含闭包Ω的开邻域上C¹；n为Ω外法向；div F=P_x+Q_y+R_z",
+        "光滑边界上的分片单位路线，或证明步骤所述的给定正则相容分片；详见 CB211:K-517B9646EE:pieces"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v141:gauss",
+        "cb:divergence",
+        "ref:own",
+        "analysis201:ftc"
+      ],
+      "review_id": "CB211:relation:K-DC647BF845->K-517B9646EE",
+      "verification_level": "written_use_checked",
+      "actual_use": "对旧节点指定的有限正则简单体分解，分别沿 x,y,z 作 FTC。例如 x 方向区间 [a(y,z),b(y,z)] 给 P(b,y,z)−P(a,y,z)，两图面的 n_x dS 分别是 +dy dz 与 −dy dz，侧面为零；另两坐标同理。若用不同方向的简单体分解，分别对三个分量做这一计算。有限求和时公共面法向相反，棱边零面积，得到外边界通量。保留正则分解假设，出处为 OpenStax Calculus vol. 3 §6.8 的简单体计算。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

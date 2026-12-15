@@ -1,0 +1,1628 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "174be71595fadebd6c8ceb1bea67a01ae7043ee70b5a7c5d541a64561a8b1539",
+  "routes": {
+    "CW209:CW-LINE": {
+      "target_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "content_hash": "af8f2735ff570c1a4ee1e19920a485dff7c44effc89a7716cc7d8efc45c1c96d",
+      "steps": {
+        "CW209:CW-LINE:cocycle": {
+          "text": "[cocycle] 比较 e_k=e_i g_ik 与 e_k=e_j g_jk=e_i g_ij g_jk，即得三重交集公式和逆变换。平凡化只保证局部非零截面；全局非零截面给复线丛全局标架，反向由平凡积丛直接得到。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-LINE:metric": {
+          "text": "[metric] 用从属光滑分片单位把局部标准 Hermitian 内积加权求和。局部有限性保证光滑，每点至少一项正权给正定性。单位化局部标架后 |g_ij|=1。与旧 VB 度量构造相同，保留 Hermitian 共轭线性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 110
+        },
+        "CW209:CW-LINE:orientation": {
+          "text": "[orientation] 若 g=a+ib，底层实变换矩阵为 [[a,−b],[b,a]]，行列式为 a²+b²>0。单位时恰是 SO(2) 旋转。反向，定向实秩二度量丛中正向 π/2 旋转定义 J，因 J 与 SO(2) 过渡可交换而胶合；令 i 作用为 J 即得到 Hermitian 复线。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 225
+        }
+      }
+    },
+    "CW209:CW-GAUGE": {
+      "target_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "content_hash": "ef36ebc1c5e36e76ef671e068977c0737bf13daa210af45930b94fc03e8ea7a7",
+      "steps": {
+        "CW209:CW-GAUGE:metric": {
+          "text": "[metric] 对单位 e 微分 ⟨e,e⟩=1 得 A+overline(A)=0。存在性可用分片单位加权拼合各单位标架的平坦局部联络，Leibniz 的 df 项乘 Σρ_i=1；相容性等式也线性拼合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-GAUGE:gauge": {
+          "text": "[gauge] ∇(eg)=e(A g+dg)，左除 g 得变换式。角函数是覆盖 R→U(1) 的局部提升；非零绕数阻止全局单值角。A∧A=0，故 F=dA；g⁻¹dg 局部等于 i dψ，从而其微分为零。F 因此胶合，且 dF=0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 106
+        }
+      }
+    },
+    "CW209:CW-CECH": {
+      "target_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "content_hash": "49b8682db82c0874faed9e624d33c9691dff949fb83b7b56853c25b4d41a0055",
+      "steps": {
+        "CW209:CW-CECH:columns": {
+          "text": "[columns] 常值函数视为奇异 0 余链。可缩交集的奇异上同调只在次数 0 非零，因此常值复形逐列准同构。第一象限总化每个总度只有有限对角线，故诱导总准同构。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-CECH:rows": {
+          "text": "[rows] 用小链对偶得到正合的增广行，再与全部奇异链比较，得到另一个总准同构。各箭头由限制、常值包含或系数映射给出，故在细化与系数变换下相容。细化指标重复的交错项置零，重排按置换符号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 84
+        }
+      }
+    },
+    "CW209:CW-C1": {
+      "target_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "content_hash": "d81dcef16f7ad9dacacf917ec06648a664a645e341f6e63d25b9b7f7caa50838",
+      "steps": {
+        "CW209:CW-C1:lift": {
+          "text": "[lift] 双交集可缩，指数覆盖的提升存在且光滑；一般开集只保证局部提升。过渡余循环取指数给 exp(2πi δt)=1，所以 δt 取整数且局部常值。δ²t=0 给四重交集条件。这是局部正合 0→Z→C∞(R)→C∞(U(1))→1 的连接计算，未调用全局指数满射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-C1:comparison": {
+          "text": "[comparison] 用常系数 Čech 比较将 n 送入奇异上同调。比较两覆盖，取从属于其共同细化的良好覆盖；拉回时对原开集逆像同样取从属良好覆盖，限制原余循环，因此 c₁(f*L)=f*c₁(L)。良好细化使用旧覆盖存在性的从属性版本。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 281
+        }
+      }
+    },
+    "CW209:CW-REP": {
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "content_hash": "d8a46da5bd815113a08f229379b66de48a1d3af979f29de645f0be730b642f4c",
+      "steps": {
+        "CW209:CW-REP:sign": {
+          "text": "[sign] e_j=e_i g_ij 给 a_j−a_i=dt_ij。a 的双次数 (0,1)，t 的双次数 (1,0)，故 D(a+t)=δa+da+δt−dt=da+n。da_i 彼此一致，负号给 iF/(2π)；F 全局且闭。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-REP:comparison": {
+          "text": "[comparison] Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 119
+        }
+      }
+    },
+    "CW209:CW-INDEPENDENCE": {
+      "target_id": "mg:f99d59af-a628-5fdf-a752-9756f10a8bb0",
+      "content_hash": "381d3629211e930c287b95abe6bd8014ecc465c2f40c2cd129f772ad5ad5131e",
+      "steps": {
+        "CW209:CW-INDEPENDENCE:difference": {
+          "text": "[difference] 两局部形式按同一 g 变换，非齐次项抵消，差在重叠一致且纯虚。各自求 d 后相减，等式全局成立。形式可随联络改变，上同调类保持。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CW209:CW-PROJECTIVE": {
+      "target_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "content_hash": "87c837129e52e0bd94da01cb6e04f7fe5d6fc54bbd793dc2347b7ed2c40fada6",
+      "steps": {
+        "CW209:CW-PROJECTIVE:frames": {
+          "text": "[frames] 在第 j 个齐次坐标非零的图上，将该坐标归一为 1 得光滑非零标架，标架乘复标量给局部平凡化。标准 Hermitian 度量从 C^{m+1} 限制。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-PROJECTIVE:cells": {
+          "text": "[cells] CP^k 由 CP^{k−1} 添一个 2k 胞腔：闭单位复 k 球映到 [z:√(1−|z|²)]，内部同胚至最后齐次坐标非零图，边界落入 CP^{k−1}；紧到 Hausdorff 的商给相应粘贴。整数胞腔边界全为零，H₁=0、H₂=Z。自然 UCT 将实化识别为 Hom(Z,Z)→Hom(Z,R)，故单射。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 86
+        }
+      }
+    },
+    "CW209:CW-EULER": {
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "content_hash": "af3edc4c441c8ad9609da39eac8112ec03d4e998c9aad6e882aa33f53374f658",
+      "steps": {
+        "CW209:CW-EULER:sign": {
+          "text": "[sign] 在正向实标架 (e,ie) 下，A=iω 意味 ∇e=ω(ie)、∇(ie)=−ωe，故实曲率 Jdω、复曲率 i dω。第一 Chern 形式恰是 EC 的 −dω/(2π)。由两个代表定理，两整数类的实像相等。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-EULER:projective-pullback": {
+          "text": "[projective-pullback] 对光滑总空间 L_R 作 Whitney 嵌入 j。沿零截面取垂直微分 q_x:L_{R,x}→R^N，是随 x 光滑的单射。映射 v↦q_x(v)−i q_x(iv) 到 C^N 是复线性单射（实部 q_x(v)）；像直线给光滑 f:M→CP^{N−1}，局部非零标架的像给齐次坐标。由此 L≅f*γ，且底层实丛同构保定向。可补零坐标使 N≥2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 116
+        },
+        "CW209:CW-EULER:integral": {
+          "text": "[integral] 先在 γ 上应用实像等式，再在 CP^{N−1} 用整数实化单射得到整数等式。沿 f 拉回，使用 Chern 余循环的自然性和 Euler 的保定向自然性。这个论证只在射影空间使用单射；M 的整数挠不受该限制。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 314
+        }
+      }
+    },
+    "CW209:CW-OPERATIONS": {
+      "target_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "content_hash": "62cf25c2f7ee7ae2c5dd8aa8cff6d4c55063eb4516fcde734613a9289ae4eacb",
+      "steps": {
+        "CW209:CW-OPERATIONS:integer": {
+          "text": "[integer] 张量纤维按复双线性张量积定义，局部标架 e_i⊗f_i 的过渡是 gh。对偶标架是 e_i^*(e_i)=1，过渡 g⁻¹；共轭结构的过渡为 overline g=g⁻¹。平凡全局标架给全 1 过渡。依次选角和、负角与零角，施 δ 得整数公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-OPERATIONS:forms": {
+          "text": "[forms] 诱导张量联络对两因子分别作 Leibniz，A⊗=A_L+A_K，F⊗=F_L+F_K；对偶从评价配对的 Leibniz 得 −A，共轭取 overline A=−A。此微分形式核对只反映整数公式实化。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 134
+        }
+      }
+    },
+    "CW209:CW-UNITARY": {
+      "target_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef",
+      "content_hash": "76a673279feef820122fd9aee8f51dfcebd96e55befa658bf2ef75149b7cc323",
+      "steps": {
+        "CW209:CW-UNITARY:matrix": {
+          "text": "[matrix] 分量式为 D=d+A∧。从 ∇(egu) 和行标架约定得到 A′；两次作用时 d(Au)=dA u−A∧du，混合项抵消，给 F。D 是内禀，D²(egu)=eFgu=e′g⁻¹Fgu，得到协变。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CW209:CW-DETERMINANT": {
+      "target_id": "mg:1c9d18bf-99d6-5282-8b95-a239af300192",
+      "content_hash": "2ec3c33b915c981f779498f42b744ec6b6111265b66a11bdf12f6008b49828fa",
+      "steps": {
+        "CW209:CW-DETERMINANT:det": {
+          "text": "[det] 局部顶外幂标架 e₁∧⋯∧e_r 的过渡为 det g。外幂联络逐位置作用，非对角项重复某 e_i 而为零，剩余对角和 Tr A。酉标架的顶外幂为单位，Tr A 纯虚。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-DETERMINANT:cancel": {
+          "text": "[cancel] Tr(A∧A)=Σᵢⱼ Aᵢⱼ∧Aⱼᵢ，i=j 为零、i≠j 成对抵消，故曲率为 dTr A。它闭，且按线丛比较代表整数类实像；两个诱导联络的迹差为全局纯虚一形式，曲率差恰当。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 92
+        }
+      }
+    },
+    "CW209:CW-BIANCHI": {
+      "target_id": "mg:f9d3bbd2-57a0-533b-93c0-1455063b21d9",
+      "content_hash": "d83e7c291f8377103a5309083c5e479bb64efe8435dd3f0a9e9489ca7a782d39",
+      "steps": {
+        "CW209:CW-BIANCHI:graded": {
+          "text": "[graded] dF=dA∧A−A∧dA。另 A∧F−F∧A=A∧dA−dA∧A，两三重积因结合律抵消。迹的循环交换符号为 (−1)^{1·2}=+1，因此取迹即 dTr F=0。形式表达 det(I+iF/(2π)) 可作以后构造的入口，未在这里识别高阶整数类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CW209:CW-TRIVIAL": {
+      "target_id": "mg:3dd1f197-4126-5af6-ba66-fc66c058bcb9",
+      "content_hash": "656a57203d00256fcfc448acb18dd8e206db1dee4dcb0dc9c1fe1ef1cc06338f",
+      "steps": {
+        "CW209:CW-TRIVIAL:check": {
+          "text": "[check] 全局单位标架给恒等过渡；两个纯虚 A 都与固定度量相容。分别取外微分得所列形式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CW209:CW-CLUTCH": {
+      "target_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe",
+      "content_hash": "7ca83e4c3bc9b9b393f562e3f58d2260425c95dc23927b07d966148af7095b6c",
+      "steps": {
+        "CW209:CW-CLUTCH:orientation": {
+          "text": "[orientation] 北半球在北极的定向切平面取标准 xy 方向，投影至 xy 盘的内部保向，所以其边界 φ 增向；南半球公共边界相反。两开集过渡给光滑丛；环形交集上 k≠0 没有单值实角，但 g⁻¹dg=ik dφ 良定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-CLUTCH:stokes": {
+          "text": "[stokes] 对两个闭半球分别作 Stokes，相加得 ∮(A_N−A_S)=−2πik。乘 i/(2π) 得 k。曲率代表将整数配对送为同一实数；Z→R 单射保证配对整数即 k。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 118
+        }
+      }
+    },
+    "CW209:CW-CP1": {
+      "target_id": "mg:eb02662f-6e4a-5cc6-bdfb-1993b87e143c",
+      "content_hash": "20b75b2dc4157d24626470556b70c5a67bd2d02a24aa9b9fd973d49653c943af",
+      "steps": {
+        "CW209:CW-CP1:clutch": {
+          "text": "[clutch] CP¹ 的 z=Z₁/Z₀ 图加无穷点给球面，令北盘 |z|≤1，复定向使 φ=arg z 沿其边界增向。两单位标架分别为 (1,z)/√(1+|z|²) 与 (1/z,1)/√(1+|1/z|²)，后者等于前者乘 |z|/z。绕数为 −1，应用赤道公式；对偶取负。胞腔上同调确保配对确定整数类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "CW209:CW-SURFACES": {
+      "target_id": "mg:284089ef-6178-5aa5-a9cc-4cc0fe2825c3",
+      "content_hash": "b05130300fd45a00bd9cf6bf9af085d072ccecedeb0c9d5e386389b581c213ae",
+      "steps": {
+        "CW209:CW-SURFACES:sphere": {
+          "text": "[sphere] 整数 Euler–Chern 比较加上高度梯度零点的已有整数 Euler 数给 2。另由 Gauss–Bonnet 的标准球面积分 ∫K dA=4π 和同号曲率式作独立实值核对。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-SURFACES:torus": {
+          "text": "[torus] R²/Z² 的全局坐标切向量场 ∂x、∂y 定义平坦度量下单位正向实标架，∂x 单独为复标架。平凡线丛的第一 Chern 类为零。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 100
+        }
+      }
+    },
+    "CW209:CW-TORSION": {
+      "target_id": "mg:f757fe6e-8546-5b5d-95c0-ccb79f462852",
+      "content_hash": "1123e6e7a82769f95ab659245a996e24aec328fe38f257504c3b0e73288de895",
+      "steps": {
+        "CW209:CW-TORSION:flat": {
+          "text": "[flat] 实单位标架的过渡为局部常值 ±1。复化后同一数据为 U(1) 过渡，零局部联络形式胶合，故平坦。α 非零：若为余边界，可用 ±1 改标架胶合全局单位实截面，双覆盖 S²→RP² 将分为两个开闭片，与 S² 连通矛盾。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CW209:CW-TORSION:bockstein": {
+          "text": "[bockstein] 取整数提升 a_ij∈{0,1}（按方向作交错延拓），则 t=a/2，n=δa/2 正是短正合列的连接余循环。良好覆盖常系数比较也适用 Z/2，证明不变。系数列在每个交集的常值余链上短正合，乘 2 的标准长正合列与良好覆盖比较相容。H¹(RP²;Z)=0 使连接单射，H²(RP²;Z)=Z/2 给非零二阶类。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 117
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:a9cb7c42-f065-5538-bb01-5f4931fdfb46",
+      "source_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51",
+      "target_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "strict_eligible": true,
+      "target_statement_hash": "5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "source_version_id": "mg:3a832959-6f35-59b9-a8dd-84c42944af51@5379bc2ab3d601bdcd0482c8ab9bb86e19b21c7f9122b684ff080944b50b3902",
+      "route_id": "CW209:CW-LINE",
+      "step_id": "CW209:CW-LINE:cocycle",
+      "step_text_hash": "e9817038d8cece16bde4199cc51832273c69d4d422bd7f8801d592d8eb10130b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "Hermitian 度量为逐纤维正定且光滑。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:a9cb7c42-f065-5538-bb01-5f4931fdfb46",
+      "verification_level": "written_use_checked",
+      "actual_use": "比较 e_k=e_i g_ik 与 e_k=e_j g_jk=e_i g_ij g_jk，即得三重交集公式和逆变换。平凡化只保证局部非零截面；全局非零截面给复线丛全局标架，反向由平凡积丛直接得到。"
+    },
+    {
+      "relation_id": "mg:51675bb3-cb4a-5009-aa92-dcd29fb13f24",
+      "source_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70",
+      "target_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "strict_eligible": true,
+      "target_statement_hash": "5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "source_version_id": "mg:c9aa3a4e-4786-5dbf-b591-d7015c858d70@762526f1be198b97251706520e400fb3ee5d7b75bc6eda6d86d501b5391ffd08",
+      "route_id": "CW209:CW-LINE",
+      "step_id": "CW209:CW-LINE:cocycle",
+      "step_text_hash": "e9817038d8cece16bde4199cc51832273c69d4d422bd7f8801d592d8eb10130b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "Hermitian 度量为逐纤维正定且光滑。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:51675bb3-cb4a-5009-aa92-dcd29fb13f24",
+      "verification_level": "written_use_checked",
+      "actual_use": "比较 e_k=e_i g_ik 与 e_k=e_j g_jk=e_i g_ij g_jk，即得三重交集公式和逆变换。平凡化只保证局部非零截面；全局非零截面给复线丛全局标架，反向由平凡积丛直接得到。"
+    },
+    {
+      "relation_id": "mg:24b15ea5-5f72-5e13-ad6c-4ccd451517f0",
+      "source_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f",
+      "target_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "strict_eligible": true,
+      "target_statement_hash": "5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "source_version_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f@8ceda5d591e5f990b7621681a4005950dfc13d2d41408d038a7cee271c7cb592",
+      "route_id": "CW209:CW-LINE",
+      "step_id": "CW209:CW-LINE:metric",
+      "step_text_hash": "bb26e06879566f300410bae892fe0eb2942f76a840eeb798187c4169700b22cb",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "Hermitian 度量为逐纤维正定且光滑。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:24b15ea5-5f72-5e13-ad6c-4ccd451517f0",
+      "verification_level": "written_use_checked",
+      "actual_use": "用从属光滑分片单位把局部标准 Hermitian 内积加权求和。局部有限性保证光滑，每点至少一项正权给正定性。单位化局部标架后 |g_ij|=1。与旧 VB 度量构造相同，保留 Hermitian 共轭线性。"
+    },
+    {
+      "relation_id": "mg:01cbbbda-5106-562b-b578-1959551bf751",
+      "source_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67",
+      "target_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "strict_eligible": true,
+      "target_statement_hash": "5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "source_version_id": "mg:9510a783-8e10-5018-a802-adc4eb97fb67@6cfa1c46f7a2b7ccef413904688663c3359800bfed84f953cb8085fe98ce47ce",
+      "route_id": "CW209:CW-LINE",
+      "step_id": "CW209:CW-LINE:orientation",
+      "step_text_hash": "eb78764e8c63283ab5fbdcaccfdb353caeaafbface03276b6ae1b46c2e714db5",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "Hermitian 度量为逐纤维正定且光滑。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:01cbbbda-5106-562b-b578-1959551bf751",
+      "verification_level": "written_use_checked",
+      "actual_use": "若 g=a+ib，底层实变换矩阵为 [[a,−b],[b,a]]，行列式为 a²+b²>0。单位时恰是 SO(2) 旋转。反向，定向实秩二度量丛中正向 π/2 旋转定义 J，因 J 与 SO(2) 过渡可交换而胶合；令 i 作用为 J 即得到 Hermitian 复线。"
+    },
+    {
+      "relation_id": "mg:9a272e6a-6cf6-5b10-8ae0-996d25e5fd4a",
+      "source_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "target_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "strict_eligible": true,
+      "target_statement_hash": "8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "source_version_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a@5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "route_id": "CW209:CW-GAUGE",
+      "step_id": "CW209:CW-GAUGE:metric",
+      "step_text_hash": "7fb2375f6eb55f10930c241b8516c1a998f28ac8aa3795e288103e8e1d92f76f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取复线性、度量相容联络；A 仅为局部标架的连接一形式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:9a272e6a-6cf6-5b10-8ae0-996d25e5fd4a",
+      "verification_level": "written_use_checked",
+      "actual_use": "对单位 e 微分 ⟨e,e⟩=1 得 A+overline(A)=0。存在性可用分片单位加权拼合各单位标架的平坦局部联络，Leibniz 的 df 项乘 Σρ_i=1；相容性等式也线性拼合。"
+    },
+    {
+      "relation_id": "mg:e6668896-e140-5086-82d7-48e38a604ab2",
+      "source_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f",
+      "target_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "strict_eligible": true,
+      "target_statement_hash": "8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "source_version_id": "mg:8a43ab40-1e94-5145-97ef-90c52d87564f@8ceda5d591e5f990b7621681a4005950dfc13d2d41408d038a7cee271c7cb592",
+      "route_id": "CW209:CW-GAUGE",
+      "step_id": "CW209:CW-GAUGE:metric",
+      "step_text_hash": "7fb2375f6eb55f10930c241b8516c1a998f28ac8aa3795e288103e8e1d92f76f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取复线性、度量相容联络；A 仅为局部标架的连接一形式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:e6668896-e140-5086-82d7-48e38a604ab2",
+      "verification_level": "written_use_checked",
+      "actual_use": "对单位 e 微分 ⟨e,e⟩=1 得 A+overline(A)=0。存在性可用分片单位加权拼合各单位标架的平坦局部联络，Leibniz 的 df 项乘 Σρ_i=1；相容性等式也线性拼合。"
+    },
+    {
+      "relation_id": "mg:93f64f81-7592-5ba6-8055-336c609aa875",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "strict_eligible": true,
+      "target_statement_hash": "8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "route_id": "CW209:CW-GAUGE",
+      "step_id": "CW209:CW-GAUGE:gauge",
+      "step_text_hash": "4f772242f35595fa0fbb3187ea687bf742ada4bd9bd6c8e59dc13b7d04cd0b16",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取复线性、度量相容联络；A 仅为局部标架的连接一形式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:93f64f81-7592-5ba6-8055-336c609aa875",
+      "verification_level": "written_use_checked",
+      "actual_use": "∇(eg)=e(A g+dg)，左除 g 得变换式。角函数是覆盖 R→U(1) 的局部提升；非零绕数阻止全局单值角。A∧A=0，故 F=dA；g⁻¹dg 局部等于 i dψ，从而其微分为零。F 因此胶合，且 dF=0。"
+    },
+    {
+      "relation_id": "mg:0c6391eb-845b-53a2-b76a-d6e2e96e7223",
+      "source_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "target_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "strict_eligible": true,
+      "target_statement_hash": "8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "source_version_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991@680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "route_id": "CW209:CW-GAUGE",
+      "step_id": "CW209:CW-GAUGE:gauge",
+      "step_text_hash": "4f772242f35595fa0fbb3187ea687bf742ada4bd9bd6c8e59dc13b7d04cd0b16",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取复线性、度量相容联络；A 仅为局部标架的连接一形式。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:0c6391eb-845b-53a2-b76a-d6e2e96e7223",
+      "verification_level": "written_use_checked",
+      "actual_use": "∇(eg)=e(A g+dg)，左除 g 得变换式。角函数是覆盖 R→U(1) 的局部提升；非零绕数阻止全局单值角。A∧A=0，故 F=dA；g⁻¹dg 局部等于 i dψ，从而其微分为零。F 因此胶合，且 dF=0。"
+    },
+    {
+      "relation_id": "mg:e3628bbd-95af-5476-8548-9276d81adc2a",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "strict_eligible": true,
+      "target_statement_hash": "15354eaea08e43aac0173805e752aed26b85cd89319f7e35197fa11a7c2862d7",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "CW209:CW-CECH",
+      "step_id": "CW209:CW-CECH:columns",
+      "step_text_hash": "7415a77e01c863aa3dffc33fd3d16435e330381b27e0a4ba9b1530e924844a7b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "G 是常值阿贝尔系数群（例如 Z、R 或 Z/2）。需良好覆盖；比较与覆盖细化、系数映射相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:e3628bbd-95af-5476-8548-9276d81adc2a",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值函数视为奇异 0 余链。可缩交集的奇异上同调只在次数 0 非零，因此常值复形逐列准同构。第一象限总化每个总度只有有限对角线，故诱导总准同构。"
+    },
+    {
+      "relation_id": "mg:f04d8de4-8930-56be-9d37-8920653f5858",
+      "source_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24",
+      "target_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "strict_eligible": true,
+      "target_statement_hash": "15354eaea08e43aac0173805e752aed26b85cd89319f7e35197fa11a7c2862d7",
+      "source_version_id": "mg:a9d1934c-f5f8-595e-8b19-1a6169ca6a24@841f832c688153748fe89f192dfe2c0578c672921b35616aca1db3640d0d8beb",
+      "route_id": "CW209:CW-CECH",
+      "step_id": "CW209:CW-CECH:columns",
+      "step_text_hash": "7415a77e01c863aa3dffc33fd3d16435e330381b27e0a4ba9b1530e924844a7b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "G 是常值阿贝尔系数群（例如 Z、R 或 Z/2）。需良好覆盖；比较与覆盖细化、系数映射相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:f04d8de4-8930-56be-9d37-8920653f5858",
+      "verification_level": "written_use_checked",
+      "actual_use": "常值函数视为奇异 0 余链。可缩交集的奇异上同调只在次数 0 非零，因此常值复形逐列准同构。第一象限总化每个总度只有有限对角线，故诱导总准同构。"
+    },
+    {
+      "relation_id": "mg:4b0b4b8c-b65d-5437-a351-7f0cb5d4b337",
+      "source_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34",
+      "target_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "strict_eligible": true,
+      "target_statement_hash": "15354eaea08e43aac0173805e752aed26b85cd89319f7e35197fa11a7c2862d7",
+      "source_version_id": "mg:ac3e86ff-6b71-55fa-a84b-11519f2abf34@196fd1de9cb72190d20c957e21f97087a7effc090e43af62f23f5c6b9374b491",
+      "route_id": "CW209:CW-CECH",
+      "step_id": "CW209:CW-CECH:rows",
+      "step_text_hash": "c5df1e88654a8cc936673c0d430bbb0a89e4d0bd4e5ac34f7392bbad5ed5b46e",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "G 是常值阿贝尔系数群（例如 Z、R 或 Z/2）。需良好覆盖；比较与覆盖细化、系数映射相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:4b0b4b8c-b65d-5437-a351-7f0cb5d4b337",
+      "verification_level": "written_use_checked",
+      "actual_use": "用小链对偶得到正合的增广行，再与全部奇异链比较，得到另一个总准同构。各箭头由限制、常值包含或系数映射给出，故在细化与系数变换下相容。细化指标重复的交错项置零，重排按置换符号。"
+    },
+    {
+      "relation_id": "mg:3dca17a8-4f7e-5b5c-b5b5-3e5232e2a733",
+      "source_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "target_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "strict_eligible": true,
+      "target_statement_hash": "e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "source_version_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a@5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "route_id": "CW209:CW-C1",
+      "step_id": "CW209:CW-C1:lift",
+      "step_text_hash": "dc55269716306016b834ddbc56074d01ed3a1844a1f5bcf1bba1369a5eb9635b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取从属于单位平凡化的良好覆盖；比较覆盖时取共同细化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:3dca17a8-4f7e-5b5c-b5b5-3e5232e2a733",
+      "verification_level": "written_use_checked",
+      "actual_use": "双交集可缩，指数覆盖的提升存在且光滑；一般开集只保证局部提升。过渡余循环取指数给 exp(2πi δt)=1，所以 δt 取整数且局部常值。δ²t=0 给四重交集条件。这是局部正合 0→Z→C∞(R)→C∞(U(1))→1 的连接计算，未调用全局指数满射。"
+    },
+    {
+      "relation_id": "mg:764916cd-b2ad-5ea9-9687-5517642a1a4a",
+      "source_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "target_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "strict_eligible": true,
+      "target_statement_hash": "e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "source_version_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322@15354eaea08e43aac0173805e752aed26b85cd89319f7e35197fa11a7c2862d7",
+      "route_id": "CW209:CW-C1",
+      "step_id": "CW209:CW-C1:comparison",
+      "step_text_hash": "fbb32c6de2d7bed8443f2c799924e74886f0edb657f2f97ef5baea685fb77ec1",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取从属于单位平凡化的良好覆盖；比较覆盖时取共同细化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:764916cd-b2ad-5ea9-9687-5517642a1a4a",
+      "verification_level": "written_use_checked",
+      "actual_use": "用常系数 Čech 比较将 n 送入奇异上同调。比较两覆盖，取从属于其共同细化的良好覆盖；拉回时对原开集逆像同样取从属良好覆盖，限制原余循环，因此 c₁(f*L)=f*c₁(L)。良好细化使用旧覆盖存在性的从属性版本。"
+    },
+    {
+      "relation_id": "mg:159b4c68-314a-58d7-a6e2-a56072c26797",
+      "source_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811",
+      "target_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "strict_eligible": true,
+      "target_statement_hash": "e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "source_version_id": "mg:e270d17b-6e64-5c58-b23b-94f017f2a811@6c36ae04ffaaaf73fc4313b338d546e888b520088c7a599a1b8e72bbc0a813e1",
+      "route_id": "CW209:CW-C1",
+      "step_id": "CW209:CW-C1:comparison",
+      "step_text_hash": "fbb32c6de2d7bed8443f2c799924e74886f0edb657f2f97ef5baea685fb77ec1",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "取从属于单位平凡化的良好覆盖；比较覆盖时取共同细化。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:159b4c68-314a-58d7-a6e2-a56072c26797",
+      "verification_level": "written_use_checked",
+      "actual_use": "用常系数 Čech 比较将 n 送入奇异上同调。比较两覆盖，取从属于其共同细化的良好覆盖；拉回时对原开集逆像同样取从属良好覆盖，限制原余循环，因此 c₁(f*L)=f*c₁(L)。良好细化使用旧覆盖存在性的从属性版本。"
+    },
+    {
+      "relation_id": "mg:9b7bf354-c44a-5d12-9b45-4f65a49fea2d",
+      "source_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943@e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:sign",
+      "step_text_hash": "127749f827ca1e704378063da67a7d0d938797925bc23b0ec9e716e976e0f35b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:9b7bf354-c44a-5d12-9b45-4f65a49fea2d",
+      "verification_level": "written_use_checked",
+      "actual_use": "e_j=e_i g_ij 给 a_j−a_i=dt_ij。a 的双次数 (0,1)，t 的双次数 (1,0)，故 D(a+t)=δa+da+δt−dt=da+n。da_i 彼此一致，负号给 iF/(2π)；F 全局且闭。"
+    },
+    {
+      "relation_id": "mg:568dac45-53ab-5ed5-8eaf-b2c4799b3a22",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:sign",
+      "step_text_hash": "127749f827ca1e704378063da67a7d0d938797925bc23b0ec9e716e976e0f35b",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:568dac45-53ab-5ed5-8eaf-b2c4799b3a22",
+      "verification_level": "written_use_checked",
+      "actual_use": "e_j=e_i g_ij 给 a_j−a_i=dt_ij。a 的双次数 (0,1)，t 的双次数 (1,0)，故 D(a+t)=δa+da+δt−dt=da+n。da_i 彼此一致，负号给 iF/(2π)；F 全局且闭。"
+    },
+    {
+      "relation_id": "mg:973411eb-6e61-53c8-8e41-e464fa7359ef",
+      "source_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:e9b4efae-0949-5609-a4f3-98a661129caf@6c94cbb21d94fd437b459cb886030aadbaa843df5a78602336ce582f5b048456",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:comparison",
+      "step_text_hash": "b06de3c2f5161b9d18fd04c7f59c1d61d310872d54770e07d572983747db7a8f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:973411eb-6e61-53c8-8e41-e464fa7359ef",
+      "verification_level": "written_use_checked",
+      "actual_use": "Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。"
+    },
+    {
+      "relation_id": "mg:79b35310-63f3-507e-9939-034d9deb94dd",
+      "source_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:945288b4-e88c-5da0-8956-8cb2d7c00782@a1a54451e3961c7e3971db881abda46c41db05d449816642d8872314ae8ffcbd",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:comparison",
+      "step_text_hash": "b06de3c2f5161b9d18fd04c7f59c1d61d310872d54770e07d572983747db7a8f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:79b35310-63f3-507e-9939-034d9deb94dd",
+      "verification_level": "written_use_checked",
+      "actual_use": "Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。"
+    },
+    {
+      "relation_id": "mg:a70cf858-d5c8-5530-a798-d86d3c1007dc",
+      "source_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:f687e0c5-3712-5a4d-841f-32eb90853322@15354eaea08e43aac0173805e752aed26b85cd89319f7e35197fa11a7c2862d7",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:comparison",
+      "step_text_hash": "b06de3c2f5161b9d18fd04c7f59c1d61d310872d54770e07d572983747db7a8f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:a70cf858-d5c8-5530-a798-d86d3c1007dc",
+      "verification_level": "written_use_checked",
+      "actual_use": "Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。"
+    },
+    {
+      "relation_id": "mg:a1567d1f-5a08-5a1a-a74d-8b306889a5df",
+      "source_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:cacab7dd-04b8-5ef6-a22c-364ab83289cf@f01b015114acee741238014327b7e7fd416ad030851a3d33315efcd46329de2c",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:comparison",
+      "step_text_hash": "b06de3c2f5161b9d18fd04c7f59c1d61d310872d54770e07d572983747db7a8f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:a1567d1f-5a08-5a1a-a74d-8b306889a5df",
+      "verification_level": "written_use_checked",
+      "actual_use": "Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。"
+    },
+    {
+      "relation_id": "mg:f1348095-8d81-500c-b968-ff6fd395582b",
+      "source_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906",
+      "target_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "strict_eligible": true,
+      "target_statement_hash": "812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "source_version_id": "mg:9dc57b89-9b9b-58aa-a8fa-737d69a27906@87ec4ef18116fce4284293aade8a3d4c2e822689b86811226c7c7fa9423bfc17",
+      "route_id": "CW209:CW-REP",
+      "step_id": "CW209:CW-REP:comparison",
+      "step_text_hash": "b06de3c2f5161b9d18fd04c7f59c1d61d310872d54770e07d572983747db7a8f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "联络 Hermitian 相容；D=δ+(−1)^p d，p 为 Čech 次数。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:f1348095-8d81-500c-b968-ff6fd395582b",
+      "verification_level": "written_use_checked",
+      "actual_use": "Čech 形式双复形由分片单位的行增广识别全局 de Rham；可缩交集使实常值逐列准同构。向同覆盖的光滑奇异双复形逐交集积分，次数 0 送常值到同一个常值余链，且与限制、微分交换。小链增广与普通到光滑的比较因而给同一个自然 de Rham 积分同构。故证书识别的是 Z→R 后的 n。"
+    },
+    {
+      "relation_id": "mg:802fad2b-a6a1-5eee-9b05-ae43b7eb69c2",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:f99d59af-a628-5fdf-a752-9756f10a8bb0",
+      "strict_eligible": true,
+      "target_statement_hash": "0660a90ded51d5fa8dc602f904dea37b9f4a8677eb4f9e79dd4fcb1697aad872",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-INDEPENDENCE",
+      "step_id": "CW209:CW-INDEPENDENCE:difference",
+      "step_text_hash": "381d3629211e930c287b95abe6bd8014ecc465c2f40c2cd129f772ad5ad5131e",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "两联络与同一度量相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:802fad2b-a6a1-5eee-9b05-ae43b7eb69c2",
+      "verification_level": "written_use_checked",
+      "actual_use": "两局部形式按同一 g 变换，非齐次项抵消，差在重叠一致且纯虚。各自求 d 后相减，等式全局成立。形式可随联络改变，上同调类保持。"
+    },
+    {
+      "relation_id": "mg:3d7ae5aa-4bf9-5173-a14a-8997c2d0fad7",
+      "source_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a",
+      "target_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "strict_eligible": true,
+      "target_statement_hash": "7561dc0b2763b2d4abd32e4bf9f9d7201a449133a0c7c49a4bce496b80364207",
+      "source_version_id": "mg:4a8e3bb6-45f7-5f11-a597-952abe4ea96a@5502e36cdfba8fa8426572b60d6514bfe7f1d9158370d55d7b8d6c85268af4a4",
+      "route_id": "CW209:CW-PROJECTIVE",
+      "step_id": "CW209:CW-PROJECTIVE:frames",
+      "step_text_hash": "71ffe8aeb9fcb0b5559d5f8436f51454e4b42eee35b863f2ab5b278027ed8dd4",
+      "conditions": [
+        "m≥1；复射影空间带其标准光滑结构。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:3d7ae5aa-4bf9-5173-a14a-8997c2d0fad7",
+      "verification_level": "written_use_checked",
+      "actual_use": "在第 j 个齐次坐标非零的图上，将该坐标归一为 1 得光滑非零标架，标架乘复标量给局部平凡化。标准 Hermitian 度量从 C^{m+1} 限制。"
+    },
+    {
+      "relation_id": "mg:08e1c056-3fb8-5b81-83d4-2a827d6c0ed4",
+      "source_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558",
+      "target_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "strict_eligible": true,
+      "target_statement_hash": "7561dc0b2763b2d4abd32e4bf9f9d7201a449133a0c7c49a4bce496b80364207",
+      "source_version_id": "mg:64edd204-38d2-591b-89e8-efd20ad1c558@2ec1e6518f6d9d19af01991ebe941d2ba5acf383b2f2c860ec0ed0eb664be110",
+      "route_id": "CW209:CW-PROJECTIVE",
+      "step_id": "CW209:CW-PROJECTIVE:cells",
+      "step_text_hash": "1dcfc4feff2a60747799e04aa7027fb4c674b2e73f110d2d65272d9f5c13ea31",
+      "conditions": [
+        "m≥1；复射影空间带其标准光滑结构。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:08e1c056-3fb8-5b81-83d4-2a827d6c0ed4",
+      "verification_level": "written_use_checked",
+      "actual_use": "CP^k 由 CP^{k−1} 添一个 2k 胞腔：闭单位复 k 球映到 [z:√(1−|z|²)]，内部同胚至最后齐次坐标非零图，边界落入 CP^{k−1}；紧到 Hausdorff 的商给相应粘贴。整数胞腔边界全为零，H₁=0、H₂=Z。自然 UCT 将实化识别为 Hom(Z,Z)→Hom(Z,R)，故单射。"
+    },
+    {
+      "relation_id": "mg:a07a1f42-81aa-5328-9246-858ff8c740b2",
+      "source_id": "mg:9027e795-3766-56d1-837c-83143530f66f",
+      "target_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "strict_eligible": true,
+      "target_statement_hash": "7561dc0b2763b2d4abd32e4bf9f9d7201a449133a0c7c49a4bce496b80364207",
+      "source_version_id": "mg:9027e795-3766-56d1-837c-83143530f66f@1d464788a713c88ac34031c2705cf0497678fc9cbea207d855a7ac0a1998c788",
+      "route_id": "CW209:CW-PROJECTIVE",
+      "step_id": "CW209:CW-PROJECTIVE:cells",
+      "step_text_hash": "1dcfc4feff2a60747799e04aa7027fb4c674b2e73f110d2d65272d9f5c13ea31",
+      "conditions": [
+        "m≥1；复射影空间带其标准光滑结构。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:a07a1f42-81aa-5328-9246-858ff8c740b2",
+      "verification_level": "written_use_checked",
+      "actual_use": "CP^k 由 CP^{k−1} 添一个 2k 胞腔：闭单位复 k 球映到 [z:√(1−|z|²)]，内部同胚至最后齐次坐标非零图，边界落入 CP^{k−1}；紧到 Hausdorff 的商给相应粘贴。整数胞腔边界全为零，H₁=0、H₂=Z。自然 UCT 将实化识别为 Hom(Z,Z)→Hom(Z,R)，故单射。"
+    },
+    {
+      "relation_id": "mg:abb06e65-c697-5612-b99b-2bb5de9bb2bb",
+      "source_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979@812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:sign",
+      "step_text_hash": "8eba088753ced1ae3049d6e748f15eddcaf9374fb165bdc2d259e0e1ef0bae24",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:abb06e65-c697-5612-b99b-2bb5de9bb2bb",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正向实标架 (e,ie) 下，A=iω 意味 ∇e=ω(ie)、∇(ie)=−ωe，故实曲率 Jdω、复曲率 i dω。第一 Chern 形式恰是 EC 的 −dω/(2π)。由两个代表定理，两整数类的实像相等。"
+    },
+    {
+      "relation_id": "mg:013838fa-1d3d-58b8-abe3-97c496beac00",
+      "source_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:45ec8289-3251-5df1-bc56-2a5d80b4a7d2@abd7ff1954edfcb98e456b313e03630d323d427175b14aa74a4ebf989c8d8f42",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:sign",
+      "step_text_hash": "8eba088753ced1ae3049d6e748f15eddcaf9374fb165bdc2d259e0e1ef0bae24",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:013838fa-1d3d-58b8-abe3-97c496beac00",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正向实标架 (e,ie) 下，A=iω 意味 ∇e=ω(ie)、∇(ie)=−ωe，故实曲率 Jdω、复曲率 i dω。第一 Chern 形式恰是 EC 的 −dω/(2π)。由两个代表定理，两整数类的实像相等。"
+    },
+    {
+      "relation_id": "mg:0a6e3116-d6a2-5ccc-9e71-15178d2e51c3",
+      "source_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:d2613fbc-3c5a-5ddd-a5a1-07cf557fe970@4f218b49dcff290faa9a40754f0847a8e1d70c18c922e06c4c18f45d9f8346dd",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:sign",
+      "step_text_hash": "8eba088753ced1ae3049d6e748f15eddcaf9374fb165bdc2d259e0e1ef0bae24",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:0a6e3116-d6a2-5ccc-9e71-15178d2e51c3",
+      "verification_level": "written_use_checked",
+      "actual_use": "在正向实标架 (e,ie) 下，A=iω 意味 ∇e=ω(ie)、∇(ie)=−ωe，故实曲率 Jdω、复曲率 i dω。第一 Chern 形式恰是 EC 的 −dω/(2π)。由两个代表定理，两整数类的实像相等。"
+    },
+    {
+      "relation_id": "mg:fd362c28-e89b-52d8-aca2-460fc14700a0",
+      "source_id": "mg:04b882d4-f92f-51b3-87b4-8a2005ff81b5",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:04b882d4-f92f-51b3-87b4-8a2005ff81b5@a1ac88c067aacbbd13eddf8e9cf203f3d69f5b51c35a23e180b812804219df86",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:projective-pullback",
+      "step_text_hash": "8c1a69d60008e22098a68f8ad35782c73082e882b5b1000fbc9d12411d01dbfc",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:fd362c28-e89b-52d8-aca2-460fc14700a0",
+      "verification_level": "written_use_checked",
+      "actual_use": "对光滑总空间 L_R 作 Whitney 嵌入 j。沿零截面取垂直微分 q_x:L_{R,x}→R^N，是随 x 光滑的单射。映射 v↦q_x(v)−i q_x(iv) 到 C^N 是复线性单射（实部 q_x(v)）；像直线给光滑 f:M→CP^{N−1}，局部非零标架的像给齐次坐标。由此 L≅f*γ，且底层实丛同构保定向。可补零坐标使 N≥2。"
+    },
+    {
+      "relation_id": "mg:10090101-971b-5b53-8640-36223e6a9e9e",
+      "source_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7@7561dc0b2763b2d4abd32e4bf9f9d7201a449133a0c7c49a4bce496b80364207",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:projective-pullback",
+      "step_text_hash": "8c1a69d60008e22098a68f8ad35782c73082e882b5b1000fbc9d12411d01dbfc",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:10090101-971b-5b53-8640-36223e6a9e9e",
+      "verification_level": "written_use_checked",
+      "actual_use": "对光滑总空间 L_R 作 Whitney 嵌入 j。沿零截面取垂直微分 q_x:L_{R,x}→R^N，是随 x 光滑的单射。映射 v↦q_x(v)−i q_x(iv) 到 C^N 是复线性单射（实部 q_x(v)）；像直线给光滑 f:M→CP^{N−1}，局部非零标架的像给齐次坐标。由此 L≅f*γ，且底层实丛同构保定向。可补零坐标使 N≥2。"
+    },
+    {
+      "relation_id": "mg:4317f9d3-c097-520c-af0b-982fa9a82654",
+      "source_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943@e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:integral",
+      "step_text_hash": "2b441ba0477a7715f6ff2f854b5a627c1587cc3446f7760acc0d755428b828cd",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:4317f9d3-c097-520c-af0b-982fa9a82654",
+      "verification_level": "written_use_checked",
+      "actual_use": "先在 γ 上应用实像等式，再在 CP^{N−1} 用整数实化单射得到整数等式。沿 f 拉回，使用 Chern 余循环的自然性和 Euler 的保定向自然性。这个论证只在射影空间使用单射；M 的整数挠不受该限制。"
+    },
+    {
+      "relation_id": "mg:e7a8907e-84a0-541c-aaef-352c5797f395",
+      "source_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56",
+      "target_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "strict_eligible": true,
+      "target_statement_hash": "9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "source_version_id": "mg:879772c7-46f2-58f1-894f-81b64b6e9a56@f6b399c448ae82b64b61b1e16520ca20ea556746c884598caf928559d523333a",
+      "route_id": "CW209:CW-EULER",
+      "step_id": "CW209:CW-EULER:integral",
+      "step_text_hash": "2b441ba0477a7715f6ff2f854b5a627c1587cc3446f7760acc0d755428b828cd",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "L 为光滑复线丛，单位标架使用固定 Hermitian 度量。",
+        "使用 Whitney 嵌入、Euler 自然性和既有 Thom 定理；在射影空间上使用实化单射。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:e7a8907e-84a0-541c-aaef-352c5797f395",
+      "verification_level": "written_use_checked",
+      "actual_use": "先在 γ 上应用实像等式，再在 CP^{N−1} 用整数实化单射得到整数等式。沿 f 拉回，使用 Chern 余循环的自然性和 Euler 的保定向自然性。这个论证只在射影空间使用单射；M 的整数挠不受该限制。"
+    },
+    {
+      "relation_id": "mg:51a56bed-8ddb-5702-a3a8-65a8c6c0db59",
+      "source_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "target_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "strict_eligible": true,
+      "target_statement_hash": "3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "source_version_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943@e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "route_id": "CW209:CW-OPERATIONS",
+      "step_id": "CW209:CW-OPERATIONS:integer",
+      "step_text_hash": "50de6ffb32b96ef7a96df423669b068800999ddf81e5ba774f782604d48179b9",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "共同良好单位平凡化覆盖；曲率核对采用诱导联络。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:51a56bed-8ddb-5702-a3a8-65a8c6c0db59",
+      "verification_level": "written_use_checked",
+      "actual_use": "张量纤维按复双线性张量积定义，局部标架 e_i⊗f_i 的过渡是 gh。对偶标架是 e_i^*(e_i)=1，过渡 g⁻¹；共轭结构的过渡为 overline g=g⁻¹。平凡全局标架给全 1 过渡。依次选角和、负角与零角，施 δ 得整数公式。"
+    },
+    {
+      "relation_id": "mg:196107dd-77ba-5e5d-bae0-b612051839cf",
+      "source_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6",
+      "target_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "strict_eligible": true,
+      "target_statement_hash": "3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "source_version_id": "mg:89e1b672-d76c-5060-a8fe-ca2705c535b6@2c60c942818db937f9b51f7c705f0c5433aa74b805dd8a50865265176b097745",
+      "route_id": "CW209:CW-OPERATIONS",
+      "step_id": "CW209:CW-OPERATIONS:integer",
+      "step_text_hash": "50de6ffb32b96ef7a96df423669b068800999ddf81e5ba774f782604d48179b9",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "共同良好单位平凡化覆盖；曲率核对采用诱导联络。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:196107dd-77ba-5e5d-bae0-b612051839cf",
+      "verification_level": "written_use_checked",
+      "actual_use": "张量纤维按复双线性张量积定义，局部标架 e_i⊗f_i 的过渡是 gh。对偶标架是 e_i^*(e_i)=1，过渡 g⁻¹；共轭结构的过渡为 overline g=g⁻¹。平凡全局标架给全 1 过渡。依次选角和、负角与零角，施 δ 得整数公式。"
+    },
+    {
+      "relation_id": "mg:6e754178-4fe5-5c93-8be5-267c7d869479",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "strict_eligible": true,
+      "target_statement_hash": "3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-OPERATIONS",
+      "step_id": "CW209:CW-OPERATIONS:forms",
+      "step_text_hash": "e50754371726b6fed8771eeface3330592c761aa96f5846101e77d6d65144381",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "共同良好单位平凡化覆盖；曲率核对采用诱导联络。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:6e754178-4fe5-5c93-8be5-267c7d869479",
+      "verification_level": "written_use_checked",
+      "actual_use": "诱导张量联络对两因子分别作 Leibniz，A⊗=A_L+A_K，F⊗=F_L+F_K；对偶从评价配对的 Leibniz 得 −A，共轭取 overline A=−A。此微分形式核对只反映整数公式实化。"
+    },
+    {
+      "relation_id": "mg:211476b7-8414-5213-b092-b06b8af0ce88",
+      "source_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b",
+      "target_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef",
+      "strict_eligible": true,
+      "target_statement_hash": "c7832d3dbc231725a9a93ea6de7a64a5917a69ea1f71f51081e4890f090e23b1",
+      "source_version_id": "mg:d88674ec-04ec-53ba-96c7-3106bb160b5b@7900cd69ffeabeb1e225e62b48d9ae504bd338fbb9c5884cbd158cc1257eb2cc",
+      "route_id": "CW209:CW-UNITARY",
+      "step_id": "CW209:CW-UNITARY:matrix",
+      "step_text_hash": "51ffd717568e628f3a7560f499dd0460d606bbb4cd5fdab6019ebd65a48647e8",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "r≥1，取 Hermitian 相容联络；矩阵乘法按矩阵乘积和形式楔积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:211476b7-8414-5213-b092-b06b8af0ce88",
+      "verification_level": "written_use_checked",
+      "actual_use": "分量式为 D=d+A∧。从 ∇(egu) 和行标架约定得到 A′；两次作用时 d(Au)=dA u−A∧du，混合项抵消，给 F。D 是内禀，D²(egu)=eFgu=e′g⁻¹Fgu，得到协变。"
+    },
+    {
+      "relation_id": "mg:756d53af-990e-597b-a571-e167137f9e9b",
+      "source_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991",
+      "target_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef",
+      "strict_eligible": true,
+      "target_statement_hash": "c7832d3dbc231725a9a93ea6de7a64a5917a69ea1f71f51081e4890f090e23b1",
+      "source_version_id": "mg:7de86f5e-09ab-5fac-9068-acc5470c4991@680b65af2b30a03ac7f69efd792ed7bb79eda79b916a2900a035a1adffcf6890",
+      "route_id": "CW209:CW-UNITARY",
+      "step_id": "CW209:CW-UNITARY:matrix",
+      "step_text_hash": "51ffd717568e628f3a7560f499dd0460d606bbb4cd5fdab6019ebd65a48647e8",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "r≥1，取 Hermitian 相容联络；矩阵乘法按矩阵乘积和形式楔积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:756d53af-990e-597b-a571-e167137f9e9b",
+      "verification_level": "written_use_checked",
+      "actual_use": "分量式为 D=d+A∧。从 ∇(egu) 和行标架约定得到 A′；两次作用时 d(Au)=dA u−A∧du，混合项抵消，给 F。D 是内禀，D²(egu)=eFgu=e′g⁻¹Fgu，得到协变。"
+    },
+    {
+      "relation_id": "mg:32a0365f-6abd-551d-8ad2-b74b8567cc2a",
+      "source_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef",
+      "target_id": "mg:1c9d18bf-99d6-5282-8b95-a239af300192",
+      "strict_eligible": true,
+      "target_statement_hash": "91854d25e737e928c06ea0ba339cc010b90046f5bd2a12de908fa40022f673d4",
+      "source_version_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef@c7832d3dbc231725a9a93ea6de7a64a5917a69ea1f71f51081e4890f090e23b1",
+      "route_id": "CW209:CW-DETERMINANT",
+      "step_id": "CW209:CW-DETERMINANT:det",
+      "step_text_hash": "58b37c61712e8ed3ecfbacaf90ac9c273aeb7804de1e438f2b0146bfadf6e4a2",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "复秩 r≥1；外幂为复外幂，联络与度量相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:32a0365f-6abd-551d-8ad2-b74b8567cc2a",
+      "verification_level": "written_use_checked",
+      "actual_use": "局部顶外幂标架 e₁∧⋯∧e_r 的过渡为 det g。外幂联络逐位置作用，非对角项重复某 e_i 而为零，剩余对角和 Tr A。酉标架的顶外幂为单位，Tr A 纯虚。"
+    },
+    {
+      "relation_id": "mg:40a46af1-d1fc-5a87-a614-56534cf6de11",
+      "source_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "target_id": "mg:1c9d18bf-99d6-5282-8b95-a239af300192",
+      "strict_eligible": true,
+      "target_statement_hash": "91854d25e737e928c06ea0ba339cc010b90046f5bd2a12de908fa40022f673d4",
+      "source_version_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979@812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "route_id": "CW209:CW-DETERMINANT",
+      "step_id": "CW209:CW-DETERMINANT:cancel",
+      "step_text_hash": "dab1ace07ec5805be29925ffe43008ecaae87ea8d8876ec80282b0daee9641ee",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "复秩 r≥1；外幂为复外幂，联络与度量相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:40a46af1-d1fc-5a87-a614-56534cf6de11",
+      "verification_level": "written_use_checked",
+      "actual_use": "Tr(A∧A)=Σᵢⱼ Aᵢⱼ∧Aⱼᵢ，i=j 为零、i≠j 成对抵消，故曲率为 dTr A。它闭，且按线丛比较代表整数类实像；两个诱导联络的迹差为全局纯虚一形式，曲率差恰当。"
+    },
+    {
+      "relation_id": "mg:a7caaac9-a2aa-5cfe-b87d-fe60cb933520",
+      "source_id": "mg:f99d59af-a628-5fdf-a752-9756f10a8bb0",
+      "target_id": "mg:1c9d18bf-99d6-5282-8b95-a239af300192",
+      "strict_eligible": true,
+      "target_statement_hash": "91854d25e737e928c06ea0ba339cc010b90046f5bd2a12de908fa40022f673d4",
+      "source_version_id": "mg:f99d59af-a628-5fdf-a752-9756f10a8bb0@0660a90ded51d5fa8dc602f904dea37b9f4a8677eb4f9e79dd4fcb1697aad872",
+      "route_id": "CW209:CW-DETERMINANT",
+      "step_id": "CW209:CW-DETERMINANT:cancel",
+      "step_text_hash": "dab1ace07ec5805be29925ffe43008ecaae87ea8d8876ec80282b0daee9641ee",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "复秩 r≥1；外幂为复外幂，联络与度量相容。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:a7caaac9-a2aa-5cfe-b87d-fe60cb933520",
+      "verification_level": "written_use_checked",
+      "actual_use": "Tr(A∧A)=Σᵢⱼ Aᵢⱼ∧Aⱼᵢ，i=j 为零、i≠j 成对抵消，故曲率为 dTr A。它闭，且按线丛比较代表整数类实像；两个诱导联络的迹差为全局纯虚一形式，曲率差恰当。"
+    },
+    {
+      "relation_id": "mg:089f77c5-d8e3-515d-bd91-8f5c729c0f02",
+      "source_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef",
+      "target_id": "mg:f9d3bbd2-57a0-533b-93c0-1455063b21d9",
+      "strict_eligible": true,
+      "target_statement_hash": "fb887e4abfaa6ebdcc376855135f21baea7de43e01977e559fd8a1d2695d2397",
+      "source_version_id": "mg:af559f17-00a5-5250-a709-cdb1215af7ef@c7832d3dbc231725a9a93ea6de7a64a5917a69ea1f71f51081e4890f090e23b1",
+      "route_id": "CW209:CW-BIANCHI",
+      "step_id": "CW209:CW-BIANCHI:graded",
+      "step_text_hash": "d83e7c291f8377103a5309083c5e479bb64efe8435dd3f0a9e9489ca7a782d39",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "A 次数 1，F 次数 2；End(E) 上用分次交换子。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:bundles"
+      ],
+      "review_id": "CW209:mg:089f77c5-d8e3-515d-bd91-8f5c729c0f02",
+      "verification_level": "written_use_checked",
+      "actual_use": "dF=dA∧A−A∧dA。另 A∧F−F∧A=A∧dA−dA∧A，两三重积因结合律抵消。迹的循环交换符号为 (−1)^{1·2}=+1，因此取迹即 dTr F=0。形式表达 det(I+iF/(2π)) 可作以后构造的入口，未在这里识别高阶整数类。"
+    },
+    {
+      "relation_id": "mg:ebba1abd-ae75-5738-a3d9-4c2bb9956fd9",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:3dd1f197-4126-5af6-ba66-fc66c058bcb9",
+      "strict_eligible": true,
+      "target_statement_hash": "d2394625bbe6650e363e65a4837de836921269c6e05a0a0480e8b4a077228593",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-TRIVIAL",
+      "step_id": "CW209:CW-TRIVIAL:check",
+      "step_text_hash": "656a57203d00256fcfc448acb18dd8e206db1dee4dcb0dc9c1fe1ef1cc06338f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "非零曲率示例取 M=R²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:ebba1abd-ae75-5738-a3d9-4c2bb9956fd9",
+      "verification_level": "written_use_checked",
+      "actual_use": "全局单位标架给恒等过渡；两个纯虚 A 都与固定度量相容。分别取外微分得所列形式。"
+    },
+    {
+      "relation_id": "mg:1272661e-8e1a-5b0e-9f60-01e49f87dc0f",
+      "source_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "target_id": "mg:3dd1f197-4126-5af6-ba66-fc66c058bcb9",
+      "strict_eligible": true,
+      "target_statement_hash": "d2394625bbe6650e363e65a4837de836921269c6e05a0a0480e8b4a077228593",
+      "source_version_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882@3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "route_id": "CW209:CW-TRIVIAL",
+      "step_id": "CW209:CW-TRIVIAL:check",
+      "step_text_hash": "656a57203d00256fcfc448acb18dd8e206db1dee4dcb0dc9c1fe1ef1cc06338f",
+      "conditions": [
+        "M 为有限维 Hausdorff、第二可数、无边界光滑流形。",
+        "非零曲率示例取 M=R²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:1272661e-8e1a-5b0e-9f60-01e49f87dc0f",
+      "verification_level": "written_use_checked",
+      "actual_use": "全局单位标架给恒等过渡；两个纯虚 A 都与固定度量相容。分别取外微分得所列形式。"
+    },
+    {
+      "relation_id": "mg:12f3db55-8812-55f1-b418-2cab20f3f443",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe",
+      "strict_eligible": true,
+      "target_statement_hash": "78f71aa843432c17d4cf07e15995eb4ea0ca50312537871a9b9ce82eb1029d08",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-CLUTCH",
+      "step_id": "CW209:CW-CLUTCH:orientation",
+      "step_text_hash": "5dd80325a77dfc05c0b9f6f24e6631ae6f411c6ea8eb8ecc21617c483ae363da",
+      "conditions": [
+        "k∈Z；两标架定义于包含闭半球的开集，并在赤道附近以所给过渡胶合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:12f3db55-8812-55f1-b418-2cab20f3f443",
+      "verification_level": "written_use_checked",
+      "actual_use": "北半球在北极的定向切平面取标准 xy 方向，投影至 xy 盘的内部保向，所以其边界 φ 增向；南半球公共边界相反。两开集过渡给光滑丛；环形交集上 k≠0 没有单值实角，但 g⁻¹dg=ik dφ 良定义。"
+    },
+    {
+      "relation_id": "mg:2c6c71a9-d271-560f-a136-86c56f6e35e4",
+      "source_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979",
+      "target_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe",
+      "strict_eligible": true,
+      "target_statement_hash": "78f71aa843432c17d4cf07e15995eb4ea0ca50312537871a9b9ce82eb1029d08",
+      "source_version_id": "mg:10d0e3fc-1063-5a40-ba4c-16ebf96fd979@812ee0a1d56f66d6c52b364fc53f03a9e379381aa755448c4f16198762959bcb",
+      "route_id": "CW209:CW-CLUTCH",
+      "step_id": "CW209:CW-CLUTCH:stokes",
+      "step_text_hash": "587e2eac6819e76f16fd695e1132e6560a8642bfefd67076caefa724e0f7f687",
+      "conditions": [
+        "k∈Z；两标架定义于包含闭半球的开集，并在赤道附近以所给过渡胶合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:2c6c71a9-d271-560f-a136-86c56f6e35e4",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两个闭半球分别作 Stokes，相加得 ∮(A_N−A_S)=−2πik。乘 i/(2π) 得 k。曲率代表将整数配对送为同一实数；Z→R 单射保证配对整数即 k。"
+    },
+    {
+      "relation_id": "mg:b103d9ac-18b4-5056-b95f-30c7e319cb08",
+      "source_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8",
+      "target_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe",
+      "strict_eligible": true,
+      "target_statement_hash": "78f71aa843432c17d4cf07e15995eb4ea0ca50312537871a9b9ce82eb1029d08",
+      "source_version_id": "mg:0f252909-2d10-513b-b13d-bde6dea7fcd8@6ca4cf31d421de393e1dd8b866c497a31e63f9a8c6c60dbb08ea81d143eeab55",
+      "route_id": "CW209:CW-CLUTCH",
+      "step_id": "CW209:CW-CLUTCH:stokes",
+      "step_text_hash": "587e2eac6819e76f16fd695e1132e6560a8642bfefd67076caefa724e0f7f687",
+      "conditions": [
+        "k∈Z；两标架定义于包含闭半球的开集，并在赤道附近以所给过渡胶合。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:b103d9ac-18b4-5056-b95f-30c7e319cb08",
+      "verification_level": "written_use_checked",
+      "actual_use": "对两个闭半球分别作 Stokes，相加得 ∮(A_N−A_S)=−2πik。乘 i/(2π) 得 k。曲率代表将整数配对送为同一实数；Z→R 单射保证配对整数即 k。"
+    },
+    {
+      "relation_id": "mg:b4141955-472a-5e9a-bd01-a52dddf3b128",
+      "source_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7",
+      "target_id": "mg:eb02662f-6e4a-5cc6-bdfb-1993b87e143c",
+      "strict_eligible": true,
+      "target_statement_hash": "da66704c8809f4889727f4826bc14ec7288ff60a6d06dfc48d907708a617207c",
+      "source_version_id": "mg:19024802-c3e2-5d0a-b9e9-9d334fbc76c7@7561dc0b2763b2d4abd32e4bf9f9d7201a449133a0c7c49a4bce496b80364207",
+      "route_id": "CW209:CW-CP1",
+      "step_id": "CW209:CW-CP1:clutch",
+      "step_text_hash": "20b75b2dc4157d24626470556b70c5a67bd2d02a24aa9b9fd973d49653c943af",
+      "conditions": [
+        "O(−1) 是典范子线丛 γ，O(1)=γ*。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:b4141955-472a-5e9a-bd01-a52dddf3b128",
+      "verification_level": "written_use_checked",
+      "actual_use": "CP¹ 的 z=Z₁/Z₀ 图加无穷点给球面，令北盘 |z|≤1，复定向使 φ=arg z 沿其边界增向。两单位标架分别为 (1,z)/√(1+|z|²) 与 (1/z,1)/√(1+|1/z|²)，后者等于前者乘 |z|/z。绕数为 −1，应用赤道公式；对偶取负。胞腔上同调确保配对确定整数类。"
+    },
+    {
+      "relation_id": "mg:8e8a1ea2-6f27-5d36-a4b6-a816dfd8124c",
+      "source_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe",
+      "target_id": "mg:eb02662f-6e4a-5cc6-bdfb-1993b87e143c",
+      "strict_eligible": true,
+      "target_statement_hash": "da66704c8809f4889727f4826bc14ec7288ff60a6d06dfc48d907708a617207c",
+      "source_version_id": "mg:f435030d-e739-5747-b2d1-b66ce855f7fe@78f71aa843432c17d4cf07e15995eb4ea0ca50312537871a9b9ce82eb1029d08",
+      "route_id": "CW209:CW-CP1",
+      "step_id": "CW209:CW-CP1:clutch",
+      "step_text_hash": "20b75b2dc4157d24626470556b70c5a67bd2d02a24aa9b9fd973d49653c943af",
+      "conditions": [
+        "O(−1) 是典范子线丛 γ，O(1)=γ*。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:8e8a1ea2-6f27-5d36-a4b6-a816dfd8124c",
+      "verification_level": "written_use_checked",
+      "actual_use": "CP¹ 的 z=Z₁/Z₀ 图加无穷点给球面，令北盘 |z|≤1，复定向使 φ=arg z 沿其边界增向。两单位标架分别为 (1,z)/√(1+|z|²) 与 (1/z,1)/√(1+|1/z|²)，后者等于前者乘 |z|/z。绕数为 −1，应用赤道公式；对偶取负。胞腔上同调确保配对确定整数类。"
+    },
+    {
+      "relation_id": "mg:5d680b7a-72ab-526a-b8bd-9acfeb73919e",
+      "source_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "target_id": "mg:eb02662f-6e4a-5cc6-bdfb-1993b87e143c",
+      "strict_eligible": true,
+      "target_statement_hash": "da66704c8809f4889727f4826bc14ec7288ff60a6d06dfc48d907708a617207c",
+      "source_version_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882@3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "route_id": "CW209:CW-CP1",
+      "step_id": "CW209:CW-CP1:clutch",
+      "step_text_hash": "20b75b2dc4157d24626470556b70c5a67bd2d02a24aa9b9fd973d49653c943af",
+      "conditions": [
+        "O(−1) 是典范子线丛 γ，O(1)=γ*。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:5d680b7a-72ab-526a-b8bd-9acfeb73919e",
+      "verification_level": "written_use_checked",
+      "actual_use": "CP¹ 的 z=Z₁/Z₀ 图加无穷点给球面，令北盘 |z|≤1，复定向使 φ=arg z 沿其边界增向。两单位标架分别为 (1,z)/√(1+|z|²) 与 (1/z,1)/√(1+|1/z|²)，后者等于前者乘 |z|/z。绕数为 −1，应用赤道公式；对偶取负。胞腔上同调确保配对确定整数类。"
+    },
+    {
+      "relation_id": "mg:4d3c60bc-996f-527d-b33a-4ab3458a4abb",
+      "source_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5",
+      "target_id": "mg:284089ef-6178-5aa5-a9cc-4cc0fe2825c3",
+      "strict_eligible": true,
+      "target_statement_hash": "40e6080e4d8e6e7ff7f5c8a88c0f54b17a6c1220954b8f94b4183a312d071fff",
+      "source_version_id": "mg:1f8eb468-d51c-5916-bfa4-7dcd9215c6a5@9a7a9403671c1d3362cda704f589c11104e4106ec71ec4dfbfbf2d1cd7915adc",
+      "route_id": "CW209:CW-SURFACES",
+      "step_id": "CW209:CW-SURFACES:sphere",
+      "step_text_hash": "f0d34a2d09b6d12e74f64fa7aa45f243ed20344bc2650b988d6e8cdb02d54a1e",
+      "conditions": [
+        "球面取标准外向定向；T² 取乘积定向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:4d3c60bc-996f-527d-b33a-4ab3458a4abb",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Euler–Chern 比较加上高度梯度零点的已有整数 Euler 数给 2。另由 Gauss–Bonnet 的标准球面积分 ∫K dA=4π 和同号曲率式作独立实值核对。"
+    },
+    {
+      "relation_id": "mg:958dd4af-15cf-57bb-837b-bed7368ddc05",
+      "source_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d",
+      "target_id": "mg:284089ef-6178-5aa5-a9cc-4cc0fe2825c3",
+      "strict_eligible": true,
+      "target_statement_hash": "40e6080e4d8e6e7ff7f5c8a88c0f54b17a6c1220954b8f94b4183a312d071fff",
+      "source_version_id": "mg:a680b60c-b255-58e9-a830-f4ec5c2b874d@f50e41ed4b70a0a43b87db501c633d3dc5cddab3a74eef2d50a89483fc9800b0",
+      "route_id": "CW209:CW-SURFACES",
+      "step_id": "CW209:CW-SURFACES:sphere",
+      "step_text_hash": "f0d34a2d09b6d12e74f64fa7aa45f243ed20344bc2650b988d6e8cdb02d54a1e",
+      "conditions": [
+        "球面取标准外向定向；T² 取乘积定向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:958dd4af-15cf-57bb-837b-bed7368ddc05",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Euler–Chern 比较加上高度梯度零点的已有整数 Euler 数给 2。另由 Gauss–Bonnet 的标准球面积分 ∫K dA=4π 和同号曲率式作独立实值核对。"
+    },
+    {
+      "relation_id": "mg:60dbd6c3-257a-5d4e-b7c0-46e13010ddf5",
+      "source_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a",
+      "target_id": "mg:284089ef-6178-5aa5-a9cc-4cc0fe2825c3",
+      "strict_eligible": true,
+      "target_statement_hash": "40e6080e4d8e6e7ff7f5c8a88c0f54b17a6c1220954b8f94b4183a312d071fff",
+      "source_version_id": "mg:8442992c-2400-58d1-a13e-23e7e9ad2e9a@f0482b84674863e2fe0609081b66f72d5507819bfca0bfa292bf4c3547671833",
+      "route_id": "CW209:CW-SURFACES",
+      "step_id": "CW209:CW-SURFACES:sphere",
+      "step_text_hash": "f0d34a2d09b6d12e74f64fa7aa45f243ed20344bc2650b988d6e8cdb02d54a1e",
+      "conditions": [
+        "球面取标准外向定向；T² 取乘积定向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:60dbd6c3-257a-5d4e-b7c0-46e13010ddf5",
+      "verification_level": "written_use_checked",
+      "actual_use": "整数 Euler–Chern 比较加上高度梯度零点的已有整数 Euler 数给 2。另由 Gauss–Bonnet 的标准球面积分 ∫K dA=4π 和同号曲率式作独立实值核对。"
+    },
+    {
+      "relation_id": "mg:8fae75f1-3ec8-539a-ab72-175f0a29d05e",
+      "source_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882",
+      "target_id": "mg:284089ef-6178-5aa5-a9cc-4cc0fe2825c3",
+      "strict_eligible": true,
+      "target_statement_hash": "40e6080e4d8e6e7ff7f5c8a88c0f54b17a6c1220954b8f94b4183a312d071fff",
+      "source_version_id": "mg:b964b5be-a98c-5743-9b6b-8816c0fa1882@3c57b2c9df9c951c29dfc470efb5a8e0cba4e37b828dbdc337511c30fa640f8e",
+      "route_id": "CW209:CW-SURFACES",
+      "step_id": "CW209:CW-SURFACES:torus",
+      "step_text_hash": "67c86c84fd273d6c7635023bcdb4d84a57bd0cdfaeeeaa6c74892443e5382c92",
+      "conditions": [
+        "球面取标准外向定向；T² 取乘积定向。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:chern"
+      ],
+      "review_id": "CW209:mg:8fae75f1-3ec8-539a-ab72-175f0a29d05e",
+      "verification_level": "written_use_checked",
+      "actual_use": "R²/Z² 的全局坐标切向量场 ∂x、∂y 定义平坦度量下单位正向实标架，∂x 单独为复标架。平凡线丛的第一 Chern 类为零。"
+    },
+    {
+      "relation_id": "mg:7c72ae22-0af8-5a3a-aa56-0caa53f48437",
+      "source_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a",
+      "target_id": "mg:f757fe6e-8546-5b5d-95c0-ccb79f462852",
+      "strict_eligible": true,
+      "target_statement_hash": "36143240a3d57fe7b379c12098204d7d3a6ca4134f31b1c1daf6646a2aac0ab7",
+      "source_version_id": "mg:2c1e8894-7d9d-5edb-809f-29f8e6a9e04a@8584f79cb7805a95104bef058011fe612b302b0e823e5740653fda24fe29b1f7",
+      "route_id": "CW209:CW-TORSION",
+      "step_id": "CW209:CW-TORSION:flat",
+      "step_text_hash": "177321d8ccff642aecff407f777ecaebddf48fe81edad9319c50c877afe917cc",
+      "conditions": [
+        "α 是单位实标架双覆盖的 Z/2 余循环，β 来自 0→Z→Z→Z/2→0，首映射乘 2。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:7c72ae22-0af8-5a3a-aa56-0caa53f48437",
+      "verification_level": "written_use_checked",
+      "actual_use": "实单位标架的过渡为局部常值 ±1。复化后同一数据为 U(1) 过渡，零局部联络形式胶合，故平坦。α 非零：若为余边界，可用 ±1 改标架胶合全局单位实截面，双覆盖 S²→RP² 将分为两个开闭片，与 S² 连通矛盾。"
+    },
+    {
+      "relation_id": "mg:f7f44208-8832-5b2a-ad90-b3afe6ae170f",
+      "source_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943",
+      "target_id": "mg:f757fe6e-8546-5b5d-95c0-ccb79f462852",
+      "strict_eligible": true,
+      "target_statement_hash": "36143240a3d57fe7b379c12098204d7d3a6ca4134f31b1c1daf6646a2aac0ab7",
+      "source_version_id": "mg:43f29180-dc02-5557-8c00-4121bf6e3943@e548f4889137b13b1d7f9c0fb482936dd833a02f0659d57ca3f6e8ac78ec76d9",
+      "route_id": "CW209:CW-TORSION",
+      "step_id": "CW209:CW-TORSION:bockstein",
+      "step_text_hash": "a736e35e4b9eecf7262d855b560429cb37330591eba3027d87d1492ec68655f6",
+      "conditions": [
+        "α 是单位实标架双覆盖的 Z/2 余循环，β 来自 0→Z→Z→Z/2→0，首映射乘 2。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:f7f44208-8832-5b2a-ad90-b3afe6ae170f",
+      "verification_level": "written_use_checked",
+      "actual_use": "取整数提升 a_ij∈{0,1}（按方向作交错延拓），则 t=a/2，n=δa/2 正是短正合列的连接余循环。良好覆盖常系数比较也适用 Z/2，证明不变。系数列在每个交集的常值余链上短正合，乘 2 的标准长正合列与良好覆盖比较相容。H¹(RP²;Z)=0 使连接单射，H²(RP²;Z)=Z/2 给非零二阶类。"
+    },
+    {
+      "relation_id": "mg:a121c223-29d9-52df-a915-44654c7af7c1",
+      "source_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5",
+      "target_id": "mg:f757fe6e-8546-5b5d-95c0-ccb79f462852",
+      "strict_eligible": true,
+      "target_statement_hash": "36143240a3d57fe7b379c12098204d7d3a6ca4134f31b1c1daf6646a2aac0ab7",
+      "source_version_id": "mg:055c44ec-1901-57dd-9e46-c4487cb958b5@c99d17aef6effb571684bcb6a7de88dd59f0526d39b3c5bee99983a84c4f93d4",
+      "route_id": "CW209:CW-TORSION",
+      "step_id": "CW209:CW-TORSION:bockstein",
+      "step_text_hash": "a736e35e4b9eecf7262d855b560429cb37330591eba3027d87d1492ec68655f6",
+      "conditions": [
+        "α 是单位实标架双覆盖的 Z/2 余循环，β 来自 0→Z→Z→Z/2→0，首映射乘 2。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cw:cw"
+      ],
+      "review_id": "CW209:mg:a121c223-29d9-52df-a915-44654c7af7c1",
+      "verification_level": "written_use_checked",
+      "actual_use": "取整数提升 a_ij∈{0,1}（按方向作交错延拓），则 t=a/2，n=δa/2 正是短正合列的连接余循环。良好覆盖常系数比较也适用 Z/2，证明不变。系数列在每个交集的常值余链上短正合，乘 2 的标准长正合列与良好覆盖比较相容。H¹(RP²;Z)=0 使连接单射，H²(RP²;Z)=Z/2 给非零二阶类。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

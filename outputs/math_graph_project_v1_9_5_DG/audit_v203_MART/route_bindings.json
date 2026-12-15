@@ -1,0 +1,2352 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "dcf899733d9662681026e5d25ae4eac52dc0c0fa84fa68e9ec19f6ece4c4e1ff",
+  "routes": {
+    "MART203:revision:PR-CEPROPS": {
+      "target_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "content_hash": "7282e04bd51abd28692c099ba2d27c7c51a3a566a73e8887dd88b54e405c73b5",
+      "steps": {
+        "MART203:revision:PR-CEPROPS:candidates": {
+          "text": "[candidates] 令 Z_X、Z_Y 为条件期望。线性组合 G 可测且可积，在每个 A∈G 上积分分别线性，因此由 a.s. 唯一性得到线性。若 X 已 G 可测，X 自身满足刻画。若 X 独立于 G，则对每个 A∈G，先以 Borel 示性函数、再以单调简单逼近和正负部分得到 E[X1_A]=EX·P(A)。常数 EX 于是满足刻画。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:revision:PR-PROJECTION": {
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "content_hash": "057c475cdb8a60b8023296badc4912679b072f4955be28f3016f61587b4f7810",
+      "steps": {
+        "MART203:revision:PR-PROJECTION:closed": {
+          "text": "[closed] 以 P 在 G 上的限制作为测度，Riesz–Fischer 给 L²(G) 完备。其自然映入 L²(𝓕) 等距且单射，因为两空间使用同一 a.s. 等价与同一积分；完备子空间在 L²(𝓕) 中闭。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:revision:PR-PROJECTION:identify": {
+          "text": "[identify] L²(𝓕) 以积分配对为 Hilbert 空间。闭子空间投影给唯一 Z∈L²(G) 且 X−Z⊥L²(G)。对 A∈G，1_A∈L²(G)，所以两者在 A 上积分相等。概率测度下 L²⊂L¹，故由存在性与唯一性识别 Z=E[X∣G]。复值时分别应用实虚部唯一性，内积第一槽线性。正交勾股式给最小平方误差。",
+          "path": [
+            "proofs",
+            2,
+            "text"
+          ],
+          "offset": 110
+        }
+      }
+    },
+    "MART203:SM-VERSION": {
+      "target_id": "mg:27ba2cd7-515f-5e7b-9cd5-b6c4a299164d",
+      "content_hash": "0f058a12c5b74db20fb80b112114f62aea10886dd93963a3f1997329e47239f1",
+      "steps": {
+        "MART203:SM-VERSION:countable": {
+          "text": "[countable] 异常事件是各时刻零测差异事件的可数并，仍为可测零集。反向是单个差异事件包含于同时差异事件。若空间不完备，不以任意改写零集代替验证版本自身的可测性。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-COINS": {
+      "target_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "content_hash": "806cc35ec9749a5c7a122c2454f6e44c938338b04814f17ca14fc243c5caaaed",
+      "steps": {
+        "MART203:SM-COINS:cells": {
+          "text": "[cells] 第 n 层为 2ⁿ 个半开区间 [j/2ⁿ,(j+1)/2ⁿ)。每个前缀由一次等分继续编码 −1、+1，每个完整长度 n 的前缀恰对应一个区间，质量 2⁻ⁿ。半开规则固定二进制端点。任意有限坐标事件可在最长前缀层计数，概率是边际乘积；特别每个前缀原子被下一次抛掷均分，故与整个过去 σ 代数独立。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-TOWER": {
+      "target_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "content_hash": "84848be603764978058bff17f524df3ed9c029f1b2792cbb3507ff904c9b79f3",
+      "steps": {
+        "MART203:SM-TOWER:events": {
+          "text": "[events] 内层和外层均可积。对 A∈G，用外层积分刻画将积分换为 ∫_A E[X∣H]，再因 A∈H 换为 ∫_A X。外层对 G 可测，唯一性给等式。取 A=Ω 得期望保持。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-TOWER:known": {
+          "text": "[known] E[X∣G] 已 H 可测且可积，条件期望不变性给反序嵌套的公式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 94
+        }
+      }
+    },
+    "MART203:SM-COMPLEXCE": {
+      "target_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "content_hash": "97d402e84c6d3b79ff1512749538fd5115ae8eba28c1b4b614c5b2a642f4a440",
+      "steps": {
+        "MART203:SM-COMPLEXCE:components": {
+          "text": "[components] 逐分量验证可积性与在 A∈G 的积分。复线性和共轭公式按实部、虚部运算得到；有界复因子与 X 的四项实乘积逐项用实因子提出，再组合。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-SQUARE": {
+      "target_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5",
+      "content_hash": "5bdcaf10244730a76b5b81acc8a5f36156e6ef5b284c59cd25424d0e1d257029",
+      "steps": {
+        "MART203:SM-SQUARE:tangents": {
+          "text": "[tangents] 对每个固定有理数 c（复情形取有理实部与虚部），|X|²≥2Re(X overline(c))−|c|²。两边可积，实条件期望保序，右边由线性及复值约定变为 2Re(Z overline(c))−|c|²。只用确定常数，未提出无界随机因子。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-SQUARE:sup": {
+          "text": "[sup] 在有理常数组合的共同满概率集上取上确界。由 |Z−c|²=|Z|²−2Re(Z overline(c))+|c|² 及稠密性，上确界为 |Z|²。对 Ω 积分得 L² 收缩。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 133
+        }
+      }
+    },
+    "MART203:SM-FINITE-CE": {
+      "target_id": "mg:dba0d164-9f28-5404-b22d-47f740340369",
+      "content_hash": "12eda87e6c2f7eafa8f5ba3298287cbae1124d98d0f68f1503447c0006cbcafb",
+      "steps": {
+        "MART203:SM-FINITE-CE:atoms": {
+          "text": "[atoms] 候选在正质量原子上取上述常数，零质量原子任取 0。将任意 G 事件分解成原子后，积分逐个相等，由唯一性识别。硬币树中每个第一枚原子有四个等质量后缀，联合 1/4，两个边际均 1/2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-DIFFERENCE": {
+      "target_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "content_hash": "3c55a5c58c1f08ac8bf393af1ed78c22a40206c24575deed4ef92db1f7a7076d",
+      "steps": {
+        "MART203:SM-DIFFERENCE:increment": {
+          "text": "[increment] M_{n−1} 对过去可测且可积。由线性与已知信息不变性，条件差分等于 E[M_n∣𝓕_{n−1}]−M_{n−1}；复情形分实虚部。加总是望远镜和。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-DIFFERENCE:iterate": {
+          "text": "[iterate] 对 Ω 积分用期望保持得期望方向。对较早 𝓕_k，逐时刻用塔性质与保序向后迭代，得到多步等式或不等式。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 89
+        }
+      }
+    },
+    "MART203:SM-TRANSFORM": {
+      "target_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "content_hash": "a3cc69a7ff25fb809f9919e3b1358b44d817dc8f2220e0916a30b6bd4e1e79ed",
+      "steps": {
+        "MART203:SM-TRANSFORM:factor": {
+          "text": "[factor] 各项适应，|H_kD_k|≤‖H_k‖∞|D_k| 给逐时刻可积。过去可测因子提出后，条件差分为 H_n E[D_n∣𝓕_{n−1}]，按差分刻画得结论。复情形用复值乘出；实非负时乘法保序。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-EXAMPLES": {
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "content_hash": "a321c7734bc7df580995100ba5af0f058f88748e8ff192954ebfccb1eb2cf91d",
+      "steps": {
+        "MART203:SM-EXAMPLES:walk": {
+          "text": "[walk] 由公平性与过去独立，E[ξ_n∣𝓕_{n−1}]=0。平方补偿的差分为 2S_{n−1}ξ_n+ξ_n²−1，第一项中 S_{n−1} 为有界过去可测因子，第二项恒零。逐时刻有界保证可积，差分刻画给两结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-EXAMPLES:closed": {
+          "text": "[closed] 每个 E[X∣𝓕_n] 适应可积，塔性质验证鞅条件。X_n=n 的条件差分恒为 1，故适应不保证鞅条件。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 112
+        }
+      }
+    },
+    "MART203:SM-ORTHOG": {
+      "target_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb",
+      "content_hash": "afec14dc9395522bd5fb01890b67e943a9d7ccd0dbe027187a585d8111a9ae6f",
+      "steps": {
+        "MART203:SM-ORTHOG:projection": {
+          "text": "[projection] 差分刻画给 E[D_j∣𝓕_{j−1}]=0。D_j∈L²，条件期望投影刻画使它正交于整个 L²(𝓕_{j−1})。较早 D_i 与 M₀ 属于该空间，复值用第一槽线性的积分配对；乘积可积由 Cauchy–Schwarz。这一路线不要求差分有界。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-L2-LIMIT": {
+      "target_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "content_hash": "ece1ef3caa9fe064fd9387fad1d847eca01b7326d52b87f3a95fba7ab014b1e1",
+      "steps": {
+        "MART203:SM-L2-LIMIT:cauchy": {
+          "text": "[cauchy] 二阶矩为初始能量加非负差分平方和；有界性使平方和收敛。任意 m≤n 的差的平方范数是尾和，故原列是 L² Cauchy 列。Riesz–Fischer 完备性给 L² 极限。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-L2-LIMIT:limit-conditional": {
+          "text": "[limit-conditional] 固定 n，多步鞅条件给 m≥n 时 E[M_m∣𝓕_n]=M_n。条件平方 Jensen 给 L² 收缩，令 m→∞ 得 M_n=E[M∞∣𝓕_n]。a.s. 收敛在另一个节点使用最大估计证明。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 98
+        }
+      }
+    },
+    "MART203:SM-BAD-PRODUCT": {
+      "target_id": "mg:ca840402-bd5a-53ad-a27a-1543b8ab069c",
+      "content_hash": "07e03a131c0ca5e571d436b70904dd5d13746b6f0e6dc862cfa57d76d40c2679",
+      "steps": {
+        "MART203:SM-BAD-PRODUCT:integrability": {
+          "text": "[integrability] 对 ε>0，从 ε 积到 1，分别得到 2(1−√ε) 和 −log ε。令 ε↓0，由单调收敛得到两个积分。已有条件期望的 L¹ 定义不接受这个乘积；这里没有排除另一套对非负扩展值的定义。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-STOPFIELD": {
+      "target_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "content_hash": "6b155ee348df8108e08dd1929b6cc42829a7e7a11e89e12a5f2f0c9824054fa9",
+      "steps": {
+        "MART203:SM-STOPFIELD:field": {
+          "text": "[field] 全集满足条件；取补集变成在 {τ≤n} 内的相对补；可数并可交换交集。若 σ≤τ，则 A∩{τ≤n}=(A∩{σ≤n})∩{τ≤n} 属于 𝓕_n。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-STOPFIELD:value": {
+          "text": "[value] 对 Borel 集 B，{X_τ∈B}∩{τ≤n} 是 k≤n 时 {τ=k}∩{X_k∈B} 的有限并，在 𝓕_n；原像本身可由所有有限 k 的可数并及 {τ=∞} 事件构造。τ≤N 时 |X_τ|≤Σ_{k=0}^N|X_k|。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 84
+        }
+      }
+    },
+    "MART203:SM-STOPPED": {
+      "target_id": "mg:c127ab03-7146-53fd-9ce6-bb77c89adabb",
+      "content_hash": "56ac75fe8efe954ea4e430b3554f3348053407accdf71494a9e1a3607cac4984",
+      "steps": {
+        "MART203:SM-STOPPED:indicator": {
+          "text": "[indicator] 逐点分 τ<n 和 τ≥n，得到增量恒等式。{τ≥n} 是 {τ≤n−1} 的补，属于 𝓕_{n−1}。因此停止过程是 M₀ 加上以有界非负可预测指标为因子的鞅变换。每一步是有限和，故适应且可积，保留等式或实值不等式方向。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-OST": {
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "content_hash": "8f7f64710179f9248fb244f2ea003e2562e3e1006601e4b659202a4fd3145829",
+      "steps": {
+        "MART203:SM-OST:expectation": {
+          "text": "[expectation] 停后 M^τ 保持鞅性或方向，并在确定时刻 N 等于 M_τ。利用期望恒定或单调性即可。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-OST:conditional": {
+          "text": "[conditional] M_σ 为 𝓕_σ 可测；两者有界时域下可积。对任意 A∈𝓕_σ，取差 M_τ−M_σ=Σ_{k=1}^N1_{σ<k≤τ}D_k。每项的测试因子 1_{A∩{σ≤k−1}∩{τ≥k}} 为 𝓕_{k−1} 可测且非负有界。积分逐项为零（或按方向 ≥0、≤0），因为 E[D_k∣𝓕_{k−1}] 有对应性质。由积分刻画与唯一性给鞅等式。对下鞅，若 E[M_τ−M_σ∣𝓕_σ]<0 有正概率，取该负集为 A 即矛盾；上鞅同理。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 60
+        }
+      }
+    },
+    "MART203:SM-OST-EXT": {
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "content_hash": "90f153f08a66d5a8ebb90fad03ade9fab65af8fdc8aa15db3da814c4e9015fa9",
+      "steps": {
+        "MART203:SM-OST-EXT:bounded-increments": {
+          "text": "[bounded-increments] 每个 τ∧n 都是有界停时，故 E[M_{n∧τ}]=E[M₀]。τ 有限处，停后列最终等于 M_τ。若增量一致有界，在共同满概率集有 |M_{n∧τ}|≤|M₀|+Cτ；支配可积，控制收敛给极限及期望。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-OST-EXT:uniform-integrability": {
+          "text": "[uniform-integrability] 记 Y_n=M_{n∧τ}。一致可积定义给 sup_n E|Y_n|<∞（固定一个截断水平拆分），Fatou 给 Y=M_τ 可积。令 c_K(y)=max(−K,min(K,y))。固定 K，对 c_K(Y_n) 用控制收敛；截断误差由一致可积统一控制，对 Y 的误差由其可积性趋零。先 n 后 K 得 EY_n→EY，并以同样估计得 L¹ 收敛。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 125
+        }
+      }
+    },
+    "MART203:SM-DOUBLING": {
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "content_hash": "1c456c7f75d15e0514523c987d11403f9f912146772cc91fef4c09153976b1fb",
+      "steps": {
+        "MART203:SM-DOUBLING:strategy": {
+          "text": "[strategy] 在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-DOUBLING:law": {
+          "text": "[law] 前 n 次均为负的概率 2⁻ⁿ，趋零，故 τ 有限 a.s.；对每个 n 仍为正，故无确定上界。τ=Σ_{n≥0}1_{τ>n}，单调收敛给 Eτ=Σ2⁻ⁿ=2。若在 k 赢，收益 −(2^{k−1}−1)+2^{k−1}=1，之后下注为 0；若到 n 未赢，累计亏 2ⁿ−1。于是 M_τ=1 a.s.，与初始期望 0 不同。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 97
+        },
+        "MART203:SM-DOUBLING:tails": {
+          "text": "[tails] 两点分布直接算 E[M_n]=(1−2⁻ⁿ)−(2ⁿ−1)2⁻ⁿ=0，E|M_n|=2(1−2⁻ⁿ)。对 K≥1，取 n 使 2ⁿ−1>K，则 E[|M_n|1_{|M_n|>K}]=(2ⁿ−1)2⁻ⁿ；n 继续增大使它趋 1。故统一尾部不能趋零。逐期下注有界不等于增量界独立于期数。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 269
+        }
+      }
+    },
+    "MART203:SM-NONSTOP": {
+      "target_id": "mg:ff67b8c7-1422-5b68-8b0d-b1361b5a1104",
+      "content_hash": "2d277f1b560bb0e07b219f7ec6d889fa43c18a01f0a33d37030add43700bc478",
+      "steps": {
+        "MART203:SM-NONSTOP:peek": {
+          "text": "[peek] 硬币模型 𝓕₀ 平凡，负面事件概率 1/2，所以它不可能属于 𝓕₀。两种结果的 S_ρ 值分别为 1 和 0，均值 1/2。停时条件正是限制不能凭未来信息选择停止。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:SM-DECOMPOSE": {
+      "target_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "content_hash": "3b77643641701ef4f90d306ae1398cb4715cc86ba097e853d4ebf48a9da5a8bc",
+      "steps": {
+        "MART203:SM-DECOMPOSE:construct": {
+          "text": "[construct] 由下鞅差分刻画，每个补偿增量 b_k 是非负、过去可测且可积的。对 n≥1，A_n 为前 n 个 b_k 的和，由滤过递增而为 𝓕_{n−1} 可测；在共同满概率集递增。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-DECOMPOSE:martingale": {
+          "text": "[martingale] 置 M=X−A。可积性和适应性逐项成立。由于 b_n 已对 𝓕_{n−1} 可测，其条件期望就是自身；用线性相减得 E[ΔM_n∣𝓕_{n−1}]=0。故 M 是鞅。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 99
+        },
+        "MART203:SM-DECOMPOSE:unique": {
+          "text": "[unique] 任意此类分解的 ΔA_n 已过去可测且可积，因为 A=X−M。对两端增量取条件期望，必得到同一个 b_n。A₀=0 固定累计和，故每个时刻 a.s. 唯一。时间可数，升级为不可区分。反过来若 M 为鞅且 A 递增可预测、可积，则 X 为下鞅。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 197
+        }
+      }
+    },
+    "MART203:SM-MAX": {
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "content_hash": "5fd298563a39d4a47fb8a5d67d9c0e5b6c4d115c5b421202f1730ec2685813f8",
+      "steps": {
+        "MART203:SM-MAX:absolute": {
+          "text": "[absolute] 对 k≤N，E[M_N∣𝓕_k]=M_k。定义过去可测相位 H=overline(M_k)/|M_k|，在 M_k=0 置 0。于是 Re(H M_k)=|M_k|。由有界因子提出与保序，|M_k|=E[Re(H M_N)∣𝓕_k]≤E[|M_N|∣𝓕_k]。实值可取符号。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-MAX:integrate": {
+          "text": "[integrate] Y²≤Σ|M_k|²，故 Y∈L²。以 Tonelli 对层蛋糕公式积分，E[Y²]=∫₀^∞2λP(Y≥λ)dλ≤2E[|M_N|Y]≤2‖M_N‖₂‖Y‖₂。若 ‖Y‖₂=0 已成立，否则除得结论。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 291
+        }
+      }
+    },
+    "MART203:SM-AS-LIMIT": {
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "content_hash": "32ba7dd7350ad92d3bd8ba784d95dd97e5ceb5e7d4396ada08ac6b68864a6f43",
+      "steps": {
+        "MART203:SM-AS-LIMIT:tail": {
+          "text": "[tail] L² Cauchy 性允许选递增 N_j，使 sup_{n≥N_j}E|M_n−M_{N_j}|²≤2^{−4j}。对位移鞅 (M_{N_j+k}−M_{N_j})_{k≥0} 和有限终点 n，Doob L² 界给最大值的平方期望≤4·2^{−4j}。用 Markov 界阈值 2^{−j}，再令 n→∞，事件从下增加，得概率≤4·2^{−2j}。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "MART203:SM-AS-LIMIT:almost-sure": {
+          "text": "[almost-sure] 右侧可求和，由第一 Borel–Cantelli，a.s. 对所有充分大 j，整个 N_j 后尾部与 M_{N_j} 的距离不超过 2^{−j}。原序列因而逐点 Cauchy。L² 收敛推出依概率收敛且有 a.s. 收敛到 M∞ 的子列；点态原序列极限只能同为 M∞。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 183
+        }
+      }
+    },
+    "MART203:definition:SM-PROCESS": {
+      "target_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "content_hash": "32f0a723902885d9718f9e02c8c216681bfec292bc9631a87ef968debb3fb1d7",
+      "steps": {
+        "MART203:definition:SM-PROCESS:K-CF7094F3C0": {
+          "text": "离散时间实或复过程是同一概率空间上的随机变量族 (X_n)_{n≥0}。滤过是 𝓕 的递增子 σ 代数列 (𝓕_n)。过程的自然滤过 𝓕_n^X=σ(X₀,…,X_n)；它是使该过程适应的最小滤过。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "MART203:definition:SM-PROCESS:PR-RV": {
+          "text": "离散时间实或复过程是同一概率空间上的随机变量族 (X_n)_{n≥0}。滤过是 𝓕 的递增子 σ 代数列 (𝓕_n)。过程的自然滤过 𝓕_n^X=σ(X₀,…,X_n)；它是使该过程适应的最小滤过。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:definition:SM-ADAPTED": {
+      "target_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "content_hash": "f70675290bee0f94f7861c2d29a82b421ede9b3b0c8fea6909d50f38a89f8e48",
+      "steps": {
+        "MART203:definition:SM-ADAPTED:SM-PROCESS": {
+          "text": "适应指每个 X_n 对 𝓕_n 可测。可预测指每个 H_n（n≥1）对 𝓕_{n−1} 可测；若定义 H₀，约定其对 𝓕₀ 可测。可积过程逐时刻属于 L¹；平方可积过程逐时刻属于 L²，并不要求统一的 L² 界。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:definition:SM-COMPLEXCE": {
+      "target_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "content_hash": "e89def38946440ebfe08b4cabdfd240d75ed44bea0a7be434ec2d1faa0976408",
+      "steps": {
+        "MART203:definition:SM-COMPLEXCE:PR-CE": {
+          "text": "X∈L¹(P;ℂ) 时将实部和虚部分别按已有条件期望定义。得到 G 可测复值可积代表，并保留积分刻画、唯一性、复线性、有界复因子提出及与共轭交换。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:definition:SM-MART": {
+      "target_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "content_hash": "fd32fe244f9e4b5f588ee55cf341cd65cf91e3bc8b523bea970400f151c3c87e",
+      "steps": {
+        "MART203:definition:SM-MART:PR-CE": {
+          "text": "相对于指定滤过，M 逐时刻可积且适应。对 n≥1，鞅满足 E[M_n∣𝓕_{n−1}]=M_{n−1}；实值下鞅用 ≥，上鞅用 ≤。复值仅定义等号情形。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        },
+        "MART203:definition:SM-MART:SM-ADAPTED": {
+          "text": "相对于指定滤过，M 逐时刻可积且适应。对 n≥1，鞅满足 E[M_n∣𝓕_{n−1}]=M_{n−1}；实值下鞅用 ≥，上鞅用 ≤。复值仅定义等号情形。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "MART203:definition:SM-TIME": {
+      "target_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "content_hash": "14e8965769ccceab2c22d6741b9764ff0daa214c38d7b3cb18560c1e7c197167",
+      "steps": {
+        "MART203:definition:SM-TIME:SM-PROCESS": {
+          "text": "τ:Ω→ℕ₀∪{∞} 为停时，当且仅当 {τ≤n}∈𝓕_n 对每个 n 成立。有界指存在确定 N 使 τ≤N a.s.，几乎处处有限指 P(τ<∞)=1。对停时 σ、τ，σ∧τ、σ∨τ 及 τ∧N 仍为停时。",
+          "path": [
+            "statement"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:f7d56efb-e56e-5876-97ff-4e0cbb298a17",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "strict_eligible": true,
+      "target_statement_hash": "f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "MART203:revision:PR-CEPROPS",
+      "step_id": "MART203:revision:PR-CEPROPS:candidates",
+      "step_text_hash": "e8413c6a56a6dc306c117299928119c8360e22c5e8a7535243509b89e83b72dd",
+      "conditions": [
+        "等式均a.s.；有界H保证可积"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:f7d56efb-e56e-5876-97ff-4e0cbb298a17",
+      "verification_level": "written_use_checked",
+      "actual_use": "令 Z_X、Z_Y 为条件期望。线性组合 G 可测且可积，在每个 A∈G 上积分分别线性，因此由 a.s. 唯一性得到线性。若 X 已 G 可测，X 自身满足刻画。若 X 独立于 G，则对每个 A∈G，先以 Borel 示性函数、再以单调简单逼近和正负部分得到 E[X1_A]=EX·P(A)。常数 EX 于是满足刻画。"
+    },
+    {
+      "relation_id": "mg:e4efbc2b-e999-56ca-a899-c22aa332b59b",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict_eligible": true,
+      "target_statement_hash": "aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "MART203:revision:PR-PROJECTION",
+      "step_id": "MART203:revision:PR-PROJECTION:closed",
+      "step_text_hash": "1807345e56c12f19b9536416dbdcd205512bc82b83a51c9e8ad19d05f326d26a",
+      "conditions": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:e4efbc2b-e999-56ca-a899-c22aa332b59b",
+      "verification_level": "written_use_checked",
+      "actual_use": "以 P 在 G 上的限制作为测度，Riesz–Fischer 给 L²(G) 完备。其自然映入 L²(𝓕) 等距且单射，因为两空间使用同一 a.s. 等价与同一积分；完备子空间在 L²(𝓕) 中闭。"
+    },
+    {
+      "relation_id": "mg:1b247a35-d3f2-535b-aa9a-bbb465e0e4af",
+      "source_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0",
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict_eligible": true,
+      "target_statement_hash": "aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "source_version_id": "mg:d4f8fdd8-f0a7-5c68-944a-6737667b81a0@0816e2f803bebb9f1e22be192e333810460c6001661b80dff875885cf6d13f02",
+      "route_id": "MART203:revision:PR-PROJECTION",
+      "step_id": "MART203:revision:PR-PROJECTION:identify",
+      "step_text_hash": "d3482e5b614362f9596935136da074066cfbd98fc096cd6d2a37b2aa45f13992",
+      "conditions": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:1b247a35-d3f2-535b-aa9a-bbb465e0e4af",
+      "verification_level": "written_use_checked",
+      "actual_use": "L²(𝓕) 以积分配对为 Hilbert 空间。闭子空间投影给唯一 Z∈L²(G) 且 X−Z⊥L²(G)。对 A∈G，1_A∈L²(G)，所以两者在 A 上积分相等。概率测度下 L²⊂L¹，故由存在性与唯一性识别 Z=E[X∣G]。复值时分别应用实虚部唯一性，内积第一槽线性。正交勾股式给最小平方误差。"
+    },
+    {
+      "relation_id": "mg:183119df-eae1-522b-91bd-5c9f600532c2",
+      "source_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8",
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict_eligible": true,
+      "target_statement_hash": "aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "source_version_id": "mg:29c5f164-2fcc-5589-84e0-042aeeb3d0d8@51804beeb21c69e30586e4020048c899a6ba2a1e30c8da3616b9595f72852b48",
+      "route_id": "MART203:revision:PR-PROJECTION",
+      "step_id": "MART203:revision:PR-PROJECTION:identify",
+      "step_text_hash": "d3482e5b614362f9596935136da074066cfbd98fc096cd6d2a37b2aa45f13992",
+      "conditions": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:183119df-eae1-522b-91bd-5c9f600532c2",
+      "verification_level": "written_use_checked",
+      "actual_use": "L²(𝓕) 以积分配对为 Hilbert 空间。闭子空间投影给唯一 Z∈L²(G) 且 X−Z⊥L²(G)。对 A∈G，1_A∈L²(G)，所以两者在 A 上积分相等。概率测度下 L²⊂L¹，故由存在性与唯一性识别 Z=E[X∣G]。复值时分别应用实虚部唯一性，内积第一槽线性。正交勾股式给最小平方误差。"
+    },
+    {
+      "relation_id": "mg:1d5023b3-282c-5688-8eb8-7b17ca344bef",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "strict_eligible": true,
+      "target_statement_hash": "aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "MART203:revision:PR-PROJECTION",
+      "step_id": "MART203:revision:PR-PROJECTION:identify",
+      "step_text_hash": "d3482e5b614362f9596935136da074066cfbd98fc096cd6d2a37b2aa45f13992",
+      "conditions": [
+        "a.e.商空间；G可测版本；X∈L²"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:1d5023b3-282c-5688-8eb8-7b17ca344bef",
+      "verification_level": "written_use_checked",
+      "actual_use": "L²(𝓕) 以积分配对为 Hilbert 空间。闭子空间投影给唯一 Z∈L²(G) 且 X−Z⊥L²(G)。对 A∈G，1_A∈L²(G)，所以两者在 A 上积分相等。概率测度下 L²⊂L¹，故由存在性与唯一性识别 Z=E[X∣G]。复值时分别应用实虚部唯一性，内积第一槽线性。正交勾股式给最小平方误差。"
+    },
+    {
+      "relation_id": "mg:223a2618-c07b-5f8a-a31a-43068d07bc1b",
+      "source_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "target_id": "mg:27ba2cd7-515f-5e7b-9cd5-b6c4a299164d",
+      "strict_eligible": true,
+      "target_statement_hash": "09bb9e68addb3486a584c3fb9e89de6c67ea8e1ffe63e6131dc3248251fcfb12",
+      "source_version_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112@1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "route_id": "MART203:SM-VERSION",
+      "step_id": "MART203:SM-VERSION:countable",
+      "step_text_hash": "0f058a12c5b74db20fb80b112114f62aea10886dd93963a3f1997329e47239f1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:223a2618-c07b-5f8a-a31a-43068d07bc1b",
+      "verification_level": "written_use_checked",
+      "actual_use": "异常事件是各时刻零测差异事件的可数并，仍为可测零集。反向是单个差异事件包含于同时差异事件。若空间不完备，不以任意改写零集代替验证版本自身的可测性。"
+    },
+    {
+      "relation_id": "mg:3b84e903-44da-5b85-8ebd-64f36f639d82",
+      "source_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "target_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "strict_eligible": true,
+      "target_statement_hash": "17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "source_version_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112@1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "route_id": "MART203:SM-COINS",
+      "step_id": "MART203:SM-COINS:cells",
+      "step_text_hash": "806cc35ec9749a5c7a122c2454f6e44c938338b04814f17ca14fc243c5caaaed",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "这是一条无限过程的显式模型；不调用无限乘积测度扩张。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:3b84e903-44da-5b85-8ebd-64f36f639d82",
+      "verification_level": "written_use_checked",
+      "actual_use": "第 n 层为 2ⁿ 个半开区间 [j/2ⁿ,(j+1)/2ⁿ)。每个前缀由一次等分继续编码 −1、+1，每个完整长度 n 的前缀恰对应一个区间，质量 2⁻ⁿ。半开规则固定二进制端点。任意有限坐标事件可在最长前缀层计数，概率是边际乘积；特别每个前缀原子被下一次抛掷均分，故与整个过去 σ 代数独立。"
+    },
+    {
+      "relation_id": "mg:72bd7308-2845-58b5-91a5-30d47972dadb",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "strict_eligible": true,
+      "target_statement_hash": "75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "MART203:SM-TOWER",
+      "step_id": "MART203:SM-TOWER:events",
+      "step_text_hash": "3a5c36c73b7b925921d130019c0f6f2fd85138d40560f2af50ff7b6a25d79ef2",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:72bd7308-2845-58b5-91a5-30d47972dadb",
+      "verification_level": "written_use_checked",
+      "actual_use": "内层和外层均可积。对 A∈G，用外层积分刻画将积分换为 ∫_A E[X∣H]，再因 A∈H 换为 ∫_A X。外层对 G 可测，唯一性给等式。取 A=Ω 得期望保持。"
+    },
+    {
+      "relation_id": "mg:56fdb042-7b74-5471-84de-da3ec3d7732d",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "strict_eligible": true,
+      "target_statement_hash": "75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-TOWER",
+      "step_id": "MART203:SM-TOWER:known",
+      "step_text_hash": "61346329c1d606970833caaeb830f95cf35a3a83295c489ede388262ae90e9a0",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:56fdb042-7b74-5471-84de-da3ec3d7732d",
+      "verification_level": "written_use_checked",
+      "actual_use": "E[X∣G] 已 H 可测且可积，条件期望不变性给反序嵌套的公式。"
+    },
+    {
+      "relation_id": "mg:bb9befa4-cbaf-501b-875e-1ca9d4e3944e",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "strict_eligible": true,
+      "target_statement_hash": "e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-COMPLEXCE",
+      "step_id": "MART203:SM-COMPLEXCE:components",
+      "step_text_hash": "97d402e84c6d3b79ff1512749538fd5115ae8eba28c1b4b614c5b2a642f4a440",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:bb9befa4-cbaf-501b-875e-1ca9d4e3944e",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐分量验证可积性与在 A∈G 的积分。复线性和共轭公式按实部、虚部运算得到；有界复因子与 X 的四项实乘积逐项用实因子提出，再组合。"
+    },
+    {
+      "relation_id": "mg:f31d5dfc-9804-5ddd-aafd-4e3388555db0",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5",
+      "strict_eligible": true,
+      "target_statement_hash": "992b3f6cecb22d2c2cb73b68fca029353178f836e71b05277ae2e4d4536b2d32",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-SQUARE",
+      "step_id": "MART203:SM-SQUARE:tangents",
+      "step_text_hash": "0c6b991f0fccdbacda5854c5dedebe7711d0595fa906967bb7935c864b4f6a60",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:f31d5dfc-9804-5ddd-aafd-4e3388555db0",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个固定有理数 c（复情形取有理实部与虚部），|X|²≥2Re(X overline(c))−|c|²。两边可积，实条件期望保序，右边由线性及复值约定变为 2Re(Z overline(c))−|c|²。只用确定常数，未提出无界随机因子。"
+    },
+    {
+      "relation_id": "mg:8319fc95-0b35-5abd-95e7-56bf12d01b6a",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5",
+      "strict_eligible": true,
+      "target_statement_hash": "992b3f6cecb22d2c2cb73b68fca029353178f836e71b05277ae2e4d4536b2d32",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "MART203:SM-SQUARE",
+      "step_id": "MART203:SM-SQUARE:tangents",
+      "step_text_hash": "0c6b991f0fccdbacda5854c5dedebe7711d0595fa906967bb7935c864b4f6a60",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:8319fc95-0b35-5abd-95e7-56bf12d01b6a",
+      "verification_level": "written_use_checked",
+      "actual_use": "对每个固定有理数 c（复情形取有理实部与虚部），|X|²≥2Re(X overline(c))−|c|²。两边可积，实条件期望保序，右边由线性及复值约定变为 2Re(Z overline(c))−|c|²。只用确定常数，未提出无界随机因子。"
+    },
+    {
+      "relation_id": "mg:87452076-3285-53af-bfea-b9e4bccdaf10",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5",
+      "strict_eligible": true,
+      "target_statement_hash": "992b3f6cecb22d2c2cb73b68fca029353178f836e71b05277ae2e4d4536b2d32",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "MART203:SM-SQUARE",
+      "step_id": "MART203:SM-SQUARE:sup",
+      "step_text_hash": "e76e0fed2a858fee7dd1048b8c0deecc9385a901f88007a145996e0bfd8e8c6f",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:87452076-3285-53af-bfea-b9e4bccdaf10",
+      "verification_level": "written_use_checked",
+      "actual_use": "在有理常数组合的共同满概率集上取上确界。由 |Z−c|²=|Z|²−2Re(Z overline(c))+|c|² 及稠密性，上确界为 |Z|²。对 Ω 积分得 L² 收缩。"
+    },
+    {
+      "relation_id": "mg:d4e0ee5b-a3aa-51f3-8997-1886c5f22cb0",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:dba0d164-9f28-5404-b22d-47f740340369",
+      "strict_eligible": true,
+      "target_statement_hash": "84d75f56b07b7085bdb4b1d443b7c9b5c9b2f556e6d5e53de7133e8cf290262b",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "MART203:SM-FINITE-CE",
+      "step_id": "MART203:SM-FINITE-CE:atoms",
+      "step_text_hash": "12eda87e6c2f7eafa8f5ba3298287cbae1124d98d0f68f1503447c0006cbcafb",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:d4e0ee5b-a3aa-51f3-8997-1886c5f22cb0",
+      "verification_level": "written_use_checked",
+      "actual_use": "候选在正质量原子上取上述常数，零质量原子任取 0。将任意 G 事件分解成原子后，积分逐个相等，由唯一性识别。硬币树中每个第一枚原子有四个等质量后缀，联合 1/4，两个边际均 1/2。"
+    },
+    {
+      "relation_id": "mg:02f8b86f-d7e1-533f-819f-50aac5a11c38",
+      "source_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "target_id": "mg:dba0d164-9f28-5404-b22d-47f740340369",
+      "strict_eligible": true,
+      "target_statement_hash": "84d75f56b07b7085bdb4b1d443b7c9b5c9b2f556e6d5e53de7133e8cf290262b",
+      "source_version_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521@17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "route_id": "MART203:SM-FINITE-CE",
+      "step_id": "MART203:SM-FINITE-CE:atoms",
+      "step_text_hash": "12eda87e6c2f7eafa8f5ba3298287cbae1124d98d0f68f1503447c0006cbcafb",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:02f8b86f-d7e1-533f-819f-50aac5a11c38",
+      "verification_level": "written_use_checked",
+      "actual_use": "候选在正质量原子上取上述常数，零质量原子任取 0。将任意 G 事件分解成原子后，积分逐个相等，由唯一性识别。硬币树中每个第一枚原子有四个等质量后缀，联合 1/4，两个边际均 1/2。"
+    },
+    {
+      "relation_id": "mg:21fbbb44-3271-58f4-8520-9dad4bf761f6",
+      "source_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "target_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "strict_eligible": true,
+      "target_statement_hash": "64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "source_version_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e@f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "route_id": "MART203:SM-DIFFERENCE",
+      "step_id": "MART203:SM-DIFFERENCE:increment",
+      "step_text_hash": "bb4b9e9bccef1cfc201734aae5ecdfda3840175124a66c40c562644af1b6d58c",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:21fbbb44-3271-58f4-8520-9dad4bf761f6",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_{n−1} 对过去可测且可积。由线性与已知信息不变性，条件差分等于 E[M_n∣𝓕_{n−1}]−M_{n−1}；复情形分实虚部。加总是望远镜和。"
+    },
+    {
+      "relation_id": "mg:6e995488-baef-5753-80b4-41b63741cdad",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "strict_eligible": true,
+      "target_statement_hash": "64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-DIFFERENCE",
+      "step_id": "MART203:SM-DIFFERENCE:increment",
+      "step_text_hash": "bb4b9e9bccef1cfc201734aae5ecdfda3840175124a66c40c562644af1b6d58c",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:6e995488-baef-5753-80b4-41b63741cdad",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_{n−1} 对过去可测且可积。由线性与已知信息不变性，条件差分等于 E[M_n∣𝓕_{n−1}]−M_{n−1}；复情形分实虚部。加总是望远镜和。"
+    },
+    {
+      "relation_id": "mg:afd71aae-1d23-557f-9a28-907ab65c05e4",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "strict_eligible": true,
+      "target_statement_hash": "64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "MART203:SM-DIFFERENCE",
+      "step_id": "MART203:SM-DIFFERENCE:increment",
+      "step_text_hash": "bb4b9e9bccef1cfc201734aae5ecdfda3840175124a66c40c562644af1b6d58c",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:afd71aae-1d23-557f-9a28-907ab65c05e4",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_{n−1} 对过去可测且可积。由线性与已知信息不变性，条件差分等于 E[M_n∣𝓕_{n−1}]−M_{n−1}；复情形分实虚部。加总是望远镜和。"
+    },
+    {
+      "relation_id": "mg:844429ee-bde8-59f5-ab25-60f11a322334",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "strict_eligible": true,
+      "target_statement_hash": "64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "MART203:SM-DIFFERENCE",
+      "step_id": "MART203:SM-DIFFERENCE:iterate",
+      "step_text_hash": "7933f4067602c850fd29f576b317a7cc4af41fc5b85f5204ce00483979f07174",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:844429ee-bde8-59f5-ab25-60f11a322334",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Ω 积分用期望保持得期望方向。对较早 𝓕_k，逐时刻用塔性质与保序向后迭代，得到多步等式或不等式。"
+    },
+    {
+      "relation_id": "mg:67f869c3-485f-51c9-b300-ed44cd6761be",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "strict_eligible": true,
+      "target_statement_hash": "be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "MART203:SM-TRANSFORM",
+      "step_id": "MART203:SM-TRANSFORM:factor",
+      "step_text_hash": "a3cc69a7ff25fb809f9919e3b1358b44d817dc8f2220e0916a30b6bd4e1e79ed",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:67f869c3-485f-51c9-b300-ed44cd6761be",
+      "verification_level": "written_use_checked",
+      "actual_use": "各项适应，|H_kD_k|≤‖H_k‖∞|D_k| 给逐时刻可积。过去可测因子提出后，条件差分为 H_n E[D_n∣𝓕_{n−1}]，按差分刻画得结论。复情形用复值乘出；实非负时乘法保序。"
+    },
+    {
+      "relation_id": "mg:312acab6-16ce-5293-b419-9ba47c7ac21f",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "strict_eligible": true,
+      "target_statement_hash": "be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-TRANSFORM",
+      "step_id": "MART203:SM-TRANSFORM:factor",
+      "step_text_hash": "a3cc69a7ff25fb809f9919e3b1358b44d817dc8f2220e0916a30b6bd4e1e79ed",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:312acab6-16ce-5293-b419-9ba47c7ac21f",
+      "verification_level": "written_use_checked",
+      "actual_use": "各项适应，|H_kD_k|≤‖H_k‖∞|D_k| 给逐时刻可积。过去可测因子提出后，条件差分为 H_n E[D_n∣𝓕_{n−1}]，按差分刻画得结论。复情形用复值乘出；实非负时乘法保序。"
+    },
+    {
+      "relation_id": "mg:a1bdd827-986d-5a11-9557-a895960e7d4a",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "strict_eligible": true,
+      "target_statement_hash": "be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-TRANSFORM",
+      "step_id": "MART203:SM-TRANSFORM:factor",
+      "step_text_hash": "a3cc69a7ff25fb809f9919e3b1358b44d817dc8f2220e0916a30b6bd4e1e79ed",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:a1bdd827-986d-5a11-9557-a895960e7d4a",
+      "verification_level": "written_use_checked",
+      "actual_use": "各项适应，|H_kD_k|≤‖H_k‖∞|D_k| 给逐时刻可积。过去可测因子提出后，条件差分为 H_n E[D_n∣𝓕_{n−1}]，按差分刻画得结论。复情形用复值乘出；实非负时乘法保序。"
+    },
+    {
+      "relation_id": "mg:b7b34b18-ff26-500c-8432-2eee4216946c",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "strict_eligible": true,
+      "target_statement_hash": "be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "MART203:SM-TRANSFORM",
+      "step_id": "MART203:SM-TRANSFORM:factor",
+      "step_text_hash": "a3cc69a7ff25fb809f9919e3b1358b44d817dc8f2220e0916a30b6bd4e1e79ed",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:b7b34b18-ff26-500c-8432-2eee4216946c",
+      "verification_level": "written_use_checked",
+      "actual_use": "各项适应，|H_kD_k|≤‖H_k‖∞|D_k| 给逐时刻可积。过去可测因子提出后，条件差分为 H_n E[D_n∣𝓕_{n−1}]，按差分刻画得结论。复情形用复值乘出；实非负时乘法保序。"
+    },
+    {
+      "relation_id": "mg:501696bc-2d83-5158-853a-a7ec813bf305",
+      "source_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "strict_eligible": true,
+      "target_statement_hash": "d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "source_version_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521@17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "route_id": "MART203:SM-EXAMPLES",
+      "step_id": "MART203:SM-EXAMPLES:walk",
+      "step_text_hash": "8b4442007681893512893f672961159ee8a3d58f8d989f0751f90b2f86c89e41",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:501696bc-2d83-5158-853a-a7ec813bf305",
+      "verification_level": "written_use_checked",
+      "actual_use": "由公平性与过去独立，E[ξ_n∣𝓕_{n−1}]=0。平方补偿的差分为 2S_{n−1}ξ_n+ξ_n²−1，第一项中 S_{n−1} 为有界过去可测因子，第二项恒零。逐时刻有界保证可积，差分刻画给两结论。"
+    },
+    {
+      "relation_id": "mg:0ca8abbc-de79-57cf-828e-52533da96829",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "strict_eligible": true,
+      "target_statement_hash": "d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-EXAMPLES",
+      "step_id": "MART203:SM-EXAMPLES:walk",
+      "step_text_hash": "8b4442007681893512893f672961159ee8a3d58f8d989f0751f90b2f86c89e41",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:0ca8abbc-de79-57cf-828e-52533da96829",
+      "verification_level": "written_use_checked",
+      "actual_use": "由公平性与过去独立，E[ξ_n∣𝓕_{n−1}]=0。平方补偿的差分为 2S_{n−1}ξ_n+ξ_n²−1，第一项中 S_{n−1} 为有界过去可测因子，第二项恒零。逐时刻有界保证可积，差分刻画给两结论。"
+    },
+    {
+      "relation_id": "mg:af5fe3d3-4472-5b8f-a299-99139a8dd15c",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "strict_eligible": true,
+      "target_statement_hash": "d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-EXAMPLES",
+      "step_id": "MART203:SM-EXAMPLES:walk",
+      "step_text_hash": "8b4442007681893512893f672961159ee8a3d58f8d989f0751f90b2f86c89e41",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:af5fe3d3-4472-5b8f-a299-99139a8dd15c",
+      "verification_level": "written_use_checked",
+      "actual_use": "由公平性与过去独立，E[ξ_n∣𝓕_{n−1}]=0。平方补偿的差分为 2S_{n−1}ξ_n+ξ_n²−1，第一项中 S_{n−1} 为有界过去可测因子，第二项恒零。逐时刻有界保证可积，差分刻画给两结论。"
+    },
+    {
+      "relation_id": "mg:8b72b24d-cdce-5d33-a1fd-f496d9cf9281",
+      "source_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc",
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "strict_eligible": true,
+      "target_statement_hash": "d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "source_version_id": "mg:df0b234b-423b-580e-8ed9-358b66edfcbc@75de53f607dc5ae0b97f4a04f391e8ad775b04812704d17f420b41a6ee7d78c3",
+      "route_id": "MART203:SM-EXAMPLES",
+      "step_id": "MART203:SM-EXAMPLES:closed",
+      "step_text_hash": "6a3b3676960bbf09d00950633c115e503d18b1a03dbd49dd53be716f59584399",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:8b72b24d-cdce-5d33-a1fd-f496d9cf9281",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个 E[X∣𝓕_n] 适应可积，塔性质验证鞅条件。X_n=n 的条件差分恒为 1，故适应不保证鞅条件。"
+    },
+    {
+      "relation_id": "mg:2314c960-3677-572a-bf21-6b588ec22f9e",
+      "source_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "target_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "strict_eligible": true,
+      "target_statement_hash": "d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "source_version_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e@f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "route_id": "MART203:SM-EXAMPLES",
+      "step_id": "MART203:SM-EXAMPLES:closed",
+      "step_text_hash": "6a3b3676960bbf09d00950633c115e503d18b1a03dbd49dd53be716f59584399",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:2314c960-3677-572a-bf21-6b588ec22f9e",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个 E[X∣𝓕_n] 适应可积，塔性质验证鞅条件。X_n=n 的条件差分恒为 1，故适应不保证鞅条件。"
+    },
+    {
+      "relation_id": "mg:0ae6a6f7-85a6-5271-9e48-da2104fae808",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb",
+      "strict_eligible": true,
+      "target_statement_hash": "df2778b9d50038b8eda1b50bd90516a9b22e618cbae5230e5182629dbf6a4d9a",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-ORTHOG",
+      "step_id": "MART203:SM-ORTHOG:projection",
+      "step_text_hash": "866a22621803b6a0bc61ee70d2e38610bc87024d8292d0d9ee5a08ea3e5f60a0",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "所有 M_n∈L²；实或复。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:0ae6a6f7-85a6-5271-9e48-da2104fae808",
+      "verification_level": "written_use_checked",
+      "actual_use": "差分刻画给 E[D_j∣𝓕_{j−1}]=0。D_j∈L²，条件期望投影刻画使它正交于整个 L²(𝓕_{j−1})。较早 D_i 与 M₀ 属于该空间，复值用第一槽线性的积分配对；乘积可积由 Cauchy–Schwarz。这一路线不要求差分有界。"
+    },
+    {
+      "relation_id": "mg:6b14ad87-6045-5c1a-85f6-1692a2dd8fea",
+      "source_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631",
+      "target_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb",
+      "strict_eligible": true,
+      "target_statement_hash": "df2778b9d50038b8eda1b50bd90516a9b22e618cbae5230e5182629dbf6a4d9a",
+      "source_version_id": "mg:76653d2e-28e0-591f-81ca-ee47435bc631@aa5ed21f8ba097bdca902dfc09d9830f84f754cdf53815d1a725ea60db0dade1",
+      "route_id": "MART203:SM-ORTHOG",
+      "step_id": "MART203:SM-ORTHOG:projection",
+      "step_text_hash": "866a22621803b6a0bc61ee70d2e38610bc87024d8292d0d9ee5a08ea3e5f60a0",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "所有 M_n∈L²；实或复。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:6b14ad87-6045-5c1a-85f6-1692a2dd8fea",
+      "verification_level": "written_use_checked",
+      "actual_use": "差分刻画给 E[D_j∣𝓕_{j−1}]=0。D_j∈L²，条件期望投影刻画使它正交于整个 L²(𝓕_{j−1})。较早 D_i 与 M₀ 属于该空间，复值用第一槽线性的积分配对；乘积可积由 Cauchy–Schwarz。这一路线不要求差分有界。"
+    },
+    {
+      "relation_id": "mg:35a9ebd1-bebd-518a-af81-00eb88f465bd",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb",
+      "strict_eligible": true,
+      "target_statement_hash": "df2778b9d50038b8eda1b50bd90516a9b22e618cbae5230e5182629dbf6a4d9a",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "MART203:SM-ORTHOG",
+      "step_id": "MART203:SM-ORTHOG:projection",
+      "step_text_hash": "866a22621803b6a0bc61ee70d2e38610bc87024d8292d0d9ee5a08ea3e5f60a0",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "所有 M_n∈L²；实或复。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:35a9ebd1-bebd-518a-af81-00eb88f465bd",
+      "verification_level": "written_use_checked",
+      "actual_use": "差分刻画给 E[D_j∣𝓕_{j−1}]=0。D_j∈L²，条件期望投影刻画使它正交于整个 L²(𝓕_{j−1})。较早 D_i 与 M₀ 属于该空间，复值用第一槽线性的积分配对；乘积可积由 Cauchy–Schwarz。这一路线不要求差分有界。"
+    },
+    {
+      "relation_id": "mg:63183be6-b910-569a-92a1-e5a9070744c1",
+      "source_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb",
+      "target_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "strict_eligible": true,
+      "target_statement_hash": "2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "source_version_id": "mg:877deb28-2e6f-5b38-b8ea-edfa4bde17fb@df2778b9d50038b8eda1b50bd90516a9b22e618cbae5230e5182629dbf6a4d9a",
+      "route_id": "MART203:SM-L2-LIMIT",
+      "step_id": "MART203:SM-L2-LIMIT:cauchy",
+      "step_text_hash": "54328c20afea929fbac8a6d8f3084db8aa5586dbfc02a3f34094a84564c2a0e1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实或复鞅，逐时刻 L² 且二阶矩一致有界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:63183be6-b910-569a-92a1-e5a9070744c1",
+      "verification_level": "written_use_checked",
+      "actual_use": "二阶矩为初始能量加非负差分平方和；有界性使平方和收敛。任意 m≤n 的差的平方范数是尾和，故原列是 L² Cauchy 列。Riesz–Fischer 完备性给 L² 极限。"
+    },
+    {
+      "relation_id": "mg:b81f21e5-6aec-5bb6-ad4e-4915bc951d7b",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "strict_eligible": true,
+      "target_statement_hash": "2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "MART203:SM-L2-LIMIT",
+      "step_id": "MART203:SM-L2-LIMIT:cauchy",
+      "step_text_hash": "54328c20afea929fbac8a6d8f3084db8aa5586dbfc02a3f34094a84564c2a0e1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实或复鞅，逐时刻 L² 且二阶矩一致有界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:b81f21e5-6aec-5bb6-ad4e-4915bc951d7b",
+      "verification_level": "written_use_checked",
+      "actual_use": "二阶矩为初始能量加非负差分平方和；有界性使平方和收敛。任意 m≤n 的差的平方范数是尾和，故原列是 L² Cauchy 列。Riesz–Fischer 完备性给 L² 极限。"
+    },
+    {
+      "relation_id": "mg:c2b7c639-34f0-51bd-9de2-910bcd727a7e",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "strict_eligible": true,
+      "target_statement_hash": "2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-L2-LIMIT",
+      "step_id": "MART203:SM-L2-LIMIT:limit-conditional",
+      "step_text_hash": "32862b50447ad76bfd68f865688423b804018d0a1c2c9284120b6618bf8f8beb",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实或复鞅，逐时刻 L² 且二阶矩一致有界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:c2b7c639-34f0-51bd-9de2-910bcd727a7e",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n，多步鞅条件给 m≥n 时 E[M_m∣𝓕_n]=M_n。条件平方 Jensen 给 L² 收缩，令 m→∞ 得 M_n=E[M∞∣𝓕_n]。a.s. 收敛在另一个节点使用最大估计证明。"
+    },
+    {
+      "relation_id": "mg:d9b43c21-252e-5013-bbc6-788523c39a53",
+      "source_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5",
+      "target_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "strict_eligible": true,
+      "target_statement_hash": "2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "source_version_id": "mg:3ae16abb-487b-52f8-8d13-2d7561cfb1b5@992b3f6cecb22d2c2cb73b68fca029353178f836e71b05277ae2e4d4536b2d32",
+      "route_id": "MART203:SM-L2-LIMIT",
+      "step_id": "MART203:SM-L2-LIMIT:limit-conditional",
+      "step_text_hash": "32862b50447ad76bfd68f865688423b804018d0a1c2c9284120b6618bf8f8beb",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实或复鞅，逐时刻 L² 且二阶矩一致有界。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:d9b43c21-252e-5013-bbc6-788523c39a53",
+      "verification_level": "written_use_checked",
+      "actual_use": "固定 n，多步鞅条件给 m≥n 时 E[M_m∣𝓕_n]=M_n。条件平方 Jensen 给 L² 收缩，令 m→∞ 得 M_n=E[M∞∣𝓕_n]。a.s. 收敛在另一个节点使用最大估计证明。"
+    },
+    {
+      "relation_id": "mg:e144ec3d-c178-57a2-8779-25c501050019",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:ca840402-bd5a-53ad-a27a-1543b8ab069c",
+      "strict_eligible": true,
+      "target_statement_hash": "a855ef19ceeda83e8014ae13f99351cb2293c8b0f78a4272a569a69c78c7e1ac",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MART203:SM-BAD-PRODUCT",
+      "step_id": "MART203:SM-BAD-PRODUCT:integrability",
+      "step_text_hash": "07e03a131c0ca5e571d436b70904dd5d13746b6f0e6dc862cfa57d76d40c2679",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:e144ec3d-c178-57a2-8779-25c501050019",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 ε>0，从 ε 积到 1，分别得到 2(1−√ε) 和 −log ε。令 ε↓0，由单调收敛得到两个积分。已有条件期望的 L¹ 定义不接受这个乘积；这里没有排除另一套对非负扩展值的定义。"
+    },
+    {
+      "relation_id": "mg:d83ddc74-c1a7-5269-9ce4-069e9f8bd04e",
+      "source_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523",
+      "target_id": "mg:ca840402-bd5a-53ad-a27a-1543b8ab069c",
+      "strict_eligible": true,
+      "target_statement_hash": "a855ef19ceeda83e8014ae13f99351cb2293c8b0f78a4272a569a69c78c7e1ac",
+      "source_version_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523@d8d3a1c7d74056b8a67d451e915abf9364aba2f8cf8f677b54e491d558d37ebe",
+      "route_id": "MART203:SM-BAD-PRODUCT",
+      "step_id": "MART203:SM-BAD-PRODUCT:integrability",
+      "step_text_hash": "07e03a131c0ca5e571d436b70904dd5d13746b6f0e6dc862cfa57d76d40c2679",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:d83ddc74-c1a7-5269-9ce4-069e9f8bd04e",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 ε>0，从 ε 积到 1，分别得到 2(1−√ε) 和 −log ε。令 ε↓0，由单调收敛得到两个积分。已有条件期望的 L¹ 定义不接受这个乘积；这里没有排除另一套对非负扩展值的定义。"
+    },
+    {
+      "relation_id": "mg:949c472a-a8dc-5f61-916b-341e40363734",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "strict_eligible": true,
+      "target_statement_hash": "b9e8fd948d7a81e919d014a986dd7de60e4a9063f8fe8be50dc8ef27648904da",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "MART203:SM-STOPFIELD",
+      "step_id": "MART203:SM-STOPFIELD:field",
+      "step_text_hash": "0c8898a8a59df7ece90460088700eb8bc3f360e62759501915ed8091d92e4507",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:949c472a-a8dc-5f61-916b-341e40363734",
+      "verification_level": "written_use_checked",
+      "actual_use": "全集满足条件；取补集变成在 {τ≤n} 内的相对补；可数并可交换交集。若 σ≤τ，则 A∩{τ≤n}=(A∩{σ≤n})∩{τ≤n} 属于 𝓕_n。"
+    },
+    {
+      "relation_id": "mg:b327dec4-139d-5742-bce3-1325b3656a5e",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "strict_eligible": true,
+      "target_statement_hash": "b9e8fd948d7a81e919d014a986dd7de60e4a9063f8fe8be50dc8ef27648904da",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "MART203:SM-STOPFIELD",
+      "step_id": "MART203:SM-STOPFIELD:value",
+      "step_text_hash": "655d50430fcb24b3a578503f20a64b25c6677bb6d18c08612094818a2a1bf64a",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:b327dec4-139d-5742-bce3-1325b3656a5e",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 Borel 集 B，{X_τ∈B}∩{τ≤n} 是 k≤n 时 {τ=k}∩{X_k∈B} 的有限并，在 𝓕_n；原像本身可由所有有限 k 的可数并及 {τ=∞} 事件构造。τ≤N 时 |X_τ|≤Σ_{k=0}^N|X_k|。"
+    },
+    {
+      "relation_id": "mg:2f7674de-380d-5116-b9a6-65c9efe86cfa",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:c127ab03-7146-53fd-9ce6-bb77c89adabb",
+      "strict_eligible": true,
+      "target_statement_hash": "97577e2872b6f4b45e665b7556dd45a6acb56f32e209d083d275b5de87ad46b7",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "MART203:SM-STOPPED",
+      "step_id": "MART203:SM-STOPPED:indicator",
+      "step_text_hash": "56ac75fe8efe954ea4e430b3554f3348053407accdf71494a9e1a3607cac4984",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "不要求 τ 本身有限或可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:2f7674de-380d-5116-b9a6-65c9efe86cfa",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐点分 τ<n 和 τ≥n，得到增量恒等式。{τ≥n} 是 {τ≤n−1} 的补，属于 𝓕_{n−1}。因此停止过程是 M₀ 加上以有界非负可预测指标为因子的鞅变换。每一步是有限和，故适应且可积，保留等式或实值不等式方向。"
+    },
+    {
+      "relation_id": "mg:376992c4-6c8c-5e99-ab45-65962d649e60",
+      "source_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "target_id": "mg:c127ab03-7146-53fd-9ce6-bb77c89adabb",
+      "strict_eligible": true,
+      "target_statement_hash": "97577e2872b6f4b45e665b7556dd45a6acb56f32e209d083d275b5de87ad46b7",
+      "source_version_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b@be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "route_id": "MART203:SM-STOPPED",
+      "step_id": "MART203:SM-STOPPED:indicator",
+      "step_text_hash": "56ac75fe8efe954ea4e430b3554f3348053407accdf71494a9e1a3607cac4984",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "不要求 τ 本身有限或可积。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:376992c4-6c8c-5e99-ab45-65962d649e60",
+      "verification_level": "written_use_checked",
+      "actual_use": "逐点分 τ<n 和 τ≥n，得到增量恒等式。{τ≥n} 是 {τ≤n−1} 的补，属于 𝓕_{n−1}。因此停止过程是 M₀ 加上以有界非负可预测指标为因子的鞅变换。每一步是有限和，故适应且可积，保留等式或实值不等式方向。"
+    },
+    {
+      "relation_id": "mg:cae9403c-6835-5f84-b1db-914d8fcfa0d8",
+      "source_id": "mg:c127ab03-7146-53fd-9ce6-bb77c89adabb",
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "strict_eligible": true,
+      "target_statement_hash": "6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "source_version_id": "mg:c127ab03-7146-53fd-9ce6-bb77c89adabb@97577e2872b6f4b45e665b7556dd45a6acb56f32e209d083d275b5de87ad46b7",
+      "route_id": "MART203:SM-OST",
+      "step_id": "MART203:SM-OST:expectation",
+      "step_text_hash": "bb60e2bdf99f73fdd1d9c8f329ece299d4f9d2d9e84bf84465cf5547488b1c47",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "可取逐点 0≤σ≤τ≤N；a.s. 版本可用 τ′=τ∧N 与 σ′=σ∧τ′ 归约。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:cae9403c-6835-5f84-b1db-914d8fcfa0d8",
+      "verification_level": "written_use_checked",
+      "actual_use": "停后 M^τ 保持鞅性或方向，并在确定时刻 N 等于 M_τ。利用期望恒定或单调性即可。"
+    },
+    {
+      "relation_id": "mg:0a9801fe-31a9-5384-8622-24606824aa85",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "strict_eligible": true,
+      "target_statement_hash": "6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-OST",
+      "step_id": "MART203:SM-OST:expectation",
+      "step_text_hash": "bb60e2bdf99f73fdd1d9c8f329ece299d4f9d2d9e84bf84465cf5547488b1c47",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "可取逐点 0≤σ≤τ≤N；a.s. 版本可用 τ′=τ∧N 与 σ′=σ∧τ′ 归约。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:0a9801fe-31a9-5384-8622-24606824aa85",
+      "verification_level": "written_use_checked",
+      "actual_use": "停后 M^τ 保持鞅性或方向，并在确定时刻 N 等于 M_τ。利用期望恒定或单调性即可。"
+    },
+    {
+      "relation_id": "mg:a499b964-a5bc-513b-94a2-2789697f0901",
+      "source_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156",
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "strict_eligible": true,
+      "target_statement_hash": "6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "source_version_id": "mg:0028757a-3ce0-50ba-a8ba-25fff42d5156@b9e8fd948d7a81e919d014a986dd7de60e4a9063f8fe8be50dc8ef27648904da",
+      "route_id": "MART203:SM-OST",
+      "step_id": "MART203:SM-OST:conditional",
+      "step_text_hash": "9e6ce26db66ce54950f5e6d504657111094377006ecb9a59f7cef1b206d265a6",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "可取逐点 0≤σ≤τ≤N；a.s. 版本可用 τ′=τ∧N 与 σ′=σ∧τ′ 归约。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:a499b964-a5bc-513b-94a2-2789697f0901",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_σ 为 𝓕_σ 可测；两者有界时域下可积。对任意 A∈𝓕_σ，取差 M_τ−M_σ=Σ_{k=1}^N1_{σ<k≤τ}D_k。每项的测试因子 1_{A∩{σ≤k−1}∩{τ≥k}} 为 𝓕_{k−1} 可测且非负有界。积分逐项为零（或按方向 ≥0、≤0），因为 E[D_k∣𝓕_{k−1}] 有对应性质。由积分刻画与唯一性给鞅等式。对下鞅，若 E[M_τ−M_σ∣𝓕_σ]<0 有正概率，取该负集为 A 即矛盾；上鞅同理。"
+    },
+    {
+      "relation_id": "mg:9c9edad2-f720-5913-81d7-a24c2686f196",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "strict_eligible": true,
+      "target_statement_hash": "6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "MART203:SM-OST",
+      "step_id": "MART203:SM-OST:conditional",
+      "step_text_hash": "9e6ce26db66ce54950f5e6d504657111094377006ecb9a59f7cef1b206d265a6",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "可取逐点 0≤σ≤τ≤N；a.s. 版本可用 τ′=τ∧N 与 σ′=σ∧τ′ 归约。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:9c9edad2-f720-5913-81d7-a24c2686f196",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_σ 为 𝓕_σ 可测；两者有界时域下可积。对任意 A∈𝓕_σ，取差 M_τ−M_σ=Σ_{k=1}^N1_{σ<k≤τ}D_k。每项的测试因子 1_{A∩{σ≤k−1}∩{τ≥k}} 为 𝓕_{k−1} 可测且非负有界。积分逐项为零（或按方向 ≥0、≤0），因为 E[D_k∣𝓕_{k−1}] 有对应性质。由积分刻画与唯一性给鞅等式。对下鞅，若 E[M_τ−M_σ∣𝓕_σ]<0 有正概率，取该负集为 A 即矛盾；上鞅同理。"
+    },
+    {
+      "relation_id": "mg:6b23aa84-94bd-5c0a-a46e-fe396edf46f8",
+      "source_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637",
+      "target_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "strict_eligible": true,
+      "target_statement_hash": "6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "source_version_id": "mg:2340f9e8-1eb7-5517-8b2e-361c7296c637@f3da592a8fb116be43d5c74945e170aa0bbe9d1a1a82c21a43002b9e32f7b3b1",
+      "route_id": "MART203:SM-OST",
+      "step_id": "MART203:SM-OST:conditional",
+      "step_text_hash": "9e6ce26db66ce54950f5e6d504657111094377006ecb9a59f7cef1b206d265a6",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "可取逐点 0≤σ≤τ≤N；a.s. 版本可用 τ′=τ∧N 与 σ′=σ∧τ′ 归约。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:6b23aa84-94bd-5c0a-a46e-fe396edf46f8",
+      "verification_level": "written_use_checked",
+      "actual_use": "M_σ 为 𝓕_σ 可测；两者有界时域下可积。对任意 A∈𝓕_σ，取差 M_τ−M_σ=Σ_{k=1}^N1_{σ<k≤τ}D_k。每项的测试因子 1_{A∩{σ≤k−1}∩{τ≥k}} 为 𝓕_{k−1} 可测且非负有界。积分逐项为零（或按方向 ≥0、≤0），因为 E[D_k∣𝓕_{k−1}] 有对应性质。由积分刻画与唯一性给鞅等式。对下鞅，若 E[M_τ−M_σ∣𝓕_σ]<0 有正概率，取该负集为 A 即矛盾；上鞅同理。"
+    },
+    {
+      "relation_id": "mg:c7d83846-33ac-5a26-9406-bd37d4b39494",
+      "source_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:94df95fd-f8a0-58d0-96bb-5e2064e23bb4@6e8920b5da6bdc7976ff21446f1bce0708de2e2fa5b9870a23ea6ff52777d3a7",
+      "route_id": "MART203:SM-OST-EXT",
+      "step_id": "MART203:SM-OST-EXT:bounded-increments",
+      "step_text_hash": "2efcaf9cd13f284a99131a619e55582a0804ea1fbe9c95c45cc32d601b00bc78",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui"
+      ],
+      "review_id": "MART203:mg:c7d83846-33ac-5a26-9406-bd37d4b39494",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个 τ∧n 都是有界停时，故 E[M_{n∧τ}]=E[M₀]。τ 有限处，停后列最终等于 M_τ。若增量一致有界，在共同满概率集有 |M_{n∧τ}|≤|M₀|+Cτ；支配可积，控制收敛给极限及期望。"
+    },
+    {
+      "relation_id": "mg:eba5b080-e08a-5e70-b19b-5dd300710daa",
+      "source_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:df39a3b5-ff7e-5e96-b7e7-6792a09d7742@3a0388f39a26eebdf6262c5d07bfc8c7c9170bf499f43c12d37f44427c6cb230",
+      "route_id": "MART203:SM-OST-EXT",
+      "step_id": "MART203:SM-OST-EXT:bounded-increments",
+      "step_text_hash": "2efcaf9cd13f284a99131a619e55582a0804ea1fbe9c95c45cc32d601b00bc78",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui"
+      ],
+      "review_id": "MART203:mg:eba5b080-e08a-5e70-b19b-5dd300710daa",
+      "verification_level": "written_use_checked",
+      "actual_use": "每个 τ∧n 都是有界停时，故 E[M_{n∧τ}]=E[M₀]。τ 有限处，停后列最终等于 M_τ。若增量一致有界，在共同满概率集有 |M_{n∧τ}|≤|M₀|+Cτ；支配可积，控制收敛给极限及期望。"
+    },
+    {
+      "relation_id": "mg:0b87c5df-cf09-5d33-a7fe-d262c87517af",
+      "source_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d@c714f52f2fd1199029842975f75b5c6d483ef8c0050fa6b2d059a348c983d3aa",
+      "route_id": "MART203:SM-OST-EXT",
+      "step_id": "MART203:SM-OST-EXT:uniform-integrability",
+      "step_text_hash": "c3a311e3beec8374d9cdbc73028451c4533c10e393853a079a84ee2768891b56",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui"
+      ],
+      "review_id": "MART203:mg:0b87c5df-cf09-5d33-a7fe-d262c87517af",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Y_n=M_{n∧τ}。一致可积定义给 sup_n E|Y_n|<∞（固定一个截断水平拆分），Fatou 给 Y=M_τ 可积。令 c_K(y)=max(−K,min(K,y))。固定 K，对 c_K(Y_n) 用控制收敛；截断误差由一致可积统一控制，对 Y 的误差由其可积性趋零。先 n 后 K 得 EY_n→EY，并以同样估计得 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:301ea6cb-e2a0-512a-8d68-ba0f38bff868",
+      "source_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387",
+      "target_id": "mg:7a56b456-bbef-5cab-bca4-25f8e3797cd7",
+      "strict_eligible": true,
+      "target_statement_hash": "90fe982f6e8e663a8b894d571f8737dd85e3eb4d7868e7c481b27dfa230ed7cc",
+      "source_version_id": "mg:b8dd37d8-9fc5-5a08-a231-78f0b1b18387@70d513bcc4486f95aa5ddc243051721884579e1033446e8a7ec0c163e176c24d",
+      "route_id": "MART203:SM-OST-EXT",
+      "step_id": "MART203:SM-OST-EXT:uniform-integrability",
+      "step_text_hash": "c3a311e3beec8374d9cdbc73028451c4533c10e393853a079a84ee2768891b56",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。",
+        "只需满足两种额外条件之一。两种路线都从有界停时过渡。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ui"
+      ],
+      "review_id": "MART203:mg:301ea6cb-e2a0-512a-8d68-ba0f38bff868",
+      "verification_level": "written_use_checked",
+      "actual_use": "记 Y_n=M_{n∧τ}。一致可积定义给 sup_n E|Y_n|<∞（固定一个截断水平拆分），Fatou 给 Y=M_τ 可积。令 c_K(y)=max(−K,min(K,y))。固定 K，对 c_K(Y_n) 用控制收敛；截断误差由一致可积统一控制，对 Y 的误差由其可积性趋零。先 n 后 K 得 EY_n→EY，并以同样估计得 L¹ 收敛。"
+    },
+    {
+      "relation_id": "mg:547b5471-77e0-58e3-a4da-331166033fbc",
+      "source_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521@17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:strategy",
+      "step_text_hash": "3a80b78322a8f35ad6292341ca6d201b7b06e4a23d415f51193dd9824b71f37b",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:547b5471-77e0-58e3-a4da-331166033fbc",
+      "verification_level": "written_use_checked",
+      "actual_use": "在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。"
+    },
+    {
+      "relation_id": "mg:49989c40-a7c6-537c-b753-7604e54c3d23",
+      "source_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f@d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:strategy",
+      "step_text_hash": "3a80b78322a8f35ad6292341ca6d201b7b06e4a23d415f51193dd9824b71f37b",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:49989c40-a7c6-537c-b753-7604e54c3d23",
+      "verification_level": "written_use_checked",
+      "actual_use": "在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。"
+    },
+    {
+      "relation_id": "mg:870a377b-7c3c-5174-adf2-a68b17c42adb",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:strategy",
+      "step_text_hash": "3a80b78322a8f35ad6292341ca6d201b7b06e4a23d415f51193dd9824b71f37b",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:870a377b-7c3c-5174-adf2-a68b17c42adb",
+      "verification_level": "written_use_checked",
+      "actual_use": "在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。"
+    },
+    {
+      "relation_id": "mg:1eda5612-143b-5e4c-b9bf-667f2317f33a",
+      "source_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:932c52c5-0b38-50a1-b30b-923a6c7b876b@be4e5ea2fe6b31aa8eff3d5ae1b4d7ceb5d587e77ea024cb1409ffa1bcee2d5f",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:strategy",
+      "step_text_hash": "3a80b78322a8f35ad6292341ca6d201b7b06e4a23d415f51193dd9824b71f37b",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:1eda5612-143b-5e4c-b9bf-667f2317f33a",
+      "verification_level": "written_use_checked",
+      "actual_use": "在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。"
+    },
+    {
+      "relation_id": "mg:befb3331-4fa8-576b-8ea1-bc34fba0590a",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:strategy",
+      "step_text_hash": "3a80b78322a8f35ad6292341ca6d201b7b06e4a23d415f51193dd9824b71f37b",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:befb3331-4fa8-576b-8ea1-bc34fba0590a",
+      "verification_level": "written_use_checked",
+      "actual_use": "在自然滤过下 {τ≤n} 为前 n 次中出现 +1 的事件，故 τ 停时。下注因子逐时刻有界且可预测，公平随机游走的鞅变换给 M 为可积鞅。每个固定 n 的均值为 0。"
+    },
+    {
+      "relation_id": "mg:0463e5eb-c408-51d4-b3e0-6b2a0de7e5d7",
+      "source_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:5e306870-7031-5da0-8d11-1cda7a859b6b@038fb18e8edf9d84123b4f50b28715180c8b7240abc582fa293f92ef5ab12a83",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:law",
+      "step_text_hash": "73e47e562b2bc2e487ad03da9d719cc7816c0d8a69852107e6fde28ea9a4c0b8",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:0463e5eb-c408-51d4-b3e0-6b2a0de7e5d7",
+      "verification_level": "written_use_checked",
+      "actual_use": "前 n 次均为负的概率 2⁻ⁿ，趋零，故 τ 有限 a.s.；对每个 n 仍为正，故无确定上界。τ=Σ_{n≥0}1_{τ>n}，单调收敛给 Eτ=Σ2⁻ⁿ=2。若在 k 赢，收益 −(2^{k−1}−1)+2^{k−1}=1，之后下注为 0；若到 n 未赢，累计亏 2ⁿ−1。于是 M_τ=1 a.s.，与初始期望 0 不同。"
+    },
+    {
+      "relation_id": "mg:b0d2980f-cbfc-5ce1-b009-e38e4f1f4765",
+      "source_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d",
+      "target_id": "mg:b6ef2330-dd27-5c34-8474-0e17eb87334b",
+      "strict_eligible": true,
+      "target_statement_hash": "b775cd30512aa5d65e825f231089d59063b679082cd6b9ccca27c6dcd3a4c224",
+      "source_version_id": "mg:55df616f-bb9e-54cb-a94b-1b20617e2b5d@c714f52f2fd1199029842975f75b5c6d483ef8c0050fa6b2d059a348c983d3aa",
+      "route_id": "MART203:SM-DOUBLING",
+      "step_id": "MART203:SM-DOUBLING:tails",
+      "step_text_hash": "3ea4d8f3723fa6cb902441abb45c7e9bd03c317060e30f66cab655b18edc6232",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:b0d2980f-cbfc-5ce1-b009-e38e4f1f4765",
+      "verification_level": "written_use_checked",
+      "actual_use": "两点分布直接算 E[M_n]=(1−2⁻ⁿ)−(2ⁿ−1)2⁻ⁿ=0，E|M_n|=2(1−2⁻ⁿ)。对 K≥1，取 n 使 2ⁿ−1>K，则 E[|M_n|1_{|M_n|>K}]=(2ⁿ−1)2⁻ⁿ；n 继续增大使它趋 1。故统一尾部不能趋零。逐期下注有界不等于增量界独立于期数。"
+    },
+    {
+      "relation_id": "mg:b7c9f7fb-5dc7-5862-828e-bb6018d25ecc",
+      "source_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521",
+      "target_id": "mg:ff67b8c7-1422-5b68-8b0d-b1361b5a1104",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dcb561c6fda348334b5b6e1e905956df10c6bac47c6f47002990e2849a4d62",
+      "source_version_id": "mg:34d2d740-b3e6-5171-8596-8fd5a013b521@17a31dd68672b72721565b08f657e61c8008cac8f1231f41972a7b92c850de7e",
+      "route_id": "MART203:SM-NONSTOP",
+      "step_id": "MART203:SM-NONSTOP:peek",
+      "step_text_hash": "2d277f1b560bb0e07b219f7ec6d889fa43c18a01f0a33d37030add43700bc478",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:b7c9f7fb-5dc7-5862-828e-bb6018d25ecc",
+      "verification_level": "written_use_checked",
+      "actual_use": "硬币模型 𝓕₀ 平凡，负面事件概率 1/2，所以它不可能属于 𝓕₀。两种结果的 S_ρ 值分别为 1 和 0，均值 1/2。停时条件正是限制不能凭未来信息选择停止。"
+    },
+    {
+      "relation_id": "mg:cc5a0088-bdef-531c-8f41-72ccf7a89737",
+      "source_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "target_id": "mg:ff67b8c7-1422-5b68-8b0d-b1361b5a1104",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dcb561c6fda348334b5b6e1e905956df10c6bac47c6f47002990e2849a4d62",
+      "source_version_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3@84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "route_id": "MART203:SM-NONSTOP",
+      "step_id": "MART203:SM-NONSTOP:peek",
+      "step_text_hash": "2d277f1b560bb0e07b219f7ec6d889fa43c18a01f0a33d37030add43700bc478",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:cc5a0088-bdef-531c-8f41-72ccf7a89737",
+      "verification_level": "written_use_checked",
+      "actual_use": "硬币模型 𝓕₀ 平凡，负面事件概率 1/2，所以它不可能属于 𝓕₀。两种结果的 S_ρ 值分别为 1 和 0，均值 1/2。停时条件正是限制不能凭未来信息选择停止。"
+    },
+    {
+      "relation_id": "mg:b236f1b8-95ed-57af-8654-2b0a6b7e7be0",
+      "source_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f",
+      "target_id": "mg:ff67b8c7-1422-5b68-8b0d-b1361b5a1104",
+      "strict_eligible": true,
+      "target_statement_hash": "a3dcb561c6fda348334b5b6e1e905956df10c6bac47c6f47002990e2849a4d62",
+      "source_version_id": "mg:dcded16b-8dfc-5824-96b7-d3f0f6dbbe2f@d2b7c9ea4c597c8028a7611ebb10570361308865b823ec3d46868dff432a6984",
+      "route_id": "MART203:SM-NONSTOP",
+      "step_id": "MART203:SM-NONSTOP:peek",
+      "step_text_hash": "2d277f1b560bb0e07b219f7ec6d889fa43c18a01f0a33d37030add43700bc478",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:b236f1b8-95ed-57af-8654-2b0a6b7e7be0",
+      "verification_level": "written_use_checked",
+      "actual_use": "硬币模型 𝓕₀ 平凡，负面事件概率 1/2，所以它不可能属于 𝓕₀。两种结果的 S_ρ 值分别为 1 和 0，均值 1/2。停时条件正是限制不能凭未来信息选择停止。"
+    },
+    {
+      "relation_id": "mg:7f281496-8b92-59c1-a5ef-ab3ca9528d9f",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "strict_eligible": true,
+      "target_statement_hash": "0d8ebeeab6229f6ec020af27d9f3a5ef8b62cc06090753bee9fc7d0251e45622",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-DECOMPOSE",
+      "step_id": "MART203:SM-DECOMPOSE:construct",
+      "step_text_hash": "b121ab737c605d35518d341453a6f0c3cd9fece85cee7d1dbd5a251559e951d1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:doob"
+      ],
+      "review_id": "MART203:mg:7f281496-8b92-59c1-a5ef-ab3ca9528d9f",
+      "verification_level": "written_use_checked",
+      "actual_use": "由下鞅差分刻画，每个补偿增量 b_k 是非负、过去可测且可积的。对 n≥1，A_n 为前 n 个 b_k 的和，由滤过递增而为 𝓕_{n−1} 可测；在共同满概率集递增。"
+    },
+    {
+      "relation_id": "mg:8e5a459e-8984-59a4-a9f6-d67684da452d",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "strict_eligible": true,
+      "target_statement_hash": "0d8ebeeab6229f6ec020af27d9f3a5ef8b62cc06090753bee9fc7d0251e45622",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "MART203:SM-DECOMPOSE",
+      "step_id": "MART203:SM-DECOMPOSE:construct",
+      "step_text_hash": "b121ab737c605d35518d341453a6f0c3cd9fece85cee7d1dbd5a251559e951d1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:doob"
+      ],
+      "review_id": "MART203:mg:8e5a459e-8984-59a4-a9f6-d67684da452d",
+      "verification_level": "written_use_checked",
+      "actual_use": "由下鞅差分刻画，每个补偿增量 b_k 是非负、过去可测且可积的。对 n≥1，A_n 为前 n 个 b_k 的和，由滤过递增而为 𝓕_{n−1} 可测；在共同满概率集递增。"
+    },
+    {
+      "relation_id": "mg:ba5230f2-c84e-5375-bff7-90be4b9dab80",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "strict_eligible": true,
+      "target_statement_hash": "0d8ebeeab6229f6ec020af27d9f3a5ef8b62cc06090753bee9fc7d0251e45622",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-DECOMPOSE",
+      "step_id": "MART203:SM-DECOMPOSE:martingale",
+      "step_text_hash": "978826eb0dcb3f606a7d8b744aaa1c1d787280fb5f1ef837003c9ccbd9c31bf1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:doob"
+      ],
+      "review_id": "MART203:mg:ba5230f2-c84e-5375-bff7-90be4b9dab80",
+      "verification_level": "written_use_checked",
+      "actual_use": "置 M=X−A。可积性和适应性逐项成立。由于 b_n 已对 𝓕_{n−1} 可测，其条件期望就是自身；用线性相减得 E[ΔM_n∣𝓕_{n−1}]=0。故 M 是鞅。"
+    },
+    {
+      "relation_id": "mg:80b8cf87-ae7b-5b3c-b28b-d2198a9b5f0c",
+      "source_id": "mg:27ba2cd7-515f-5e7b-9cd5-b6c4a299164d",
+      "target_id": "mg:04a2df99-95d9-599e-bf6a-02405debc826",
+      "strict_eligible": true,
+      "target_statement_hash": "0d8ebeeab6229f6ec020af27d9f3a5ef8b62cc06090753bee9fc7d0251e45622",
+      "source_version_id": "mg:27ba2cd7-515f-5e7b-9cd5-b6c4a299164d@09bb9e68addb3486a584c3fb9e89de6c67ea8e1ffe63e6131dc3248251fcfb12",
+      "route_id": "MART203:SM-DECOMPOSE",
+      "step_id": "MART203:SM-DECOMPOSE:unique",
+      "step_text_hash": "94df00cab722c6b029eaeec829d9d057f39e17008718eb20950e2900fb7927e4",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "实值；上下鞅的不等式只在有序实值意义使用。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:doob"
+      ],
+      "review_id": "MART203:mg:80b8cf87-ae7b-5b3c-b28b-d2198a9b5f0c",
+      "verification_level": "written_use_checked",
+      "actual_use": "任意此类分解的 ΔA_n 已过去可测且可积，因为 A=X−M。对两端增量取条件期望，必得到同一个 b_n。A₀=0 固定累计和，故每个时刻 a.s. 唯一。时间可数，升级为不可区分。反过来若 M 为鞅且 A 递增可预测、可积，则 X 为下鞅。"
+    },
+    {
+      "relation_id": "mg:38e13c74-1634-520a-ad29-d07e65571cdb",
+      "source_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4",
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "strict_eligible": true,
+      "target_statement_hash": "c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "source_version_id": "mg:6c82c960-7ab5-5214-a013-fa0376912bf4@64d9161b763dd1319fc225935b633f4035241e5f160eb9d4fc33f3ac9cb75a30",
+      "route_id": "MART203:SM-MAX",
+      "step_id": "MART203:SM-MAX:absolute",
+      "step_text_hash": "1ae2c7ddfd066949b9ada649c95c69e760623d67d56c3172d7f0bc9e933242f1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "N 为确定有限整数，M 逐时刻 L²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:38e13c74-1634-520a-ad29-d07e65571cdb",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 k≤N，E[M_N∣𝓕_k]=M_k。定义过去可测相位 H=overline(M_k)/|M_k|，在 M_k=0 置 0。于是 Re(H M_k)=|M_k|。由有界因子提出与保序，|M_k|=E[Re(H M_N)∣𝓕_k]≤E[|M_N|∣𝓕_k]。实值可取符号。"
+    },
+    {
+      "relation_id": "mg:671ded5b-3ea7-5b45-ba82-3a5b42e5dd81",
+      "source_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "strict_eligible": true,
+      "target_statement_hash": "c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "source_version_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037@e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "route_id": "MART203:SM-MAX",
+      "step_id": "MART203:SM-MAX:absolute",
+      "step_text_hash": "1ae2c7ddfd066949b9ada649c95c69e760623d67d56c3172d7f0bc9e933242f1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "N 为确定有限整数，M 逐时刻 L²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:671ded5b-3ea7-5b45-ba82-3a5b42e5dd81",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 k≤N，E[M_N∣𝓕_k]=M_k。定义过去可测相位 H=overline(M_k)/|M_k|，在 M_k=0 置 0。于是 Re(H M_k)=|M_k|。由有界因子提出与保序，|M_k|=E[Re(H M_N)∣𝓕_k]≤E[|M_N|∣𝓕_k]。实值可取符号。"
+    },
+    {
+      "relation_id": "mg:7af3ffea-009d-5b3b-abb5-2f653c877847",
+      "source_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1",
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "strict_eligible": true,
+      "target_statement_hash": "c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "source_version_id": "mg:6e30244f-3f56-5eef-af81-dc13f7ae9fe1@f4a91e4002e39d23fbd9e94b8624a2a75777aabe75de1eb52f91bb3e10a66783",
+      "route_id": "MART203:SM-MAX",
+      "step_id": "MART203:SM-MAX:absolute",
+      "step_text_hash": "1ae2c7ddfd066949b9ada649c95c69e760623d67d56c3172d7f0bc9e933242f1",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "N 为确定有限整数，M 逐时刻 L²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:7af3ffea-009d-5b3b-abb5-2f653c877847",
+      "verification_level": "written_use_checked",
+      "actual_use": "对 k≤N，E[M_N∣𝓕_k]=M_k。定义过去可测相位 H=overline(M_k)/|M_k|，在 M_k=0 置 0。于是 Re(H M_k)=|M_k|。由有界因子提出与保序，|M_k|=E[Re(H M_N)∣𝓕_k]≤E[|M_N|∣𝓕_k]。实值可取符号。"
+    },
+    {
+      "relation_id": "mg:761349fa-0f4a-5146-948d-ccf4fa13e282",
+      "source_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e",
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "strict_eligible": true,
+      "target_statement_hash": "c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "source_version_id": "mg:346a749e-f1f7-5af4-b57f-9bc2bea7dd3e@642390d29890d7cdf39054bf3676157ae238d2c4cb66b09c31a532350fb7a16c",
+      "route_id": "MART203:SM-MAX",
+      "step_id": "MART203:SM-MAX:integrate",
+      "step_text_hash": "e2e9dc665a53d17b4a51ec8377195778966a17ee812a5bce156c878f4c73446f",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "N 为确定有限整数，M 逐时刻 L²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:761349fa-0f4a-5146-948d-ccf4fa13e282",
+      "verification_level": "written_use_checked",
+      "actual_use": "Y²≤Σ|M_k|²，故 Y∈L²。以 Tonelli 对层蛋糕公式积分，E[Y²]=∫₀^∞2λP(Y≥λ)dλ≤2E[|M_N|Y]≤2‖M_N‖₂‖Y‖₂。若 ‖Y‖₂=0 已成立，否则除得结论。"
+    },
+    {
+      "relation_id": "mg:c8ede318-7765-5247-9d22-1dc0fcc1edff",
+      "source_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9",
+      "target_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "strict_eligible": true,
+      "target_statement_hash": "c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "source_version_id": "mg:2eca052c-933a-5bd2-8303-cd5277428aa9@922e6ede10b3d09326be3aee7a19045004a72edbf7c44a38402c4b9611d67f4c",
+      "route_id": "MART203:SM-MAX",
+      "step_id": "MART203:SM-MAX:integrate",
+      "step_text_hash": "e2e9dc665a53d17b4a51ec8377195778966a17ee812a5bce156c878f4c73446f",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "N 为确定有限整数，M 逐时刻 L²。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:c8ede318-7765-5247-9d22-1dc0fcc1edff",
+      "verification_level": "written_use_checked",
+      "actual_use": "Y²≤Σ|M_k|²，故 Y∈L²。以 Tonelli 对层蛋糕公式积分，E[Y²]=∫₀^∞2λP(Y≥λ)dλ≤2E[|M_N|Y]≤2‖M_N‖₂‖Y‖₂。若 ‖Y‖₂=0 已成立，否则除得结论。"
+    },
+    {
+      "relation_id": "mg:4fb9d4ea-821c-5962-a80d-8ea314c06415",
+      "source_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:acfc400b-ec4e-579c-8345-dbd98cf2be02@2f277e242b804f22794a7d0f59a9db13682a1529801879fdeb2188a55a9415a1",
+      "route_id": "MART203:SM-AS-LIMIT",
+      "step_id": "MART203:SM-AS-LIMIT:tail",
+      "step_text_hash": "a9016640c2fcaa7b1591e2e05de4ad14d5e29f0fc863d33485cbc04b99f9b561",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:4fb9d4ea-821c-5962-a80d-8ea314c06415",
+      "verification_level": "written_use_checked",
+      "actual_use": "L² Cauchy 性允许选递增 N_j，使 sup_{n≥N_j}E|M_n−M_{N_j}|²≤2^{−4j}。对位移鞅 (M_{N_j+k}−M_{N_j})_{k≥0} 和有限终点 n，Doob L² 界给最大值的平方期望≤4·2^{−4j}。用 Markov 界阈值 2^{−j}，再令 n→∞，事件从下增加，得概率≤4·2^{−2j}。"
+    },
+    {
+      "relation_id": "mg:3c7f08cc-1d23-5b1f-a6c0-7f72956b4c5d",
+      "source_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:990df3e8-1e14-587d-ac20-d87a33647cd6@c71d7216531e8f38bb0bcf524f49d747f209ae64ca0e8be1bab0be90994b387f",
+      "route_id": "MART203:SM-AS-LIMIT",
+      "step_id": "MART203:SM-AS-LIMIT:tail",
+      "step_text_hash": "a9016640c2fcaa7b1591e2e05de4ad14d5e29f0fc863d33485cbc04b99f9b561",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:3c7f08cc-1d23-5b1f-a6c0-7f72956b4c5d",
+      "verification_level": "written_use_checked",
+      "actual_use": "L² Cauchy 性允许选递增 N_j，使 sup_{n≥N_j}E|M_n−M_{N_j}|²≤2^{−4j}。对位移鞅 (M_{N_j+k}−M_{N_j})_{k≥0} 和有限终点 n，Doob L² 界给最大值的平方期望≤4·2^{−4j}。用 Markov 界阈值 2^{−j}，再令 n→∞，事件从下增加，得概率≤4·2^{−2j}。"
+    },
+    {
+      "relation_id": "mg:815a54c4-971c-51a5-94ac-5a5f6e16799c",
+      "source_id": "mg:8e0ab95a-7e7d-544f-96a3-70b559e4afdc",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:8e0ab95a-7e7d-544f-96a3-70b559e4afdc@09891715bb3d9896019892cece3e386cd58b37c9e40269ee95743ad43595e1a6",
+      "route_id": "MART203:SM-AS-LIMIT",
+      "step_id": "MART203:SM-AS-LIMIT:almost-sure",
+      "step_text_hash": "d9e040569f7b6619c23b260c73b7a84e8aea29cdd938ce429dfd8332013acb8e",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:815a54c4-971c-51a5-94ac-5a5f6e16799c",
+      "verification_level": "written_use_checked",
+      "actual_use": "右侧可求和，由第一 Borel–Cantelli，a.s. 对所有充分大 j，整个 N_j 后尾部与 M_{N_j} 的距离不超过 2^{−j}。原序列因而逐点 Cauchy。L² 收敛推出依概率收敛且有 a.s. 收敛到 M∞ 的子列；点态原序列极限只能同为 M∞。"
+    },
+    {
+      "relation_id": "mg:3879618b-46d7-5038-81af-149887e5f656",
+      "source_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f",
+      "target_id": "mg:6d69f189-5901-5c8d-a975-60681c63be71",
+      "strict_eligible": true,
+      "target_statement_hash": "50ccc453bbfb2f772b0fecbc289a94cd43b1970de3a9300f3f983de4f3671840",
+      "source_version_id": "mg:3dab76b3-7f4d-5aa6-82be-f6c49b3e5e4f@3291b6bb2a82caeaf1682a39c0e17e5e50d8212bb5e9e04bfe8161c718e210e9",
+      "route_id": "MART203:SM-AS-LIMIT",
+      "step_id": "MART203:SM-AS-LIMIT:almost-sure",
+      "step_text_hash": "d9e040569f7b6619c23b260c73b7a84e8aea29cdd938ce429dfd8332013acb8e",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。",
+        "L² 有界鞅；一般 L² 收敛序列不能替代鞅假设。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "mart:l2"
+      ],
+      "review_id": "MART203:mg:3879618b-46d7-5038-81af-149887e5f656",
+      "verification_level": "written_use_checked",
+      "actual_use": "右侧可求和，由第一 Borel–Cantelli，a.s. 对所有充分大 j，整个 N_j 后尾部与 M_{N_j} 的距离不超过 2^{−j}。原序列因而逐点 Cauchy。L² 收敛推出依概率收敛且有 a.s. 收敛到 M∞ 的子列；点态原序列极限只能同为 M∞。"
+    },
+    {
+      "relation_id": "mg:bade8727-68bf-5012-b44f-a89d6151571a",
+      "source_id": "mg:cf7094f3-c069-5548-9a9a-00e0850489be",
+      "target_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "strict_eligible": true,
+      "target_statement_hash": "1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "source_version_id": "mg:cf7094f3-c069-5548-9a9a-00e0850489be@7e7fe70af7c28b617d185bd9b735b1a0808188bcbe38695db7363c5a9eeb58cf",
+      "route_id": "MART203:definition:SM-PROCESS",
+      "step_id": "MART203:definition:SM-PROCESS:K-CF7094F3C0",
+      "step_text_hash": "32f0a723902885d9718f9e02c8c216681bfec292bc9631a87ef968debb3fb1d7",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:bade8727-68bf-5012-b44f-a89d6151571a",
+      "verification_level": "definition_checked",
+      "actual_use": "过程和滤过以概率空间为定义环境。"
+    },
+    {
+      "relation_id": "mg:05a29423-902e-528d-a716-345a53d21c70",
+      "source_id": "mg:b6671bcf-c0c8-5e5f-a8aa-68b3c560c6f3",
+      "target_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "strict_eligible": true,
+      "target_statement_hash": "1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "source_version_id": "mg:b6671bcf-c0c8-5e5f-a8aa-68b3c560c6f3@bdd9e186e78efecbcf5f47305e17c64efecc9eb4fe9a1afb2f93aaaf5e9c5f5f",
+      "route_id": "MART203:definition:SM-PROCESS",
+      "step_id": "MART203:definition:SM-PROCESS:PR-RV",
+      "step_text_hash": "32f0a723902885d9718f9e02c8c216681bfec292bc9631a87ef968debb3fb1d7",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:05a29423-902e-528d-a716-345a53d21c70",
+      "verification_level": "definition_checked",
+      "actual_use": "每一时刻的值是一个随机变量。"
+    },
+    {
+      "relation_id": "mg:e0892e40-602c-5fd8-8823-7a44aae3a508",
+      "source_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "target_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "strict_eligible": true,
+      "target_statement_hash": "a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "source_version_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112@1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "route_id": "MART203:definition:SM-ADAPTED",
+      "step_id": "MART203:definition:SM-ADAPTED:SM-PROCESS",
+      "step_text_hash": "f70675290bee0f94f7861c2d29a82b421ede9b3b0c8fea6909d50f38a89f8e48",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:e0892e40-602c-5fd8-8823-7a44aae3a508",
+      "verification_level": "definition_checked",
+      "actual_use": "对过程的各时刻按给定滤过判断可测性。"
+    },
+    {
+      "relation_id": "mg:633224b0-af0a-5b39-bb00-ff9494d9c132",
+      "source_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523",
+      "target_id": "mg:6b1e89bd-504b-57a7-9659-9e530bd57037",
+      "strict_eligible": true,
+      "target_statement_hash": "e8734d103f3e935df9140a274bed2c0e5ab3cefe0d7d8fab38de54251993d802",
+      "source_version_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523@d8d3a1c7d74056b8a67d451e915abf9364aba2f8cf8f677b54e491d558d37ebe",
+      "route_id": "MART203:definition:SM-COMPLEXCE",
+      "step_id": "MART203:definition:SM-COMPLEXCE:PR-CE",
+      "step_text_hash": "e89def38946440ebfe08b4cabdfd240d75ed44bea0a7be434ec2d1faa0976408",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:ce"
+      ],
+      "review_id": "MART203:mg:633224b0-af0a-5b39-bb00-ff9494d9c132",
+      "verification_level": "definition_checked",
+      "actual_use": "复值定义对实部和虚部分别调用既有条件期望。"
+    },
+    {
+      "relation_id": "mg:89681292-d6df-55fc-a869-26c93c293563",
+      "source_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523",
+      "target_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "source_version_id": "mg:e21b2058-ac74-5a61-8741-1a349147a523@d8d3a1c7d74056b8a67d451e915abf9364aba2f8cf8f677b54e491d558d37ebe",
+      "route_id": "MART203:definition:SM-MART",
+      "step_id": "MART203:definition:SM-MART:PR-CE",
+      "step_text_hash": "fd32fe244f9e4b5f588ee55cf341cd65cf91e3bc8b523bea970400f151c3c87e",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:89681292-d6df-55fc-a869-26c93c293563",
+      "verification_level": "definition_checked",
+      "actual_use": "鞅条件比较过去 σ 代数下的条件期望与前一项。"
+    },
+    {
+      "relation_id": "mg:8b60950c-226a-5532-82c5-f47e62f88f42",
+      "source_id": "mg:f3fbf231-de70-5970-888f-542297dfba97",
+      "target_id": "mg:aff04a39-5040-5bfb-8aef-5cdc074aa44e",
+      "strict_eligible": true,
+      "target_statement_hash": "f9a7a8191ece9cc1c42f593b3a59a44792ac30dc3684783f632dd87a26480857",
+      "source_version_id": "mg:f3fbf231-de70-5970-888f-542297dfba97@a23f74027999dc50df8fb5ca89c549e403d4bbd869adcc82c12bff791044873e",
+      "route_id": "MART203:definition:SM-MART",
+      "step_id": "MART203:definition:SM-MART:SM-ADAPTED",
+      "step_text_hash": "fd32fe244f9e4b5f588ee55cf341cd65cf91e3bc8b523bea970400f151c3c87e",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:mart"
+      ],
+      "review_id": "MART203:mg:8b60950c-226a-5532-82c5-f47e62f88f42",
+      "verification_level": "definition_checked",
+      "actual_use": "定义先要求适应和逐时刻可积。"
+    },
+    {
+      "relation_id": "mg:6fd767bd-05ec-54fb-8f3c-3b8cef928c23",
+      "source_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112",
+      "target_id": "mg:9fe0e6d2-cc3f-5bea-904c-d75d3e6e54b3",
+      "strict_eligible": true,
+      "target_statement_hash": "84ba952030d6399dfad2c30baaa602cab49d4bcc213b53d71637c428b0e5c8ee",
+      "source_version_id": "mg:800fa5d3-2e18-5446-93a8-538ead95c112@1afc08b6379c4432995b9f5968ffb5c17bc222e53862af0dac5f17639de43ac7",
+      "route_id": "MART203:definition:SM-TIME",
+      "step_id": "MART203:definition:SM-TIME:SM-PROCESS",
+      "step_text_hash": "14e8965769ccceab2c22d6741b9764ff0daa214c38d7b3cb18560c1e7c197167",
+      "conditions": [
+        "固定概率空间 (Ω,𝓕,P)，不要求完备。条件期望等式按 a.s. 读。",
+        "时间指标 n∈ℕ₀；所有适应性和可预测性相对于同一指定滤过。"
+      ],
+      "locator_kind": "definition_clause",
+      "evidence_refs": [
+        "mart:ost"
+      ],
+      "review_id": "MART203:mg:6fd767bd-05ec-54fb-8f3c-3b8cef928c23",
+      "verification_level": "definition_checked",
+      "actual_use": "停时的下水平事件使用该滤过各时刻的 σ 代数。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

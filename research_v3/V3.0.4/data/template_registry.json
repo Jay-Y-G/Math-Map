@@ -1,0 +1,310 @@
+{
+  "art_only": {
+    "conditions": [
+      "art_label"
+    ],
+    "conflict": "与数学图层可独立关闭",
+    "example": "背景水域",
+    "fallback": "neutral_text",
+    "family": "any",
+    "forbidden": "禁止由装饰产生数学边或难度判断",
+    "id": "art_only",
+    "implemented_fallback": "neutral_text",
+    "inputs": "明确装饰层",
+    "kind": "art",
+    "label": "无数学语义的景观",
+    "loss": "不适用",
+    "parameters": [
+      "palette",
+      "texture"
+    ],
+    "preserves": "无数学断言",
+    "scale": "任意",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "continuity_atlas": {
+    "conditions": [
+      "exact_scope"
+    ],
+    "conflict": "跨规则用图例切换",
+    "example": "一致连续定义与逐点连续比较",
+    "fallback": "neutral_text",
+    "family": "continuity",
+    "forbidden": "测度从下连续不可直接套映射连续",
+    "id": "continuity_atlas",
+    "implemented_fallback": "neutral_text",
+    "inputs": "真实连续性断言及定义域",
+    "kind": "discrete_topology",
+    "label": "局部邻域展厅",
+    "loss": "不直接表达完整ε–δ量词",
+    "parameters": [
+      "radius",
+      "label_density"
+    ],
+    "preserves": "点/邻域与连续性条件",
+    "scale": "同一局部坐标",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "continuity_profile": {
+    "conditions": [
+      "exact_scope",
+      "numeric_example"
+    ],
+    "conflict": "与其他函数剖面分面且各自标轴",
+    "example": "f_k=x^k|x|的教学示例，与权威节点分离",
+    "fallback": "continuity_atlas",
+    "family": "continuity",
+    "forbidden": "任意抽象拓扑空间的虚假数值高度",
+    "id": "continuity_profile",
+    "implemented_fallback": "neutral_text",
+    "inputs": "可计算实函数和明确区间",
+    "kind": "quantitative_field",
+    "label": "函数截面剖面",
+    "loss": "有限采样不能证明连续或可微",
+    "parameters": [
+      "x_range",
+      "y_scale",
+      "samples"
+    ],
+    "preserves": "给定函数图像及示例极限",
+    "scale": "同一示例坐标",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "decomposition_rooms": {
+    "conditions": [
+      "exact_scope"
+    ],
+    "conflict": "多种分解用标签切换",
+    "example": "有限维正交分解；Fourier有限投影",
+    "fallback": "neutral_text",
+    "family": "decomposition",
+    "forbidden": "未证明独立性不得标成直和",
+    "id": "decomposition_rooms",
+    "implemented_fallback": "neutral_text",
+    "inputs": "分解对象、分量及精确条件",
+    "kind": "discrete_topology",
+    "label": "分解展馆与独立分量",
+    "loss": "建筑大小不表示系数或维数",
+    "parameters": [
+      "room_gap",
+      "capacity"
+    ],
+    "preserves": "原分解与分量身份",
+    "scale": "局部",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "decomposition_vectors": {
+    "conditions": [
+      "exact_scope",
+      "numeric_example",
+      "orthogonal"
+    ],
+    "conflict": "地理高度不参与向量计算",
+    "example": "R²内对x轴正交投影",
+    "fallback": "decomposition_rooms",
+    "family": "decomposition",
+    "forbidden": "非正交Jordan分解不能画成直角",
+    "id": "decomposition_vectors",
+    "implemented_fallback": "neutral_text",
+    "inputs": "给定有限维实内积坐标样本与正交分量",
+    "kind": "quantitative_field",
+    "label": "正交分量投影广场",
+    "loss": "二维示例不能表示任意Hilbert空间",
+    "parameters": [
+      "vector_scale",
+      "origin"
+    ],
+    "preserves": "实际示例向量和正交关系",
+    "scale": "该内积坐标",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "equivalence_paired": {
+    "conditions": [
+      "exact_scope",
+      "explicit_equivalence"
+    ],
+    "conflict": "多种同构分独立展柜",
+    "example": "群同构条件",
+    "fallback": "neutral_text",
+    "family": "equivalence",
+    "forbidden": "不能合并稳定ID",
+    "id": "equivalence_paired",
+    "implemented_fallback": "neutral_text",
+    "inputs": "明确等价或同构、条件及映射",
+    "kind": "discrete_topology",
+    "label": "并排双对象展柜",
+    "loss": "不呈现全部运算表",
+    "parameters": [
+      "panel_gap"
+    ],
+    "preserves": "对象分离和条件",
+    "scale": "局部",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "equivalence_passage": {
+    "conditions": [
+      "exact_scope",
+      "explicit_equivalence"
+    ],
+    "conflict": "与严格单向关系分开显示",
+    "example": "第一同构定理",
+    "fallback": "neutral_text",
+    "family": "equivalence",
+    "forbidden": "同词、类比、相似不自动同构",
+    "id": "equivalence_passage",
+    "implemented_fallback": "neutral_text",
+    "inputs": "明确等价或同构与结构",
+    "kind": "discrete_topology",
+    "label": "有条件的双向展厅接口",
+    "loss": "道路可双向漫游不等于数学双向",
+    "parameters": [
+      "path_style",
+      "entry_spacing"
+    ],
+    "preserves": "双向关系与两对象稳定身份",
+    "scale": "局部/跨区",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "fourier_modal_profile": {
+    "conditions": [
+      "finite_modes",
+      "exact_scope",
+      "numeric_example"
+    ],
+    "conflict": "与正交投影坐标分离",
+    "example": "L=π, κ=1, sin x+0.5 sin 2x, t=0.2",
+    "fallback": "decomposition_rooms",
+    "family": "decomposition",
+    "forbidden": "不从地理高度推断热量、函数空间完备性或 PDE 通解",
+    "id": "fourier_modal_profile",
+    "implemented_fallback": "neutral_text",
+    "inputs": "有限正弦模式及指定系数、κ、t、L",
+    "kind": "quantitative_field",
+    "label": "有限模态截面",
+    "loss": "采样不能证明无限级数收敛或一般初值解",
+    "parameters": [
+      "plot_x",
+      "plot_y",
+      "sampling"
+    ],
+    "preserves": "示例给定时刻的精确有限模态叠加公式",
+    "scale": "单一示例实坐标",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "neutral_text": {
+    "conditions": [],
+    "conflict": "优先保留原文",
+    "example": "抽象集合论、逻辑或未知对象",
+    "fallback": "neutral_text",
+    "family": "any",
+    "forbidden": "不将未给证明称为已证",
+    "id": "neutral_text",
+    "implemented_fallback": "neutral_text",
+    "inputs": "稳定节点与原文状态",
+    "kind": "discrete_topology",
+    "label": "中性档案馆",
+    "loss": "不编码额外数学结构",
+    "parameters": [
+      "capacity"
+    ],
+    "preserves": "稳定ID、原文与未知状态",
+    "scale": "任意",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "order_dag": {
+    "conditions": [
+      "finite_display",
+      "explicit_order"
+    ],
+    "conflict": "与层级图冲突时分面显示",
+    "example": "有限集合幂集的包含；非权威教学图",
+    "fallback": "neutral_text",
+    "family": "order",
+    "forbidden": "未给比较对不得从空间补边；一般偏序不能全序化",
+    "id": "order_dag",
+    "implemented_fallback": "neutral_text",
+    "inputs": "明确有限偏序及比较对",
+    "kind": "discrete_topology",
+    "label": "偏序有向庭院",
+    "loss": "布局距离不度量大小",
+    "parameters": [
+      "spacing",
+      "orientation"
+    ],
+    "preserves": "可比、不可比、传递可达",
+    "scale": "局部",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "order_nested": {
+    "conditions": [
+      "finite_display",
+      "explicit_order",
+      "laminar"
+    ],
+    "conflict": "不能将重叠区域强行嵌套",
+    "example": "有限测度L^q⊆L^p仅在原条件成立时可示意",
+    "fallback": "order_dag_or_neutral",
+    "family": "order",
+    "forbidden": "一般偏序、无限测度L^p无条件包含、非层状族",
+    "id": "order_nested",
+    "implemented_fallback": "neutral_text",
+    "inputs": "显式包含且为有限层状族",
+    "kind": "discrete_topology",
+    "label": "嵌套地块",
+    "loss": "集合重叠与不相交关系若非层状不可表达",
+    "parameters": [
+      "padding",
+      "area_budget"
+    ],
+    "preserves": "父子集合包含",
+    "scale": "局部",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "recursion_steps": {
+    "conditions": [
+      "exact_scope",
+      "update_rule"
+    ],
+    "conflict": "过程动画不替代证明",
+    "example": "压缩映射迭代",
+    "fallback": "neutral_text",
+    "family": "recursion",
+    "forbidden": "不证明任意迭代收敛",
+    "id": "recursion_steps",
+    "implemented_fallback": "neutral_text",
+    "inputs": "明确初值、更新律与停止条件",
+    "kind": "dynamic_process",
+    "label": "迭代阶梯",
+    "loss": "迭代步数非海拔的普遍数学含义",
+    "parameters": [
+      "step_spacing",
+      "max_frames"
+    ],
+    "preserves": "执行顺序及示例迭代索引",
+    "scale": "局部示例",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  },
+  "recursion_table": {
+    "conditions": [
+      "exact_scope",
+      "update_rule"
+    ],
+    "conflict": "与数值图例分开",
+    "example": "自然数递归定理",
+    "fallback": "neutral_text",
+    "family": "recursion",
+    "forbidden": "不把任意函数看成迭代算法",
+    "id": "recursion_table",
+    "implemented_fallback": "neutral_text",
+    "inputs": "初值、更新律或递归定义",
+    "kind": "discrete_topology",
+    "label": "递推日志展厅",
+    "loss": "不表达未指定的连续变化",
+    "parameters": [
+      "row_limit"
+    ],
+    "preserves": "公式、索引和边界条件",
+    "scale": "局部",
+    "validator": "frozen scoped input + typed numeric range; unsupported input abstains"
+  }
+}

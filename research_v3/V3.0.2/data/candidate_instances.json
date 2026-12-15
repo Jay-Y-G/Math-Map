@@ -1,0 +1,317 @@
+[
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "偏序允许不可比；全序须两两可比；良序另要求非空子集有最小元",
+    "mathematical_ref": "v301:V14-SET-order:order",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "区间有限；链内两两可比，反链两两不可比",
+    "mathematical_ref": "v301:CB-LOCALPOSET:order",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "点/邻域与连续性条件；不直接表达完整ε–δ量词",
+    "local_scope": "全定义域同一δ",
+    "mathematical_ref": "v301:K-D9D3FD7543:continuity",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "continuity_atlas"
+  },
+  {
+    "legend": "点/邻域与连续性条件；不直接表达完整ε–δ量词",
+    "local_scope": "有限导数；可导推出该点连续",
+    "mathematical_ref": "v301:K-47DD445C05:continuity",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "continuity_atlas"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "Fréchet可微的线性逼近；L唯一",
+    "mathematical_ref": "v301:K-509037D808:differentiability",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "余项o(‖h‖)",
+    "mathematical_ref": "v301:K-509037D808:approximation",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "T线性；维数公式另有限维",
+    "mathematical_ref": "v301:K-4A53BB639C:equivalence",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "线性映射的核为子空间",
+    "mathematical_ref": "v301:K-4A53BB639C:quotient",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "原分解与分量身份；建筑大小不表示系数或维数",
+    "local_scope": "U为有限维子空间",
+    "mathematical_ref": "v301:K-652A6FA381:decomposition",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "decomposition_rooms"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "内积空间，U有限维",
+    "mathematical_ref": "v301:K-652A6FA381:optimization",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "对偶基和维数等式用有限基",
+    "mathematical_ref": "v301:K-41AC48DE39:duality",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "线性映射；维数分别取核与像",
+    "mathematical_ref": "v301:K-BD1BBAC5DE:dimension",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "坐标运算；代数直积",
+    "mathematical_ref": "v301:K-3D3FA10AF5:product",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "N正规",
+    "mathematical_ref": "v301:K-52479B0AAA:quotient",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "自反、对称、传递",
+    "mathematical_ref": "v301:V14-SET-equiv:equivalence",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "R为等价关系",
+    "mathematical_ref": "v301:V14-SET-equiv:quotient",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "每个开覆盖有有限子覆盖",
+    "mathematical_ref": "v301:K-62976A0270:topological_compactness",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "非空紧Hausdorff空间K",
+    "mathematical_ref": "v301:K-CFD316AE65:completeness",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "1≤p<∞，有限测度支集；L∞另论",
+    "mathematical_ref": "v301:K-1D51822004:density",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "L²([−π,π],dx/(2π))",
+    "mathematical_ref": "v301:K-F79E20DF77:limit",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "原分解与分量身份；建筑大小不表示系数或维数",
+    "local_scope": "有限N；收敛与Parseval需完备正交列",
+    "mathematical_ref": "v301:K-89E99928C7:decomposition",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "decomposition_rooms"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "一个周期正交配对",
+    "mathematical_ref": "v301:K-A90FED3F27:periodicity",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "有限测度与σ有限测度不同",
+    "mathematical_ref": "v301:K-6C394C483A:finite_discrete",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "μ为测度",
+    "mathematical_ref": "v301:K-6C394C483A:measure_metric",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "非空完备度量空间、自映射、0≤q<1",
+    "mathematical_ref": "v301:K-813703B06F:existence_uniqueness",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "压缩映射条件同原命题",
+    "mathematical_ref": "v301:K-813703B06F:recursion",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "开邻域C²，Df(a)=0，H正定",
+    "mathematical_ref": "v301:K-24F4578AD4:optimization",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "原逆/隐函数条件；局部结论",
+    "mathematical_ref": "v301:K-3162013EEC:singularity",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "连续时间线性系统、特征值实部与块大小",
+    "mathematical_ref": "v301:K-D611608E64:stability",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "非零度顶点连通，全度偶；两奇点另处理",
+    "mathematical_ref": "v301:GT-HIERHOLZER:gluing",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "闭形式与光滑同伦",
+    "mathematical_ref": "v301:DR-PERIOD:invariance",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "原分解与分量身份；建筑大小不表示系数或维数",
+    "local_scope": "有限区间齐次Dirichlet热方程",
+    "mathematical_ref": "v301:COV-HEATMODES:decomposition",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "decomposition_rooms"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "句子集有限可满足",
+    "mathematical_ref": "v301:MT-GENERAL-COMPACT:generalization",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "每点由所有前驱推出性质",
+    "mathematical_ref": "v301:ST-TRANSIND:proof_method",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  },
+  {
+    "legend": "稳定ID、原文与未知状态；不编码额外数学结构",
+    "local_scope": "经典一阶逻辑、非空论域",
+    "mathematical_ref": "v301:K-5E472E9E75:organization",
+    "physical": {},
+    "physical_comparison_across_rules": false,
+    "status": "candidate",
+    "template": "neutral_text"
+  }
+]

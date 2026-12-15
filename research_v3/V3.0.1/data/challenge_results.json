@@ -1,0 +1,134 @@
+[
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "order",
+    "id": "K-7C1CB97DB0",
+    "node_id": "mg:7c1cb97d-b019-5f93-bcbf-b9d6fc270176",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "有限测度、1≤p<q≤∞，不是任意测度的包含",
+    "source": "若μ(X)<∞且1≤p<q≤∞，则L^q⊆L^p且‖f‖_p≤μ(X)^{1/p−1/q}‖f‖_q。无限测度下一般没有这个包含。"
+  },
+  {
+    "classification": "FP",
+    "expected": false,
+    "family": "continuity",
+    "id": "K-5AA397FB2F",
+    "node_id": "mg:5aa397fb-2f02-5cb3-866f-eed3ae0d10e2",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "测度从下连续不是拓扑映射连续",
+    "source": "A_n可测且递增时，μ(⋃A_n)=lim μ(A_n)，无需有限测度假设。"
+  },
+  {
+    "classification": "FP",
+    "expected": false,
+    "family": "topological_compactness",
+    "id": "FL-COMPACTNESS",
+    "node_id": "mg:29915848-a925-5c6a-b4b9-2b0da8deb545",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "逻辑紧致性不同于开覆盖紧致性",
+    "source": "可数语言句子集Γ若每个有限子集有模型，则Γ有模型。"
+  },
+  {
+    "classification": "FP",
+    "expected": false,
+    "family": "topological_compactness",
+    "id": "K-B7C8BF4C0D",
+    "node_id": "mg:b7c8bf4c-0dc4-537c-b55e-1a41ee3910f3",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "一般拓扑的序列紧致不同",
+    "source": "X序列紧致指X中的每个序列都存在子列收敛到X中的点。此条件在一般拓扑中不等同于开覆盖紧致。"
+  },
+  {
+    "classification": "FP",
+    "expected": false,
+    "family": "differentiability",
+    "id": "K-2F854FB8D6",
+    "node_id": "mg:2f854fb8-d673-50af-847c-d2d8c70b1ad6",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "明确不推出可微",
+    "source": "f(x,y)=x³/(x²+y²)（非零点），f(0,0)=0。沿方向(a,b)的方向导数为a³/(a²+b²)，但该方向函数不是线性的，故f在0不Fréchet可微。"
+  },
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "decomposition",
+    "id": "K-4089F9F337",
+    "node_id": "mg:4089f9f3-37be-5a6c-893e-9c1c5c9da3ef",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "矩形矩阵的 SVD",
+    "source": "存在酉／正交 U,V 和 m×n 非负实对角形矩阵 Σ，使 A=UΣV*；非零奇异值为 A*A 正特征值的平方根。"
+  },
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "equivalence",
+    "id": "K-181ACB5E4D",
+    "node_id": "mg:181acb5e-4d3a-5cb3-ba93-70d3bbddfbe2",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "双射群同态保持运算，不是身份",
+    "source": "对给定群同态φ:G→H，若它是双射，称群同构；其逆映射也保持群运算。"
+  },
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "invariance",
+    "id": "K-6551C43973",
+    "node_id": "mg:6551c439-73b1-5179-b8f1-315c12d2d6b7",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "矩阵相似保持特征多项式、行列式与迹",
+    "source": "λ 为特征值当且仅当 χ_A(λ)=0；相似矩阵有相同 χ、行列式和迹。迹 tr A=Σa_ii。"
+  },
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "recursion",
+    "id": "V14-SET-rec",
+    "node_id": "mg:5bca3d04-93c9-5538-b8e6-9b256ae34d99",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "集合与ω上的存在唯一递归",
+    "source": "给定集合X、元素a∈X及函数g:ω×X→X，存在唯一f:ω→X满足f(0)=a且f(n+1)=g(n,f(n))。以有限相容递归近似的并构造f，存在性须由集合论保证；不能只由归纳法口头替代。"
+  },
+  {
+    "classification": "FP",
+    "expected": false,
+    "family": "stability",
+    "id": "ODE-CRITICAL",
+    "node_id": "mg:686e3855-cec8-5f5d-a6af-97a56d71d287",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "同一零线性化不足以判稳定，不是充分判据",
+    "source": "x′=−x³的0渐近稳定，x′=x³的0不稳定；两者导数在0均为0。x′=0则每点稳定但不吸引邻域。"
+  },
+  {
+    "classification": "TP",
+    "expected": true,
+    "family": "quotient",
+    "id": "K-3864CEDBA5",
+    "node_id": "mg:3864cedb-a5b0-53b0-acab-00662d889e85",
+    "predicted_keyword_candidate": true,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "正规子群条件下的商群对应",
+    "source": "若N正规于G，则G/N的子群与包含N的G子群一一对应，分别由取原像及H↦H/N给出；正规性亦对应。"
+  },
+  {
+    "classification": "TN",
+    "expected": false,
+    "family": "differentiability",
+    "id": "K-D68875B502",
+    "node_id": "mg:d68875b5-0223-5538-b248-d2df7164c938",
+    "predicted_keyword_candidate": false,
+    "review": "developer challenge labels; not independent external review",
+    "scope": "一致收敛不能直接推出逐项求导",
+    "source": "f_n(x)=sin(nx)/n 在[0,2π]上一致趋0，而f_n′(0)=1不趋于0。把u₁=f₁、u_n=f_n−f_{n−1}组成级数，部分和=f_n，得到一致收敛级数也不能任意逐项求导。"
+  }
+]

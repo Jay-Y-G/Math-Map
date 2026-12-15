@@ -1,0 +1,501 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "c7e08b2dc7dc493934e0a2734de3a1226f870aaab843d1fbad222972e5b84d7d",
+  "routes": {
+    "V2COV:COV-WAVE1D": {
+      "target_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+      "content_hash": "cc23eb1f8b263d7bc7c65e7550fa156a889bbb01baa1a261d39f2500d85087cc",
+      "steps": {
+        "V2COV:COV-WAVE1D:transport": {
+          "text": "[transport] 设 \\(u\\) 为任意所述经典解，置 \\(p=u_t+cu_x\\)。Clairaut 定理 K-7E0C9207E2 使正时间的 \\(u_{xt}=u_{tx}\\)，因而\n\\(p_t-cp_x=u_{tt}-c^2u_{xx}=0\\)。固定 \\(x\\in\\mathbb R\\) 与 \\(t>0\\)。沿 \\(s\\mapsto(x+c(t-s),s)\\) 由多元链式法则 K-3636A3AE6D 得 \\(\\frac d{ds}p(x+c(t-s),s)=p_t-cp_x=0\\) 于 \\(0<s<t\\)。两端值以连续边界迹确定。由 Lagrange 中值定理 K-85A9AD935C 推出该函数恒定，所以 \\(p(x,t)=g(x+ct)+cf'(x+ct)\\)。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-WAVE1D:reconstruct": {
+          "text": "[reconstruct] 令 \\(F(s)=u(x-c(t-s),s)\\)。沿另一族特征由链式法则得\n\\(F'(s)=p(x-ct+cs,s)=g(x-ct+2cs)+cf'(x-ct+2cs)\\) 于 \\(0<s<t\\)。取 \\(G(z)=\\int_0^z g(y)dy\\)，其中 \\(z<0\\) 使用有向积分；变上限积分可微性 K-0C54FB3B66 给 \\(G'=g\\)，而 \\(g\\in C^1\\) 保证 \\(G\\in C^2\\)。与 \\(F\\) 在 \\(s=0\\) 取同一值且具有同一导数的函数为\n\\(f(x-ct)+\\tfrac1{2c}[G(x-ct+2cs)-G(x-ct)]+\\tfrac12[f(x-ct+2cs)-f(x-ct)]\\)。\n对差应用同一中值论证，并代 \\(s=t\\)，得到陈述公式。这里 \\(G(B)-G(A)=\\int_A^B g\\) 只用有向积分的区间可加性。任一经典解必等于该公式，因此唯一。",
+          "offset": 346,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-WAVE1D:verification": {
+          "text": "[verification] 把公式写成 \\(A(x-ct)+B(x+ct)\\)，其中 \\(A=f/2-G/(2c)\\)、\\(B=f/2+G/(2c)\\)，两者均为 \\(C^2\\)。直接得到 \\(u_{tt}=c^2(A''+B'')=c^2u_{xx}\\)。在初始时刻有 \\(A+B=f\\)，\\(-cA'+cB'=G'=g\\)，故公式给出经典解并取两项初始迹。",
+          "offset": 767,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-WAVE1D:support": {
+          "text": "[support] 若两组初始位移和速度分别在闭区间 \\([x-ct,x+ct]\\) 相同，则公式中的两项端值和积分分别相同。若 \\(x<a-ct\\) 或 \\(x>b+ct\\)，该闭区间与 \\([a,b]\\) 不交，故在紧支条件下 \\(u(x,t)=0\\)。取非零集合的闭包即得支集包含式。",
+          "offset": 950,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-HEATMODES": {
+      "target_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+      "content_hash": "64d5ecb0f90522726e88b202df6e87685384f1283c2391f6973b27af05d2986a",
+      "steps": {
+        "V2COV:COV-HEATMODES:separate": {
+          "text": "[separate] 代入乘积得到 \\(X(x)T'(t)=\\kappa X''(x)T(t)\\)。选 \\(t_0>0\\) 使 \\(T(t_0)\\ne0\\)，定义 \\(\\lambda=-T'(t_0)/(\\kappa T(t_0))\\)。代此固定时间得整个开区间上 \\(X''=-\\lambda X\\)，两端由边界与 \\(T(t_0)\\ne0\\) 得 \\(X(0)=X(L)=0\\)。另选 \\(x_0\\) 使 \\(X(x_0)\\ne0\\)，再代一般时间得 \\(T'=-\\kappa\\lambda T\\)。无须假定 \\(X\\) 或 \\(T\\) 处处非零。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATMODES:spectrum": {
+          "text": "[spectrum] 分部积分 K-DE9E966241 用于 \\(X'\\) 与 \\(\\overline X\\)，边界乘积消失，得到 \\(\\lambda\\int_0^L|X|^2=\\int_0^L|X'|^2\\)，后者严格正，否则 \\(X\\) 为常值，结合边界只能为零。因此 \\(\\lambda>0\\) 为实数。核对正弦余弦皆解 \\(X''=-\\lambda X\\)，并用 ODE-LINEAR 的初值唯一性，将此二阶式写作 \\((X,X')\\) 的连续系数一阶系统。正弦余弦的初始值向量线性独立，故张成全部解。左边界消去余弦系数，右边界恰要求 \\(\\sqrt\\lambda L=n\\pi\\) 且 \\(n\\ge1\\)。直接求导核对 \\(T(t)=Ce^{-\\kappa\\lambda_n t}\\)；同一 ODE 唯一性排除其他时间因子。反向代入可验证每个模态。",
+          "offset": 278,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATMODES:basis": {
+          "text": "[basis] 由积化和差积分，\\(\\int_0^L\\sin(n\\pi x/L)\\sin(m\\pi x/L)dx=(L/2)\\delta_{nm}\\)，故归一化给标准正交性。将任意 \\(F\\in L^2(0,L)\\) 作 \\((-L,L)\\) 的奇延拓，再按 \\(y=\\pi x/L\\) 变为 \\(( -\\pi,\\pi )\\) 的奇 \\(L^2\\) 函数。用已有 Fourier 指数系完备性 K-C79206B77C 取三角多项式在 \\(L^2\\) 逼近。反射 \\(R(P)(y)=P(-y)\\) 保持范数，所以 \\((P-RP)/2\\) 是收缩投影。对逼近式取其奇部，所得仅含有限个 \\(\\sin(ny)\\) 的组合仍逼近目标。缩回原坐标并限制到 \\((0,L)\\)，得正弦族的线性张成稠密。该论证无须初值在端点可定义，也无须 Fourier 级数逐点收敛。",
+          "offset": 660,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    },
+    "V2COV:COV-HEATDIRICHLET": {
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "content_hash": "1f965908b68be6b5579b6bbbd9b917a61a4605dd28d9598cf57e2fdda87672b8",
+      "steps": {
+        "V2COV:COV-HEATDIRICHLET:modal": {
+          "text": "[modal] 由 COV-HEATMODES，各模式的 \\(e_n\\) 与时间因子满足方程和边界，且 \\((e_n)\\) 是 \\(L^2\\) 的完备标准正交系。应用 Hilbert 完备正交系的展开与 Parseval（K-550442B78B），得 \\(f=\\lim_N\\sum_{n=1}^Na_ne_n\\) 于 \\(L^2\\) 且 \\(\\sum|a_n|^2=\\|f\\|_2^2\\)。有限正交和的尾项平方范数 \\(\\sum_{n>N}|a_n|^2 e^{-2\\kappa\\lambda_nt}\\)（先取有限尾项）受 \\(\\sum_{n>N}|a_n|^2\\) 控制，在所有 \\(t\\ge0\\) 一致趋零。由 \\(L^2\\) 完备性 K-A2B07F4675，各时刻级数收敛。因部分和关于 \\(t\\) 连续，给定精度先固定尾长使尾小再令时间接近，得 \\(L^2\\) 连续性。特别地，\\(t=0\\) 的展开给 \\(u(0)=f\\)。有限和平方范数经极限给能量界 \\(\\|u(t)\\|_2^2\\le e^{-2\\kappa\\lambda_1t}\\|f\\|_2^2\\)。",
+          "offset": 0,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATDIRICHLET:interchange": {
+          "text": "[interchange] 取任意整数 \\(j,k\\ge0\\)，在闭条带 \\([0,L]\\times[\\tau,T]\\) 上，第 \\(n\\) 项的 \\(\\partial_x^j\\partial_t^k\\) 绝对值受\n\\(\\|f\\|_2\\sqrt{2/L}(n\\pi/L)^j(\\kappa\\lambda_n)^k e^{-\\kappa\\lambda_n\\tau}\\) 控制，其中 \\(|a_n|\\le\\|f\\|_2\\) 来自 Parseval。主控式为 \\(C n^{j+2k}e^{-b n^2}\\)，其（固定 \\(b=\\kappa\\pi^2\\tau/L^2>0\\)）的相邻两项比值趋于零，从足够大指标起用公比 \\(1/2\\) 界住，因此可求和。Weierstrass M-判别 K-00326B9272 给每个偏导级数一致收敛。逐坐标在相应有限闭区间应用一致收敛级数逐项求导 K-F6169E2D17，分固定的另一坐标应用，原级数与下一阶导数已一致收敛，复值情形以实部、虚部分别应用。迭代即得到各阶偏导及其连续性。逐项有 \\(u_t=\\kappa u_{xx}\\)，每项端值为零，故和也满足正时间边界。由于空间一致收敛必给同一 \\(L^2\\) 极限，构造的连续代表确为 [modal] 的解。",
+          "offset": 488,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATDIRICHLET:energy": {
+          "text": "[energy] 设 \\(w\\) 为两个所述解之差，初值 \\(w(0)=0\\)。在正时间紧条带内，\\(2\\operatorname{Re}(w_t\\overline w)\\) 连续，能量 \\(E(t)=\\int_0^L|w(x,t)|^2dx\\) 可微，其导数为该连续函数的积分。具体而言，\\(|w|^2\\) 的时间差商对所有 \\(x\\) 一致收敛到此导数：对每个 \\(x\\) 用一元中值定理 K-85A9AD935C，再用该导数在紧条带上的一致连续性。分部积分 K-DE9E966241 和零边界得\n\\(E'(t)=2\\kappa\\operatorname{Re}\\int_0^L w_{xx}\\overline w=-2\\kappa\\int_0^L|w_x|^2\\le0\\)。\n对任意 \\(0<s<t\\) 用中值定理得 \\(E(t)\\le E(s)\\)。令 \\(s\\downarrow0\\) 并使用 \\(L^2\\) 初始连续性，得 \\(E(t)=0\\)。因此在 \\(L^2\\) 中唯一，正时间连续代表亦处处相同。",
+          "offset": 1038,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        },
+        "V2COV:COV-HEATDIRICHLET:scope": {
+          "text": "[scope] 区间端点条件离散化空间频率，即 \\(n\\pi/L\\)。全实轴的 Fourier 解以连续频率 \\(\\xi\\) 使用乘子 \\(e^{-\\kappa\\xi^2t}\\) 的反变换。举例取区间初值 \\(f=1\\)，零延拓的实轴高斯卷积在任意 \\(t>0\\) 的 \\(x=0\\) 取值严格正（正热核在 \\((0,L)\\) 积分），故不能满足本问题边界。这个对照只帮助划分适用范围。一般 \\(L^2\\) 初值无端点数值；当 \\(f=1\\) 时，正时间端值始终零已经排除了闭区间上一致收敛至常数初值的断言。",
+          "offset": 1498,
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:2c8ca080-6c80-5662-9250-0982a7ce3b1a",
+      "source_id": "mg:7e0c9207-e20d-58cf-b1b3-7249d018eda7",
+      "target_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+      "strict_eligible": true,
+      "target_statement_hash": "0ed4913ad69f2d5ccbc75adfaf04ca2f7ee31b1611880150d1ea78faff653dd5",
+      "source_version_id": "mg:7e0c9207-e20d-58cf-b1b3-7249d018eda7@0372c20cefddbd69657105985df483f2c8189a46004802a848e9aaf7624e6102",
+      "route_id": "V2COV:COV-WAVE1D",
+      "step_id": "V2COV:COV-WAVE1D:transport",
+      "step_text_hash": "15f6f153ddd4f917aa4ffe6b92ce1e8bf0b5eb93a81f05857fa1a9277c3c4082",
+      "conditions": [
+        "一维全实轴，实值，无源，常速 c>0。",
+        "初始位移 f∈C²、初始速度 g∈C¹，不要求紧支或衰减。",
+        "C² 到 t=0 表示正时间的偏导连续延至边界，且时间导数在边界取相应单侧值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-wave",
+        "cov265:hunter-wave",
+        "analysis201:ftc",
+        "ref:lebl-higher"
+      ],
+      "review_id": "audit_v265_WS:relation:K-7E0C9207E2->COV-WAVE1D",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-WAVE1D:transport 中具体调用 K-7E0C9207E2。设 \\(u\\) 为任意所述经典解，置 \\(p=u_t+cu_x\\)。Clairaut 定理 K-7E0C9207E2 使正时间的 \\(u_{xt}=u_{tx}\\)，因而\n\\(p_t-cp_x=u_{tt}-c^2u_{xx}=0\\)。固定 \\(x\\in\\mathbb R\\) 与 \\(t>0\\)。沿 \\(s\\mapsto(x+c(t-s),s)\\) 由多元链式法则 K-3636A3AE6D 得 \\(\\frac d{ds}p(x+c(t-s),s)=p_t-cp_x=0\\) 于 \\(0<s<t\\)。两端值以连续边界迹确定。由 Lagrange 中值定理 K-85A9AD935C 推出该函数恒定，所以 \\(p(x,t)=g(x+ct)+cf'(x+ct)\\)。"
+    },
+    {
+      "relation_id": "mg:b3b21963-0631-5ec8-bf35-2d9ff6d3aa5f",
+      "source_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97",
+      "target_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+      "strict_eligible": true,
+      "target_statement_hash": "0ed4913ad69f2d5ccbc75adfaf04ca2f7ee31b1611880150d1ea78faff653dd5",
+      "source_version_id": "mg:3636a3ae-6da7-56d2-9190-0f48d7794c97@9bb0c09ca949e90dce4f0115eb2a6d3e36a68674617305a8b9ec0b4b91bdb7e6",
+      "route_id": "V2COV:COV-WAVE1D",
+      "step_id": "V2COV:COV-WAVE1D:transport",
+      "step_text_hash": "15f6f153ddd4f917aa4ffe6b92ce1e8bf0b5eb93a81f05857fa1a9277c3c4082",
+      "conditions": [
+        "一维全实轴，实值，无源，常速 c>0。",
+        "初始位移 f∈C²、初始速度 g∈C¹，不要求紧支或衰减。",
+        "C² 到 t=0 表示正时间的偏导连续延至边界，且时间导数在边界取相应单侧值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-wave",
+        "cov265:hunter-wave",
+        "analysis201:ftc",
+        "ref:lebl-higher",
+        "core:matrix"
+      ],
+      "review_id": "audit_v265_WS:relation:K-3636A3AE6D->COV-WAVE1D",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-WAVE1D:transport 中具体调用 K-3636A3AE6D。设 \\(u\\) 为任意所述经典解，置 \\(p=u_t+cu_x\\)。Clairaut 定理 K-7E0C9207E2 使正时间的 \\(u_{xt}=u_{tx}\\)，因而\n\\(p_t-cp_x=u_{tt}-c^2u_{xx}=0\\)。固定 \\(x\\in\\mathbb R\\) 与 \\(t>0\\)。沿 \\(s\\mapsto(x+c(t-s),s)\\) 由多元链式法则 K-3636A3AE6D 得 \\(\\frac d{ds}p(x+c(t-s),s)=p_t-cp_x=0\\) 于 \\(0<s<t\\)。两端值以连续边界迹确定。由 Lagrange 中值定理 K-85A9AD935C 推出该函数恒定，所以 \\(p(x,t)=g(x+ct)+cf'(x+ct)\\)。"
+    },
+    {
+      "relation_id": "mg:c6359046-385e-5cf2-9cf2-55998a958f26",
+      "source_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "target_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+      "strict_eligible": true,
+      "target_statement_hash": "0ed4913ad69f2d5ccbc75adfaf04ca2f7ee31b1611880150d1ea78faff653dd5",
+      "source_version_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b@48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "route_id": "V2COV:COV-WAVE1D",
+      "step_id": "V2COV:COV-WAVE1D:transport",
+      "step_text_hash": "15f6f153ddd4f917aa4ffe6b92ce1e8bf0b5eb93a81f05857fa1a9277c3c4082",
+      "conditions": [
+        "一维全实轴，实值，无源，常速 c>0。",
+        "初始位移 f∈C²、初始速度 g∈C¹，不要求紧支或衰减。",
+        "C² 到 t=0 表示正时间的偏导连续延至边界，且时间导数在边界取相应单侧值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-wave",
+        "cov265:hunter-wave",
+        "analysis201:ftc",
+        "ref:lebl-higher",
+        "web:der",
+        "web:mvt"
+      ],
+      "review_id": "audit_v265_WS:relation:K-85A9AD935C->COV-WAVE1D",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-WAVE1D:transport 中具体调用 K-85A9AD935C。设 \\(u\\) 为任意所述经典解，置 \\(p=u_t+cu_x\\)。Clairaut 定理 K-7E0C9207E2 使正时间的 \\(u_{xt}=u_{tx}\\)，因而\n\\(p_t-cp_x=u_{tt}-c^2u_{xx}=0\\)。固定 \\(x\\in\\mathbb R\\) 与 \\(t>0\\)。沿 \\(s\\mapsto(x+c(t-s),s)\\) 由多元链式法则 K-3636A3AE6D 得 \\(\\frac d{ds}p(x+c(t-s),s)=p_t-cp_x=0\\) 于 \\(0<s<t\\)。两端值以连续边界迹确定。由 Lagrange 中值定理 K-85A9AD935C 推出该函数恒定，所以 \\(p(x,t)=g(x+ct)+cf'(x+ct)\\)。"
+    },
+    {
+      "relation_id": "mg:791291fe-fab1-5494-9fac-639e36df4b6f",
+      "source_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e",
+      "target_id": "mg:22d84af4-53f6-5487-b0d0-958b4a13a48d",
+      "strict_eligible": true,
+      "target_statement_hash": "0ed4913ad69f2d5ccbc75adfaf04ca2f7ee31b1611880150d1ea78faff653dd5",
+      "source_version_id": "mg:0c54fb3b-666c-53bc-b695-89a75e2e448e@ff7257d5d26df5e67dce5399faf3bbf5fcaffc99c2688c898d5ef993d824ba28",
+      "route_id": "V2COV:COV-WAVE1D",
+      "step_id": "V2COV:COV-WAVE1D:reconstruct",
+      "step_text_hash": "e0ad02022c47aeeccfd7c4599ee055875f3c1b05a7b4bf1bbaff9c83a02ec9ad",
+      "conditions": [
+        "一维全实轴，实值，无源，常速 c>0。",
+        "初始位移 f∈C²、初始速度 g∈C¹，不要求紧支或衰减。",
+        "C² 到 t=0 表示正时间的偏导连续延至边界，且时间导数在边界取相应单侧值。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-wave",
+        "cov265:hunter-wave",
+        "analysis201:ftc",
+        "ref:lebl-higher",
+        "web:integral",
+        "web:ftc"
+      ],
+      "review_id": "audit_v265_WS:relation:K-0C54FB3B66->COV-WAVE1D",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-WAVE1D:reconstruct 中具体调用 K-0C54FB3B66。令 \\(F(s)=u(x-c(t-s),s)\\)。沿另一族特征由链式法则得\n\\(F'(s)=p(x-ct+cs,s)=g(x-ct+2cs)+cf'(x-ct+2cs)\\) 于 \\(0<s<t\\)。取 \\(G(z)=\\int_0^z g(y)dy\\)，其中 \\(z<0\\) 使用有向积分；变上限积分可微性 K-0C54FB3B66 给 \\(G'=g\\)，而 \\(g\\in C^1\\) 保证 \\(G\\in C^2\\)。与 \\(F\\) 在 \\(s=0\\) 取同一值且具有同一导数的函数为\n\\(f(x-ct)+\\tfrac1{2c}[G(x-ct+2cs)-G(x-ct)]+\\tfrac12[f(x-ct+2cs)-f(x-ct)]\\)。\n对差应用同一中值论证，并代 \\(s=t\\)，得到陈述公式。这里 \\(G(B)-G(A)=\\int_A^B g\\) 只用有向积分的区间可加性。任一经典解必等于该公式，因此唯一。"
+    },
+    {
+      "relation_id": "mg:e909f93f-add6-5e68-b705-b41dedd6c06d",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+      "strict_eligible": true,
+      "target_statement_hash": "2cd4ecf12a06a0505fd086cb933a021001741860654b4808cb1c0f8f0e33ced2",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "V2COV:COV-HEATMODES",
+      "step_id": "V2COV:COV-HEATMODES:spectrum",
+      "step_text_hash": "24a6502e8d0c6f7061e76e929b7e16cc78fefcc6483ee70b687bedcc77eeb69c",
+      "conditions": [
+        "有限区间 (0,L)，常数 L>0、κ>0，无源齐次 Dirichlet 边界。",
+        "乘积解的因子 X∈C²([0,L])，T∈C¹((0,∞))，两因子都非恒零，可取实或复值。",
+        "完备性采用 Lebesgue L²，第一变量线性；允许实函数视为复空间的实子空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "v15ode:teschl",
+        "web:fourier",
+        "web:integral",
+        "web:ftc"
+      ],
+      "review_id": "audit_v265_WS:relation:K-DE9E966241->COV-HEATMODES",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATMODES:spectrum 中具体调用 K-DE9E966241。分部积分 K-DE9E966241 用于 \\(X'\\) 与 \\(\\overline X\\)，边界乘积消失，得到 \\(\\lambda\\int_0^L|X|^2=\\int_0^L|X'|^2\\)，后者严格正，否则 \\(X\\) 为常值，结合边界只能为零。因此 \\(\\lambda>0\\) 为实数。核对正弦余弦皆解 \\(X''=-\\lambda X\\)，并用 ODE-LINEAR 的初值唯一性，将此二阶式写作 \\((X,X')\\) 的连续系数一阶系统。正弦余弦的初始值向量线性独立，故张成全部解。左边界消去余弦系数，右边界恰要求 \\(\\sqrt\\lambda L=n\\pi\\) 且 \\(n\\ge1\\)。直接求导核对 \\(T(t)=Ce^{-\\kappa\\lambda_n t}\\)；同一 ODE 唯一性排除其他时间因子。反向代入可验证每个模态。"
+    },
+    {
+      "relation_id": "mg:f23ca5ed-972a-5f5c-94cb-86f15ebc6134",
+      "source_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e",
+      "target_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+      "strict_eligible": true,
+      "target_statement_hash": "2cd4ecf12a06a0505fd086cb933a021001741860654b4808cb1c0f8f0e33ced2",
+      "source_version_id": "mg:1e715d50-d909-5c59-a53e-b8e72d38792e@837ba08864c28325b496c791cadf31e4053641f5a71e71ae2e63078a0fb77fc3",
+      "route_id": "V2COV:COV-HEATMODES",
+      "step_id": "V2COV:COV-HEATMODES:spectrum",
+      "step_text_hash": "24a6502e8d0c6f7061e76e929b7e16cc78fefcc6483ee70b687bedcc77eeb69c",
+      "conditions": [
+        "有限区间 (0,L)，常数 L>0、κ>0，无源齐次 Dirichlet 边界。",
+        "乘积解的因子 X∈C²([0,L])，T∈C¹((0,∞))，两因子都非恒零，可取实或复值。",
+        "完备性采用 Lebesgue L²，第一变量线性；允许实函数视为复空间的实子空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "v15ode:teschl",
+        "web:fourier",
+        "ol227:peano-baker",
+        "ol227:teschl"
+      ],
+      "review_id": "audit_v265_WS:relation:ODE-LINEAR->COV-HEATMODES",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATMODES:spectrum 中具体调用 ODE-LINEAR。分部积分 K-DE9E966241 用于 \\(X'\\) 与 \\(\\overline X\\)，边界乘积消失，得到 \\(\\lambda\\int_0^L|X|^2=\\int_0^L|X'|^2\\)，后者严格正，否则 \\(X\\) 为常值，结合边界只能为零。因此 \\(\\lambda>0\\) 为实数。核对正弦余弦皆解 \\(X''=-\\lambda X\\)，并用 ODE-LINEAR 的初值唯一性，将此二阶式写作 \\((X,X')\\) 的连续系数一阶系统。正弦余弦的初始值向量线性独立，故张成全部解。左边界消去余弦系数，右边界恰要求 \\(\\sqrt\\lambda L=n\\pi\\) 且 \\(n\\ge1\\)。直接求导核对 \\(T(t)=Ce^{-\\kappa\\lambda_n t}\\)；同一 ODE 唯一性排除其他时间因子。反向代入可验证每个模态。"
+    },
+    {
+      "relation_id": "mg:ddf70535-c52a-5205-8942-1e2443558aa2",
+      "source_id": "mg:c79206b7-7c52-5de0-9f4b-4ce618edb19e",
+      "target_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+      "strict_eligible": true,
+      "target_statement_hash": "2cd4ecf12a06a0505fd086cb933a021001741860654b4808cb1c0f8f0e33ced2",
+      "source_version_id": "mg:c79206b7-7c52-5de0-9f4b-4ce618edb19e@018f29775652a3e8271bb0ab5843aca5249bceb58a4143263e7126fda467ef61",
+      "route_id": "V2COV:COV-HEATMODES",
+      "step_id": "V2COV:COV-HEATMODES:basis",
+      "step_text_hash": "1971dc5b84997958ceefacdf34629d82e57978a7fea9145bbbfea9ad0a57fba8",
+      "conditions": [
+        "有限区间 (0,L)，常数 L>0、κ>0，无源齐次 Dirichlet 边界。",
+        "乘积解的因子 X∈C²([0,L])，T∈C¹((0,∞))，两因子都非恒零，可取实或复值。",
+        "完备性采用 Lebesgue L²，第一变量线性；允许实函数视为复空间的实子空间。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "v15ode:teschl",
+        "web:fourier"
+      ],
+      "review_id": "audit_v265_WS:relation:K-C79206B77C->COV-HEATMODES",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATMODES:basis 中具体调用 K-C79206B77C。由积化和差积分，\\(\\int_0^L\\sin(n\\pi x/L)\\sin(m\\pi x/L)dx=(L/2)\\delta_{nm}\\)，故归一化给标准正交性。将任意 \\(F\\in L^2(0,L)\\) 作 \\((-L,L)\\) 的奇延拓，再按 \\(y=\\pi x/L\\) 变为 \\(( -\\pi,\\pi )\\) 的奇 \\(L^2\\) 函数。用已有 Fourier 指数系完备性 K-C79206B77C 取三角多项式在 \\(L^2\\) 逼近。反射 \\(R(P)(y)=P(-y)\\) 保持范数，所以 \\((P-RP)/2\\) 是收缩投影。对逼近式取其奇部，所得仅含有限个 \\(\\sin(ny)\\) 的组合仍逼近目标。缩回原坐标并限制到 \\((0,L)\\)，得正弦族的线性张成稠密。该论证无须初值在端点可定义，也无须 Fourier 级数逐点收敛。"
+    },
+    {
+      "relation_id": "mg:b5f79db4-fa28-5a55-a8a0-1a823a3d9339",
+      "source_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:f0c3cc1e-f357-57d1-a717-2cd5d82b8437@2cd4ecf12a06a0505fd086cb933a021001741860654b4808cb1c0f8f0e33ced2",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:modal",
+      "step_text_hash": "0df58b1f108e11e0bdf91ed96a1828672c48a60e5da357f053e9da491f0f73e8",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "v15ode:teschl",
+        "web:fourier"
+      ],
+      "review_id": "audit_v265_WS:relation:COV-HEATMODES->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:modal 中具体调用 COV-HEATMODES。由 COV-HEATMODES，各模式的 \\(e_n\\) 与时间因子满足方程和边界，且 \\((e_n)\\) 是 \\(L^2\\) 的完备标准正交系。应用 Hilbert 完备正交系的展开与 Parseval（K-550442B78B），得 \\(f=\\lim_N\\sum_{n=1}^Na_ne_n\\) 于 \\(L^2\\) 且 \\(\\sum|a_n|^2=\\|f\\|_2^2\\)。有限正交和的尾项平方范数 \\(\\sum_{n>N}|a_n|^2 e^{-2\\kappa\\lambda_nt}\\)（先取有限尾项）受 \\(\\sum_{n>N}|a_n|^2\\) 控制，在所有 \\(t\\ge0\\) 一致趋零。由 \\(L^2\\) 完备性 K-A2B07F4675，各时刻级数收敛。因部分和关于 \\(t\\) 连续，给定精度先固定尾长使尾小再令时间接近，得 \\(L^2\\) 连续性。特别地，\\(t=0\\) 的展开给 \\(u(0)=f\\)。有限和平方范数经极限给能量界 \\(\\|u(t)\\|_2^2\\le e^{-2\\kappa\\lambda_1t}\\|f\\|_2^2\\)。"
+    },
+    {
+      "relation_id": "mg:632b2e61-53d5-5e95-b99d-5ab6c80b2dce",
+      "source_id": "mg:550442b7-8ba1-5b28-995a-9b319296b05e",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:550442b7-8ba1-5b28-995a-9b319296b05e@0444a8f5867a3259576d7e53a3723afb34861742c6fddaf0b625bab9fec4b97e",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:modal",
+      "step_text_hash": "0df58b1f108e11e0bdf91ed96a1828672c48a60e5da357f053e9da491f0f73e8",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "ref:own"
+      ],
+      "review_id": "audit_v265_WS:relation:K-550442B78B->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:modal 中具体调用 K-550442B78B。由 COV-HEATMODES，各模式的 \\(e_n\\) 与时间因子满足方程和边界，且 \\((e_n)\\) 是 \\(L^2\\) 的完备标准正交系。应用 Hilbert 完备正交系的展开与 Parseval（K-550442B78B），得 \\(f=\\lim_N\\sum_{n=1}^Na_ne_n\\) 于 \\(L^2\\) 且 \\(\\sum|a_n|^2=\\|f\\|_2^2\\)。有限正交和的尾项平方范数 \\(\\sum_{n>N}|a_n|^2 e^{-2\\kappa\\lambda_nt}\\)（先取有限尾项）受 \\(\\sum_{n>N}|a_n|^2\\) 控制，在所有 \\(t\\ge0\\) 一致趋零。由 \\(L^2\\) 完备性 K-A2B07F4675，各时刻级数收敛。因部分和关于 \\(t\\) 连续，给定精度先固定尾长使尾小再令时间接近，得 \\(L^2\\) 连续性。特别地，\\(t=0\\) 的展开给 \\(u(0)=f\\)。有限和平方范数经极限给能量界 \\(\\|u(t)\\|_2^2\\le e^{-2\\kappa\\lambda_1t}\\|f\\|_2^2\\)。"
+    },
+    {
+      "relation_id": "mg:d872a89e-bca9-549d-86f4-c730b5e14a42",
+      "source_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:a2b07f46-75ba-5260-9b7f-aa141106c424@8d94a4e84e6d9121213aee5ba7a83f8628313daccfd41547918ca45e39f5a96a",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:modal",
+      "step_text_hash": "0df58b1f108e11e0bdf91ed96a1828672c48a60e5da357f053e9da491f0f73e8",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "v13:hunter-measure-7",
+        "analysis201:measure",
+        "pde:measure"
+      ],
+      "review_id": "audit_v265_WS:relation:K-A2B07F4675->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:modal 中具体调用 K-A2B07F4675。由 COV-HEATMODES，各模式的 \\(e_n\\) 与时间因子满足方程和边界，且 \\((e_n)\\) 是 \\(L^2\\) 的完备标准正交系。应用 Hilbert 完备正交系的展开与 Parseval（K-550442B78B），得 \\(f=\\lim_N\\sum_{n=1}^Na_ne_n\\) 于 \\(L^2\\) 且 \\(\\sum|a_n|^2=\\|f\\|_2^2\\)。有限正交和的尾项平方范数 \\(\\sum_{n>N}|a_n|^2 e^{-2\\kappa\\lambda_nt}\\)（先取有限尾项）受 \\(\\sum_{n>N}|a_n|^2\\) 控制，在所有 \\(t\\ge0\\) 一致趋零。由 \\(L^2\\) 完备性 K-A2B07F4675，各时刻级数收敛。因部分和关于 \\(t\\) 连续，给定精度先固定尾长使尾小再令时间接近，得 \\(L^2\\) 连续性。特别地，\\(t=0\\) 的展开给 \\(u(0)=f\\)。有限和平方范数经极限给能量界 \\(\\|u(t)\\|_2^2\\le e^{-2\\kappa\\lambda_1t}\\|f\\|_2^2\\)。"
+    },
+    {
+      "relation_id": "mg:4d1cc666-0d67-5f5e-ba62-ee4cba5b4875",
+      "source_id": "mg:00326b92-7280-5eb6-9253-3b6a06695455",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:00326b92-7280-5eb6-9253-3b6a06695455@8714ad79ef560b97774e07183f69db8fb3e9672bfb858b452abea4c93adcec79",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:interchange",
+      "step_text_hash": "2dd35586d4dd7737256186088646c3709bef4fbc441aff9de4b81463e1bc8c11",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "web:series",
+        "web:uniform-series"
+      ],
+      "review_id": "audit_v265_WS:relation:K-00326B9272->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:interchange 中具体调用 K-00326B9272。取任意整数 \\(j,k\\ge0\\)，在闭条带 \\([0,L]\\times[\\tau,T]\\) 上，第 \\(n\\) 项的 \\(\\partial_x^j\\partial_t^k\\) 绝对值受\n\\(\\|f\\|_2\\sqrt{2/L}(n\\pi/L)^j(\\kappa\\lambda_n)^k e^{-\\kappa\\lambda_n\\tau}\\) 控制，其中 \\(|a_n|\\le\\|f\\|_2\\) 来自 Parseval。主控式为 \\(C n^{j+2k}e^{-b n^2}\\)，其（固定 \\(b=\\kappa\\pi^2\\tau/L^2>0\\)）的相邻两项比值趋于零，从足够大指标起用公比 \\(1/2\\) 界住，因此可求和。Weierstrass M-判别 K-00326B9272 给每个偏导级数一致收敛。逐坐标在相应有限闭区间应用一致收敛级数逐项求导 K-F6169E2D17，分固定的另一坐标应用，原级数与下一阶导数已一致收敛，复值情形以实部、虚部分别应用。迭代即得到各阶偏导及其连续性。逐项有 \\(u_t=\\kappa u_{xx}\\)，每项端值为零，故和也满足正时间边界。由于空间一致收敛必给同一 \\(L^2\\) 极限，构造的连续代表确为 [modal] 的解。"
+    },
+    {
+      "relation_id": "mg:6f03ab9b-0cd6-525a-bde8-d0aafa83fedc",
+      "source_id": "mg:f6169e2d-1720-51c5-b94e-10e151c7c4fd",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:f6169e2d-1720-51c5-b94e-10e151c7c4fd@c548cd492da6244121d72fd8941883faba0bdf1e6a4038153bd9b857a0dbb8c8",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:interchange",
+      "step_text_hash": "2dd35586d4dd7737256186088646c3709bef4fbc441aff9de4b81463e1bc8c11",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits"
+      ],
+      "review_id": "audit_v265_WS:relation:K-F6169E2D17->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:interchange 中具体调用 K-F6169E2D17。取任意整数 \\(j,k\\ge0\\)，在闭条带 \\([0,L]\\times[\\tau,T]\\) 上，第 \\(n\\) 项的 \\(\\partial_x^j\\partial_t^k\\) 绝对值受\n\\(\\|f\\|_2\\sqrt{2/L}(n\\pi/L)^j(\\kappa\\lambda_n)^k e^{-\\kappa\\lambda_n\\tau}\\) 控制，其中 \\(|a_n|\\le\\|f\\|_2\\) 来自 Parseval。主控式为 \\(C n^{j+2k}e^{-b n^2}\\)，其（固定 \\(b=\\kappa\\pi^2\\tau/L^2>0\\)）的相邻两项比值趋于零，从足够大指标起用公比 \\(1/2\\) 界住，因此可求和。Weierstrass M-判别 K-00326B9272 给每个偏导级数一致收敛。逐坐标在相应有限闭区间应用一致收敛级数逐项求导 K-F6169E2D17，分固定的另一坐标应用，原级数与下一阶导数已一致收敛，复值情形以实部、虚部分别应用。迭代即得到各阶偏导及其连续性。逐项有 \\(u_t=\\kappa u_{xx}\\)，每项端值为零，故和也满足正时间边界。由于空间一致收敛必给同一 \\(L^2\\) 极限，构造的连续代表确为 [modal] 的解。"
+    },
+    {
+      "relation_id": "mg:0191f9b8-ce12-5875-829a-838127f97109",
+      "source_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b@48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:energy",
+      "step_text_hash": "102a7b8901aca1483b07b0adfaf6fceab1d120754b5b6eecaee4893a8b8caf1d",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "web:der",
+        "web:mvt"
+      ],
+      "review_id": "audit_v265_WS:relation:K-85A9AD935C->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:energy 中具体调用 K-85A9AD935C。设 \\(w\\) 为两个所述解之差，初值 \\(w(0)=0\\)。在正时间紧条带内，\\(2\\operatorname{Re}(w_t\\overline w)\\) 连续，能量 \\(E(t)=\\int_0^L|w(x,t)|^2dx\\) 可微，其导数为该连续函数的积分。具体而言，\\(|w|^2\\) 的时间差商对所有 \\(x\\) 一致收敛到此导数：对每个 \\(x\\) 用一元中值定理 K-85A9AD935C，再用该导数在紧条带上的一致连续性。分部积分 K-DE9E966241 和零边界得\n\\(E'(t)=2\\kappa\\operatorname{Re}\\int_0^L w_{xx}\\overline w=-2\\kappa\\int_0^L|w_x|^2\\le0\\)。\n对任意 \\(0<s<t\\) 用中值定理得 \\(E(t)\\le E(s)\\)。令 \\(s\\downarrow0\\) 并使用 \\(L^2\\) 初始连续性，得 \\(E(t)=0\\)。因此在 \\(L^2\\) 中唯一，正时间连续代表亦处处相同。"
+    },
+    {
+      "relation_id": "mg:d0316403-8676-5214-9a52-a4e732f59b4a",
+      "source_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454",
+      "target_id": "mg:b01c0ccd-db8f-5036-9acd-86a358a14b59",
+      "strict_eligible": true,
+      "target_statement_hash": "b0aa906b2242998ba95fbe13f5ef39c1f0fdfe81bd838011865a92afa4423ce2",
+      "source_version_id": "mg:de9e9662-41b7-59aa-b867-1cabc2815454@46ee3ddb8c21425d5940e40f51326a4db15af1bfb5727684161c97cac52ca12c",
+      "route_id": "V2COV:COV-HEATDIRICHLET",
+      "step_id": "V2COV:COV-HEATDIRICHLET:energy",
+      "step_text_hash": "102a7b8901aca1483b07b0adfaf6fceab1d120754b5b6eecaee4893a8b8caf1d",
+      "conditions": [
+        "实或复 L²(0,L) 初值按几乎处处取等价类，内积第一变量线性。",
+        "有限区间长度 L>0，常扩散系数 κ>0，无源，正时间齐次 Dirichlet。",
+        "空间端点偏导取朝内值。t=0 为 L² 初值迹，不额外要求端点兼容、点态或一致收敛。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "cov265:ivrii-heat",
+        "ref:hu-fourier",
+        "ref:lebl-limits",
+        "web:integral",
+        "web:ftc"
+      ],
+      "review_id": "audit_v265_WS:relation:K-DE9E966241->COV-HEATDIRICHLET",
+      "verification_level": "written_use_checked",
+      "actual_use": "V2COV:COV-HEATDIRICHLET:energy 中具体调用 K-DE9E966241。设 \\(w\\) 为两个所述解之差，初值 \\(w(0)=0\\)。在正时间紧条带内，\\(2\\operatorname{Re}(w_t\\overline w)\\) 连续，能量 \\(E(t)=\\int_0^L|w(x,t)|^2dx\\) 可微，其导数为该连续函数的积分。具体而言，\\(|w|^2\\) 的时间差商对所有 \\(x\\) 一致收敛到此导数：对每个 \\(x\\) 用一元中值定理 K-85A9AD935C，再用该导数在紧条带上的一致连续性。分部积分 K-DE9E966241 和零边界得\n\\(E'(t)=2\\kappa\\operatorname{Re}\\int_0^L w_{xx}\\overline w=-2\\kappa\\int_0^L|w_x|^2\\le0\\)。\n对任意 \\(0<s<t\\) 用中值定理得 \\(E(t)\\le E(s)\\)。令 \\(s\\downarrow0\\) 并使用 \\(L^2\\) 初始连续性，得 \\(E(t)=0\\)。因此在 \\(L^2\\) 中唯一，正时间连续代表亦处处相同。"
+    }
+  ],
+  "legacy_proof_links": {}
+}

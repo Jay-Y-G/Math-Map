@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "logic_system": "classical-fol-nd-fl-subset",
+  "checker_version": "1.0.0",
+  "rules": [
+    "RAA",
+    "andE",
+    "andI",
+    "assume",
+    "botE",
+    "eqE",
+    "eqI",
+    "existsE",
+    "existsI",
+    "forallE",
+    "forallI",
+    "impE",
+    "impI",
+    "notE",
+    "notI",
+    "orE",
+    "orI",
+    "premise"
+  ],
+  "checker_files": {
+    "tools/nd_certificate.py": "c553dc5ecc0124227883be8bfde52670f27c46ca63ba1b8062f3699bd42018b6",
+    "tools/logic_lab.py": "d9da6bdf53a1475725cfb86dba42d159b10632ec386d1efb296647cf75aa59aa"
+  },
+  "certificates": [
+    {
+      "certificate_id": "or-cases",
+      "file": "or-cases.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 8,
+        "rules_used": [
+          "assume",
+          "impE",
+          "orE",
+          "premise"
+        ],
+        "sha256": "b98f25590158e69a1d719568b9b159e0b0fa171e602fe0a0593d1431f1b03ddc"
+      }
+    },
+    {
+      "certificate_id": "eq-predicate",
+      "file": "eq-predicate.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 3,
+        "rules_used": [
+          "eqE",
+          "premise"
+        ],
+        "sha256": "25641cfd63bbe161e9992e264e612e1b9a58268cc6dda18170585797eb16475c"
+      }
+    },
+    {
+      "certificate_id": "eq-function",
+      "file": "eq-function.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 3,
+        "rules_used": [
+          "eqE",
+          "eqI",
+          "premise"
+        ],
+        "sha256": "aaf778bf05cecb33312572d9768ffa0e73e139a84a8ce0026cce468d651d85cf"
+      }
+    },
+    {
+      "certificate_id": "eq-symmetry",
+      "file": "eq-symmetry.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 3,
+        "rules_used": [
+          "eqE",
+          "eqI",
+          "premise"
+        ],
+        "sha256": "768518d5b40b86d09e2ba1fff3f2222784451a70c457c9a834e06339d0ded17e"
+      }
+    },
+    {
+      "certificate_id": "eq-rename",
+      "file": "eq-rename.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 3,
+        "rules_used": [
+          "eqE",
+          "premise"
+        ],
+        "sha256": "faeff6d51c1528805d353a3d308523e46e43c97842047b051461375d1f8b40a0"
+      }
+    },
+    {
+      "certificate_id": "forall-instance",
+      "file": "forall-instance.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 2,
+        "rules_used": [
+          "forallE",
+          "premise"
+        ],
+        "sha256": "7b4c9a559e50a60c3c3f2f1d2c31f3b6544079a06a54aa091c35919fe9dddebc"
+      }
+    },
+    {
+      "certificate_id": "forall-identity",
+      "file": "forall-identity.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 3,
+        "rules_used": [
+          "assume",
+          "forallI",
+          "impI"
+        ],
+        "sha256": "34c607d18251baf3dbd65c56eaf825aafc8838da1ac367b05cf7bb630bc890ed"
+      }
+    },
+    {
+      "certificate_id": "exists-compose",
+      "file": "exists-compose.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 7,
+        "rules_used": [
+          "assume",
+          "existsE",
+          "existsI",
+          "forallE",
+          "impE",
+          "premise"
+        ],
+        "sha256": "f55784e01669393afffabe0d8aba172b2aa6902e27471525807516ec11d8dfc3"
+      }
+    },
+    {
+      "certificate_id": "classical-excluded-middle",
+      "file": "classical-excluded-middle.json",
+      "checker_result": {
+        "status": "certificate_checked",
+        "checker_version": "1.0.0",
+        "logic_system": "classical-fol-nd-fl-subset",
+        "step_count": 8,
+        "rules_used": [
+          "RAA",
+          "assume",
+          "notE",
+          "notI",
+          "orI"
+        ],
+        "sha256": "5cf2ffb5057f2c6669d352e020c308f7055ee88dc2f4646e675a6dea9e430208"
+      }
+    }
+  ]
+}

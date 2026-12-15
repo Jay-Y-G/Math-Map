@@ -1,0 +1,536 @@
+{
+  "schema_version": "1.0",
+  "baseline_sha256": "e45b20a762509243e503be0c68af3fde9e6a875971b22427d865f969f35b8d3a",
+  "routes": {
+    "CM226:K-0F18A3DC33": {
+      "target_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "content_hash": "2b46d72ddf9d10fa457749de60769dafbee589e65c9a3c0a4717572770697f07",
+      "steps": {
+        "CM226:K-0F18A3DC33:scope": {
+          "text": "[scope] 取非空开区间 I 与实值函数 f。由区间性质，x,y∈I 时 z=(1−t)x+ty∈I（0≤t≤1）。沿用凸函数定义：f(z)≤(1−t)f(x)+tf(y)；严格凸只在 x≠y、0<t<1 要求严格。凹、严格凹反向，不借用图像命名。先证只要求 f 在 I 可微的一阶接口；二阶判据采用 f∈C²(I)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CM226:K-0F18A3DC33:support": {
+          "text": "[support] 固定 x<y。对 0<h<y−x 用 x<x+h<y 得 s(x,x+h)≤s(x,y)；h↓0 得 f′(x)≤s(x,y)。对 x<y−h<y 得 s(x,y)≤s(y−h,y)，而末项等于 [f(y−h)−f(y)]/(−h)，即 y 处负增量差商，h↓0 得 s(x,y)≤f′(y)。弱号传给极限：若极限在界的错误一侧，取与界距离的一半作为误差便矛盾。故 f′ 不减。第一界乘 y−x>0 给 x 处支撑线；第二界乘 x−y<0 时反号，得 f(x)≥f(y)+f′(y)(x−y)。因此对任意点序且包括等点，均有 f(y)≥f(x)+f′(x)(y−x)。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 349
+        },
+        "CM226:K-0F18A3DC33:monotone": {
+          "text": "[monotone] 反之，若 f′ 不减，对 x<y<z，在 [x,y]、[y,z] 应用 Lagrange 中值定理（f 在 I 可微，故在各闭段连续并在内部可导），得 ξ∈(x,y)、η∈(y,z) 使 s(x,y)=f′(ξ)≤f′(η)=s(y,z)。乘两个正分母并整理，得 (z−x)f(y)≤(z−y)f(x)+(y−x)f(z)。这就是任意内插点的凸性，交换端点或令 t=0,1、x=z 覆盖余下情形。若 f′ 严格递增，ξ<η 给严格不等式，从而严格凸。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 645
+        },
+        "CM226:K-0F18A3DC33:second": {
+          "text": "[second] f∈C²(I) 时 f″=(f′)′。若 f″≥0，在任意 [u,v]⊂I 上对 f′ 用 Lagrange（f′ 连续且在内可导），得 f′(v)−f′(u)=f″(c)(v−u)≥0，其中 u<c<v。故 f′ 不减，由 [monotone] 得凸；若 f″>0，则 f′ 严格递增，得严格凸。反向从凸及 [support] 得 f′ 不减：h>0 时 f′(x+h)−f′(x)≥0；h<0 时分子≤0，除以负 h 后商也≥0。双侧极限存在并保持弱号，因此 f″(x)≥0。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 883
+        }
+      }
+    },
+    "CM226:K-28E2627F2A": {
+      "target_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "content_hash": "47f18d2e6389420e691a0a026f313a7aa23bbccedfde9c420cf5d76d4d0b777d",
+      "steps": {
+        "CM226:K-28E2627F2A:axioms": {
+          "text": "[axioms] 定义 τ_d 为所有满足“每个 x∈U 都有正半径球 B_d(x,r)⊆U”的子集 U。空集由全称条件空真而开；X 中每点可取半径 1。若 x 在任意开集的并中，它在其中一个成员中，该成员提供的球也包含于并。若 x∈U∩V，分别取正半径 r,s 再取 min(r,s)>0，球在交中；归纳得到有限交，空交为 X。因此恰满足拓扑公理。任意交一般不保开，如 ℝ 中 ∩ₙ(−1/n,1/n)={0}。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CM226:K-28E2627F2A:ball-open": {
+          "text": "[ball-open] r>0 且 y∈B_d(x,r) 时，δ=r−d(x,y)>0。若 z∈B_d(y,δ)，三角不等式给 d(x,z)≤d(x,y)+d(y,z)<d(x,y)+δ=r，故 B_d(y,δ)⊆B_d(x,r)。开球在 τ_d 中开。这一步只用度量公理和开球的严格距离定义，不调用闭球结论。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 209
+        },
+        "CM226:K-28E2627F2A:basis": {
+          "text": "[basis] 每个 x∈B(x,1)，球族覆盖 X；若 x∈B(a,r)∩B(b,s)，取 δ=min(r−d(a,x),s−d(b,x))>0，两次用 [ball-open] 即得 B(x,δ) 包含于交。这是基的局部交集细化。由 τ_d 定义，开 U 是所有包含于 U 的开球之并（U=∅ 可取空并）；反向由于球开而任意并开，任何这类并都属于 τ_d。这把“覆盖和局部细化”与“生成全部开集”接起来，确立拓扑基。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 366
+        }
+      }
+    },
+    "CM226:K-E8517D9F56": {
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "content_hash": "84461253d2ff5826a403b95352ee22834d372ad7044eb33c8c2f5ca56e1aac66",
+      "steps": {
+        "CM226:K-E8517D9F56:top-to-delta": {
+          "text": "[top-to-delta] 若 f 拓扑连续，给 x∈X 和 ε>0，Y 的开球 B_Y(f(x),ε) 是开集，其原像为含 x 的开集。X 用开球作邻域基，故有 δ>0 使 B_X(x,δ) 落在原像中，即全点 ε–δ 连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        },
+        "CM226:K-E8517D9F56:delta-to-seq": {
+          "text": "[delta-to-seq] 若 x_n→x，对每个 ε>0 先取 x 对应的 δ，再由收敛定义取 N 使 n≥N 时 d_X(x_n,x)<δ，便有 d_Y(f(x_n),f(x))<ε，故序列连续。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 255
+        }
+      }
+    },
+    "FC225:K-E9618C4566": {
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "content_hash": "3b868aa2c8f90bdd6eb80bcdc246ac169cf0601df9233a0d2c79d3c731e6acfa",
+      "steps": {
+        "FC225:K-E9618C4566:closed": {
+          "text": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。",
+          "path": [
+            "proofs",
+            1,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "OC207:OC-SECOND": {
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "content_hash": "8cdc449dd4b001f7c12a8ade24dea7b8beff9582bfa2ec30521b1e647edfd861",
+      "steps": {
+        "OC207:OC-SECOND:restriction": {
+          "text": "[restriction] 沿 x+th 的二阶导数为 hᵀH_f(x+th)h。凸性给中心二阶差分非负，取极限得必要性。反向任一线段上二阶导非负，故一阶导单调并得到凸性；处处正定给非平凡线段的一阶导严格递增。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    },
+    "IC224:K-67330057B4": {
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "content_hash": "beadd3026920bb895defdd8219c492b2ec6dd6baaf6dc9674506d454b547b1c6",
+      "steps": {
+        "IC224:K-67330057B4:metric-balls": {
+          "text": "[metric-balls] 若 K 为空，结论空真。给 ε>0，连续性使 f⁻¹(B_Y(f(x),ε/2)) 是含 x 的开集；度量开球为邻域基，故可取 r_x>0，使 d(x,y)<2r_x 时 d_Y(f(x),f(y))<ε/2。",
+          "path": [
+            "proofs",
+            0,
+            "text"
+          ],
+          "offset": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "relation_id": "mg:d47f5512-450a-510b-88ad-b106d71a16c2",
+      "source_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb",
+      "target_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "source_version_id": "mg:d73915a0-221d-5cc7-a4ae-8838f1ecf1eb@904219754d4dd14dee624f1c6ebfb81b1348263d40893436f06da0eb8d52a843",
+      "route_id": "CM226:K-0F18A3DC33",
+      "step_id": "CM226:K-0F18A3DC33:scope",
+      "step_text_hash": "7560395ef45514cef392e8f55157fd686639df2b4993438b4e6a3a3638012cdb",
+      "conditions": [
+        "I 非空开区间，f:I→ℝ；一阶判据只需处处可微，二阶判据本轮采用 C²(I)。",
+        "闭区间版本另要求两端连续延拓；不改变母版原数学陈述。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "ref:own",
+        "cm226:convex",
+        "oc:functions"
+      ],
+      "review_id": "CM226:relation:OC-FUNCTION->K-0F18A3DC33",
+      "verification_level": "written_use_checked",
+      "actual_use": "[scope] 取非空开区间 I 与实值函数 f。由区间性质，x,y∈I 时 z=(1−t)x+ty∈I（0≤t≤1）。沿用凸函数定义：f(z)≤(1−t)f(x)+tf(y)；严格凸只在 x≠y、0<t<1 要求严格。凹、严格凹反向，不借用图像命名。先证只要求 f 在 I 可微的一阶接口；二阶判据采用 f∈C²(I)。"
+    },
+    {
+      "relation_id": "mg:528a281c-089c-5f18-9727-0b712623a984",
+      "source_id": "mg:239cc55e-b35f-5a12-bf8a-ce6dc7c8fe9a",
+      "target_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "source_version_id": "mg:239cc55e-b35f-5a12-bf8a-ce6dc7c8fe9a@8811b6525205f2b1894c5d63626e4b96c585d483695aa0722764e32749bb3fe1",
+      "route_id": "CM226:K-0F18A3DC33",
+      "step_id": "CM226:K-0F18A3DC33:support",
+      "step_text_hash": "c3a6a4fdd7fd9c1d2c67324b964e948d559eea8a3fb3f1f4766d5898edcbfbfa",
+      "conditions": [
+        "I 非空开区间，f:I→ℝ；一阶判据只需处处可微，二阶判据本轮采用 C²(I)。",
+        "闭区间版本另要求两端连续延拓；不改变母版原数学陈述。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "ref:own",
+        "cm226:convex"
+      ],
+      "review_id": "CM226:relation:K-239CC55EB3->K-0F18A3DC33",
+      "verification_level": "written_use_checked",
+      "actual_use": "[support] 固定 x<y。对 0<h<y−x 用 x<x+h<y 得 s(x,x+h)≤s(x,y)；h↓0 得 f′(x)≤s(x,y)。对 x<y−h<y 得 s(x,y)≤s(y−h,y)，而末项等于 [f(y−h)−f(y)]/(−h)，即 y 处负增量差商，h↓0 得 s(x,y)≤f′(y)。弱号传给极限：若极限在界的错误一侧，取与界距离的一半作为误差便矛盾。故 f′ 不减。第一界乘 y−x>0 给 x 处支撑线；第二界乘 x−y<0 时反号，得 f(x)≥f(y)+f′(y)(x−y)。因此对任意点序且包括等点，均有 f(y)≥f(x)+f′(x)(y−x)。"
+    },
+    {
+      "relation_id": "mg:f4637f3d-b6fa-5cd0-a05b-459c445f50c3",
+      "source_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b",
+      "target_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "source_version_id": "mg:85a9ad93-5cb5-52a5-bb8b-7992bb434c6b@48062b39cffb549393a8a2d8f1993437eff7c9d8a9d8fb8981b57423e2bd795e",
+      "route_id": "CM226:K-0F18A3DC33",
+      "step_id": "CM226:K-0F18A3DC33:monotone",
+      "step_text_hash": "d0181db5e41ea7eca7e14ec0c7c63f344f2f4e2dcc12982c803891f141948cca",
+      "conditions": [
+        "I 非空开区间，f:I→ℝ；一阶判据只需处处可微，二阶判据本轮采用 C²(I)。",
+        "闭区间版本另要求两端连续延拓；不改变母版原数学陈述。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "ref:own",
+        "cm226:convex",
+        "web:mvt"
+      ],
+      "review_id": "CM226:relation:K-85A9AD935C->K-0F18A3DC33",
+      "verification_level": "written_use_checked",
+      "actual_use": "[monotone] 反之，若 f′ 不减，对 x<y<z，在 [x,y]、[y,z] 应用 Lagrange 中值定理（f 在 I 可微，故在各闭段连续并在内部可导），得 ξ∈(x,y)、η∈(y,z) 使 s(x,y)=f′(ξ)≤f′(η)=s(y,z)。乘两个正分母并整理，得 (z−x)f(y)≤(z−y)f(x)+(y−x)f(z)。这就是任意内插点的凸性，交换端点或令 t=0,1、x=z 覆盖余下情形。若 f′ 严格递增，ξ<η 给严格不等式，从而严格凸。"
+    },
+    {
+      "relation_id": "mg:539592ef-b793-57b9-8b75-59674a360061",
+      "source_id": "mg:a1c39ce4-4a2e-545d-b10f-498b00df3b40",
+      "target_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "strict_eligible": true,
+      "target_statement_hash": "4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "source_version_id": "mg:a1c39ce4-4a2e-545d-b10f-498b00df3b40@b2640cb2408c9040a9f29103744970e08c660b7de8d95952ea407af02b36a9b1",
+      "route_id": "CM226:K-0F18A3DC33",
+      "step_id": "CM226:K-0F18A3DC33:second",
+      "step_text_hash": "f0a34637e6e0fef799f7efb85ed80d27736138ebe92c68260672808e316431be",
+      "conditions": [
+        "I 非空开区间，f:I→ℝ；一阶判据只需处处可微，二阶判据本轮采用 C²(I)。",
+        "闭区间版本另要求两端连续延拓；不改变母版原数学陈述。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:der",
+        "ref:own",
+        "cm226:convex"
+      ],
+      "review_id": "CM226:relation:K-A1C39CE44A->K-0F18A3DC33",
+      "verification_level": "written_use_checked",
+      "actual_use": "[second] f∈C²(I) 时 f″=(f′)′。若 f″≥0，在任意 [u,v]⊂I 上对 f′ 用 Lagrange（f′ 连续且在内可导），得 f′(v)−f′(u)=f″(c)(v−u)≥0，其中 u<c<v。故 f′ 不减，由 [monotone] 得凸；若 f″>0，则 f′ 严格递增，得严格凸。反向从凸及 [support] 得 f′ 不减：h>0 时 f′(x+h)−f′(x)≥0；h<0 时分子≤0，除以负 h 后商也≥0。双侧极限存在并保持弱号，因此 f″(x)≥0。"
+    },
+    {
+      "relation_id": "mg:416573d8-b348-5a53-8f8b-eada14f03cd9",
+      "source_id": "mg:0991cffc-8e25-5c74-8774-95910b1f74b2",
+      "target_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "strict_eligible": true,
+      "target_statement_hash": "8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "source_version_id": "mg:0991cffc-8e25-5c74-8774-95910b1f74b2@488b6a70456ac245855eac1a9bc6e4032c93c5bb9bb4905ae8f08326aeb43acc",
+      "route_id": "CM226:K-28E2627F2A",
+      "step_id": "CM226:K-28E2627F2A:axioms",
+      "step_text_hash": "694e2bf38afb3e6b5c5931442deaa279e4f3b3fc744b7df3d26fb56908e519da",
+      "conditions": [
+        "(X,d) 为任意度量空间；不要求完备、紧致、有限维或可数性。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "cm226:balls",
+        "v13:sharifi-top1"
+      ],
+      "review_id": "CM226:relation:K-0991CFFC8E->K-28E2627F2A",
+      "verification_level": "written_use_checked",
+      "actual_use": "[axioms] 定义 τ_d 为所有满足“每个 x∈U 都有正半径球 B_d(x,r)⊆U”的子集 U。空集由全称条件空真而开；X 中每点可取半径 1。若 x 在任意开集的并中，它在其中一个成员中，该成员提供的球也包含于并。若 x∈U∩V，分别取正半径 r,s 再取 min(r,s)>0，球在交中；归纳得到有限交，空交为 X。因此恰满足拓扑公理。任意交一般不保开，如 ℝ 中 ∩ₙ(−1/n,1/n)={0}。"
+    },
+    {
+      "relation_id": "mg:66c13a49-f960-589d-9a93-78f9fec1ba9a",
+      "source_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83",
+      "target_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "strict_eligible": true,
+      "target_statement_hash": "8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "source_version_id": "mg:842b137e-20a4-5953-936c-3e40ef17ae83@4bc414b5a32db57a9cf4ba8bdff72a955406328c1aaefecd7698f91a52959d7b",
+      "route_id": "CM226:K-28E2627F2A",
+      "step_id": "CM226:K-28E2627F2A:ball-open",
+      "step_text_hash": "44bb222957af707d5b0e30b5bb1aca5dd49bde79213820da47cb4fc034bd3d1e",
+      "conditions": [
+        "(X,d) 为任意度量空间；不要求完备、紧致、有限维或可数性。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "cm226:balls",
+        "ref:own"
+      ],
+      "review_id": "CM226:relation:K-842B137E20->K-28E2627F2A",
+      "verification_level": "written_use_checked",
+      "actual_use": "[ball-open] r>0 且 y∈B_d(x,r) 时，δ=r−d(x,y)>0。若 z∈B_d(y,δ)，三角不等式给 d(x,z)≤d(x,y)+d(y,z)<d(x,y)+δ=r，故 B_d(y,δ)⊆B_d(x,r)。开球在 τ_d 中开。这一步只用度量公理和开球的严格距离定义，不调用闭球结论。"
+    },
+    {
+      "relation_id": "mg:49ba80e1-75c4-5817-b3be-efb2da5bafe4",
+      "source_id": "mg:3e474807-d0d8-597a-8811-3cf796585f97",
+      "target_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "strict_eligible": true,
+      "target_statement_hash": "8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "source_version_id": "mg:3e474807-d0d8-597a-8811-3cf796585f97@79facb3b1ae9a8f7f028d903435141e09cf599f63e074ac072507d594db656b1",
+      "route_id": "CM226:K-28E2627F2A",
+      "step_id": "CM226:K-28E2627F2A:ball-open",
+      "step_text_hash": "44bb222957af707d5b0e30b5bb1aca5dd49bde79213820da47cb4fc034bd3d1e",
+      "conditions": [
+        "(X,d) 为任意度量空间；不要求完备、紧致、有限维或可数性。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "cm226:balls"
+      ],
+      "review_id": "CM226:relation:K-3E474807D0->K-28E2627F2A",
+      "verification_level": "written_use_checked",
+      "actual_use": "[ball-open] r>0 且 y∈B_d(x,r) 时，δ=r−d(x,y)>0。若 z∈B_d(y,δ)，三角不等式给 d(x,z)≤d(x,y)+d(y,z)<d(x,y)+δ=r，故 B_d(y,δ)⊆B_d(x,r)。开球在 τ_d 中开。这一步只用度量公理和开球的严格距离定义，不调用闭球结论。"
+    },
+    {
+      "relation_id": "mg:7d0f9494-00d6-5ad1-93a4-ae3b89a2293c",
+      "source_id": "mg:ccd9cd90-ea90-5e05-8954-1808a515d5b9",
+      "target_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "strict_eligible": true,
+      "target_statement_hash": "8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "source_version_id": "mg:ccd9cd90-ea90-5e05-8954-1808a515d5b9@83f807c0b39722dd96d4661f607be6b459ed67ed56e0299fd67dbe308ab5123d",
+      "route_id": "CM226:K-28E2627F2A",
+      "step_id": "CM226:K-28E2627F2A:basis",
+      "step_text_hash": "b9cbf724b55dfe2940a65af5551a4e33765c911f068a0a5ea75dc05105f66475",
+      "conditions": [
+        "(X,d) 为任意度量空间；不要求完备、紧致、有限维或可数性。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "cm226:balls",
+        "v13:sharifi-top1"
+      ],
+      "review_id": "CM226:relation:K-CCD9CD90EA->K-28E2627F2A",
+      "verification_level": "written_use_checked",
+      "actual_use": "[basis] 每个 x∈B(x,1)，球族覆盖 X；若 x∈B(a,r)∩B(b,s)，取 δ=min(r−d(a,x),s−d(b,x))>0，两次用 [ball-open] 即得 B(x,δ) 包含于交。这是基的局部交集细化。由 τ_d 定义，开 U 是所有包含于 U 的开球之并（U=∅ 可取空并）；反向由于球开而任意并开，任何这类并都属于 τ_d。这把“覆盖和局部细化”与“生成全部开集”接起来，确立拓扑基。"
+    },
+    {
+      "relation_id": "mg:89c62976-86cf-5ab7-894e-497eade88eee",
+      "source_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "strict_eligible": true,
+      "target_statement_hash": "a49fcb543aba490abd464e04fedfb0b2cdc7a87c846734bacba5b635e8502723",
+      "source_version_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1@8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "route_id": "CM226:K-E8517D9F56",
+      "step_id": "CM226:K-E8517D9F56:top-to-delta",
+      "step_text_hash": "2f4038619c6ad1a043fbcfc4107d005ded838c94f3b5d365c13653c70ccc34e9",
+      "conditions": [
+        "源与目标均带指定度量诱导拓扑；条件均要求对每个源点成立。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top2",
+        "v13:wilkins-metric",
+        "cm226:continuity",
+        "v13:lebl-metric",
+        "cm226:balls"
+      ],
+      "review_id": "CM226:relation:K-28E2627F2A->K-E8517D9F56",
+      "verification_level": "written_use_checked",
+      "actual_use": "[top-to-delta] 若 f 拓扑连续，给 x∈X 和 ε>0，Y 的开球 B_Y(f(x),ε) 是开集，其原像为含 x 的开集。X 用开球作邻域基，故有 δ>0 使 B_X(x,δ) 落在原像中，即全点 ε–δ 连续。"
+    },
+    {
+      "relation_id": "mg:91f325e8-1b82-5281-b192-5881942fd93c",
+      "source_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b",
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "strict_eligible": true,
+      "target_statement_hash": "a49fcb543aba490abd464e04fedfb0b2cdc7a87c846734bacba5b635e8502723",
+      "source_version_id": "mg:6b37020e-a312-55ec-b524-c35fc6d8642b@aec4329c26fdcc98ff92a79fbd6f1589f276dc33ade947db7381dd5c9992be98",
+      "route_id": "CM226:K-E8517D9F56",
+      "step_id": "CM226:K-E8517D9F56:top-to-delta",
+      "step_text_hash": "2f4038619c6ad1a043fbcfc4107d005ded838c94f3b5d365c13653c70ccc34e9",
+      "conditions": [
+        "源和目标均为带诱导拓扑的度量空间；条件在所有源点成立；逐项选择用通常集合论。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top2",
+        "v13:wilkins-metric",
+        "cm226:continuity"
+      ],
+      "review_id": "CM226:relation:K-6B37020EA3->K-E8517D9F56",
+      "verification_level": "written_use_checked",
+      "actual_use": "[top-to-delta] 若 f 拓扑连续，给 x∈X 和 ε>0，Y 的开球 B_Y(f(x),ε) 是开集，其原像为含 x 的开集。X 用开球作邻域基，故有 δ>0 使 B_X(x,δ) 落在原像中，即全点 ε–δ 连续。"
+    },
+    {
+      "relation_id": "mg:72216095-8e87-5667-81f0-dd0b1be112e6",
+      "source_id": "mg:863cb5a6-da1d-5f5c-9507-26fe285f2ba2",
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "strict_eligible": true,
+      "target_statement_hash": "a49fcb543aba490abd464e04fedfb0b2cdc7a87c846734bacba5b635e8502723",
+      "source_version_id": "mg:863cb5a6-da1d-5f5c-9507-26fe285f2ba2@c738b9de1e9ee022e49cd07d96f2465ce205f379b00c6b91ed4e43f20bb46b76",
+      "route_id": "CM226:K-E8517D9F56",
+      "step_id": "CM226:K-E8517D9F56:top-to-delta",
+      "step_text_hash": "2f4038619c6ad1a043fbcfc4107d005ded838c94f3b5d365c13653c70ccc34e9",
+      "conditions": [
+        "源和目标均为带诱导拓扑的度量空间；条件在所有源点成立；逐项选择用通常集合论。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top2",
+        "v13:wilkins-metric",
+        "cm226:continuity"
+      ],
+      "review_id": "CM226:relation:K-863CB5A6DA->K-E8517D9F56",
+      "verification_level": "written_use_checked",
+      "actual_use": "[top-to-delta] 若 f 拓扑连续，给 x∈X 和 ε>0，Y 的开球 B_Y(f(x),ε) 是开集，其原像为含 x 的开集。X 用开球作邻域基，故有 δ>0 使 B_X(x,δ) 落在原像中，即全点 ε–δ 连续。"
+    },
+    {
+      "relation_id": "mg:64c200ee-2fc8-59c0-b4c8-d11c7b7ff8e5",
+      "source_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1",
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "strict_eligible": true,
+      "target_statement_hash": "a49fcb543aba490abd464e04fedfb0b2cdc7a87c846734bacba5b635e8502723",
+      "source_version_id": "mg:1eb478c7-6608-5aa1-8065-730d401462b1@f25a1cf993c041e534b8e64b741a6823da7b26d6b9f0cc25a443bc734e287078",
+      "route_id": "CM226:K-E8517D9F56",
+      "step_id": "CM226:K-E8517D9F56:delta-to-seq",
+      "step_text_hash": "84f60f0785d5b4c0e13e1fe44ee277f00378804f46a1f97b206256f678068c24",
+      "conditions": [
+        "源和目标均为带诱导拓扑的度量空间；条件在所有源点成立；逐项选择用通常集合论。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top2",
+        "v13:wilkins-metric",
+        "cm226:continuity",
+        "v13:lebl-metric"
+      ],
+      "review_id": "CM226:relation:K-1EB478C766->K-E8517D9F56",
+      "verification_level": "written_use_checked",
+      "actual_use": "[delta-to-seq] 若 x_n→x，对每个 ε>0 先取 x 对应的 δ，再由收敛定义取 N 使 n≥N 时 d_X(x_n,x)<δ，便有 d_Y(f(x_n),f(x))<ε，故序列连续。"
+    },
+    {
+      "relation_id": "mg:bc96edf4-d5f9-5983-a366-ae3519cb758f",
+      "source_id": "mg:0f06e171-0da0-5ece-a00e-6910da19fac1",
+      "target_id": "mg:e8517d9f-5689-5f48-8ef4-b29106d5890c",
+      "strict_eligible": true,
+      "target_statement_hash": "a49fcb543aba490abd464e04fedfb0b2cdc7a87c846734bacba5b635e8502723",
+      "source_version_id": "mg:0f06e171-0da0-5ece-a00e-6910da19fac1@9764764a6bbeafd5533288d823f859da55fdbb73d51e0303b2638d1f630ddc28",
+      "route_id": "CM226:K-E8517D9F56",
+      "step_id": "CM226:K-E8517D9F56:delta-to-seq",
+      "step_text_hash": "84f60f0785d5b4c0e13e1fe44ee277f00378804f46a1f97b206256f678068c24",
+      "conditions": [
+        "源和目标均为带诱导拓扑的度量空间；条件在所有源点成立；逐项选择用通常集合论。"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:sharifi-top2",
+        "v13:wilkins-metric",
+        "cm226:continuity"
+      ],
+      "review_id": "CM226:relation:K-0F06E1710D->K-E8517D9F56",
+      "verification_level": "written_use_checked",
+      "actual_use": "[delta-to-seq] 若 x_n→x，对每个 ε>0 先取 x 对应的 δ，再由收敛定义取 N 使 n≥N 时 d_X(x_n,x)<δ，便有 d_Y(f(x_n),f(x))<ε，故序列连续。"
+    },
+    {
+      "relation_id": "mg:6dc97874-2d6b-5d7b-9d3c-8826a13ab6a5",
+      "source_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "target_id": "mg:e9618c45-66fb-5bc5-937d-79c9506bacf6",
+      "strict_eligible": true,
+      "target_statement_hash": "27427bedbf1fc9aba83e8795a1f31427e6ce5335826777688221bb367131a212",
+      "source_version_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1@8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "route_id": "FC225:K-E9618C4566",
+      "step_id": "FC225:K-E9618C4566:closed",
+      "step_text_hash": "d5fd6797cd3ed4e0e7437cf05625572e6f784ad9aede93feff860bc68aaab98d",
+      "conditions": [
+        "任意度量空间及其诱导拓扑；极限在环境 X 中；通常集合论允许可数选取"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "fc225:topology",
+        "cm226:balls"
+      ],
+      "review_id": "CM226:relation:K-28E2627F2A->K-E9618C4566",
+      "verification_level": "written_use_checked",
+      "actual_use": "[closed] 若 A 闭，X∖A 开。若 xₙ∈A 却趋于 x∈X∖A，则 X∖A 包含以 x 为心的开球 B(x,r)（度量拓扑的球基）。据度量收敛定义，充分大 n 有 xₙ∈B(x,r)⊂X∖A，矛盾。"
+    },
+    {
+      "relation_id": "mg:92a5b508-813c-5a84-b8eb-22f374089e89",
+      "source_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee",
+      "target_id": "mg:fc982ff5-bcd5-5cb9-a9ba-bea72703e358",
+      "strict_eligible": true,
+      "target_statement_hash": "842de03bb53f0f620720593ae0358af9f0ae2c355e78199cb59dc08542fa2807",
+      "source_version_id": "mg:0f18a3dc-3310-59a1-8593-f61c0407e5ee@4b9fe45b97f2e1bde363f4e3289a075f583bc50acf56bd72fedd0de3b4b06894",
+      "route_id": "OC207:OC-SECOND",
+      "step_id": "OC207:OC-SECOND:restriction",
+      "step_text_hash": "9ef97196da3c6438a269daeb05d352767c8afaf525ecde49d4782e0e2f829ec1",
+      "conditions": [],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "oc:functions",
+        "web:der",
+        "ref:own",
+        "cm226:convex"
+      ],
+      "review_id": "CM226:relation:K-0F18A3DC33->OC-SECOND",
+      "verification_level": "written_use_checked",
+      "actual_use": "[restriction] 沿 x+th 的二阶导数为 hᵀH_f(x+th)h。凸性给中心二阶差分非负，取极限得必要性。反向任一线段上二阶导非负，故一阶导单调并得到凸性；处处正定给非平凡线段的一阶导严格递增。"
+    },
+    {
+      "relation_id": "mg:3d834874-8914-5686-9c39-521acc269008",
+      "source_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1",
+      "target_id": "mg:67330057-b4a9-57e2-bc19-205bc72de425",
+      "strict_eligible": true,
+      "target_statement_hash": "efcb3d3e6bc46fb573567439f3aa71af592a9e61bf28cdf8027a7d7dc78ad33f",
+      "source_version_id": "mg:28e2627f-2a72-5876-a9de-8ec3ae9783a1@8e0aadbfb485c9fd37cd724739672dec51ba51c5627f58827965ebb49df7ca6f",
+      "route_id": "IC224:K-67330057B4",
+      "step_id": "IC224:K-67330057B4:metric-balls",
+      "step_text_hash": "17e87d57ba118644fb8d15dc3f465d08582f146589163731b7b5e8a16d1ceeca",
+      "conditions": [
+        "源空间紧；连续性相对于给定度量"
+      ],
+      "locator_kind": "proof_step",
+      "evidence_refs": [
+        "web:funlim",
+        "web:uniform",
+        "ic224:heine-cantor",
+        "v13:wilkins-metric",
+        "v13:lebl-metric",
+        "cm226:balls"
+      ],
+      "review_id": "CM226:relation:K-28E2627F2A->K-67330057B4",
+      "verification_level": "written_use_checked",
+      "actual_use": "[metric-balls] 若 K 为空，结论空真。给 ε>0，连续性使 f⁻¹(B_Y(f(x),ε/2)) 是含 x 的开集；度量开球为邻域基，故可取 r_x>0，使 d(x,y)<2r_x 时 d_Y(f(x),f(y))<ε/2。"
+    }
+  ],
+  "legacy_proof_links": {}
+}
