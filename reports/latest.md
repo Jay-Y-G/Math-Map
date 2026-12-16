@@ -1,31 +1,21 @@
-# M5-R1-01 ｜ V3.0.9 公开候选版隔离恢复与重建复核
+# R2-LOCAL-01 ｜ V3.0.9 全量历史恢复与冷备准备
 
-2026-12-16 UTC · PASSED / PENDING。G39 已限定验收 M4，用户批准启动 M5-R1。本次按独立审查端网络受限时的备用路径执行。Codex Cloud 在同一云主机及执行身份下新建隔离目录，未复用开发工作树、既有缓存、Drive、历史测试包或 Actions Artifact。执行结果可交核心设计端复核，尚无独立 R1 验收结论。
+2026-12-16 UTC · PARTIAL / NOT_READY。已获准核验原件、隔离恢复、准备私有冷备及追加脱敏交接。独立审查可复核本轮证据，用户介质验收仍待完成。
 
-## 输入与方法
+## 输入与执行边界
 
-报告基线 424e17a8d6cf71ad475c81ba35dc7f571159303b，治理工具 8f20744b7430f0d24fbcf1c8a018e590ebe44378。治理和报告检出位于恢复目录之外。工程输入仅有无凭据获取的[公开 Git 提交](https://github.com/Jay-Y-G/Math-Map/commit/6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d)及 [rc1 预发布 484686794](https://github.com/Jay-Y-G/Math-Map/releases/tag/migration-v3.0.9-g04-rc1)的 13 件附件。没有触发运行或产生新 Artifact。原 [CI 49529349195](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/attempts/2) 的 Artifact 16966591049 仅为溯源，登记到期 2026-12-30 05:29:43 UTC。
+工程 6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d，树 00b439fad467e087bb1628b5a768415074d4cb3c，批准清单 SHA-256 9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03。治理 8f20744b7430f0d24fbcf1c8a018e590ebe44378，输入报告 1bb21265a54e2a4df5a5ff03ff991db4975c30ae，加载 33 文件、11 条记录。前阶段独立验收依据用户交接，本轮未重跑公开恢复、CI 或发布。
 
-- rc1、request-1、Seed1 标签及迁移分支均指向 6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d。非浅克隆，git fsck --full 通过。树 00b439fad467e087bb1628b5a768415074d4cb3c 的 226 个普通文件逐路径及 blob 校验通过。211 原始、13 迁移、1 清单，另有与父提交一致的根 math_graph_latest.html，SHA-256 901d0a1c4f9d7edd640f9c73af293a95b722824f07fb7baaac8515159676578f，未纳入恢复。
-- Git 和发布清单字节相同，外部 SHA-256 9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03。13 件匿名下载共 68,004,586 字节，与发布登记集合、长度和摘要一致。回执核对批准提交、清单、原 CI、release 模式及 G33 摘要 85eced759728704fa6395d88f92387a756216b1bb8e848bd1b0f079daeda7561。仅核对摘要绑定，未取得 G33 受控原件。
-- 新 HOME、临时目录及虚拟环境。Debian 13 x86_64，glibc 2.41，CPython 3.13.5，zlib 1.3.1。五项核心依赖从 PyPI 禁用缓存新下载，按锁哈希验证后离线安装，pip check 通过。版本与轮子指纹见收据。清空继承环境后在沙箱内执行。
+## 实测与缺口
 
-## 实测
+- 原 20 卷逐一核对顺序、长度和 SHA-256。拼接 409424628 字节，SHA-256 cfe5db51e0d21e9df44ca605ec7c8c349707d7f2e2987af19321a171d4dcf0ab。两份既有研究证据同原分卷清单、成员映射一致。
+- 云端 Linux、Python 3.12.14，在隔离目录执行 python -I -B restore.py。脚本只读本地输入，未验证物理断网。检查路径、链接和冲突后独占写入新目录。3425 个成员全部读取并通过 CRC，解压 1980007228 字节。逐文件复读大小与哈希，匹配两份旧映射。权威数据和三份正式 HTML 哈希匹配。另测 15 个不安全路径、冲突与链接样例均被拒绝。
+- 43 份单独保全材料中，研究证据及独审工具匹配历史锚。初次将额外 8 条设计校验项计入另一类清单，退出 1。分开校验后 7 份内部清单 302 项和额外 8 项均匹配。复跑退出 2，表示历史恢复通过、受控附件缺件。未取得原伴随包，不能确认原 33 份的集合与收据，另缺部分独立审查原件。补件校验分支尚未实测。
+- 报告提交前冻结完整 Git bundle，7 分支、4 标签和 1 个 PR 引用。报告与治理分支分别登记。独立镜像克隆、引用比对和完整对象检查通过。分别核验 [Seed1](https://github.com/Jay-Y-G/Math-Map/releases/tag/migration-v3.0.9-g04-seed1) 7 件及 [rc1](https://github.com/Jay-Y-G/Math-Map/releases/tag/migration-v3.0.9-g04-rc1) 13 件长度与发布摘要。复用旧归档相同字节，另取差异附件。原 [CI 49529349195](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/attempts/2) 的 Artifact 16966591049 使用存档字节，登记到期 2026-12-30 05:29:43 UTC。本轮无新运行、Artifact 或期限。
+- 私有交付中一件首次上传超时，确认目录无该件后重传成功。新交付 4 件及复用 24 件均按远端元数据核对大小与指纹。用户控制的非同步介质实收 0 份已核实，Windows 脚本入口和用户断网实机未验。
 
-| 项目 | 结果 |
-|---|---|
-| Seed | 4 片，26,413,123 字节，17 个成员，SHA-256 c2524fa7d40c2e8bf3e7f95d077e7615452cf68035a5cd680ed896ffe75af515 |
-| Generated | 5 片，41,343,645 字节，23 个成员，SHA-256 1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e |
-| 预生成恢复 | 两个描述符、合并包、ZIP CRC 和成员路径、大小、SHA-256 均匹配。每包含 3 个重复许可声明 |
-| 源码重建 | 单独新建根目录，只传 seed-dir，重新生成 20 项。重打包 5 片及描述符与 rc1 逐字节一致 |
-| 目录复核 | 两条路径的 245 个原始成员和 13 个迁移文件通过官方复验，独立脚本另含清单共 259 项，集合及字节完全一致 |
-| 权威及 HTML | 权威 9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936，两份正式 HTML 均为 d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63 |
-| 预生成恢复目录上的回归 | 权威校验、V274–276、V301–309 全部退出 0。2584 节点、6176 关系、281 模块，3391 条严格关系无环 |
+## 变更与下一步
 
-无工程执行失败。权威结构检查有 0 个错误、7 条警告，含 6 条历史审核状态缺失与 1 条结构检查边界提醒。未验证全部证明或消除历史引用和部分证明队列。两路径使用同一平台和批准脚本，未证明跨平台一致性。
+仅在 engineering-reports 新增 reports/history/R2-LOCAL-01.md 与 reports/evidence/R2-LOCAL-01/checks.json，更新 reports/latest.md、reports/index.json。机器摘要为脱敏派生记录，原件、日志和路径清单受控保存。未改原工程、工具、批准清单、数学权威、main 或发布状态。
 
-## 证据与交接
-
-[公开证据目录](https://github.com/Jay-Y-G/Math-Map/tree/engineering-reports/reports/evidence/M5-R1-01) 含派生 r1.json、tree.json、crc.json、inventory.json 和原始 results.json。收据 SHA-256 9d9b980f03d58d2d377b7f76abedf7ac5e26caa59b9afd6b6e458c358adc54b5。受控 M5-R1-01.zip 共 204,389,492 字节，SHA-256 9b9ed0b1efaeb10e2e371c6430b0599009be1307fdf49d46ed9fe8b25fa558fb。解压后离线校验通过。包内含公开历史 bundle、原始下载、五个轮子、命令与脚本、原日志和测试输出，未公开上传。
-
-仅向报告分支追加本历史和五件证据并更新 latest.md 与 index.json。未改工程分支、数学权威、发布开关、标签、Release 或工作流。请独立端按外部锚复算原件，必要时在另一主机重放。保留 R2-local 全量 3425 成员及受控伴随档案、非 Drive 冷备、历史 14 项回放、完整增长生成、Windows 真实浏览器验证和其余原门槛。治理集成、main 合并和权威切换另行审议，未获授权。
+需补齐受控原件，用户在独立介质持久保存、断网恢复、复读并提交机器收据，建议第二介质独立复验。等待独立外审。完整历史 14 项回放、完整增长生成、Windows 真实浏览器及独立工具额外验证、最终迁移验收与权威切换仍需分别审议授权。

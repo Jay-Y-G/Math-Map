@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-R1-01",
+  "latest_id": "R2-LOCAL-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -353,6 +353,34 @@
           "path": "reports/evidence/M5-R1-01/tree.json",
           "bytes": 55175,
           "sha256": "36bf6cae9e2cc50133a1ff57a8a8d361cb51e2c8aa3e0683518458b33e3c8045"
+        }
+      ]
+    },
+    {
+      "id": "R2-LOCAL-01",
+      "date_utc": "2026-12-16",
+      "title": "V3.0.9 全量历史恢复与冷备准备",
+      "execution": "PARTIAL",
+      "review": "NOT_READY",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/R2-LOCAL-01.md",
+        "bytes": 3387,
+        "sha256": "a9f0801391eb3bb188050968574e47ef8fc520af7f974215053fcfcf7847d2ab"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/R2-LOCAL-01/checks.json",
+          "bytes": 1462,
+          "sha256": "5a2ce36c2f9acbdc75d11dd413f3b81bda2d9be1e784b1b13b2bb97507b2acd0"
         }
       ]
     }
