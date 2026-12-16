@@ -1,0 +1,197 @@
+{
+  "task": "M4-A-SINGLE-CONFIG-01-FOLLOWUP",
+  "prior_report_commit": "501ac8d40d780004d050aec1972e6c2a34c86b80",
+  "kind": "derived evidence, no live variable API access",
+  "release_authorized": false,
+  "github_get": {
+    "utc": "2026-12-16T11:04:41.148058+00:00",
+    "rules": [
+      {
+        "name": "M4-Block-Other-Requests",
+        "id": 29686705,
+        "target": "tag",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [
+              "refs/tags/migration-v3.0.9-g04-release-request-1"
+            ],
+            "include": [
+              "refs/tags/migration-v3.0.9-g04-release-request-*"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "creation"
+          }
+        ],
+        "bypass_actors": []
+      },
+      {
+        "name": "M4-Immutable-Release-Tags",
+        "id": 29686057,
+        "target": "tag",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [],
+            "include": [
+              "refs/tags/migration-v3.0.9-g04-release-request-*",
+              "refs/tags/migration-v3.0.9-g04-rc1"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "deletion"
+          },
+          {
+            "type": "update"
+          }
+        ],
+        "bypass_actors": []
+      },
+      {
+        "name": "M4-Protected-Branches",
+        "id": 29685621,
+        "target": "branch",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [],
+            "include": [
+              "refs/heads/main",
+              "refs/heads/migration/v3.0.9-g04"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "deletion"
+          },
+          {
+            "type": "non_fast_forward"
+          }
+        ],
+        "bypass_actors": []
+      },
+      {
+        "name": "M4-Request-Tag-Creation",
+        "id": 29686538,
+        "target": "tag",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [],
+            "include": [
+              "refs/tags/migration-v3.0.9-g04-release-request-1"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "creation"
+          }
+        ],
+        "bypass_actors": [
+          {
+            "actor_type": "User",
+            "bypass_mode": "always",
+            "matches_owner": true
+          }
+        ]
+      }
+    ],
+    "main": [
+      {
+        "type": "deletion",
+        "ruleset_source_type": "Repository",
+        "ruleset_source": "Jay-Y-G/Math-Map",
+        "ruleset_id": 29685621
+      },
+      {
+        "type": "non_fast_forward",
+        "ruleset_source_type": "Repository",
+        "ruleset_source": "Jay-Y-G/Math-Map",
+        "ruleset_id": 29685621
+      }
+    ],
+    "migration": [
+      {
+        "type": "deletion",
+        "ruleset_source_type": "Repository",
+        "ruleset_source": "Jay-Y-G/Math-Map",
+        "ruleset_id": 29685621
+      },
+      {
+        "type": "non_fast_forward",
+        "ruleset_source_type": "Repository",
+        "ruleset_source": "Jay-Y-G/Math-Map",
+        "ruleset_id": 29685621
+      }
+    ],
+    "admins_bypass": false,
+    "reviewers": [
+      [
+        false,
+        [
+          "Jay-Y-G"
+        ]
+      ]
+    ],
+    "policy": {
+      "protected_branches": false,
+      "custom_branch_policies": true
+    },
+    "matches": [
+      [
+        "tag",
+        "migration-v3.0.9-g04-release-request-1"
+      ]
+    ],
+    "env_vars": "403",
+    "repo_vars": "403",
+    "switch": "403",
+    "tags": [
+      "migration-v3.0.9-g04-seed1",
+      "math-history-backup-2026-11-26"
+    ],
+    "attempt": 2,
+    "result": "success",
+    "artifacts": [
+      [
+        16966591049,
+        "sha256:f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74",
+        false
+      ]
+    ]
+  },
+  "ui_observations": {
+    "environment_variable_count": 0,
+    "repository_variable_count": 10,
+    "visible": {
+      "M1C_ENABLE_RELEASE": "false",
+      "M1C_ALLOW_ORIGINAL_PROVENANCE_IDS": "true",
+      "M1C_APPROVED_RELEASE_TAG": "migration-v3.0.9-g04-rc1",
+      "M1C_APPROVED_REQUEST_TAG": "migration-v3.0.9-g04-release-request-1",
+      "M1C_REVIEWED_RUN_ID": "49529349195"
+    }
+  },
+  "user_copied_text": {
+    "M1C_APPROVED_COMMIT": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "M1C_APPROVED_MANIFEST_SHA": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "M1C_INDEPENDENT_REVIEW_SHA": "85eced759728704fa6395d88f92387a756216b1bb8e848bd1b0f079daeda7561"
+  },
+  "exact_match_to_prior_targets": {
+    "M1C_ALLOW_ORIGINAL_PROVENANCE_IDS": true,
+    "M1C_APPROVED_COMMIT": true,
+    "M1C_APPROVED_MANIFEST_SHA": true,
+    "M1C_REVIEWED_RUN_ID": true,
+    "M1C_INDEPENDENT_REVIEW_SHA": true,
+    "M1C_APPROVED_REQUEST_TAG": true,
+    "M1C_APPROVED_RELEASE_TAG": true,
+    "M1C_ENABLE_RELEASE": true
+  },
+  "publisher_creation_tested": false
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M4-A-SINGLE-CONFIG-01",
+  "latest_id": "M4-A-SINGLE-CONFIG-01-FOLLOWUP",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -221,6 +221,34 @@
           "path": "reports/evidence/M4-A-SINGLE-CONFIG-01/checks.json",
           "sha256": "4c67d94052561d5db469d61b174500a27fd5810f269240335bf926648aa2b155",
           "bytes": 4796
+        }
+      ]
+    },
+    {
+      "id": "M4-A-SINGLE-CONFIG-01-FOLLOWUP",
+      "date_utc": "2026-12-16",
+      "title": "M4-A 人工配置补证与外审交接",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M4-A-SINGLE-CONFIG-01-FOLLOWUP.md",
+        "bytes": 2717,
+        "sha256": "78a4f711c9ed1b8e54e986c2e3867772fd8f68e68ad3278a5469d1ca164895a3"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M4-A-SINGLE-CONFIG-01-FOLLOWUP/receipt.json",
+          "bytes": 5023,
+          "sha256": "324ee6f888de0215333bbdc08e4fb59da00bc026051fdd91f3d3e07697d56343"
         }
       ]
     }
