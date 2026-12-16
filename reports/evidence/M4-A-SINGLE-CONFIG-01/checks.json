@@ -1,0 +1,157 @@
+{
+  "task": "M4-A-SINGLE-CONFIG-01",
+  "kind": "derived public GET observations",
+  "exception": "M4-RC1-SINGLE-20261216",
+  "expires_utc": "2026-12-30T05:29:43Z",
+  "configuration_writes": 0,
+  "release_authorized": false,
+  "variable_listing_error": "Resource not accessible by integration",
+  "expected_only": {
+    "M1C_ALLOW_ORIGINAL_PROVENANCE_IDS": "true",
+    "M1C_APPROVED_COMMIT": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "M1C_APPROVED_MANIFEST_SHA": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "M1C_REVIEWED_RUN_ID": "49529349195",
+    "M1C_INDEPENDENT_REVIEW_SHA": "85eced759728704fa6395d88f92387a756216b1bb8e848bd1b0f079daeda7561",
+    "M1C_APPROVED_REQUEST_TAG": "migration-v3.0.9-g04-release-request-1",
+    "M1C_APPROVED_RELEASE_TAG": "migration-v3.0.9-g04-rc1",
+    "M1C_ENABLE_RELEASE": "false"
+  },
+  "actual_variables": "unknown",
+  "before": {
+    "utc": "2026-12-16T10:20:36.321471+00:00",
+    "switch": {
+      "status": "403",
+      "message": "Resource not accessible by integration"
+    },
+    "environments": {
+      "count": 0,
+      "target_present": false
+    },
+    "overrides": {
+      "status": "404",
+      "message": "Not Found"
+    },
+    "rules": {
+      "count": 0
+    },
+    "main": {
+      "count": 0
+    },
+    "migration": {
+      "count": 0
+    },
+    "branches": {
+      "main": "f2e5e6b1d1f1d5577b448803ebd31705585a6db9",
+      "migration/v3.0.9-g04-ci": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+      "migration/v3.0.9-g04-diagnostic": "630d278411ab7ce898d36c2500a1e44947bed751",
+      "migration/v3.0.9-g04": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    "tags": {
+      "migration-v3.0.9-g04-seed1": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    "run": {
+      "id": 49529349195,
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+      "head_branch": "migration/v3.0.9-g04-ci",
+      "path": ".github/workflows/m1c-ci.yml",
+      "event": "push"
+    },
+    "artifacts": {
+      "count": 1,
+      "items": [
+        {
+          "id": 16966591049,
+          "name": "m1c-generated-6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+          "size_in_bytes": 41290231,
+          "digest": "sha256:f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74",
+          "expired": false,
+          "expires_at": "2026-12-30T05:29:43Z"
+        }
+      ]
+    }
+  },
+  "after": {
+    "utc": "2026-12-16T10:22:04.447221+00:00",
+    "switch": {
+      "status": "403",
+      "message": "Resource not accessible by integration"
+    },
+    "environments": {
+      "count": 0,
+      "target_present": false
+    },
+    "overrides": {
+      "status": "404",
+      "message": "Not Found"
+    },
+    "rules": {
+      "count": 0
+    },
+    "main": {
+      "count": 0
+    },
+    "migration": {
+      "count": 0
+    },
+    "branches": {
+      "main": "f2e5e6b1d1f1d5577b448803ebd31705585a6db9",
+      "migration/v3.0.9-g04-ci": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+      "migration/v3.0.9-g04-diagnostic": "630d278411ab7ce898d36c2500a1e44947bed751",
+      "migration/v3.0.9-g04": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    "tags": {
+      "migration-v3.0.9-g04-seed1": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    "run": {
+      "id": 49529349195,
+      "run_attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+      "head_branch": "migration/v3.0.9-g04-ci",
+      "path": ".github/workflows/m1c-ci.yml",
+      "event": "push"
+    },
+    "artifacts": {
+      "count": 1,
+      "items": [
+        {
+          "id": 16966591049,
+          "name": "m1c-generated-6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+          "size_in_bytes": 41290231,
+          "digest": "sha256:f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74",
+          "expired": false,
+          "expires_at": "2026-12-30T05:29:43Z"
+        }
+      ]
+    }
+  },
+  "governance": {
+    "commit": "8f20744b7430f0d24fbcf1c8a018e590ebe44378",
+    "tree": "58c762910e8ac875ac79f53c497938822271c9c0",
+    "remote_match": true,
+    "python": "3.12.14",
+    "passed": [
+      "test_config_only",
+      "test_get_only",
+      "test_incomplete",
+      "test_mock_api",
+      "test_reject",
+      "test_single_never_passes",
+      "test_calendar",
+      "test_changes",
+      "test_current_pins_each_field",
+      "test_duplicate",
+      "test_duplicate_json_key",
+      "test_historical_baseline_is_structural",
+      "test_invalid_index",
+      "test_missing_or_invalid_baseline",
+      "test_rehashed_history",
+      "test_valid"
+    ],
+    "load": "9fe628fb54a22263fbc4f2dc838f06a9386059a1 19 files 6 records GOV-AGENTS-V1-M4-PLAN-01"
+  }
+}
