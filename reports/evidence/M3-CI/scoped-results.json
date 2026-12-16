@@ -1,0 +1,80 @@
+[
+  {
+    "label": "authority",
+    "script": "outputs/math_graph_project_v1_9_5_DG/tools/knowledge_api.py",
+    "exit": 0,
+    "seconds": 0.315
+  },
+  {
+    "label": "V274",
+    "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V274.py",
+    "exit": 0,
+    "seconds": 1.518
+  },
+  {
+    "label": "V275",
+    "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V275.py",
+    "exit": 0,
+    "seconds": 2.069
+  },
+  {
+    "label": "V276",
+    "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V276.py",
+    "exit": 0,
+    "seconds": 2.419
+  },
+  {
+    "label": "V301",
+    "script": "research_v3/V3.0.1/test.py",
+    "exit": 0,
+    "seconds": 1.317
+  },
+  {
+    "label": "V302",
+    "script": "research_v3/V3.0.2/test.py",
+    "exit": 0,
+    "seconds": 1.116
+  },
+  {
+    "label": "V303",
+    "script": "research_v3/V3.0.3/test.py",
+    "exit": 0,
+    "seconds": 1.367
+  },
+  {
+    "label": "V304",
+    "script": "research_v3/V3.0.4/test.py",
+    "exit": 0,
+    "seconds": 1.267
+  },
+  {
+    "label": "V305",
+    "script": "research_v3/V3.0.5/test.py",
+    "exit": 0,
+    "seconds": 2.22
+  },
+  {
+    "label": "V306",
+    "script": "research_v3/V3.0.6/test.py",
+    "exit": 0,
+    "seconds": 1.568
+  },
+  {
+    "label": "V307",
+    "script": "research_v3/V3.0.7/test.py",
+    "exit": 0,
+    "seconds": 1.067
+  },
+  {
+    "label": "V308",
+    "script": "research_v3/V3.0.8/test.py",
+    "exit": 0,
+    "seconds": 0.165
+  },
+  {
+    "label": "V309",
+    "script": "research_v3/V3.0.9/test.py",
+    "exit": 0,
+    "seconds": 6.529
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "refs": [
+    "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d\trefs/heads/migration/v3.0.9-g04",
+    "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d\trefs/tags/migration-v3.0.9-g04-seed1",
+    "f2e5e6b1d1f1d5577b448803ebd31705585a6db9\trefs/heads/main",
+    "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d\trefs/heads/migration/v3.0.9-g04-ci"
+  ],
+  "manifest": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+  "restore": "PASS 245 original and 13 new file hashes; no Drive access",
+  "audit": [
+    "outputs/math_graph_project_v1_9_5_DG/audit_v275_SD/math_graph_latest.html d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63",
+    "outputs/math_graph_project_v1_9_5_DG/audit_v276_FC/math_graph_latest.html d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63",
+    "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json 9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "verified 258 Counter({'public-git': 224, 'regenerate': 20, 'public-release': 14}) 13",
+    "seed 26413123 c2524fa7d40c2e8bf3e7f95d077e7615452cf68035a5cd680ed896ffe75af515 4",
+    "generated 41343645 1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e 5"
+  ],
+  "tests": [
+    {
+      "label": "authority",
+      "script": "outputs/math_graph_project_v1_9_5_DG/tools/knowledge_api.py",
+      "exit": 0,
+      "seconds": 0.768
+    },
+    {
+      "label": "V274",
+      "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V274.py",
+      "exit": 0,
+      "seconds": 2.812
+    },
+    {
+      "label": "V275",
+      "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V275.py",
+      "exit": 0,
+      "seconds": 3.135
+    },
+    {
+      "label": "V276",
+      "script": "outputs/math_graph_project_v1_9_5_DG/tests/check_V276.py",
+      "exit": 0,
+      "seconds": 4.58
+    },
+    {
+      "label": "V301",
+      "script": "research_v3/V3.0.1/test.py",
+      "exit": 0,
+      "seconds": 2.183
+    },
+    {
+      "label": "V302",
+      "script": "research_v3/V3.0.2/test.py",
+      "exit": 0,
+      "seconds": 1.77
+    },
+    {
+      "label": "V303",
+      "script": "research_v3/V3.0.3/test.py",
+      "exit": 0,
+      "seconds": 2.122
+    },
+    {
+      "label": "V304",
+      "script": "research_v3/V3.0.4/test.py",
+      "exit": 0,
+      "seconds": 1.821
+    },
+    {
+      "label": "V305",
+      "script": "research_v3/V3.0.5/test.py",
+      "exit": 0,
+      "seconds": 4.081
+    },
+    {
+      "label": "V306",
+      "script": "research_v3/V3.0.6/test.py",
+      "exit": 0,
+      "seconds": 3.086
+    },
+    {
+      "label": "V307",
+      "script": "research_v3/V3.0.7/test.py",
+      "exit": 0,
+      "seconds": 1.669
+    },
+    {
+      "label": "V308",
+      "script": "research_v3/V3.0.8/test.py",
+      "exit": 0,
+      "seconds": 0.315
+    },
+    {
+      "label": "V309",
+      "script": "research_v3/V3.0.9/test.py",
+      "exit": 0,
+      "seconds": 12.543
+    }
+  ],
+  "pack": "PASS exact generated bundle and parts",
+  "postcheck": "PASS verify-only 245 13",
+  "verified_against_diagnostic": {
+    "stage": "generated_parts_verified",
+    "descriptor_sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c",
+    "joined_expected_sha256": "1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e",
+    "parts": [
+      {
+        "name": "generated.part0001.bin",
+        "bytes": 8388608,
+        "sha256": "e767e94d714fc5c85d65179f5bc7f66cc61213501cf00ed78a080845598ecb08",
+        "expected_sha256": "e767e94d714fc5c85d65179f5bc7f66cc61213501cf00ed78a080845598ecb08"
+      },
+      {
+        "name": "generated.part0002.bin",
+        "bytes": 8388608,
+        "sha256": "ff12e0e11597180a87f3790d0e4b11f88e21e2b1bb46e7ac5ec81d801545afd1",
+        "expected_sha256": "ff12e0e11597180a87f3790d0e4b11f88e21e2b1bb46e7ac5ec81d801545afd1"
+      },
+      {
+        "name": "generated.part0003.bin",
+        "bytes": 8388608,
+        "sha256": "4ea9f03e071d946cf9751b6b6f37a44da813f91a75898b8883592fa641e48543",
+        "expected_sha256": "4ea9f03e071d946cf9751b6b6f37a44da813f91a75898b8883592fa641e48543"
+      },
+      {
+        "name": "generated.part0004.bin",
+        "bytes": 8388608,
+        "sha256": "3139e3d5e9f3066788152b3bbbef07f19fca8ba30f8c82d51c8068e989370ecf",
+        "expected_sha256": "3139e3d5e9f3066788152b3bbbef07f19fca8ba30f8c82d51c8068e989370ecf"
+      },
+      {
+        "name": "generated.part0005.bin",
+        "bytes": 7789213,
+        "sha256": "e9a1d6208fc2ae7db6752d0a60868f703e5750637b961b50ff560859c6f0168c",
+        "expected_sha256": "e9a1d6208fc2ae7db6752d0a60868f703e5750637b961b50ff560859c6f0168c"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": 49529349195,
+      "path": ".github/workflows/m1c-ci.yml",
+      "event": "push",
+      "head_branch": "migration/v3.0.9-g04-ci",
+      "head_sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "created_at": "2026-12-15T11:27:11Z"
+    },
+    {
+      "id": 49558591885,
+      "path": ".github/workflows/m1c-diagnostic.yml",
+      "event": "push",
+      "head_branch": "migration/v3.0.9-g04-diagnostic",
+      "head_sha": "630d278411ab7ce898d36c2500a1e44947bed751",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-15T14:05:57Z"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "run": "https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195",
+  "attempt": 2,
+  "job": 153182893003,
+  "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+  "artifact_id": 16966591049,
+  "artifact_bytes": 41290231,
+  "artifact_sha256": "f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74",
+  "descriptor_sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c",
+  "parts_equal_local": [
+    {
+      "name": "generated.part0001.bin",
+      "bytes": 8388608,
+      "sha256": "e767e94d714fc5c85d65179f5bc7f66cc61213501cf00ed78a080845598ecb08"
+    },
+    {
+      "name": "generated.part0002.bin",
+      "bytes": 8388608,
+      "sha256": "ff12e0e11597180a87f3790d0e4b11f88e21e2b1bb46e7ac5ec81d801545afd1"
+    },
+    {
+      "name": "generated.part0003.bin",
+      "bytes": 8388608,
+      "sha256": "4ea9f03e071d946cf9751b6b6f37a44da813f91a75898b8883592fa641e48543"
+    },
+    {
+      "name": "generated.part0004.bin",
+      "bytes": 8388608,
+      "sha256": "3139e3d5e9f3066788152b3bbbef07f19fca8ba30f8c82d51c8068e989370ecf"
+    },
+    {
+      "name": "generated.part0005.bin",
+      "bytes": 7789213,
+      "sha256": "e9a1d6208fc2ae7db6752d0a60868f703e5750637b961b50ff560859c6f0168c"
+    }
+  ],
+  "joined_bytes": 41343645,
+  "joined_sha256": "1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e",
+  "members_equal_local": 23,
+  "results_sha256": "c02786f5d51b18004a26f22a5d8e68de10f53bf5616bd666d2cf55df96a20caf",
+  "local_results_sha256": "49c300a174e8f75f35c5e2384b8736c6f9caedfe59bddda8c840ce969914f345",
+  "raw_results_equal": false,
+  "equal_after_only_seconds_replaced": true,
+  "checks": [
+    {
+      "label": "authority",
+      "exit": 0,
+      "remote": 0.315,
+      "local": 0.768
+    },
+    {
+      "label": "V274",
+      "exit": 0,
+      "remote": 1.518,
+      "local": 2.812
+    },
+    {
+      "label": "V275",
+      "exit": 0,
+      "remote": 2.069,
+      "local": 3.135
+    },
+    {
+      "label": "V276",
+      "exit": 0,
+      "remote": 2.419,
+      "local": 4.58
+    },
+    {
+      "label": "V301",
+      "exit": 0,
+      "remote": 1.317,
+      "local": 2.183
+    },
+    {
+      "label": "V302",
+      "exit": 0,
+      "remote": 1.116,
+      "local": 1.77
+    },
+    {
+      "label": "V303",
+      "exit": 0,
+      "remote": 1.367,
+      "local": 2.122
+    },
+    {
+      "label": "V304",
+      "exit": 0,
+      "remote": 1.267,
+      "local": 1.821
+    },
+    {
+      "label": "V305",
+      "exit": 0,
+      "remote": 2.22,
+      "local": 4.081
+    },
+    {
+      "label": "V306",
+      "exit": 0,
+      "remote": 1.568,
+      "local": 3.086
+    },
+    {
+      "label": "V307",
+      "exit": 0,
+      "remote": 1.067,
+      "local": 1.669
+    },
+    {
+      "label": "V308",
+      "exit": 0,
+      "remote": 0.165,
+      "local": 0.315
+    },
+    {
+      "label": "V309",
+      "exit": 0,
+      "remote": 6.529,
+      "local": 12.543
+    }
+  ]
+}

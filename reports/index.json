@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "branch": "engineering-reports",
+  "latest_id": "M3-CI",
+  "protocol": {
+    "path": "reports/REPORT_PROTOCOL.md",
+    "bytes": 3123,
+    "sha256": "90fe210a7cb07c265cc5feab913c03e9913d44f9ff66519ac8039dca3cdbb1d0"
+  },
+  "records": [
+    {
+      "id": "ACCESS-01",
+      "date_utc": "2026-12-16",
+      "title": "首次接入、洁净恢复与专项回归",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/ACCESS-01.md",
+        "bytes": 2796,
+        "sha256": "b98ca8917d37d930060b7d0ebebdb40c3f71d6e33b824256ae9e61783b0be821"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/ACCESS-01/evidence.json",
+          "bytes": 5318,
+          "sha256": "fe93e28123a909eef2dd03139e9ff8ffebf3863997ad42ca15c66bad105885fe"
+        },
+        {
+          "path": "reports/evidence/ACCESS-01/generated-descriptor.json",
+          "bytes": 5870,
+          "sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c"
+        },
+        {
+          "path": "reports/evidence/ACCESS-01/results.json",
+          "bytes": 1560,
+          "sha256": "49c300a174e8f75f35c5e2384b8736c6f9caedfe59bddda8c840ce969914f345"
+        }
+      ]
+    },
+    {
+      "id": "M3-CI",
+      "date_utc": "2026-12-16",
+      "title": "正式 CI 单次复跑与 Artifact 核验",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M3-CI.md",
+        "bytes": 2706,
+        "sha256": "0d4b31f6ba32c85e94cfae56b2977949bed68d78e5d9b11eb4a3e7dac42c590f"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M3-CI/generated-descriptor.json",
+          "bytes": 5870,
+          "sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c"
+        },
+        {
+          "path": "reports/evidence/M3-CI/scoped-results.json",
+          "bytes": 1560,
+          "sha256": "c02786f5d51b18004a26f22a5d8e68de10f53bf5616bd666d2cf55df96a20caf"
+        },
+        {
+          "path": "reports/evidence/M3-CI/verification.json",
+          "bytes": 2923,
+          "sha256": "a694936e8497a412993d9d3faa70f7bbb04ec7a3a5ad2aed664c93d7ed68aa5f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "kind": "generated",
+  "filename": "generated-bundle.zip",
+  "bytes": 41343645,
+  "sha256": "1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e",
+  "parts": [
+    {
+      "name": "generated.part0001.bin",
+      "bytes": 8388608,
+      "sha256": "e767e94d714fc5c85d65179f5bc7f66cc61213501cf00ed78a080845598ecb08"
+    },
+    {
+      "name": "generated.part0002.bin",
+      "bytes": 8388608,
+      "sha256": "ff12e0e11597180a87f3790d0e4b11f88e21e2b1bb46e7ac5ec81d801545afd1"
+    },
+    {
+      "name": "generated.part0003.bin",
+      "bytes": 8388608,
+      "sha256": "4ea9f03e071d946cf9751b6b6f37a44da813f91a75898b8883592fa641e48543"
+    },
+    {
+      "name": "generated.part0004.bin",
+      "bytes": 8388608,
+      "sha256": "3139e3d5e9f3066788152b3bbbef07f19fca8ba30f8c82d51c8068e989370ecf"
+    },
+    {
+      "name": "generated.part0005.bin",
+      "bytes": 7789213,
+      "sha256": "e9a1d6208fc2ae7db6752d0a60868f703e5750637b961b50ff560859c6f0168c"
+    }
+  ],
+  "members": [
+    {
+      "path": "migration/licenses/KaTeX_FONTS_OFL.txt",
+      "bytes": 13752,
+      "sha256": "ec4fe5196de58fbdf2a496b1b8ad4c2a3c818c6fb74f794a0106f81f16c6866d",
+      "notice_duplicate": true
+    },
+    {
+      "path": "migration/licenses/THIRD_PARTY_NOTICES.md",
+      "bytes": 595,
+      "sha256": "70f1bd0d85166859fefb7fb9abb74c630735b04470b45d55cd261565d07937f0",
+      "notice_duplicate": true
+    },
+    {
+      "path": "outputs/math_graph_project_v1_9_5_DG/KaTeX_LICENSE.txt",
+      "bytes": 1128,
+      "sha256": "4313255416487a4a7602f134a7cdd2b33dd9f7e7b41d3af63dc9f785bca425a0",
+      "notice_duplicate": true
+    },
+    {
+      "path": "outputs/math_graph_project_v1_9_5_DG/audit_v275_SD/math_graph_latest.html",
+      "bytes": 21050659,
+      "sha256": "d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63",
+      "notice_duplicate": false
+    },
+    {
+      "path": "outputs/math_graph_project_v1_9_5_DG/audit_v276_FC/math_graph_latest.html",
+      "bytes": 21050659,
+      "sha256": "d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/aggregate.json",
+      "bytes": 10016782,
+      "sha256": "d25f7b703bcaa1a69ce31225baf21e2885c939cce72f456867d1b8a118609277",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/corrected_bindings.json",
+      "bytes": 11542,
+      "sha256": "f903d79a51f76bbdfda33fc4feb5ec7d0f68031e24c9ba6a22f17bba7d9743d9",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/distance.npy",
+      "bytes": 13354240,
+      "sha256": "11ccc22ca8d71e23372b752449724085862026c13411754d068585e19d95c814",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/formal_rules.json",
+      "bytes": 529,
+      "sha256": "33acfc9bccb638cddf7164f031d1771f487931850fa597addf2b6fd43c78dde1",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/historical.json",
+      "bytes": 344024,
+      "sha256": "1a7c3c8943355168fbb5df8aa1fec019de606419b7094c7391d350ff7decb2d3",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/nodes.json",
+      "bytes": 290056,
+      "sha256": "265bef2ec5c65bdae4db26ec5d9c779505516aa8b5780441202d0fcd7980e786",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.7/data/report.json",
+      "bytes": 29420,
+      "sha256": "ee296c1aef836d6d8c94664a4cd66a60ba907d9b8cb170af1a0160cce37cfa94",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.8/data/attribute_map.html",
+      "bytes": 3483338,
+      "sha256": "eb688d8d501b6dc53d0d64254e52ff1885cb7145d06470c68fbba2da2586d265",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.8/data/fields.json",
+      "bytes": 3473567,
+      "sha256": "44ecf9fa311f54ee65222ccbfaf7bec529edc8d090f7de5d24a7d1a047832ea6",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.8/data/metrics.json",
+      "bytes": 45421,
+      "sha256": "3a50f7504605f8772dce814a783ba7afcd3ba77826fd68fe253a6902bf25c754",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/balance.html",
+      "bytes": 8467905,
+      "sha256": "bc2d7bb729c0dc912880f9bbb98aa73493155a6aa6ef65a1a209ef995be07b0d",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/balance.json",
+      "bytes": 7376141,
+      "sha256": "c54385c809041a87ff5915a6ae651a1e55707e98d7ab13bddd2665b56b3e90f9",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/common.json",
+      "bytes": 16655809,
+      "sha256": "c6e8e855f8f1e7f9c24a1bdf94f83c0e791c911b7d6ff4393f0ae48572aa4138",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/comparison.json",
+      "bytes": 6816,
+      "sha256": "8402d4d58482ce536aceec9a82b328b8b59b4ce6b79910916551dbff4f8199dc",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/expression.html",
+      "bytes": 8453405,
+      "sha256": "022599b9a68ca46df743841db34de4b99bdb7ae96a680ee8e8ee75807ef7488f",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/expression.json",
+      "bytes": 7236648,
+      "sha256": "8e90d5927716ed882eacbf5b5119aa000512c2249b27dc59862b619a1b259493",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/natural.html",
+      "bytes": 8448405,
+      "sha256": "44dc947a8fcf7d8d4d46fa681cf2b2342ce2cc154cae719a0c01502a19be3f53",
+      "notice_duplicate": false
+    },
+    {
+      "path": "research_v3/V3.0.9/data/natural.json",
+      "bytes": 8124152,
+      "sha256": "4c0d2d4482458d2caaee2ec828419e16040073534efbcc22402e0f5ae84aef36",
+      "notice_duplicate": false
+    }
+  ]
+}
