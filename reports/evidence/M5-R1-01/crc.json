@@ -1,0 +1,206 @@
+{
+  "seed": {
+    "migration/licenses/KaTeX_FONTS_OFL.txt": {
+      "crc32": "7772255c",
+      "bytes": 13752,
+      "sha256": "ec4fe5196de58fbdf2a496b1b8ad4c2a3c818c6fb74f794a0106f81f16c6866d"
+    },
+    "migration/licenses/THIRD_PARTY_NOTICES.md": {
+      "crc32": "beff040a",
+      "bytes": 595,
+      "sha256": "70f1bd0d85166859fefb7fb9abb74c630735b04470b45d55cd261565d07937f0"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/KaTeX_LICENSE.txt": {
+      "crc32": "07aa97b6",
+      "bytes": 1128,
+      "sha256": "4313255416487a4a7602f134a7cdd2b33dd9f7e7b41d3af63dc9f785bca425a0"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/audit_v274_GD/world_experiment.html": {
+      "crc32": "f818e431",
+      "bytes": 11345027,
+      "sha256": "3039e02985804f759183b5d7490031b71e3ae67a8eb9cede5e2e8d17ddc773c3"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/audit_v275_SD/world_experiment.html": {
+      "crc32": "fa3e8bb0",
+      "bytes": 15165157,
+      "sha256": "d1f31bcb4db25a590f8ab1173a55e98ce7abd3f706ac8ca9ea7e8ee0c0ff723e"
+    },
+    "research_v3/V3.0.3/data/all.html": {
+      "crc32": "d8e2e517",
+      "bytes": 1405865,
+      "sha256": "6c554eac9e51b7628bc73bb70ee1a72e69294fa36e940dd7910214898fb0405a"
+    },
+    "research_v3/V3.0.3/data/fourier_pde.html": {
+      "crc32": "2105e494",
+      "bytes": 1405866,
+      "sha256": "e7d3c01ee78417771de45882ea72c31aa521c4afc6b677ce7a183eb38052e47d"
+    },
+    "research_v3/V3.0.3/data/linear.html": {
+      "crc32": "ab22a917",
+      "bytes": 1405861,
+      "sha256": "bc9cb73bcd805ef61b09fdae3b2acdf9a705b6abb1b23d188183e6075b655ad9"
+    },
+    "research_v3/V3.0.3/data/logic_set.html": {
+      "crc32": "43b0701a",
+      "bytes": 1405864,
+      "sha256": "13b3c6ba806356520fc01380eb2ac0f7b53bdad389a3b6f357876c9031187a5f"
+    },
+    "research_v3/V3.0.3/data/smoothness.html": {
+      "crc32": "d8e2e517",
+      "bytes": 1405865,
+      "sha256": "6c554eac9e51b7628bc73bb70ee1a72e69294fa36e940dd7910214898fb0405a"
+    },
+    "research_v3/V3.0.4/data/all.html": {
+      "crc32": "8fd827de",
+      "bytes": 2051444,
+      "sha256": "81dca2aa780c2f02361882090f768ce5091820d85451c5e31d292f6660d432cc"
+    },
+    "research_v3/V3.0.4/data/template.html": {
+      "crc32": "3ca40798",
+      "bytes": 21286,
+      "sha256": "045deda8197ce5f66eb1bfda2483f3a238efbfb52400e47449f5273f5cca9de8"
+    },
+    "research_v3/V3.0.9/data/balance_growth_state.json": {
+      "crc32": "1d52bd7f",
+      "bytes": 19362763,
+      "sha256": "a9845dfec9b480e58121d2dc75466a10ad732546f73e18ae8d526b329e42e605"
+    },
+    "research_v3/V3.0.9/data/expression_growth_state.json": {
+      "crc32": "0204df71",
+      "bytes": 19340129,
+      "sha256": "9a1cd45a9fdc2591ed6ce5527be268dd0ab0977c8e64070eba3811770ffe63e3"
+    },
+    "research_v3/V3.0.9/data/growth_report.json": {
+      "crc32": "fb3e7a02",
+      "bytes": 20135,
+      "sha256": "899acbd0f226de378a69e37a0eb3bbb634503244b8d67e49a70f0035e16a5b54"
+    },
+    "research_v3/V3.0.9/data/natural_growth_state.json": {
+      "crc32": "26c21b44",
+      "bytes": 19244135,
+      "sha256": "bff6ae6ed7e27354bd9db5e17a4e6e5dcc6ea1371fa4192a65706b60fad4ddc4"
+    },
+    "research_v3/V3.0.9/data/pressure_state.json": {
+      "crc32": "77b755d0",
+      "bytes": 19388523,
+      "sha256": "86828345a358ad7bd42a05a9e2e8093464188e587f55519ff695d8d6ef7a0eb0"
+    }
+  },
+  "generated": {
+    "migration/licenses/KaTeX_FONTS_OFL.txt": {
+      "crc32": "7772255c",
+      "bytes": 13752,
+      "sha256": "ec4fe5196de58fbdf2a496b1b8ad4c2a3c818c6fb74f794a0106f81f16c6866d"
+    },
+    "migration/licenses/THIRD_PARTY_NOTICES.md": {
+      "crc32": "beff040a",
+      "bytes": 595,
+      "sha256": "70f1bd0d85166859fefb7fb9abb74c630735b04470b45d55cd261565d07937f0"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/KaTeX_LICENSE.txt": {
+      "crc32": "07aa97b6",
+      "bytes": 1128,
+      "sha256": "4313255416487a4a7602f134a7cdd2b33dd9f7e7b41d3af63dc9f785bca425a0"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/audit_v275_SD/math_graph_latest.html": {
+      "crc32": "3ea66d67",
+      "bytes": 21050659,
+      "sha256": "d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63"
+    },
+    "outputs/math_graph_project_v1_9_5_DG/audit_v276_FC/math_graph_latest.html": {
+      "crc32": "3ea66d67",
+      "bytes": 21050659,
+      "sha256": "d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63"
+    },
+    "research_v3/V3.0.7/data/aggregate.json": {
+      "crc32": "edfe0019",
+      "bytes": 10016782,
+      "sha256": "d25f7b703bcaa1a69ce31225baf21e2885c939cce72f456867d1b8a118609277"
+    },
+    "research_v3/V3.0.7/data/corrected_bindings.json": {
+      "crc32": "ab05c709",
+      "bytes": 11542,
+      "sha256": "f903d79a51f76bbdfda33fc4feb5ec7d0f68031e24c9ba6a22f17bba7d9743d9"
+    },
+    "research_v3/V3.0.7/data/distance.npy": {
+      "crc32": "46ebf050",
+      "bytes": 13354240,
+      "sha256": "11ccc22ca8d71e23372b752449724085862026c13411754d068585e19d95c814"
+    },
+    "research_v3/V3.0.7/data/formal_rules.json": {
+      "crc32": "0cedf584",
+      "bytes": 529,
+      "sha256": "33acfc9bccb638cddf7164f031d1771f487931850fa597addf2b6fd43c78dde1"
+    },
+    "research_v3/V3.0.7/data/historical.json": {
+      "crc32": "ea10850a",
+      "bytes": 344024,
+      "sha256": "1a7c3c8943355168fbb5df8aa1fec019de606419b7094c7391d350ff7decb2d3"
+    },
+    "research_v3/V3.0.7/data/nodes.json": {
+      "crc32": "2eb0f6c7",
+      "bytes": 290056,
+      "sha256": "265bef2ec5c65bdae4db26ec5d9c779505516aa8b5780441202d0fcd7980e786"
+    },
+    "research_v3/V3.0.7/data/report.json": {
+      "crc32": "00e7926f",
+      "bytes": 29420,
+      "sha256": "ee296c1aef836d6d8c94664a4cd66a60ba907d9b8cb170af1a0160cce37cfa94"
+    },
+    "research_v3/V3.0.8/data/attribute_map.html": {
+      "crc32": "41bdd1ff",
+      "bytes": 3483338,
+      "sha256": "eb688d8d501b6dc53d0d64254e52ff1885cb7145d06470c68fbba2da2586d265"
+    },
+    "research_v3/V3.0.8/data/fields.json": {
+      "crc32": "b9533e7d",
+      "bytes": 3473567,
+      "sha256": "44ecf9fa311f54ee65222ccbfaf7bec529edc8d090f7de5d24a7d1a047832ea6"
+    },
+    "research_v3/V3.0.8/data/metrics.json": {
+      "crc32": "3016b42b",
+      "bytes": 45421,
+      "sha256": "3a50f7504605f8772dce814a783ba7afcd3ba77826fd68fe253a6902bf25c754"
+    },
+    "research_v3/V3.0.9/data/balance.html": {
+      "crc32": "7a9ab356",
+      "bytes": 8467905,
+      "sha256": "bc2d7bb729c0dc912880f9bbb98aa73493155a6aa6ef65a1a209ef995be07b0d"
+    },
+    "research_v3/V3.0.9/data/balance.json": {
+      "crc32": "59ab4d43",
+      "bytes": 7376141,
+      "sha256": "c54385c809041a87ff5915a6ae651a1e55707e98d7ab13bddd2665b56b3e90f9"
+    },
+    "research_v3/V3.0.9/data/common.json": {
+      "crc32": "eee3dd29",
+      "bytes": 16655809,
+      "sha256": "c6e8e855f8f1e7f9c24a1bdf94f83c0e791c911b7d6ff4393f0ae48572aa4138"
+    },
+    "research_v3/V3.0.9/data/comparison.json": {
+      "crc32": "a0383461",
+      "bytes": 6816,
+      "sha256": "8402d4d58482ce536aceec9a82b328b8b59b4ce6b79910916551dbff4f8199dc"
+    },
+    "research_v3/V3.0.9/data/expression.html": {
+      "crc32": "e26b4743",
+      "bytes": 8453405,
+      "sha256": "022599b9a68ca46df743841db34de4b99bdb7ae96a680ee8e8ee75807ef7488f"
+    },
+    "research_v3/V3.0.9/data/expression.json": {
+      "crc32": "8dedac7e",
+      "bytes": 7236648,
+      "sha256": "8e90d5927716ed882eacbf5b5119aa000512c2249b27dc59862b619a1b259493"
+    },
+    "research_v3/V3.0.9/data/natural.html": {
+      "crc32": "4a73605d",
+      "bytes": 8448405,
+      "sha256": "44dc947a8fcf7d8d4d46fa681cf2b2342ce2cc154cae719a0c01502a19be3f53"
+    },
+    "research_v3/V3.0.9/data/natural.json": {
+      "crc32": "fd0aadfd",
+      "bytes": 8124152,
+      "sha256": "4c0d2d4482458d2caaee2ec828419e16040073534efbcc22402e0f5ae84aef36"
+    }
+  }
+}

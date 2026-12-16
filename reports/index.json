@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M4-B-RC1-01-CLOSE",
+  "latest_id": "M5-R1-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -305,6 +305,54 @@
           "path": "reports/evidence/M4-B-RC1-01-CLOSE/closure.json",
           "bytes": 932,
           "sha256": "5b63aed40c8f6d0e20798590690d842d36ff4e036b5032e57f66206e409d3327"
+        }
+      ]
+    },
+    {
+      "id": "M5-R1-01",
+      "date_utc": "2026-12-16",
+      "title": "V3.0.9 公开候选版隔离恢复与重建复核",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-R1-01.md",
+        "bytes": 4654,
+        "sha256": "23cd2a56e1381582fd8a591e378f41a5727ea4b6875bb92df166de722db13e46"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-R1-01/crc.json",
+          "bytes": 7777,
+          "sha256": "91a990b86ec6c49f80a7c86d25d8a4f9cc9eddfdf3d266104b5652bd45283c46"
+        },
+        {
+          "path": "reports/evidence/M5-R1-01/inventory.json",
+          "bytes": 43027,
+          "sha256": "8ac3103349c63db967f047628b9b04b2338c63fa2fac6d31d75db17a9f25321c"
+        },
+        {
+          "path": "reports/evidence/M5-R1-01/r1.json",
+          "bytes": 10951,
+          "sha256": "9d9b980f03d58d2d377b7f76abedf7ac5e26caa59b9afd6b6e458c358adc54b5"
+        },
+        {
+          "path": "reports/evidence/M5-R1-01/results.json",
+          "bytes": 1562,
+          "sha256": "dacc0b105bb45192b098338edb419a585a036b8cc9955a4764dc02d4b17a0fb8"
+        },
+        {
+          "path": "reports/evidence/M5-R1-01/tree.json",
+          "bytes": 55175,
+          "sha256": "36bf6cae9e2cc50133a1ff57a8a8d361cb51e2c8aa3e0683518458b33e3c8045"
         }
       ]
     }
