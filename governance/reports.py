@@ -1,5 +1,6 @@
 """Verify an immutable engineering-reports Git snapshot without checking it out."""
 import argparse
+from datetime import date
 import hashlib
 import json
 from pathlib import Path
@@ -55,9 +56,40 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def approved_baseline():
+    """Derive the current task anchor from approved Git objects, never the index."""
+    def sha(path):
+        return digest(git("show", BASE + ":" + path))
+
+    return dict(version="V3.0.9", commit=BASE,
+                tree=git("rev-parse", BASE + "^{tree}").decode().strip(),
+                manifest_sha256=sha("migration/PUBLIC_MANIFEST.json"),
+                authority_sha256=sha("outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json"),
+                core_lock_sha256=sha("migration/locks/core-linux-cp313.txt"),
+                seed_tag="migration-v3.0.9-g04-seed1")
+
+
+def validate_baseline(value):
+    formats = {"version": r"V[0-9]+(?:\.[0-9]+){2}",
+               "seed_tag": r"migration-v[0-9]+(?:\.[0-9]+){2}-g[0-9]+-seed[1-9][0-9]*",
+               "commit": r"[0-9a-f]{40}", "tree": r"[0-9a-f]{40}",
+               "manifest_sha256": r"[0-9a-f]{64}", "authority_sha256": r"[0-9a-f]{64}",
+               "core_lock_sha256": r"[0-9a-f]{64}"}
+    require(isinstance(value, dict) and set(value) == set(formats), "baseline fields")
+    for key, pattern in formats.items():
+        require(isinstance(value[key], str) and re.fullmatch(pattern, value[key]),
+                "baseline " + key)
+
+
 def verify(files, previous=None):
+    index = _validate_snapshot(files, previous)
+    require(index["records"][-1]["baseline"] == approved_baseline(), "current baseline")
+    return index
+
+
+def _validate_snapshot(files, previous=None):
     index = parse(files[I])
-    require(index["branch"] == "engineering-reports" and index["schema"] == 1, "schema")
+    require(index["branch"] == "engineering-reports" and type(index["schema"]) is int and index["schema"] == 1, "schema")
     require(digest(files[P]) == PROTOCOL and index["protocol"]["path"] == P, "protocol")
     seen = {I, L}
     ids = set()
@@ -76,10 +108,15 @@ def verify(files, previous=None):
     records = index["records"]
     require(isinstance(records, list) and records, "records")
     for r in records:
+        require(isinstance(r, dict), "record")
+        validate_baseline(r.get("baseline"))
         name = r["id"]
         require(re.fullmatch("[A-Za-z0-9_-]+", name) and name not in ids, "id")
         ids.add(name)
-        require(r["title"].strip() and re.fullmatch(r"\d{4}-\d\d-\d\d", r["date_utc"]), name)
+        stamp = r.get("date_utc")
+        require(isinstance(stamp, str) and re.fullmatch("[0-9]{4}-[0-9]{2}-[0-9]{2}", stamp), "date")
+        date.fromisoformat(stamp)
+        require(isinstance(r.get("title"), str) and r["title"].strip(), name)
         require(r["execution"] in {"PASSED","PARTIAL","FAILED","INTERRUPTED","BLOCKED"}
                 and r["review"] in {"PENDING","NOT_READY"}, "status")
         require(r["report"]["path"] == f"reports/history/{name}.md", name)
@@ -93,7 +130,7 @@ def verify(files, previous=None):
             and files[L] == files[records[-1]["report"]["path"]], "latest")
     require(seen == set(files), "unindexed files")
     if previous is not None:
-        old = verify(previous)["records"]
+        old = _validate_snapshot(previous)["records"]
         require(records[:len(old)] == old, "history rewritten")
     return index
 
@@ -111,7 +148,7 @@ def main():
     files = snapshot(sha)
     prior = snapshot(prev)
     if prev != ANCHOR:
-        verify(prior, snapshot(ANCHOR))
+        _validate_snapshot(prior, snapshot(ANCHOR))
     index = verify(files, prior)
     print(sha, len(files), "files", len(index["records"]), "records", index["latest_id"])
     if args.load:
