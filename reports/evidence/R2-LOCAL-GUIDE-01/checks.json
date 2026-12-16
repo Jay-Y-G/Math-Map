@@ -1,0 +1,15 @@
+{
+  "task": "R2-LOCAL-GUIDE-01",
+  "kind": "derived",
+  "parent_report": "13e08298e6db6babad4cb349550cd9ec8b07a180",
+  "remote_metadata_matches": 10,
+  "supplement_files": 4,
+  "private_guide_sha256": "e3d426c3653393932ea5c677f6a4893121dced131ac5b39580f71f2a60929bb7",
+  "git_simulated_cases": 4,
+  "cloud_recovery_repeated": false,
+  "windows_tested": false,
+  "confirmed_local_media": 0,
+  "local_gate": "PARTIAL",
+  "handoff": "proposal",
+  "writer_transfer": false
+}
