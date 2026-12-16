@@ -1,0 +1,128 @@
+{
+  "task": "M4-PREFLIGHT-01",
+  "execution": "BLOCKED",
+  "review": "NOT_READY",
+  "baseline": {
+    "version": "V3.0.9",
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+    "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+    "seed_tag": "migration-v3.0.9-g04-seed1"
+  },
+  "observed_heads": [
+    {
+      "ref": "refs/heads/engineering-reports",
+      "sha": "b29aff7817f57ecc97aabd0530952e5e0f8cd88d"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "f2e5e6b1d1f1d5577b448803ebd31705585a6db9"
+    },
+    {
+      "ref": "refs/heads/migration-probe-20261213",
+      "sha": "acb06bd0f9efeee51b78718f599ecb2753f2b741"
+    },
+    {
+      "ref": "refs/heads/migration/v3.0.9-g04",
+      "sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    {
+      "ref": "refs/heads/migration/v3.0.9-g04-ci",
+      "sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    },
+    {
+      "ref": "refs/heads/migration/v3.0.9-g04-diagnostic",
+      "sha": "630d278411ab7ce898d36c2500a1e44947bed751"
+    }
+  ],
+  "observed_tags": [
+    {
+      "ref": "refs/tags/math-history-backup-2026-11-26",
+      "sha": "f2e5e6b1d1f1d5577b448803ebd31705585a6db9"
+    },
+    {
+      "ref": "refs/tags/migration-v3.0.9-g04-seed1",
+      "sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    }
+  ],
+  "environment": {
+    "name": "m1c-release",
+    "read_status": "connector endpoint not allowed",
+    "reviewers": "UNKNOWN",
+    "prevent_self_review": "UNKNOWN",
+    "admin_bypass": "UNKNOWN",
+    "deployment_tag_policy": "UNKNOWN"
+  },
+  "management_access": {
+    "repository_metadata_admin": true,
+    "environment_endpoint": "400 connector rejected",
+    "deployment_policy_endpoint": "400 connector rejected",
+    "environment_variables_endpoint": "400 connector rejected",
+    "repository_variables_endpoint": "400 connector rejected",
+    "actions_permissions_endpoint": "400 connector rejected",
+    "main_protection_endpoint": "403 Resource not accessible by integration",
+    "rulesets_list": [],
+    "hidden_draft_absence_verified": false
+  },
+  "required_variables": {
+    "M1C_ALLOW_ORIGINAL_PROVENANCE_IDS": "true",
+    "M1C_APPROVED_COMMIT": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "M1C_APPROVED_MANIFEST_SHA": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "M1C_REVIEWED_RUN_ID": "49529349195",
+    "M1C_INDEPENDENT_REVIEW_SHA": "85eced759728704fa6395d88f92387a756216b1bb8e848bd1b0f079daeda7561",
+    "M1C_APPROVED_REQUEST_TAG": "migration-v3.0.9-g04-release-request-1",
+    "M1C_APPROVED_RELEASE_TAG": "migration-v3.0.9-g04-rc1",
+    "M1C_ENABLE_RELEASE": "false during M4-A; true only after separate explicit M4-B authorization"
+  },
+  "actual_variable_values": "UNKNOWN; no changes attempted",
+  "independent_receipt": {
+    "sha256": "85eced759728704fa6395d88f92387a756216b1bb8e848bd1b0f079daeda7561",
+    "bytes": 8292,
+    "original_available_to_this_executor": false
+  },
+  "formal_run": {
+    "id": 49529349195,
+    "attempt": 2,
+    "job": 153182893003,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "event": "push",
+    "path": ".github/workflows/m1c-ci.yml",
+    "head_branch": "migration/v3.0.9-g04-ci"
+  },
+  "artifact": {
+    "id": 16966591049,
+    "unique": true,
+    "name": "m1c-generated-6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "bytes": 41290231,
+    "digest": "sha256:f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74",
+    "expired": false,
+    "expires_at": "2026-12-30T05:29:43Z"
+  },
+  "seed": {
+    "release_id": 482989910,
+    "assets": 7,
+    "registration_matches_prior_receipt": true
+  },
+  "visible_releases": [
+    {
+      "id": 482989910,
+      "tag": "migration-v3.0.9-g04-seed1"
+    },
+    {
+      "id": 459311244,
+      "tag": "math-history-backup-2026-11-26"
+    }
+  ],
+  "request_tag_exists": false,
+  "rc_tag_exists": false,
+  "release_runs_observed": 0,
+  "release_enable_written": false,
+  "request_tag_pushed": false,
+  "release_published": false,
+  "ci_rerun": false,
+  "engineering_files_changed": false
+}
