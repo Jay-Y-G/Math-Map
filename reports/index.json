@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M4-B-RC1-01",
+  "latest_id": "M4-B-RC1-01-CLOSE",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -277,6 +277,34 @@
           "path": "reports/evidence/M4-B-RC1-01/checks.json",
           "sha256": "553c6b998a39f761aff6f6fd8ba2ecfaf1915e9e2612c676304fc666e03d4f33",
           "bytes": 6025
+        }
+      ]
+    },
+    {
+      "id": "M4-B-RC1-01-CLOSE",
+      "date_utc": "2026-12-16",
+      "title": "rc1 发布开关关停补证与独立外审交接",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M4-B-RC1-01-CLOSE.md",
+        "bytes": 2320,
+        "sha256": "8dee35f9337b314c6f76bb146d5807b8a4178c27296a8c55359a5a794dd365f2"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M4-B-RC1-01-CLOSE/closure.json",
+          "bytes": 932,
+          "sha256": "5b63aed40c8f6d0e20798590690d842d36ff4e036b5032e57f66206e409d3327"
         }
       ]
     }

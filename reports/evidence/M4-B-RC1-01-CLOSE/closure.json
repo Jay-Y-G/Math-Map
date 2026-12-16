@@ -1,0 +1,31 @@
+{
+  "task": "M4-B-RC1-01-CLOSE",
+  "recorded_utc": "2026-12-16T11:30:39.724894+00:00",
+  "supplements": "M4-B-RC1-01",
+  "prior_commit": "3d32d9d3453ed2ae1524520ab578dc7f0f3336ec",
+  "prior_receipt": {
+    "path": "reports/evidence/M4-B-RC1-01/checks.json",
+    "sha256": "553c6b998a39f761aff6f6fd8ba2ecfaf1915e9e2612c676304fc666e03d4f33",
+    "bytes": 6025
+  },
+  "switch": {
+    "name": "M1C_ENABLE_RELEASE",
+    "confirmed_value": "false",
+    "source": "owner confirmation after deployment",
+    "api_http": 403,
+    "independent_api_verification": false
+  },
+  "release_run": {
+    "conclusion": "success",
+    "head_sha": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "id": 49784876656,
+    "run_attempt": 1,
+    "status": "completed"
+  },
+  "release_id": 484686794,
+  "prerelease": true,
+  "tag": "migration-v3.0.9-g04-rc1",
+  "asset_metadata_matches": 13,
+  "exception_consumed": true,
+  "independent_review": "PENDING"
+}
