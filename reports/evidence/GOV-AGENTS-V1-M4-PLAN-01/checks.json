@@ -1,0 +1,132 @@
+{
+  "id": "GOV-AGENTS-V1-M4-PLAN-01",
+  "utc": "2026-12-16T09:59:40.298513+00:00",
+  "kind": "derived test summary; no raw logs",
+  "python": "3.14.4",
+  "report_parent": "55e3bef9e9d23693936514ca9596e3eebbc79a39",
+  "baseline": {
+    "version": "V3.0.9",
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+    "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+    "seed_tag": "migration-v3.0.9-g04-seed1"
+  },
+  "branch": "governance/agents-v1",
+  "commits": [
+    "c544a0bd168eb862de10dcff3517b6f62d383ccc 2026-12-16T17:52:46+08:00",
+    "31af6cf1e44a4684dd87699d625578f929aecb4f 2026-12-16T17:54:47+08:00"
+  ],
+  "tree": "57edd32cc9b06ef327baedfa3bda45142c52daf3",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3586,
+      "sha256": "c77b7a34e67ccb504510491e6373241c9bd4290e30178a578b0f8c78b873435d"
+    },
+    {
+      "path": "governance/RELEASE.md",
+      "bytes": 6572,
+      "sha256": "568a9ec939aabb09c4e7ed165826b236726e10d405dfefe67234154a3faa0d65"
+    },
+    {
+      "path": "governance/release_check.py",
+      "bytes": 5279,
+      "sha256": "8e01b448b561268c619fbdf18ad349e5b5e1e6d50299281bfd86ab06a01179d2"
+    },
+    {
+      "path": "governance/reports.py",
+      "bytes": 4667,
+      "sha256": "dc94810699bfe47aaa282f5574a8be0719de03f4f21f7dd51342ace1b9c69bc9"
+    },
+    {
+      "path": "governance/test_release.py",
+      "bytes": 2805,
+      "sha256": "4f5a99a3e5ad343dbea5fff429613edeb43fb9dc06652edf1e9796ac39dd852c"
+    },
+    {
+      "path": "governance/test_reports.py",
+      "bytes": 2023,
+      "sha256": "82a91c75690e3ce7d5f5693b5ad8fe6a7d0a9d2eee75f1f38c77d8030fff2730"
+    }
+  ],
+  "test_command": "python -B -m unittest discover -s governance -v",
+  "exit_code": 0,
+  "passed": [
+    "test_config_only",
+    "test_get_only",
+    "test_incomplete",
+    "test_mock_api",
+    "test_reject",
+    "test_single_never_passes",
+    "test_changes",
+    "test_duplicate",
+    "test_duplicate_json_key",
+    "test_invalid_index",
+    "test_rehashed_history",
+    "test_valid"
+  ],
+  "load": {
+    "exit": 0,
+    "files": 17,
+    "records": 5,
+    "latest": "M4-PREFLIGHT-02"
+  },
+  "offline": {
+    "dual": {
+      "exit": 2,
+      "result": {
+        "source": "M4-PREFLIGHT-02",
+        "mode": "dual",
+        "issues": [
+          "M1C_REVIEWED_RUN_ID:missing",
+          "M1C_INDEPENDENT_REVIEW_SHA:missing",
+          "M1C_APPROVED_REQUEST_TAG:missing",
+          "M1C_APPROVED_RELEASE_TAG:missing",
+          "M1C_ENABLE_RELEASE:missing",
+          "exists:absent_or_unverified",
+          "write:absent_or_unverified",
+          "selected:absent_or_unverified",
+          "bypass_block:absent_or_unverified",
+          "exact_tag_only_required",
+          "self_review_not_blocked",
+          "distinct_sole_reviewer_required"
+        ],
+        "release_authorized": false,
+        "scope": "configuration subset only"
+      }
+    },
+    "single": {
+      "exit": 2,
+      "result": {
+        "source": "M4-PREFLIGHT-02",
+        "mode": "single",
+        "issues": [
+          "M1C_REVIEWED_RUN_ID:missing",
+          "M1C_INDEPENDENT_REVIEW_SHA:missing",
+          "M1C_APPROVED_REQUEST_TAG:missing",
+          "M1C_APPROVED_RELEASE_TAG:missing",
+          "M1C_ENABLE_RELEASE:missing",
+          "exists:absent_or_unverified",
+          "write:absent_or_unverified",
+          "selected:absent_or_unverified",
+          "bypass_block:absent_or_unverified",
+          "exact_tag_only_required",
+          "single_manual_gate_unconfirmed",
+          "proposal_only:no_identity_isolation:user_and_core_decisions_required"
+        ],
+        "release_authorized": false,
+        "scope": "configuration subset only"
+      }
+    }
+  },
+  "live_management_queries": false,
+  "release_authorized": false,
+  "ci_run": false,
+  "github_readback": {
+    "branch_head": "31af6cf1e44a4684dd87699d625578f929aecb4f",
+    "matched_blob_ids": 6,
+    "differences": 0
+  }
+}
