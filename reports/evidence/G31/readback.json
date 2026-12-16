@@ -1,0 +1,61 @@
+{
+  "kind": "derived_readback_receipt",
+  "task": "G31",
+  "branch": "engineering-reports",
+  "verified_commit": "6c33dfc96d4440efd66ed94fb6498fb690a95e80",
+  "verified_tree": "96ecee90f86c962de28eedef2493eb65f215035d",
+  "method": "fresh single-branch clone, tracked file byte comparison and index validation",
+  "files_equal": 11,
+  "files": [
+    {
+      "path": "reports/REPORT_PROTOCOL.md",
+      "sha256": "90fe210a7cb07c265cc5feab913c03e9913d44f9ff66519ac8039dca3cdbb1d0"
+    },
+    {
+      "path": "reports/evidence/ACCESS-01/evidence.json",
+      "sha256": "fe93e28123a909eef2dd03139e9ff8ffebf3863997ad42ca15c66bad105885fe"
+    },
+    {
+      "path": "reports/evidence/ACCESS-01/generated-descriptor.json",
+      "sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c"
+    },
+    {
+      "path": "reports/evidence/ACCESS-01/results.json",
+      "sha256": "49c300a174e8f75f35c5e2384b8736c6f9caedfe59bddda8c840ce969914f345"
+    },
+    {
+      "path": "reports/evidence/M3-CI/generated-descriptor.json",
+      "sha256": "72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c"
+    },
+    {
+      "path": "reports/evidence/M3-CI/scoped-results.json",
+      "sha256": "c02786f5d51b18004a26f22a5d8e68de10f53bf5616bd666d2cf55df96a20caf"
+    },
+    {
+      "path": "reports/evidence/M3-CI/verification.json",
+      "sha256": "a694936e8497a412993d9d3faa70f7bbb04ec7a3a5ad2aed664c93d7ed68aa5f"
+    },
+    {
+      "path": "reports/history/ACCESS-01.md",
+      "sha256": "b98ca8917d37d930060b7d0ebebdb40c3f71d6e33b824256ae9e61783b0be821"
+    },
+    {
+      "path": "reports/history/M3-CI.md",
+      "sha256": "0d4b31f6ba32c85e94cfae56b2977949bed68d78e5d9b11eb4a3e7dac42c590f"
+    },
+    {
+      "path": "reports/index.json",
+      "sha256": "c70027b305581249b2a12045beef48fd9364d726fbbbcc0c6ae339faaa170834"
+    },
+    {
+      "path": "reports/latest.md",
+      "sha256": "0d4b31f6ba32c85e94cfae56b2977949bed68d78e5d9b11eb4a3e7dac42c590f"
+    }
+  ],
+  "controlled_archive_sha256": {
+    "First-access.zip": "441a569bf9263b651b510163881398381a34cba8eee636f7688518bad0204e42",
+    "M3-review.zip": "ed929b7756e8c5cb1de308a484f109b46f954b775750090e84a2e47b51a7d89d"
+  },
+  "engineering_runs_triggered": 0,
+  "independent_review": "PENDING"
+}

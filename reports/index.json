@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M3-CI",
+  "latest_id": "G31",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -81,6 +81,34 @@
           "path": "reports/evidence/M3-CI/verification.json",
           "bytes": 2923,
           "sha256": "a694936e8497a412993d9d3faa70f7bbb04ec7a3a5ad2aed664c93d7ed68aa5f"
+        }
+      ]
+    },
+    {
+      "id": "G31",
+      "date_utc": "2026-12-16",
+      "title": "独立报告分支与交接规范",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/G31.md",
+        "bytes": 3260,
+        "sha256": "ce33639d3c42f377c6cdd6404626ddbf61a0ca01775f56b54a8cd9945a02043b"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/G31/readback.json",
+          "bytes": 2267,
+          "sha256": "af9bb5749284d7a08b1211600d8817471b65a1583df213f4c5d99227e8f10739"
         }
       ]
     }

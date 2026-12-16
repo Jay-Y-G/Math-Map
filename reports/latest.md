@@ -1,19 +1,26 @@
-# M3-CI ｜ 正式 CI 单次复跑与 Artifact 核验
+# G31 ｜ 独立报告分支与交接规范
 
 2026-12-16 UTC · 执行端通过 · 可交独立外审，尚未验收
 
 
-## 授权与执行事实
+## 当前交接
 
-仅授权先封存首次接入证据，再对 Run 49529349195 的失败 Job 152489247534 复跑一次并核验产物。首次包包含 33 份文件。[Attempt 2](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/attempts/2) 的 [Job 153182893003](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/job/153182893003) 成功。正式 push 事件、migration/v3.0.9-g04-ci、m1c-ci.yml 和批准提交一致。仅生成 Actions 运行记录、产物和隔离归档，未变更源码、引用、工作流或发布内容。
+**M3 正式 CI 成功，等待独立外审。M4 未启动。** 此轮只获准写入 engineering-reports。其他执行端应先读[长期规范](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/REPORT_PROTOCOL.md)和[机器索引](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/index.json)。索引列出原件路径、字节数和 SHA-256。需要稳定快照时先解析分支提交，再按该提交读取。
 
-[正式 Artifact 16966591049](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/artifacts/16966591049) 为 41,290,231 字节，SHA-256 为 `f55b6e06687816681f326c3d671145636f18bcc3e9c2b26e998c7fdfd4a60a74`。命令行重定向返回 Forbidden，GitHub 连接器取回同一资产并匹配服务端摘要。未再次触发 CI。
+| 历史交接 | 已核实的执行结果 | 待复核 |
+|---|---|---|
+| [ACCESS-01 首次接入](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/history/ACCESS-01.md) | 245 原始成员及 13 迁移文件恢复，13 项检查通过 | 数学内容和未覆盖范围仍独立处理 |
+| [M3-CI 正式复跑](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/history/M3-CI.md) | [Attempt 2](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/attempts/2) 成功，[Artifact 16966591049](https://github.com/Jay-Y-G/Math-Map/actions/runs/49529349195/artifacts/16966591049) 五片及合并包一致 | 外审需核对运行绑定、原件和收据 |
 
-五片、描述符、合并包及 20 个目标与 3 个声明逐字节匹配首次恢复。合并包 41,343,645 字节，SHA-256 为 `1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e`。13 项退出码均为 0，原始 JSON 仅 13 个 seconds 值不同。下列测试和描述符来自正式产物，verification.json 是执行端原始核验收据。
+## 实际执行及修改范围
 
-## 风险与下一步
+从两份原始归档恢复六件 JSON。核对归档指纹、测试与描述符原始字节。两轮测试均为 13 项退出 0，仅耗时不同。未重做工程恢复，未触发 CI，本轮无新增 Run 或 Artifact。原始日志、二进制资产、私有资料和临时链接均未上传。
 
-原失败根因仍未知。GitHub 标注产物到期时间为 2026-12-30 05:29:43 UTC。受控归档不在公开分支。建议外审复核运行绑定、分片及清单。M4 须另行授权，未启动。
+创建无父提交的报告分支。首批提交 [6c33dfc](https://github.com/Jay-Y-G/Math-Map/commit/6c33dfc96d4440efd66ed94fb6498fb690a95e80) 的树为 `96ecee90f86c962de28eedef2493eb65f215035d`。全新克隆后 11 个跟踪文件逐字节一致，索引与最新副本通过验证。目录比较仅发现本地预建的空 G31 目录，Git 不跟踪空目录。下方派生收据覆盖该首批提交。此次追加 G31 历史和回读收据，同步 latest.md 和 index.json，保留前两份历史及证据。最终提交号和回读结果由交付端在推送后提供。
+
+## 风险、未验证事项与下一步
+
+自动报告由执行端按规范收尾，仓库没有后台工作流。新会话须加载规范，执行环境硬中断时须在恢复后补交。公开摘要无法代替完整受控归档。原首次 CI 失败的具体原因未确定。请核心设计端核对报告分支和协议，独立审查端核对 M3。未授权发布、修改工程分支或进入 M4。
 
 ## 输入工程基线
 
@@ -27,6 +34,4 @@
 
 ## 公开机器证据与 SHA-256
 
-- [generated-descriptor.json](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/evidence/M3-CI/generated-descriptor.json) `72e26d9d0843a30de0dcd1c73052edbe0a7ce9fe2396115ca80e96df00ba649c`
-- [scoped-results.json](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/evidence/M3-CI/scoped-results.json) `c02786f5d51b18004a26f22a5d8e68de10f53bf5616bd666d2cf55df96a20caf`
-- [verification.json](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/evidence/M3-CI/verification.json) `a694936e8497a412993d9d3faa70f7bbb04ec7a3a5ad2aed664c93d7ed68aa5f`
+- [readback.json](https://github.com/Jay-Y-G/Math-Map/blob/engineering-reports/reports/evidence/G31/readback.json) `af9bb5749284d7a08b1211600d8817471b65a1583df213f4c5d99227e8f10739`
