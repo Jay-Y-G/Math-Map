@@ -1,0 +1,17 @@
+{
+  "task": "M5-REPLAY-14-01",
+  "kind": "derived",
+  "start": "2026-12-17T02:07:52Z",
+  "end": "2026-12-17T02:08:50Z",
+  "exit_code": 0,
+  "python": "3.12.14",
+  "tests": 14,
+  "passed": 14,
+  "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+  "html_sha256": "d94c6800131f391c3332c054a7590009e772ca0082fa0dea79cc08e7fc5a2c63",
+  "before_after_matched": 3425,
+  "browser": false,
+  "review": "PENDING",
+  "result_sha256": "8e33e1fcaf70edf582f4e76c82ada7eaf27d0e8f0a929d2d2011192b0ef526ec",
+  "private_bundle_sha256": "fceb8a4ba9427bb1cc54f75204febf8177b74acb07ec674b96ddec680a2049a7"
+}

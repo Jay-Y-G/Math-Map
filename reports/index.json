@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "R2-LOCAL-GUIDE-01",
+  "latest_id": "M5-REPLAY-14-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -409,6 +409,34 @@
           "path": "reports/evidence/R2-LOCAL-GUIDE-01/checks.json",
           "bytes": 471,
           "sha256": "ff7bac8d3f01a8de781c2f12e25bbe1988c3c251cfddb37db1c900fb6e5bbdcb"
+        }
+      ]
+    },
+    {
+      "id": "M5-REPLAY-14-01",
+      "date_utc": "2026-12-17",
+      "title": "完整历史回放",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-REPLAY-14-01.md",
+        "bytes": 2208,
+        "sha256": "4f68476858976268cd85bfb11a7470c3cd913d174995d6b7440e70cd3d7add0d"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-REPLAY-14-01/checks.json",
+          "bytes": 625,
+          "sha256": "2c889ead26c104cf412714d47fdd60ce293f8e6106052d3571ddb91c32124208"
         }
       ]
     }
