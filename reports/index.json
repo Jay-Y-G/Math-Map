@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-PC-VERIFY-01",
+  "latest_id": "M5-BYTE-CHECK-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -521,6 +521,34 @@
           "path": "reports/evidence/M5-PC-VERIFY-01/checks.json",
           "bytes": 456,
           "sha256": "ddd2a9cfb6892e81a12122ddc06ec0e2fc56b5b4c7b779fc033335dd782de12e"
+        }
+      ]
+    },
+    {
+      "id": "M5-BYTE-CHECK-01",
+      "date_utc": "2026-12-18",
+      "title": "跨平台字节判定反例",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-BYTE-CHECK-01.md",
+        "bytes": 2310,
+        "sha256": "1d8240913c2694b35bb5ccc170ec57e5c0b8fe0824a5b23c72a4467d4d4490ab"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-BYTE-CHECK-01/checks.json",
+          "bytes": 258,
+          "sha256": "e78cab6282a99911cacd8c73e04c7fd8f3abeff46852b21f5868d0dbb4f96e41"
         }
       ]
     }

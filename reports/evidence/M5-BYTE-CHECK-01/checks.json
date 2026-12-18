@@ -1,0 +1,15 @@
+{
+  "task": "M5-BYTE-CHECK-01",
+  "kind": "derived",
+  "groups": [
+    "historical_self",
+    "windows_original",
+    "synthetic_mutations"
+  ],
+  "counts": {
+    "exact": 6,
+    "terminal_CR": 6,
+    "reject": 36
+  },
+  "production_policy_changed": false
+}
