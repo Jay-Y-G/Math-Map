@@ -16,7 +16,7 @@ PARAM={
 'balance':{'label':'综合平衡','class':'baseline','capacity_reserve':.25,'structure':.16,'environment':.22,'reserve':.25,'corridor':1.6,'gap':7.,'arrangement':'joint','default_attr':'B','default_method':'kernel','coast_lobe':1.4,'compactness':.25,'semantic_weight':3.}}
 def read(p):return json.loads(Path(p).read_text())
 def enc(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False)
-def dump(p,x):Path(p).write_text(enc(x)+'\n')
+def dump(p,x):Path(p).write_bytes((enc(x)+'\n').encode('utf-8'))
 def sha(p):return hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
 def cap(n,r):return max(4,4*math.ceil(n*(1+r)/4))
 def dims(n):return 4.,1.4+.64*(n/4)
@@ -180,7 +180,7 @@ def make_world(name,C,aggregate):
 
 def render_html(template,C,W,out):
  # Gzip embeds original data; JS DecompressionStream in tested Chromium, no network or external libraries.
- payload=base64.b64encode(gzip.compress(enc({'common':C,'world':W}).encode(),compresslevel=6,mtime=0)).decode();out.write_text(template.replace('__PACKED__',payload))
+ payload=base64.b64encode(gzip.compress(enc({'common':C,'world':W}).encode(),compresslevel=6,mtime=0)).decode();out.write_bytes(template.replace('__PACKED__',payload).encode('utf-8'))
 
 def build(out):
  out.mkdir(parents=True,exist_ok=True);C=common();aggregate=read(R/'V3.0.7/data/aggregate.json');dump(out/'common.json',C);template=(H/'world.html').read_text();comparison={}
