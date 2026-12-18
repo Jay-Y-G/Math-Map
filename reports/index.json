@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-GROWTH-23-01",
+  "latest_id": "M5-THREAD-RECEIPT-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -465,6 +465,34 @@
           "path": "reports/evidence/M5-GROWTH-23-01/checks.json",
           "bytes": 834,
           "sha256": "8061e5d5caf1932b68a832967812115bdeaeca47c80db2c3b1a683cf1b26a9c2"
+        }
+      ]
+    },
+    {
+      "id": "M5-THREAD-RECEIPT-01",
+      "date_utc": "2026-12-18",
+      "title": "冻结生成线程收据与偏差留存",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-THREAD-RECEIPT-01.md",
+        "bytes": 3264,
+        "sha256": "ce81b1605c2380ea23e58e0b2ddc1203b2c5dddd8c12db2564f711710178f2a4"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-THREAD-RECEIPT-01/checks.json",
+          "bytes": 1104,
+          "sha256": "1464615b75c64a4703d003ef534e7625c973b7b16c29fbf0b926da9fe636ecfe"
         }
       ]
     }

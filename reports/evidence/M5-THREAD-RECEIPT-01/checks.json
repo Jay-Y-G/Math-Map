@@ -1,0 +1,71 @@
+{
+  "task": "M5-THREAD-RECEIPT-01",
+  "kind": "derived",
+  "base_report": "576981ff596ceb51611a940bb070e998cb4dfa17",
+  "prior_review": "limited Linux pass",
+  "start": "2026-12-18T04:18:55.663740+00:00",
+  "end": "2026-12-18T04:20:54.466833+00:00",
+  "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+  "single": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "1234"
+  },
+  "pool_counts": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "single_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "matches": [
+    7,
+    3,
+    8,
+    5
+  ],
+  "double_control": {
+    "generator_exit": 0,
+    "check_exit": 1,
+    "mismatches": 5,
+    "prior_digests_matched": 8,
+    "original_failure_files": false
+  },
+  "windows_verified": false,
+  "private_receipt": "4e52239c15e18dd584359a2eb57e051056cba3cee0cd2091fcf936b2fd68a907"
+}
