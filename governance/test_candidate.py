@@ -69,6 +69,9 @@ class Candidate(unittest.TestCase):
                 file.write_bytes(b'good')
                 rows[k] = dict(path=k,bytes=4,sha256=hashlib.sha256(b'good').hexdigest(),
                                classification='regenerate' if name[0].isdigit() else 'other')
+            writer = str(frozen.V/"world.py")
+            (src/writer).write_bytes(b"good")
+            rows[writer] = dict(path=writer,bytes=4,sha256=hashlib.sha256(b"good").hexdigest(),classification="other")
             dest = base/'run'
 
             def fake(cmd,**kwargs):
