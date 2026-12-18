@@ -1,0 +1,19 @@
+{
+  "task": "M5-CLOSE-01",
+  "kind": "derived",
+  "function": "restore_public.verify_file",
+  "terminal_only": {
+    "baseline_pass": 6,
+    "windows_rejected": 6,
+    "negative_rejected": 36,
+    "explicit_lf_pass": 6
+  },
+  "reserialized": {
+    "baseline_pass": 6,
+    "windows_rejected": 6,
+    "negative_rejected": 36,
+    "explicit_lf_pass": 6
+  },
+  "windows_native_rerun": false,
+  "cutover": false
+}
