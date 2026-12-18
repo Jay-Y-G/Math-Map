@@ -1,0 +1,23 @@
+{
+  "task": "M5-PC-VERIFY-01",
+  "kind": "derived",
+  "outer": 9,
+  "inner_crc": 55,
+  "native_equal": 0,
+  "terminal_cr_only": 6,
+  "json_equal": 6,
+  "rollback": 5,
+  "browser_cases_recorded": 21,
+  "windows_rerun": false,
+  "png_checked": 15,
+  "official_adapter_exits": [
+    1,
+    1
+  ],
+  "drive_metadata_matches": 35,
+  "aggregate_bytes": 896659944,
+  "kit_crc": 70,
+  "offline": "NOT_RUN",
+  "git_offline": "NOT_RUN",
+  "local_disk_read": false
+}
