@@ -1,0 +1,114 @@
+{
+  "task": "M5-IMPLEMENT-01",
+  "kind": "derived",
+  "candidate": "37e0d2d4be1c26513b2710e374843607e69c18b6",
+  "writer": "9fae9243146d8af7e2938b386f5fbe9c068dd20916f801a61b7a12d13ed963ad",
+  "steps": [
+    {
+      "stage": "world",
+      "hashes": {
+        "balance.html": "bc2d7bb729c0dc912880f9bbb98aa73493155a6aa6ef65a1a209ef995be07b0d",
+        "balance.json": "c54385c809041a87ff5915a6ae651a1e55707e98d7ab13bddd2665b56b3e90f9",
+        "common.json": "c6e8e855f8f1e7f9c24a1bdf94f83c0e791c911b7d6ff4393f0ae48572aa4138",
+        "comparison.json": "8402d4d58482ce536aceec9a82b328b8b59b4ce6b79910916551dbff4f8199dc",
+        "expression.html": "022599b9a68ca46df743841db34de4b99bdb7ae96a680ee8e8ee75807ef7488f",
+        "expression.json": "8e90d5927716ed882eacbf5b5119aa000512c2249b27dc59862b619a1b259493",
+        "natural.html": "44dc947a8fcf7d8d4d46fa681cf2b2342ce2cc154cae719a0c01502a19be3f53",
+        "natural.json": "4c0d2d4482458d2caaee2ec828419e16040073534efbcc22402e0f5ae84aef36"
+      },
+      "exit": 0
+    },
+    {
+      "stage": "growth",
+      "hashes": {
+        "balance_growth_state.json": "a9845dfec9b480e58121d2dc75466a10ad732546f73e18ae8d526b329e42e605",
+        "expression_growth_state.json": "9a1cd45a9fdc2591ed6ce5527be268dd0ab0977c8e64070eba3811770ffe63e3",
+        "growth_report.json": "899acbd0f226de378a69e37a0eb3bbb634503244b8d67e49a70f0035e16a5b54",
+        "natural_growth_state.json": "bff6ae6ed7e27354bd9db5e17a4e6e5dcc6ea1371fa4192a65706b60fad4ddc4",
+        "pressure_state.json": "86828345a358ad7bd42a05a9e2e8093464188e587f55519ff695d8d6ef7a0eb0"
+      },
+      "exit": 0
+    },
+    {
+      "stage": "test",
+      "hashes": {
+        "verification.json": "1a072e3a4560fa85268ea8bff127cadef8f4bf050225a2cd04d72250586d36f6"
+      },
+      "exit": 0
+    }
+  ],
+  "pools": {
+    "world": [
+      1,
+      1
+    ],
+    "growth": [
+      1,
+      1
+    ],
+    "test": [
+      1,
+      1
+    ]
+  },
+  "offline": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "manifest": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+    "status": "PASS",
+    "seed": {
+      "sha256": "c2524fa7d40c2e8bf3e7f95d077e7615452cf68035a5cd680ed896ffe75af515",
+      "parts": 4
+    },
+    "generated": {
+      "sha256": "1cf8953e55ad4798c58d0357b70eb0684f1db5ea7451d268040b9fba44de949e",
+      "parts": 5
+    },
+    "original": 245,
+    "additional": 13
+  },
+  "archive": {
+    "parent": 3152,
+    "child": 3180,
+    "added": 27,
+    "changed": 1,
+    "removed": 0,
+    "manifest": 1
+  },
+  "browser": [
+    {
+      "mode": "content",
+      "width": 1600,
+      "height": 960,
+      "counts": [
+        2584,
+        6176,
+        true
+      ],
+      "browser": "156.0.8078.79"
+    },
+    {
+      "mode": "content",
+      "width": 1280,
+      "height": 800,
+      "counts": [
+        2584,
+        6176,
+        true
+      ],
+      "browser": "156.0.8078.79"
+    },
+    {
+      "mode": "content",
+      "width": 720,
+      "height": 850,
+      "counts": [
+        2584,
+        6176,
+        true
+      ],
+      "browser": "156.0.8078.79"
+    }
+  ],
+  "native_windows": false,
+  "tests_passed": 22
+}
