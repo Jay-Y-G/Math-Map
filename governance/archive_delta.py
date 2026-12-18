@@ -33,7 +33,7 @@ def compare(parent, child):
     added = {k:b[k] for k in b.keys()-a.keys()-{new}}
     changed = {k:dict(before=v,after=b[k]) for k,v in a.items() if b[k]!=v}
     rp.require(added==d['added_files'] and changed==d['changed_files'],'unexpected delta')
-    graph = str(rp.P/'data/math_knowledge_graph.json')
+    graph = rp.authority_key()
     rp.require(a[graph]==b[graph] and b[graph]['sha256']==rp.AUTH,'authority')
     return dict(parent=len(a),child=len(b),added=len(added),changed=len(changed),removed=0,manifest=1)
 
