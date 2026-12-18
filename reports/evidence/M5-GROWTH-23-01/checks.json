@@ -1,0 +1,40 @@
+{
+  "task": "M5-GROWTH-23-01",
+  "kind": "derived",
+  "base_report": "40c5e65d20e79d995f1c9c79f712c5686ca73849",
+  "first_exit": 1,
+  "first_mismatches": 5,
+  "rerun": {
+    "start": "2026-12-18T03:28:33.455853+00:00",
+    "end": "2026-12-18T03:29:51.121138+00:00",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "shapely": "2.1.2",
+    "verify_equal": true
+  },
+  "OPENBLAS_NUM_THREADS": 1,
+  "exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "exact_matches": [
+    7,
+    3,
+    8,
+    5
+  ],
+  "history_inputs": 3425,
+  "paths_preserved": 18528,
+  "rollback_cases": 5,
+  "browser_run": false,
+  "private_archives": {
+    "outputs": "6fad976693b20ecc6a5b9bff98f76e70004dec5ec7ea47afc274dd5d1e8d594b",
+    "evidence": "61d8f7ad5f2466417f0b1a5769b73a03dda9eb7d43ce9d2fa2dd52b363a8d422"
+  }
+}
