@@ -1,0 +1,16 @@
+{
+  "task": "M5-PC-PACK-01",
+  "kind": "derived",
+  "bytes": 53418,
+  "sha256": "6cf14dbcf455e51818444ee3181d3a79ec0def77e038abbe11c888ff20e66497",
+  "remote_equal": true,
+  "linux_component_checks": {
+    "original": 245,
+    "additional": 13,
+    "git_refs": 12,
+    "git_reports": 35,
+    "outputs": 14
+  },
+  "windows_run": false,
+  "cold_run": false
+}

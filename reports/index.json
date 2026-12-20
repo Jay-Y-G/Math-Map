@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-IMPLEMENT-01-FIX1",
+  "latest_id": "M5-PC-PACK-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -633,6 +633,34 @@
           "path": "reports/evidence/M5-IMPLEMENT-01-FIX1/checks.json",
           "bytes": 212,
           "sha256": "2677ff83905781295f483f5acc4798c5d8c100775e1be686f902075fe810ebb6"
+        }
+      ]
+    },
+    {
+      "id": "M5-PC-PACK-01",
+      "title": "Windows 集中验收交接包",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-20",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-PC-PACK-01.md",
+        "bytes": 2173,
+        "sha256": "988e710e43a52d15bdb8981b8bba480bdd53dae8319c0110d4aed381d1e6f771"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-PC-PACK-01/checks.json",
+          "bytes": 357,
+          "sha256": "46b97a2b446c338a810e557911d4791b8471630360c711c891fcd8b71b4c92ef"
         }
       ]
     }
