@@ -1,0 +1,151 @@
+{
+  "task": "M5-PC-DIAG-01",
+  "kind": "derived",
+  "native": "FAIL",
+  "exact": 1,
+  "total": 8,
+  "routes": {
+    "balance": {
+      "entries": [
+        2584,
+        2584,
+        0
+      ],
+      "vertices": [
+        3258,
+        3258,
+        0
+      ],
+      "segments": [
+        3276,
+        3276,
+        0
+      ],
+      "relation_paths": [
+        6176,
+        6176,
+        0
+      ],
+      "regions": [
+        8,
+        8,
+        0
+      ],
+      "routing": 0,
+      "ends": 0,
+      "solver_equal": false,
+      "attempts": [
+        [
+          72,
+          101
+        ],
+        [
+          72,
+          92
+        ]
+      ],
+      "payload_match": true
+    },
+    "expression": {
+      "entries": [
+        2584,
+        2584,
+        0
+      ],
+      "vertices": [
+        3258,
+        3258,
+        0
+      ],
+      "segments": [
+        3276,
+        3276,
+        0
+      ],
+      "relation_paths": [
+        6176,
+        6176,
+        0
+      ],
+      "regions": [
+        8,
+        8,
+        0
+      ],
+      "routing": 0,
+      "ends": 0,
+      "solver_equal": false,
+      "attempts": [
+        [
+          105,
+          72
+        ],
+        [
+          112,
+          72
+        ]
+      ],
+      "payload_match": true
+    },
+    "natural": {
+      "entries": [
+        2584,
+        2584,
+        0
+      ],
+      "vertices": [
+        3256,
+        3256,
+        0
+      ],
+      "segments": [
+        3277,
+        3277,
+        0
+      ],
+      "relation_paths": [
+        6176,
+        6176,
+        0
+      ],
+      "regions": [
+        8,
+        8,
+        0
+      ],
+      "routing": 0,
+      "ends": 0,
+      "solver_equal": true,
+      "attempts": [
+        [],
+        []
+      ],
+      "payload_match": true
+    }
+  },
+  "balance_sampling": {
+    "baseline_vs_windows": {
+      "labels": 27,
+      "null_switch": 64,
+      "values": 6628
+    },
+    "linux_recomputed_vs_windows": {
+      "labels": 0,
+      "null_switch": 0,
+      "values": 0
+    },
+    "fields_exact": true,
+    "grid": [
+      81,
+      94
+    ],
+    "same_shape": true
+  },
+  "not_run": [
+    "growth",
+    "test",
+    "browser",
+    "cold",
+    "git"
+  ]
+}

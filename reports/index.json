@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-PC-PACK-01",
+  "latest_id": "M5-PC-DIAG-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -661,6 +661,34 @@
           "path": "reports/evidence/M5-PC-PACK-01/checks.json",
           "bytes": 357,
           "sha256": "46b97a2b446c338a810e557911d4791b8471630360c711c891fcd8b71b4c92ef"
+        }
+      ]
+    },
+    {
+      "id": "M5-PC-DIAG-01",
+      "title": "Windows 原生生成失败复核",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "date_utc": "2026-12-20",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-PC-DIAG-01.md",
+        "bytes": 2668,
+        "sha256": "b8345702e3e8b7055ef0ad8a5fdfebf4d965a1d52a209f55730d6e1f71c784a8"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-PC-DIAG-01/checks.json",
+          "bytes": 2183,
+          "sha256": "67a33e8ee8be6e0961d8a477af271595895f08c465af6a2c182b4bd1fe65f3dd"
         }
       ]
     }
