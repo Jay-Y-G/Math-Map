@@ -1,0 +1,100 @@
+{
+  "task": "M5-FREEZE-CLOSE-01",
+  "kind": "derived",
+  "metadata": {
+    "run": 49529349195,
+    "attempt": 2,
+    "state": "success",
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "artifacts": [
+      [
+        16966591049,
+        false
+      ]
+    ],
+    "seed1": {
+      "id": 482989910,
+      "draft": false,
+      "prerelease": true,
+      "assets": 7,
+      "matches": true
+    },
+    "rc1": {
+      "id": 484686794,
+      "draft": false,
+      "prerelease": true,
+      "assets": 13,
+      "matches": true
+    }
+  },
+  "access": {
+    "switch": "unavailable 1",
+    "runs": [
+      2,
+      "success",
+      "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d"
+    ],
+    "environment": {
+      "bypass": false,
+      "rules": [
+        "required_reviewers",
+        "branch_policy"
+      ]
+    },
+    "rules": [
+      [
+        "tag",
+        "active"
+      ],
+      [
+        "tag",
+        "active"
+      ],
+      [
+        "branch",
+        "active"
+      ],
+      [
+        "tag",
+        "active"
+      ]
+    ],
+    "caches": 0
+  },
+  "negative_controls": {
+    "one_byte": "bad/missing part",
+    "missing": "missing or byte mismatch",
+    "duplicate": "invalid path",
+    "traversal": "invalid path",
+    "authority": "byte mismatch",
+    "anchor": "manifest anchor mismatch",
+    "wrong_commit": "approval mismatch",
+    "disabled": "not enabled",
+    "failed_test_simulated": "scoped test failed"
+  },
+  "release_tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+  "historical": {
+    "linux_replay": 14,
+    "linux_generation": 23,
+    "windows_restore": [
+      245,
+      13
+    ],
+    "windows_native": "FAIL",
+    "native_blocks_history": false
+  },
+  "local_pending": [
+    "file",
+    "visual",
+    "physical_disconnect",
+    "cold",
+    "git"
+  ],
+  "linux_paging": [
+    327,
+    378,
+    1684
+  ],
+  "increment_files": 59,
+  "cutover": false
+}
