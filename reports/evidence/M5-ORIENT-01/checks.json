@@ -1,0 +1,149 @@
+{
+  "task": "M5-ORIENT-01",
+  "kind": "derived",
+  "native_windows_run": false,
+  "control": {
+    "balance": {
+      "delta": {
+        "routes": 0,
+        "endpoints": 0,
+        "length_max": 0.0,
+        "length_changed": 0,
+        "shift": 0.0,
+        "shapes": [
+          [
+            81,
+            94
+          ],
+          [
+            81,
+            94
+          ]
+        ],
+        "area_delta": 0.0,
+        "labels": 0,
+        "values": 0,
+        "nulls": 0
+      },
+      "different": [],
+      "exact": true
+    },
+    "expression": {
+      "delta": {
+        "routes": 0,
+        "endpoints": 0,
+        "length_max": 0.0,
+        "length_changed": 0,
+        "shift": 0.0,
+        "shapes": [
+          [
+            68,
+            79
+          ],
+          [
+            68,
+            79
+          ]
+        ],
+        "area_delta": 0.0,
+        "labels": 0,
+        "values": 0,
+        "nulls": 0
+      },
+      "different": [],
+      "exact": true
+    }
+  },
+  "experiment": {
+    "balance": {
+      "mirror_error": 1.464821375527116e-14,
+      "trace_linux_error": 0.0,
+      "solver": true,
+      "history": {
+        "routes": 585,
+        "endpoints": 0,
+        "length_max": 40.646675601417826,
+        "length_changed": 3459,
+        "shift": 150.43959445895734,
+        "shapes": [
+          [
+            81,
+            94
+          ],
+          [
+            97,
+            76
+          ]
+        ],
+        "area_delta": 0.0
+      },
+      "aligned": {
+        "routes": 0,
+        "endpoints": 0,
+        "length_max": 7.87281351222191e-12,
+        "length_changed": 1228,
+        "shift": 8.6865469585245e-12,
+        "shapes": [
+          [
+            97,
+            76
+          ],
+          [
+            97,
+            76
+          ]
+        ],
+        "area_delta": 0.0,
+        "labels": 0,
+        "values": 0,
+        "nulls": 0
+      },
+      "exact": false
+    },
+    "expression": {
+      "mirror_error": 3.552713678800501e-15,
+      "trace_linux_error": 0.0,
+      "solver": true,
+      "history": {
+        "routes": 585,
+        "endpoints": 0,
+        "length_max": 33.73728938723755,
+        "length_changed": 4109,
+        "shift": 123.38369931692223,
+        "shapes": [
+          [
+            68,
+            79
+          ],
+          [
+            81,
+            65
+          ]
+        ],
+        "area_delta": 0.0
+      },
+      "aligned": {
+        "routes": 0,
+        "endpoints": 0,
+        "length_max": 7.725020623183809e-11,
+        "length_changed": 956,
+        "shift": 9.292985690458381e-11,
+        "shapes": [
+          [
+            81,
+            65
+          ],
+          [
+            81,
+            65
+          ]
+        ],
+        "area_delta": 0.0,
+        "labels": 0,
+        "values": 0,
+        "nulls": 0
+      },
+      "exact": false
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "M5-PC-DIAG-01",
+  "latest_id": "M5-ORIENT-01",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -689,6 +689,34 @@
           "path": "reports/evidence/M5-PC-DIAG-01/checks.json",
           "bytes": 2183,
           "sha256": "67a33e8ee8be6e0961d8a477af271595895f08c465af6a2c182b4bd1fe65f3dd"
+        }
+      ]
+    },
+    {
+      "id": "M5-ORIENT-01",
+      "title": "中心朝向隔离试验与历史路径对照",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "date_utc": "2026-12-21",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/M5-ORIENT-01.md",
+        "bytes": 2706,
+        "sha256": "7dd4a1068a607e324e748a3c3a1459d0d829c2afc645af064d4658af8e1ad21a"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/M5-ORIENT-01/checks.json",
+          "bytes": 2851,
+          "sha256": "7ef4923c6654442fc24ea95675dc3104833b00d8dfe2695a0b42de182a57195d"
         }
       ]
     }
