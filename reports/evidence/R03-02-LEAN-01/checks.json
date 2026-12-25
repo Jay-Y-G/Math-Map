@@ -1,0 +1,31 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "codes": {
+    "original": 0,
+    "first": 1,
+    "Audit": 0,
+    "Negative": 1,
+    "intermediate": 1,
+    "Probe": 0,
+    "old": 1
+  },
+  "layers": {
+    "type": 488,
+    "proof": 574,
+    "definition": 81
+  },
+  "origin": {
+    "unknown-origin": 366,
+    "registered-instance": 762,
+    "local-instance": 4,
+    "explicit": 6,
+    "internal-candidate": 5
+  },
+  "modules": 2059,
+  "declarations": 13,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
