@@ -1,0 +1,597 @@
+{
+  "schema": "r03_03_fix1_public_checks_v1",
+  "task_id": "R03-03-LEAN-01-FIX1",
+  "corrects": "R03-03-LEAN-01",
+  "toolchain": {
+    "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+    "lean_commit": "6caaee842e94",
+    "mathlib_rev": "v4.19.0",
+    "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "lake_manifest_sha256": "f65577b2257f823cfc381479da107ac6a0392287fbc43c2f091903d699b0f3c0",
+    "cache_used": true,
+    "cache_exit_code": 0
+  },
+  "controls_and_gates": {
+    "proposition_type_structurally_equal": true,
+    "proposition_type_defeq": true,
+    "routeA_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "routeB_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "no_sorry_ax": true,
+    "ambient_completeness_negative_control_exit_code": 1,
+    "ambient_completeness_negative_control_failed_as_expected": true,
+    "all_dependency_sets_preserved_vs_r03_03": true,
+    "controlled_depth_routeA_excludes_routeB_clean": true,
+    "controlled_depth_routeB_excludes_routeA_clean": true,
+    "synthetic_extractor_test_passed": true,
+    "synthetic_assertions_count": 15
+  },
+  "extraction_config": {
+    "olean_transitive_never_promoted": true,
+    "max_depth": 3,
+    "live_provenance_per_location_span": true,
+    "core_boundary_roots": [
+      "Init",
+      "Lean",
+      "Std",
+      "Batteries",
+      "Qq",
+      "<atomic>"
+    ],
+    "auto_inserted_requires_meta_synthInstance_result_event": true
+  },
+  "regression_vs_r03_03": {
+    "routeA_direct_type": {
+      "prev_count": 40,
+      "cur_count": 40,
+      "exact_set_match": true
+    },
+    "routeA_direct_proof": {
+      "prev_count": 93,
+      "cur_count": 93,
+      "exact_set_match": true
+    },
+    "routeA_controlled_transitive_all": {
+      "prev_count": 1464,
+      "cur_count": 1464,
+      "exact_set_match": true
+    },
+    "routeA_all_distances": {
+      "prev_count": 1472,
+      "cur_count": 1472,
+      "exact_set_match": true
+    },
+    "routeB_direct_type": {
+      "prev_count": 40,
+      "cur_count": 40,
+      "exact_set_match": true
+    },
+    "routeB_direct_proof": {
+      "prev_count": 189,
+      "cur_count": 189,
+      "exact_set_match": true
+    },
+    "routeB_controlled_transitive_all": {
+      "prev_count": 1581,
+      "cur_count": 1581,
+      "exact_set_match": true
+    },
+    "routeB_all_distances": {
+      "prev_count": 1608,
+      "cur_count": 1608,
+      "exact_set_match": true
+    },
+    "all_dependency_sets_preserved": true
+  },
+  "direct_origin_shift_vs_r03_03": {
+    "routeA": {
+      "r03_03_direct": {
+        "proof|aux_constant|auto_inserted_confirmed": 3,
+        "proof|aux_constant|explicit_confirmed": 1,
+        "proof|aux_constant|unknown": 3,
+        "proof|instance|auto_inserted_confirmed": 73,
+        "proof|math_declaration|auto_inserted_confirmed": 2,
+        "proof|math_declaration|explicit_confirmed": 8,
+        "proof|math_declaration|unknown": 3,
+        "type|aux_constant|auto_inserted_confirmed": 1,
+        "type|aux_constant|unknown": 1,
+        "type|instance|auto_inserted_confirmed": 29,
+        "type|math_declaration|auto_inserted_confirmed": 3,
+        "type|math_declaration|explicit_confirmed": 5,
+        "type|math_declaration|unknown": 1
+      },
+      "r03_03_fix1_direct": {
+        "proof|aux_constant|explicit_confirmed": 1,
+        "proof|aux_constant|unknown": 6,
+        "proof|instance|auto_inserted_confirmed": 66,
+        "proof|instance|instance_slot_observed": 7,
+        "proof|math_declaration|explicit_confirmed": 3,
+        "proof|math_declaration|unknown": 10,
+        "type|aux_constant|unknown": 2,
+        "type|instance|auto_inserted_confirmed": 29,
+        "type|math_declaration|explicit_confirmed": 5,
+        "type|math_declaration|unknown": 4
+      }
+    },
+    "routeB": {
+      "r03_03_direct": {
+        "proof|aux_constant|auto_inserted_confirmed": 5,
+        "proof|aux_constant|explicit_confirmed": 2,
+        "proof|aux_constant|unknown": 11,
+        "proof|instance|auto_inserted_confirmed": 101,
+        "proof|math_declaration|auto_inserted_confirmed": 5,
+        "proof|math_declaration|explicit_confirmed": 46,
+        "proof|math_declaration|unknown": 19,
+        "type|aux_constant|auto_inserted_confirmed": 1,
+        "type|aux_constant|unknown": 1,
+        "type|instance|auto_inserted_confirmed": 29,
+        "type|math_declaration|auto_inserted_confirmed": 3,
+        "type|math_declaration|explicit_confirmed": 5,
+        "type|math_declaration|unknown": 1
+      },
+      "r03_03_fix1_direct": {
+        "proof|aux_constant|explicit_confirmed": 2,
+        "proof|aux_constant|unknown": 16,
+        "proof|instance|auto_inserted_confirmed": 75,
+        "proof|instance|instance_slot_observed": 26,
+        "proof|math_declaration|explicit_confirmed": 41,
+        "proof|math_declaration|unknown": 29,
+        "type|aux_constant|unknown": 2,
+        "type|instance|auto_inserted_confirmed": 29,
+        "type|math_declaration|explicit_confirmed": 5,
+        "type|math_declaration|unknown": 4
+      }
+    }
+  },
+  "routeA_orthogonal_counts": {
+    "total_tagged_entries": 8168,
+    "unique_constants": 1472,
+    "by_location": {
+      "definition": 1530,
+      "proof": 2880,
+      "type": 3758
+    },
+    "by_role": {
+      "aux_constant": 1480,
+      "instance": 3741,
+      "math_declaration": 2947
+    },
+    "by_origin_evidence": {
+      "auto_inserted_confirmed": 95,
+      "explicit_confirmed": 9,
+      "instance_slot_observed": 7,
+      "registered_instance": 3639,
+      "unknown": 4418
+    },
+    "by_distance": {
+      "controlled_transitive": 8035,
+      "direct": 133
+    },
+    "by_distance_x_location": {
+      "controlled_transitive|definition": 1530,
+      "controlled_transitive|proof": 2787,
+      "controlled_transitive|type": 3718,
+      "direct|proof": 93,
+      "direct|type": 40
+    },
+    "by_role_x_origin_evidence": {
+      "aux_constant|explicit_confirmed": 1,
+      "aux_constant|unknown": 1479,
+      "instance|auto_inserted_confirmed": 95,
+      "instance|instance_slot_observed": 7,
+      "instance|registered_instance": 3639,
+      "math_declaration|explicit_confirmed": 8,
+      "math_declaration|unknown": 2939
+    },
+    "by_4d_cell": {
+      "controlled_transitive|definition|aux_constant|unknown": 530,
+      "controlled_transitive|definition|instance|registered_instance": 506,
+      "controlled_transitive|definition|math_declaration|unknown": 494,
+      "controlled_transitive|proof|aux_constant|unknown": 353,
+      "controlled_transitive|proof|instance|registered_instance": 1474,
+      "controlled_transitive|proof|math_declaration|unknown": 960,
+      "controlled_transitive|type|aux_constant|unknown": 588,
+      "controlled_transitive|type|instance|registered_instance": 1659,
+      "controlled_transitive|type|math_declaration|unknown": 1471,
+      "direct|proof|aux_constant|explicit_confirmed": 1,
+      "direct|proof|aux_constant|unknown": 6,
+      "direct|proof|instance|auto_inserted_confirmed": 66,
+      "direct|proof|instance|instance_slot_observed": 7,
+      "direct|proof|math_declaration|explicit_confirmed": 3,
+      "direct|proof|math_declaration|unknown": 10,
+      "direct|type|aux_constant|unknown": 2,
+      "direct|type|instance|auto_inserted_confirmed": 29,
+      "direct|type|math_declaration|explicit_confirmed": 5,
+      "direct|type|math_declaration|unknown": 4
+    }
+  },
+  "routeB_orthogonal_counts": {
+    "total_tagged_entries": 10809,
+    "unique_constants": 1608,
+    "by_location": {
+      "definition": 2194,
+      "proof": 3775,
+      "type": 4840
+    },
+    "by_role": {
+      "aux_constant": 2130,
+      "instance": 4326,
+      "math_declaration": 4353
+    },
+    "by_origin_evidence": {
+      "auto_inserted_confirmed": 104,
+      "explicit_confirmed": 48,
+      "instance_slot_observed": 26,
+      "registered_instance": 4196,
+      "unknown": 6435
+    },
+    "by_distance": {
+      "controlled_transitive": 10580,
+      "direct": 229
+    },
+    "by_distance_x_location": {
+      "controlled_transitive|definition": 2194,
+      "controlled_transitive|proof": 3586,
+      "controlled_transitive|type": 4800,
+      "direct|proof": 189,
+      "direct|type": 40
+    },
+    "by_role_x_origin_evidence": {
+      "aux_constant|explicit_confirmed": 2,
+      "aux_constant|unknown": 2128,
+      "instance|auto_inserted_confirmed": 104,
+      "instance|instance_slot_observed": 26,
+      "instance|registered_instance": 4196,
+      "math_declaration|explicit_confirmed": 46,
+      "math_declaration|unknown": 4307
+    },
+    "by_4d_cell": {
+      "controlled_transitive|definition|aux_constant|unknown": 827,
+      "controlled_transitive|definition|instance|registered_instance": 656,
+      "controlled_transitive|definition|math_declaration|unknown": 711,
+      "controlled_transitive|proof|aux_constant|unknown": 513,
+      "controlled_transitive|proof|instance|registered_instance": 1637,
+      "controlled_transitive|proof|math_declaration|unknown": 1436,
+      "controlled_transitive|type|aux_constant|unknown": 770,
+      "controlled_transitive|type|instance|registered_instance": 1903,
+      "controlled_transitive|type|math_declaration|unknown": 2127,
+      "direct|proof|aux_constant|explicit_confirmed": 2,
+      "direct|proof|aux_constant|unknown": 16,
+      "direct|proof|instance|auto_inserted_confirmed": 75,
+      "direct|proof|instance|instance_slot_observed": 26,
+      "direct|proof|math_declaration|explicit_confirmed": 41,
+      "direct|proof|math_declaration|unknown": 29,
+      "direct|type|aux_constant|unknown": 2,
+      "direct|type|instance|auto_inserted_confirmed": 29,
+      "direct|type|math_declaration|explicit_confirmed": 5,
+      "direct|type|math_declaration|unknown": 4
+    }
+  },
+  "route_comparison_counts": {
+    "direct_type_all": {
+      "routeA_count": 40,
+      "routeB_count": 40,
+      "shared_count": 40,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "direct_proof_all": {
+      "routeA_count": 93,
+      "routeB_count": 189,
+      "shared_count": 66,
+      "routeA_only_count": 27,
+      "routeB_only_count": 123,
+      "identical": false
+    },
+    "direct_proof_role_math_declaration": {
+      "routeA_count": 13,
+      "routeB_count": 70,
+      "shared_count": 9,
+      "routeA_only_count": 4,
+      "routeB_only_count": 61,
+      "identical": false
+    },
+    "direct_proof_role_instance": {
+      "routeA_count": 73,
+      "routeB_count": 101,
+      "shared_count": 50,
+      "routeA_only_count": 23,
+      "routeB_only_count": 51,
+      "identical": false
+    },
+    "direct_proof_role_aux_constant": {
+      "routeA_count": 7,
+      "routeB_count": 18,
+      "shared_count": 7,
+      "routeA_only_count": 0,
+      "routeB_only_count": 11,
+      "identical": false
+    },
+    "direct_proof_role_unknown": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "direct_proof_origin_explicit_confirmed": {
+      "routeA_count": 4,
+      "routeB_count": 43,
+      "shared_count": 1,
+      "routeA_only_count": 3,
+      "routeB_only_count": 42,
+      "identical": false
+    },
+    "direct_proof_origin_auto_inserted_confirmed": {
+      "routeA_count": 66,
+      "routeB_count": 75,
+      "shared_count": 42,
+      "routeA_only_count": 24,
+      "routeB_only_count": 33,
+      "identical": false
+    },
+    "direct_proof_origin_instance_slot_observed": {
+      "routeA_count": 7,
+      "routeB_count": 26,
+      "shared_count": 0,
+      "routeA_only_count": 7,
+      "routeB_only_count": 26,
+      "identical": false
+    },
+    "direct_proof_origin_registered_instance": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "direct_proof_origin_unknown": {
+      "routeA_count": 16,
+      "routeB_count": 45,
+      "shared_count": 15,
+      "routeA_only_count": 1,
+      "routeB_only_count": 30,
+      "identical": false
+    },
+    "controlled_transitive_all": {
+      "routeA_count": 1464,
+      "routeB_count": 1581,
+      "shared_count": 804,
+      "routeA_only_count": 660,
+      "routeB_only_count": 777,
+      "identical": false
+    },
+    "controlled_transitive_loc_type": {
+      "routeA_count": 477,
+      "routeB_count": 537,
+      "shared_count": 353,
+      "routeA_only_count": 124,
+      "routeB_only_count": 184,
+      "identical": false
+    },
+    "controlled_transitive_loc_proof": {
+      "routeA_count": 883,
+      "routeB_count": 814,
+      "shared_count": 360,
+      "routeA_only_count": 523,
+      "routeB_only_count": 454,
+      "identical": false
+    },
+    "controlled_transitive_loc_definition": {
+      "routeA_count": 822,
+      "routeB_count": 1032,
+      "shared_count": 570,
+      "routeA_only_count": 252,
+      "routeB_only_count": 462,
+      "identical": false
+    },
+    "controlled_transitive_role_math_declaration": {
+      "routeA_count": 530,
+      "routeB_count": 541,
+      "shared_count": 223,
+      "routeA_only_count": 307,
+      "routeB_only_count": 318,
+      "identical": false
+    },
+    "controlled_transitive_role_instance": {
+      "routeA_count": 408,
+      "routeB_count": 368,
+      "shared_count": 232,
+      "routeA_only_count": 176,
+      "routeB_only_count": 136,
+      "identical": false
+    },
+    "controlled_transitive_role_aux_constant": {
+      "routeA_count": 526,
+      "routeB_count": 672,
+      "shared_count": 349,
+      "routeA_only_count": 177,
+      "routeB_only_count": 323,
+      "identical": false
+    },
+    "controlled_transitive_role_unknown": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "controlled_transitive_origin_explicit_confirmed": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "controlled_transitive_origin_auto_inserted_confirmed": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "controlled_transitive_origin_instance_slot_observed": {
+      "routeA_count": 0,
+      "routeB_count": 0,
+      "shared_count": 0,
+      "routeA_only_count": 0,
+      "routeB_only_count": 0,
+      "identical": true
+    },
+    "controlled_transitive_origin_registered_instance": {
+      "routeA_count": 408,
+      "routeB_count": 368,
+      "shared_count": 232,
+      "routeA_only_count": 176,
+      "routeB_only_count": 136,
+      "identical": false
+    },
+    "controlled_transitive_origin_unknown": {
+      "routeA_count": 1056,
+      "routeB_count": 1213,
+      "shared_count": 572,
+      "routeA_only_count": 484,
+      "routeB_only_count": 641,
+      "identical": false
+    },
+    "all_distances_all": {
+      "routeA_count": 1472,
+      "routeB_count": 1608,
+      "shared_count": 811,
+      "routeA_only_count": 661,
+      "routeB_only_count": 797,
+      "identical": false
+    }
+  },
+  "extended_declaration_closure_summary": {
+    "scope_note": "Unbounded declaration transitive closure (Expr.getUsedConstants over ci.type and ci.value?, no depth cap). Confirms that Route B's unbounded closure reaches CompleteSpace / CompleteSpace.mk via foundational RCLike / NormedSpace definitions, while still excluding orthogonalProjection, FiniteDimensional.complete, and exists_norm_eq_iInf_of_complete_subspace. Does NOT establish global mathematical necessity.",
+    "shared_count": 15222,
+    "routeA_only_count": 4811,
+    "routeB_only_count": 56,
+    "routeA_total_unique": 20033,
+    "routeB_total_unique": 15278,
+    "routeA_exact_symbol_presence": {
+      "CompleteSpace": true,
+      "CompleteSpace.mk": true,
+      "FiniteDimensional.complete": true,
+      "Submodule.orthogonalProjection": true,
+      "Submodule.exists_norm_eq_iInf_of_complete_subspace": true,
+      "Submodule.HasOrthogonalProjection.ofCompleteSpace": true,
+      "R0303Lean.elemGS": false,
+      "R0303Lean.elemGSNormed": false,
+      "Module.finBasis": false
+    },
+    "routeB_exact_symbol_presence": {
+      "CompleteSpace": true,
+      "CompleteSpace.mk": true,
+      "FiniteDimensional.complete": false,
+      "Submodule.orthogonalProjection": false,
+      "Submodule.exists_norm_eq_iInf_of_complete_subspace": false,
+      "Submodule.HasOrthogonalProjection.ofCompleteSpace": false,
+      "R0303Lean.elemGS": true,
+      "R0303Lean.elemGSNormed": true,
+      "Module.finBasis": true
+    },
+    "routeA_substring_hit_counts": {
+      "orthogonalProjection": 13,
+      "exists_norm_eq_iInf_of_complete_subspace": 1,
+      "FiniteDimensional.complete": 1,
+      "CompleteSpace": 6,
+      "elemGS": 0,
+      "gramSchmidt": 0,
+      "stdOrthonormalBasis": 0
+    },
+    "routeB_substring_hit_counts": {
+      "orthogonalProjection": 0,
+      "exists_norm_eq_iInf_of_complete_subspace": 0,
+      "FiniteDimensional.complete": 0,
+      "CompleteSpace": 2,
+      "elemGS": 13,
+      "gramSchmidt": 0,
+      "stdOrthonormalBasis": 0
+    }
+  },
+  "synthetic_test_assertions": [
+    {
+      "name": "ctrl_auto_type_explicit_math_decl",
+      "passed": true
+    },
+    {
+      "name": "ctrl_auto_proof_explicit_math_decl",
+      "passed": true
+    },
+    {
+      "name": "ctrl_auto_type_synth_confirmed",
+      "passed": true
+    },
+    {
+      "name": "ctrl_auto_proof_synth_confirmed",
+      "passed": true
+    },
+    {
+      "name": "ctrl_explicit_type_explicit_confirmed",
+      "passed": true
+    },
+    {
+      "name": "ctrl_explicit_proof_explicit_confirmed",
+      "passed": true
+    },
+    {
+      "name": "neg_ce1_proof_not_auto_inserted_downgraded_to_slot_observed",
+      "passed": true
+    },
+    {
+      "name": "neg_ce1_type_still_explicit_confirmed",
+      "passed": true
+    },
+    {
+      "name": "neg_ce2_type_explicit_confirmed_only",
+      "passed": true
+    },
+    {
+      "name": "neg_ce2_proof_auto_inserted_not_merged_with_type",
+      "passed": true
+    },
+    {
+      "name": "transitive_definition_registered_instance_never_promoted",
+      "passed": true
+    },
+    {
+      "name": "transitive_definition_non_instance_unknown",
+      "passed": true
+    },
+    {
+      "name": "aux_constant_detected",
+      "passed": true
+    },
+    {
+      "name": "untracked_decl_never_promotes_registered_instance",
+      "passed": true
+    },
+    {
+      "name": "nonexistent_constant_role_unknown",
+      "passed": true
+    }
+  ],
+  "epistemic_boundaries": [
+    "auto_inserted_confirmed requires a verified Meta.synthInstance result event within the exact location span (declSig vs declVal).",
+    "Without a synthesis event, an instance in an [instImplicit] slot downgrades to instance_slot_observed (never auto_inserted_confirmed).",
+    "registered_instance (.olean or non-slot) is NEVER equated with auto_inserted_confirmed.",
+    "Controlled depth (1..3) exclusion checks apply ONLY within depth 1..3 with core boundary stop; unbounded declaration closure of Route B contains CompleteSpace and CompleteSpace.mk via RCLike/NormedSpace foundations, while still excluding orthogonalProjection, FiniteDimensional.complete, and exists_norm_eq_iInf_of_complete_subspace.",
+    "Shared dependencies do NOT establish global mathematical necessity.",
+    "Developer execution self-checks are NOT independent external review."
+  ]
+}
