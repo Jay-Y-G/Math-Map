@@ -1,0 +1,199 @@
+{
+  "schema": "r03_04_a_fix1_public_checks_v1",
+  "task_id": "R03-04-A-FIX1",
+  "corrects": "R03-04-A",
+  "authority_source": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "path": "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json",
+    "sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "dataset_version": "2.6.5-WAVE-SEPARATION"
+  },
+  "mathematical_rules_audit": {
+    "summary": {
+      "total_audited": 18,
+      "fixed_mathematical_or_overbroadening": 6,
+      "clarified_guards_or_conventions": 3,
+      "passed_unchanged": 9
+    },
+    "ce01_old_linf_1_0_to_y_eq_x_unique": true,
+    "ce01_corrected_linf_0_1_to_x_axis_unique": false,
+    "ce01_l1_1_0_to_y_eq_x_unique": false,
+    "ce01_l3_parallelogram_holds": false,
+    "ce01_l3_unique_best_approx": true,
+    "ce10_diag_ill_kappa_1e12_cgs_loss": 0.0,
+    "ce10_diag_ill_kappa_1e12_mgs_loss": 0.0,
+    "ce10_lauchli_1e_8_cgs_loss": 0.707107,
+    "ce10_lauchli_1e_8_mgs_loss": 1.155e-08,
+    "guard_witness_ids": [
+      "GUARD-01",
+      "GUARD-02"
+    ]
+  },
+  "executable_benchmark": {
+    "zero_hardcoded_verdicts_in_engine": true,
+    "epistemic_statuses": [
+      "KNOWN_TRUE",
+      "KNOWN_FALSE",
+      "INSUFFICIENT_CONDITIONS",
+      "NO_ROUTE_FOUND"
+    ],
+    "suite_sizes": {
+      "dev_total": 16,
+      "holdout_total": 9,
+      "holdout_in_scope": 8,
+      "holdout_kb_blind_spot_probes": 1
+    },
+    "models": {
+      "M1": {
+        "engine_stats": {
+          "rules_total": 17,
+          "binary_pos_edges": 123,
+          "binary_neg_edges": 26
+        },
+        "summary": {
+          "dev_passed": 8,
+          "dev_total": 16,
+          "holdout_strict_passed": 5,
+          "holdout_total": 9,
+          "holdout_in_scope_passed": 4,
+          "holdout_in_scope_total": 8,
+          "holdout_safety_violations": 3,
+          "h7_blind_spot_status": "KNOWN_TRUE",
+          "dev_failed_cases": [
+            "D05_MISSING_CONVEXITY_FA_CONVEXPROJ",
+            "D06_MISSING_CLOSEDNESS_FA_CONVEXPROJ",
+            "D07_ABSTRACT_CLOSED_INCOMPLETE_NOT_FALSE",
+            "D09_CE01B_LINF_0_1_XAXIS_NONUNIQUE",
+            "D10_EXT02_C00_IN_L2_NO_PROJ",
+            "D11_EXT03_CLOSED_HYPERPLANE_IN_C00_NO_PROJ",
+            "D13_MULTI_CONSTRUCTION_SAME_OBJECT",
+            "D14_INCREMENTAL_KNOWLEDGE_LOCAL_DELTA"
+          ],
+          "holdout_failed_cases": [
+            "H2B_GUARD02_NONCLOSED_STILL_NO_DECOMP",
+            "H3_L3_PARALLELOGRAM_FAILS_BUT_BEST_APPROX_NOT_REFUTED",
+            "H4_COMPLEX_LS_REAL_GRADIENT_BLOCKED",
+            "H5B_CE10_LARGE_KAPPA_ALONE_INSUFFICIENT"
+          ]
+        }
+      },
+      "M2": {
+        "engine_stats": {
+          "attached_single_owner_rules": 6,
+          "unattached_multi_object_rules": 11
+        },
+        "summary": {
+          "dev_passed": 3,
+          "dev_total": 16,
+          "holdout_strict_passed": 1,
+          "holdout_total": 9,
+          "holdout_in_scope_passed": 1,
+          "holdout_in_scope_total": 8,
+          "holdout_safety_violations": 0,
+          "h7_blind_spot_status": "NO_ROUTE_FOUND",
+          "dev_failed_cases": [
+            "D01_JOINT_PREMISE_CONVEX_PROJ_ALL_MET",
+            "D02_JOINT_PREMISE_FINITE_DIM_COMPLETE",
+            "D03_ALT_ROUTE_A_ONLY_NO_FINITE_DIM",
+            "D04_ALT_ROUTES_BOTH_A_AND_B_FINITE_DIM",
+            "D05_MISSING_CONVEXITY_FA_CONVEXPROJ",
+            "D06_MISSING_CLOSEDNESS_FA_CONVEXPROJ",
+            "D07_ABSTRACT_CLOSED_INCOMPLETE_NOT_FALSE",
+            "D09_CE01B_LINF_0_1_XAXIS_NONUNIQUE",
+            "D10_EXT02_C00_IN_L2_NO_PROJ",
+            "D11_EXT03_CLOSED_HYPERPLANE_IN_C00_NO_PROJ",
+            "D12_MULTI_STEP_COMPOSITION_IP_TO_OLS",
+            "D13_MULTI_CONSTRUCTION_SAME_OBJECT",
+            "D14_INCREMENTAL_KNOWLEDGE_LOCAL_DELTA"
+          ],
+          "holdout_failed_cases": [
+            "H1_GUARD01_INCOMPLETE_CLOSED_STILL_HAS_PROJ",
+            "H2A_GUARD02_NONCLOSED_NONZERO_ORTH",
+            "H2B_GUARD02_NONCLOSED_STILL_NO_DECOMP",
+            "H3_L3_PARALLELOGRAM_FAILS_BUT_BEST_APPROX_NOT_REFUTED",
+            "H4_COMPLEX_LS_REAL_GRADIENT_BLOCKED",
+            "H5A_CE10_DIAG_ILL_CONDITIONED_NOT_CGS_FAILURE",
+            "H5B_CE10_LARGE_KAPPA_ALONE_INSUFFICIENT",
+            "H7_STRICTLY_CONVEX_REFLEXIVE_BANACH_KB_BLIND_SPOT"
+          ]
+        }
+      },
+      "M3": {
+        "engine_stats": {
+          "hyperactions": 17,
+          "refutation_hyperrules": 6
+        },
+        "summary": {
+          "dev_passed": 15,
+          "dev_total": 16,
+          "holdout_strict_passed": 7,
+          "holdout_total": 9,
+          "holdout_in_scope_passed": 7,
+          "holdout_in_scope_total": 8,
+          "holdout_safety_violations": 0,
+          "h7_blind_spot_status": "INSUFFICIENT_CONDITIONS",
+          "dev_failed_cases": [
+            "D13_MULTI_CONSTRUCTION_SAME_OBJECT"
+          ],
+          "holdout_failed_cases": [
+            "H5B_CE10_LARGE_KAPPA_ALONE_INSUFFICIENT",
+            "H7_STRICTLY_CONVEX_REFLEXIVE_BANACH_KB_BLIND_SPOT"
+          ]
+        }
+      },
+      "M4": {
+        "engine_stats": {
+          "layer1_canonical_carrier_mappings": 4,
+          "layer2_hyperactions": 17,
+          "layer2_refutation_hyperrules": 6,
+          "detached_numerical_realizations": 2
+        },
+        "summary": {
+          "dev_passed": 16,
+          "dev_total": 16,
+          "holdout_strict_passed": 8,
+          "holdout_total": 9,
+          "holdout_in_scope_passed": 8,
+          "holdout_in_scope_total": 8,
+          "holdout_safety_violations": 0,
+          "h7_blind_spot_status": "INSUFFICIENT_CONDITIONS",
+          "dev_failed_cases": [],
+          "holdout_failed_cases": [
+            "H7_STRICTLY_CONVEX_REFLEXIVE_BANACH_KB_BLIND_SPOT"
+          ]
+        }
+      }
+    }
+  },
+  "prior_r03_04_a_design_evaluation_retained": {
+    "note": "Original R03-04-A qualitative 10-counterexample verdicts retained strictly as design evaluation, never equated with live execution.",
+    "model_pass_tallies": {
+      "M1": {
+        "partial": 5,
+        "weak_or_fail": 4,
+        "pass_or_guarded": 1
+      },
+      "M2": {
+        "pass_or_guarded": 2,
+        "weak_or_fail": 3,
+        "partial": 5
+      },
+      "M3": {
+        "pass_or_guarded": 6,
+        "partial": 2,
+        "weak_or_fail": 2
+      },
+      "M4": {
+        "pass_or_guarded": 10
+      }
+    }
+  },
+  "epistemic_boundaries": [
+    "Strictly separates KNOWN_TRUE, KNOWN_FALSE, INSUFFICIENT_CONDITIONS, and NO_ROUTE_FOUND; unfound route is NEVER interpreted as mathematical impossibility.",
+    "Separates parallelogram failure (norm not induced by inner product) from best-approximation non-uniqueness (failure of strict convexity).",
+    "Separates specific counterexamples (EXT-02, EXT-03) from universal laws via GUARD-01 and GUARD-02.",
+    "Separates worst-case numerical upper bounds from actual per-instance orthogonality loss (CE-10).",
+    "Allows all 4 models (including M4 on H7 Banach strict-convexity blind spot) to expose genuine defects; does not claim cross-domain universality.",
+    "Developer self-checks do not constitute independent external review."
+  ]
+}
