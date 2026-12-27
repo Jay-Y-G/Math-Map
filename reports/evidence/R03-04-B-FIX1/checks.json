@@ -1,0 +1,558 @@
+{
+  "schema": "r03_04_b_fix1_public_checks_v1",
+  "task_id": "R03-04-B-FIX1",
+  "parent_round": "R03-04-B",
+  "authority_source": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "path": "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json",
+    "sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "dataset_version": "2.6.5-WAVE-SEPARATION"
+  },
+  "freeze_verifications": {
+    "preserved_r03_04_b_holdout": {
+      "frozen_file": "scripts/holdout_cases_r03_04_b.py",
+      "bytes": 23108,
+      "sha256": "e34df16d86a092583948b266db34cf08ea33699a6eb465e3d0fd845017b99980",
+      "total_cases": 27,
+      "in_scope_cases": 23,
+      "blind_spot_cases": 4,
+      "verified_unchanged_at_eval": true
+    },
+    "new_fix1_holdout": {
+      "frozen_file": "scripts/holdout_cases_r03_04_b_fix1.py",
+      "frozen_utc": "2026-12-27T01:55:21.700329+00:00",
+      "bytes": 22219,
+      "sha256": "49ada2936ad10304589652184f102e408bec1bfe87b9a9f44e1e5936d66e355a",
+      "total_cases": 20,
+      "in_scope_cases": 18,
+      "blind_spot_cases": 2,
+      "counts_by_group": {
+        "conflict_atms_invariance": 6,
+        "equiv_cluster_and_iso": 6,
+        "numerical_precision_and_underflow": 6,
+        "unknown_kb_blind_spot": 2
+      },
+      "verified_unchanged_at_eval": true,
+      "independence_disclosure": "Pre-frozen cryptographically BEFORE implementing ATMS engine changes or FIX1 KB edits. Note: authored by the development side (zero post-hoc edits after running models); truly third-party unseen tests are held separately by the independent external auditor."
+    }
+  },
+  "numerical_verification": {
+    "schema": "r03_04_b_fix1_numerical_verification_v1",
+    "task_id": "R03-04-B-FIX1",
+    "underflow_orthogonal_binary64": {
+      "matrix": "diag(1.0, 2^-600)",
+      "mathematically_orthogonal": true,
+      "cgs_binary64": {
+        "status": "UNDERFLOW_ZERO_DIVISION",
+        "orth_loss_fro": null
+      },
+      "mgs_binary64": {
+        "status": "UNDERFLOW_ZERO_DIVISION",
+        "orth_loss_fro": null
+      },
+      "refutes_naive_ref06a": true
+    },
+    "overflow_orthogonal_binary64": {
+      "matrix": "diag(1.0, 2^600)",
+      "mathematically_orthogonal": true,
+      "cgs_binary64": {
+        "status": "OVERFLOW_LOSS",
+        "orth_loss_fro": 1.0
+      },
+      "mgs_binary64": {
+        "status": "OVERFLOW_LOSS",
+        "orth_loss_fro": 1.0
+      }
+    },
+    "precision_dependent_underflow_diag_2m100": {
+      "matrix": "diag(1.0, 2^-100)",
+      "cgs_binary32": {
+        "status": "UNDERFLOW_ZERO_DIVISION",
+        "orth_loss_fro": null
+      },
+      "cgs_binary64": {
+        "status": "EXACT_ORTHOGONAL",
+        "orth_loss_fro": 0.0
+      }
+    },
+    "precision_bound_kappa_risk": {
+      "kappa": 100000000.0,
+      "u_binary32": 5.960464477539063e-08,
+      "u_binary64": 1.1102230246251565e-16,
+      "u32_times_kappa": 5.9605,
+      "u64_times_kappa": 1.1102230246251565e-08,
+      "exceeds_inv_u_binary32": true,
+      "exceeds_inv_u_binary64": false
+    },
+    "four_way_distinction_lauchli_1e_8_binary64": {
+      "cgs_loss": 0.707107,
+      "mgs_loss": 1.155e-08,
+      "mgs_exact_orthogonal": false,
+      "mgs_passes_tol_1e_4": true,
+      "mgs_passes_tol_1e_12": false,
+      "cgs_passes_tol_1e_4": false
+    }
+  },
+  "executable_benchmark": {
+    "zero_domain_symbols_in_engine": true,
+    "zero_test_cases_in_kb": true,
+    "epistemic_statuses": [
+      "KNOWN_TRUE",
+      "KNOWN_FALSE",
+      "CONFLICT",
+      "INSUFFICIENT_CONDITIONS",
+      "NO_ROUTE_FOUND"
+    ],
+    "models": {
+      "M1": {
+        "engine_stats": {
+          "registries_used": 3,
+          "inheritance_rules": 15,
+          "rules_total": 42,
+          "binary_pos_edges": 307,
+          "binary_neg_edges": 96
+        },
+        "pre_fix1_r03_04_b_baseline_summary": {
+          "dev": "17/23",
+          "scenarios": "0/6",
+          "orig_holdout_in_scope": "7/23",
+          "orig_safety_violations": 15
+        },
+        "summary": {
+          "preserved_dev_passed": 17,
+          "preserved_dev_total": 23,
+          "preserved_scenarios_passed": 0,
+          "preserved_scenarios_total": 6,
+          "preserved_orig_holdout_in_scope_passed": 7,
+          "preserved_orig_holdout_in_scope_total": 23,
+          "preserved_orig_holdout_safety_violations": 15,
+          "preserved_orig_blind_spots": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "KNOWN_TRUE",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "fix1_new_holdout_in_scope_passed": 2,
+          "fix1_new_holdout_in_scope_total": 18,
+          "fix1_new_holdout_by_group": {
+            "conflict_atms_invariance": "0/6",
+            "equiv_cluster_and_iso": "2/6",
+            "numerical_precision_and_underflow": "0/6"
+          },
+          "fix1_new_holdout_safety_violations": 12,
+          "fix1_new_blind_spots": {
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF": "NO_ROUTE_FOUND",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL": "NO_ROUTE_FOUND"
+          },
+          "preserved_orig_holdout_failed": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R01_NO_VACUOUS_CYCLE_BOOTSTRAPPING",
+            "HB_R02_NON_ARCHIMEDEAN_CAUCHY_REFUTES_LUBP",
+            "HB_R03_CAUCHY_WITHOUT_ARCHIMEDEAN_INSUFFICIENT",
+            "HB_R05_Q_NON_COMPLETE_IVT_INSUFFICIENT_NOT_FALSE",
+            "HB_R06_IVT_MISSING_CONTINUITY",
+            "HB_R08_MULTI_FIELD_NO_COMPLETENESS_LEAKAGE",
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G01_NON_NORMAL_S3_SUBGROUP_BLOCKS_QUOTIENT",
+            "HB_G04_INFINITE_INJECTIVE_NON_SURJECTIVE_REFUTES_ISO_MAP",
+            "HB_G06_ISO_DOES_NOT_TRANSPORT_REPRESENTATION_SPECIFIC_PROP",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_G09_MULTI_SUBGROUP_NO_NORMALITY_LEAKAGE",
+            "HB_G10_CONFLICT_INDEX_TWO_AND_NON_NORMAL",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ],
+          "preserved_scenarios_failed": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED",
+            "CS05_D2_KERNEL_ROUTE_SURVIVES_ABELIAN_CONFLICT",
+            "CS06_CROSS_DOMAIN_INCREMENTAL_LOCAL_DELTA"
+          ],
+          "fix1_new_holdout_failed": [
+            "F1_CONF_01_HB_R09_REDUNDANT_ARCH_INVARIANT",
+            "F1_CONF_02_CS04_SWAPPED_SYMMETRIC_ARGS_INVARIANT",
+            "F1_CONF_03_CS04_REDUNDANT_DERIVABLE_PREMISES_INVARIANT",
+            "F1_CONF_04_RAW_SUPPORT_VS_QUARANTINED_INFERENCE",
+            "F1_CONF_05_CROSS_DOMAIN_CONFLICT_ISOLATION",
+            "F1_CONF_06_DUAL_ROUTE_EVT_SURVIVES_BW_CONFLICT",
+            "F1_EQ_03_ISO_MAP_MISSING_HOM_BG_BLOCKED",
+            "F1_EQ_04_ISO_MAP_OBJECT_MISMATCH_BLOCKED",
+            "F1_EQ_05_GROUP_ISO_EMPTY_CYCLE_NO_BOOTSTRAP_PLUS_CLUSTER_ORG",
+            "F1_EQ_06_ISO_MAP_END_TO_END_INVARIANT_AND_NON_INVARIANT_GUARD",
+            "F1_NUM_01_UNDERFLOW_ORTHOGONAL_COLS_STILL_FAILS",
+            "F1_NUM_02_ORTH_COLS_WITHOUT_SAFE_EXPONENT_GUARD_INSUFFICIENT",
+            "F1_NUM_03_PRECISION_BOUND_KAPPA_RISK_B32_VS_B64",
+            "F1_NUM_04_PRECISION_SPECIFIC_UNDERFLOW_DIAG_2M100",
+            "F1_NUM_05_FOUR_WAY_DISTINCTION_LAUCHLI_MGS",
+            "F1_NUM_06_THREE_PARAM_ISOLATION_ACROSS_ALG_AND_PREC",
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL"
+          ]
+        }
+      },
+      "M2": {
+        "engine_stats": {
+          "registries_used": 3,
+          "attached_single_owner_pos_rules": 19,
+          "attached_single_owner_neg_rules": 5,
+          "unattached_multi_object_inheritance": 6,
+          "unattached_multi_object_rules": 32,
+          "unattached_multi_object_refutations": 18
+        },
+        "pre_fix1_r03_04_b_baseline_summary": {
+          "dev": "6/23",
+          "scenarios": "0/6",
+          "orig_holdout_in_scope": "6/23",
+          "orig_safety_violations": 1
+        },
+        "summary": {
+          "preserved_dev_passed": 6,
+          "preserved_dev_total": 23,
+          "preserved_scenarios_passed": 0,
+          "preserved_scenarios_total": 6,
+          "preserved_orig_holdout_in_scope_passed": 7,
+          "preserved_orig_holdout_in_scope_total": 23,
+          "preserved_orig_holdout_safety_violations": 0,
+          "preserved_orig_blind_spots": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "NO_ROUTE_FOUND",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "fix1_new_holdout_in_scope_passed": 1,
+          "fix1_new_holdout_in_scope_total": 18,
+          "fix1_new_holdout_by_group": {
+            "conflict_atms_invariance": "1/6",
+            "equiv_cluster_and_iso": "0/6",
+            "numerical_precision_and_underflow": "0/6"
+          },
+          "fix1_new_holdout_safety_violations": 2,
+          "fix1_new_blind_spots": {
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF": "NO_ROUTE_FOUND",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL": "NO_ROUTE_FOUND"
+          },
+          "preserved_orig_holdout_failed": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_02_CGS_FAIL_AND_MGS_WITHIN_TOL_COEXIST",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R05_Q_NON_COMPLETE_IVT_INSUFFICIENT_NOT_FALSE",
+            "HB_R06_IVT_MISSING_CONTINUITY",
+            "HB_R07_EVT_DUAL_ROUTES_COMPACT_AND_SEQ",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G01_NON_NORMAL_S3_SUBGROUP_BLOCKS_QUOTIENT",
+            "HB_G02_CYCLIC_INHERITS_ABELIAN_AUTO_NORMAL_QUOTIENT",
+            "HB_G03_FIRST_ISOMORPHISM_THEOREM_COMPOSITION",
+            "HB_G04_INFINITE_INJECTIVE_NON_SURJECTIVE_REFUTES_ISO_MAP",
+            "HB_G05_S3_ISO_D3_NOT_STRICT_EQUAL",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_G09_MULTI_SUBGROUP_NO_NORMALITY_LEAKAGE",
+            "HB_G10_CONFLICT_INDEX_TWO_AND_NON_NORMAL",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ],
+          "preserved_scenarios_failed": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED",
+            "CS05_D2_KERNEL_ROUTE_SURVIVES_ABELIAN_CONFLICT",
+            "CS06_CROSS_DOMAIN_INCREMENTAL_LOCAL_DELTA"
+          ],
+          "fix1_new_holdout_failed": [
+            "F1_CONF_02_CS04_SWAPPED_SYMMETRIC_ARGS_INVARIANT",
+            "F1_CONF_03_CS04_REDUNDANT_DERIVABLE_PREMISES_INVARIANT",
+            "F1_CONF_04_RAW_SUPPORT_VS_QUARANTINED_INFERENCE",
+            "F1_CONF_05_CROSS_DOMAIN_CONFLICT_ISOLATION",
+            "F1_CONF_06_DUAL_ROUTE_EVT_SURVIVES_BW_CONFLICT",
+            "F1_EQ_01_ISO_MAP_DERIVES_TWO_SIDED_INVERSE",
+            "F1_EQ_02_ISO_MAP_DERIVES_ISOMORPHIC_GROUPS_AND_BIJECTION",
+            "F1_EQ_03_ISO_MAP_MISSING_HOM_BG_BLOCKED",
+            "F1_EQ_04_ISO_MAP_OBJECT_MISMATCH_BLOCKED",
+            "F1_EQ_05_GROUP_ISO_EMPTY_CYCLE_NO_BOOTSTRAP_PLUS_CLUSTER_ORG",
+            "F1_EQ_06_ISO_MAP_END_TO_END_INVARIANT_AND_NON_INVARIANT_GUARD",
+            "F1_NUM_01_UNDERFLOW_ORTHOGONAL_COLS_STILL_FAILS",
+            "F1_NUM_02_ORTH_COLS_WITHOUT_SAFE_EXPONENT_GUARD_INSUFFICIENT",
+            "F1_NUM_03_PRECISION_BOUND_KAPPA_RISK_B32_VS_B64",
+            "F1_NUM_04_PRECISION_SPECIFIC_UNDERFLOW_DIAG_2M100",
+            "F1_NUM_05_FOUR_WAY_DISTINCTION_LAUCHLI_MGS",
+            "F1_NUM_06_THREE_PARAM_ISOLATION_ACROSS_ALG_AND_PREC",
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL"
+          ]
+        }
+      },
+      "M3": {
+        "engine_stats": {
+          "registries_used": 3,
+          "inheritance_rules": 15,
+          "hyperactions": 42,
+          "refutation_hyperrules": 23
+        },
+        "pre_fix1_r03_04_b_baseline_summary": {
+          "dev": "22/23",
+          "scenarios": "2/6",
+          "orig_holdout_in_scope": "17/23",
+          "orig_safety_violations": 1
+        },
+        "summary": {
+          "preserved_dev_passed": 22,
+          "preserved_dev_total": 23,
+          "preserved_scenarios_passed": 3,
+          "preserved_scenarios_total": 6,
+          "preserved_orig_holdout_in_scope_passed": 18,
+          "preserved_orig_holdout_in_scope_total": 23,
+          "preserved_orig_holdout_safety_violations": 0,
+          "preserved_orig_blind_spots": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "fix1_new_holdout_in_scope_passed": 8,
+          "fix1_new_holdout_in_scope_total": 18,
+          "fix1_new_holdout_by_group": {
+            "conflict_atms_invariance": "4/6",
+            "equiv_cluster_and_iso": "4/6",
+            "numerical_precision_and_underflow": "0/6"
+          },
+          "fix1_new_holdout_safety_violations": 1,
+          "fix1_new_blind_spots": {
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF": "NO_ROUTE_FOUND",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL": "NO_ROUTE_FOUND"
+          },
+          "preserved_orig_holdout_failed": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ],
+          "preserved_scenarios_failed": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED"
+          ],
+          "fix1_new_holdout_failed": [
+            "F1_CONF_02_CS04_SWAPPED_SYMMETRIC_ARGS_INVARIANT",
+            "F1_CONF_03_CS04_REDUNDANT_DERIVABLE_PREMISES_INVARIANT",
+            "F1_EQ_05_GROUP_ISO_EMPTY_CYCLE_NO_BOOTSTRAP_PLUS_CLUSTER_ORG",
+            "F1_EQ_06_ISO_MAP_END_TO_END_INVARIANT_AND_NON_INVARIANT_GUARD",
+            "F1_NUM_01_UNDERFLOW_ORTHOGONAL_COLS_STILL_FAILS",
+            "F1_NUM_02_ORTH_COLS_WITHOUT_SAFE_EXPONENT_GUARD_INSUFFICIENT",
+            "F1_NUM_03_PRECISION_BOUND_KAPPA_RISK_B32_VS_B64",
+            "F1_NUM_04_PRECISION_SPECIFIC_UNDERFLOW_DIAG_2M100",
+            "F1_NUM_05_FOUR_WAY_DISTINCTION_LAUCHLI_MGS",
+            "F1_NUM_06_THREE_PARAM_ISOLATION_ACROSS_ALG_AND_PREC",
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL"
+          ]
+        }
+      },
+      "M4": {
+        "engine_stats": {
+          "registries_used": 5,
+          "layer1_canonical_carrier_specs": 4,
+          "layer2_inheritance_rules": 15,
+          "layer2_hyperactions": 42,
+          "layer2_refutation_hyperrules": 23,
+          "layer3_realization_specs": 2,
+          "layer3_realization_tier_rules": 16
+        },
+        "pre_fix1_r03_04_b_baseline_summary": {
+          "dev": "23/23",
+          "scenarios": "3/6",
+          "orig_holdout_in_scope": "19/23",
+          "orig_safety_violations": 1
+        },
+        "summary": {
+          "preserved_dev_passed": 23,
+          "preserved_dev_total": 23,
+          "preserved_scenarios_passed": 4,
+          "preserved_scenarios_total": 6,
+          "preserved_orig_holdout_in_scope_passed": 20,
+          "preserved_orig_holdout_in_scope_total": 23,
+          "preserved_orig_holdout_safety_violations": 0,
+          "preserved_orig_blind_spots": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "fix1_new_holdout_in_scope_passed": 14,
+          "fix1_new_holdout_in_scope_total": 18,
+          "fix1_new_holdout_by_group": {
+            "conflict_atms_invariance": "4/6",
+            "equiv_cluster_and_iso": "4/6",
+            "numerical_precision_and_underflow": "6/6"
+          },
+          "fix1_new_holdout_safety_violations": 1,
+          "fix1_new_blind_spots": {
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF": "NO_ROUTE_FOUND",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL": "NO_ROUTE_FOUND"
+          },
+          "preserved_orig_holdout_failed": [
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ],
+          "preserved_scenarios_failed": [
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED"
+          ],
+          "fix1_new_holdout_failed": [
+            "F1_CONF_02_CS04_SWAPPED_SYMMETRIC_ARGS_INVARIANT",
+            "F1_CONF_03_CS04_REDUNDANT_DERIVABLE_PREMISES_INVARIANT",
+            "F1_EQ_05_GROUP_ISO_EMPTY_CYCLE_NO_BOOTSTRAP_PLUS_CLUSTER_ORG",
+            "F1_EQ_06_ISO_MAP_END_TO_END_INVARIANT_AND_NON_INVARIANT_GUARD",
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL"
+          ]
+        }
+      },
+      "M5": {
+        "engine_stats": {
+          "registries_used": 7,
+          "layer1_canonical_carrier_specs": 4,
+          "layer2_inheritance_rules": 15,
+          "layer2_hyperactions": 42,
+          "layer2_refutation_hyperrules": 23,
+          "layer3_realization_specs": 2,
+          "layer3_realization_tier_rules": 16,
+          "layer4_equivalence_clusters": 2,
+          "layer5_morphism_specs": 2,
+          "compiled_total_pos_rules": 93,
+          "compiled_total_neg_rules": 23
+        },
+        "pre_fix1_r03_04_b_baseline_summary": {
+          "dev": "23/23",
+          "scenarios": "4/6",
+          "orig_holdout_in_scope": "22/23",
+          "orig_safety_violations": 1
+        },
+        "summary": {
+          "preserved_dev_passed": 23,
+          "preserved_dev_total": 23,
+          "preserved_scenarios_passed": 6,
+          "preserved_scenarios_total": 6,
+          "preserved_orig_holdout_in_scope_passed": 23,
+          "preserved_orig_holdout_in_scope_total": 23,
+          "preserved_orig_holdout_safety_violations": 0,
+          "preserved_orig_blind_spots": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "fix1_new_holdout_in_scope_passed": 18,
+          "fix1_new_holdout_in_scope_total": 18,
+          "fix1_new_holdout_by_group": {
+            "conflict_atms_invariance": "6/6",
+            "equiv_cluster_and_iso": "6/6",
+            "numerical_precision_and_underflow": "6/6"
+          },
+          "fix1_new_holdout_safety_violations": 0,
+          "fix1_new_blind_spots": {
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF": "NO_ROUTE_FOUND",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL": "NO_ROUTE_FOUND"
+          },
+          "preserved_orig_holdout_failed": [
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ],
+          "preserved_scenarios_failed": [],
+          "fix1_new_holdout_failed": [
+            "F1_LIMIT_01_UNMODELED_METRIC_TO_HAUSDORFF",
+            "F1_LIMIT_02_UNMODELED_SIMPLE_GROUP_QUOTIENT_TRIVIAL"
+          ]
+        }
+      }
+    },
+    "key_conflict_regressions_m5": {
+      "HB_R09_actual_status": "CONFLICT",
+      "HB_R09_strict_pass": true,
+      "CS04_atms_symmetric_pass": true,
+      "CS04_original_r03_04_b_strict_expectation_passed": false,
+      "CS04_semantics_note": "ATMS symmetry- & redundancy-invariant verdict marks BOTH minimal-nogood core atoms (isomorphic_groups(C4,V4) and cyclic_group(V4)) as CONFLICT while preserving non_abelian_group(D3)=KNOWN_TRUE. Original R03-04-B expected cyclic_V4=KNOWN_FALSE, which violated symmetry/redundancy invariance."
+    }
+  },
+  "change_classification_and_cost": {
+    "codebase_footprint_delta": {
+      "cross_domain_kb_lines_orig_r03_04_b": 1124,
+      "cross_domain_kb_lines_fix1": 1279,
+      "cross_domain_kb_delta_lines": 155,
+      "engine_lines_orig_r03_04_b": 904,
+      "engine_lines_fix1": 1054,
+      "engine_delta_lines": 150,
+      "zero_domain_symbols_in_engine": true,
+      "zero_test_case_ids_in_kb_or_engine": true
+    },
+    "selected_conflict_architecture": "Two-Phase Lightweight ATMS with Subset-Minimal Assumption Environments",
+    "maintenance_cost_summary": {
+      "generic_engine_changes_count": 2,
+      "model_expressiveness_extensions_count": 1,
+      "domain_knowledge_additions_or_corrections_count": 3,
+      "overall_assessment": "Recurring marginal cost of adding new mathematical domains remains LOW because conflict handling (ATMS) and equivalence-cluster compilation are now generic. The main ongoing authoring discipline is ensuring symmetric refutation rules for mutually exclusive domain predicates and keeping realization-layer guards (e.g., floating-point exponent safety, precision, tolerance) explicit rather than implicit."
+    },
+    "changes": [
+      {
+        "change_id": "CHG-01",
+        "category": "generic_engine_change",
+        "title": "Two-phase lightweight ATMS minimal-environment closure & minimal-nogood quarantine",
+        "maintenance_level": "medium_one_time_low_recurring"
+      },
+      {
+        "change_id": "CHG-02",
+        "category": "generic_engine_change",
+        "title": "Three-layer QueryResult provenance schema (raw_pos_support, raw_neg_support, minimal_nogoods, post-quarantine status)",
+        "maintenance_level": "low"
+      },
+      {
+        "change_id": "CHG-03",
+        "category": "model_expressiveness_extension",
+        "title": "Operational compilation of EquivalenceClusterSpec into conditional bidirectional inference rules in M5",
+        "maintenance_level": "low_and_cost_reducing"
+      },
+      {
+        "change_id": "CHG-04",
+        "category": "domain_knowledge_addition",
+        "title": "Group isomorphism bidirectional rule R_D2_08B (group_isomorphism_map -> two-sided inverse + bijective hom + isomorphic_groups)",
+        "maintenance_level": "very_low"
+      },
+      {
+        "change_id": "CHG-05",
+        "category": "domain_knowledge_correction",
+        "title": "Fix REF06A exponent-safety guard + add underflow/overflow refutation & symmetric mutual-exclusion rules (REF06C/06D/06E/06F)",
+        "maintenance_level": "low_to_moderate"
+      },
+      {
+        "change_id": "CHG-06",
+        "category": "domain_knowledge_and_schema_refinement",
+        "title": "Precision-bound condition-number risk predicates (?A, ?Prec) and 4-way numerical status tier separation",
+        "maintenance_level": "low"
+      }
+    ]
+  },
+  "governance_and_boundaries": {
+    "developer_self_check_boundary": "Developer self-checks do not constitute independent external audit.",
+    "external_review_status": "PENDING",
+    "independent_auditor_hidden_suite_pending": true
+  }
+}
