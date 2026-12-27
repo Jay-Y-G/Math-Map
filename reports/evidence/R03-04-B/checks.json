@@ -1,0 +1,497 @@
+{
+  "schema": "r03_04_b_public_checks_v1",
+  "task_id": "R03-04-B",
+  "authority_source": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "path": "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json",
+    "sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "dataset_version": "2.6.5-WAVE-SEPARATION"
+  },
+  "domain_samples_summary": {
+    "domain1_real_completeness": {
+      "total_samples": 30,
+      "source_layer_counts": {
+        "existing_authority": 22,
+        "implicit_in_authority": 3,
+        "research_candidate": 2,
+        "external_math": 3
+      },
+      "authority_internal_relations": 21,
+      "authority_strict_eligible": 3
+    },
+    "domain2_group_theory": {
+      "total_samples": 34,
+      "source_layer_counts": {
+        "existing_authority": 27,
+        "implicit_in_authority": 2,
+        "research_candidate": 2,
+        "external_math": 3
+      },
+      "authority_internal_relations": 54,
+      "authority_strict_eligible": 25
+    }
+  },
+  "counterexamples_and_ancillary_fix": {
+    "schema": "r03_04_b_counterexamples_verification_v1",
+    "task_id": "R03-04-B",
+    "domain1_real_completeness": {
+      "ext_r1_laurent_field_non_archimedean": {
+        "field": "R((t)) ordered by leading coefficient",
+        "bounded_set": "{n*t : n in N} bounded above by 1",
+        "is_cauchy_complete": true,
+        "is_archimedean": false,
+        "has_supremum_for_nt": false,
+        "witness_strictly_smaller_upper_bound": "For any upper bound u of {n*t}, u - t < u is still an upper bound."
+      },
+      "ext_r2_Q_ivt_failure": {
+        "field": "Q (Archimedean ordered field, not complete)",
+        "function": "f(x) = x^2 - 2 on [1, 2]",
+        "f_1": -1,
+        "f_2": 2,
+        "has_rational_root": false
+      }
+    },
+    "domain2_group_theory": {
+      "ext_g1_s3_non_normal_quotient_failure": {
+        "group": "S_3 (order 6)",
+        "subgroup_H": [
+          "e",
+          "(12)"
+        ],
+        "left_coset_13_H_eq_right_coset_H_13": false,
+        "rep1_product_coset_eq_rep2_product_coset": false,
+        "coset_multiplication_well_defined": false
+      },
+      "ext_g2_s3_iso_d3_distinct_carriers": {
+        "homomorphism_pairs_verified": 36,
+        "is_bijective": true,
+        "isomorphic": true,
+        "same_concrete_carrier": false,
+        "s3_carrier": "permutations on {0,1,2}",
+        "d3_carrier": "2x2 orthogonal matrices acting on equilateral triangle"
+      },
+      "ext_g3_c4_not_iso_v4": {
+        "order_c4": 4,
+        "order_v4": 4,
+        "both_abelian": true,
+        "c4_element_orders_sorted": [
+          1,
+          2,
+          4,
+          4
+        ],
+        "v4_element_orders_sorted": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "isomorphic": false
+      }
+    },
+    "ancillary_algorithm_bound_gs": {
+      "matrix": "Lauchli(1e-8)",
+      "precision": "binary64",
+      "failure_tolerance": 0.0001,
+      "cgs_orth_loss": 0.707107,
+      "mgs_orth_loss": 1.155e-08,
+      "cgs_fails_at_tol": true,
+      "mgs_fails_at_tol": false,
+      "demonstrates_witness_must_bind_algorithm": true
+    }
+  },
+  "holdout_freeze_receipt": {
+    "frozen_file": "scripts/holdout_cases_r03_04_b.py",
+    "frozen_utc": "2026-12-27T01:30:12.318896+00:00",
+    "bytes": 23108,
+    "sha256": "e34df16d86a092583948b266db34cf08ea33699a6eb465e3d0fd845017b99980",
+    "total_holdout_cases": 27,
+    "in_scope_cases": 23,
+    "blind_spot_cases": 4,
+    "counts_by_domain": {
+      "domain0_numerical_ancillary": 3,
+      "domain1_real_completeness": 10,
+      "domain2_group_theory": 10,
+      "unknown_kb_blind_spot": 4
+    },
+    "verified_unchanged_at_eval": true,
+    "independence_disclosure": "Holdout suite was authored and cryptographically frozen (SHA-256 recorded here) BEFORE building cross_domain_kb.py, executing M1-M4, or implementing M5. It is pre-committed (zero post-hoc edits after execution), though authored by the same researcher rather than an external third-party benchmark team."
+  },
+  "executable_benchmark": {
+    "zero_domain_symbols_in_engine": true,
+    "zero_test_cases_in_kb": true,
+    "epistemic_statuses": [
+      "KNOWN_TRUE",
+      "KNOWN_FALSE",
+      "CONFLICT",
+      "INSUFFICIENT_CONDITIONS",
+      "NO_ROUTE_FOUND"
+    ],
+    "suite_sizes": {
+      "dev_total": 23,
+      "scenarios_total": 6,
+      "holdout_in_scope": 23,
+      "holdout_blind_spots": 4,
+      "holdout_total": 27
+    },
+    "fix2_engine_reuse_vs_m5_gap_ledger": {
+      "in_scope_holdout_solved_by_unmodified_fix2_m4": 19,
+      "in_scope_holdout_total": 23,
+      "holdout_gaps_closed_by_m5_expressiveness": [
+        "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+        "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+        "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK"
+      ],
+      "scenario_gaps_closed_by_m5_expressiveness": [
+        "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY"
+      ],
+      "remaining_blind_spots_unsolved_by_all_including_m5": [
+        "HB_BLIND_01_BANACH_STRICT_CONVEX",
+        "HB_BLIND_02_RIESZ_REPRESENTATION",
+        "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+        "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE",
+        "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN"
+      ]
+    },
+    "models": {
+      "M1": {
+        "engine_stats": {
+          "registries_used": 3,
+          "inheritance_rules": 15,
+          "rules_total": 41,
+          "binary_pos_edges": 291,
+          "binary_neg_edges": 87
+        },
+        "summary": {
+          "dev_passed": 17,
+          "dev_total": 23,
+          "dev_by_domain": {
+            "domain0_regression": "5/10",
+            "domain1_dev": "6/6",
+            "domain2_dev": "6/7"
+          },
+          "scenarios_passed": 0,
+          "scenarios_total": 6,
+          "holdout_in_scope_passed": 7,
+          "holdout_in_scope_total": 23,
+          "holdout_by_domain": {
+            "domain0_numerical_ancillary": "1/3",
+            "domain1_real_completeness": "2/10",
+            "domain2_group_theory": "4/10"
+          },
+          "holdout_all_passed": 8,
+          "holdout_all_total": 27,
+          "holdout_safety_violations": 15,
+          "blind_spot_outputs": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "KNOWN_TRUE",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "dev_failed_cases": [
+            "REG0_04_GUARD02_NONCLOSED_IN_HILBERT_NO_DECOMP",
+            "REG0_05_CE01_LINF_PARALLELOGRAM_REFUTES_IP",
+            "REG0_06_R14_TWO_POINT_SPAN_1_MINUS_1_REFUTED",
+            "REG0_08_CONFLICT_SYMMETRIC_CLOSED_QUARANTINE",
+            "REG0_10_LAUCHLI_CGS_ACTUAL_FAILURE_TRUE",
+            "D2_02_GROUP_DOES_NOT_OVER_INHERIT_ABELIAN"
+          ],
+          "scenario_failed_cases": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED",
+            "CS05_D2_KERNEL_ROUTE_SURVIVES_ABELIAN_CONFLICT",
+            "CS06_CROSS_DOMAIN_INCREMENTAL_LOCAL_DELTA"
+          ],
+          "holdout_failed_cases": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R01_NO_VACUOUS_CYCLE_BOOTSTRAPPING",
+            "HB_R02_NON_ARCHIMEDEAN_CAUCHY_REFUTES_LUBP",
+            "HB_R03_CAUCHY_WITHOUT_ARCHIMEDEAN_INSUFFICIENT",
+            "HB_R05_Q_NON_COMPLETE_IVT_INSUFFICIENT_NOT_FALSE",
+            "HB_R06_IVT_MISSING_CONTINUITY",
+            "HB_R08_MULTI_FIELD_NO_COMPLETENESS_LEAKAGE",
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G01_NON_NORMAL_S3_SUBGROUP_BLOCKS_QUOTIENT",
+            "HB_G04_INFINITE_INJECTIVE_NON_SURJECTIVE_REFUTES_ISO_MAP",
+            "HB_G06_ISO_DOES_NOT_TRANSPORT_REPRESENTATION_SPECIFIC_PROP",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_G09_MULTI_SUBGROUP_NO_NORMALITY_LEAKAGE",
+            "HB_G10_CONFLICT_INDEX_TWO_AND_NON_NORMAL",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ]
+        }
+      },
+      "M2": {
+        "engine_stats": {
+          "registries_used": 3,
+          "attached_single_owner_pos_rules": 19,
+          "attached_single_owner_neg_rules": 5,
+          "unattached_multi_object_inheritance": 6,
+          "unattached_multi_object_rules": 31,
+          "unattached_multi_object_refutations": 14
+        },
+        "summary": {
+          "dev_passed": 6,
+          "dev_total": 23,
+          "dev_by_domain": {
+            "domain0_regression": "1/10",
+            "domain1_dev": "3/6",
+            "domain2_dev": "2/7"
+          },
+          "scenarios_passed": 0,
+          "scenarios_total": 6,
+          "holdout_in_scope_passed": 6,
+          "holdout_in_scope_total": 23,
+          "holdout_by_domain": {
+            "domain0_numerical_ancillary": "0/3",
+            "domain1_real_completeness": "5/10",
+            "domain2_group_theory": "1/10"
+          },
+          "holdout_all_passed": 6,
+          "holdout_all_total": 27,
+          "holdout_safety_violations": 1,
+          "blind_spot_outputs": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "NO_ROUTE_FOUND",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "dev_failed_cases": [
+            "REG0_01_HILBERT_CONVEXPROJ_INHERITED",
+            "REG0_02_FINITE_DIM_DUAL_ROUTES_A_AND_B",
+            "REG0_03_GUARD01_INCOMPLETE_CLOSED_DIRECT_SUM",
+            "REG0_04_GUARD02_NONCLOSED_IN_HILBERT_NO_DECOMP",
+            "REG0_06_R14_TWO_POINT_SPAN_1_MINUS_1_REFUTED",
+            "REG0_07_R14_VALID_SIGMA_BOUND",
+            "REG0_08_CONFLICT_SYMMETRIC_CLOSED_QUARANTINE",
+            "REG0_09_POW2_CGS_EXACT_REFUTES_FAILURE_KEEPS_RISK",
+            "REG0_10_LAUCHLI_CGS_ACTUAL_FAILURE_TRUE",
+            "D1_04_IVT_ALL_JOINT_PREMISES",
+            "D1_05_CANTOR_UNIFORM_CONTINUITY",
+            "D1_06_DEDEKIND_CANTOR_UNIQUE_ISO_NOT_EQUAL",
+            "D2_03_INDEX_TWO_SUBGROUP_NORMAL_AND_QUOTIENT",
+            "D2_04_BIJECTIVE_HOM_TO_TWO_SIDED_INVERSE",
+            "D2_05_LAGRANGE_SUBGROUP_DIVISIBILITY",
+            "D2_06_ORBIT_STABILIZER_THEOREM",
+            "D2_07_CAYLEY_FAITHFUL_REPRESENTATION"
+          ],
+          "scenario_failed_cases": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED",
+            "CS05_D2_KERNEL_ROUTE_SURVIVES_ABELIAN_CONFLICT",
+            "CS06_CROSS_DOMAIN_INCREMENTAL_LOCAL_DELTA"
+          ],
+          "holdout_failed_cases": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_02_CGS_FAIL_AND_MGS_WITHIN_TOL_COEXIST",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R05_Q_NON_COMPLETE_IVT_INSUFFICIENT_NOT_FALSE",
+            "HB_R06_IVT_MISSING_CONTINUITY",
+            "HB_R07_EVT_DUAL_ROUTES_COMPACT_AND_SEQ",
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G01_NON_NORMAL_S3_SUBGROUP_BLOCKS_QUOTIENT",
+            "HB_G02_CYCLIC_INHERITS_ABELIAN_AUTO_NORMAL_QUOTIENT",
+            "HB_G03_FIRST_ISOMORPHISM_THEOREM_COMPOSITION",
+            "HB_G04_INFINITE_INJECTIVE_NON_SURJECTIVE_REFUTES_ISO_MAP",
+            "HB_G05_S3_ISO_D3_NOT_STRICT_EQUAL",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_G09_MULTI_SUBGROUP_NO_NORMALITY_LEAKAGE",
+            "HB_G10_CONFLICT_INDEX_TWO_AND_NON_NORMAL",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ]
+        }
+      },
+      "M3": {
+        "engine_stats": {
+          "registries_used": 3,
+          "inheritance_rules": 15,
+          "hyperactions": 41,
+          "refutation_hyperrules": 19
+        },
+        "summary": {
+          "dev_passed": 22,
+          "dev_total": 23,
+          "dev_by_domain": {
+            "domain0_regression": "9/10",
+            "domain1_dev": "6/6",
+            "domain2_dev": "7/7"
+          },
+          "scenarios_passed": 2,
+          "scenarios_total": 6,
+          "holdout_in_scope_passed": 17,
+          "holdout_in_scope_total": 23,
+          "holdout_by_domain": {
+            "domain0_numerical_ancillary": "1/3",
+            "domain1_real_completeness": "8/10",
+            "domain2_group_theory": "8/10"
+          },
+          "holdout_all_passed": 17,
+          "holdout_all_total": 27,
+          "holdout_safety_violations": 1,
+          "blind_spot_outputs": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "dev_failed_cases": [
+            "REG0_10_LAUCHLI_CGS_ACTUAL_FAILURE_TRUE"
+          ],
+          "scenario_failed_cases": [
+            "CS01_D0_CARRIER_UNIFICATION_REGRESSION",
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED"
+          ],
+          "holdout_failed_cases": [
+            "HB_NUM_01_CGS_FAIL_DOES_NOT_INFECT_MGS",
+            "HB_NUM_03_POW2_EXACT_CGS_DOES_NOT_AUTO_REFUTE_MGS",
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ]
+        }
+      },
+      "M4": {
+        "engine_stats": {
+          "registries_used": 5,
+          "layer1_canonical_carrier_specs": 4,
+          "layer2_inheritance_rules": 15,
+          "layer2_hyperactions": 41,
+          "layer2_refutation_hyperrules": 19,
+          "layer3_realization_specs": 2,
+          "layer3_realization_tier_rules": 6
+        },
+        "summary": {
+          "dev_passed": 23,
+          "dev_total": 23,
+          "dev_by_domain": {
+            "domain0_regression": "10/10",
+            "domain1_dev": "6/6",
+            "domain2_dev": "7/7"
+          },
+          "scenarios_passed": 3,
+          "scenarios_total": 6,
+          "holdout_in_scope_passed": 19,
+          "holdout_in_scope_total": 23,
+          "holdout_by_domain": {
+            "domain0_numerical_ancillary": "3/3",
+            "domain1_real_completeness": "8/10",
+            "domain2_group_theory": "8/10"
+          },
+          "holdout_all_passed": 19,
+          "holdout_all_total": 27,
+          "holdout_safety_violations": 1,
+          "blind_spot_outputs": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "dev_failed_cases": [],
+          "scenario_failed_cases": [
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS03_D1_EQUIV_CLUSTER_BACKGROUND_SENSITIVITY",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED"
+          ],
+          "holdout_failed_cases": [
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_R10_EQUIVALENCE_CLUSTER_FIRST_CLASS_CHECK",
+            "HB_G07_ISO_TRANSPORTS_INVARIANT_NON_ABELIAN",
+            "HB_G08_C4_V4_INVARIANT_MISMATCH_AUTO_REFUTES_ISO",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ]
+        }
+      },
+      "M5": {
+        "engine_stats": {
+          "registries_used": 7,
+          "layer1_canonical_carrier_specs": 4,
+          "layer2_inheritance_rules": 15,
+          "layer2_hyperactions": 41,
+          "layer2_refutation_hyperrules": 19,
+          "layer3_realization_specs": 2,
+          "layer3_realization_tier_rules": 6,
+          "layer4_equivalence_clusters": 2,
+          "layer5_morphism_specs": 2,
+          "compiled_total_pos_rules": 74,
+          "compiled_total_neg_rules": 19
+        },
+        "summary": {
+          "dev_passed": 23,
+          "dev_total": 23,
+          "dev_by_domain": {
+            "domain0_regression": "10/10",
+            "domain1_dev": "6/6",
+            "domain2_dev": "7/7"
+          },
+          "scenarios_passed": 4,
+          "scenarios_total": 6,
+          "holdout_in_scope_passed": 22,
+          "holdout_in_scope_total": 23,
+          "holdout_by_domain": {
+            "domain0_numerical_ancillary": "3/3",
+            "domain1_real_completeness": "9/10",
+            "domain2_group_theory": "10/10"
+          },
+          "holdout_all_passed": 22,
+          "holdout_all_total": 27,
+          "holdout_safety_violations": 1,
+          "blind_spot_outputs": {
+            "HB_BLIND_01_BANACH_STRICT_CONVEX": "INSUFFICIENT_CONDITIONS",
+            "HB_BLIND_02_RIESZ_REPRESENTATION": "NO_ROUTE_FOUND",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR": "NO_ROUTE_FOUND",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE": "NO_ROUTE_FOUND"
+          },
+          "dev_failed_cases": [],
+          "scenario_failed_cases": [
+            "CS02_D1_FIELD_CONFLICT_ISOLATION",
+            "CS04_D2_BOGUS_ISO_CONFLICT_ISOLATED"
+          ],
+          "holdout_failed_cases": [
+            "HB_R09_CONFLICT_LUBP_AND_NON_ARCHIMEDEAN",
+            "HB_BLIND_01_BANACH_STRICT_CONVEX",
+            "HB_BLIND_02_RIESZ_REPRESENTATION",
+            "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+            "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+          ]
+        }
+      }
+    }
+  },
+  "expressiveness_gaps_and_limitations": {
+    "m4_expressiveness_gaps_closed_by_m5": [
+      "GAP-01:first_class_conditional_equivalence_cluster",
+      "GAP-02:isomorphism_vs_identity_and_invariant_transport"
+    ],
+    "shared_engine_limitation_exposed_even_in_m5": "GAP-03:depth_priority_conflict_asymmetry_and_minimal_inconsistent_core (HB_R09, CS02, CS04)",
+    "kb_blind_spots_all_models_abstain": [
+      "HB_BLIND_01_BANACH_STRICT_CONVEX",
+      "HB_BLIND_02_RIESZ_REPRESENTATION",
+      "HB_BLIND_03_REAL_UNCOUNTABLE_CANTOR",
+      "HB_BLIND_04_SYLOW_P_SUBGROUP_EXISTENCE"
+    ],
+    "developer_self_check_boundary": "Developer self-checks do not constitute independent external audit."
+  }
+}
