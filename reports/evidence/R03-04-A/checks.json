@@ -1,0 +1,249 @@
+{
+  "schema": "r03_04_a_public_checks_v1",
+  "task_id": "R03-04-A",
+  "authority_source": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "path": "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json",
+    "sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "dataset_version": "2.6.5-WAVE-SEPARATION"
+  },
+  "verification": {
+    "all_assertions_passed": true,
+    "assertions_count": 8,
+    "assertions": [
+      {
+        "name": "corpus_unique_ids",
+        "passed": true,
+        "detail": "count=36"
+      },
+      {
+        "name": "corpus_four_provenance_tiers",
+        "passed": true,
+        "detail": "{'existing_authority': 26, 'external_math': 3, 'implicit_in_authority': 4, 'research_candidate': 3}"
+      },
+      {
+        "name": "authority_sha256_verified",
+        "passed": true,
+        "detail": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936"
+      },
+      {
+        "name": "actions_18_complete_fields",
+        "passed": true,
+        "detail": "count=18, fields_ok=True, cats_ok=True"
+      },
+      {
+        "name": "proof_six_layers_complete",
+        "passed": true,
+        "detail": "layers=6"
+      },
+      {
+        "name": "four_competing_models_present",
+        "passed": true,
+        "detail": "['M1', 'M2', 'M3', 'M4']"
+      },
+      {
+        "name": "counterexamples_10_complete",
+        "passed": true,
+        "detail": "count=10"
+      },
+      {
+        "name": "three_valid_svg_diagrams",
+        "passed": true,
+        "detail": "svg_count=3"
+      }
+    ]
+  },
+  "sample_corpus_summary": {
+    "total_items": 36,
+    "by_provenance_tier": {
+      "existing_authority": 26,
+      "external_math": 3,
+      "implicit_in_authority": 4,
+      "research_candidate": 3
+    },
+    "by_cluster": {
+      "boundary_and_reuse": 9,
+      "completeness_bridge": 3,
+      "inner_product_core": 10,
+      "linear_core": 6,
+      "projection_core": 8
+    },
+    "authority_internal_relations_count": 43,
+    "authority_internal_strict_relations_count": 15,
+    "authority_internal_relations_by_type": {
+      "application": 1,
+      "concept_prerequisite": 21,
+      "counterexample_to": 1,
+      "definition_dependency": 7,
+      "generalization": 2,
+      "logical_dependency": 8,
+      "structural_correspondence": 3
+    },
+    "authority_multi_edge_ordered_pairs_count": 11
+  },
+  "entity_identity_summary": {
+    "existence_gate_criteria_count": 4,
+    "formula_promotion_conditions_count": 4,
+    "anti_bloat_controls_count": 5,
+    "items_with_multiple_roles": 35
+  },
+  "action_mechanisms_summary": {
+    "refined_categories_count": 8,
+    "total_actions": 18,
+    "by_category": {
+      "construct_object": 4,
+      "decide_or_characterize": 2,
+      "derive_property": 2,
+      "endow_structure": 1,
+      "generalize_or_bridge": 3,
+      "induce_structure": 1,
+      "obstruct_or_bound": 3,
+      "transform_object": 2
+    }
+  },
+  "proof_reuse_summary": {
+    "six_layers_count": 6,
+    "r03_03_fix1_anchor": {
+      "source_task": "R03-03-LEAN-01-FIX1",
+      "direct_type_shared": 40,
+      "direct_proof_routeA_total": 93,
+      "direct_proof_routeB_total": 189,
+      "direct_proof_math_decl_shared": 9,
+      "direct_proof_math_decl_A_only": 4,
+      "direct_proof_math_decl_B_only": 61,
+      "routeA_direct_proof_instances": {
+        "auto_inserted_confirmed": 66,
+        "instance_slot_observed": 7
+      },
+      "routeB_direct_proof_instances": {
+        "auto_inserted_confirmed": 75,
+        "instance_slot_observed": 26
+      },
+      "extended_closure_routeA_unique": 20033,
+      "extended_closure_routeB_unique": 15278
+    }
+  },
+  "model_comparison_summary": {
+    "encoded_domain_scale": {
+      "sample_items": 36,
+      "representative_actions": 18,
+      "multi_premise_actions_count": 17,
+      "multi_output_actions_count": 17,
+      "v3_0_9_internal_binary_edges": 43,
+      "v3_0_9_multi_edge_ordered_pairs": 11
+    },
+    "models": [
+      {
+        "model_id": "M1",
+        "name": "传统数学实体与类型化二元关系网络（V3.0.9 基线范式）",
+        "encoded_counts": {
+          "nodes": 36,
+          "binary_edges": 76,
+          "v3_0_9_duplicate_pair_overlap_rate": 0.2558,
+          "unrepresented_joint_premise_groups": 17
+        },
+        "counterexample_score": {
+          "partial": 5,
+          "weak_or_fail": 4,
+          "pass_or_guarded": 1
+        }
+      },
+      {
+        "model_id": "M2",
+        "name": "数学对象拥有结构、性质及可用操作的模型（面向对象/能力设想）",
+        "encoded_counts": {
+          "primary_object_carriers": 10,
+          "cleanly_attached_operations": 5,
+          "forced_or_orphan_actions": 13,
+          "forced_action_ids": [
+            "ACT-03",
+            "ACT-07",
+            "ACT-08",
+            "ACT-09",
+            "ACT-10",
+            "ACT-11",
+            "ACT-12",
+            "ACT-13",
+            "ACT-14",
+            "ACT-15",
+            "ACT-16",
+            "ACT-17",
+            "ACT-18"
+          ]
+        },
+        "counterexample_score": {
+          "pass_or_guarded": 2,
+          "weak_or_fail": 3,
+          "partial": 5
+        }
+      },
+      {
+        "model_id": "M3",
+        "name": "多输入、多条件、多输出作用构成的组合超图模型",
+        "encoded_counts": {
+          "port_nodes": 36,
+          "hyperactions": 18,
+          "joint_premise_groups_preserved": 17,
+          "multi_output_actions_preserved": 17
+        },
+        "counterexample_score": {
+          "pass_or_guarded": 6,
+          "partial": 2,
+          "weak_or_fail": 2
+        }
+      },
+      {
+        "model_id": "M4",
+        "name": "混合分层模型：稳定数学载体层（L1）+ 组合多前提超作用与路线层（L2）+ 外挂认知/学习者投影层（L3，解耦）",
+        "encoded_counts": {
+          "layer1_stable_carriers": 34,
+          "layer2_hyperactions": 18,
+          "layer2_explicit_proof_routes": 6,
+          "layer2_numerical_realizations": 1,
+          "layer3_epistemic_overlay": "detached_external_only"
+        },
+        "counterexample_score": {
+          "pass_or_guarded": 10
+        }
+      }
+    ]
+  },
+  "counterexamples_summary": {
+    "total_counterexamples": 10,
+    "required_by_task_e": 8,
+    "adversarial_model_challenges": 2,
+    "model_pass_tallies": {
+      "M1": {
+        "partial": 5,
+        "weak_or_fail": 4,
+        "pass_or_guarded": 1
+      },
+      "M2": {
+        "pass_or_guarded": 2,
+        "weak_or_fail": 3,
+        "partial": 5
+      },
+      "M3": {
+        "pass_or_guarded": 6,
+        "partial": 2,
+        "weak_or_fail": 2
+      },
+      "M4": {
+        "pass_or_guarded": 10
+      }
+    }
+  },
+  "open_questions_count": 4,
+  "diagrams_generated": [
+    "diagram_1_local_ortho_structure.svg",
+    "diagram_2_hyperaction_and_counterexamples.svg",
+    "diagram_3_four_models_and_epistemic_firewall.svg"
+  ],
+  "epistemic_boundaries": [
+    "Read-only research against frozen V3.0.9 authority 6d6ddd7d; no authority modification, no V3.1 launch, no terrain/level design.",
+    "Competes 4 structural models without declaring any model unconditionally optimal across all of mathematics.",
+    "Strictly separates intrinsic mathematical properties, mathematician constructive operations, and detached future learner capabilities.",
+    "Does not equate formalization dependencies with intrinsic mathematical connections; forbids auto-promoting proofs to spatial entities.",
+    "Developer self-checks do not constitute independent external review."
+  ]
+}

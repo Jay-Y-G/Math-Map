@@ -1,41 +1,31 @@
-# R03-03-LEAN-01-FIX1 ｜ 逐位置来源判定修正与扩展闭包口径界定
+# R03-04-A ｜ 数学实体与作用机制探索研究
 
-2026-12-26 UTC · PASSED / PENDING。更正并补充 `R03-03-LEAN-01` 的依赖来源确认机制与受控深度适用边界，提交独立外审。未修改 `main`、冻结基线、数学权威、`R03-03-LEAN-01` 历史报告及既有独审工具；无 Actions 运行、Artifact 或过期时间；未发布，未启动下一阶段。
+2026-12-27 UTC · PASSED / PENDING。隔离探索研究与脱敏归档，提交独立外审。未修改数学权威、`main`、冻结基线、历史报告及既有独审工具；未启动 V3.1 建设，未设计地形、坐标、道路或游戏关卡；无 Actions 运行、Artifact 或过期时间。
 
-## 基线、输入与被更正记录
+## 基线与承接边界
 
-- 被更正任务 ID：`R03-03-LEAN-01`（报告父提交 `b840dc43524b56e77741d015a787da02dfafbb17`）。保留原历史报告及原私有外审包（SHA-256 `32079f601dc9b1b26b57e76e9b5b41bc5394a84ba91561d2f9e2c23374f3c173`）不变，严格按只增不改追加本记录。
 - V3.0.9 冻结参考提交：`6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d`，tree `00b439fad467e087bb1628b5a768415074d4cb3c`，清单 SHA-256 `9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03`，数学权威 SHA-256 `9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936`，核心锁 SHA-256 `40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd`。
-- 隔离工具链与依赖锁：`Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)`，Mathlib `v4.19.0`（commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`），`lake-manifest.json` SHA-256 `f65577b2257f823cfc381479da107ac6a0392287fbc43c2f091903d699b0f3c0`。`RouteA.lean`、`RouteB.lean`、`NegativeControl.lean` 与 `R03-03-LEAN-01` 逐字节一致。
+- 报告父提交：`76e107d56bb7c947e385aa7920136cdb3b3b8c63`（`R03-03-LEAN-01-FIX1`）。按用户通报，前轮已通过 ChatGPT 独立实跑限定外审；本轮保留其历史报告与 `PENDING` 字段不变，结束 Lean 提取器专项并转入数学世界基本结构探索（未重建 Lean 工具链）。
 
-## 修正内容：逐位置来源判定与降级机制
+## 实测样本与任务 A–E 核心结论
 
-针对独立外审在 `R03-03-LEAN-01` 中发现的两个可复现反例，重构 `R0303Lean/Extractor.lean`：
+- **36 项真实样本与四层来源映射**（全量验证 8/8 断言通过，详见 `reports/evidence/R03-04-A/checks.json`）：
+  - 26 项 `existing_authority`（有限维内积、范数、正交化、有限维完备、正交分解与投影、最小二乘、Hilbert 闭凸逼近、双正交补、$L^2$ 条件期望、OLS、数值 GS、无限维范数不等价反例与 $\ell^p$；V3.0.9 内部含 43 条二元边、15 条 `strict_eligible`、11 对重复有序点对）；
+  - 4 项 `implicit_in_authority`（`IMP-01` 勾股恒等式、`IMP-02` 平行四边形恒等式、`IMP-03` 正交补算子 $U\mapsto U^\perp$、`IMP-04` 投影算子代数/度量刻画）；
+  - 3 项 `research_candidate`（`CAND-01` R03-03 Route A 完备变分路线、`CAND-02` Jordan–von Neumann 极化判别、`CAND-03` 一维正交消去原子步）；
+  - 3 项 `external_math`（`EXT-01` $\ell^1/\ell^\infty$ 非内积范数、`EXT-02` $c_{00}\subset\ell^2$ 非闭子空间、`EXT-03` 不完备 $(c_{00},\|\cdot\|_2)$ 闭超平面无投影）。
+- **任务 A（实体身份与防膨胀）**：提出 4 条独立存在门禁（跨表述/路线稳定身份、跨语境复用≥2、独立语义边界、反例阻断价值），严格区分定义行为与被定义对象，诊断 V3.0.9 复合打包节点（`K-652A6FA381`），给出公式晋升四门禁（C1–C4）与五项防膨胀控制（B1–B5），以正交角色标签表达多重身份而非复制节点。
+- **任务 B（作用机制与三层认知防火墙）**：将 9 类候选作用精炼为 8 类（合并判别/推导与推广/跨域，新增 `obstruct_or_bound` 反例阻断类），完成 18 条代表作用的全字段建模（其中 17 条具 ≥2 项联合前提、17 条具 ≥2 项输出），严格分离“数学结构客观性质”“数学家可执行操作”与“外挂未来学习者能力投影”。
+- **任务 C（证明与可复用结构六层分离）**：承接 `R03-03-LEAN-01-FIX1` 双路线实测，区分一次具体证明、代表性证明路线、可复用证明方法、可复用数学构造、独立中间引理与形式化系统辅助成分；严禁将具体证明自动提升为空间实体，不将形式化依赖直接等同为数学内在联系。
+- **任务 D 与 E（四模型对照与 10 项反例检验）**：在相同 36 样本与 18 作用下编码对照 4 种竞争模型（M1 传统类型化二元图、M2 对象-结构-能力模型、M3 多输入多输出组合超图、M4 混合分层模型），并检验 8 项必检反例 + 2 项主动对抗反例（CE-09 非构造存在与阻断证伪强版 M2；CE-10 精确算术等价与浮点 `NUM-GS` 稳定性分叉挑战纯外延 M3）。10 项反例通过/守卫通过数：M1 1/10、M2 2/10（13/18 作用强挂或无单主体）、M3 6/10、M4 10/10。不预先认定任一模型跨全数学绝对最优，保留四项未解决开放问题（非几何域泛化、等价环路处理、非构造表达边界、权威复合节点兼容策略）。
 
-1. **按语法跨度拆分 `type` 与 `proof`/`definition` 来源（修复反例 2）**：`r0303_track` 从声明语法树分别提取签名跨度（`declSig`/`optDeclSig`）与体部跨度（`declVal*`），`InfoTree` 中 `.original` 显式常量与 `Meta.synthInstance` 合成结果均按位置字节偏移分别记入 `type` 集合或 `body` 集合，不再声明级合并；跨度缺失或落于两区之外的项不强行确认。
-2. **以 `Meta.synthInstance` 结果事件作为自动插入必要证据，缺失则降级（修复反例 1）**：`origin_evidence` 扩展为五档正交取值：`explicit_confirmed`、`auto_inserted_confirmed`、`instance_slot_observed`、`registered_instance`、`unknown`。仅当实例位于 `[instImplicit]` 槽位且同位置跨度内观测到真实的 `trace.Meta.synthInstance` `result` 事件（经 `FormatWithInfos` 提取精确内核常量名，非字符串解析）时，才记为 `auto_inserted_confirmed`；若自定义 elaborator 直接构造实例项而未触发类型类搜索，则降级为 `instance_slot_observed`（实例槽位观察）。`.olean` 传递层不提升为 `auto_inserted_confirmed` 或 `instance_slot_observed`。
+## 对当前世界观设想的独立评价与下一步建议
 
-## 实测：双反例负对照、正常对照与原主样本回归
+- **独立评价**：支持“少量基本实体 + 可组合作用生成丰富数学世界且独立于教学序”的核心方向，但修正“纯对象-能力/魔法单主体”设想——必须结合多前提超作用、反例阻断机制、数值实现外挂槽及三层认知防火墙。
+- **推荐下一阶段（待外审与另批）**：开展 `R03-04-B`，在 2 个非几何冻结权威局部域（实数完备性等价命题组 + 纯代数群表示/同构商结构）对 M1–M4 进行跨领域压力测试，并只读普查全图复合节点与等价簇规模。
 
-- **合成单测与反例验证（`SyntheticTest.lean`，15/15 PASS，exit 0）**：
-  - 正常自动插入对照（`ctrl_normal_auto`）：`myInst` 在 `type` 与 `proof` 均判为 `auto_inserted_confirmed`；
-  - 正常显式对照（`ctrl_normal_explicit`）：`myInst` 在 `type` 与 `proof` 均判为 `explicit_confirmed`；
-  - 独审反例 1 负对照（`neg_ce1_custom_elab_no_synth`，自定义 elaborator 直接构造 `@prf Nat myInst 0` 无类型类搜索）：`proof` 侧 `myInst` 降级为 `instance_slot_observed`，非 `auto_inserted_confirmed` 亦非 `explicit_confirmed`；`type` 侧显式写出仍为 `explicit_confirmed`；
-  - 独审反例 2 负对照（`neg_ce2_type_explicit_proof_auto`，陈述显式写 `myInst`、证明省略并自动合成）：`type` 侧判为 `explicit_confirmed`，`proof` 侧判为 `auto_inserted_confirmed`，互不污染；
-  - 未追踪声明、`.olean` 传递层注册实例、辅助常量及缺失常量测试全部通过。
-- **主样本与依赖集合回归（`RunAudit.lean` exit 0，`NegativeControl.lean` exit 1）**：
-  - 命题结构相等 `true`、定义相等 `true`；双路线公理仍仅含 `propext`、`Classical.choice`、`Quot.sound`（无 `sorryAx`）；环境完备性负对照按预期失败（exit 1）。
-  - 依赖常量集合相对 `R03-03-LEAN-01` **100% 保持一致**（路线 A：`direct|type` 40、`direct|proof` 93、`controlled_transitive` 1,464、总计 1,472；路线 B：`direct|type` 40、`direct|proof` 189、`controlled_transitive` 1,581、总计 1,608）。
-  - 严格化后直接证明层（`direct|proof`）实例来源分布变化：路线 A 73 个实例拆分为 66 `auto_inserted_confirmed` + 7 `instance_slot_observed`；路线 B 101 个实例拆分为 75 `auto_inserted_confirmed` + 26 `instance_slot_observed`；原先合并自陈述跨度的 5 个 `math_declaration`（A：8→3，B：46→41）与未确认自动插入项如实退回 `unknown`。详见 `reports/evidence/R03-03-LEAN-01-FIX1/checks.json`。
+## 交付与边界
 
-## 受控深度与扩展声明闭包适用边界
-
-- **受控深度（depth 1–3，核心前缀停扩）**：路线 A 排除 `elemGS`/`Module.finBasis`/`stdOrthonormalBasis`/`gramSchmidt`/`Finset.sum` 均 0 命中；路线 B 排除 `orthogonalProjection`/`FiniteDimensional.complete`/`exists_norm_eq_iInf_of_complete_subspace`/`CompleteSpace` 均 0 命中。该结论**仅适用于 depth 1–3 受控截断口径**。
-- **无界扩展声明闭包（含 `.inductInfo.ctors`，无深度上限）**：路线 A 20,033 唯一常量，路线 B 15,278 唯一常量（共享 15,222、A 独有 4,811、B 独有 56）。复现并确认独审发现：**路线 B 的扩展声明闭包包含 `CompleteSpace` 与 `CompleteSpace.mk`**（共 2 项含 `CompleteSpace` 子串，经基础标量域 `RCLike` 构造子引入），但仍 **0 命中** `Submodule.orthogonalProjection`、`FiniteDimensional.complete`、`Submodule.exists_norm_eq_iInf_of_complete_subspace` 及 `Submodule.HasOrthogonalProjection.ofCompleteSpace`。
-- **认知边界**：本轮仅界定实测闭包范围，不作全局数学必要性判断；开发端自测不等于独立外审。
-
-## 交付与下一步
-
-- 仅在 `engineering-reports` 新增 `reports/history/R03-03-LEAN-01-FIX1.md` 与 `reports/evidence/R03-03-LEAN-01-FIX1/checks.json`，更新 `reports/index.json` 与 `reports/latest.md`。
-- 完整 FIX1 源码、双反例单测、原始日志及机器证据 JSON（21 文件 + `MANIFEST.json`）已独立封装为私有外审包（505,089 字节，SHA-256 `bd8e3eb9306a3358304bbbc7245a2c114e76dadba082f588812b4a75e7a8b1c6`），存放于已授权私有交审目录并完成下载回读核验，未公开原始证据。
-- 已停止写入，等待独立外审复核与用户后续授权。
+- 仅更新 `reports/history/R03-04-A.md`、`reports/evidence/R03-04-A/checks.json`、`reports/index.json` 与 `reports/latest.md`。
+- 完整研究报告、6 份机器可读实验 JSON、3 张局部结构矢量示意图（SVG）与 5 份可复核 Python 脚本（共 16 文件 + `MANIFEST.json`）已封装为私有外审包（109,281 字节，SHA-256 `08df2820fcce4180583b701e5d335e43a5b37e3f6cd216b18fa889e4e4fd0a32`），存入已授权私有交审目录并完成权限核查与下载回读校验，未公开原始证据。
+- 已停止写入，等待独立外审与用户后续授权。
