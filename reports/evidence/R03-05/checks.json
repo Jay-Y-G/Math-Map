@@ -1,0 +1,580 @@
+{
+  "schema": "r03_05_public_checks_v1",
+  "task_id": "R03-05",
+  "authority_source": {
+    "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+    "path": "outputs/math_graph_project_v1_9_5_DG/data/math_knowledge_graph.json",
+    "sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+    "dataset_version": "2.6.5-WAVE-SEPARATION"
+  },
+  "verified_input_hashes": {
+    "p01_private_zip_sha256": "c11eda6f1e0b69940cee61a356039b47488cc196189525ad961f99d9e9eb12cb",
+    "p02_private_zip_sha256": "7326e6d928023fe8f32c820e18abe23a8eb93f4e6253e6279f0a8f3818ae89ff",
+    "p02_prediction_scores_adopted": false,
+    "p01_bulk_node_splitting_performed": false,
+    "pre_search_hypotheses_sha256": "f058f97b7f751e348deda205af3574b8f8e43474d0d78320a8b16bf0f4d12e7d"
+  },
+  "dataset_summary": {
+    "total_entities": 175,
+    "base_wave0_entities": 154,
+    "inc_wave1a_bridge_entities": 7,
+    "inc_wave1b_emerge_entities": 14,
+    "counts_by_post_hoc_zone_ref": {
+      "Wave1a_Algebra_CRT_ModuleBridge": 7,
+      "Wave1b_P02_R18_Spectral_Jordan": 14,
+      "Zone_A_D_Interface": 1,
+      "Zone_A_InnerProduct_Projection": 37,
+      "Zone_B_Real_Metric_Compactness": 41,
+      "Zone_C_Groups_Quotients_Iso": 31,
+      "Zone_D_P02_MeasureProb_VariationalNum": 44
+    },
+    "p01_candidate_entities": 135,
+    "p01_audited_case_entities": 15,
+    "p02_repeat_boundary_entities": 10,
+    "v309_internal_relations_total": 321,
+    "v309_strict_relations_total": 167,
+    "audited_internal_declaration_entities": 17,
+    "audited_internal_ports_total": 41,
+    "multi_premise_hyperactions_total": 41,
+    "structural_inheritance_count": 8,
+    "conditional_equivalence_clusters_count": 5,
+    "cross_region_bridges_count": 18,
+    "counterexample_and_failure_boundaries_count": 16
+  },
+  "atms_resource_bounds_verification": {
+    "schema": "r03_05_atms_resource_bounds_benchmark_v1",
+    "task_id": "R03-05",
+    "audit_finding_confirmed": "Confirmed by source inspection of R03-04-B-FIX1 models_engine_r03_04_b_fix1.py: _add_minimal_env performed subset-minimal subsumption ONLY, with no hard per-atom cap despite prose mention in the FIX1 full report. R03-05 implements explicit hard caps and non-silent RESOURCE_BOUNDED overflow semantics.",
+    "diamond_stress_structural": [
+      {
+        "stages": 6,
+        "theoretical_minimal_envs": 64,
+        "unbounded_envs_stored": 64,
+        "unbounded_combo_evals": 700,
+        "unbounded_skipped": null,
+        "bounded_status": "KNOWN_TRUE",
+        "bounded_envs_stored": 32,
+        "bounded_max_observed_envs": 32,
+        "bounded_combo_evals": 636,
+        "bounded_cap_hit": true,
+        "bounded_truncated_pos_atoms_count": 2
+      },
+      {
+        "stages": 8,
+        "theoretical_minimal_envs": 256,
+        "unbounded_envs_stored": 256,
+        "unbounded_combo_evals": 2676,
+        "unbounded_skipped": null,
+        "bounded_status": "KNOWN_TRUE",
+        "bounded_envs_stored": 32,
+        "bounded_max_observed_envs": 32,
+        "bounded_combo_evals": 1396,
+        "bounded_cap_hit": true,
+        "bounded_truncated_pos_atoms_count": 4
+      },
+      {
+        "stages": 10,
+        "theoretical_minimal_envs": 1024,
+        "unbounded_envs_stored": 1024,
+        "unbounded_combo_evals": 10428,
+        "unbounded_skipped": null,
+        "bounded_status": "KNOWN_TRUE",
+        "bounded_envs_stored": 32,
+        "bounded_max_observed_envs": 32,
+        "bounded_combo_evals": 2428,
+        "bounded_cap_hit": true,
+        "bounded_truncated_pos_atoms_count": 6
+      },
+      {
+        "stages": 12,
+        "theoretical_minimal_envs": 4096,
+        "unbounded_envs_stored": null,
+        "unbounded_combo_evals": null,
+        "unbounded_skipped": "2^12=4096 minimal envs; skipped to prevent combinatorial explosion",
+        "bounded_status": "KNOWN_TRUE",
+        "bounded_envs_stored": 32,
+        "bounded_max_observed_envs": 32,
+        "bounded_combo_evals": 3732,
+        "bounded_cap_hit": true,
+        "bounded_truncated_pos_atoms_count": 8
+      },
+      {
+        "stages": 14,
+        "theoretical_minimal_envs": 16384,
+        "unbounded_envs_stored": null,
+        "unbounded_combo_evals": null,
+        "unbounded_skipped": "2^14=16384 minimal envs; skipped to prevent combinatorial explosion",
+        "bounded_status": "KNOWN_TRUE",
+        "bounded_envs_stored": 32,
+        "bounded_max_observed_envs": 32,
+        "bounded_combo_evals": 5308,
+        "bounded_cap_hit": true,
+        "bounded_truncated_pos_atoms_count": 10
+      }
+    ],
+    "anti_silent_omission_tests": [
+      {
+        "test_id": "T_BOUND_01_OPPOSING_REFUTATION_TRUNCATED",
+        "expected": "RESOURCE_BOUNDED",
+        "actual": "RESOURCE_BOUNDED",
+        "reason": "opposing_negative_envs_truncated_cannot_rule_out_conflict",
+        "passed": true,
+        "description": "Direct positive goal with opposing refutation truncated by max_env_size=3 MUST downgrade to RESOURCE_BOUNDED instead of silently claiming KNOWN_TRUE."
+      },
+      {
+        "test_id": "T_BOUND_02_POSITIVE_PROOF_TRUNCATED",
+        "expected": "RESOURCE_BOUNDED",
+        "actual": "RESOURCE_BOUNDED",
+        "reason": "target_support_truncated_no_silent_omission",
+        "passed": true,
+        "description": "Provable goal whose 5-assumption proof exceeds max_env_size=3 MUST return RESOURCE_BOUNDED rather than silently outputting NO_ROUTE_FOUND."
+      },
+      {
+        "test_id": "T_BOUND_03_ITERATION_CAP_EXHAUSTED",
+        "expected": "RESOURCE_BOUNDED",
+        "actual": "RESOURCE_BOUNDED",
+        "reason": "global_closure_or_nogood_cap_reached",
+        "passed": true,
+        "description": "12-hop chain under max_phase1_iterations=4 MUST return RESOURCE_BOUNDED rather than silently claiming unreachability."
+      }
+    ],
+    "invariance_and_regression_checks": [
+      {
+        "test_id": "REG_CS04_SYMMETRY_AND_ISOLATION_UNDER_BOUNDS",
+        "base_verdicts": [
+          "CONFLICT",
+          "CONFLICT",
+          "KNOWN_TRUE"
+        ],
+        "swapped_verdicts": [
+          "CONFLICT",
+          "CONFLICT",
+          "KNOWN_TRUE"
+        ],
+        "cap_hit": false,
+        "max_observed_envs": 1,
+        "passed": true
+      }
+    ]
+  },
+  "competing_models_m0_to_m4": {
+    "zero_discipline_labels_in_model_inputs": true,
+    "models": {
+      "M0": {
+        "wave0_overview": {
+          "assigned_interior_entities": 104,
+          "boundary_membrane_entities": 0,
+          "unassigned_entities": 50,
+          "num_regions": 23,
+          "multi_region_overlapping_entities": 0,
+          "role_distribution": {
+            "CORE": 17,
+            "INTERFACE": 27,
+            "INTERIOR_MEMBER": 60,
+            "UNASSIGNED_WEAK": 50
+          }
+        },
+        "stability_10_seeds": {
+          "seed_ari_mean": 0.9061,
+          "seed_ari_min": 0.7614,
+          "seed_nmi_mean": 0.9715,
+          "drop10_ari_mean": 0.7312,
+          "drop10_ari_min": 0.5543,
+          "drop10_nmi_mean": 0.9088
+        },
+        "audited_structural_probes": {
+          "error_aggregation_avoided": 12,
+          "error_aggregation_total": 16,
+          "error_separation_avoided": 4,
+          "error_separation_total": 14,
+          "landmark_roles": {
+            "cores_matched": "2/6",
+            "interfaces_matched": "3/6",
+            "transitions_matched": "1/3",
+            "boundary_markers_matched": "0/16"
+          },
+          "cross_region_bridges_summary": {
+            "preserved_distinct_or_overlapping": 8,
+            "collapsed_single_region": 3,
+            "disconnected": 3
+          }
+        },
+        "incremental_evolution": {
+          "wave1a_base_ari": 1.0,
+          "wave1a_untouched_zones_ari": 1.0,
+          "wave1a_untouched_jaccard": 1.0,
+          "wave1b_base_ari": 0.8619,
+          "wave1b_base_jaccard": 0.8705,
+          "wave1b_num_regions_after": 34,
+          "wave1b_r18_top_region": "R26_NEW",
+          "wave1b_r18_in_top_region": "3/14",
+          "wave1b_r18_top_region_total_size": 3,
+          "wave1b_r18_emergence_purity": 1.0,
+          "wave1b_r18_emergence_recall": 0.2143,
+          "wave1b_dedicated_new_region_emerged": false
+        },
+        "post_hoc_discipline_comparison_only": {
+          "v309_primary_domain_nmi": 0.6765,
+          "v309_primary_domain_ari": 0.384,
+          "post_hoc_zone_ref_nmi": 0.6021,
+          "note": "Post-hoc descriptive comparison ONLY; discipline labels were strictly withheld from all models."
+        },
+        "maintenance_cost": {
+          "input_records_used_wave0": 149,
+          "input_records_used_wave1b": 167
+        },
+        "atms_guard": null
+      },
+      "M1": {
+        "wave0_overview": {
+          "assigned_interior_entities": 118,
+          "boundary_membrane_entities": 0,
+          "unassigned_entities": 36,
+          "num_regions": 16,
+          "multi_region_overlapping_entities": 0,
+          "role_distribution": {
+            "CORE": 32,
+            "INTERFACE": 25,
+            "INTERIOR_MEMBER": 61,
+            "UNASSIGNED_WEAK": 36
+          }
+        },
+        "stability_10_seeds": {
+          "seed_ari_mean": 0.8481,
+          "seed_ari_min": 0.7613,
+          "seed_nmi_mean": 0.9248,
+          "drop10_ari_mean": 0.7974,
+          "drop10_ari_min": 0.6394,
+          "drop10_nmi_mean": 0.9032
+        },
+        "audited_structural_probes": {
+          "error_aggregation_avoided": 12,
+          "error_aggregation_total": 16,
+          "error_separation_avoided": 8,
+          "error_separation_total": 14,
+          "landmark_roles": {
+            "cores_matched": "2/6",
+            "interfaces_matched": "1/6",
+            "transitions_matched": "1/3",
+            "boundary_markers_matched": "0/16"
+          },
+          "cross_region_bridges_summary": {
+            "preserved_distinct_or_overlapping": 5,
+            "collapsed_single_region": 7,
+            "disconnected": 2
+          }
+        },
+        "incremental_evolution": {
+          "wave1a_base_ari": 0.79,
+          "wave1a_untouched_zones_ari": 0.757,
+          "wave1a_untouched_jaccard": 0.7219,
+          "wave1b_base_ari": 0.7023,
+          "wave1b_base_jaccard": 0.7641,
+          "wave1b_num_regions_after": 25,
+          "wave1b_r18_top_region": "R23_NEW",
+          "wave1b_r18_in_top_region": "9/14",
+          "wave1b_r18_top_region_total_size": 9,
+          "wave1b_r18_emergence_purity": 1.0,
+          "wave1b_r18_emergence_recall": 0.6429,
+          "wave1b_dedicated_new_region_emerged": false
+        },
+        "post_hoc_discipline_comparison_only": {
+          "v309_primary_domain_nmi": 0.6044,
+          "v309_primary_domain_ari": 0.3824,
+          "post_hoc_zone_ref_nmi": 0.6268,
+          "note": "Post-hoc descriptive comparison ONLY; discipline labels were strictly withheld from all models."
+        },
+        "maintenance_cost": {
+          "input_records_used_wave0": 184,
+          "input_records_used_wave1b": 208
+        },
+        "atms_guard": null
+      },
+      "M2": {
+        "wave0_overview": {
+          "assigned_interior_entities": 139,
+          "boundary_membrane_entities": 0,
+          "unassigned_entities": 15,
+          "num_regions": 11,
+          "multi_region_overlapping_entities": 0,
+          "role_distribution": {
+            "CORE": 46,
+            "INTERFACE": 29,
+            "INTERIOR_MEMBER": 64,
+            "UNASSIGNED_WEAK": 15
+          }
+        },
+        "stability_10_seeds": {
+          "seed_ari_mean": 0.8361,
+          "seed_ari_min": 0.7093,
+          "seed_nmi_mean": 0.9167,
+          "drop10_ari_mean": 0.7979,
+          "drop10_ari_min": 0.6879,
+          "drop10_nmi_mean": 0.8923
+        },
+        "audited_structural_probes": {
+          "error_aggregation_avoided": 12,
+          "error_aggregation_total": 16,
+          "error_separation_avoided": 12,
+          "error_separation_total": 14,
+          "landmark_roles": {
+            "cores_matched": "3/6",
+            "interfaces_matched": "2/6",
+            "transitions_matched": "1/3",
+            "boundary_markers_matched": "0/16"
+          },
+          "cross_region_bridges_summary": {
+            "preserved_distinct_or_overlapping": 5,
+            "collapsed_single_region": 7,
+            "disconnected": 2
+          }
+        },
+        "incremental_evolution": {
+          "wave1a_base_ari": 0.785,
+          "wave1a_untouched_zones_ari": 0.7544,
+          "wave1a_untouched_jaccard": 0.6851,
+          "wave1b_base_ari": 0.7289,
+          "wave1b_base_jaccard": 0.6701,
+          "wave1b_num_regions_after": 16,
+          "wave1b_r18_top_region": "R14_NEW",
+          "wave1b_r18_in_top_region": "14/14",
+          "wave1b_r18_top_region_total_size": 14,
+          "wave1b_r18_emergence_purity": 1.0,
+          "wave1b_r18_emergence_recall": 1.0,
+          "wave1b_dedicated_new_region_emerged": true
+        },
+        "post_hoc_discipline_comparison_only": {
+          "v309_primary_domain_nmi": 0.6101,
+          "v309_primary_domain_ari": 0.4048,
+          "post_hoc_zone_ref_nmi": 0.6741,
+          "note": "Post-hoc descriptive comparison ONLY; discipline labels were strictly withheld from all models."
+        },
+        "maintenance_cost": {
+          "input_records_used_wave0": 220,
+          "input_records_used_wave1b": 249
+        },
+        "atms_guard": null
+      },
+      "M3": {
+        "wave0_overview": {
+          "assigned_interior_entities": 139,
+          "boundary_membrane_entities": 0,
+          "unassigned_entities": 15,
+          "num_regions": 11,
+          "multi_region_overlapping_entities": 0,
+          "role_distribution": {
+            "CORE": 49,
+            "INTERFACE": 26,
+            "INTERIOR_MEMBER": 64,
+            "UNASSIGNED_WEAK": 15
+          }
+        },
+        "stability_10_seeds": {
+          "seed_ari_mean": 0.8481,
+          "seed_ari_min": 0.6812,
+          "seed_nmi_mean": 0.9217,
+          "drop10_ari_mean": 0.7803,
+          "drop10_ari_min": 0.6882,
+          "drop10_nmi_mean": 0.8883
+        },
+        "audited_structural_probes": {
+          "error_aggregation_avoided": 16,
+          "error_aggregation_total": 16,
+          "error_separation_avoided": 13,
+          "error_separation_total": 14,
+          "landmark_roles": {
+            "cores_matched": "3/6",
+            "interfaces_matched": "2/6",
+            "transitions_matched": "1/3",
+            "boundary_markers_matched": "0/16"
+          },
+          "cross_region_bridges_summary": {
+            "preserved_distinct_or_overlapping": 6,
+            "collapsed_single_region": 8,
+            "disconnected": 0
+          }
+        },
+        "incremental_evolution": {
+          "wave1a_base_ari": 0.9174,
+          "wave1a_untouched_zones_ari": 0.9138,
+          "wave1a_untouched_jaccard": 0.9084,
+          "wave1b_base_ari": 0.8887,
+          "wave1b_base_jaccard": 0.8845,
+          "wave1b_num_regions_after": 15,
+          "wave1b_r18_top_region": "R14_NEW",
+          "wave1b_r18_in_top_region": "14/14",
+          "wave1b_r18_top_region_total_size": 14,
+          "wave1b_r18_emergence_purity": 1.0,
+          "wave1b_r18_emergence_recall": 1.0,
+          "wave1b_dedicated_new_region_emerged": true
+        },
+        "post_hoc_discipline_comparison_only": {
+          "v309_primary_domain_nmi": 0.6347,
+          "v309_primary_domain_ari": 0.4624,
+          "post_hoc_zone_ref_nmi": 0.7026,
+          "note": "Post-hoc descriptive comparison ONLY; discipline labels were strictly withheld from all models."
+        },
+        "maintenance_cost": {
+          "input_records_used_wave0": 264,
+          "input_records_used_wave1b": 296
+        },
+        "atms_guard": null
+      },
+      "M4": {
+        "wave0_overview": {
+          "assigned_interior_entities": 136,
+          "boundary_membrane_entities": 16,
+          "unassigned_entities": 2,
+          "num_regions": 11,
+          "multi_region_overlapping_entities": 34,
+          "role_distribution": {
+            "BOUNDARY_MEMBRANE": 16,
+            "CORE": 47,
+            "INTERFACE": 21,
+            "INTERIOR_MEMBER": 53,
+            "TRANSITION_TOOL": 15,
+            "UNASSIGNED_WEAK": 2
+          }
+        },
+        "stability_10_seeds": {
+          "seed_ari_mean": 0.8554,
+          "seed_ari_min": 0.7604,
+          "seed_nmi_mean": 0.9247,
+          "drop10_ari_mean": 0.7901,
+          "drop10_ari_min": 0.7227,
+          "drop10_nmi_mean": 0.8901
+        },
+        "audited_structural_probes": {
+          "error_aggregation_avoided": 16,
+          "error_aggregation_total": 16,
+          "error_separation_avoided": 14,
+          "error_separation_total": 14,
+          "landmark_roles": {
+            "cores_matched": "3/6",
+            "interfaces_matched": "4/6",
+            "transitions_matched": "1/3",
+            "boundary_markers_matched": "16/16"
+          },
+          "cross_region_bridges_summary": {
+            "preserved_distinct_or_overlapping": 9,
+            "collapsed_single_region": 5,
+            "disconnected": 0
+          }
+        },
+        "incremental_evolution": {
+          "wave1a_base_ari": 0.9899,
+          "wave1a_untouched_zones_ari": 1.0,
+          "wave1a_untouched_jaccard": 1.0,
+          "wave1b_base_ari": 1.0,
+          "wave1b_base_jaccard": 1.0,
+          "wave1b_num_regions_after": 13,
+          "wave1b_r18_top_region": "R12_NEW",
+          "wave1b_r18_in_top_region": "14/14",
+          "wave1b_r18_top_region_total_size": 14,
+          "wave1b_r18_emergence_purity": 1.0,
+          "wave1b_r18_emergence_recall": 1.0,
+          "wave1b_dedicated_new_region_emerged": true
+        },
+        "post_hoc_discipline_comparison_only": {
+          "v309_primary_domain_nmi": 0.6402,
+          "v309_primary_domain_ari": 0.4476,
+          "post_hoc_zone_ref_nmi": 0.6938,
+          "note": "Post-hoc descriptive comparison ONLY; discipline labels were strictly withheld from all models."
+        },
+        "maintenance_cost": {
+          "input_records_used_wave0": 264,
+          "input_records_used_wave1b": 296
+        },
+        "atms_guard": {
+          "checks": {
+            "orth_decomp_V_fin": "KNOWN_TRUE",
+            "hilbert_proj_L2_G": "KNOWN_TRUE",
+            "metric_compact_X": "KNOWN_TRUE",
+            "cauchy_complete_R": "KNOWN_TRUE",
+            "kernel_normal_G1": "KNOWN_TRUE",
+            "weak_sol_poisson": "KNOWN_TRUE",
+            "underflow_orth_cols_fails": "KNOWN_TRUE",
+            "invalid_ring_normality_claim": "CONFLICT",
+            "collapse_group_ring_blocked": "INSUFFICIENT_CONDITIONS"
+          },
+          "telemetry_deterministic": {
+            "limits": {
+              "max_envs_per_atom": 32,
+              "max_env_size": 16,
+              "max_combo_evals_per_firing": 256,
+              "max_total_nogoods": 256,
+              "max_phase1_iterations": 64,
+              "max_phase2_iterations": 64
+            },
+            "cap_hit": false,
+            "cap_events_count": 0,
+            "cap_events_sample": [],
+            "truncated_pos_atoms_count": 0,
+            "truncated_neg_atoms_count": 0,
+            "nogoods_truncated": false,
+            "phase1_iterations_exhausted": false,
+            "phase2_iterations_exhausted": false,
+            "max_observed_envs_per_atom": 1,
+            "max_observed_env_size": 3,
+            "total_combo_evals": 20,
+            "phase1_iterations": 2,
+            "phase2_iterations": 1
+          },
+          "quarantined_guarded_analogies": [
+            "K-5850C3709E<->K-524DA20220",
+            "K-5850C3709E<->K-F1AF2F0E65"
+          ]
+        }
+      }
+    }
+  },
+  "p01_candidate_rate_by_m4_role": {
+    "BOUNDARY_MEMBRANE": {
+      "total": 16,
+      "p01_candidates": 15,
+      "p01_rate": 0.9375
+    },
+    "CORE": {
+      "total": 47,
+      "p01_candidates": 36,
+      "p01_rate": 0.766
+    },
+    "INTERFACE": {
+      "total": 21,
+      "p01_candidates": 18,
+      "p01_rate": 0.8571
+    },
+    "INTERIOR_MEMBER": {
+      "total": 53,
+      "p01_candidates": 40,
+      "p01_rate": 0.7547
+    },
+    "TRANSITION_TOOL": {
+      "total": 15,
+      "p01_candidates": 8,
+      "p01_rate": 0.5333
+    },
+    "UNASSIGNED_WEAK": {
+      "total": 2,
+      "p01_candidates": 1,
+      "p01_rate": 0.5
+    }
+  },
+  "failure_cases_count": 7,
+  "failure_case_ids": [
+    "FAIL-01",
+    "FAIL-02",
+    "FAIL-03",
+    "FAIL-04",
+    "FAIL-05",
+    "FAIL-06",
+    "FAIL-07"
+  ],
+  "external_literature_refs_count": 8,
+  "governance_and_boundaries": {
+    "developer_self_check_boundary": "Developer self-checks do not constitute independent external audit.",
+    "external_review_status": "PENDING",
+    "final_spatial_model_approved": false,
+    "v31_started": false
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "R03-04-B-FIX1",
+  "latest_id": "R03-05",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -969,6 +969,34 @@
           "path": "reports/evidence/R03-04-B-FIX1/checks.json",
           "bytes": 24878,
           "sha256": "35c078037395728b0b1f2b06a87e55599067c6862fc7e80d868e3b47acdffd91"
+        }
+      ]
+    },
+    {
+      "id": "R03-05",
+      "title": "数学实体、作用机制与自然区域联合研究",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-28",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/R03-05.md",
+        "bytes": 8245,
+        "sha256": "0b59e4763307cb120406bd670a1fe1ae7f313ed9078ae65c58e0fa1be159e2fd"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/R03-05/checks.json",
+          "bytes": 20726,
+          "sha256": "17bafef0064e03df8af4e9ebf67c736b1434c41aa4cd0674750de7c043385c3d"
         }
       ]
     }
