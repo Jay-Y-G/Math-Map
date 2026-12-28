@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "R03-05-FIX2",
+  "latest_id": "R03-05-FIX3",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1053,6 +1053,34 @@
           "path": "reports/evidence/R03-05-FIX2/checks.json",
           "bytes": 76996,
           "sha256": "3f87bcfacbc45a7026d03a65d669be9bc97618af2ef6f7207e56561caed3bc65"
+        }
+      ]
+    },
+    {
+      "id": "R03-05-FIX3",
+      "title": "作用语义接管与输入完整性",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-28",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/R03-05-FIX3.md",
+        "bytes": 1948,
+        "sha256": "dfa4f2b2c570d3c1d6ea58bdd731e99595fbfe1be8634267eb8c5bac1cfa99f5"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/R03-05-FIX3/checks.json",
+          "bytes": 325,
+          "sha256": "b7c5bc7d3b5cc8944b53d657bfffda99cd77ce3d03624f54528f5847ffe9b8fc"
         }
       ]
     }

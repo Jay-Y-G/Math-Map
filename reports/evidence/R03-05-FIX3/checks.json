@@ -1,0 +1,1 @@
+{"task":"R03-05-FIX3","private_sha256":"0b7b819396733a4edb30643485b546e8b85fba263b93fc1f42816a3adb499c9a","bytes":1134501,"download_identical":true,"clean_outputs_equal":8,"scenarios":271,"comparisons":90793,"interventions":13,"math_negative":10,"chromium_cases":34,"duplicate_claim":["SCHEMA_INVALID",0],"review":"PENDING"}
