@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "R03-06",
+  "latest_id": "R03-07",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1109,6 +1109,34 @@
           "path": "reports/evidence/R03-06/checks.json",
           "bytes": 243,
           "sha256": "f2bb5dbc980753e9be7240fc1c1194916aab9a398ef949a3a0ccefabb5672083"
+        }
+      ]
+    },
+    {
+      "id": "R03-07",
+      "title": "数学作用候选自动发现",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "date_utc": "2026-12-29",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/R03-07.md",
+        "bytes": 1767,
+        "sha256": "df6ab96e8da6b9a2c302729000c44f51e98ba8d61575b5fe1f26607e53566c9a"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/R03-07/checks.json",
+          "bytes": 357,
+          "sha256": "bc87689b7426ee004cbe3aa40a069355a7ea1875172e9b64aa4d93440ca60506"
         }
       ]
     }
