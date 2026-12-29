@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "R03-07",
+  "latest_id": "R03-08",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1137,6 +1137,34 @@
           "path": "reports/evidence/R03-07/checks.json",
           "bytes": 357,
           "sha256": "bc87689b7426ee004cbe3aa40a069355a7ea1875172e9b64aa4d93440ca60506"
+        }
+      ]
+    },
+    {
+      "id": "R03-08",
+      "title": "数学结构的表示、发现与作用",
+      "execution": "PARTIAL",
+      "review": "PENDING",
+      "date_utc": "2026-12-29",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/R03-08.md",
+        "bytes": 1584,
+        "sha256": "b22ba5d149a79cf918d3e3f3046942369c462747e1988c96ab9400f6d8ce20cb"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/R03-08/checks.json",
+          "bytes": 272,
+          "sha256": "dd2b4fe00499b2316a330e3a555bb3f3cf4faa70fe6b9281d5fcea1184aa4ba9"
         }
       ]
     }
