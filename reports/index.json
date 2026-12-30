@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "W01-B1",
+  "latest_id": "W01-B1-FIX1",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1221,6 +1221,34 @@
           "path": "reports/evidence/W01-B1/checks.json",
           "bytes": 320,
           "sha256": "2ec9e6d9da43bec8679b9cd3205fbc4b49786fb62baff15cc343724862e5efe8"
+        }
+      ]
+    },
+    {
+      "id": "W01-B1-FIX1",
+      "title": "构造室数值性质修复与磁盘维护",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-30",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/W01-B1-FIX1.md",
+        "bytes": 2493,
+        "sha256": "13370bfb32c235a7a35c800d429dc5160f96ee8e6dbf99e3bbbf867e596bd900"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/W01-B1-FIX1/checks.json",
+          "bytes": 532,
+          "sha256": "d88f7a7dac2f6aa330ce950c7f9bf01212b5ce330df31c0acb748b3f69aa4a7d"
         }
       ]
     }
