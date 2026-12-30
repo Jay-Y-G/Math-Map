@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "W01-B1-FIX1",
+  "latest_id": "W01-B1-FIX2",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1249,6 +1249,34 @@
           "path": "reports/evidence/W01-B1-FIX1/checks.json",
           "bytes": 532,
           "sha256": "d88f7a7dac2f6aa330ce950c7f9bf01212b5ce330df31c0acb748b3f69aa4a7d"
+        }
+      ]
+    },
+    {
+      "id": "W01-B1-FIX2",
+      "title": "根式消去与正交判断可靠性修复",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-30",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/W01-B1-FIX2.md",
+        "bytes": 2094,
+        "sha256": "d6bd3eaefbbabf58761ccf9c46b3a56ada23a43ecb680b824432a72834d8d627"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/W01-B1-FIX2/checks.json",
+          "bytes": 596,
+          "sha256": "5a2ab7accb2c8d38676ec2440a8c5d2cdf0c5571f5102b28abd3156341336650"
         }
       ]
     }
