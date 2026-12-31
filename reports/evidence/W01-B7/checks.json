@@ -1,0 +1,30 @@
+{
+  "id": "W01-B7",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    1149271,
+    "638fdaa5f822ba1afb23fb2963fb1c18129ab007cb8cf4a93212b96827d7831b"
+  ],
+  "html": [
+    106138,
+    "cc3c28841db448bd1824f02e670ecfa9391e01accb2521358717f622008a169a"
+  ],
+  "rules": 22,
+  "coreChanged": false,
+  "profiles": {
+    "A": "unknown at 24",
+    "B": "least 30",
+    "C": "finite only"
+  },
+  "samples": 192,
+  "checks": 1476,
+  "errors": 0,
+  "negative": 24,
+  "scanUnknown": 63,
+  "cycleRecovered": 11,
+  "inversePairs": 140,
+  "replay": 8,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
