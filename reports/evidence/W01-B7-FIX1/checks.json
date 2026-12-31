@@ -1,0 +1,34 @@
+{
+  "id": "W01-B7-FIX1",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    2465239,
+    "948aaa2043bdb52fd170ff2c7d4ff1098604e9cb1cbd30d4418e91d2db4f891c"
+  ],
+  "html": [
+    109857,
+    "ae81a9517254b182c31142c25b7fcc2935762cb248fe2d45f91697d37a1d2150"
+  ],
+  "coreChanged": false,
+  "baselineResult": [
+    "unknown",
+    "ok"
+  ],
+  "fixed": [
+    "4I",
+    "4I"
+  ],
+  "limits": {
+    "search": 24,
+    "sum": 120
+  },
+  "checks": 1476,
+  "inversePairs": 140,
+  "negative": 24,
+  "orderCases": 120,
+  "permutationControls": 724,
+  "unchangedOutputs": 7,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
