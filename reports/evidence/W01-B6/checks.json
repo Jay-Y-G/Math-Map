@@ -1,0 +1,31 @@
+{
+  "id": "W01-B6",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    865541,
+    "f153928b511bc24e1e9dda5ddd5afa9ce0aa8d534f7bcae42eea3d0350851343"
+  ],
+  "html": [
+    83139,
+    "13973bddb50bed1be6724e49b4d52cc610ff9427f89ccd33649ddaa37509c9d7"
+  ],
+  "core": "cb79d9de192746c9d0afe3b8c2b8f82291250707f89894c6a5ca7937bfb27e01",
+  "coreChanged": false,
+  "roles": 8,
+  "operations": [
+    33,
+    51
+  ],
+  "sharedEntriesAdded": 5,
+  "explicitAdded": 13,
+  "checks": 782,
+  "errors": 0,
+  "negative": 20,
+  "periodUnresolved": 40,
+  "replay": 10,
+  "legacyReplay": 16,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS",
+  "adapterRemoval": "self-map missing unit reproduced"
+}

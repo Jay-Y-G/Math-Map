@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "W01-B5",
+  "latest_id": "W01-B6",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1417,6 +1417,34 @@
           "path": "reports/evidence/W01-B5/checks.json",
           "bytes": 481,
           "sha256": "7c746e79e68c4dc1e4fdc45a5f85a1ee76e927d2baaf692fc01e46db5afe9ece"
+        }
+      ]
+    },
+    {
+      "id": "W01-B6",
+      "title": "统一数学对象与作用机制 · 冻结核心及第三领域接入",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2026-12-31",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/W01-B6.md",
+        "bytes": 1545,
+        "sha256": "696535698c84f9bec835dbcd1c43ff27662ff8ba87e3cc14282a7deaf283740b"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/W01-B6/checks.json",
+          "bytes": 709,
+          "sha256": "51ff7bdfacc6e22a244f44db5c289638c2ac8efd3cf4946837829142204194f8"
         }
       ]
     }
