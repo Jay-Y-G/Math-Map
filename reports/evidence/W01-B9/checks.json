@@ -1,0 +1,23 @@
+{
+  "id": "W01-B9",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    152380,
+    "1a53352bef0e258275479417a296182129ad333648e30dd15fa279e31f10f832"
+  ],
+  "html": [
+    570266,
+    "09b7409ddfe14539888f7f324557e04e6684413ba64772f73d6b5f915577c46e"
+  ],
+  "original": 780,
+  "gap": 300,
+  "direct": 480,
+  "disputed": 140,
+  "holdout": 144,
+  "unknown": 42,
+  "negative": 24,
+  "undecided": 6,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
