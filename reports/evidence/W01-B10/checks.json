@@ -1,0 +1,22 @@
+{
+  "id": "W01-B10",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    260021,
+    "3fe97f08609ae5d7fd1998ffa13e7a32a533b12d57cf4ab8901264cf026eff92"
+  ],
+  "html": [
+    108771,
+    "c2d3e0b2ebc14e047875764878d7dbdadead178c3ecdeb3f7656354936686fa4"
+  ],
+  "engine": "e71ed0f455548be57fc7edb85e6a2d35533432721ad3719bc77cb88c4e745f1f",
+  "auditCases": 924,
+  "mutations": 6118,
+  "exact": 72,
+  "replays": 73,
+  "probe": 49,
+  "probeUnknown": 12,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
