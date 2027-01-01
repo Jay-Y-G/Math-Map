@@ -1,0 +1,23 @@
+{
+  "id": "W01-B8",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    290681,
+    "fdf2819dd179ddf0cac9863e0afd31c1d810b898a4e0159574d58141f7a46972"
+  ],
+  "html": [
+    225480,
+    "e4cfe53f10693537e737cc5ac28dbde86583927a866ef7413779d253681ff1cc"
+  ],
+  "coreChanged": false,
+  "nodes": 177,
+  "edges": 216,
+  "workflows": 50,
+  "events": 780,
+  "fragment": 480,
+  "noDirect": 300,
+  "checks": 90,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
