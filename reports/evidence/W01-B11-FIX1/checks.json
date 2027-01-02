@@ -1,0 +1,23 @@
+{
+  "id": "W01-B11-FIX1",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    285645,
+    "62d8b39e4b97c8523d8e46ceab04d085f2ee79573dc25a879bf27d09bfb61591"
+  ],
+  "html": [
+    113307,
+    "56d9b3c57922f8cbb9af9f89f7d1a462705f525e5c7d02f82f9bb4b51d9aa7b4"
+  ],
+  "scanLimit": 24,
+  "ternary": 19683,
+  "orders": 59049,
+  "states": 16464,
+  "logs": 36,
+  "correct": 561,
+  "inapplicable": 199,
+  "falseGrant": 0,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
