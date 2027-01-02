@@ -1,0 +1,24 @@
+{
+  "id": "W01-B12",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    193587,
+    "8e274cb05c409cd0717b63eb574bc81f1d94492d9bccd0819131ce10099de4ac"
+  ],
+  "html": [
+    113679,
+    "3a77d669d4d827ded760ae653a118aaee88e67d96507e56083f8658e4a940cf0"
+  ],
+  "core": "b4c5e2db7315d139aa3f654a2c358a4cc5c339c4ac37c9504a926c3663631310",
+  "lean": "4.19.0",
+  "bound": 12,
+  "additional": 5,
+  "sessions": 100,
+  "outputs": 881,
+  "success": 1003,
+  "expectedNonSuccess": 41,
+  "mismatch": 0,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
