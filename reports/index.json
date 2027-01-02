@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "branch": "engineering-reports",
-  "latest_id": "W01-B10",
+  "latest_id": "W01-B11",
   "protocol": {
     "path": "reports/REPORT_PROTOCOL.md",
     "bytes": 3123,
@@ -1585,6 +1585,34 @@
           "path": "reports/evidence/W01-B10/checks.json",
           "bytes": 528,
           "sha256": "ef4c13d46548ad3d57aeca58dc68c47d6f7d39c27c96de9888d1e7a78b4de8fd"
+        }
+      ]
+    },
+    {
+      "id": "W01-B11",
+      "title": "数学结构、能力继承与新对象接入实验",
+      "execution": "PASSED",
+      "review": "PENDING",
+      "date_utc": "2027-01-02",
+      "baseline": {
+        "version": "V3.0.9",
+        "commit": "6d6ddd7dda3eea33d4d8bc913fdd31342bd7423d",
+        "tree": "00b439fad467e087bb1628b5a768415074d4cb3c",
+        "manifest_sha256": "9a8b929a9e79a0dd6d13f59b1992e22b1721650fea2dec400b58bbedbd756c03",
+        "authority_sha256": "9d9ecd500d7d8bd163966db194e681c061a532355f2040ee2df554690256f936",
+        "core_lock_sha256": "40fecff1d90121d93d2413368683ea63f958aa9b8a42cc7dc5b7cd041e242cfd",
+        "seed_tag": "migration-v3.0.9-g04-seed1"
+      },
+      "report": {
+        "path": "reports/history/W01-B11.md",
+        "bytes": 1168,
+        "sha256": "cf8c5a084bf41716f7cb8b6cffb173d477fe51b4bf6d1c7f1e162f9e2850ad12"
+      },
+      "evidence": [
+        {
+          "path": "reports/evidence/W01-B11/checks.json",
+          "bytes": 525,
+          "sha256": "858eab7590b49fddc075931f884ca269441a4df829e1082880b7b21309433f6f"
         }
       ]
     }

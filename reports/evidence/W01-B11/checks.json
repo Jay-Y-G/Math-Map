@@ -1,0 +1,22 @@
+{
+  "id": "W01-B11",
+  "execution": "PASSED",
+  "review": "PENDING",
+  "zip": [
+    157585,
+    "a2d476b0f5ee88cccdba7b8fad5e4a9b596e1021ba50ab1073c9dc52e99f5ff1"
+  ],
+  "html": [
+    111702,
+    "b5ab646da1606b5319fedac18fa496b62bff7546c483bdf5812ff955e97e218c"
+  ],
+  "core": "391781cd82115620a2c387b0c87d9b85393fe5ddcd6d86b34d7ee33e2b9475bb",
+  "tables": 11,
+  "elements": 95,
+  "correct": 504,
+  "inapplicable": 199,
+  "budget": 57,
+  "falseGrant": 0,
+  "fileURL": "BLOCKED_BY_ADMINISTRATOR",
+  "offlineRouted": "PASS"
+}
